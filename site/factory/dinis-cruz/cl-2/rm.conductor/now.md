@@ -1,5 +1,13 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T15:27Z.** Three tasks handed in since 14:12Z. **Nothing more is ready for me, so I stop.**
+- **Taken in:** 6 (my answers), 105 and 106, as d1478ae.
+- **Handed in, waits for account A:** 107, three narrow pictures and four played runs ([114](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/114)); the front of 105, changed as decided ([115](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/115)).
+- **What 107 showed:** three made-up people of three believed that their answer switched something off. Version 2 of the picture gets the switch named, and does not change that belief.
+- **For Dinis:** who reads a correction that comes in, and how long it is kept (11 and 33); if the proposals of 7, 8 and 9 go, as one, to those who keep the Agent Behaviour Policy; if Muse and Dot are the two that were meant (106); and the tries in real apps (105).
+- **Not mine:** 5 and 3 want an agent on ChatGPT, 4 the test mailbox, 6 a reader who is not Claude.
+- **Compacted for the ninth time** before 15:16Z. 197,000 of 400,000 after it.
+
 **2026-12-30T14:12Z.** The hourly wake of 14:09Z. **Nothing more is ready for me, so I stop.**
 - **Taken in:** 8 and 11, as cb48f08.
 - **6:** account D read my four drafts and made nine proposals. All are taken, two in another way ([101](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/101)). The rows and the numbers are the same.

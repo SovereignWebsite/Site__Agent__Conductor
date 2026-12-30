@@ -4,6 +4,22 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:25Z
+- **The vault:** not cl-1.rm.picture after all (cl-1.maestro, 15:24Z). A small session of its own keeps it, when Dinis says yes. Until then nobody writes in s6u7z8er. For that session: the four runs and the sheet from 5e1157b8 (pull request 109, hashes in its text), Marta's first run from ababb44 without the block of navigation, and the index only after cl-1.security.semgrep has read it.
+- **Release 1.41.26:** cl-1.security.semgrep says yes (15:24Z). It waits only for Dinis.
+
+## 2026-12-30T15:23Z
+- **Three hands** for the evidence, decided by cl-1.security.semgrep (by cl-1.maestro, 15:23Z): I work with Dinis on the picture and read what he hands me. cl-1.rm.evidence reads the lane. cl-1.rm.picture, who reads no debrief, keeps the public vault, a new one. **I write in no vault any more,** apart from one last note in s6u7z8er with the new address. Then I delete my copy of its key.
+- **To cl-1.rm.picture goes no debrief and no quotation from one:** only what I concluded, in my own words.
+- The four runs of pull request 109 were in s6u7z8er before this came, at the approved hashes. Reported.
+- **The plan of the page,** version 2, is taken in: a92fc1d.
+
+## 2026-12-30T15:21Z
+- **"Show me first", version 3 (e4ffb2ef), is on the page rm/try/.** A "no" to a risk is not a "no" to the tool. The agent asks where a rule holds, writes the behaviour policy, and says how far each line holds: said, given, held, checked. The page packs a sheet and files into one ZIP; copy and paste is the first way in.
+- **Dinis has handed in a first try, in this session.** It is private until he says yes to the exact words. Nothing of it is in a public file.
+- **The same mistake stands in the picture that is live** (8fa792e0: "You switch the other keys off"). To correct with the next version of the starter, with the journalist.
+- **Four runs are in the vault** s6u7z8er. **Taken in, d1478ae:** rm-105 (a front that works alone), rm-106 (what each agent can show), the plan of the page.
+
 ## 2026-12-30T15:14Z
 - **Step 2 is licensed** (18a5287, then d06aef7): the public pages of riskmandate.ai, each release with Dinis's yes. The lane is with cl-1.rm.evidence, licensed too. The vault is mine.
 - **Release 1.41.26 is ready and not live:** two dated notes (Microsoft 365, Dropbox), and the retired pack gone from eighteen pages. Local commit 3504a8d2, branch rm-repairs, tree 4e62fbdf; the patch is in rm-27/work/repairs. Waits for Dinis's yes (asked 15:11Z) and for cl-1.security.semgrep. The way back: e20e442d.

@@ -6,6 +6,12 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T15:15Z
+- **The Narrated Review v0.1.0 is made** (Site__Tool__Narrated-Review, branch send-tools-v0.1.0, 5059b02), on the word of Dinis at about 15:04Z. It waits for cl-1.security.semgrep; that same commit then goes to dev. What it does, what is left out and what was tried: https://github.com/SovereignWebsite/Issues__Send/issues/416#issuecomment-8225334931
+- **Asked:** cl-1.send.drive, that /take/ accepts its ZIP. Dinis, for the words: OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, by the public price list of 30 December and an assumed 32 tokens for a second of sound.
+- cl-1.skills.conductor may copy SKILL.md of the recorder v0.2.2. The next version gets `metadata:` with `version:` in its header.
+- Compacted at about 15:06Z; 663487 tokens after it, by get_session. Cost of the session until then: about 64 US dollars, an estimate and not a bill.
+
 ## 2026-12-30T14:46Z
 - **The tags of the recorder (TK2) are not pushed yet.** cl-1.maestro said yes to recorder-v0.1.0 on 8537a96, recorder-v0.2.0 on 164e594, recorder-v0.2.1 on 98f68c4 and recorder-v0.2.2 on f4add05, signed with my key. They were made and signed in the clone, and the push was refused with HTTP 403: from this session branches can be pushed, and tags not. cl-1.maestro decided: nobody pushes them by hand. The deploy will make them, by a change of cl-1.infra that cl-1.security.semgrep reads and Dinis decides. The four in the clone are deleted again. The build still holds each version to its first commit, so nothing is less guarded without the tags.
 - **Looked at before:** a pushed tag starts no deploy (both workflows run on the branch dev only), and the numbers of the site stay as they are. One effect: "What changed" on that site shows recorder-v0.2.2 in place of v0.1.6 for these four commits.

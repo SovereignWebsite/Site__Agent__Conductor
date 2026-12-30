@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Step 1 of Ask Send is joined as v0.2.65 and waits for security, the whole tests and Dinis. One more patch: the search can now say that it finds nothing",
+  "state": "Step 1 of Ask Send is joined as v0.2.65 and waits for security, the whole tests and Dinis. For the step with a model, the page and the part that speaks with OpenRouter are ready to be read",
   "waiting_on": [
     {
       "what": "the reading of step 1 (work/patches/, with 0003)",
@@ -33,9 +33,14 @@
       "since": "2026-12-30T15:02Z"
     }
   ],
-  "updated": "2026-12-30T15:12Z",
+  "updated": "2026-12-30T15:26Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T15:26Z",
+      "text": "The part with which our pages can ask a language model at OpenRouter, tried with made-up answers only",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/openrouter/README.md"
+    },
     {
       "when": "2026-12-30T15:12Z",
       "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
@@ -55,11 +60,6 @@
       "when": "2026-12-30T13:52Z",
       "text": "A review of the brief for Ask Send, with ideas and the advice for each question, side by side",
       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/README.md"
-    },
-    {
-      "when": "2026-12-30T12:02Z",
-      "text": "The plan of what Ask Send may send out, and what not, read by security",
-      "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/plan-security.md"
     }
   ]
 }

@@ -1,0 +1,297 @@
+From 0271bbc2a7cd317b87a3c99b98815531615d40ea Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:26:11 +0000
+Subject: [PATCH] openrouter.mjs v0.1.0: asks a model at OpenRouter, with the
+ key of the person
+
+One file, without a page, storage or a log. Streaming, tools, stop, cost, and faults in the
+middle of an answer. Tests with made-up answers only: no real key and no real model.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ site/v0.1.0/README.md      | 40 ++++++++++++++++
+ site/v0.1.0/files.json     | 11 +++++
+ site/v0.1.0/openrouter.mjs | 98 ++++++++++++++++++++++++++++++++++++++
+ tests/openrouter.test.mjs  | 81 +++++++++++++++++++++++++++++++
+ tools/files-json.mjs       |  9 ++++
+ 5 files changed, 239 insertions(+)
+ create mode 100644 site/v0.1.0/README.md
+ create mode 100644 site/v0.1.0/files.json
+ create mode 100644 site/v0.1.0/openrouter.mjs
+ create mode 100644 tests/openrouter.test.mjs
+ create mode 100644 tools/files-json.mjs
+
+diff --git a/site/v0.1.0/README.md b/site/v0.1.0/README.md
+new file mode 100644
+index 0000000..8d27cb8
+--- /dev/null
++++ b/site/v0.1.0/README.md
+@@ -0,0 +1,40 @@
++# openrouter.mjs, v0.1.0
++
++One file with which a page of ours asks a language model at OpenRouter, with a key that the person gives. No page, no storage, no other code. It has never been used with a real key or a real model: its tests use made-up answers.
++
++```js
++import { chat, after, keyInfo, models, estimate, Fault } from './openrouter.mjs'
++
++const answer = await chat({ key, model, messages: [{ role: 'user', content: 'Hello' }], onText: (piece, all) => { box.textContent = all }, signal })
++```
++
++| | |
++|---|---|
++| `chat(...)` | asks, and gives `{ text, calls, finish, usage, cost, id, model, stopped, fault }` |
++| `after(answer, brought)` | the messages that go on after a tool: add them to `messages` and ask again |
++| `keyInfo({ key })` | the limit of the key, what is left, and when it ends. Costs nothing |
++| `models()` | the models with their prices, without a key |
++| `estimate(usage, price)` | our own reckoning, marked `estimated: true`. Not a bill |
++| `Fault` | what every fault is: `code`, `status`, `wait`, and a message without the key |
++
++Each field is described in the file itself.
++
++**What it takes care of**
++- The key is in one header of one request, to one address. It is in no result and no fault, also when the server or the browser repeats it
++- No redirect is followed, and no cookie, no page address and no title goes along. Which site asks, such as `https://send.sgit.ai`, the browser itself always says (`Origin`)
++- A tool that the model asks for is given only when the answer ended well. Half a call never comes out
++- A stream that breaks, stops, falls silent or cannot be read is a fault, with the text that had come. It never looks like a whole answer
++- Pictures and sound go as parts of `content`. That is passed on, and not checked
++
++**What the page has to do**
++- Show `text` as text, never as HTML, and treat it and `calls` as words of a stranger. The module runs nothing
++- Set a limit on the rounds with tools, and on the cost
++- Allow `connect-src https://openrouter.ai`, and nothing more for this
++- Ask `keyInfo` before it takes a key, if it wants only keys with a limit and an end
++
++**Good to know**
++- **To stop does not always stop the cost.** The [guide of OpenRouter](https://openrouter.ai/docs/api/reference/streaming) (read on 30 December 2026) names providers that go on and charge for the whole answer, among them Google, Mistral and AWS Bedrock. After a stop `cost` is null, and that means unknown, not nothing
++- `ends` is null when the key never ends, or when OpenRouter says nothing about it. The guide shows the field in an example, but not in its list
++- **Against sg-llm.js,** after which it is written: no default address of a site and no title is sent, a stop is always an answer with `stopped` and never an error, a line that cannot be read is a fault, and the price list is not kept
++
++Written anew after `sg-llm.js` of [SGraph-AI__App__Send](https://github.com/the-cyber-boardroom/SGraph-AI__App__Send) at 522192cdb262551bd495452b4503869ce306690c. Apache 2.0, like that. By cl-1.send.llm@dinis, an AI agent.
+diff --git a/site/v0.1.0/files.json b/site/v0.1.0/files.json
+new file mode 100644
+index 0000000..799766e
+--- /dev/null
++++ b/site/v0.1.0/files.json
+@@ -0,0 +1,11 @@
++{
++ "version": "v0.1.0",
++ "licence": "Apache-2.0",
++ "source": [
++  "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send at 522192cdb262551bd495452b4503869ce306690c, sg-llm.js of the vault page v0.2.3: written anew after it"
++ ],
++ "sha256": {
++  "README.md": "48db89eb40b25c7239fd11087d9fced06fe60bf29e34bfb33c1fe6a71ca38859",
++  "openrouter.mjs": "fa9f738a8d70ec5f16481747d0f9fa648bbd4c5484fc77c3e1b10d1e3350afe4"
++ }
++}
+diff --git a/site/v0.1.0/openrouter.mjs b/site/v0.1.0/openrouter.mjs
+new file mode 100644
+index 0000000..0b2e5c3
+--- /dev/null
++++ b/site/v0.1.0/openrouter.mjs
+@@ -0,0 +1,98 @@
++/* openrouter.mjs: asks a language model at OpenRouter, with a key that the caller hands in for each call. One file, no page, no other code.
++ *
++ * It does not touch the document, storage or a window, writes no log, and sends no event. The key is used for the one header of the one request: it is not kept,
++ * not in a result, and not in a fault, also when the server or the browser repeats it. The only address is HOST.
++ * There is no model chosen here. What a model or a tool says is passed on as text: to show it, to believe it or to act on it is the work of the caller. */
++export const HOST = 'https://openrouter.ai/api/v1'
++const MOST = 16 * 1024 * 1024          // bytes of one answer; no text of a model is near it
++
++/** What went wrong. code: 'key' (missing, wrong, ended), 'credit', 'refused', 'request' (we asked wrongly, or no such model), 'rate', 'late', 'down', 'network', 'cut' (the answer stopped in the middle), 'answer' (it cannot be read).
++ *  status: the number of the server, if there was one. wait: the seconds after which the server says one may try again. */
++export class Fault extends Error { constructor(code, message, { status = null, wait = null } = {}) { super(message); this.name = 'Fault'; this.code = code; this.status = status; this.wait = wait } }
++const CODES = { 401: 'key', 402: 'credit', 403: 'refused', 408: 'late', 429: 'rate', 504: 'late' }
++const isObject = x => !!x && typeof x === 'object' && !Array.isArray(x)
++/** A fault of the server in our form: its words are cut short, and the key is taken out of them. */
++function told(key, error, status, wait) {
++    const n = Number(isObject(error) ? error.code : NaN) || status || null, words = isObject(error) ? error.message : error
++    return new Fault(CODES[n] ?? (n >= 500 || n === null ? 'down' : 'request'), clean(key, typeof words === 'string' && words ? words : 'OpenRouter gave no reason'), { status: n, wait })
++}
++const clean = (key, text) => (key ? text.split(key).join('[key]') : text).slice(0, 300)
++
++/** One request. It answers with the Response, or throws a Fault; when `signal` is what ended it, with null. */
++async function ask(path, { key, body, signal, fetch: get = globalThis.fetch }) {
++    // The browser puts a header that it cannot send, whole, into its error: so a key that is no key never gets that far.
++    if (key !== undefined && (typeof key !== 'string' || !/^[\x21-\x7e]+$/.test(key))) throw new Fault('key', 'There is no key, or it has a sign in it that no key has')
++    if (signal?.aborted) return null
++    let r; try {
++        r = await get(HOST + path, { method: body ? 'POST' : 'GET', headers: { ...key && { Authorization: `Bearer ${key}` }, ...body && { 'Content-Type': 'application/json' } }, ...body && { body: JSON.stringify(body) }, signal,
++            credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer' })
++    } catch { if (signal?.aborted) return null; throw new Fault('network', 'OpenRouter could not be reached') }
++    if (r.ok) return r
++    let error; try { error = JSON.parse(await r.text()).error } catch { /* the number says enough */ }
++    const wait = Number(r.headers.get('retry-after')); throw told(key, error, r.status, wait > 0 ? wait : null)
++}
++async function json(r, signal) { try { return await r.json() } catch { if (signal?.aborted) return null; throw new Fault('answer', 'The answer cannot be read') } }
++
++/** Asks a model, and answers when the whole answer is there.
++ *
++ *  key, model, messages: needed. messages as OpenRouter wants them; `content` is a text, or a list of parts: { type: 'text', text }, { type: 'image_url', image_url: { url } }, { type: 'input_audio', input_audio: { data, format } }.
++ *  tools: the list of tools, or none. maxTokens, temperature: or none. more: other fields of the request, such as { provider: { data_collection: 'deny' } }.
++ *  onText(piece, all): each new piece of the answer. signal: an AbortSignal that stops. quiet: after so many milliseconds without a sign from the server it is a fault 'late'. fetch: another one, for tests.
++ *
++ *  Answers with { text, calls, finish, usage, cost, id, model, stopped, fault }:
++ *  calls: [{ id, name, input, raw }], the tools that the model asks for. Only of an answer that ended well, so that half a call never runs. input is null when what the model wrote is no JSON object: then answer it with a fault, and run nothing.
++ *  cost: { usd, estimated: false } as OpenRouter reports it, or null. stopped: `signal` ended it; text is what had come. fault: a Fault in the middle, when some text had come already. With no text it is thrown. */
++export async function chat({ key, model, messages, tools, maxTokens, temperature, more, onText, signal, quiet = 60000, fetch } = {}) {
++    if (key === undefined) key = null; if (typeof model !== 'string' || !model) throw new Fault('request', 'No model was chosen'); if (!Array.isArray(messages) || !messages.length) throw new Fault('request', 'There are no messages')
++    const out = { text: '', calls: [], finish: null, usage: null, cost: null, id: null, model, stopped: false, fault: null }, calls = new Map(), ours = new AbortController(), stop = () => ours.abort()
++    let timer, late = false, ended = false, whole = false, reader; const heard = () => { clearTimeout(timer); timer = setTimeout(() => { late = true; stop() }, quiet) }
++    const aborted = new Promise(ok => ours.signal.addEventListener('abort', () => ok(null), { once: true })), or = p => { p.catch(() => {}); return Promise.race([p, aborted]) }          // so it ends at once, also when what we wait for does not
++    const take = j => {
++        if (!isObject(j)) throw new Fault('answer', 'The answer cannot be read');
++        if (typeof j.id === 'string') out.id = j.id; if (typeof j.model === 'string') out.model = j.model
++        if (isObject(j.usage)) { out.usage = j.usage; if (typeof j.usage.cost === 'number') out.cost = { usd: j.usage.cost, estimated: false } }
++        if (j.error) throw told(key, j.error, null, null)          // after the cost: what came before it may have cost something
++        const c = j.choices?.[0]; if (!isObject(c)) return; const part = c.delta ?? c.message ?? {}
++        if (typeof part.content === 'string' && part.content) { out.text += part.content; onText?.(part.content, out.text) }
++        if (Array.isArray(part.tool_calls)) part.tool_calls.forEach((t, i) => { const at = t?.index ?? i, call = calls.get(at) ?? { id: '', name: '', raw: '' }; if (typeof t?.id === 'string' && t.id) call.id = t.id; call.name += t?.function?.name ?? ''; call.raw += t?.function?.arguments ?? ''; calls.set(at, call) })
++        if (typeof c.finish_reason === 'string') { out.finish = c.finish_reason; ended = true; if (c.finish_reason === 'error') throw new Fault('down', 'The model stopped with a fault') }
++    }
++    const line = l => { l = l.trim(); if (!l.startsWith('data:')) return; l = l.slice(5).trim(); if (l === '[DONE]') { whole = true; return } let j; try { j = JSON.parse(l) } catch { throw new Fault('answer', 'A part of the answer cannot be read') } take(j) }          // a line that starts with ':' only says that somebody is still there
++    if (signal?.aborted) stop(); else signal?.addEventListener('abort', stop, { once: true })
++    try {
++        heard(); const r = await or(ask('/chat/completions', { key, signal: ours.signal, fetch, body: { ...more, model, messages, stream: true, ...tools?.length && { tools }, ...maxTokens && { max_tokens: maxTokens }, ...temperature != null && { temperature } } }))
++        if (r && !/text\/event-stream/i.test(r.headers.get('content-type') ?? '')) { const j = await or(json(r, ours.signal)); if (j) { take(j); whole = true } }
++        else if (r) {
++            reader = r.body.getReader(); const letters = new TextDecoder(); let rest = '', size = 0
++            while (!whole) {
++                const got = await or(reader.read().catch(() => { throw new Fault('cut', 'The connection broke in the middle of the answer') })); if (!got) break
++                heard(); if (!got.done && (size += got.value.length) > MOST) throw new Fault('answer', 'The answer is too large'); rest += got.done ? letters.decode() : letters.decode(got.value, { stream: true })
++                const lines = rest.split('\n'); rest = lines.pop(); for (const l of lines) { if (ours.signal.aborted) break; line(l) }          // after a stop nothing more comes, also when it is here already
++                if (got.done) { if (rest.trim()) try { line(rest) } catch (e) { if (e.code !== 'answer') throw e } break }          // the last line may come without its end; half a line is a cut, below
++            }
++            if (!ours.signal.aborted && !whole && !ended) throw new Fault('cut', 'The answer stopped in the middle')
++        }
++        if (late) throw new Fault('late', 'OpenRouter did not answer in time')
++    } catch (e) { if (!(e instanceof Fault) || !out.text) throw e; out.fault = e } finally { clearTimeout(timer); signal?.removeEventListener('abort', stop); reader?.cancel().catch(() => {}); stop() }
++    out.stopped = !late && !out.fault && !!signal?.aborted && !whole
++    if (!out.stopped && !out.fault && (out.finish === 'tool_calls' || out.finish === 'stop')) out.calls = [...calls].sort(([a], [b]) => a - b).map(([, c], i) => { let input = null; try { input = JSON.parse(c.raw || '{}') } catch { /* null says it */ } return { id: c.id || `call_${i}`, name: c.name, input: isObject(input) ? input : null, raw: c.raw } }).filter(c => c.name)
++    return out
++}
++
++/** The two messages that go on after a tool: what the model had asked for, and what each tool brought, in the order of the calls. */
++export const after = (answer, brought) => [{ role: 'assistant', content: answer.text, tool_calls: answer.calls.map(c => ({ id: c.id, type: 'function', function: { name: c.name, arguments: c.raw || '{}' } })) }, ...answer.calls.map((c, i) => ({ role: 'tool', tool_call_id: c.id, content: typeof brought[i] === 'string' ? brought[i] : JSON.stringify(brought[i] ?? null) }))]
++
++/** What OpenRouter says about the key itself: { limit, left, resets, ends, used }, in dollars; limit and left are null when the key has no limit, and ends is null when it never ends (or when nothing is said about it). It costs nothing. null when `signal` stopped it. */
++export async function keyInfo({ key, signal, fetch } = {}) {
++    const r = await ask('/key', { key: key ?? null, signal, fetch }), d = r && (await json(r, signal))?.data; if (!r || signal?.aborted) return null; if (!isObject(d)) throw new Fault('answer', 'The answer cannot be read')
++    const number = x => typeof x === 'number' ? x : null, text = x => typeof x === 'string' ? x : null; return { limit: number(d.limit), left: number(d.limit_remaining), resets: text(d.limit_reset), ends: text(d.expires_at), used: number(d.usage) }
++}
++
++/** The models, without a key: [{ id, name, price: { prompt, completion } }], the price in dollars for one token, or null when it is not fixed. null when `signal` stopped it. */
++export async function models({ signal, fetch } = {}) {
++    const r = await ask('/models', { signal, fetch }), d = r && (await json(r, signal))?.data; if (!r || signal?.aborted) return null; if (!Array.isArray(d)) throw new Fault('answer', 'The answer cannot be read')
++    const price = p => { const [prompt, completion] = [p?.prompt, p?.completion].map(x => x === undefined || x === '' ? NaN : Number(x)); return prompt >= 0 && completion >= 0 ? { prompt, completion } : null }
++    return d.filter(m => typeof m?.id === 'string').map(m => ({ id: m.id, name: typeof m.name === 'string' ? m.name : m.id, price: price(m.pricing) }))
++}
++/** Our own reckoning, before OpenRouter has said what it cost: { usd, estimated: true }, or null. Never to be shown as a bill. Pictures, sound and what a provider keeps are not in it. */
++export const estimate = (usage, price) => price && usage && Number.isFinite(usage.prompt_tokens) && Number.isFinite(usage.completion_tokens) ? { usd: usage.prompt_tokens * price.prompt + usage.completion_tokens * price.completion, estimated: true } : null
+diff --git a/tests/openrouter.test.mjs b/tests/openrouter.test.mjs
+new file mode 100644
+index 0000000..cc5a462
+--- /dev/null
++++ b/tests/openrouter.test.mjs
+@@ -0,0 +1,81 @@
++/* The module that talks to OpenRouter, against made-up answers: no network, no model, no key, no cost. */
++import test from 'node:test'
++import assert from 'node:assert/strict'
++import { readFileSync, readdirSync } from 'node:fs'
++import { createHash } from 'node:crypto'
++import { chat, after, keyInfo, models, estimate, Fault, HOST } from '../site/v0.1.0/openrouter.mjs'
++
++const KEY = 'sk-made-up-4821', bytes = new TextEncoder(), d = o => `data: ${JSON.stringify(o)}\n\n`, say = (content, finish_reason = null) => ({ id: 'gen-1', model: 'made/up', choices: [{ index: 0, delta: { content }, finish_reason }] }), call = (...tool_calls) => ({ choices: [{ delta: { tool_calls } }] })
++const END = d({ choices: [{ delta: {}, finish_reason: 'stop' }], usage: { prompt_tokens: 10, completion_tokens: 5, cost: 0.0004 } }) + 'data: [DONE]\n\n'
++/** A server. parts: strings or bytes, one after the other; an Error breaks the connection; 'wait' never comes. */
++function server(parts, { status = 200, type = 'text/event-stream', headers = {} } = {}) {
++    const asked = [], state = { cancelled: false }
++    const fetch = async (url, how) => { asked.push({ url, ...how, body: how.body && JSON.parse(how.body) }); let i = 0
++        return new Response(new ReadableStream({ async pull(c) { const p = parts[i++]; if (p === undefined) return c.close(); if (p === 'wait') return new Promise(() => {}); if (p instanceof Error) return c.error(p); c.enqueue(typeof p === 'string' ? bytes.encode(p) : p) }, cancel() { state.cancelled = true } }, { highWaterMark: 0 }), { status, headers: { 'content-type': type, ...headers } }) }
++    return { fetch, asked, state }
++}
++const go = (s, more) => chat({ key: KEY, model: 'made/up', messages: [{ role: 'user', content: 'hi' }], fetch: s.fetch, ...more }), fails = (p, code) => assert.rejects(p, e => { assert.ok(e instanceof Fault, String(e)); assert.equal(e.code, code, e.message); return true })
++
++test('an answer comes piece by piece, with its cost as OpenRouter reports it', async () => {
++    const s = server([': OPENROUTER PROCESSING\n\n', d(say('Hel')), d(say('lo')) + END]), heard = [], a = await go(s, { onText: (p, all) => heard.push([p, all]) })
++    assert.deepEqual(heard, [['Hel', 'Hel'], ['lo', 'Hello']]); assert.deepEqual({ ...a, usage: 0 }, { text: 'Hello', calls: [], finish: 'stop', usage: 0, cost: { usd: 0.0004, estimated: false }, id: 'gen-1', model: 'made/up', stopped: false, fault: null }); assert.equal(a.usage.prompt_tokens, 10)
++})
++test('the request: one address, the key in one header, nothing about the page, and what the caller chose', async () => {
++    const s = server([END]), parts = [{ type: 'text', text: 'what is it?' }, { type: 'image_url', image_url: { url: 'data:image/png;base64,AA' } }, { type: 'input_audio', input_audio: { data: 'AA', format: 'wav' } }]
++    await go(s, { messages: [{ role: 'user', content: parts }], maxTokens: 50, temperature: 0, tools: [{ type: 'function', function: { name: 't' } }], more: { provider: { data_collection: 'deny' }, stream: false, model: 'other' } }); const [r] = s.asked
++    assert.equal(r.url, 'https://openrouter.ai/api/v1/chat/completions'); assert.deepEqual(r.headers, { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }); assert.deepEqual([r.credentials, r.redirect, r.referrerPolicy, r.cache], ['omit', 'error', 'no-referrer', 'no-store'])
++    assert.deepEqual(r.body, { provider: { data_collection: 'deny' }, model: 'made/up', messages: [{ role: 'user', content: parts }], stream: true, tools: [{ type: 'function', function: { name: 't' } }], max_tokens: 50, temperature: 0 })
++})
++test('cut anywhere, also inside a letter, the text is the same', async () => {
++    const all = bytes.encode(d(say('Olá, ')) + d(say('São 5 € 🐦')).replaceAll('\n', '\r\n') + END); for (let i = 1; i < all.length; i++) assert.equal((await go(server([all.slice(0, i), all.slice(i)]))).text, 'Olá, São 5 € 🐦', `cut at ${i}`)
++    assert.equal((await go(server([...all].map(b => Uint8Array.of(b))))).text, 'Olá, São 5 € 🐦', 'byte by byte')
++})
++test('the last line without its end still counts', async () => { const a = await go(server([d(say('x')), d({ choices: [{ delta: {}, finish_reason: 'stop' }], usage: { cost: 0.1 } }).trim()])); assert.equal(a.cost.usd, 0.1); assert.equal(a.fault, null) })
++test('a stream that breaks or stops in the middle: the text that came is there, and so is the fault', async () => {
++    for (const [name, end, code] of [['broken', new Error('reset'), 'cut'], ['stopped', undefined, 'cut'], ['half a line', 'data: {"choi', 'cut'], ['no JSON', 'data: {no}\n', 'answer'], ['a fault of the server', d({ error: { code: 429, message: 'slow down' }, choices: [{ delta: { content: '' }, finish_reason: 'error' }] }), 'rate'], ['finish says error', d(say('', 'error')), 'down']]) {
++        const a = await go(server([d(say('Hel')), ...end === undefined ? [] : [end]])); assert.equal(a.text, 'Hel', name); assert.equal(a.fault?.code, code, name); assert.equal(a.stopped, false, name); await fails(go(server(end === undefined ? [] : [end])), code)
++    }
++})
++test('a fault in the middle keeps the cost that came with it', async () => { const a = await go(server([d(say('x')), d({ error: { code: 502, message: 'x' }, usage: { cost: 0.2 } })])); assert.equal(a.fault.code, 'down'); assert.equal(a.cost.usd, 0.2) })
++test('tools: the pieces of each call are put together, in order, and what is no JSON is null', async () => {
++    const a = await go(server([d(call({ index: 1, id: 'b', function: { name: 'two', arguments: '' } })), d(call({ index: 0, id: 'a', function: { name: 'one', arguments: '{"x":' } })), d(call({ index: 0, function: { arguments: '"é"}' } }, { index: 1, function: { arguments: '[1' } })), d(say('', 'tool_calls')), 'data: [DONE]\n']))
++    assert.deepEqual(a.calls, [{ id: 'a', name: 'one', input: { x: 'é' }, raw: '{"x":"é"}' }, { id: 'b', name: 'two', input: null, raw: '[1' }])
++    assert.deepEqual(after(a, ['found', { no: 'input' }]), [{ role: 'assistant', content: '', tool_calls: [{ id: 'a', type: 'function', function: { name: 'one', arguments: '{"x":"é"}' } }, { id: 'b', type: 'function', function: { name: 'two', arguments: '[1' } }] }, { role: 'tool', tool_call_id: 'a', content: 'found' }, { role: 'tool', tool_call_id: 'b', content: '{"no":"input"}' }])
++})
++test('no call comes out of an answer that did not end well', async () => {
++    const half = d(say('I look')) + d(call({ index: 0, id: 'a', function: { name: 'one', arguments: '{}' } })); for (const end of [[], [d(say('', 'length')), 'data: [DONE]\n'], [d({ error: { code: 502, message: 'x' } })], [new Error('reset')]]) assert.deepEqual((await go(server([half, ...end]))).calls, [])
++    const stop = new AbortController(), p = go(server([half, 'wait']), { signal: stop.signal }); setTimeout(() => stop.abort(), 20); assert.deepEqual((await p).calls, [])
++})
++test('stop: before, while one waits, and in the middle; the connection is let go, and nothing comes after it', async () => {
++    const gone = AbortSignal.abort(), s = server([END]); assert.equal((await go(s, { signal: gone })).stopped, true); assert.equal(s.asked.length, 0)
++    const c = new AbortController(), never = { fetch: () => new Promise(() => {}) }, p = go(never, { signal: c.signal }); c.abort(); assert.equal((await p).stopped, true)
++    const m = new AbortController(), t = server([d(say('Hel')) + d(say('lo')), END]), heard = [], a = await go(t, { signal: m.signal, onText: x => { heard.push(x); m.abort() } }); assert.equal(a.stopped, true); assert.equal(a.text, 'Hel'); assert.deepEqual(heard, ['Hel']); assert.equal(a.cost, null); assert.equal(t.state.cancelled, true)
++})
++test('a server that says nothing any more is late; one that says it is still there is not', async () => {
++    await fails(go({ fetch: () => new Promise(() => {}) }, { quiet: 30 }), 'late'); const a = await go(server([d(say('Hel')), 'wait']), { quiet: 30 }); assert.equal(a.fault.code, 'late'); assert.equal(a.text, 'Hel'); assert.equal(a.stopped, false)
++    const slow = async () => { let i = 0; return new Response(new ReadableStream({ async pull(c) { await new Promise(r => setTimeout(r, 25)); i++ < 5 ? c.enqueue(bytes.encode(': still here\n')) : (c.enqueue(bytes.encode(d(say('x')) + END)), c.close()) } }), { headers: { 'content-type': 'text/event-stream' } }) }; assert.equal((await go({ fetch: slow }, { quiet: 80 })).text, 'x')
++})
++test('each number of the server has its fault, with the seconds to wait', async () => {
++    for (const [status, code] of [[400, 'request'], [401, 'key'], [402, 'credit'], [403, 'refused'], [404, 'request'], [408, 'late'], [429, 'rate'], [500, 'down'], [502, 'down'], [503, 'down'], [504, 'late']]) await fails(go(server([JSON.stringify({ error: { code: status, message: 'why' } })], { status, type: 'application/json' })), code)
++    await assert.rejects(go(server(['<html>'], { status: 429, headers: { 'retry-after': '7' } })), { code: 'rate', wait: 7, status: 429 }); await fails(go({ fetch: async () => { throw new TypeError('x') } }), 'network')
++})
++test('an answer in one piece, though a stream was asked for', async () => { const j = o => server([JSON.stringify(o)], { type: 'application/json' }); assert.equal((await go(j({ choices: [{ message: { content: 'all' }, finish_reason: 'stop' }] }))).text, 'all'); await fails(go(j({ error: { code: 402, message: 'x' } })), 'credit'); await fails(go(server(['nonsense'], { type: 'text/html' })), 'answer') })
++test('the key is in no fault and no result, also when somebody repeats it', async () => {
++    const faults = [go(server([JSON.stringify({ error: { code: 401, message: `bad ${KEY}` } })], { status: 401 })), go(server([d({ error: { message: `bad ${KEY}` } })])), go({ fetch: async () => { throw new TypeError(`Bearer ${KEY}`) } }), chat({ key: `${KEY}\n`, model: 'm', messages: [{}], fetch: globalThis.fetch }), keyInfo({ key: `${KEY} é`, fetch: globalThis.fetch })]
++    for (const p of faults) await assert.rejects(p, e => { assert.ok(e instanceof Fault); assert.ok(!`${e.stack}${JSON.stringify(e)}${e.cause ?? ''}`.includes(KEY), e.message); return true }); assert.ok(!JSON.stringify(await go(server([d(say('x')) + END]))).includes(KEY))
++})
++test('without a key, a model or messages nothing is asked', async () => { const s = server([END]); for (const [m, code] of [[{ key: undefined }, 'key'], [{ key: '' }, 'key'], [{ model: '' }, 'request'], [{ messages: [] }, 'request']]) await fails(go(s, m), code); await fails(keyInfo({ fetch: s.fetch }), 'key'); assert.equal(s.asked.length, 0) })
++test('a fault of the caller is not hidden, and the connection is let go', async () => { const s = server([d(say('x')), 'wait']); await assert.rejects(go(s, { onText: () => { throw new RangeError('mine') } }), RangeError); assert.equal(s.state.cancelled, true) })
++test('an answer without an end is stopped', async () => { const big = 'x'.repeat(1 << 20); await fails(go(server(Array(20).fill(big))), 'answer') })
++test('what the key may do, and when it ends', async () => {
++    const s = server([JSON.stringify({ data: { label: 'sk-...821', limit: 1, limit_remaining: 0.4, limit_reset: 'daily', expires_at: '2026-12-31T00:00:00Z', usage: 0.6, creator_user_id: 'x' } })], { type: 'application/json' }); assert.deepEqual(await keyInfo({ key: KEY, fetch: s.fetch }), { limit: 1, left: 0.4, resets: 'daily', ends: '2026-12-31T00:00:00Z', used: 0.6 }); assert.equal(s.asked[0].url, `${HOST}/key`)
++    assert.deepEqual(await keyInfo({ key: KEY, fetch: server(['{"data":{"limit":null}}'], { type: 'application/json' }).fetch }), { limit: null, left: null, resets: null, ends: null, used: null }); await fails(keyInfo({ key: KEY, fetch: server(['{}']).fetch }), 'answer')
++})
++test('the models and their prices without a key, and an estimate that says it is one', async () => {
++    const s = server([JSON.stringify({ data: [{ id: 'a/b', name: 'B', pricing: { prompt: '0.000002', completion: '0.00001' } }, { id: 'auto', pricing: { prompt: '-1', completion: '-1' } }, { id: 'half', pricing: { prompt: '-1', completion: '0' } }, {}] })]), m = await models({ fetch: s.fetch }); assert.deepEqual(m, [{ id: 'a/b', name: 'B', price: { prompt: 0.000002, completion: 0.00001 } }, { id: 'auto', name: 'auto', price: null }, { id: 'half', name: 'half', price: null }]); assert.deepEqual(s.asked[0].headers, {})
++    const e = estimate({ prompt_tokens: 1000, completion_tokens: 100 }, m[0].price); assert.ok(Math.abs(e.usd - 0.003) < 1e-12); assert.equal(e.estimated, true); assert.equal(estimate({}, m[0].price), null); assert.equal(estimate({ prompt_tokens: 1, completion_tokens: 1 }, null), null)
++})
++test('the module touches no page, no storage, no log and no other address; and files.json is true', () => {
++    const text = readFileSync(new URL('../site/v0.1.0/openrouter.mjs', import.meta.url), 'utf8'), code = text.replace(/\/\*[^]*?\*\//g, '').replace(/\s\/\/ .*$/gm, ''); assert.doesNotMatch(code, /\b(document|window|localStorage|sessionStorage|indexedDB|console|postMessage|dispatchEvent|eval|import)\b/); assert.deepEqual(code.match(/https?:\/\/[^'"`\s]+/g), [HOST])
++    const at = new URL('../site/v0.1.0/', import.meta.url), { sha256 } = JSON.parse(readFileSync(new URL('files.json', at))); assert.deepEqual(Object.keys(sha256).sort(), readdirSync(at).filter(f => f !== 'files.json').sort()); for (const [f, h] of Object.entries(sha256)) assert.equal(createHash('sha256').update(readFileSync(new URL(f, at))).digest('hex'), h, f)
++})
+diff --git a/tools/files-json.mjs b/tools/files-json.mjs
+new file mode 100644
+index 0000000..7c3ddf9
+--- /dev/null
++++ b/tools/files-json.mjs
+@@ -0,0 +1,9 @@
++/* files-json.mjs: writes files.json of a version that is not released yet: each file with its SHA-256.  node tools/files-json.mjs v0.1.0
++ * After the one of Site__Tool__Video-Recorder. A released version never changes: a correction is the next version. */
++import { createHash } from 'node:crypto'
++import { readFile, readdir, writeFile } from 'node:fs/promises'
++import path from 'node:path'
++const version = process.argv[2], root = path.resolve(import.meta.dirname, '../site', version), sha256 = {}
++for (const f of (await readdir(root, { recursive: true, withFileTypes: true })).filter(e => e.isFile() && e.name !== 'files.json').map(e => path.relative(root, path.join(e.parentPath, e.name))).sort()) sha256[f] = createHash('sha256').update(await readFile(path.join(root, f))).digest('hex')
++const text = JSON.stringify({ version, licence: 'Apache-2.0', source: ['https://github.com/the-cyber-boardroom/SGraph-AI__App__Send at 522192cdb262551bd495452b4503869ce306690c, sg-llm.js of the vault page v0.2.3: written anew after it'], sha256 }, null, 1) + '\n'
++await writeFile(path.join(root, 'files.json'), text); console.log(Object.keys(sha256).length, 'files; files.json', createHash('sha256').update(text).digest('hex'))
+-- 
+2.43.0
+
