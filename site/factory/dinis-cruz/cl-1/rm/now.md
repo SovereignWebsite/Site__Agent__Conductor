@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:21Z
+- **"Show me first", version 3 (e4ffb2ef), is on the page rm/try/.** A "no" to a risk is not a "no" to the tool. The agent asks where a rule holds, writes the behaviour policy, and says how far each line holds: said, given, held, checked. The page packs a sheet and files into one ZIP; copy and paste is the first way in.
+- **Dinis has handed in a first try, in this session.** It is private until he says yes to the exact words. Nothing of it is in a public file.
+- **The same mistake stands in the picture that is live** (8fa792e0: "You switch the other keys off"). To correct with the next version of the starter, with the journalist.
+- **Four runs are in the vault** s6u7z8er. **Taken in, d1478ae:** rm-105 (a front that works alone), rm-106 (what each agent can show), the plan of the page.
+
 ## 2026-12-30T15:14Z
 - **Step 2 is licensed** (18a5287, then d06aef7): the public pages of riskmandate.ai, each release with Dinis's yes. The lane is with cl-1.rm.evidence, licensed too. The vault is mine.
 - **Release 1.41.26 is ready and not live:** two dated notes (Microsoft 365, Dropbox), and the retired pack gone from eighteen pages. Local commit 3504a8d2, branch rm-repairs, tree 4e62fbdf; the patch is in rm-27/work/repairs. Waits for Dinis's yes (asked 15:11Z) and for cl-1.security.semgrep. The way back: e20e442d.
