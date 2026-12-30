@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a bill; tokens: 408,315 in the context of 1,000,000, 102,103 written. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T11:32Z
+- **Issues__Skills can be filled within minutes** of the licence: seed/go.sh does the steps, and stops without the licence, or without Dinis's yes for the last one. Tried without sending anything.
+- cl-1.maestro has asked Dinis whether it may sign the licence without the two reviews of other accounts.
+
 ## 2026-12-30T11:31Z
 - **open-a-skill-picture 0.1.0 stays public** until 0.2.0 has the key of the site and the yes of cl-1.security.semgrep. Dinis, in the journalist's session, 2026-12-30T11:28:28Z, event 9f76543a-b04b-4b9d-af72-a71e7b15a90f, read at source: "leave 0.1.0 up".
 - **Open with him:** the plan, and the key (item 25). The accountant's review is recorded as a pass (cl-1.licence-to-operate, Site__Agent__Licence-to-Operate 4efb524). The licence waits for the last review, of account B.
