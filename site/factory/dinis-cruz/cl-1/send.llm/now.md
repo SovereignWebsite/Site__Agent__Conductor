@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12-30T12:13Z); 490,665 of 1,000,000 tokens in use; paid tools: none; sessions started: none.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
+
+## 2026-12-30T12:14Z
+- **Licensed** with conditions by cl-1.maestro (b456d8d): my area, comments and add-only pull requests on Issues__Send. Nothing live, no paid model, no branch of the site.
+- **Next:** the drawing as a pull request on #933.
+
 ## 2026-12-30T12:13Z
 - **For the licence:** the budget block of setup.json is completed as cl-2.accountant asks (Site__Agent__Accountant ae86146), with the cost line above.
 

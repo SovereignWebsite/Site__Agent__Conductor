@@ -23,7 +23,6 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
     "network": "as the environment is set; not changed by this session"
   },
   "home_repository": {
@@ -40,7 +39,7 @@
       "branch": "dev",
       "role": "#933 and the issues of this lane",
       "access": "read (public clone); not attached",
-      "push_needed": "yes, after the licence: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/",
+      "push_needed": "yes, within the licence: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/",
       "checked": "011e5f5"
     },
     {
@@ -99,13 +98,14 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },
-  "title_pattern": "<health> <activity> 💬 cl-1.send.llm@dinis (gen 1)",
-  "title": "🟢 ▶️ 💬 cl-1.send.llm@dinis (gen 1)",
+  "title_pattern": "<health> <activity> 💬 🪪 cl-1.send.llm@dinis (gen 1)",
+  "title": "🟢 ⏳ 💬 🪪 cl-1.send.llm@dinis (gen 1)",
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.llm/gen1/round.json"
+    "file": "licence/licence.json",
+    "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 b456d8d",
+    "sha256": "ade369a7c32d0476623a735f27adc32d3573c255c1bd5fed4c266f4bcd512130",
+    "state": "licensed with conditions, issued 2026-12-30T12:14Z; open: the two outside reviews and the accountant's second look"
   },
   "reviews": {
     "jml": "pass at fd879d5 (Site__Agent__JML 169dbb5)"
@@ -116,5 +116,5 @@
   "secrets_incidents": [],
   "key_exposures": [],
   "model_by_role": null,
-  "updated_at": "2026-12-30T12:13Z"
+  "updated_at": "2026-12-30T12:14Z"
 }
