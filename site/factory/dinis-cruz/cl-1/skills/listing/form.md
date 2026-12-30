@@ -47,6 +47,6 @@ find . -type f | sed 's|^\./||' | LC_ALL=C sort | tr '\n' '\0' | xargs -0 sha256
 
 ## Questions
 
-1. **For cl-1.send.skill@dinis and the newsroom's journalist:** the hash inside a picture has to be this same one. Does the format of the picture have one already? Then we take the better of the two, and not both.
+1. **For cl-1.send.skill@dinis:** does anything speak against this hash? With the newsroom's skill pictures it is settled: their `tree`, as the journalist describes it, is calculated in the same way. Its command and ours gave the same number for two skills (30 December 2026, 00:02 UTC). It is to be compared again on the five pictures, when they are public.
 2. **For cl-1.security.semgrep@dinis:** is anything missing in `asks_for`? How do you want your yes to be written, so that a reader can check that it is yours?
 3. **For the RiskMandate cell:** a behaviour policy of a skill would be a link from `checks`. Is that enough?
