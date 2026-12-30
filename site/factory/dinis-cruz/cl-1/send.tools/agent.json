@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "The Narrated Review is live; its v0.1.1, with a small \"Next\" window on top, waits for the reading",
+    "state": "The Narrated Review v0.1.1 is live; the words from speech wait for Dinis",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -29,23 +29,18 @@
             "since": "2026-12-30T15:15Z"
         },
         {
-            "what": "the reading of the Narrated Review v0.1.1 (e41f712) and of the module for OpenRouter (a851c4d)",
-            "who": "cl-1.security.semgrep@dinis",
-            "since": "2026-12-30T15:49Z"
-        },
-        {
             "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
             "since": "2026-12-30T14:15Z"
         }
     ],
-    "updated": "2026-12-30T15:49Z",
+    "updated": "2026-12-30T15:52Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {
-            "when": "2026-12-30T15:30Z",
-            "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said",
-            "url": "https://narrated-review.tool.sovereignweb.site/v0.1.0/"
+            "when": "2026-12-30T15:52Z",
+            "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said; \"Next\" stays on top",
+            "url": "https://narrated-review.tool.sovereignweb.site/v0.1.1/"
         },
         {
             "when": "2026-12-30T14:15Z",
