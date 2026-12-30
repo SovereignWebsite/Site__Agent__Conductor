@@ -11,7 +11,7 @@ Written 2026-12-29T16:21Z.
 - **The Narrated Review v0.1.1 is live** (e41f712). The words by OpenRouter only after the yes of Dinis to the quote.
 - **Before any new version, read "A new version of a tool" in role.md:** a branch, one commit for the reading and for dev, nothing under .github/.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
-- Site__Skills goes to a team of its own (Dinis). The brief is with cl-1.skills.conductor@dinis; touch nothing there.
+- Site__Skills left my licence on 30 December 2026. Its keeper is cl-1.skills.conductor@dinis; push nothing there.
 - The home of the tools: https://tool.sovereignweb.site, repository Site__Tool (clone in /home/user/tools-repos/Tool). The list is site/data/tools.json; tools/home/build.py writes the page.
 - Handed to the conductor as patches: #810 and the link to the recorder (work/README.md).
 - Then: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
