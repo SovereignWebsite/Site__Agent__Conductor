@@ -6,6 +6,12 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:00Z
+- **The first version of ask.send.sgit.ai is pushed** (SGit-AI__Website__Send__Ask dev 3f4ffc5, tree cf19964e), with the yes of Dinis here ("Yes, push it") and the licence signed by cl-1.maestro (4e20685, copied to licence/).
+- **The repository was not empty:** GitHub had made a README, a .gitignore and a licence file. My commit stands on top and replaces them; nothing was forced, and they stay in the history.
+- **Gate and deploy are green.** The address does not answer yet: the domain and the DNS record are missing.
+- **Each later release there** needs the reading of security at its hash and the yes of Dinis here.
+
 ## 2026-12-30T17:54Z
 - **Dinis confirmed here that I build and look after Ask Send** (17:54:09Z, event fd6f6bb5-fda3-44e6-8792-9d430163b902).
 - **Security says yes to the empty page** at 185ad61 (17:15Z, through cl-1.send.conductor).

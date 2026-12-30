@@ -20,17 +20,12 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send without a model is live since v0.2.65, for browsers set up for Messages. The step with a model waits for the site ask.send.sgit.ai",
+  "state": "Ask Send without a model is live. The site for ask.send.sgit.ai has its first version; its address needs the domain and the DNS record",
   "waiting_on": [
     {
-      "what": "the empty repository for ask.send.sgit.ai, by hand, and the yes to its first release",
+      "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai (steps with cl-1.infra)",
       "who": "Dinis Cruz",
-      "since": "2026-12-30T15:02Z"
-    },
-    {
-      "what": "the signature for the first push, and the change of my licence",
-      "who": "cl-1.maestro and cl-1.licence-to-operate",
-      "since": "2026-12-30T17:54Z"
+      "since": "2026-12-30T18:00Z"
     },
     {
       "what": "the reading of the part for OpenRouter (Site__Tool__LLM a851c4d)",
@@ -38,9 +33,14 @@
       "since": "2026-12-30T15:47Z"
     }
   ],
-  "updated": "2026-12-30T17:54Z",
+  "updated": "2026-12-30T18:00Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T18:00Z",
+      "text": "The first version of the site for ask.send.sgit.ai: an empty page that only Send can use, with its checks",
+      "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"
+    },
     {
       "when": "2026-12-30T16:47Z",
       "text": "Ask Send is live, without a model: ready answers and a search in English and Portuguese. For browsers set up for Messages: open Messages, then the tab Ask Send",
@@ -60,11 +60,6 @@
       "when": "2026-12-30T15:10Z",
       "text": "Thirty questions of visitors, tried on Ask Send: which get the right answer, and which do not yet",
       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/thirty-now.md"
-    },
-    {
-      "when": "2026-12-30T14:59Z",
-      "text": "Ask Send, step 1, works on a copy of Send: a tab beside Messages with ready answers in English and Portuguese. A picture of it",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/ask-send-step-1.png"
     }
   ],
   "confirmed_by_owner": {
