@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "A release that has the same files as a run that was green does not run the tests in the browser again: built, waits for the reading of security",
+  "state": "A second try of a failed publishing works again: handed in. Next: your recording of the slow pages (845)",
   "waiting_on": [
     {
       "what": "the licence",
@@ -44,8 +44,13 @@
       "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-30T18:08Z",
+  "updated": "2026-12-30T20:11Z",
   "done": [
+    {
+      "when": "2026-12-30T20:11Z",
+      "text": "The first release that did not run the same tests twice is live: two and a half minutes to the end of its checks",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/534"
+    },
     {
       "when": "2026-12-30T17:55Z",
       "text": "The check for private keys took 14 minutes and stopped a release. It reads as much as before, in under a minute here"
@@ -62,11 +67,6 @@
       "when": "2026-12-30T11:39Z",
       "text": "Answers to your decisions from Admin, words to one agent, and a new Timeline: tested and joined for v0.2.61",
       "url": "https://send.sgit.ai/admin/timeline/"
-    },
-    {
-      "when": "2026-12-29T21:52Z",
-      "text": "Reviewed the article about the seven circles (882)",
-      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
     }
   ]
 }

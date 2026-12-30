@@ -313,6 +313,10 @@ Step 4 of #534, at Dinis's word of 30 December 2026, 17:57:54Z, in the session o
 
 Two small points of cl-1.security.semgrep, who said yes to 0072 and 0074: the message of the tag says that the tests in the browser ran earlier, and the token goes to api.github.com alone.
 
+`0076-A-second-try-of-the-deploy-can-work-each-try-names-w.patch`, on dev c6ee7cfc (v0.2.68). sha256 fd0cea5e3b18b4fc4f4cbe44d84e592138c326bc12051693da4a012677a8f73d
+
+For run 52828697466: a second try of the job deploy uploaded a second "github-pages" into the same run, and the next step refuses two. Each try has its number in the name now. Not tried at GitHub: it shows only when a deploy fails.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

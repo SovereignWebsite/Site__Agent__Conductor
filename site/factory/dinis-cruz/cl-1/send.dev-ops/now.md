@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T20:11Z
+- **v0.2.68 is live,** the first release that skipped the second test (run 52820698379 counted; cl-1.send.conductor, #534). **0076:** a second try of the deploy can work.
+
 ## 2026-12-30T18:12Z
 - **0072, 0073 and 0074** are joined for v0.2.67; 0072 and 0074 have the yes of cl-1.security.semgrep. **0075** has their two small points.
 

@@ -1,0 +1,51 @@
+From 8f9f0de9dec3ad4078438f97456840ab223db112 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 20:11:17 +0000
+Subject: [PATCH] A second try of the deploy can work: each try names what it
+ uploads by its number
+
+GitHub did not find the upload of run 52828697466 seconds after it had taken it. "Re-run failed
+jobs" uploaded a second one with the same name into the same run, and the step refuses two.
+
+Issues__Send #534.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/deploy-pages.yml | 3 +++
+ tests/test_green.mjs               | 4 ++++
+ 2 files changed, 7 insertions(+)
+
+diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
+index c7571adc7..431470c43 100644
+--- a/.github/workflows/deploy-pages.yml
++++ b/.github/workflows/deploy-pages.yml
+@@ -62,9 +62,12 @@ jobs:
+       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b   # v5.0.0
+       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
+         with:
++          name: github-pages-${{ github.run_attempt }}          # the number of the try: what a failed one uploaded stays in the run, and with two of one name the next step refuses (run 52828697466)
+           path: www
+       - id: deployment
+         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e   # v4.0.5
++        with:
++          artifact_name: github-pages-${{ github.run_attempt }}
+   verify-live:
+     needs: deploy
+     runs-on: ubuntu-latest
+diff --git a/tests/test_green.mjs b/tests/test_green.mjs
+index bd022c8c1..1b94a2889 100644
+--- a/tests/test_green.mjs
++++ b/tests/test_green.mjs
+@@ -52,3 +52,7 @@ test('the workflows: only the deploy asks, only the tests in the browser can be
+     assert.match(deploy, /known: \$\{\{ !inputs\.full \}\}/); for (const w of [ci, deploy]) assert.doesNotMatch(w, /actions: (read|write)/); assert.match(deploy, /if \[ -n "\$TESTED" \]; then tests="The tests in the browser: [^"]*an earlier run/, 'the tag says that they ran earlier')
+     assert.doesNotMatch(read('tools/green.py'), /headers=\{[^}]*Authorization/, 'the token does not go along to another host')
+ })
++test('a second try of the deploy publishes what it uploaded itself: both steps name it by the number of the try (run 52828697466)', () => {
++    const name = 'github-pages-${{ github.run_attempt }}', after = uses => deploy.split(`uses: actions/${uses}@`)[1]?.split(/\n      - |\n  [a-z-]+:\n/)[0] ?? ''
++    assert.ok(after('upload-pages-artifact').includes(`\n          name: ${name}`)); assert.ok(after('deploy-pages').includes(`\n          artifact_name: ${name}`))
++})
+-- 
+2.43.0
+
