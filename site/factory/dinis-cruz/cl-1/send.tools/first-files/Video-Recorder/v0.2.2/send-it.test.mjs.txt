@@ -16,7 +16,7 @@ before(async () => {
 after(async () => { await browser.close(); server?.close() })
 
 /** The stand-in: says ready to its opener until a file comes, keeps every message, and answers over the port when the test says so. */
-const TAKE = `<title>take</title><script>window.got=[];addEventListener('message',e=>{if(e.data?.is==='file'){got.push({origin:e.origin,keys:Object.keys(e.data),v:e.data.v,ports:e.ports.length,name:e.data.file.name,type:e.data.file.type,size:e.data.file.size});window.file=e.data.file;window.port=e.ports[0];clearInterval(t)}});const say=()=>opener?.postMessage({is:'ready',v:1},'*');const t=setInterval(say,50);say()</script>`
+const TAKE = `<title>take</title><script>window.got=[];addEventListener('message',e=>{if(e.data?.is==='file'){got.push({origin:e.origin,keys:Object.keys(e.data),v:e.data.v,ports:e.ports.length,name:e.data.file.name,type:e.data.file.type,size:e.data.file.size});window.file=e.data.file;window.port=e.ports[0];clearInterval(t)}});const load=[...crypto.getRandomValues(new Uint8Array(16))].map(b=>b.toString(16).padStart(2,'0')).join('');const say=()=>opener?.postMessage({is:'ready',v:1,load},'*');const t=setInterval(say,50);say()</script>`
 async function film({ take = TAKE, name = 'My trip', parts = 'combined', send = true } = {}) {
     const context = await browser.newContext({ permissions: ['camera', 'microphone'] }), page = await context.newPage(), out = [], faults = []
     await context.route(u => u.origin !== new URL(base).origin && u.protocol.startsWith('http'), r => { out.push(r.request().url()); return r.request().url() === 'https://send.sgit.ai/take/' ? r.fulfill({ contentType: 'text/html', body: take }) : r.abort() })
@@ -39,6 +39,18 @@ test('a press opens Send, and the whole film arrives once, byte for byte, with a
 })
 test('not saved and only taken: the page asks before it is left. Once sent, it does not', async () => {
     for (const [words, asks] of [[['taken'], 1], [['taken', 'sent'], 0]]) { const f = await film(), w = await f.press(); await f.until('given'); for (const is of words) { await w.evaluate(is => port.postMessage({ is }), is); await f.until(is) } assert.equal(await f.asked(), asks, words.join()); await f.context.close() }
+})
+test('the page of Send loads again, as when the persona is changed: the film comes again, once for each load, and only the newest port counts', async () => {
+    const f = await film(), w = await f.press(); await f.until('given'); await w.evaluate(() => port.postMessage({ is: 'taken' })); await f.until('taken')
+    await w.evaluate(() => { for (let i = 0; i < 5; i++) say() }); await f.page.waitForTimeout(300); assert.equal(await w.evaluate(() => got.length), 1, 'once for one load')
+    const size = await w.evaluate(() => got[0].size); await w.reload(); await f.until('given'); await w.waitForFunction(() => got.length === 1); assert.equal(await w.evaluate(() => got[0].size), size)
+    await w.evaluate(() => { for (const load of ['', 'x', 7, null, {}, 'A'.repeat(32), '0'.repeat(33)]) opener.postMessage({ is: 'ready', v: 1, load }, '*') }); await f.page.waitForTimeout(400)
+    assert.ok(await w.evaluate(() => got.length) <= 2, 'no word, or an empty one, counts as one load of its own; a wrong one is not answered')
+    await w.evaluate(() => port.postMessage({ is: 'taken' })); await f.until('taken'); await w.evaluate(() => port.postMessage({ is: 'sent' })); await f.until('sent')
+    await w.reload(); await f.page.waitForTimeout(500); assert.deepEqual(await w.evaluate(() => got), [], 'after "sent" nothing more is given'); assert.equal(await f.asked(), 0); await f.context.close()
+})
+test('an older page of Send, whose ready has no load, gets the film once', async () => {
+    const f = await film({ take: TAKE.replace('v:1,load}', 'v:1}') }), w = await f.press(); await f.until('given'); await w.evaluate(() => say()); await f.page.waitForTimeout(300); assert.equal(await w.evaluate(() => got.length), 1); await f.context.close()
 })
 test('not sent: too large, stopped, closed, and a word that nobody knows; each is said, the film stays, and it can be sent again', async () => {
     const f = await film()

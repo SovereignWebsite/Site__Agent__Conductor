@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:38Z
+- **Dinis said yes to the page on Send** ("Build the film page", in the session of cl-1.send.drive, as it tells me). It is built on branch send-261-take of the site.
+- **One addition to version 1 of the messages:** ready carries `load`, 32 hex digits, new at each load of Send's page. The recorder answers once for each load and listens to the newest port only, so a change of persona does not lose the film. In v0.2.2 now: files.json 2aeb67cc, 9 of 9 tests of send-it. The earlier 89a8fef7 is the past, and cl-1.security.semgrep has to read the change.
+
 ## 2026-12-30T11:27Z
 - **The Video Recorder v0.2.1 is live:** https://video-recorder.tool.sovereignweb.site/v0.2.1/ (Site__Tool__Video-Recorder 98f68c4, files.json 7a81a6c6, yes of cl-1.security.semgrep). On the live site: 34 of 34 files, 42 of 42 tests, Chromium only. The home of the tools links to it (Site__Tool ba8ce9c).
 - **v0.2.2 ("Send it") has the early yes of cl-1.security.semgrep** (files.json 89a8fef7). Published when /take/ on Send is live and the two were tried together; then semgrep gets the final hash.
