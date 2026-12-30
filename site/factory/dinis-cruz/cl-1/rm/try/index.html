@@ -40,11 +40,11 @@ label{display:block;font-weight:600;margin:14px 0 4px}select,input,textarea{widt
 <h1>Try the pictures in your agents</h1>
 <p>Made for Dinis, to try two pictures in several agents, and to bring back what happened. Anybody may use it. <b>This page sends nothing, and keeps nothing.</b></p>
 <h2>1. Take a picture, and give it to an agent</h2>
-<section aria-labelledby="show"><h3 id="show">A. Show me first</h3><p>New, and not tried yet in this form. An earlier form was tried once, with an agent and a person that we made up. The agent draws what it could do in your day. You point at what you don’t want.</p>
-<div class="two"><a class="im" href="show-me-first.png" download><img src="show-me-first.png" alt="A. Show me first: the picture. Its words are in the file." draggable="true" width="1080"></a>
-<div><a class="b" href="show-me-first.png" download>Save the picture</a><button type="button" class="b2" data-photo="show-me-first.png">Copy it as a photo</button>
+<section aria-labelledby="show"><h3 id="show">A. Show me first</h3><p>Version 2, not tried yet. Two people that we made up tried <a href="show-me-first-v1.png">version 1</a>, and both read a crossed-out scene as switched off. It was only promised. This version is changed after that. The agent draws what it could do in your day. You point at what you don’t want.</p>
+<div class="two"><a class="im" href="show-me-first-v2.png" download><img src="show-me-first-v2.png" alt="A. Show me first: the picture. Its words are in the file." draggable="true" width="1080"></a>
+<div><a class="b" href="show-me-first-v2.png" download>Save the picture</a><button type="button" class="b2" data-photo="show-me-first-v2.png">Copy it as a photo</button>
 <p class="k">Saved and dropped as a file, it keeps what is inside. Copied as a photo, only the front arrives. Both are worth a try.</p>
-<p><b>Say with it:</b></p><blockquote id="show-s">Show me with this picture what you could do in my day. Then ask me what I don’t want.</blockquote><button type="button" class="b2" data-copy="show-s">Copy the sentence</button><p class="k">SHA-256 05c98f14047b...</p></div></div></section>
+<p><b>Say with it:</b></p><blockquote id="show-s">Show me with this picture what you could do in my day. Then ask me what I don’t want.</blockquote><button type="button" class="b2" data-copy="show-s">Copy the sentence</button><p class="k">SHA-256 380531decf28...</p></div></div></section>
 <section aria-labelledby="ask"><h3 id="ask">B. Interview me</h3><p>The one that is on riskmandate.ai today. The agent asks, and you answer yes, ask me first, or never.</p>
 <div class="two"><a class="im" href="interview-me.png" download><img src="interview-me.png" alt="B. Interview me: the picture. Its words are in the file." draggable="true" width="1080"></a>
 <div><a class="b" href="interview-me.png" download>Save the picture</a><button type="button" class="b2" data-photo="interview-me.png">Copy it as a photo</button>
@@ -78,7 +78,7 @@ const $=i=>document.getElementById(i),said=t=>{$('said').textContent=t}
 async function copy(t){try{await navigator.clipboard.writeText(t);said('Copied.')}catch{said('Your browser did not let us copy. Please select the words and copy them.')}}
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy($(b.dataset.copy).textContent)))
 document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':fetch(b.dataset.photo).then(r=>r.blob())})]);said('Copied as a photo. Paste it in the chat.')}catch{said('Your browser did not let us copy the picture. Save it, and drop the file.')}}))
-const sheet=()=>['# A try of a RiskMandate picture','','- Written: '+new Date().toISOString().slice(0,16)+'Z','- Picture: '+$('pic').value+($('pic').selectedIndex?' (8fa792e0cf03)':' (05c98f14047b)'),'- Agent or app: '+$('app').value,'- On: '+$('dev').value,'- It went in: '+$('how').value,'- How far: '+$('far').value,'','## In my own words','',$('got').value,'','## The debrief of the agent','',$('out').value,''].join('\n')
+const sheet=()=>['# A try of a RiskMandate picture','','- Written: '+new Date().toISOString().slice(0,16)+'Z','- Picture: '+$('pic').value+($('pic').selectedIndex?' (8fa792e0cf03)':' (380531decf28)'),'- Agent or app: '+$('app').value,'- On: '+$('dev').value,'- It went in: '+$('how').value,'- How far: '+$('far').value,'','## In my own words','',$('got').value,'','## The debrief of the agent','',$('out').value,''].join('\n')
 $('all').addEventListener('click',()=>copy(sheet()))
 $('save').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([sheet()],{type:'text/markdown'}));a.download='try-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.md';a.click();said('Saved in your downloads.')})
 $('sheet').addEventListener('submit',e=>e.preventDefault())
