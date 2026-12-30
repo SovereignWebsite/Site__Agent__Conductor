@@ -54,9 +54,9 @@
       "repo": "Risk-Mandate/riskmandate.ai",
       "branch": "dev",
       "role": "source of the live site",
-      "access": "read (public clone)",
-      "push_needed": false,
-      "checked": "0ca5891, 29 Dec 2026"
+      "access": "push (add_repo, 30 Dec 2026). A push is live: only what the licence names, with Dinis's yes",
+      "push_needed": true,
+      "checked": "e20e442, 30 Dec 2026"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
@@ -73,15 +73,18 @@
       "access": "read (public clone)",
       "push_needed": false,
       "checked": "4ed30ce, 29 Dec 2026"
-    }
-  ],
-  "planned_repositories": [
+    },
     {
       "repo": "SovereignWebsite/AgileCell__Product__RiskMandate",
       "branch": "dev",
-      "status": "there since 29 Dec 2026 (f45f8d7), public, from the cell seed, on Dinis's yes (event 438559d0-322c-82ba-b0c5-e98255288673 in cl-1.infra's session, read at source). For the charter, the decisions and the team. Not attached, and no push before the licence covers it"
+      "role": "the cell: charter, decisions, team, now.md, board. Nothing under .github/",
+      "access": "not attached yet",
+      "push_needed": true,
+      "basis": "Dinis, cl-1.maestro's session, 2026-12-29T23:45:04Z, event 82f2b35d-61a7-8bcd-bd92-275a833d62f2: 'Btw each of these teams are really an Agile Cell to' (read at source); and the licence",
+      "checked": "f45f8d7, 29 Dec 2026"
     }
   ],
+  "planned_repositories": [],
   "key": {
     "file": "site/keys/cl-1.rm.conductor.json",
     "commit": "da36617",
@@ -91,7 +94,8 @@
   "credentials_used": {
     "used": [
       "GitHub through the session's git and gh",
-      "claude-code-remote tools (session, messages, add_repo)"
+      "claude-code-remote tools (session, messages, add_repo)",
+      "the vault server through the session's proxy, for the evidence vault only (licence 68fc66a)"
     ],
     "present_not_used": [
       "Other credentials are present in the environment. They are not used; any use is an incident."
@@ -118,11 +122,69 @@
   "title": "🟢 ▶️ 🪪 🎻 cl-1.rm.conductor@dinis (gen 1)",
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/rm/licence/licence.json",
-    "commit": "SovereignWebsite/Site__Agent__Maestro__Claude__1 290ddd8 (signed by cl-1.maestro, verified by me)",
-    "state": "issued 2026-12-30T11:33Z, licensed with conditions. Nothing that puts a site or a product live before the behaviour policy and security reviews are in"
+    "commit": "SovereignWebsite/Site__Agent__Maestro__Claude__1 68fc66a (signed by cl-1.maestro, verified by me)",
+    "state": "licensed with conditions; amended on 30 Dec 2026 for the side page and the evidence vault. Both outside reviews are in (account C, Site__Agent__Maestro d0857427 and 9e99b4c8)"
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T11:40Z",
-  "secrets_incidents": []
+  "updated_at": "2026-12-30T14:59Z",
+  "secrets_incidents": [],
+  "does_not": [
+    {
+      "what": "the picture format and the encryption",
+      "who": "the Send cell and cl-1.send.skill@dinis"
+    },
+    {
+      "what": "tool pages of send.sgit.ai",
+      "who": "cl-1.send.tools@dinis"
+    },
+    {
+      "what": "the listing of skills and what a skill asks for",
+      "who": "cl-1.skills.conductor@dinis"
+    },
+    {
+      "what": "reading the lane of Dinis's feedback",
+      "who": "cl-1.rm.evidence@dinis"
+    },
+    {
+      "what": "articles of the newsroom",
+      "who": "the journalist of newsroom.sgit.ai"
+    },
+    {
+      "what": "the counter itself, and the key that reads its notes",
+      "who": "cl-1.observability@dinis"
+    },
+    {
+      "what": "films",
+      "who": "cl-2.services.video@dinis"
+    },
+    {
+      "what": "security's yes",
+      "who": "cl-1.security.semgrep@dinis"
+    },
+    {
+      "what": "starting or archiving sessions, licences",
+      "who": "cl-1.maestro@dinis, cl-1.licence-to-operate@dinis"
+    },
+    {
+      "what": "creating, deleting or renaming repositories, DNS, anything under .github/",
+      "who": "cl-1.infra@dinis"
+    },
+    {
+      "what": "delivery F-0044",
+      "who": "cl-2.f-0044.conductor"
+    }
+  ],
+  "public_vaults": [
+    {
+      "id": "s6u7z8er",
+      "what": "the evidence vault of account A: runs with made-up people",
+      "basis": "Dinis, this session, 2026-12-30T14:37:14Z, event 1873ebb9-2793-465e-9c35-704d28d0ef1b",
+      "licence": "Site__Agent__Maestro__Claude__1 68fc66a"
+    },
+    {
+      "id": "agqn1h1i",
+      "what": "its first address, closed on 30 Dec 2026 with a note that leads on"
+    }
+  ]
 }
