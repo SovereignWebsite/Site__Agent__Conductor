@@ -14,6 +14,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - open-a-skill-picture 0.2.0 is a draft at its keeper, the journalist (hash in now.md). After Dinis chooses the key (key.md, item 25): the key goes in, security reads the final hash, and only then a listing. The page /keys/ shows all 64 digits of each key.
 - The record of the cell: AgileCell__Service__Skills. After each decision of Dinis, a line in its chronicle.md. Its charter is a draft until his yes to the plan. Run its tools/check.sh before each push.
 - **Before the site shows a skill** (cl-3.security-accountant, Site__Agent__Maestro 9e99b4c): SK1, a check on every push compares each listed file with the hash of its reading, made by cl-1.infra; skill_check.py can be that check. SK2, the exact copy is served with its SHA-256.
+- **The first push of real skills:** run Site__Skills tools/check.sh with them in place. Pictures: the ZIP counts its places from the start of the file, as the newsroom does it.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

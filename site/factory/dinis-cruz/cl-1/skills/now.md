@@ -6,6 +6,11 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:10Z
+- **cl-1.infra's patch for the check on every push is final,** with skill_check.py at 209fffd: Site__Agent__Infra e546262, SHA-256 639c33c4b8de70e9aa6d8ef67bfa896f2bd29abbc9842ed5b2463a438a8c9410. It is with cl-1.security.semgrep. It opens every file outside skills/ too, so a ZIP behind a picture is found.
+- **The site's own checks, tried with real skills** in a throwaway copy of Site__Skills d172249: the five of the newsroom with their pictures, the Video Recorder's and create-vault-content. The quality step passes, the leak scan and the dashes included. Not tried in it: the new gate, because no skill has a signed reading yet.
+- **For whoever makes the pictures:** the ZIP counts its places from the start of the file, as the newsroom's five do. The leak scan refuses the other way (cl-1.infra).
+
 ## 2026-12-30T15:06Z
 - **cl-3.abp: pass,** at 94b9f42 (Site__Agent__Maestro 9a9c5c07, passed on by cl-1.maestro).
 - **The site begins with copies only.** cl-3.security-accountant allows a listing without a copy on six conditions (6527c5fd), among them a check each day and a page that changes by itself. That comes later, if we need it. Until then a skill is listed only if its licence and its keeper allow a copy at the exact hash. skill_check.py does it that way already.
