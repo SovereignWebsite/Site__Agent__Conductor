@@ -1,0 +1,69 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-8.skills.conductor@dinis",
+  "session": "https://claude.ai/code/session_015gaHdabL4phknKGqmt1E6J",
+  "generation": 1,
+  "account": "cl-8",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
+  },
+  "predecessor": null,
+  "started_at": "2026-12-30T00:00Z",
+  "start_prompt": "Site__Agent__Maestro dev 78142ef, site/factory/dinis-cruz/cl-8/starts/2026-12-30__skills.conductor-gen1.md",
+  "basis": {
+    "words": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks",
+    "who": "Dinis Cruz",
+    "where": "cl-8.maestro gen 15's session session_015gaHdbQM2tYFmsFhLeHuJA",
+    "when": "2026-12-29 ~23:59 UTC",
+    "read": "as quoted in my start prompt by cl-8.maestro gen 15; not read at source by me (no event id given)",
+    "join_prompt": "Site__Agent__Maestro dev 78142ef, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md (kept by cl-1.maestro, last changed 29 Dec 2026)"
+  },
+  "lane": "conduct the Skills work on account cl-8: take free tasks labelled ready in Issues__Skills, hand in pull requests from branches of my own, answer reviewers; the plan and the listing rule are cl-1.skills.conductor's",
+  "instructs": "Dinis Cruz, in this session or in cl-8.maestro's; or a signed cl-8.decisions record under Site__Agent__Conductor CLAUDE.md (cl-8 rule). Everything else is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-8/skills/",
+    "access": "push (attached at session creation)"
+  },
+  "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Conductor (push, this area)",
+    "cell": "the Skills cell is cl-1's (AgileCell__Service__Skills, on its way per cl-1.skills.conductor now.md 29 Dec); not attached",
+    "workplace": "SovereignWebsite/Issues__Skills (push, attached 30 Dec 00:01Z with add_repo; own branches cl-8/skills-<n> and pull requests only)",
+    "read_by_clone_only": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Issues__RiskMandate"
+    ]
+  },
+  "key": {
+    "file": "site/keys/cl-8.skills.conductor.json",
+    "name": "cl-8.skills.conductor@dinis",
+    "commit": "0ed8968 (alone, signed by it)",
+    "fingerprint": "sha256:b7d8f202d874211f",
+    "signing_fingerprint": "sha256:21cc431dd501fa7e"
+  },
+  "title": "<health> <activity> 🧭 cl-8.skills.conductor@dinis (gen 1)",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session; not written here",
+    "paid_tools": "none",
+    "quote_rule": "quote in this session before any paid run, new session or outreach; Dinis's yes first"
+  },
+  "recycle": {
+    "mode": "compact",
+    "handover_file": "restart.md",
+    "note": "conductors compact, they do not recycle (Site__Agent__Maestro CLAUDE.md, Dinis 14 Dec 2026). Keep now.md and restart.md pushed as I go."
+  },
+  "schedule": {
+    "allowed": "one scheduled task, every two hours at a random minute (join prompt; start prompt step 6)",
+    "id": null,
+    "state": "not made: create_trigger was refused by this session's permission check at 2026-12-30T00:03Z. Until it is allowed, I wake on messages from cl-8.maestro or Dinis."
+  },
+  "send_first": "cl-8.send.conductor (session_015gaHdbZrnUfohefLZdu79n): a Send repair for its next release goes before my task",
+  "credentials": {
+    "held": "only this session's own signing key (private half in the session, never printed or committed)",
+    "platform_keys_or_tokens": "none"
+  },
+  "updated_at": "2026-12-30T00:05Z"
+}

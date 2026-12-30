@@ -473,6 +473,12 @@
           "path": "/factory/dinis-cruz/cl-1/skills/agent.json"
         },
         {
+          "agent": "cl-8.skills.conductor@dinis",
+          "account": "cl-8",
+          "project": "Skills: tasks in Issues__Skills, skills.sovereignweb.site",
+          "path": "/factory/dinis-cruz/cl-8/skills/agent.json"
+        },
+        {
           "agent": "cl-8.knee-vr.conductor@dinis",
           "account": "cl-8",
           "project": "Knee VR cell",
