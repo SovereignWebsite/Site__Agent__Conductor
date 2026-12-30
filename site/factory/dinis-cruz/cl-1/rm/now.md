@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T17:11Z
+- **The page rm/try/:** a click on a picture copies it, with a green frame and "Copied". Dinis asked for it in cl-1.rm.evidence's session; the patch is theirs (Site__Agent__Dev 2019303). The page now says that dragging into a chat does not work.
+- **Dinis tries version 5 in Claude** (told by cl-1.rm.evidence). **For version 7,** after that debrief: if the app can show choices to press, use them. Dinis likes the boxes to tick that Claude showed.
+
 ## 2026-12-30T17:07Z
 - **Picture A, version 6** (823fee2b1514), is on the page rm/try/. Dinis wants the two cards that ChatGPT made out of the box (his words, in cl-1.rm.evidence's cards.md, 712de59): the working licence, and one exception. New line at the end of an exception: "Not approved, and used all the same". The debrief question asks for it too. A no to a harm has a line of its own, "must not happen".
 - **The counting release** is prepared and taken in, 647d2a1, not live. Three answers of Dinis are open: how long notes are kept, who reads them, deletion by the code.
