@@ -2,16 +2,26 @@
 
 Handed in as patches: I push no branch of the site until Dinis says so. **Nothing of Ask Send goes live without the yes of Dinis.**
 
-## `0001-ask-send-lists.patch`: step 1, the first piece
-On send-263-join at dd9bcd48. `git am`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 5bcefa5c177e0a29e2193c1bfdd7885b474fb19d.
+**Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**What it is:** `website/assets/ask/`: fifteen ready answers in English and Portuguese, six tools as data with the one function that says if a call may run, and the search. **No page uses it yet, so nobody sees a change,** and no page gets heavier.
+## `0001-ask-send-lists.patch`
+The ready answers in English and Portuguese, the six tools as data with the one function that says if a call may run, and the search. Every sentence of an answer stands on its page, word for word, and `tests/test_ask.mjs` is red when one is gone. When a sentence of a page changes, the test says which answer to change.
 
-**What the test holds** (`tests/test_ask.mjs`, 15 tests, about a second, no browser): every sentence of an answer stands on its page, word for word, in both languages; every address and place is there; `closed` is as in page-kinds.json; a tool that is off, of another page, on a closed page, with an input that is not on the list, or with no press where one is needed, is refused.
+## `0002-ask-send-panel.patch`
+**What one sees:** a second tab, Ask Send, beside Messages. Three questions of this page, the answer in the words of our page, steps that open, a way to the page, and on a phone the three heights of cl-1.send.design. A sixteenth answer, "Is it safe to open?", from the new text on Open.
 
-**Checked:** the 15 tests; five faults that I put in were each found; the gate passes on the built site. **Not checked:** the whole set of the tests; the Portuguese questions by a second reader (the answers are the site's own words).
+**Who sees it:** only a browser that is set up for Messages. Nothing is loaded for anybody else. About 19 KB packed, loaded when the drawer opens.
 
-**To know:** when somebody changes one of these sentences on a page, this test is red, and says which answer to change. It is meant so.
+**Changed in the second form:** another page may open by itself, as Dinis decided, but never with something unsent. By keyboard and for a screen reader it follows cg-2.send.conductor (#951, part 7): one button for Search and Stop, Read answer as the next stop of Tab, the focus never moves by itself, Escape stops first.
 
-## Next: the panel and the page's side
-The sandboxed frame, the handshake, the steps, the three heights on a phone, and the tests that cl-1.security.semgrep asked for (../send-951/step-1.md).
+**For cl-1.security.semgrep:**
+- `/ask/panel.htm`, `sandbox="allow-scripts"` alone. Its policy reaches **nothing at all,** less than was allowed: the answers are in its code. The gate checks it (tools/check.py)
+- "ask-ready" is believed only after the frame has loaded, from its own window, with the origin `'null'`. Then it gets one end of a new channel. **A second load ends it for good:** the frame is taken away, which is stricter than waiting for a new "ready"
+- the page answers with words of the lists and with numbers. `debug.read` gives five numbers, and no address
+- kept in this browser: which tab was open, which tools are off, and for one change of page the name of the last ready answer. Never what somebody typed
+- it stands where the drawer stands and the page may talk to a server, so also on Keys and Settings, as Messages does. Not on Admin, and not on closed pages. **Is that right for Keys?**
+
+**Changed outside `ask/`:** the drawer (button.mjs), the policy of the pages that hold it (sitekit.py), test_policy.mjs, which names the new frame exactly, and **the server of the tests, which now knows `.htm`** as GitHub Pages does. Before, the counting frames of the closed pages came as a download in the tests, and never loaded there. test_speed.mjs leaves out the config of the counter for it.
+
+**Checked, on this machine:** 15 and 14 tests of its own; six faults that I put into the panel were each found; axe finds nothing in the panel at 1280 and 390 pixels, light and dark; the gate passes. In the second form, of the others: feedback_page and policy. In the first form also who_reads, twin, speed, counted, versions, timeline, answers_back, home:size, obs, contacts, cases, briefing, briefing_page, secret:pages, secret:send, tools.
+**Not checked:** the whole set, above all because of `.htm`; Safari, Firefox, a real phone, a screen reader; a second reader for the Portuguese.

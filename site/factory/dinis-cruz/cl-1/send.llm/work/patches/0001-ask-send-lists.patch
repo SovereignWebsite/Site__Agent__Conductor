@@ -1,8 +1,8 @@
-From 2202d5d640d863adaae379c6d3acabc3710192a2 Mon Sep 17 00:00:00 2001
+From 8ca486e427a4e5dfbd45a90ba5b177b1d87774d2 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 14:23:02 +0000
-Subject: [PATCH] Ask Send, step 1, the first piece: ready answers, the list of
- tools, and the search, with their tests
+Subject: [PATCH 1/2] Ask Send, step 1, the first piece: ready answers, the
+ list of tools, and the search, with their tests
 
 Issues__Send #933, #951. No page uses it yet, so nobody sees a change. Fifteen questions that
 people ask first, each answered with sentences of our own pages, word for word, in English and
@@ -28,7 +28,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  create mode 100644 website/assets/ask/tools.mjs
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 52c1361c..c0591ed3 100644
+index d24e6d5f..64613d06 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -148,6 +148,7 @@

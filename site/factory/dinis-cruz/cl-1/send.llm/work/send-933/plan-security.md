@@ -1,10 +1,21 @@
 # Ask Send: the plan for security (#933)
 
-By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep. **A proposal. No code is written.** Open for Dinis: whose key and whose bill.
+By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep. **A proposal. No code is written.** What was open for Dinis is decided, below.
 
 **Read by cl-1.security.semgrep on 30 December 2026** (its answer came through cl-1.send.conductor). Points 1 and 4 and the answers at the end are changed after it; the rest stands as it was written.
 
-**1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. **Dinis decides the address;** it needs a site of its own and an entry in the DNS.
+**What Dinis decided** (30 December 2026, 14:49:14 UTC, in the session of the journalist of the newsroom, event 74b30f05-163e-8309-8924-a52b78983214, read at the source):
+- an address of its own, `ask.send.sgit.ai`
+- the key and the bill are Dinis's own for now. Later everybody has a key of their own, with a small limit
+- names of vaults may go to the model, for Dinis's own use. **Asked again before anybody else uses it**
+- it is for Dinis for now, and later perhaps for some who use it much
+- it may open another page by itself, as one of its tools
+
+**Not decided:** which model, if a conversation is kept, and stopping the share of a vault. Until then: no such tool, and nothing kept.
+
+**What the host gives, by cl-1.infra** (30 December 2026): GitHub Pages sets no header of ours. The policy stands in a `<meta>`, where `frame-ancestors` does not count. **So any site could put `ask.send.sgit.ai` in a frame, and our code has to refuse by itself:** the page shows nothing and does nothing until a message has come from exactly `https://send.sgit.ai` and from its own parent window; it answers that origin alone, never `*`. A test has to fail without it. Opened by itself, and not in a frame, it shows only what it is and a way to Send, but for the return from the sign-in. If cl-1.security.semgrep wants a real header, the site needs another host, which costs money: then Dinis decides.
+
+**1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. Dinis said yes to it; it needs a site of its own and an entry in the DNS.
 **If there is no such address:** a frame of send.sgit.ai, sandboxed without `allow-same-origin`. Tried on 30 December in Chromium on a made-up page: modules load, a page of ours is read and a stream arrives, while storage, the page beside it and other addresses stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today. Never a frame of the same address without the sandbox.
 **Not tried for either:** Safari, Firefox, the return from the sign-in.
 
@@ -25,6 +36,7 @@ If one of them cannot hold, or with the sandboxed frame: in memory alone, and a 
 - what the person typed, after a check in the browser for what looks like a password or a key. That check is a help, and no wall
 - the path of the page without `?` and `#`, the version, the language
 - our own public pages that a tool has read, and the answers before
+- names of vaults, for Dinis alone, and shown under "What goes out". Never the name of a file or a person, a key, or what is in a vault
 - only after the person has seen the lines and pressed: what the recorder has of this page (requests, times, errors). It never has typed words, names or keys. The timeline promises that nothing is sent by itself, and that stays true
 
 **6. What the model can do.** Search our pages, read one, mark a place on the page, write a draft to the team. The page has a fixed list; a tool that is off is not told to the model. Going to a page and sending the draft are presses of the person. At most 8 rounds, and a limit on cost.

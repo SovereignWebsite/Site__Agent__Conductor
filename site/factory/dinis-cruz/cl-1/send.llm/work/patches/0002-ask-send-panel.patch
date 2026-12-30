@@ -1,0 +1,642 @@
+From edcaf5018cf611f7d2331284f12c3d788e102fed Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 14:56:16 +0000
+Subject: [PATCH 2/2] Ask Send, step 1, the panel: a second tab beside
+ Messages, with ready answers and steps that open
+
+Issues__Send #933, #951. Only in a browser that is set up for Messages, and on the pages that hold
+its drawer and may talk to a server; not on Admin, and not on closed pages. No model, no key, and
+nothing leaves the browser.
+
+/ask/panel.htm stands in a frame with sandbox="allow-scripts" alone, and its policy lets it reach
+nothing. The page believes "ask-ready" only from the window of that frame with the origin 'null',
+after it has loaded, and then gives it one end of a new channel; a frame that loads again is taken
+away (cl-1.security.semgrep, 30 December 2026). The page answers only calls of the list, with words
+of the list and with numbers. Another page may open by itself, but not with something unsent (Dinis,
+30 December 2026). On a phone it has the three heights of cl-1.send.design; by keyboard and for a
+screen reader it follows cg-2.send.conductor (#951, part 7).
+
+The server of the tests now knows .htm, as GitHub Pages does. So the counting frames of the closed
+pages load in the tests too: before, they came as a download, and nobody saw it. test_speed leaves
+out the config of the counter there, as it does on the other pages. test_policy names the new frame,
+exactly, and only where it is.
+
+Agent: cl-1.send.llm@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/parts.json                   |   1 +
+ tests/test_ask.mjs                 |   8 +--
+ tests/test_ask_panel.mjs           | 101 +++++++++++++++++++++++++++++
+ tests/test_policy.mjs              |   2 +-
+ tests/test_speed.mjs               |   2 +-
+ tools/check.py                     |   2 +
+ tools/serve.mjs                    |   2 +-
+ tools/sitekit.py                   |  13 +++-
+ website/assets/ask/answers.mjs     |   2 +
+ website/assets/ask/beside.css      |  15 +++++
+ website/assets/ask/page.mjs        |  79 ++++++++++++++++++++++
+ website/assets/ask/panel.css       |  41 ++++++++++++
+ website/assets/ask/panel.mjs       |  92 ++++++++++++++++++++++++++
+ website/assets/ask/tools.mjs       |   6 +-
+ website/assets/feedback/button.mjs |   9 +--
+ website/data/features.json         |   1 +
+ 16 files changed, 362 insertions(+), 14 deletions(-)
+ create mode 100644 tests/test_ask_panel.mjs
+ create mode 100644 website/assets/ask/beside.css
+ create mode 100644 website/assets/ask/page.mjs
+ create mode 100644 website/assets/ask/panel.css
+ create mode 100644 website/assets/ask/panel.mjs
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 64613d06..3aa51409 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -148,6 +148,7 @@
+   {"file": "identity_file", "part": "all", "seconds": 10, "about": "an identity leaves as one file and another browser takes it in; a damaged or strange file is refused whole (the principles of Send, 7; Issues__Send #605 piece F)"},
+   {"file": "backup_restore", "part": "all", "seconds": 15, "about": "a backup saved in a swap comes back on /keys/ and opens what was sent to that key (Issues__Send #574)"},
+   {"file": "feedback_page", "part": "all", "seconds": 7, "about": "feedback on a device: the picture, /feedback/, the button and a made-up lane (Issues__Send #228)"},
++  {"file": "ask_panel", "part": "all", "seconds": 12, "about": "Ask Send in the drawer: the sandboxed frame, who gets an answer from the page, the steps, and a phone (Issues__Send #951)"},
+   {"file": "ask", "part": "all", "seconds": 1, "about": "Ask Send, step 1: the ready answers against our own pages, the list of tools, and the search. No browser and no model (Issues__Send #951)"},
+   {"file": "answers_back", "part": "all", "seconds": 40, "about": "the way back of Messages: a private vault, the read key as a picture for one browser, and what is not believed (Issues__Send #654)"},
+   {"file": "credit", "seconds": 40, "about": "the number at the top: what it keeps, where, and that nothing of it leaves the browser (Issues__Send #82)"},
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index 8ca7a04c..c30e7ba8 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -3,7 +3,7 @@
+  *   node --test tests/test_ask.mjs */
+ import { describe, test } from 'node:test'
+ import assert from 'node:assert/strict'
+-import { readFileSync, existsSync } from 'node:fs'
++import { readFileSync, readdirSync, existsSync } from 'node:fs'
+ import path from 'node:path'
+ import { ANSWERS, offered, said } from '../website/assets/ask/answers.mjs'
+ import { PAGES, PLACES, DID, TOOLS, may, listed, typed, address } from '../website/assets/ask/tools.mjs'
+@@ -11,13 +11,13 @@ import { find } from '../website/assets/ask/find.mjs'
+ import { KINDS, CLOSED } from './page-kinds.mjs'
+ 
+ const WWW = path.resolve(import.meta.dirname, '../www'), LANGS = ['en', 'pt'], file = (p, lang) => path.join(WWW, address(p, lang), 'index.html'), ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+-const raw = f => readFileSync(f, 'utf8')
++const raw = f => readFileSync(f, 'utf8'), PT = path.resolve(import.meta.dirname, '../website/lang/pt'), spoken = Object.values(Object.assign({}, ...readdirSync(PT).map(f => JSON.parse(raw(path.join(PT, f)))))).join('\n')          // a page with one address speaks Portuguese by itself, with these sentences
+ /** What a person reads of a page. The two columns of a table and two paragraphs are apart; a link inside a sentence is not. */
+ const read = f => raw(f).replace(/<(script|style|svg|template)\b[^]*?<\/\1>/g, ' ').replace(/<\/?(p|li|h\d|tr|div|section|details|summary|dt|dd|td|th|br|ol|ul|table)\b[^>]*>/g, ' ').replace(/<[^>]+>/g, '').replace(/&(?:#x([\da-f]+)|#(\d+)|(\w+));/gi, (m, h, d, n) => h ? String.fromCodePoint(parseInt(h, 16)) : d ? String.fromCodePoint(+d) : ENT[n] ?? m).replace(/\s+/g, ' ')
+ 
+ describe('Ask Send: the lists', () => {
+     test('every sentence of a ready answer stands on its page, word for word, in English and in Portuguese', () => {
+-        const gone = []; for (const a of ANSWERS) for (const lang of LANGS) { const text = read(file(a.page, lang)); assert.ok(a.says[lang].length, a.id); for (const s of a.says[lang]) if (!text.includes(s)) gone.push(`${a.id} (${lang}) on ${address(a.page, lang)}: ${s}`) }
++        const gone = []; for (const a of ANSWERS) for (const lang of LANGS) { const text = lang === 'pt' && PAGES[a.page].one ? spoken : read(file(a.page, lang)); assert.ok(a.says[lang].length, a.id); for (const s of a.says[lang]) if (!text.includes(s)) gone.push(`${a.id} (${lang}) on ${address(a.page, lang)}: ${s}`) }
+         assert.deepEqual(gone, [], 'the page has changed: read it, and change the answer to what it says now')
+     })
+     test('each answer has a name of its own, both languages, a page of the list, and pages that offer it', () => {
+@@ -42,7 +42,7 @@ describe('Ask Send: who may do what', () => {
+         for (const input of [{ place: 'toString' }, { place: '#drop' }, { place: 'two-ways' }, {}, [], { place: 'choose-a-file', and: 'more' }]) assert.equal(ok({ name: 'page.show', input }), 'input', JSON.stringify(input))
+         for (const words of ['', '  ', 'x'.repeat(301), 5]) assert.equal(ok({ name: 'docs.search', input: { words } }), 'input'); assert.equal(ok({ name: 'files.read', input: {} }), 'unknown'); assert.equal(ok(null), 'unknown')
+     })
+-    test('another page opens only when a person pressed', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) })
++    test('another page of the list may open by itself, and a tool of the kind press waits for a person', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), undefined); const t = TOOLS.find(t => t.name === 'page.go'), was = t.kind; try { t.kind = 'press'; assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) } finally { t.kind = was } })
+     test('a typed tool is a call, and a question is not', () => { assert.deepEqual(typed('/docs.search my photo'), { name: 'docs.search', input: { words: 'my photo' } }); assert.deepEqual(typed('/page.look'), { name: 'page.look', input: {} }); assert.equal(ok(typed('/page.look now')), 'input'); assert.equal(typed('Where is /sent/ ?'), null); assert.equal(typed('/sent/'), null) })
+     test('what was done here is said with words of ours alone', () => { for (const x of Object.values(DID)) for (const l of LANGS) assert.ok(x[l]) })
+ })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+new file mode 100644
+index 00000000..acd7b144
+--- /dev/null
++++ b/tests/test_ask_panel.mjs
+@@ -0,0 +1,101 @@
++/* test_ask_panel.mjs: the panel of Ask Send in the drawer (Issues__Send #933, #951, step 1), in Chromium: the sandboxed frame, who gets an answer from the page, the steps, and a phone.
++ *
++ *   SEND_API=<checkout> node --test tests/test_ask_panel.mjs */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import * as M from './browser.mjs'
++const { visitor, go, look, WAIT } = M
++before(M.start); after(M.end)
++
++const PANEL = '#fb-pane iframe.ask-frame', SECRET = 'marmalade-4821-made-up'
++/** A browser where feedback is set up, with Ask Send open on a page. */
++async function opened(path = '/send/', { width = 1280, height = 800, lang } = {}) {
++    const v = await visitor({ viewport: { width, height } }), { page } = v; await page.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.feedback-on', '1') } catch { /* a frame with no storage */ } })
++    await go(page, path); await page.click('#fb-button', { timeout: WAIT }); await page.click('#ask-tab', { timeout: WAIT }); const panel = page.frameLocator(PANEL); await panel.locator('.log').waitFor({ timeout: WAIT }); return { v, page, panel }
++}
++const press = (panel, name) => panel.getByRole('button', { name, exact: true }).click(), type = async (panel, text) => { await panel.locator('.ask input').fill(text); await panel.locator('.ask input').press('Enter') }
++const settled = panel => panel.locator('.act', { hasText: /^(Search|Procurar)$/ }).waitFor({ timeout: WAIT }), last = panel => panel.locator('.log > .box').last()
++
++describe('Ask Send in the drawer', () => {
++    test('a question is answered with the words of our page, each step can be opened, and a press leads to the page with the answer beside it', async () => {
++        const { v, page, panel } = await opened(); assert.equal(await panel.locator('.first .pick').count(), 3)
++        await press(panel, 'Where do I see what I sent?'); await settled(panel); assert.match(await last(panel).innerText(), /The list stays here\. It is on no other device/); await panel.locator('.steps summary').first().click()
++        assert.match(await panel.locator('.steps details p').first().innerText(), /docs\.read \{ answer: "what-i-sent" \}[^]*The files that you sent from this browser/, 'the tool, what it was given, and what came back')
++        await press(panel, 'Open What you sent'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await panel.locator('.log').waitFor({ timeout: WAIT }); await settled(panel); assert.match(await panel.locator('.log').innerText(), /You are here now: What you sent[^]*The list stays here/)
++        assert.equal(await page.evaluate(() => sessionStorage.getItem('send.sgit.ai.ask-last')), null, 'told once'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('nothing is asked of any server for a question, and Messages is as it was when one goes back to it', async () => {
++        const { v, page, panel } = await opened(), asked = []; await panel.locator('.act').waitFor(); page.on('request', r => asked.push(r.url())); await type(panel, 'how much money is it'); await settled(panel); await press(panel, 'What does it cost? Do I need an account?'); await settled(panel); assert.deepEqual(asked, [])
++        await page.click('#fb-tab'); assert.ok(await page.isHidden(PANEL)); assert.ok(await page.isVisible('#fb-pane iframe:not(.ask-frame)')); await page.keyboard.press('ArrowRight'); assert.ok(await page.isVisible(PANEL)); assert.match(await panel.locator('.log').innerText(), /free\*, up to 20 MB/, 'what stood there is still there'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a typed tool runs, one that is off does not, and what no page says is told; a typed page opens by itself, with a way to it when something is unsent', async () => {
++        const { v, page, panel } = await opened(); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /Send\. Nothing was made on this page yet\. the box for a file, the box for a secret/)
++        await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); await page.waitForFunction(() => localStorage.getItem('send.sgit.ai.ask-off')?.includes('page.look')); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /This is switched off/)
++        await type(panel, '/files.read'); await settled(panel); assert.match(await last(panel).innerText(), /no such tool/); await type(panel, 'giraffe'); await settled(panel); assert.match(await last(panel).innerText(), /No page of ours says this/)
++        await type(panel, '/debug.read'); await settled(panel); assert.match(await last(panel).innerText(), /Timeline is not switched on/); await type(panel, '/page.go /sent/'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('something that is not sent yet: it asks once more before it leaves the page', async () => {
++        const { v, page, panel } = await opened(); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
++        await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page is left by itself with something unsent'); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('Portuguese: the same answer in the words of the Portuguese page, and it leads to that page', async () => {
++        const { v, page, panel } = await opened('/pt/send/'); await press(panel, 'Onde vejo o que enviei?'); await settled(panel); assert.match(await last(panel).innerText(), /A lista fica aqui/); await press(panel, 'Abrir O que enviaste'); await page.waitForURL(M.origin + '/pt/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('by keyboard: the focus never moves by itself, one short word says that the answer is there, Tab leads to it, and Escape stops before it closes', async () => {
++        const { v, page, panel } = await opened(), frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), at = () => frame.evaluate(() => document.activeElement.textContent || document.activeElement.tagName)
++        await frame.evaluate(() => { globalThis.said = []; new MutationObserver(() => said.push(document.querySelector('[role=status]').textContent)).observe(document.querySelector('[role=status]'), { childList: true, characterData: true, subtree: true }) })
++        await panel.locator('.first .pick').first().focus(); await page.keyboard.press('Enter'); await settled(panel); assert.equal(await at(), 'Where do I see what I sent?', 'the focus is on the button that was pressed'); assert.deepEqual((await frame.evaluate(() => said)).slice(-1), ['The answer is there. Choose Read answer.']); assert.ok((await frame.evaluate(() => said)).length <= 2)
++        await panel.locator('.act').focus(); await page.keyboard.press('Tab'); assert.equal(await at(), 'Read answer'); assert.ok((await panel.locator('.read').boundingBox()).height >= 40, 'seen when it has the focus'); await page.keyboard.press('Enter'); assert.equal(await frame.evaluate(() => document.activeElement.className), 'asked')
++        await frame.evaluate(() => { MessagePort.prototype.postMessage = new Proxy(MessagePort.prototype.postMessage, { apply: (f, port, [m]) => m.call ? undefined : Reflect.apply(f, port, [m]) }) }); await type(panel, '/page.look'); await panel.locator('.act', { hasText: 'Stop' }).waitFor(); await page.keyboard.press('Escape'); await settled(panel); assert.ok(await page.isVisible('#fb-pane'), 'Escape stops first'); assert.match(await panel.locator('.log').innerText(), /Stopped\. The steps with a tick are done/)
++        await page.keyboard.press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++})
++describe('Ask Send: what security asked for', () => {
++    test('the frame is in a sandbox that allows scripts alone: it reads nothing of the page or its storage, and its policy refuses every address', async () => {
++        const { v, page } = await opened(); assert.equal(await page.getAttribute(PANEL, 'sandbox'), 'allow-scripts'); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm'))
++        const got = await frame.evaluate(async () => { const no = async f => { try { await f(); return 'yes' } catch { return 'no' } }; return { origin, page: await no(() => parent.document.body), store: await no(() => localStorage.length), own: await no(() => fetch('/llms.txt')), other: await no(() => fetch('https://example.com/')), top: await no(() => { top.location.href = '/open/' }) } })
++        assert.deepEqual({ ...got, top: 0 }, { origin: 'null', page: 'no', store: 'no', own: 'no', other: 'no', top: 0 }); await page.waitForTimeout(300); assert.equal(new URL(page.url()).pathname, '/send/', 'the frame cannot lead the page away'); await v.context.close()
++    })
++    test('the name of a file and a typed text never reach the frame', async () => {
++        const { v, page, panel } = await opened(), frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm'))
++        await page.evaluate(() => { globalThis.heard = []; const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { heard.push(JSON.stringify(m)); return was.call(this, m, ...a) } })
++        await page.fill('#start-text', SECRET).catch(() => {}); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
++        for (const t of ['/page.look', '/page.show choose-a-file', '/debug.read', '/docs.search file']) { await type(panel, t); await settled(panel) } const heard = await page.evaluate(() => heard)
++        assert.ok(heard.length >= 4); assert.ok(heard.some(h => h.includes('"unsent"')), 'only that there is something'); assert.ok(!heard.join().includes('marmalade') && !(await frame.evaluate(() => document.body.innerHTML)).includes('marmalade')); await v.context.close()
++    })
++    test('a second window, another frame, and our own page get no channel; and a frame that loads again is taken away', async () => {
++        const { v, page } = await opened(); await page.evaluate(() => { globalThis.ports = 0; const was = Window.prototype.postMessage; globalThis.posted = []; const C = MessageChannel; globalThis.MessageChannel = class extends C { constructor() { super(); globalThis.ports++ } } })
++        await page.evaluate(() => { postMessage('ask-ready', '*'); const f = document.createElement('iframe'); f.setAttribute('sandbox', 'allow-scripts'); f.src = '/ask/panel.htm'; f.id = 'other'; document.body.append(f) }); await page.waitForTimeout(1200)
++        assert.equal(await page.evaluate(() => ports), 0, 'nobody else is heard'); await page.evaluate(s => { document.querySelector(s).src = '/ask/panel.htm?again' }, PANEL); await page.waitForFunction(s => !document.querySelector(s), PANEL, { timeout: WAIT }); await page.waitForTimeout(500); assert.equal(await page.evaluate(() => ports), 0); await v.context.close()
++    })
++    test('while the panel has not spoken yet, nobody can take its place: not our own page, not a second sandboxed frame', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await page.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.feedback-on', '1') } catch { /* no storage */ } const C = globalThis.MessageChannel; globalThis.ports = 0; globalThis.MessageChannel = class extends C { constructor() { super(); globalThis.ports++ } } })
++        await page.route('**/ask/panel.htm', r => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>silent</title>' })); await go(page, '/send/'); await page.click('#fb-button', { timeout: WAIT }); await page.click('#ask-tab', { timeout: WAIT }); await page.waitForSelector(PANEL, { state: 'attached', timeout: WAIT }); await page.waitForTimeout(500); await page.evaluate(() => { ports = 0 })
++        await page.evaluate(() => { postMessage('ask-ready', '*'); const f = document.createElement('iframe'); f.setAttribute('sandbox', 'allow-scripts'); f.src = '/ask/panel.htm?other'; document.body.append(f) }); await page.unroute('**/ask/panel.htm'); await page.waitForTimeout(1500); assert.equal(await page.evaluate(() => ports), 0); await v.context.close()
++    })
++    test('a call that is made up in the frame is refused by the page: another address, another place, a kind that is not there', async () => {
++        const { v, page } = await opened(); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), at = page.url()
++        await page.evaluate(() => { globalThis.answers = []; const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { answers.push(m); return was.call(this, m, ...a) } })
++        await frame.evaluate(() => { const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { if (m.call?.name === 'page.look') for (const [i, c] of [{ name: 'page.go', input: { page: 'https://example.com/' }, pressed: true }, { name: 'page.go', input: { page: '/secret/' } }, { name: 'page.show', input: { place: '#file' } }, { name: 'files.read', input: {} }, null, 'x'].entries()) was.call(this, { id: 900 + i, call: c }); return was.call(this, m, ...a) } })
++        const panel = page.frameLocator(PANEL); await type(panel, '/page.look'); await settled(panel); const said = (await page.evaluate(() => answers)).filter(a => a.id >= 900); assert.deepEqual(said.map(a => a.no), ['input', 'input', 'input', 'unknown', 'unknown']); assert.ok(said.every(a => !a.came)); await page.waitForTimeout(200); assert.equal(page.url(), at); await v.context.close()
++    })
++    test('no panel on a closed page, on Admin, or where feedback is not set up', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await go(page, '/send/'); await page.waitForTimeout(400); assert.equal(await page.locator('#fb-button').count(), 0); assert.ok(!(await page.evaluate(() => performance.getEntriesByType('resource').map(r => r.name).join())).includes('/ask/'), 'nothing of it is loaded')
++        await page.evaluate(() => localStorage.setItem('send.sgit.ai.feedback-on', '1')); await go(page, '/admin/decisions/'); await page.click('#fb-button', { timeout: WAIT }); await page.waitForSelector('#fb-pane', { timeout: WAIT }); await page.waitForTimeout(400); assert.equal(await page.locator('#ask-tab').count(), 0)
++        for (const p of ['/secret/share/', '/contacts/']) { await go(page, p); await page.waitForTimeout(400); assert.equal(await page.locator('#ask-tab, .ask-frame').count(), 0, p) } await v.context.close()
++    })
++})
++describe('Ask Send on a phone, and how it looks', () => {
++    test('half, whole, and a line when something on the page moves, with Undo and the answer', async () => {
++        const { v, page, panel } = await opened('/send/', { width: 390, height: 844 }), high = () => page.locator('#fb-pane').boundingBox().then(b => Math.round(b.height)); assert.ok(await high() > 480 && await high() < 560, 'half: the page is above it')
++        await panel.getByRole('button', { name: 'Whole screen' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-whole')); assert.equal(await high(), 844); await panel.getByRole('button', { name: 'Smaller, to see the page' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-half'))
++        await type(panel, '/page.show type-a-secret'); await page.waitForFunction(() => document.documentElement.classList.contains('ask-line'), null, { timeout: WAIT }); assert.equal(await high(), 72); assert.ok(await page.locator('.ask-ring').isVisible()); assert.match(await panel.locator('.line').innerText(), /Marked on the page: the box for a secret/)
++        await press(panel, 'Undo'); await page.waitForFunction(() => document.documentElement.classList.contains('ask-half') && !document.querySelector('.ask-ring')); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('no sideways scroll at 320, 390 and 1280 pixels, also with double text and in Portuguese; and Escape closes it', async () => {
++        for (const [path, width] of [['/send/', 1280], ['/pt/sent/', 390], ['/pt/send/', 320]]) {
++            const { v, page, panel } = await opened(path, { width, height: 700 }); await panel.locator('.first .pick').first().click(); await settled(panel); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), fits = () => frame.evaluate(() => document.documentElement.scrollWidth <= innerWidth && ['.log', '.foot'].every(s => document.querySelector(s).scrollWidth <= document.querySelector(s).clientWidth))
++            assert.ok(await fits(), `${path} ${width}`); await frame.evaluate(() => { document.documentElement.style.fontSize = '200%' }); assert.ok(await fits(), `${path} ${width}, double text`); await panel.locator('.ask input').press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.equal(await page.evaluate(() => document.activeElement.id), 'fb-button'); await v.context.close()
++        }
++    })
++})
+diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
+index 6823834d..eaa11f61 100644
+--- a/tests/test_policy.mjs
++++ b/tests/test_policy.mjs
+@@ -111,7 +111,7 @@ describe('the policy of the app pages, as published', { concurrency: 3 }, () =>
+     const BOXES = ['send-a-film', 'send-pictures', 'send-something-to-read', 'file-for-one-person', 'security-report', 'several-files', 'send-a-quote'].map(x => 'use-cases/' + x)          // the use cases with the box of /send/ in them: by name, so that a new one is looked at
+     test('the pop-up of the designs (issue 339): the home page can show its own designs and no other page, and a page for files, secrets or keys shows none', async () => {
+         const v = await visitor(), { page } = v, frames = p => page.evaluate(async p => { window.violations = []; const f = document.createElement('iframe'); f.src = p; document.body.append(f); await new Promise(ok => { f.onload = ok; setTimeout(ok, 3000) }); await new Promise(ok => setTimeout(ok, 100)); return window.violations.length ? 'refused' : 'shown' }, p)
+-        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const drawer = 'https://send.sgit.ai/feedback/', briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749)
++        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const alone = 'https://send.sgit.ai/feedback/', drawer = ADMIN.includes(p) ? alone : alone + ' https://send.sgit.ai/ask/panel.htm', briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749). Beside Messages the drawer holds the panel of Ask Send, but not on Admin (#951)
+             assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), (/connect-src https:[ ;]/.test(rule) || ADMIN.includes(p)) && !['feedback', 'admin/drive-check'].includes(p), `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
+         await page.goto(SITE + '/'); for (const p of ['/index.html', '/designs/2/', '/designs/5/', '/designs/8/']) assert.equal(await frames(p), 'shown', p); for (const p of ['/', '/designs/', '/learn/', '/send/', '/keys/', FAR + '/']) assert.equal(await frames(p), 'refused', p); assert.equal(v.stranger, 0)
+         await page.goto(SITE + '/send/'); assert.equal(await frames('/designs/2/'), 'refused')
+diff --git a/tests/test_speed.mjs b/tests/test_speed.mjs
+index efa7f49e..9f2f281a 100644
+--- a/tests/test_speed.mjs
++++ b/tests/test_speed.mjs
+@@ -57,7 +57,7 @@ test('the head of each page names every module that the page loads by itself, an
+     for (const f of pages) {
+         const text = await readFile(path.join(WWW, f), 'utf8'), list = await named(f); if (!text.includes('type="module"')) { assert.deepEqual(list, [], f); continue }
+         with_modules++; v.asked.length = 0; await page.goto(`${SITE}/${f.replace('index.html', '')}`); if (f !== 'index.html') await page.waitForLoadState('networkidle')      // the home page loads its box a second after the load, on purpose (#385)
+-        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !u.includes('/obs/config.js') && !u.includes('/obs/sg-obs.js')))
++        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !u.includes('/obs/config.js') && !u.includes('/obs/count-config.js') && !u.includes('/obs/sg-obs.js')))
+         assert.deepEqual([...asked].sort(), [...list].sort(), f)
+     }
+     assert.ok(with_modules > 25); await v.context.close()
+diff --git a/tools/check.py b/tools/check.py
+index 54c5cca9..3bb3c19e 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -635,6 +635,8 @@ class Gate:
+                 frame = re.search(r'<script src="/assets/obs/frame.js" data-count="(/count/[a-z0-9-]+\.htm)" data-host="send\.sgit\.ai" defer></script>', text)
+                 if not policy or 'connect-src' in rules or rules.get('frame-src') != ['https://send.sgit.ai/count/']: self.fail(f'{rel}: a closed page must reach nothing, and may frame /count/ only')
+                 if not frame or not (WWW / frame.group(1).lstrip('/')).exists(): self.fail(f'{rel}: no counting frame, or its page is missing')
++        ask = html.unescape((WWW / 'ask/panel.htm').read_text(encoding='utf-8')); want = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
++        if f'content="{want}"' not in ask or ask.count('<script') != 1: self.fail('ask/panel.htm: the panel of Ask Send must reach nothing, and has one script (Issues__Send #951)')
+         for f in sorted((WWW / 'count').glob('*.htm')):
+             t = f.read_text(encoding='utf-8')
+             want = "default-src 'none'; script-src 'self'; connect-src https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
+diff --git a/tools/serve.mjs b/tools/serve.mjs
+index e8281dca..39e3df8c 100644
+--- a/tools/serve.mjs
++++ b/tools/serve.mjs
+@@ -9,7 +9,7 @@ import path from 'node:path'
+ import { readFile } from 'node:fs/promises'
+ 
+ const HERE = 'http://127.0.0.1:* http://localhost:*'
+-export const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.json': 'application/json', '.jpg': 'image/jpeg', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml' }
++export const TYPES = { '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.json': 'application/json', '.jpg': 'image/jpeg', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml' }
+ 
+ /** The page with this machine allowed, where the page may talk to a server at all. Everything else in its policy stays.
+  *  A copy of the API here can take the place of the pinned release, so the head does not ask for the release before that is known.
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index fad7e19f..d07b2817 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -583,6 +583,16 @@ class Site:
+                 f'<title>Counting: {html.escape(page["url"])}</title>\n'
+                 '<script src="/assets/obs/count-config.js"></script>\n<script src="/assets/obs/sg-obs.js"></script>\n</head><body></body></html>\n')
+ 
++    ASK = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
++    def ask_frame(self):
++        """The panel of Ask Send (Issues__Send #951): a frame that the page beside it opens in a sandbox without allow-same-origin, so that it can read nothing of the site, and whose policy
++        lets it reach nothing at all: its answers are in its own code. .htm, not .html: a frame, and not a page of the site. website/assets/ask/page.mjs makes the frame."""
++        return ('<!doctype html>\n<html lang="en-GB" class="product"><head><meta charset="utf-8">\n'
++                f'<meta http-equiv="Content-Security-Policy" content="{self.ASK}">\n'
++                '<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">\n'
++                '<title>Ask Send</title>\n<link rel="stylesheet" href="/assets/themes.css"><link rel="stylesheet" href="/assets/ask/panel.css">\n'
++                '<script type="module" src="/assets/ask/panel.mjs"></script>\n</head><body></body></html>\n')
++
+     def counted(self, page):
+         """Counting (Issues__Send #206): every page but the closed ones under QUIET. A design inside a frame counts nothing (assets/obs/config.js)."""
+         if page['url'] == '/secret/done/': return True                                  # the one page after /secret/ that counts its step, once
+@@ -635,7 +645,7 @@ class Site:
+             else: rules[at] += ' ' + self.cfg['host'] + '/briefing/'
+         if closed: rules.insert(-4, 'frame-src ' + self.cfg['host'] + '/count/')     # the counting frame only; connect-src stays shut (Issues__Send #206)
+         elif (server or page['url'] in self.DRAWER) and not strict and page['url'] not in {'/feedback/', '/admin/drive-check/'}:          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277), and on the pages of Admin that DRAWER names, where Dinis answers (#228, 30 December 2026). Not on Drive check: it holds a key of Google in memory, which the drawer could read
+-            drawer, at = self.cfg['host'] + '/feedback/', next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
++            drawer, at = f"{self.cfg['host']}/feedback/" + (f" {self.cfg['host']}/ask/panel.htm" if server else ''), next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
+             if at is None: rules.insert(-4, 'frame-src ' + drawer)
+             else: rules[at] += ' ' + drawer
+         referrer = '<meta name="referrer" content="no-referrer">\n' if strict else ''        # an app page keeps the default: Google checks where a request with our key comes from
+@@ -875,6 +885,7 @@ class Site:
+         self.other_twins(out, other)
+         for page in self.pages:                                    # the counting frames of the closed pages (Issues__Send #206, group B)
+             if self.closed(page): (out / 'count').mkdir(exist_ok=True); (out / 'count' / f'{self.closed(page)}.htm').write_text(versions.rewrite(self.count_frame(page), rid), encoding='utf-8')
++        (out / 'ask').mkdir(exist_ok=True); (out / 'ask/panel.htm').write_text(versions.rewrite(self.ask_frame(), rid), encoding='utf-8')          # the panel of Ask Send (Issues__Send #951)
+         (out / 'version.json').write_text(json.dumps(self.version) + '\n', encoding='utf-8')
+         (out / 'llms.txt').write_text(self.llms_txt(), encoding='utf-8')
+         (out / 'llms-full.txt').write_text(self.llms_txt() + '\n\n' + ('\n\n' + '=' * 78 + '\n\n').join(full), encoding='utf-8')
+diff --git a/website/assets/ask/answers.mjs b/website/assets/ask/answers.mjs
+index d7a815a6..9b3108db 100644
+--- a/website/assets/ask/answers.mjs
++++ b/website/assets/ask/answers.mjs
+@@ -9,6 +9,8 @@ export const ANSWERS = [
+     { id: 'you-read', page: '/', on: ['/', '/send/', '/learn/'], q: { en: 'Can you read what I send?', pt: 'Vocês conseguem ler o que envio?' }, more: { en: 'see privacy private spy people of Send', pt: 'ver privacidade privado espiar' },
+         says: { en: ['No. The key is in the picture that you send, and we never get it. Anybody who has the picture can open the file, and often the chat service can too, so send it to the right person.'],
+             pt: ['Não. A chave está na imagem que envias, e nunca a recebemos. Quem tiver a imagem consegue abrir o ficheiro, e muitas vezes o serviço de chat também, por isso envia-a à pessoa certa.'] } },
++    { id: 'safe-to-open', page: '/open/', on: ['/open/'], q: { en: 'Somebody sent me a picture. Is it safe to open?', pt: 'Alguém me enviou uma imagem. É seguro abrir?' }, more: { en: 'virus harm danger trust', pt: 'vírus perigo mal confiar' },
++        says: { en: ['Nothing in a file can run as a program here: this page allows only its own scripts.', 'If you are not sure, call the person that you think sent it, before you open it.'], pt: ['Nada num ficheiro pode correr aqui como um programa: esta página só permite o seu próprio código.', 'Se tens dúvidas, liga à pessoa que achas que enviou, antes de abrires.'] } },
+     { id: 'does-not-open', page: '/learn/problems/', on: ['/open/', '/sent/', '/learn/'], q: { en: 'My friend cannot open the picture. What went wrong?', pt: 'A outra pessoa não consegue abrir a imagem. O que correu mal?' }, more: { en: 'does not work broken error link fails', pt: 'não funciona erro estragado link falha' },
+         says: { en: ['A chat that sends it as a photo makes it smaller, and then the file is lost.', 'ask the sender to send the same picture once more, and to attach it as a File or a Document.'],
+             pt: ['Um chat que a envia como fotografia torna-a mais pequena, e então o ficheiro perde-se.', 'pede a quem enviou que envie a mesma imagem outra vez, e que a anexe como Ficheiro ou Documento.'] } },
+diff --git a/website/assets/ask/beside.css b/website/assets/ask/beside.css
+new file mode 100644
+index 00000000..05e449da
+--- /dev/null
++++ b/website/assets/ask/beside.css
+@@ -0,0 +1,15 @@
++/* beside.css: the page beside Ask Send, and the drawer that holds it (Issues__Send #951). The three heights on a phone are by cl-1.send.design. */
++.ask-tabs { display: flex; flex: 1; gap: 2px; }
++.ask-tab { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--sg-text); cursor: pointer; font: inherit; font-weight: 650; min-height: 44px; padding: 4px 10px; }
++.ask-tab[aria-selected=true] { border-color: var(--sg-accent); color: var(--sg-text-heading); }
++.fb-pane [hidden] { display: none; }
++.ask-ring { border-radius: 10px; outline: 4px solid var(--sg-amber, #F6A623); outline-offset: 4px; }
++@media (max-width: 899px) {
++    html:is(.ask-half, .ask-line).fb-open { overflow: auto; }
++    html:is(.ask-half, .ask-line) .fb-pane { border-top: 1px solid var(--sg-border); border-radius: 16px 16px 0 0; top: auto; }
++    html.ask-half .fb-pane { height: 62vh; height: 62dvh; }
++    html.ask-half body { padding-bottom: 62vh; }
++    html.ask-line .fb-pane { height: 72px; }
++    html.ask-line .fb-pane__bar { display: none; }
++    html.ask-line body { padding-bottom: 80px; }
++}
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+new file mode 100644
+index 00000000..ae492468
+--- /dev/null
++++ b/website/assets/ask/page.mjs
+@@ -0,0 +1,79 @@
++/* page.mjs: the side of the page for Ask Send (Issues__Send #933, #951, step 1): the second tab of the drawer (feedback/button.mjs), its frame, and the tools that act on this page.
++ *
++ * The frame, /ask/panel.htm, is in a sandbox without allow-same-origin: it cannot read this page or its storage, open a window, send a form or lead this page away. It and the page
++ * speak through one channel, that is opened so (cl-1.security.semgrep, 30 December 2026): the frame has loaded, it says "ask-ready", and that is believed only from its own window with
++ * the origin 'null'; then it gets one end of a new channel, and nothing else ever goes by window. A frame that loads a second time went somewhere: the channel ends, and the frame is taken away.
++ * What the page answers is made of the lists of tools.mjs and of numbers: never what stands on it, a file, a name or what somebody typed. */
++import { ANSWERS } from './answers.mjs'
++import { PAGES, PLACES, TOOLS, may, pageOf, address } from './tools.mjs'
++const FRAME = '/ask/panel.htm', OFF = 'send.sgit.ai.ask-off', LAST = 'send.sgit.ai.ask-last', root = document.documentElement
++const make = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
++const names = TOOLS.map(t => t.name), kept = (store, key) => { try { return JSON.parse(store().getItem(key)) } catch { return null } }, keep = (store, key, v) => { try { store().setItem(key, JSON.stringify(v)) } catch { /* it is as at first */ } }
++const local = () => localStorage, tab = () => sessionStorage
++
++const off = () => { const v = kept(local, OFF); return Array.isArray(v) ? names.filter(n => v.includes(n)) : [] }
++const unsent = () => { try { return !!globalThis.sendHalf?.() } catch { return true } }          // its words stay here: only that there is something goes to the frame
++let ringed, was
++const unring = () => { ringed?.classList.remove('ask-ring'); ringed = null }
++/** Numbers of what the recorder wrote down for this page, if it is switched on. No address, no word. */
++function wrote() {
++    try {
++        if (!localStorage.getItem('send.sgit.ai.recorder')) return { on: false }
++        const key = Object.keys(localStorage).filter(k => k.startsWith('send.sgit.ai.rec.')).sort().at(-1), { list = [] } = kept(local, key) ?? {}, n = f => list.filter(f).length
++        return { on: true, requests: n(x => x.k === 'file' || x.k === 'load'), failed: n(x => x.k === 'call' && (x.failed || x.status >= 400)), faults: n(x => x.k === 'fault'), longest: Math.round(Math.max(0, ...list.filter(x => x.k === 'file' || x.k === 'load').map(x => Number(x.ms) || 0))) }
++    } catch { return { on: false } }
++}
++/** One call of a tool from the frame. It answers with { came } or { no }. */
++function run(call, page, lang) {
++    const { tool, no } = may(call, { page, off: off(), pressed: call?.pressed === true }); if (no) return { no }
++    if (tool.name === 'page.look') return { came: { page, places: Object.keys(PLACES[page] ?? {}), did: unsent() ? 'unsent' : 'nothing' } }
++    if (tool.name === 'page.show') {
++        const e = document.querySelector(PLACES[page][call.input.place].at); if (!e || !e.getClientRects().length) return { no: 'hidden' }
++        unring(); was = scrollY; ringed = e; e.classList.add('ask-ring'); e.scrollIntoView({ block: 'center' }); return { came: { place: call.input.place } }
++    }
++    if (tool.name === 'page.go') { if (unsent() && call.leave !== true) return { no: 'unsent' }; setTimeout(() => location.assign(address(call.input.page, lang)), 50); return { came: { page: call.input.page } } }
++    if (tool.name === 'debug.read') return { came: wrote() }
++    return { came: {} }          // docs.search and docs.read run in the frame, which has the answers: here they are only allowed
++}
++
++/** The two tabs. messages: what belongs to Messages and is hidden beside Ask Send. close(): closes the drawer. keep(tab): remembers which one was open. */
++export function beside({ pane, messages, close, tab: first, keep: remember }) {
++    const page = pageOf(location.pathname); if (!page) return null
++    const lang = /^pt/i.test(root.lang) ? 'pt' : 'en', W = lang === 'pt' ? { ask: 'Pergunta ao Send', messages: 'Mensagens' } : { ask: 'Ask Send', messages: 'Messages' }
++    let frame, port, size = 'half'
++    const wait = pane.querySelector('.fb-pane__wait'), bar = pane.querySelector('.fb-pane__bar'), tabs = [W.messages, W.ask].map((t, i) => { const b = make('button', { type: 'button', textContent: t, id: i ? 'ask-tab' : 'fb-tab', className: 'ask-tab' }); b.setAttribute('role', 'tab'); return b })
++    const list = make('div', { className: 'ask-tabs' }, ...tabs); list.setAttribute('role', 'tablist'); list.setAttribute('aria-label', W.messages); bar.querySelector('strong').replaceWith(list)
++    document.head.append(make('link', { rel: 'stylesheet', href: '/assets/ask/beside.css' }))
++    const heights = s => { size = s; for (const x of ['half', 'whole', 'line']) root.classList.toggle(`ask-${x}`, on === 1 && !pane.hidden && s === x) }, say = m => port?.postMessage(m), small = matchMedia('(max-width: 899px)'), sized = () => say({ size: small.matches ? size : 'beside' })
++    const drop = () => { port?.close(); port = null }, gone = () => { drop(); removeEventListener('message', hear); frame?.remove(); frame = null }
++    let loaded = false
++    const hear = e => {
++        if (!frame || !loaded || port || e.source !== frame.contentWindow || e.origin !== 'null' || e.data !== 'ask-ready') return
++        const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', '*', [c.port2]); const last = kept(tab, LAST); try { sessionStorage.removeItem(LAST) } catch { /* nothing kept */ }
++        say({ hello: 1, page, lang, theme: root.dataset.theme === 'night' ? 'night' : 'day', off: off(), last: ANSWERS.some(a => a.id === last) ? last : null }); frame.classList.remove('fb-waits'); sized()
++    }
++    const told = ({ data: m }) => {
++        if (!m || typeof m !== 'object') return
++        if (m.call) { const r = run(m.call, page, lang); say({ id: Number(m.id), ...r }); if (r.came && m.call.name === 'page.go') keep(tab, LAST, ANSWERS.some(a => a.id === m.from) ? m.from : null); if (r.came && (m.call.name === 'page.show' || m.call.name === 'page.go')) { heights('line'); sized() } }
++        else if (m.undo) { unring(); if (was !== undefined) scrollTo({ top: was }); was = undefined; heights('half'); sized() }
++        else if (['half', 'whole'].includes(m.size)) { heights(m.size); sized() }
++        else if (names.includes(m.tool) && typeof m.on === 'boolean') { keep(local, OFF, names.filter(n => n === m.tool ? !m.on : off().includes(n))); say({ off: off() }) }
++        else if (m.close) close()
++    }
++    const open = () => {
++        if (frame) return
++        loaded = false; frame = make('iframe', { title: W.ask, className: 'fb-waits ask-frame', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', 'allow-scripts')
++        frame.addEventListener('load', () => { if (loaded) return gone(); loaded = true }); addEventListener('message', hear); frame.src = FRAME; pane.append(frame)
++    }
++    let on = 0
++    const pick = (i, quiet) => {
++        on = i; tabs.forEach((b, j) => { b.setAttribute('aria-selected', i === j); b.tabIndex = i === j ? 0 : -1 }); for (const x of messages) x.hidden = i === 1; wait.hidden = i === 1; pane.setAttribute('aria-label', i ? W.ask : W.messages)
++        if (i) open(); if (frame) frame.hidden = !i; if (!i) unring(); heights('half'); sized(); remember(i ? 'ask' : 'messages'); if (!quiet) tabs[i].focus()
++    }
++    tabs.forEach((b, i) => { b.onclick = () => pick(i); b.onkeydown = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); pick(1 - i) } } })
++    pick(first === 'ask' ? 1 : 0, true)
++    small.addEventListener('change', sized)
++    new MutationObserver(() => heights(size)).observe(pane, { attributes: true, attributeFilter: ['hidden'] })
++    new MutationObserver(() => say({ theme: root.dataset.theme === 'night' ? 'night' : 'day' })).observe(root, { attributes: true, attributeFilter: ['data-theme'] })
++    return { messages: () => pick(0, true), closed: () => { unring(); heights('half') } }
++}
+diff --git a/website/assets/ask/panel.css b/website/assets/ask/panel.css
+new file mode 100644
+index 00000000..fc4b09ac
+--- /dev/null
++++ b/website/assets/ask/panel.css
+@@ -0,0 +1,41 @@
++/* panel.css: the panel of Ask Send, inside its frame (Issues__Send #951) */
++* { box-sizing: border-box; }
++html, body { height: 100%; margin: 0; }
++body { background: var(--sg-bg); color: var(--sg-text); display: grid; grid-template-columns: minmax(0, 1fr); font: 1rem/1.5 var(--sg-font, system-ui, sans-serif); grid-template-rows: minmax(0, 1fr) auto; }
++:is(h1, h2, p, ul, ol) { margin: 0; }
++h1, h2 { color: var(--sg-text-heading); font-size: 1.15rem; line-height: 1.3; }
++[hidden] { display: none !important; }
++button, input { font: inherit; }
++:focus-visible { outline: 3px solid var(--sg-accent); outline-offset: 2px; }
++.log { display: flex; flex-direction: column; gap: 14px; overflow: auto; overscroll-behavior: contain; padding: 14px 16px; }
++.log > * { flex: none; }
++.low { color: var(--sg-text-muted); font-size: .9rem; }
++h2.asked { font-size: 1rem; font-weight: 400; }
++.asked { align-self: flex-end; background: var(--sg-tint); border-radius: 16px 16px 4px 16px; color: var(--sg-text-heading); max-width: 90%; overflow-wrap: anywhere; padding: 10px 14px; }
++.box { display: grid; gap: 10px; justify-items: start; overflow-wrap: anywhere; }
++.ready { display: grid; gap: 8px; width: 100%; }
++.pick, .go { border-radius: 12px; cursor: pointer; min-height: 44px; padding: 8px 14px; text-align: left; }
++.pick { background: var(--sg-bg); border: 1px solid var(--sg-control-border); color: var(--sg-text-heading); }
++.pick:hover { border-color: var(--sg-accent); }
++.go { background: var(--sg-accent); border: 1px solid var(--sg-accent); color: var(--sg-on-accent); font-weight: 650; }
++.row { display: flex; flex-wrap: wrap; gap: 8px; }
++.steps { list-style: none; padding: 0; width: 100%; }
++.steps li { color: var(--sg-text-muted); font-size: .93rem; padding-left: 1.6em; position: relative; }
++.steps li::before { content: "\2026"; left: 0; position: absolute; top: 4px; }
++.steps li.ok::before { color: var(--sg-accent); content: "\2713"; font-weight: 700; }
++.steps li.no::before { color: var(--sg-danger); content: "\2715"; font-weight: 700; }
++summary { cursor: pointer; min-height: 28px; padding: 3px 0; }
++.steps details p { border-left: 2px solid var(--sg-border); margin: 2px 0 8px; padding-left: 10px; }
++.steps code { font-size: .85rem; overflow-wrap: anywhere; }
++.foot { grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--sg-border); display: grid; gap: 6px; max-height: 60vh; overflow: auto; padding: 10px 16px 12px; }
++.ask { display: flex; gap: 8px; }
++.ask input { background: var(--sg-bg); border: 1px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text); flex: 1; min-height: 44px; min-width: 0; padding: 8px 12px; }
++.tick { align-items: center; display: flex; gap: 8px; min-height: 32px; }
++.tick input { accent-color: var(--sg-accent); flex: none; height: 20px; margin: 0; width: 20px; }
++.line { align-items: center; display: flex; gap: 8px; height: 100%; padding: 8px 12px; }
++.line p { flex: 1; min-width: 0; overflow: hidden; }
++.vh { clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
++.tall { padding: 8px 12px; }
++/* beside Search, for the keyboard: it is seen when it has the focus */
++.ask { position: relative; }
++.read:not(:focus) { clip-path: inset(50%); height: 1px; min-height: 0; overflow: hidden; padding: 0; position: absolute; width: 1px; }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+new file mode 100644
+index 00000000..e1b4a68a
+--- /dev/null
++++ b/website/assets/ask/panel.mjs
+@@ -0,0 +1,92 @@
++/* panel.mjs: the panel of Ask Send, inside its sandboxed frame (Issues__Send #933, #951, step 1). No model: ready answers to press, a search, and tools that somebody types, with every step to see.
++ *
++ * It can read nothing of the page beside it, and its policy lets it reach nothing. What acts on the page goes through the channel to page.mjs, which asks may() again and answers with words of our lists.
++ * What is shown is built of nodes, never of HTML. The steps are shown as they are: a tick stands there when the answer came, and nothing waits to look busy. */
++import { ANSWERS, offered, said } from './answers.mjs'
++import { PAGES, PLACES, DID, TOOLS, may, listed, typed } from './tools.mjs'
++import { find } from './find.mjs'
++const WORDS = {
++    en: { title: 'What do you want to know?', lead: 'Press a question, or search the pages of Send. Nothing leaves your browser.', box: 'Search the pages of Send', search: 'Search', stop: 'Stop', open: p => `Open ${p}`, closed: 'That page is closed: it reaches no server, and so I cannot come along. Read this first.', from: p => `From our page ${p}, word for word.`,
++        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, working: 'Looking. Stop is there.', ready: 'The answer is there. Choose Read answer.', read: 'Read answer', answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', whole: 'Whole screen', half: 'Smaller, to see the page', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
++        asked: 'Asked for', came: 'Came back', nothing: 'nothing more', stopped: 'Stopped. The steps with a tick are done, and nothing after them.', late: 'The page did not answer.', anyway: 'Something on this page is not sent yet. If you go, it may be lost.', leave: 'Go all the same', stay: 'Stay here', recorder: ['The Timeline is not switched on, so nothing is written down.', r => `${r.requests} requests, ${r.failed} failed, ${r.faults} errors. The longest took ${(r.longest / 1000).toFixed(1)} s.`],
++        no: { unknown: 'There is no such tool.', off: 'This is switched off.', page: 'This does not work on this page.', input: 'It needs something else. For example: /docs.search photo', press: 'Another page opens only when you press.', hidden: 'That part does not show just now.' } },
++    pt: { title: 'O que queres saber?', lead: 'Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.', box: 'Procurar nas páginas do Send', search: 'Procurar', stop: 'Parar', open: p => `Abrir ${p}`, closed: 'Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.', from: p => `Da nossa página ${p}, palavra por palavra.`,
++        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, working: 'A procurar. Podes parar.', ready: 'A resposta está aí. Escolhe Ler resposta.', read: 'Ler resposta', answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
++        asked: 'Pediu', came: 'Veio', nothing: 'mais nada', stopped: 'Parado. Os passos com um visto estão feitos, e nada depois deles.', late: 'A página não respondeu.', anyway: 'Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.', leave: 'Sair mesmo assim', stay: 'Ficar aqui', recorder: ['A Linha do tempo não está ligada, por isso nada fica registado.', r => `${r.requests} pedidos, ${r.failed} falharam, ${r.faults} erros. O mais longo demorou ${(r.longest / 1000).toFixed(1).replace('.', ',')} s.`],
++        no: { unknown: 'Essa ferramenta não existe.', off: 'Isto está desligado.', page: 'Isto não funciona nesta página.', input: 'Precisa de outra coisa. Por exemplo: /docs.search fotografia', press: 'Outra página só abre quando carregas.', hidden: 'Essa parte não se vê agora.' } },
++}
++const el = (tag, more = {}, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside.filter(x => x != null)); return e }, button = (className, textContent, onclick) => el('button', { type: 'button', className, textContent, onclick })
++let port, page = '/', lang = 'en', off = [], size = 'beside', T = WORDS.en, run = 0, busy = false, line = '', undo = false, n = 0
++const waiting = new Map(), log = el('div', { className: 'log', tabIndex: 0 }), foot = el('div', { className: 'foot' }), short = el('div', { className: 'line', hidden: true }), live = el('p', { className: 'vh' }); log.setAttribute('role', 'group'); live.setAttribute('role', 'status')
++const say = t => { live.textContent = t }
++
++/** Asks the page. { came } or { no }; after four seconds { no: 'late' }. */
++const ask = (call, from) => new Promise(ok => { const id = ++n, t = setTimeout(() => { waiting.delete(id); ok({ no: 'late' }) }, 4000); waiting.set(id, r => { clearTimeout(t); waiting.delete(id); ok(r) }); port.postMessage({ id, call, from }) })
++const told = r => r.no === 'late' ? T.late : r.no ? T.no[r.no] ?? T.late : ''
++const place = k => PLACES[page]?.[k]?.[lang] ?? k
++/** What came back, in words. */
++function words(name, came) {
++    if (name === 'page.look') return `${PAGES[came.page]?.[lang] ?? ''}. ${DID[came.did]?.[lang] ?? ''}. ${(came.places ?? []).map(place).join(', ') || ''}`.replace(/\. $/, '.')
++    if (name === 'page.show') return place(came.place); if (name === 'page.go') return PAGES[came.page]?.[lang] ?? ''
++    if (name === 'debug.read') return came.on ? T.recorder[1](came) : T.recorder[0]; return T.nothing
++}
++const asText = i => Object.entries(i).map(([k, v]) => `${k}: "${v}"`).join(', ')
++/** One step, that one can open: the name of the tool, what it was given, and what came back. work(): what a tool of the frame itself found. It is asked of the page all the same if it may run. */
++async function step(steps, call, { work, from, me } = {}) {
++    const tool = TOOLS.find(t => t.name === call.name), li = el('li', {}, tool?.says[lang] ?? call.name); steps.append(li); const r = await ask(call, from); if (me !== run) return { no: 'stopped' }
++    const found = r.came && work?.(), text = r.no ? r.no === 'unsent' ? T.anyway : told(r) : found?.text ?? words(call.name, r.came); li.className = r.no ? 'no' : 'ok'
++    li.replaceChildren(el('details', {}, el('summary', { textContent: tool?.says[lang] ?? call.name }), el('p', {}, `${T.asked}: `, el('code', { textContent: `${call.name} { ${asText(call.input ?? {})} }` }), el('br'), `${T.came}: ${text}`)))
++    return { ...r, found, text }
++}
++const begin = q => { const me = ++run; busy = true; draw(); foot.querySelector('.read').hidden = true; say(T.working); const asked = el('h2', { className: 'asked', textContent: q, tabIndex: -1 }), steps = el('ol', { className: 'steps' }), box = el('div', { className: 'box' }, steps); log.append(asked, box); return { me, asked, steps, box } }
++const done = ({ me, asked, box }, ...more) => { if (me !== run) return; busy = false; box.append(...more); draw(); asked.scrollIntoView({ block: 'start' }); const read = foot.querySelector('.read'); read.hidden = false; read.onclick = () => asked.focus(); say(T.ready) }          // one short announcement, and the focus stays where it is (cg-2.send.conductor, #951, part 7)
++
++/** The button that leads to a page. The person presses, each time; when something is not sent yet, it asks once more. */
++function way(to, from) {
++    const row = el('div', { className: 'row' }), go = async leave => {
++        const r = await ask({ name: 'page.go', input: { page: to }, pressed: true, leave }, from)
++        if (r.no === 'unsent') { const stay = button('go', T.stay, () => { row.replaceChildren(open); open.focus() }); row.replaceChildren(el('p', { textContent: T.anyway }), stay, button('pick', T.leave, () => go(true))); stay.focus() } else if (r.no) row.append(el('p', { className: 'low', textContent: told(r) }))
++    }, open = button('go', T.open(PAGES[to][lang]), () => go(false))
++    row.append(open); return el('div', { className: 'box' }, PAGES[to].closed && el('p', { className: 'low', textContent: T.closed }) || null, row)
++}
++async function answer(a) {
++    const b = begin(a.q[lang]), text = said(a, lang), r = await step(b.steps, { name: 'docs.read', input: { answer: a.id } }, { me: b.me, work: () => ({ text: text.join(' ') }) })
++    if (r.no) return done(b, el('p', { textContent: told(r) })); done(b, ...text.map(t => el('p', { textContent: t })), el('p', { className: 'low', textContent: T.from(PAGES[a.page][lang]) }), ...a.page === page ? places() : [way(a.page, a.id)])
++}
++const places = () => listed(page, off).some(t => t.name === 'page.show') ? [el('div', { className: 'row' }, ...Object.keys(PLACES[page]).map(k => button('pick', T.show(place(k)), () => tool({ name: 'page.show', input: { place: k } }))))] : []
++const hits = found => [el('p', { textContent: found.length ? T.fits : T.none }), el('div', { className: 'ready' }, ...found.length ? found.map(h => h.answer ? question(ANSWERS.find(a => a.id === h.answer)) : way(h.page)) : offered(page).map(question))]
++const question = a => button('pick', a.q[lang], () => answer(a))
++async function search(q) { const b = begin(q), r = await step(b.steps, { name: 'docs.search', input: { words: q.slice(0, 300) } }, { me: b.me, work: () => { const f = find(q, lang); return { f, text: f.map(h => h.answer ? ANSWERS.find(a => a.id === h.answer).q[lang] : PAGES[h.page][lang]).join(' · ') || '0' } } }); done(b, ...r.no ? [el('p', { textContent: told(r) })] : hits(r.found.f)) }
++/** A tool that somebody typed, or a button of ours. */
++async function tool(call, q) {
++    if (call.name === 'docs.search' && !may(call, { page, off }).no) return search(call.input.words); if (call.name === 'docs.read' && !may(call, { page, off }).no) return answer(ANSWERS.find(a => a.id === call.input.answer))
++    const b = begin(q ?? T.show(place(call.input.place))), r = await step(b.steps, call, { me: b.me })
++    if (r.no === 'unsent') return done(b, el('p', { textContent: T.anyway }), way(call.input.page)); if (call.name === 'page.show' && r.came) { line = T.shown(place(call.input.place)); undo = true; draw() } done(b, el('p', { textContent: r.text ?? '' }))
++}
++const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; const call = typed(q); call ? tool(call, q) : search(q) }
++const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
++
++/** The foot is drawn once, and then changed in place, so that what somebody writes and the cursor stay. */
++function draw() {
++    const small = size === 'line' && line; log.hidden = foot.hidden = !!small; short.hidden = !small
++    if (small) short.replaceChildren(el('p', { textContent: line }), ...undo ? [button('pick', T.undo, back)] : [], button('go', T.answer, () => port.postMessage({ size: 'half' })))
++    if (!foot.firstChild) {
++        const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.box); box.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
++        const act = button('go act', T.search, () => busy ? stop() : send(box)), tall = button('pick tall', '', () => port.postMessage({ size: size === 'whole' ? 'half' : 'whole' }))
++        foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true }), tall), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
++    }
++    foot.querySelector('.act').textContent = busy ? T.stop : T.search; const tall = foot.querySelector('.tall'); tall.hidden = size === 'beside'; tall.textContent = size === 'whole' ? '\u2304' : '\u2303'; tall.setAttribute('aria-label', size === 'whole' ? T.half : T.whole)
++    const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('label', { className: 'tick' }, i, el('span', {}, t.says[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
++}
++const back = () => { undo = false; port.postMessage({ undo: 1 }) }
++function first() { log.append(el('div', { className: 'box first' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), el('div', { className: 'ready' }, ...offered(page).map(question)))) }
++
++function hear({ data: m }) {
++    if (m.id) return waiting.get(m.id)?.(m)
++    if (m.hello && !log.isConnected) { page = m.page; lang = m.lang === 'pt' ? 'pt' : 'en'; T = WORDS[lang]; off = m.off; document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.append(log, foot, short, live); log.setAttribute('aria-label', T.title); const a = ANSWERS.find(a => a.id === m.last); if (a) { log.append(el('p', { className: 'low', textContent: `${T.here} ${PAGES[page][lang]}` })); answer(a) } else first(); draw() }
++    if (m.theme) document.documentElement.dataset.theme = m.theme; if (m.off) off = m.off; if (m.size) { size = m.size; if (size !== 'line') line = '' }
++    if (log.isConnected) draw()
++}
++const ready = () => { if (port) return; parent.postMessage('ask-ready', '*'); setTimeout(ready, 200) }          // again until the page has heard it: it listens only after the frame has loaded
++addEventListener('message', e => { if (port || e.source !== parent || e.data !== 'ask-port' || !e.ports[0]) return; port = e.ports[0]; port.onmessage = hear })
++addEventListener('keydown', e => { if (e.key === 'Escape' && port) busy ? stop() : port.postMessage({ close: 1 }) }); addEventListener('load', ready)
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index 14f46d47..ff21dec7 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -1,6 +1,6 @@
+ /* tools.mjs: the tools of Ask Send as data (Issues__Send #933, #951, step 1): the panel, the page beside it, the tests, and later a model read this one list.
+  *
+- * kind: read (it runs), undo (it runs, and can be undone), press (the person presses, each time). leaves: what goes out of the browser. In step 1 nothing does.
++ * kind: read (it runs), undo (it runs, and can be undone), press (the person presses, each time: none yet). Another page opens by itself when nothing is unsent (Dinis, 30 December 2026). leaves: what goes out of the browser. In step 1 nothing does.
+  * The page asks may() again before each call: a tool that is off, or that is not for this page, is refused there, and not only hidden in the panel.
+  * What the page answers is always made of this list: an entry of PLACES or DID, never what stands on the page, a file, a name or what somebody typed (cl-1.security.semgrep, 30 December 2026). */
+ import { ANSWERS } from './answers.mjs'
+@@ -28,7 +28,7 @@ export const TOOLS = [
+     { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: { en: 'Read what our page says', pt: 'Leu o que diz a nossa página' } },
+     { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: { en: 'Looked at this page', pt: 'Viu esta página' } },
+     { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: { en: 'Showed where it is', pt: 'Mostrou onde está' } },
+-    { name: 'page.go', kind: 'press', input: { page: Object.keys(PAGES) }, leaves: NONE, says: { en: 'Opened another page', pt: 'Abriu outra página' } },
++    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: { en: 'Opened another page', pt: 'Abriu outra página' } },
+     { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: { en: 'Read what the Timeline wrote down', pt: 'Leu o que a Linha do tempo registou' } },
+ ]
+ const own = (o, k) => typeof k === 'string' && Object.hasOwn(o, k)
+@@ -52,5 +52,7 @@ export function typed(text) {
+     const m = /^\/([a-z]+\.[a-z]+)(?:\s+([^]*))?$/.exec(text.trim()); if (!m) return null
+     const tool = TOOLS.find(t => t.name === m[1]), key = tool && Object.keys(tool.input)[0], rest = (m[2] ?? '').trim(); return { name: m[1], input: key ? { [key]: rest } : rest ? { rest } : {} }
+ }
++/** The path that a browser is on, as a page of the list, or null: "/pt/sent/" is "/sent/". */
++export const pageOf = path => { const p = path.replace(/^\/pt(?=\/)/, '').replace(/index\.html$/, ''); return own(PAGES, p) && !PAGES[p].closed ? p : null }
+ /** The address of a page in a language. */
+ export const address = (page, lang) => lang === 'pt' && !PAGES[page].one ? '/pt' + page : page
+diff --git a/website/assets/feedback/button.mjs b/website/assets/feedback/button.mjs
+index fbecc82f..b292ea1a 100644
+--- a/website/assets/feedback/button.mjs
++++ b/website/assets/feedback/button.mjs
+@@ -13,7 +13,7 @@ if (location.pathname !== FRAME && window.top === window && !document.getElement
+     await new Promise(ok => document.head.append(make('link', { rel: 'stylesheet', href: '/assets/feedback/drawer.css', onload: ok, onerror: ok })))          // only here: nobody else waits for its styles
+     const open = make('a', { id: 'fb-button', className: 'fb-button', href: FRAME + here, rel: 'noreferrer', textContent: 'Messages' }); document.body.append(open)
+     if (can) {
+-        let pane, frame, about = null
++        let pane, frame, whole, ask, about = null
+         const hand = () => { if (about && frame && !frame.className) { frame.contentWindow.postMessage({ fb: 'about', ...about }, location.origin); about = null } }
+         const into = () => { frame.focus(); frame.contentDocument?.getElementById('fb-text')?.focus() }          // while it was hidden, nothing in it could have the focus
+         // ---------- its width: from 320 pixels, and the page keeps 320 too ----------
+@@ -25,13 +25,14 @@ if (location.pathname !== FRAME && window.top === window && !document.getElement
+         for (const end of ['pointerup', 'pointercancel']) edge.addEventListener(end, () => { if (!root.classList.contains('fb-moving')) return; root.classList.remove('fb-moving'); keep({ width: now() }) })
+         edge.addEventListener('keydown', e => { const by = { ArrowLeft: 40, ArrowRight: -40 }[e.key], to = e.key === 'Home' ? LEAST : e.key === 'End' ? most() : by && now() + by; if (!to) return; e.preventDefault(); keep({ width: wide(to) }) })
+         edge.addEventListener('dblclick', () => keep({ width: wide(430) })); addEventListener('resize', () => { if (pane) wide(look().width || 430) })
+-        const close = () => { if (!root.classList.contains('fb-open')) return; keep({ open: false }); root.classList.remove('fb-open'); pane.hidden = true; open.setAttribute('aria-expanded', 'false'); open.focus() }
++        const close = () => { if (!root.classList.contains('fb-open')) return; keep({ open: false }); root.classList.remove('fb-open'); pane.hidden = true; open.setAttribute('aria-expanded', 'false'); open.focus(); ask?.closed() }
+         const show = quiet => {
+             if (!pane) {
+                 frame = make('iframe', { referrerPolicy: 'no-referrer', src: FRAME + here + '&in=drawer', title: 'Messages', className: 'fb-waits' })
+                 const x = make('button', { type: 'button', className: 'fb-x', textContent: '\u2715', onclick: close }); x.setAttribute('aria-label', 'Close Messages')
+-                pane = make('aside', { id: 'fb-pane', className: 'fb-pane' }, make('div', { className: 'fb-pane__bar' }, make('strong', { textContent: 'Messages' }), make('a', { href: FRAME + here, rel: 'noreferrer', textContent: 'Whole window' }), x), make('p', { className: 'fb-pane__wait', textContent: 'Opening your messages\u2026' }), frame, edge)
++                pane = make('aside', { id: 'fb-pane', className: 'fb-pane' }, make('div', { className: 'fb-pane__bar' }, make('strong', { textContent: 'Messages' }), whole = make('a', { href: FRAME + here, rel: 'noreferrer', textContent: 'Whole window' }), x), make('p', { className: 'fb-pane__wait', textContent: 'Opening your messages\u2026' }), frame, edge)
+                 pane.setAttribute('aria-label', 'Messages'); document.body.append(pane)
++                if (/\/ask\/panel\.htm/.test(rule ?? '/ask/panel.htm')) import('/assets/ask/page.mjs').then(m => { ask = m.beside({ pane, messages: [frame, whole], close, tab: look().tab, keep: tab => keep({ tab }) }) }, () => {})          // Ask Send, the second tab (issue 951)
+                 addEventListener('message', e => { if (e.source !== frame.contentWindow || e.origin !== location.origin) return; if (e.data === 'fb-ready') { frame.className = ''; hand(); if (!pane.hidden && !quiet) into(); quiet = false } else if (e.data === 'fb-close') close(); else if (e.data?.fb === 'went') document.dispatchEvent(new CustomEvent('messages-went', { detail: String(e.data.title) })) })
+             }
+             wide(look().width || 430); keep({ open: true }); pane.hidden = false; root.classList.add('fb-open'); open.setAttribute('aria-expanded', 'true'); if (!frame.className) into()
+@@ -39,7 +40,7 @@ if (location.pathname !== FRAME && window.top === window && !document.getElement
+         open.setAttribute('role', 'button'); open.setAttribute('aria-expanded', 'false')
+         open.addEventListener('click', e => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); show() })
+         open.addEventListener('keydown', e => { if (e.key === ' ') { e.preventDefault(); show() } })
+-        document.addEventListener('messages-about', e => { e.preventDefault(); about = e.detail; show(); hand() })
++        document.addEventListener('messages-about', e => { e.preventDefault(); about = e.detail; show(); ask?.messages(); hand() })
+         addEventListener('keydown', e => { if (e.key === 'Escape' && pane?.contains(document.activeElement)) close() })
+         if (look().open === true && innerWidth > SMALL) show(true)          // it was open on the page before. Where it takes the whole screen it waits for a press, and it never takes the cursor by itself
+     } else {
+diff --git a/website/data/features.json b/website/data/features.json
+index dcc5e784..327c96ea 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -1317,6 +1317,7 @@
+           "since": "v0.2.41",
+           "evidence": "`website/assets/feedback/`, `tests/test_feedback_page.mjs` (Issues__Send #654)"
+         },
++        {"feature": "Ask Send, since v0.2.64: beside Messages, ready answers in the words of our own pages, a search, and steps that one can open. No model, and nothing leaves the browser", "status": "trial", "since": "v0.2.64", "counted": "no: it shows only in a browser that is set up for Messages, and it reaches nothing", "evidence": "`website/assets/ask/`, `tests/test_ask.mjs`, `tests/test_ask_panel.mjs` (Issues__Send #933, #951)"},
+         {"feature": "Admin, since v0.2.61: a question that waits is answered in Messages beside the page, for the agent who asked, and one can write to an agent by name", "status": "trial", "since": "v0.2.61", "counted": "no: it shows only in a browser that is set up for Messages, and there are few of them", "evidence": "`website/assets/app/admin.js`, `website/assets/feedback/page.mjs`, `tests/test_feedback_page.mjs` (Issues__Send #228)"},
+         {"feature": "Your own Send, since v0.2.62: one command builds these pages for an address and a server of your own, and a page says how to run both", "status": "trial", "since": "v0.2.62", "counted": "no: a copy of one's own counts nothing, and we do not hear of it", "evidence": "`tools/own.mjs`, `/use/your-own/`, `tests/test_own.mjs` (Issues__Send #882)"},
+         {"feature": "The timeline in Admin, since v0.2.61: every visit on one line, and each press with what came of it, the slow things first", "status": "trial", "since": "v0.2.61", "counted": "no: it is for whoever builds Send, and it promises that nothing leaves the browser", "evidence": "`website/assets/recorder/`, `tests/test_timeline.mjs` (Issues__Send #655)"}
