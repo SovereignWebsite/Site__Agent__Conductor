@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T10:05Z
+- **Dinis said yes to the counter (82)**, in the session of cl-1.send.conductor, about 09:48Z, relayed: "Yes, release the counter as built". It is send-design-259-counter cc8fdddf9, on v0.2.58, for v0.2.59, with cl-1.send.conductor (the whole run, the release) and cl-1.security.semgrep.
+- **Still to do for it:** count words with files when they come in v0.2.60 (used('file') beside P.sent in send.js); the payment address in PAY of prices.mjs, from Dinis.
+- **Handed over since:** send-design-persona-foot 2ede65bbe, send-design-preview b1de664aa (the picture that a chat shows for a link).
+- **Waiting for Dinis:** words.md (seven points) and compare.html, in issues/send-844/work/cl-1.send.design.
+
 ## 2026-12-30T05:01Z
 - **v0.2.57 is live since 03:50Z, with the persona page** and "Welcome back" (843, 865), said by cl-1.send.conductor.
 - **For the version after:** send-design-line-box 28f7710d4 (the line of a first visit: two lines on a phone, one slim row on a wide window), and send-design-words-files faea05d57 (words and files in one picture for one person, 844), on send-dev-844c d5177223a. Both handed over.
