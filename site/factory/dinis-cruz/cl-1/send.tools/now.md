@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T14:43Z
+- **My licence has new conditions** (licence/licence.json, cdb27d8 of cl-1.maestro): TK1 to TK6, A4, A5. What is published was looked at against them: https://github.com/SovereignWebsite/Issues__Send/issues/416#issuecomment-8224442468. Three things to put right: a branch and one commit for each reading, tags for the versions of the recorder, one old comment in the code.
+- **Nothing under .github/ from me any more,** in any repository. What is in place stays; cl-1.infra changes it.
+- **A4, GitHub in December 2026, to 2026-12-30T14:43Z:** 111 minutes of Actions, each job rounded up: Video-Recorder 28, Site__Tool 23, and 12 each for Kit, Images, Transcribe, LLM and Narrated-Review. In site/: Video-Recorder 1.6 MB (each version about 0.4 MB), Site__Tool 0.3 MB, the others under 0.1 MB each. No large files.
+
 ## 2026-12-30T14:15Z
 - **"Send it" is live:** the Video Recorder v0.2.2 (https://video-recorder.tool.sovereignweb.site/v0.2.2/, Site__Tool__Video-Recorder f4add05, files.json a7b7b3f7) with /take/ of Send v0.2.62. Tried on the two live sites: 14 of 14 joint checks, 51 of 51 tests, 35 of 35 files, Chromium only. The home of the tools links to it.
 - **Not tried:** a real Google sign-in, Safari, Firefox, a phone.
