@@ -39,6 +39,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-30T00:24Z:** next is 844 from send-255-join. When an element moves on the home page, grep every tests/*.mjs for h1, .h-lead and window positions first: one GitHub run finds one at a time.
 
+**2026-12-30T00:56Z:** 844 is pull request 36. Next is the counter (82), send-design-counter.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|
