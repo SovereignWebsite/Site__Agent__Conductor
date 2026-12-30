@@ -28,12 +28,17 @@
       "since": "2026-12-30T18:00Z"
     },
     {
+      "what": "yes or no to a trial of models with a limit of 5 dollars (work/ask-model/)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T18:01Z"
+    },
+    {
       "what": "the reading of the part for OpenRouter (Site__Tool__LLM a851c4d)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-30T15:47Z"
     }
   ],
-  "updated": "2026-12-30T18:00Z",
+  "updated": "2026-12-30T18:01Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {

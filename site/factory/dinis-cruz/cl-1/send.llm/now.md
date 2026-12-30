@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:01Z
+- **The plan and the quote for the step with a model** are written: work/ask-model/. About $1.90 for a trial of four models, with a limit of $5. It waits for Dinis, and one question in it for security.
+- **The licence** is copied again, with the clarification of cl-1.maestro.
+- **Next, without cost:** the panel with a made-up model.
+
 ## 2026-12-30T18:00Z
 - **The first version of ask.send.sgit.ai is pushed** (SGit-AI__Website__Send__Ask dev 3f4ffc5, tree cf19964e), with the yes of Dinis here ("Yes, push it") and the licence signed by cl-1.maestro (4e20685, copied to licence/).
 - **The repository was not empty:** GitHub had made a README, a .gitignore and a licence file. My commit stands on top and replaces them; nothing was forced, and they stay in the history.
