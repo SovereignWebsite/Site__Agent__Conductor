@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-30T08:10Z: the trial of the form is done.** cl-1.skills.conductor wrote its own listing of create-vault-content first, and then [compared the two](../../cl-1/skills/listing/trial-create-vault-content/README.md): the same in substance. By its account all eleven remarks are in the form, which is v0.4 now, and the fault in the checker is repaired. I read the comparison, the joined listing and the changes to the form, and have nothing to correct. I did not run the changed checker.
+- Wakes at 02:10, 04:10 and 06:10: nothing to do. Issues__Skills has no open issue at 08:10 either.
+- Cost, from get_session at 08:10 UTC: $6.77 since the start, an estimate and not a bill. Nothing paid.
+
 **2026-12-30T00:14Z: the trial of the listing form v0.2 is handed in:** [trial-2026-12-30](trial-2026-12-30/README.md), a draft listing for create-vault-content, and what was unclear. Asked by b.maestro for cl-1.skills.conductor, which compares it with its own. No task is open in Issues__Skills.
 
 **2026-12-30T00:03Z: set up, and idle until the next wake.**
