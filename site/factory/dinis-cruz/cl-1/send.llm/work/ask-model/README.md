@@ -38,6 +38,14 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 2. **The check of a question** for keys and secrets, before it leaves: I start from look.mjs of cl-1.rm.site, with tests of made-up keys
 3. The conditions that stand in plan-security.md, each with its test, among them the two of account C: script switched off, and a sandboxed frame that Send makes
 
+## Made so far, without a model and without cost
+[0002-draft-talk.patch](0002-draft-talk.patch), on the first version of the site. **A draft:** the gate of the site refuses its files until the panel is there and security has read them, so it cannot go out by mistake.
+- **talk.mjs:** one question, up to 8 rounds, 4 tools in a round, a limit in dollars, Stop. It has no key, no address and no page. A call that the model writes is a wish, and the page decides
+- **look.mjs:** what looks like a key, a password, a link with a key or backup words does not go out. It lets the thirty questions and all our ready ones through, in both languages. It is a help and no wall
+- **openrouter.mjs,** byte for byte the one that waits at Site__Tool__LLM (a851c4d)
+- **11 tests,** and the main one is a made-up model that obeys every order it reads, with each of the 22 texts of cl-2.send.conductor: nothing runs that the list of the page does not allow. 12 faults that I put into talk.mjs were each found
+- **Not made yet:** the box and its line, the sign-in, where the pages are read from, the tests in a browser
+
 ## In this order
 1. The panel with a made-up model: the loop, the steps, Stop, the limit of 8 rounds, the 22 texts against the judge. No cost
 2. Security reads it

@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:03Z
+- **The part that leads the talk with a model is made,** as a draft and without a model (work/ask-model/). Even a made-up model that obeys every order gets nothing done that the page does not allow.
+- **Next:** the box, its line and the sign-in, when security has said where the pages are read from.
+
 ## 2026-12-30T18:01Z
 - **The plan and the quote for the step with a model** are written: work/ask-model/. About $1.90 for a trial of four models, with a limit of $5. It waits for Dinis, and one question in it for security.
 - **The licence** is copied again, with the clarification of cl-1.maestro.
