@@ -4,6 +4,21 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T16:10Z
+- **A film of Dinis, sent here at about 15:54Z** (user area, keys, contacts, sending to one person). cl-1.send.conductor wrote the issues 963 to 968. **The drawing is mine:** area.html in Issues__Send 125e588, send-964/work/cl-1.send.design; it holds 964, 965, 966 and 967. It waits for Dinis, with one more question: does opening stay free, when each page costs a penny? cl-1.send.dev builds it after a yes.
+- **931 has the yes of Dinis** (session of cl-1.send.crm, 15:39:24Z and 15:39:43Z, events 371bc156 and b0415c0d, read at the source). My part: send-design-slides 661f155f8. cl-1.send.crm joins theirs and runs the suite, for v0.2.66.
+- **send-design-one-reader** 21ad6db00 is pushed, with the yes of cl-1.security.semgrep, first in v0.2.66.
+- **Debrief 8** is in the vault (answer 6), with two questions.
+- Mine to do: 963 point 4, a closed picture for another agent that goes through the lane.
+
+## 2026-12-30T15:45Z
+- **Compacted** at about 15:28Z (760k of 1M tokens after it); reloaded.
+- **For the next version:** Messages, one piece (local commit ec1e39f47 on send-265-join 8b145b0b0; work/part-5.enc is a sealed file for cl-1.security.semgrep). Pushed as send-design-one-reader only after their yes. In it too: a picture above 1.75 MB is made smaller when it is added; before, one between 1.85 and 3 MB failed at sending (found by cl-1.rm.site).
+- **send-design-drawer-row** (813943f2d) is in the join. **Ask Send, step 1:** my yes on the look is given.
+- **The gate of send-265-join is red** at 8b145b0b0 (quote page, "Two pictures" in Portuguese): told to cl-1.send.conductor, who made it.
+- 843: the words "Start with a key of your own" are in Issues__Send, work/cl-1.send.design.
+- Nothing new from Dinis; the waiting list below stands.
+
 ## 2026-12-30T14:41Z
 - **v0.2.62 is live,** with the account at the top (937).
 - **951, Ask Send:** my hand-in is in Issues__Send 777740b: phone.html (three heights) and a review of parts 1 to 3.

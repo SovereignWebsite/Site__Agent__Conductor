@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar, a word beside the number",
+  "state": "The user area with its own navigation is drawn and waits for a yes; the slides in Open are being built",
   "waiting_on": [
     {
       "what": "the £5 payment link from Stripe, for \"Pay £5\"",
@@ -29,14 +29,14 @@
       "since": "2026-12-30T11:38Z"
     },
     {
+      "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T16:10Z"
+    },
+    {
       "what": "a yes to the drawings: sending a file (936), your files (510)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:12Z"
-    },
-    {
-      "what": "a yes to the drawings: the slides (931), what became of it (932)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T10:55Z"
     },
     {
       "what": "a yes to the top bar for the demo and skill sites (941)",
@@ -47,10 +47,20 @@
       "what": "the word beside the £5.00 at the top (82)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T13:10Z"
+    },
+    {
+      "what": "a yes to the drawing: what became of it (932)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T10:55Z"
     }
   ],
-  "updated": "2026-12-30T14:41Z",
+  "updated": "2026-12-30T16:10Z",
   "done": [
+    {
+      "when": "2026-12-30T16:08Z",
+      "text": "The user area with its own navigation, people, inbox and key, as a page to click",
+      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
+    },
     {
       "when": "2026-12-30T14:41Z",
       "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
@@ -70,11 +80,6 @@
       "when": "2026-12-30T11:49Z",
       "text": "One top bar for all sites of Send, as a page to click",
       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
-    },
-    {
-      "when": "2026-12-30T11:31Z",
-      "text": "Live in v0.2.59: the counter that starts at £5.00, and the page where a payment comes back to",
-      "url": "https://send.sgit.ai/use/credit/"
     }
   ]
 }

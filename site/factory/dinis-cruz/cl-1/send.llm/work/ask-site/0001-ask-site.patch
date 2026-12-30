@@ -1,4 +1,4 @@
-From 3fb465193bbc0bf421677c4e742905a6fa8e942b Mon Sep 17 00:00:00 2001
+From f62c94880d9367e173404f53241c1f39988d4c07 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 15:12:38 +0000
 Subject: [PATCH] The empty page of Ask Send, with its gate, its tests and its
@@ -19,9 +19,9 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  site/index.html                    |   8 ++
  site/robots.txt                    |   2 +
  site/version.json                  |   1 +
- tests/test_ask.mjs                 |  61 +++++++++
+ tests/test_ask.mjs                 |  64 +++++++++
  tools/check.py                     |  23 ++++
- 13 files changed, 405 insertions(+)
+ 13 files changed, 408 insertions(+)
  create mode 100644 .github/workflows/deploy-pages.yml
  create mode 100644 .gitignore
  create mode 100644 LICENSE
@@ -422,10 +422,10 @@ index 0000000..6ef1933
 +{"version": "v0.0.1"}
 diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
 new file mode 100644
-index 0000000..126572a
+index 0000000..4f90249
 --- /dev/null
 +++ b/tests/test_ask.mjs
-@@ -0,0 +1,61 @@
+@@ -0,0 +1,64 @@
 +/* node --test tests/test_ask.mjs: the page speaks with Send alone. All addresses are answered here, from site/ or made up: nothing leaves this machine. */
 +import test, { before, after } from 'node:test'
 +import assert from 'node:assert/strict'
@@ -461,6 +461,9 @@ index 0000000..126572a
 +})
 +test('Send gives it a channel, and then it shows', async () => {
 +    const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); assert.equal(await seen(v.ask()), ''); assert.deepEqual(await greet(v.page), ['ask-here']); assert.match(await seen(v.ask()), /nothing here yet/); await v.end()
++})
++test('before the handshake there is nothing: no element, nothing to focus, nothing to click', async () => {
++    for (const at of [SEND, OTHER]) { const v = await open(`${at}/`, { [`${at}/`]: frame(`${ASK}/`) }), f = v.ask(); assert.deepEqual(await f.evaluate(() => [document.body.childElementCount + document.body.innerText.trim().length, document.querySelectorAll('a, button, input, [tabindex]').length, document.elementFromPoint(5, 5)?.tagName ?? 'HTML']), [0, 0, 'HTML'], at); await v.page.keyboard.press('Tab'); assert.equal(await f.evaluate(() => document.activeElement?.tagName), 'BODY', at); await v.end() }
 +})
 +test('a second channel is not taken', async () => { const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); await greet(v.page); assert.deepEqual(await greet(v.page, { hello: { hello: 1, lang: 'pt' } }), []); assert.match(await seen(v.ask()), /nothing here yet/); await v.end() })
 +test('another word, no channel, or two: nothing', async () => { for (const how of [{ say: 'hello' }, { say: { 'ask-port': 1 } }, { ports: 0 }, { ports: 2 }]) { const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); assert.deepEqual(await greet(v.page, how), []); assert.equal(await seen(v.ask()), ''); await v.end() } })

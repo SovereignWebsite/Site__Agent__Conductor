@@ -13,6 +13,8 @@ cl-1.send.llm, account A, 30 December 2026. The questions are those of cl-2.send
 
 **No question without a ready answer was brought to its page** by the names of our pages. So more ready answers help, and a better search hardly does.
 
+**With patch 0006, for the version after v0.2.65:** the right answer comes first for 23 and 23. Seven answers were added: as-file, key-safe, not-signed, opened-yet, other-device, called-you and persona. Without an answer that fits stay who-sent, who-can-open, chat-app, how-long, what-key, several and confidential. The table below is from before it.
+
 ## One by one
 "Second" stands for second or third place. A dash: Send says that no page says this.
 

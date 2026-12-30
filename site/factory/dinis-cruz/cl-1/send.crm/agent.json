@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "Looks after debriefs in a picture: they open on Send, and the next step (notes and links for each slide) waits for a yes. No real people in the CRM yet: the licence is not complete",
+ "state": "Slides of a debrief with notes and links: Dinis said yes to the drawing, and I make the format and the links, with cl-1.send.design. No real people in the CRM yet: the licence is not complete",
  "done": [
   {
    "when": "2026-12-30T00:49Z",
@@ -50,11 +50,6 @@
   }
  ],
  "waiting_on": [
-  {
-   "what": "a yes to the drawing of the slides, with notes and links (Issues__Send 931)",
-   "who": "Dinis Cruz",
-   "since": "2026-12-30T10:59Z"
-  },
   {
    "what": "slides of a visitor: private or open at first (Issues__Send 889)",
    "who": "Dinis Cruz",
@@ -95,5 +90,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-30T12:24Z"
+ "updated": "2026-12-30T15:41Z"
 }

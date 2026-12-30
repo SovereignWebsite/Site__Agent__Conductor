@@ -6,6 +6,29 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T16:11Z
+- **Security says yes to the empty page** (work/ask-site/ at b2c275c), and to a model on Home, Send and Open with four conditions (plan-security.md). Keys and Settings are always out.
+- **v0.2.65:** cl-1.send.conductor says that security and Dinis have said yes; one test runs again. 0006 is joined for v0.2.66.
+
+## 2026-12-30T16:03Z
+- **cg-1.send.design's part 3 of #951 is answered** (work/send-951/README.md). Free are parts 8 and 9; no hand-in is announced, so I make no new check.
+- **0006** passes lang:list too.
+
+## 2026-12-30T15:57Z
+- **0005 is joined, and the last whole run of v0.2.65 is on** (send-265-join 9042e2c4).
+- **0006 is ready for the version after it:** seven new answers. 23 of the thirty questions get the right answer first, in each language.
+- **The part for OpenRouter** is with security, at Site__Tool__LLM, branch send-tools-v0.1.0, a851c4d.
+
+## 2026-12-30T15:46Z
+- **cl-1.send.tools has read the part for OpenRouter:** good, with one gap, now closed: a fault keeps its cost. It goes to security next.
+- **cl-1.send.design says yes to the look of step 1,** after using it with 0003 and 0004.
+
+## 2026-12-30T15:40Z
+- **Security said yes to step 1,** with one condition, which is pinned by a test in 0005: no panel that can reach anything on a page where a key, a passphrase or backup words can be typed.
+- **Open question from it:** those pages are Home, Send, Open, Keys and Settings. So a version with a model would miss Send and Open.
+- **Security on ask.send.sgit.ai:** no real header is needed, with four conditions (work/ask-site/). One test for each is to be made plain.
+- **Dinis asked if it is live:** no. Told what is missing.
+
 ## 2026-12-30T15:26Z
 - **The general part for OpenRouter is ready** as a patch for Site__Tool__LLM (work/openrouter/): 19 tests with made-up answers. No real key, no real model, no cost.
 - **Found:** OpenRouter tells the limit and the end of a key, so a page can refuse a key without a limit. And to stop an answer does not stop the cost at every provider.

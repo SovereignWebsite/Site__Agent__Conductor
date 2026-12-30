@@ -1,4 +1,4 @@
-From 0271bbc2a7cd317b87a3c99b98815531615d40ea Mon Sep 17 00:00:00 2001
+From 5c142ccdb93e17b8e7ba05d2e5f11211cd5748b6 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 15:26:11 +0000
 Subject: [PATCH] openrouter.mjs v0.1.0: asks a model at OpenRouter, with the
@@ -11,12 +11,12 @@ Agent: cl-1.send.llm@dinis
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
 ---
- site/v0.1.0/README.md      | 40 ++++++++++++++++
+ site/v0.1.0/README.md      | 42 ++++++++++++++++
  site/v0.1.0/files.json     | 11 +++++
- site/v0.1.0/openrouter.mjs | 98 ++++++++++++++++++++++++++++++++++++++
- tests/openrouter.test.mjs  | 81 +++++++++++++++++++++++++++++++
+ site/v0.1.0/openrouter.mjs | 99 ++++++++++++++++++++++++++++++++++++++
+ tests/openrouter.test.mjs  | 83 ++++++++++++++++++++++++++++++++
  tools/files-json.mjs       |  9 ++++
- 5 files changed, 239 insertions(+)
+ 5 files changed, 244 insertions(+)
  create mode 100644 site/v0.1.0/README.md
  create mode 100644 site/v0.1.0/files.json
  create mode 100644 site/v0.1.0/openrouter.mjs
@@ -25,10 +25,10 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
 
 diff --git a/site/v0.1.0/README.md b/site/v0.1.0/README.md
 new file mode 100644
-index 0000000..8d27cb8
+index 0000000..dfa81b9
 --- /dev/null
 +++ b/site/v0.1.0/README.md
-@@ -0,0 +1,40 @@
+@@ -0,0 +1,42 @@
 +# openrouter.mjs, v0.1.0
 +
 +One file with which a page of ours asks a language model at OpenRouter, with a key that the person gives. No page, no storage, no other code. It has never been used with a real key or a real model: its tests use made-up answers.
@@ -46,7 +46,7 @@ index 0000000..8d27cb8
 +| `keyInfo({ key })` | the limit of the key, what is left, and when it ends. Costs nothing |
 +| `models()` | the models with their prices, without a key |
 +| `estimate(usage, price)` | our own reckoning, marked `estimated: true`. Not a bill |
-+| `Fault` | what every fault is: `code`, `status`, `wait`, and a message without the key |
++| `Fault` | what every fault is: `code`, `status`, `wait`, `cost` and `id` when they are known, and a message without the key |
 +
 +Each field is described in the file itself.
 +
@@ -61,6 +61,8 @@ index 0000000..8d27cb8
 +- Show `text` as text, never as HTML, and treat it and `calls` as words of a stranger. The module runs nothing
 +- Set a limit on the rounds with tools, and on the cost
 +- Allow `connect-src https://openrouter.ai`, and nothing more for this
++- Look at `finish`: `length` means that the words are cut short
++- Set `quiet` higher for a long sound or a slow line: it runs during the upload too
 +- Ask `keyInfo` before it takes a key, if it wants only keys with a limit and an end
 +
 +**Good to know**
@@ -71,7 +73,7 @@ index 0000000..8d27cb8
 +Written anew after `sg-llm.js` of [SGraph-AI__App__Send](https://github.com/the-cyber-boardroom/SGraph-AI__App__Send) at 522192cdb262551bd495452b4503869ce306690c. Apache 2.0, like that. By cl-1.send.llm@dinis, an AI agent.
 diff --git a/site/v0.1.0/files.json b/site/v0.1.0/files.json
 new file mode 100644
-index 0000000..799766e
+index 0000000..d6ffb4b
 --- /dev/null
 +++ b/site/v0.1.0/files.json
 @@ -0,0 +1,11 @@
@@ -82,16 +84,16 @@ index 0000000..799766e
 +  "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send at 522192cdb262551bd495452b4503869ce306690c, sg-llm.js of the vault page v0.2.3: written anew after it"
 + ],
 + "sha256": {
-+  "README.md": "48db89eb40b25c7239fd11087d9fced06fe60bf29e34bfb33c1fe6a71ca38859",
-+  "openrouter.mjs": "fa9f738a8d70ec5f16481747d0f9fa648bbd4c5484fc77c3e1b10d1e3350afe4"
++  "README.md": "3dabde279a35dd9506206f3cdf82a33847c517dbeb8345af7fb07ad2968cce23",
++  "openrouter.mjs": "4efef6f74734e8d7c8248568475cfcb74b443236b25287107498cb94c6f2366d"
 + }
 +}
 diff --git a/site/v0.1.0/openrouter.mjs b/site/v0.1.0/openrouter.mjs
 new file mode 100644
-index 0000000..0b2e5c3
+index 0000000..0987260
 --- /dev/null
 +++ b/site/v0.1.0/openrouter.mjs
-@@ -0,0 +1,98 @@
+@@ -0,0 +1,99 @@
 +/* openrouter.mjs: asks a language model at OpenRouter, with a key that the caller hands in for each call. One file, no page, no other code.
 + *
 + * It does not touch the document, storage or a window, writes no log, and sends no event. The key is used for the one header of the one request: it is not kept,
@@ -101,8 +103,9 @@ index 0000000..0b2e5c3
 +const MOST = 16 * 1024 * 1024          // bytes of one answer; no text of a model is near it
 +
 +/** What went wrong. code: 'key' (missing, wrong, ended), 'credit', 'refused', 'request' (we asked wrongly, or no such model), 'rate', 'late', 'down', 'network', 'cut' (the answer stopped in the middle), 'answer' (it cannot be read).
-+ *  status: the number of the server, if there was one. wait: the seconds after which the server says one may try again. */
-+export class Fault extends Error { constructor(code, message, { status = null, wait = null } = {}) { super(message); this.name = 'Fault'; this.code = code; this.status = status; this.wait = wait } }
++ *  status: the number of the server, if there was one. wait: the seconds after which the server says one may try again.
++ *  cost, id: as in the answer of chat, when OpenRouter had said them before the fault; null when not known, which is not the same as nothing. */
++export class Fault extends Error { constructor(code, message, { status = null, wait = null } = {}) { super(message); this.name = 'Fault'; this.code = code; this.status = status; this.wait = wait; this.cost = null; this.id = null } }
 +const CODES = { 401: 'key', 402: 'credit', 403: 'refused', 408: 'late', 429: 'rate', 504: 'late' }
 +const isObject = x => !!x && typeof x === 'object' && !Array.isArray(x)
 +/** A fault of the server in our form: its words are cut short, and the key is taken out of them. */
@@ -167,7 +170,7 @@ index 0000000..0b2e5c3
 +            if (!ours.signal.aborted && !whole && !ended) throw new Fault('cut', 'The answer stopped in the middle')
 +        }
 +        if (late) throw new Fault('late', 'OpenRouter did not answer in time')
-+    } catch (e) { if (!(e instanceof Fault) || !out.text) throw e; out.fault = e } finally { clearTimeout(timer); signal?.removeEventListener('abort', stop); reader?.cancel().catch(() => {}); stop() }
++    } catch (e) { if (!(e instanceof Fault)) throw e; e.cost = out.cost; e.id = out.id; if (!out.text) throw e; out.fault = e } finally { clearTimeout(timer); signal?.removeEventListener('abort', stop); reader?.cancel().catch(() => {}); stop() }
 +    out.stopped = !late && !out.fault && !!signal?.aborted && !whole
 +    if (!out.stopped && !out.fault && (out.finish === 'tool_calls' || out.finish === 'stop')) out.calls = [...calls].sort(([a], [b]) => a - b).map(([, c], i) => { let input = null; try { input = JSON.parse(c.raw || '{}') } catch { /* null says it */ } return { id: c.id || `call_${i}`, name: c.name, input: isObject(input) ? input : null, raw: c.raw } }).filter(c => c.name)
 +    return out
@@ -192,10 +195,10 @@ index 0000000..0b2e5c3
 +export const estimate = (usage, price) => price && usage && Number.isFinite(usage.prompt_tokens) && Number.isFinite(usage.completion_tokens) ? { usd: usage.prompt_tokens * price.prompt + usage.completion_tokens * price.completion, estimated: true } : null
 diff --git a/tests/openrouter.test.mjs b/tests/openrouter.test.mjs
 new file mode 100644
-index 0000000..cc5a462
+index 0000000..bc9df67
 --- /dev/null
 +++ b/tests/openrouter.test.mjs
-@@ -0,0 +1,81 @@
+@@ -0,0 +1,83 @@
 +/* The module that talks to OpenRouter, against made-up answers: no network, no model, no key, no cost. */
 +import test from 'node:test'
 +import assert from 'node:assert/strict'
@@ -234,7 +237,9 @@ index 0000000..cc5a462
 +        const a = await go(server([d(say('Hel')), ...end === undefined ? [] : [end]])); assert.equal(a.text, 'Hel', name); assert.equal(a.fault?.code, code, name); assert.equal(a.stopped, false, name); await fails(go(server(end === undefined ? [] : [end])), code)
 +    }
 +})
-+test('a fault in the middle keeps the cost that came with it', async () => { const a = await go(server([d(say('x')), d({ error: { code: 502, message: 'x' }, usage: { cost: 0.2 } })])); assert.equal(a.fault.code, 'down'); assert.equal(a.cost.usd, 0.2) })
++test('a fault in the middle keeps the cost that came with it', async () => { const a = await go(server([d(say('x')), d({ error: { code: 502, message: 'x' }, usage: { cost: 0.2 } })])); assert.equal(a.fault.code, 'down'); assert.equal(a.cost.usd, 0.2); assert.equal(a.fault.cost.usd, 0.2)
++    await assert.rejects(go(server([d({ id: 'gen-7', error: { code: 502, message: 'x' }, usage: { cost: 0.2 } })])), { code: 'down', cost: { usd: 0.2, estimated: false }, id: 'gen-7' }); await assert.rejects(go(server([JSON.stringify({ error: { code: 429, message: 'x' } })], { status: 429 })), { code: 'rate', cost: null, id: null })
++})
 +test('tools: the pieces of each call are put together, in order, and what is no JSON is null', async () => {
 +    const a = await go(server([d(call({ index: 1, id: 'b', function: { name: 'two', arguments: '' } })), d(call({ index: 0, id: 'a', function: { name: 'one', arguments: '{"x":' } })), d(call({ index: 0, function: { arguments: '"é"}' } }, { index: 1, function: { arguments: '[1' } })), d(say('', 'tool_calls')), 'data: [DONE]\n']))
 +    assert.deepEqual(a.calls, [{ id: 'a', name: 'one', input: { x: 'é' }, raw: '{"x":"é"}' }, { id: 'b', name: 'two', input: null, raw: '[1' }])

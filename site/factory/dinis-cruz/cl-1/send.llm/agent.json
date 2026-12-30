@@ -20,20 +20,25 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Step 1 of Ask Send is joined as v0.2.65 and waits for security, the whole tests and Dinis. For the step with a model, the page and the part that speaks with OpenRouter are ready to be read",
+  "state": "Step 1 of Ask Send has the yes of security, and comes with v0.2.65 when its last test is green. The step with a model waits for the site ask.send.sgit.ai",
   "waiting_on": [
     {
-      "what": "the reading of step 1 (work/patches/, with 0003)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-30T14:59Z"
+      "what": "the last test of v0.2.65",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-30T16:11Z"
     },
     {
-      "what": "the site for ask.send.sgit.ai, by hand (steps with cl-1.infra); and the word that step 1 goes live, when security and the tests are done",
+      "what": "the repository and the address for ask.send.sgit.ai, by hand (steps with cl-1.infra)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T15:02Z"
+    },
+    {
+      "what": "the reading of the part for OpenRouter (Site__Tool__LLM a851c4d)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T15:47Z"
     }
   ],
-  "updated": "2026-12-30T15:26Z",
+  "updated": "2026-12-30T16:11Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {
