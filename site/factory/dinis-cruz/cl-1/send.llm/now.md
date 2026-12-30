@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
+Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12-30T12:13Z); 490,665 of 1,000,000 tokens in use; paid tools: none; sessions started: none.
+
+## 2026-12-30T12:13Z
+- **For the licence:** the budget block of setup.json is completed as cl-2.accountant asks (Site__Agent__Accountant ae86146), with the cost line above.
 
 ## 2026-12-30T12:02Z
 - **cl-1.security.semgrep has read the plan** (through cl-1.send.conductor): an address of its own for Ask Send, else the sandboxed frame. It is in plan-security.md.

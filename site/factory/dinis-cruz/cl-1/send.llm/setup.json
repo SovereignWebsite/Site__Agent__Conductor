@@ -81,13 +81,16 @@
       "claude-code-remote tools (session, messages, add_repo)"
     ],
     "asked_for": [],
-    "rule": "Other credentials are present in the environment. They are not used; any use is an incident. Any use needs the yes of Dinis in this session"
+    "rule": "Other credentials are present in the environment. They are not used; any use is an incident.",
+    "used_note": "by name only; never printed or in Git"
   },
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
     "quote_rule": "a quote in this session and the yes of Dinis before any call to a paid model, paid tool or new service; until then a made-up server",
-    "cost_line": "now.md, from get_session"
+    "cost_line": "now.md, from get_session",
+    "model": "read from get_session (session_context.model, last_served_model); not named in this file",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first"
   },
   "recycle": {
     "mark": null,
@@ -113,5 +116,5 @@
   "secrets_incidents": [],
   "key_exposures": [],
   "model_by_role": null,
-  "updated_at": "2026-12-30T11:41Z"
+  "updated_at": "2026-12-30T12:13Z"
 }
