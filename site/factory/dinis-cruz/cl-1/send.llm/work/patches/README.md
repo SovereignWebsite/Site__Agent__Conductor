@@ -4,7 +4,9 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**0007 is the newest, on send-268-join at b6188b4b:** Ask Send with a model, the side of the page. All about it stands in [ask-model/README.md](../ask-model/README.md). It can be joined before ask.send.sgit.ai answers: only `/model` in the box opens it, and when nobody answers there, the ready answers come back after ten seconds.
+**0008 is the newest, on send-268-join at 9193b7b8:** the words about Ask Send on /about/privacy/. To be joined with 0007 or after it, not before. The tree before the build is a51572be0f937dff0695560d312108420a78de50. Checked: ask 19, counted 6, the gate.
+
+**0007, on send-268-join at b6188b4b:** Ask Send with a model, the side of the page. All about it stands in [ask-model/README.md](../ask-model/README.md). It can be joined before ask.send.sgit.ai answers: only `/model` in the box opens it, and when nobody answers there, the ready answers come back after ten seconds.
 
 **0006 is joined for v0.2.66.** It was on send-265-join at 9042e2c4: `git am 0006-ask-send-seven-answers.patch`. The tree before the build is then 1d1886acabc5ac237ba61ecbaa7a9e3b5d7a3801. 0001 to 0005 are joined there already.
 - seven new ready answers: "Not signed", did they open it, from my phone to my computer, my name on the card, what a persona is, why as a file, and is it safe to give the picture of my key. "I cleared my browser" says what the page says now

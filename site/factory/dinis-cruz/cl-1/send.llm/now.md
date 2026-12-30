@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:28Z
+- **Security says yes to v0.1.1** (aeb8a64c, tree d29c2ba5). cl-1.maestro: account C need not see it before the trial by Dinis. **So only the yes of Dinis is missing for the push,** and the domain and DNS record for the address.
+- **0008 is ready:** what Ask Send keeps, on /about/privacy/ of Send.
+
 ## 2026-12-30T19:23Z
 - **Account C says yes to v0.1.0** (tree 58ef5d55), with two conditions before others use it. Both are taken up in **v0.1.1** (work/ask-model/0003): only routes that keep nothing, who keeps what, and that it is a trial. It is the version to release first, and goes to security now.
 - **Open:** /about/privacy/ of Send, before anybody but Dinis uses it.

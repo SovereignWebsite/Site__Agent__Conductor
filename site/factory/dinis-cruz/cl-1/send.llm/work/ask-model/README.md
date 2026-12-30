@@ -57,7 +57,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 - **Each provider by itself:** the line above the box names who gets the question, and the request allows that one alone (`provider.only`)
 - **35 tests:** 12 of the door, 11 of the talk, 12 in Chromium with a made-up Send and a made-up OpenRouter. In them: a model that obeys every order it reads, with each of the 22 texts; script switched off; a sandboxed frame made by Send; every request but those to OpenRouter refused with a key in the tab. axe finds nothing (one test needs its folder and is skipped in the deploy). 21 faults that I put into the code were each found, one of them after a test was put right
 
-**[0003-v0.1.1.patch](0003-v0.1.1.patch), on top of 0002: the version to release first.** The tree is then d29c2ba50c6db2665efd7422b81ba5b1f3f67bcd, and the patch has the SHA-256 aeb8a64c0ff0236ac1c032acc92a05e8fe6dcc0ab8011a75eb8129b2fa2e3f73. After account C (AM1 and AM2, through cl-1.maestro, 30 December 2026):
+**[0003-v0.1.1.patch](0003-v0.1.1.patch), on top of 0002: the version to release first.** cl-1.security.semgrep says yes at this hash (30 December 2026, 19:24 UTC). The tree is then d29c2ba50c6db2665efd7422b81ba5b1f3f67bcd, and the patch has the SHA-256 aeb8a64c0ff0236ac1c032acc92a05e8fe6dcc0ab8011a75eb8129b2fa2e3f73. After account C (AM1 and AM2, through cl-1.maestro, 30 December 2026):
 - the page says that it is a trial
 - **only routes that keep nothing:** each request carries `provider: { only, data_collection: 'deny', zdr: true }`. By the public list of OpenRouter each of the four models has such a route: Mistral and OpenAI at their makers, the two of Anthropic at Amazon Bedrock. So the panel names Amazon there, because Amazon gets the question
 - **"Who keeps what you ask",** before the sign-in and below the box: by OpenRouter's own pages, with the day they were read, and with the exceptions
@@ -65,7 +65,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 - 36 tests, and the gate
 
 **What stands behind the words** (read on 30 December 2026): OpenRouter, [data collection](https://openrouter.ai/docs/guides/privacy/data-collection) and [zero data retention](https://openrouter.ai/docs/guides/features/zdr). Without `zdr` it would be longer: [Anthropic](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) deletes within 30 days, [OpenAI](https://developers.openai.com/api/docs/guides/your-data) keeps logs against abuse for up to 30 days, and for Mistral I found no number of days. Not known: how long OpenRouter keeps its numbers.
-**Still to do before anybody but Dinis uses it:** the same on /about/privacy/ of Send.
+**Before anybody but Dinis uses it:** the same stands on /about/privacy/ of Send, as [0008-about-privacy-ask-send.patch](../patches/0008-about-privacy-ask-send.patch), on 9193b7b8, tree a51572be before the build. It goes live with 0007 or after it, and account C looks at both then.
 
 **[0007-ask-send-model-page.patch](../patches/0007-ask-send-model-page.patch), for Send,** on send-268-join at b6188b4b. The tree before the build is then bf300988edfa6ef16bd65161a3d8a16578abe254.
 - `/model` in the box of Ask Send opens it. There is no button yet, so nobody finds it by chance
