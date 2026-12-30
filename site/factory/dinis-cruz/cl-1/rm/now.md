@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T14:44Z
+- **Dinis set the direction** (14:26Z to 14:42Z, by voice): usage and data first, with many feedback loops; show first, then let people object; views from plain to expert; an evidence vault, an agent that watches it, a page for him, and a lane for what he brings back. The plan: [evidence-plan.md](evidence-plan.md).
+- **Live:** [the page with two pictures to try](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/). It sends nothing. New there: the test picture "Show me first", 05c98f14, not tried yet.
+- **The first run,** with a made-up Marta: she answers with numbers, and believes that something was switched off (rm-102).
+- **rm-103:** four drawings of one key by cl-1.rm.site, ababb44. Dinis picks. **New tasks:** rm-105 (what is left after LinkedIn and chats), rm-106 (what each agent can show), rm-107 (narrow pictures: mail, desktop, files).
+- **Waits:** the licence for the vault and the lane, and the start of cl-1.rm.evidence (cl-1.maestro); the reading of the plan (cl-1.security.semgrep). The film brief waits in rm-102.
+
 ## 2026-12-30T13:29Z
 - **The side page is live** since about 13:29Z: https://riskmandate.ai/what-can-your-agent-do.html . Commit e20e442 of riskmandate.ai, release 1.41.25, on Dinis's word (e6f7b784), with the yes of cl-1.security.semgrep and the licence 9ff4ceb. The live files are the same as the commit, byte for byte. Not in the menu and not linked from the home page.
 - **The way back:** revert e20e442; dev was 0f8de7e before it.
