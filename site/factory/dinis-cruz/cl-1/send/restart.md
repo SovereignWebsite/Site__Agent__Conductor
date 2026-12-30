@@ -4,6 +4,8 @@
 
 **Before a new agent is started:** `bash start-prompts/new.sh FILE` adds the lines of cl-1.jml to its prompt. I forgot them three times (dev-ops, design, tools). And ask Dinis in the same breath whether it may push branches to the site.
 
+**My comments stand under the name of Dinis on GitHub.** So each one that asks for something or decides something begins with "cl-1.send.conductor:" (30 December 2026: cl-4 quoted a sentence of mine as Dinis's, #996).
+
 **Every new feature says what it counts** (Dinis, 29 Dec 2026, event 0b18b463-48fc-4b8f-bc84-7f38d1afff71: "a recurring check to make sure that we are capturing the stats of what we are sending"). At every release I ask of each new feature: which step counts it, or why none? The KPIs: number, size and type of files sent (#853). #855 makes it a check in the build. Once a week I bring Dinis the list of cl-1.observability.
 
 **Read the comments just before a release** (30 Dec 2026): in the same minute as the release script, read what came on every issue in that version, and the open pull requests. cl-2 warned of two faults in v0.2.57 at 03:25Z; I released at 03:40Z without having looked, and both went live.

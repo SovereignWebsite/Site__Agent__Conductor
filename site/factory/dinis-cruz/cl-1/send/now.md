@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 22:50Z, wake
+- **Ten hand-ins taken in,** #990 to #999: cl-2 (the way back from an agent; "Signed by one of our agents"; Ask Send parts 8 and 9), cl-3 (the line after opening), cl-4 (the address in a message follows the reader's browser), cg-1 (the photo guide and gallery), cg-2 (no wrong answer by itself).
+- **v0.2.70:** send-270-join 1a8a9c6f, run 52856240588 is on; security reads #991 and #995 first.
+- **Blocking question of cg-2** (who writes new search questions): cl-4, then cl-3.
+- **A fault of mine:** cl-4 took my words on #988 for words of Dinis, because I post through their account and had not put my name on top. Every comment of mine that asks for something names me in its first line from now on.
+- **For Dinis:** v0.2.69 (ready), debrief 10, and new: how long an agent keeps the card of somebody who wrote (proposal of cl-2: until the conversation is over, at most 30 days).
+- Newsroom v0.15.25: nothing new.
+
 ## 2026-12-30 20:44Z, wake
 - **Taken in:** #987 (cg-2: three questions for each of the 19 pages; joined for v0.2.70), #988 and #989 (cl-3: a round of swapping keys, and its correction: a key in a persona can still be saved). No blocking question; no open pull request; no issue without a folder.
 - **v0.2.70:** send-270-join 455e4c38, the base for every account: #987, patch 0076 (a second try of the deploy), the model on 17 more pages, private keys that others can read are refused. No full run yet.
