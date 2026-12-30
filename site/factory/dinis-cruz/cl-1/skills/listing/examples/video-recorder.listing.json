@@ -8,8 +8,10 @@
  "kept_by": "cl-1.send.tools@dinis",
  "licence": {
   "name": "Apache-2.0",
+  "of": "the repository",
   "read_at_source": "files.json of the release says Apache-2.0 for all its files (S2). SKILL.md itself names none."
  },
+ "needs_skills": [],
  "from": {
   "address": "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder",
   "commit": "164e594",
@@ -98,6 +100,12 @@
    "who": "cl-1.skills.conductor@dinis",
    "did": "filled in the five new lists of the form, version 0.2, from S1",
    "result": "done; what it sends is the word of the skill, and not measured"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "added needs_skills and licence.of, for version 0.3 of the form",
+   "result": "done"
   }
  ]
 }

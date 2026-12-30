@@ -40,7 +40,7 @@ class T(unittest.TestCase):
         self.assertEqual(r["hosts"], ["a.example"]); self.assertEqual(r["fetches_from_elsewhere"], ["n.md:1"]); self.assertEqual(r["asks_for_a_credential"], ["n.md:2"])
     def one(self, **more):
         h = s.check(self.d)["hash"]; at = "2026-12-30T00:00Z"
-        d = {"v": 1, "status": "draft", "name": "demo", "version": "1.0.0", "in_one_line": "x", "made_by": "x", "kept_by": "x", "licence": {"name": "Apache-2.0", "read_at_source": "yes"}, "from": {"address": "x", "commit": "x"}, "get": {"address": "x/1.0.0/"}, "works_with": "x", "changed_from_source": "nothing", "hash": {"method": s.METHOD, "sha256": h},
+        d = {"v": 1, "status": "draft", "name": "demo", "version": "1.0.0", "in_one_line": "x", "made_by": "x", "kept_by": "x", "needs_skills": [], "licence": {"name": "Apache-2.0", "of": "the skill", "read_at_source": "yes"}, "from": {"address": "x", "commit": "x"}, "get": {"address": "x/1.0.0/"}, "works_with": "x", "changed_from_source": "nothing", "hash": {"method": s.METHOD, "sha256": h},
              "asks_for": {k: [] for k in s.ASKS}, "limits": [], "not_checked": [], "sources": [], "log": [{"at": at, "who": "x", "did": "x", "result": "x"}], "checks": [{"kind": "security-reading", "at": at, "who": "cl-1.security.semgrep@dinis", "what": "x", "result": "yes", "reference": REF, "key": "sha256:" + "a" * 16, "of_sha256": h}], **more}
         f = os.path.join(self.t.name, "l.json")
         with open(f, "w") as o: json.dump(d, o)
@@ -62,5 +62,15 @@ class T(unittest.TestCase):
         self.assertEqual(self.one(status="listed"), []); f = os.path.join(self.t.name, "l.json"); self.put("SKILL.md", GOOD + "\n"); self.assertTrue(any("another hash" in x for x in s.listing(f, self.d)[1]))
     def test_words(self): self.assertTrue(any("'safe'" in x for x in self.one(in_one_line="A safe skill")))
     def test_host_not_named(self): self.put("n.md", "https://b.example"); self.assertTrue(any("b.example" in x for x in self.one()))
+    def test_host_is_part_of_another(self):
+        self.put("n.md", "https://b.example"); asks = lambda h: {**{k: [] for k in s.ASKS}, "hosts": [h]}
+        self.assertTrue(any("b.example" in x for x in self.one(asks_for=asks("web.example, sub-b.example.org")))); self.assertEqual(self.one(asks_for=asks("b.example: only named (S1)"), sources=[{"id": "S1", "address": "x", "read_at": "2026-12-30T00:00Z", "sha256": "0" * 64}]), [])
+    def test_quotation(self): self.assertEqual(self.one(limits=['It says "safe for print"']), []); self.assertTrue(any("'safe'" in x for x in self.one(limits=['It says "x" and is safe'])))
+    def test_version(self):
+        self.assertEqual(self.one(version="0-522192c"), []); self.assertTrue(any("version is not" in x for x in self.one(version="none named")))
+    def test_needs(self):
+        self.assertEqual(self.one(needs_skills=[{"name": "sgit", "sha256": "not known", "why": "x"}]), []); self.assertTrue(any("needs_skills" in x for x in self.one(needs_skills=["sgit"])))
+    def test_no_keeper(self): self.assertTrue(any("nobody keeps" in x for x in self.one(status="listed", kept_by="not known")))
+    def test_source_missing(self): self.assertTrue(any("(S9)" in x for x in self.one(limits=["x (S9, 1.3)"])))
     def test_log_order(self): self.assertTrue(any("earlier" in x for x in self.one(log=[{"at": t, "who": "x", "did": "x", "result": "x"} for t in ("2026-12-30T00:01Z", "2026-12-30T00:00Z")])))
 if __name__ == "__main__": unittest.main()
