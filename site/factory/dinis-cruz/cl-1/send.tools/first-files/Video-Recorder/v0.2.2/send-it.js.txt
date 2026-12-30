@@ -2,7 +2,8 @@
  *   - only a press opens it, and the film goes to https://send.sgit.ai and nowhere else: the window and the address of each message are checked, and postMessage names the address
  *   - nothing leaves by the network from here (the policy of the page has connect-src 'none'); there is no copy, no address of the film, and no name of the person
  *   - what comes back is one word: taken, sent or not-sent. Never a link, a key or who it went to
- * Send says { is: 'ready', v: 1 } until the film is there. The answer, once: { is: 'file', v: 1, file } with a port, and the words come over that port. */
+ * Send says { is: 'ready', v: 1, load } until the film is there; load is a word of its own for each load of its page. The answer, once for each load: { is: 'file', v: 1, file } with a
+ * port, and the words come over the newest port. So the film is there again when the person changes the persona on Send, which loads that page once more. */
 const SEND = 'https://send.sgit.ai', PAGE = SEND + '/take/', PATIENCE = 20_000
 
 /** To be called in the press itself, or the browser does not open the window. tell(state, why) is called at each step; states: opening, blocked, no-answer, given, taken, sent, not-sent.
@@ -10,14 +11,17 @@ const SEND = 'https://send.sgit.ai', PAGE = SEND + '/take/', PATIENCE = 20_000
 export function sendIt(file, tell) {
     const other = window.open(PAGE, '_blank')
     if (!other) { tell('blocked'); return null }
-    const { port1, port2 } = new MessageChannel(); let given = false, over = false
-    const end = (state, why) => { if (over) return; over = true; clearInterval(watch); clearTimeout(slow); window.removeEventListener('message', hear); port1.close(); tell(state, why) }
+    const loads = new Set(); let port = null, over = false
+    const end = (state, why) => { if (over) return; over = true; clearInterval(watch); clearTimeout(slow); window.removeEventListener('message', hear); port?.close(); tell(state, why) }
     const hear = e => {
-        if (e.source !== other || e.origin !== SEND || given || e.data?.is !== 'ready' || e.data.v !== 1) return
-        given = true; clearTimeout(slow); other.postMessage({ is: 'file', v: 1, file }, SEND, [port2]); tell('given')
+        if (over || e.source !== other || e.origin !== SEND || e.data?.is !== 'ready' || e.data.v !== 1) return
+        const load = e.data.load ?? ''; if ((load !== '' && !/^[0-9a-f]{32}$/.test(load)) || loads.has(load)) return
+        loads.add(load); clearTimeout(slow); port?.close(); const { port1, port2 } = new MessageChannel(); port = port1; port1.onmessage = word
+        other.postMessage({ is: 'file', v: 1, file }, SEND, [port2]); tell('given')
     }
-    port1.onmessage = ({ data }) => {
-        if (data?.is === 'taken') { if (!over) tell('taken') } else if (data?.is === 'sent') end('sent')
+    const word = ({ data, target }) => {
+        if (over || target !== port) return          // a word of the page before the last load
+        if (data?.is === 'taken') tell('taken'); else if (data?.is === 'sent') end('sent')
         else if (data?.is === 'not-sent') end('not-sent', ['closed', 'stopped', 'large'].includes(data.why) ? data.why : 'stopped')
     }
     window.addEventListener('message', hear)

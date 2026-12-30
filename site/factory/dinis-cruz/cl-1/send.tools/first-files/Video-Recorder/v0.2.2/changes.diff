@@ -60,15 +60,16 @@ index 18c8cf9..8667c33 100644
 +}
 diff --git site/v0.2.2/app/send-it.js site/v0.2.2/app/send-it.js
 new file mode 100644
-index 0000000..d01c540
+index 0000000..405bc23
 --- /dev/null
 +++ site/v0.2.2/app/send-it.js
-@@ -0,0 +1,42 @@
+@@ -0,0 +1,46 @@
 +/* send-it.js: "Send it". The film goes from this window to a window of SGit Send, which asks the person who sends it, to whom and how (Issues__Send #866, version 1 of the messages).
 + *   - only a press opens it, and the film goes to https://send.sgit.ai and nowhere else: the window and the address of each message are checked, and postMessage names the address
 + *   - nothing leaves by the network from here (the policy of the page has connect-src 'none'); there is no copy, no address of the film, and no name of the person
 + *   - what comes back is one word: taken, sent or not-sent. Never a link, a key or who it went to
-+ * Send says { is: 'ready', v: 1 } until the film is there. The answer, once: { is: 'file', v: 1, file } with a port, and the words come over that port. */
++ * Send says { is: 'ready', v: 1, load } until the film is there; load is a word of its own for each load of its page. The answer, once for each load: { is: 'file', v: 1, file } with a
++ * port, and the words come over the newest port. So the film is there again when the person changes the persona on Send, which loads that page once more. */
 +const SEND = 'https://send.sgit.ai', PAGE = SEND + '/take/', PATIENCE = 20_000
 +
 +/** To be called in the press itself, or the browser does not open the window. tell(state, why) is called at each step; states: opening, blocked, no-answer, given, taken, sent, not-sent.
@@ -76,14 +77,17 @@ index 0000000..d01c540
 +export function sendIt(file, tell) {
 +    const other = window.open(PAGE, '_blank')
 +    if (!other) { tell('blocked'); return null }
-+    const { port1, port2 } = new MessageChannel(); let given = false, over = false
-+    const end = (state, why) => { if (over) return; over = true; clearInterval(watch); clearTimeout(slow); window.removeEventListener('message', hear); port1.close(); tell(state, why) }
++    const loads = new Set(); let port = null, over = false
++    const end = (state, why) => { if (over) return; over = true; clearInterval(watch); clearTimeout(slow); window.removeEventListener('message', hear); port?.close(); tell(state, why) }
 +    const hear = e => {
-+        if (e.source !== other || e.origin !== SEND || given || e.data?.is !== 'ready' || e.data.v !== 1) return
-+        given = true; clearTimeout(slow); other.postMessage({ is: 'file', v: 1, file }, SEND, [port2]); tell('given')
++        if (over || e.source !== other || e.origin !== SEND || e.data?.is !== 'ready' || e.data.v !== 1) return
++        const load = e.data.load ?? ''; if ((load !== '' && !/^[0-9a-f]{32}$/.test(load)) || loads.has(load)) return
++        loads.add(load); clearTimeout(slow); port?.close(); const { port1, port2 } = new MessageChannel(); port = port1; port1.onmessage = word
++        other.postMessage({ is: 'file', v: 1, file }, SEND, [port2]); tell('given')
 +    }
-+    port1.onmessage = ({ data }) => {
-+        if (data?.is === 'taken') { if (!over) tell('taken') } else if (data?.is === 'sent') end('sent')
++    const word = ({ data, target }) => {
++        if (over || target !== port) return          // a word of the page before the last load
++        if (data?.is === 'taken') tell('taken'); else if (data?.is === 'sent') end('sent')
 +        else if (data?.is === 'not-sent') end('not-sent', ['closed', 'stopped', 'large'].includes(data.why) ? data.why : 'stopped')
 +    }
 +    window.addEventListener('message', hear)
@@ -152,7 +156,7 @@ index 063a5f5..93af1e4 100644
          finally { regen.go.disabled = false; regen.go.textContent = '↺ Regenerate Again' }
      })
 diff --git site/v0.2.1/files.json site/v0.2.2/files.json
-index 79ac5da..91e8eab 100644
+index 79ac5da..45a4c56 100644
 --- site/v0.2.1/files.json
 +++ site/v0.2.2/files.json
 @@ -1,23 +1,24 @@
@@ -176,7 +180,7 @@ index 79ac5da..91e8eab 100644
    "app/recorder-api.js": "c483a473452b203420997412835e9b22449ccf4be10c4c4cb91a17db3d2ce68f",
 -  "app/recorder.css": "9618558812c92a277af0e1dd50429801022e84782ded65d18f240e5751866ee4",
 +  "app/recorder.css": "b2ac9024276ae65a20bb8e1e1538b4e855881ba83299ce5bcebc9f14233a58a7",
-+  "app/send-it.js": "424248b57b6d613aa2c5a433de57de3439246bee015e2927c320d5090165fcae",
++  "app/send-it.js": "b3c6281f7beb4ef3ab25e913aef435334cca5e3b0e044873ec79f1c77eef05e7",
    "app/sg-component.js": "dfb898f65f5f4e96211ce86c5e11c06d48724b9bdf21da54628c1f2f560933c2",
    "app/theme.css": "d479a7d1d5c49c30b03bc3ffeb3ee3f16bbcf0430505e78c2eccb32ec8d34696",
    "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
