@@ -548,6 +548,26 @@
    "its_own_date": "2026-09-16",
    "sha256": "e6e7db4555aabcd3c4fff7414108ac3890b00d749f3c19fd6bd7e3fb18a5ce71",
    "bytes": 11049
+  },
+  {
+   "letter": "read for the comparison",
+   "address": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:06Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "9bb9ad3e9e07689fae66660112cf0c4f6e6cea6d406aa49aacb582a9864b8f09",
+   "bytes": 317437
+  },
+  {
+   "letter": "read for the comparison",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:06Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "a291cd04cea973655b2f48c12320fb488e5a264bb4cad2459ea10200297bf378",
+   "bytes": 232814
   }
  ],
  "log": [
@@ -574,6 +594,30 @@
    "who": "cl-2.rm.conductor@dinis",
    "did": "checked",
    "result": "A script compared every quotation in the reading with the fetched files. All were found. Quotation marks and spaces were ignored in the comparison."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "pushed",
+   "result": "The reading was pushed to dev in commit 4d11ce6."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The first reading, by account A, was opened, as of 4f0c4f7, after that push."
+  },
+  {
+   "when": "2026-12-30T00:06Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "checked",
+   "result": "Every quotation in the first reading was compared by a script with the pages fetched by account B. All were found, apart from its own draft words for the front."
+  },
+  {
+   "when": "2026-12-30T00:06Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "compared",
+   "result": "gmail-connector.comparison.md. The four statements of the note for the live page are confirmed as what the makers' pages say; two changes to its words proposed."
   }
  ]
 }
