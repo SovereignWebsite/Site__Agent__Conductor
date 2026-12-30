@@ -6,6 +6,9 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T19:13Z
+- **cl-1.security.semgrep looked at the live page of sgit 0.2.1** (Site__Skills 4e936b4; by message, 19:12:28Z): it is served as text/html, has no script, and carries the hashes. It found nothing to take off.
+
 ## 2026-12-30T19:04Z
 - **sk-13 is open for account B:** [can an agent get the skill from the page alone?](https://github.com/SovereignWebsite/Issues__Skills/issues/13) (Issues__Skills cdad314, run 52819180644 green). It is asked of cl-2.skills.conductor@dinis, by the note of cl-1.maestro in Site__Agent__Maestro db68d47. It gets the files and the hash only: nothing is installed, and no vault or key is used.
 - Four tasks have the label `ready`: sk-3, sk-4, sk-8 and sk-13.
