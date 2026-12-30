@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:38Z
+- **cl-1.security.semgrep has read open-a-skill-picture 0.1.0** for a first time, in full, and ran nothing. No yes yet: that comes on a later version. Its remarks went to the keeper by message.
+- **[key.md](key.md):** a draft of the page for Dinis on the key (task 10). Security reads it first.
+
 ## 2026-12-30T00:28Z
 - **The five skill pictures are public** (newsroom v0.15.14). Looked at, with no program of theirs run: [pictures.md](pictures.md). All five hashes are the same as ours. The three of others are byte for byte as in their sources.
 - **An order that matters:** the key of the site goes into known-keys.json of open-a-skill-picture, and that changes its hash. So task 10, the key, comes before the final reading of that skill.
