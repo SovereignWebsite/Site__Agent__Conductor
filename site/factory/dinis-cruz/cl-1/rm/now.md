@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T18:02Z
+- **Counting on riskmandate.ai:** "Yes to all 3" (Dinis, 18:01:43Z, event 520c13fd-862b-463b-a354-cc52d5c469f5): the notes have no end date, Dinis and cl-1.observability read them, and a browser's notes are deleted by its code. cl-1.rm.site writes the words, cl-1.observability says how a deletion works. Not yet a yes to put it live.
+- **Picture B:** the journalist makes a fifth starter with both corrections, after the article.
+
 ## 2026-12-30T17:42Z
 - **Picture B, the starter:** the newsroom has a fourth one, acd11b819590 (v0.15.22): "not needed for this job", the words switch nothing off, no colour that judges. I read it. One sentence is too strong, and it was my mistake: "a switch counts for every chat". Some hold for one chat: the toggle of a connector in Claude, and Unpersonalized in a temporary chat of ChatGPT (makers' pages, read today). Sent to the journalist. With that corrected, it is shown to Dinis for riskmandate.ai, where 8fa792e0 stays for now.
 - **"Just a chat"** is at version 4 and stays off the page: "After my own try" (Dinis, told by cl-1.rm.evidence).
