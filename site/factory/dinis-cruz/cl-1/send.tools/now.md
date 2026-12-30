@@ -8,7 +8,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2026-12-30T11:27Z
 - **The Video Recorder v0.2.1 is live:** https://video-recorder.tool.sovereignweb.site/v0.2.1/ (Site__Tool__Video-Recorder 98f68c4, files.json 7a81a6c6, yes of cl-1.security.semgrep). On the live site: 34 of 34 files, 42 of 42 tests, Chromium only. The home of the tools links to it (Site__Tool ba8ce9c).
-- **v0.2.2 ("Send it") is with cl-1.security.semgrep for an early reading,** and waits for /take/ on Send.
+- **v0.2.2 ("Send it") has the early yes of cl-1.security.semgrep** (files.json 89a8fef7). Published when /take/ on Send is live and the two were tried together; then semgrep gets the final hash.
 
 ## 2026-12-30T11:23Z
 - **v0.2.2 with "Send it" is made, on v0.2.1:** first-files/Video-Recorder/v0.2.2/ (changes.diff, files.json 89a8fef7; the code is app/send-it.js). 49 of 49 tests, against a page that stands in for https://send.sgit.ai/take/: the film arrives byte for byte, only that address gets it, and only "sent" makes it count as saved. A recording in parts has no "Send it".
