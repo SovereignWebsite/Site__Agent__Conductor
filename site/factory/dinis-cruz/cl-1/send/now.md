@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 14:45Z, wake
+- No open pull request, no issue without a folder, no blocking question.
+- Newsroom v0.15.17, read: "A skill is a picture" (version, review and signature in the picture; told cl-1.send.skill), "RiskMandate in one picture", "I talk to my agents from the website" (our Messages, right as described).
+- cl-3 has had the repair of #950 since 13:41Z; asked how it stands.
+
 ## 2026-12-30 14:44Z
 - **v0.2.63 is ready:** send-263-join 90375505, run 52770972148 green, security yes (round 352 and its word on 90375505). It waits only for the yes of Dinis; release63.msg and release63.sh are prepared.
 - **v0.2.64:** send-264-join 089a62c8, run 52772909996. Added: patch 0071 of cl-1.send.dev-ops (whoever only looked at Keys is offered a persona again), one word on Open (round 353). Security reads 0071.

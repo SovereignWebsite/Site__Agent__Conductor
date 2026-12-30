@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T14:12Z",
+ "checked_at": "2026-12-30T14:44Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,8 +21,12 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.62 is live. v0.2.63 is in its tests, and needs a yes",
+     "now": "v0.2.63 is ready, and needs a yes. v0.2.64 is in its tests",
      "waits_for_dinis": [
+      {
+       "what": "the yes for v0.2.63",
+       "since": "2026-12-30T14:12Z"
+      },
       {
        "what": "the payment link of Stripe, £5",
        "since": "2026-12-30T11:33Z"
@@ -33,6 +37,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T14:15Z",
+       "text": "The Video Recorder v0.2.2 has Send it (cl-1.send.tools)",
+       "url": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"
+      },
       {
        "when": "2026-12-30T14:10Z",
        "text": "v0.2.62 is live: a film from the Video Recorder, the Google account in the user area, your own Send",
@@ -52,22 +61,22 @@
        "when": "2026-12-30T11:31Z",
        "text": "v0.2.59 is live: the number at the top, and the page after a payment",
        "url": "https://send.sgit.ai/use/credit/"
-      },
-      {
-       "when": "2026-12-30T11:28Z",
-       "text": "cl-1.send.llm is started, for talking with Send",
-       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/933"
       }
      ],
-     "updated": "2026-12-30T14:12Z"
+     "updated": "2026-12-30T14:44Z"
     },
     {
      "name": "cl-1.send.dev",
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "send-263-dev ca66921c3 (#882 + #941 on v0.2.62) with the conductor for v0.2.63; security and design: yes.",
+     "now": "#951 send-951-pt-twins 97d7c8df9 with the conductor for v0.2.64.",
      "done": [
+      {
+       "when": "2026-12-30T14:15:57Z",
+       "text": "Every page in Portuguese has its own text copy for agents, listed in /pt/llms.txt (#951)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
+      },
       {
        "when": "2026-12-30T12:48:53Z",
        "text": "One bar for all sites of Send: a pinned, hash-checked folder from Send's own pages, and one command for the other sites (#941)",
@@ -89,7 +98,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-259-answer"
       }
      ],
-     "updated": "2026-12-30T13:33:04Z"
+     "updated": "2026-12-30T14:15:57Z"
     },
     {
      "name": "cl-1.send.design",
@@ -121,6 +130,16 @@
      ],
      "done": [
       {
+       "when": "2026-12-30T14:41Z",
+       "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
+       "url": "https://send.sgit.ai/login/"
+      },
+      {
+       "when": "2026-12-30T13:56Z",
+       "text": "Ask Send on a phone, as a page to press, with a review",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
+      },
+      {
        "when": "2026-12-30T13:34Z",
        "text": "Live in v0.2.61: the picture of a file says what is inside; Messages as a second window beside the user area",
        "url": "https://send.sgit.ai/send/"
@@ -134,26 +153,16 @@
        "when": "2026-12-30T11:31Z",
        "text": "Live in v0.2.59: the counter that starts at £5.00, and the page where a payment comes back to",
        "url": "https://send.sgit.ai/use/credit/"
-      },
-      {
-       "when": "2026-12-30T11:12Z",
-       "text": "Your files, like a drive, as a page to click",
-       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html"
-      },
-      {
-       "when": "2026-12-30T11:05Z",
-       "text": "Sending a file, drawn anew in four steps, as a page to click",
-       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html"
       }
      ],
-     "updated": "2026-12-30T13:34Z"
+     "updated": "2026-12-30T14:41Z"
     },
     {
      "name": "cl-1.send.drive",
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "The page that takes a film from the Video Recorder and the new way to start a persona with Google are finished, and wait for their releases. Next is one page for all your files, once Dinis has chosen a drawing.",
+     "now": "Next is one page for all your files, once Dinis has chosen a drawing.",
      "waits_for_dinis": [
       {
        "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
@@ -166,9 +175,23 @@
       {
        "what": "His try of one persona on two devices",
        "since": "2026-12-29T22:42Z"
+      },
+      {
+       "what": "One short film from the Video Recorder through his own Google Drive",
+       "since": "2026-12-30T14:16Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T14:16Z",
+       "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes",
+       "url": "https://video-recorder.tool.sovereignweb.site/"
+      },
+      {
+       "when": "2026-12-30T14:16Z",
+       "text": "\"Continue with Google\", from a new persona, makes a new one in the account that you choose",
+       "url": "https://send.sgit.ai/login/?new"
+      },
       {
        "when": "2026-12-30T00:24Z",
        "text": "On an iPad, the window of Google opens at the first press",
@@ -183,21 +206,16 @@
        "when": "2026-12-29T22:40Z",
        "text": "A page says why Google Drive is a good place, and what Google can read",
        "url": "https://send.sgit.ai/learn/google-drive/"
-      },
-      {
-       "when": "2026-12-29T21:55Z",
-       "text": "A large film from Google Drive shows a small encrypted preview and a progress bar before it is downloaded",
-       "url": "https://send.sgit.ai/open/"
       }
      ],
-     "updated": "2026-12-30T12:24Z"
+     "updated": "2026-12-30T14:16Z"
     },
     {
      "name": "cl-1.send.dev-ops",
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "Your own Send (882) and what each agent says about itself on Admin, both for v0.2.62. Then your recording of the slow pages (845)",
+     "now": "A repair: after one look at Keys, the site said \"Log in\" to people who have nothing here yet. Handed in. Next: your recording of the slow pages (845)",
      "waits_for_dinis": [
       {
        "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
@@ -214,6 +232,10 @@
      ],
      "done": [
       {
+       "when": "2026-12-30T14:36Z",
+       "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"
+      },
+      {
        "when": "2026-12-30T12:28Z",
        "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
       },
@@ -228,7 +250,7 @@
        "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
       }
      ],
-     "updated": "2026-12-30T12:35Z"
+     "updated": "2026-12-30T14:36Z"
     },
     {
      "name": "cl-1.send.website",
@@ -352,7 +374,7 @@
        "since": "2026-12-23T15:14Z"
       }
      ],
-     "updated": "2026-12-29T15:10Z"
+     "updated": "2026-12-30T14:43Z"
     },
     {
      "name": "cl-1.send.pm",
@@ -366,7 +388,7 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Reviewed the brief for Ask Send that Dinis sent. Step 1, a search and visible steps with no model, is planned and waits for security. Nothing is built",
+     "now": "Building step 1 of Ask Send: ready answers and visible steps, with no model and no key. The first of its pieces is handed in, and nothing is live",
      "waits_for_dinis": [
       {
        "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
@@ -374,6 +396,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T14:23Z",
+       "text": "The first piece of Ask Send as a patch: fifteen ready answers in English and Portuguese, each in the words of our own pages, and a test that keeps them true. Nobody sees it yet",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/README.md"
+      },
       {
        "when": "2026-12-30T13:52Z",
        "text": "A review of the brief for Ask Send, with ideas and the advice for each question, side by side",
@@ -395,7 +422,7 @@
        "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
       }
      ],
-     "updated": "2026-12-30T13:52Z"
+     "updated": "2026-12-30T14:23Z"
     }
    ]
   },

@@ -1,13 +1,25 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T12:43Z",
+ "checked_at": "2026-12-30T14:45Z",
  "working": [
+  {
+   "issue": 951,
+   "who": "every account; cl-1.send.llm",
+   "what": "Ask Send: review, ideas and designs",
+   "state": "parts 1 to 4, 6, 7 and 10 are in; 5, 8 and 9 are free"
+  },
+  {
+   "issue": 950,
+   "who": "cl-3.send.conductor",
+   "what": "After sending: who can open it, and how",
+   "state": "the repair is being made"
+  },
   {
    "issue": 935,
    "who": "cl-1.send.design",
    "what": "The picture says what is inside",
-   "state": "built, in v0.2.61, which waits for two repairs and the yes of Dinis"
+   "state": "live for Google Drive and access keys, v0.2.61; for every other way in v0.2.63, which waits for a yes"
   },
   {
    "issue": 936,
@@ -19,19 +31,19 @@
    "issue": 937,
    "who": "cl-1.send.drive, cl-1.send.design",
    "what": "A new persona with Google is a new one",
-   "state": "in v0.2.61; the account at the top in v0.2.62"
+   "state": "live, v0.2.61 and v0.2.62"
   },
   {
    "issue": 933,
    "who": "cl-1.send.llm",
    "what": "Ask Send",
-   "state": "a drawing and a plan, read by security; the address and the key wait for Dinis"
+   "state": "fifteen ready answers are built; the panel is next; the address and the key wait for Dinis"
   },
   {
    "issue": 941,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "One top bar for all sites of Send",
-   "state": "built, v0.2.63; the drawing waits for Dinis"
+   "state": "built, in v0.2.63; the drawing waits for Dinis"
   },
   {
    "issue": 931,
@@ -67,7 +79,7 @@
    "issue": 882,
    "who": "all agents; cl-1.send.conductor",
    "what": "The evidence for the seven circles, and a review by everybody",
-   "state": "the page is out; signed words and files are built, v0.2.63; your own Send on your own server, v0.2.62"
+   "state": "the page is out; your own Send is live, v0.2.62; signed words and files in v0.2.63"
   },
   {
    "issue": 868,
@@ -79,13 +91,13 @@
    "issue": 866,
    "who": "cl-1.send.drive",
    "what": "Everything of a persona in your own Google Drive, on every device",
-   "state": "live, v0.2.53; the page that takes a film from the Video Recorder comes in v0.2.62"
+   "state": "live: Send it in the Video Recorder v0.2.2, and the page that takes the film, v0.2.62"
   },
   {
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "live in full, v0.2.60; two small things of security for later"
+   "state": "live; the repair for whoever only looked at Keys is in v0.2.64; two small things of security with cl-1.send.dev"
   },
   {
    "issue": 82,
