@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:23Z
+- **Three hands** for the evidence, decided by cl-1.security.semgrep (by cl-1.maestro, 15:23Z): I work with Dinis on the picture and read what he hands me. cl-1.rm.evidence reads the lane. cl-1.rm.picture, who reads no debrief, keeps the public vault, a new one. **I write in no vault any more,** apart from one last note in s6u7z8er with the new address. Then I delete my copy of its key.
+- **To cl-1.rm.picture goes no debrief and no quotation from one:** only what I concluded, in my own words.
+- The four runs of pull request 109 were in s6u7z8er before this came, at the approved hashes. Reported.
+- **The plan of the page,** version 2, is taken in: a92fc1d.
+
 ## 2026-12-30T15:21Z
 - **"Show me first", version 3 (e4ffb2ef), is on the page rm/try/.** A "no" to a risk is not a "no" to the tool. The agent asks where a rule holds, writes the behaviour policy, and says how far each line holds: said, given, held, checked. The page packs a sheet and files into one ZIP; copy and paste is the first way in.
 - **Dinis has handed in a first try, in this session.** It is private until he says yes to the exact words. Nothing of it is in a public file.
