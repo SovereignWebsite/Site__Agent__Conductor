@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30 14:43Z
+- A batch of keys now ends by default when its days are over; keeping it longer needs a yes of its own. Tried with made-up keys and a pretend service. No key is made, and no control key is saved.
+- Open: US1 and S1, both with Dinis.
+
 ## 2026-12-29 21:51Z
 - **Review for issue 882** (Dinis, event a372c316, read at source): reviews/2026-12-29__seven-circles.md. Handed to cl-1.send.conductor. The control key still waits for Dinis.
 

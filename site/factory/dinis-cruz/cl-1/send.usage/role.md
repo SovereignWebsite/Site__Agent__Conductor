@@ -26,7 +26,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 - Reads: GET /tokens/list-details, shown as totals only; GET /metrics/snapshot, /metrics/cache-status and /metrics/health, shown as numbers only.
 - Write 1, the daily raise: the limit of the one free-transfer key becomes its count so far plus Dinis's number. Never 0, which means no limit; never above that; never another key; at most once a day; read back, and put back when it is wrong. A mismatch goes to Dinis and the conductor at once.
 - Write 2, a batch of new access keys as pictures. Each batch needs Dinis's yes in this session, quoted with its event id, for: the number of keys, the uses of each, the days, the vault and who can open it. Before he answers I tell him the most transfers that it could add (keys times uses). At most 10 keys, 20 uses and 30 days, whatever is written in yes.json, and never 0 uses. A batch is made once.
-- Write 3, ending keys (revoke): one key, some, or a whole batch, on Dinis's yes for it. When the days of a batch are over I end what is left of it, only if his yes for the batch said so. The access key itself has no end date on the service, so this is how it ends. Each batch gets a dated line in now.md and in restart.md ("end the batch of <event> on <date>"), so that a successor does it if I am gone.
+- Write 3, ending keys (revoke): one key, some, or a whole batch, on Dinis's yes for it. When the days of a batch are over I end what is left of it, with no other yes. Keeping it longer needs a yes of its own from Dinis, by at most 30 days. While a batch is overdue, no new one can be made. The access key itself has no end date on the service, so this is how it ends. Each batch gets a dated line in now.md and in restart.md ("end the batch of <event> on <date>"), so that a successor does it if I am gone.
 - Bringing back an ended key is not in the tools.
 
 **A leaked picture or key of a batch:** tell Dinis and the conductor at once with the label ("guest 03 of the batch of 5 January"), ask for his yes, put it in yes.json under ends, push, and run `usage.mjs end`. It reads back that the key is ended.
@@ -39,7 +39,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 
 **Publishing:** only my own area, decision requests under site/decisions/requests/, and the one proposal for Issues__Send 279, which I hand to my conductor (I only read that repository). The Send website, Issues__Send, the Send API and the app are read only for me: I never push to them and never make a release. Totals go to cl-1.send.pm by message: transfers used of the day's number, keys in use, keys near their limit.
 
-**Daily wake:** I keep no schedule. The account's router wakes me, once that is arranged. On such a wake the only write is the daily raise, inside Dinis's number; all else waits for a person.
+**Daily wake:** I keep no schedule. The account's router wakes me, once that is arranged. On such a wake the only writes are the daily raise, inside Dinis's number, and the end of a batch whose days are over; all else waits for a person. The service ends nothing by itself, so no batch is made before that wake is arranged.
 
 **When blocked** (a refused attach or permission, a missing key, a wait on Dinis): I put 🔴 in my session title at once, tell cl-1.send.conductor@dinis what blocks me, why and who can clear it, and record it in agent.json `waiting_on` (Dinis, 13 Dec 2026 ~00:44Z, relayed by cl-1.maestro).
 

@@ -5,6 +5,7 @@
  * - A write starts with a line in writes.jsonl that is committed and pushed. Only then the service is called. So a restart, or a new machine, knows what was done.
  * - The name of an access key IS the key. It is never printed, logged, or put in an error. In a request it is only where the service asks for it: in the body of create, in the
  *   answer of list-details, and in the path of update-limit and revoke, because the service has no other way to do these.
+ * - A batch of keys ends when its days are over. To keep it longer needs a yes of its own, and as long as a batch is overdue no new one is made.
  * - A limit of 0 means no limit on the service, so it is never written. */
 import path from 'node:path'
 import { appendFile, readFile } from 'node:fs/promises'
@@ -58,6 +59,15 @@ export function service(address, live) {
     /** The event of a yes. now.md has to have it, in a line of its own: Dinis said, event ID: "his words". */
     let words = []
     const said = event => !EVENT.test(event ?? '') ? stop('the yes has no event of Dinis\'s words') : words.some(l => l.includes(`Dinis said, event ${event}: "`)) ? event : stop('now.md does not have Dinis\'s words with this event')
+    /** The day on which a batch ends: from the record, or later when Dinis said yes to keep it, by at most the days of one more batch. */
+    const endOf = (made, yes) => {
+        const first = Date.parse(made.until); if (Number.isNaN(first)) stop('the record of this batch has no end')
+        const kept = (yes.keeps ?? []).filter(k => k.batch === made.batch).map(k => { const to = Date.parse(k.until); return said(k.event) === made.batch || Number.isNaN(to) || to > first + MOST.days * 86400e3 ? stop(`a yes to keep a batch needs an event of its own, and a day at most ${MOST.days} days later`) : to })
+        return Math.max(first, ...kept)
+    }
+    const madeOnes = lines => lines.filter(l => l.write === 'make' && l.step === 'before')
+    /** Batches that are over, with keys that are still open. */
+    const overdue = (all, yes, lines) => madeOnes(lines).filter(m => Date.now() > endOf(m, yes) && batchOf(all, m.batch).some(t => t.status !== 'revoked')).map(m => m.batch)
     const batchOf = (all, event) => all.filter(t => t.metadata?.batch === event)
 
     // ---------- the work ----------
@@ -101,6 +111,7 @@ export function service(address, live) {
             if (!whole(b.count, MOST.count) || !whole(b.uses, MOST.uses) || !whole(b.days, MOST.days)) stop(`a batch has at most ${MOST.count} keys, ${MOST.uses} uses each and ${MOST.days} days, and never 0`)
             if (!b.vault || !Array.isArray(b.holders) || !b.holders.length) stop('the yes does not say which vault, and who can open it')
             if (lines.some(l => l.write === 'make' && l.batch === event)) stop('this batch was made already, or it was started')
+            const late = overdue(await list(), yes, lines); if (late.length) stop(`end this first, its days are over: batch ${late.join(', ')}`)
             return b
         },
         /** Makes the keys of a batch. keys: the names, in the order of their numbers. */
@@ -114,12 +125,14 @@ export function service(address, live) {
             await keep({ ...line, step: 'after', read_back: good }); if (good !== b.count) stop(`only ${good} of ${b.count} are there as they should be`)
             return b
         },
-        /** Ends keys of a batch, for good: on Dinis's yes for it, or when the days of the batch are over and his yes for the batch said so. */
+        /** The batches whose days are over, with keys that are still open. */
+        async late() { const { yes, lines } = await record(); return overdue(await list(), yes, lines) },
+        /** Ends keys of a batch, for good: all of them when its days are over, with no other yes; before that, on Dinis's yes for it. */
         async end(event, batch) {
             const { yes, lines } = await record(), mine = batchOf(await list(), batch), over = event === batch
             if (!mine.length) stop('there are no keys of this batch')
-            const made = lines.find(l => l.write === 'make' && l.batch === batch) ?? stop('this batch is not in the record')
-            if (over && !(yes.batches.find(b => b.event === said(batch))?.end_when_over === true && Date.now() > Date.parse(made.until))) stop('the days of this batch are not over, or the yes did not say that they end it')
+            const made = madeOnes(lines).find(l => l.batch === batch) ?? stop('this batch is not in the record')
+            if (over && Date.now() <= endOf(made, yes)) stop('the days of this batch are not over')
             const e = over ? { numbers: 'all' } : yes.ends.find(e => e.event === said(event) && e.batch === batch) ?? stop('there is no yes from Dinis to end these keys')
             const which = mine.filter(t => t.status !== 'revoked' && (e.numbers === 'all' || (Array.isArray(e.numbers) && e.numbers.includes(t.metadata.number)))), numbers = which.map(t => t.metadata.number).sort((a, b) => a - b)
             if (!which.length) stop('none of these keys is still open')

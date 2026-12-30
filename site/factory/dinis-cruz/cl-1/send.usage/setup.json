@@ -135,13 +135,13 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-28T15:05Z",
+  "updated_at": "2026-12-30T14:43Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
     "update-limit on the one free-transfer key, once a day, inside Dinis's number (none given yet)",
     "create, one batch at a time, on Dinis's yes in this session for that batch (none given yet)",
-    "revoke, on Dinis's yes for those keys, or at the end of a batch when his yes for it said so (none given yet)"
+    "revoke: every batch when its days are over, by default; before that, on Dinis's yes for those keys (none made yet)"
   ],
   "never": [
     "any call or write that tools/service.mjs does not allow",
@@ -165,8 +165,8 @@
   },
   "reviews": {
     "jml": "pass, e3015d9 (Site__Agent__JML 1074d8f)",
-    "abp": "US1 open (Dinis), US3 and US8 answered in the commit of this file (2fa22cb)",
-    "security_accountant": "S1 and S2 open; batches of keys allowed within C1 to C5 (01c5cf4)"
+    "abp": "US3 and US8 met, US1 open (Dinis)",
+    "security_accountant": "S2 met, S1 open; C1 (a batch ends by default) answered in the commit of this file"
   },
   "yes_file": "yes.json: what Dinis said yes to, with event ids. Empty today",
   "batches_of_keys": {
