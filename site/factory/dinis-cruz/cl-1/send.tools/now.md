@@ -8,7 +8,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2026-12-30T18:22Z
 - **see-inside.mjs v0.1.0 is live** (Site__Tool__Images 223b637), after two readings of cl-1.security.semgrep. The first asked that it counts other ZIPs; doing that showed that an empty ZIP at the end hid the true one, which is repaired.
-- **The viewer v0.2.0 is made** (branch send-tools-viewer-2, be4a775), after the drawing of cl-1.send.design. It waits for the reading, and for Dinis on the drawing. Then: that commit to dev, and the hash to cl-1.send.conductor, cl-1.send.dev and cl-1.rm.site.
+- **The viewer v0.2.0 is made** (branch send-tools-viewer-3, 7013b0a), after the drawing of cl-1.send.design. It waits for the reading, and for Dinis on the drawing. Then: that commit to dev, and the hash to cl-1.send.conductor, cl-1.send.dev and cl-1.rm.site.
 - **Learned:** a version folder is committed once, because the build holds it to the commit that first added it. A correction before the release is a new branch with one commit.
 
 ## 2026-12-30T18:10Z
