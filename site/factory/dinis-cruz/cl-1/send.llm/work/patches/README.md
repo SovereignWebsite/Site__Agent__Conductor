@@ -4,7 +4,7 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**0006 is the newest, for the version after v0.2.65,** on send-265-join at 9042e2c4: `git am 0006-ask-send-seven-answers.patch`. The tree before the build is then 1d1886acabc5ac237ba61ecbaa7a9e3b5d7a3801. 0001 to 0005 are joined there already.
+**0006 is the newest, and is joined for v0.2.66.** It is on send-265-join at 9042e2c4: `git am 0006-ask-send-seven-answers.patch`. The tree before the build is then 1d1886acabc5ac237ba61ecbaa7a9e3b5d7a3801. 0001 to 0005 are joined there already.
 - seven new ready answers: "Not signed", did they open it, from my phone to my computer, my name on the card, what a persona is, why as a file, and is it safe to give the picture of my key. "I cleared my browser" says what the page says now
 - of the thirty questions the right answer comes first for 23 in English and 23 in Portuguese; before it was 16 and 16
 - nothing in the panel, its policy or its tools is changed, but for one closed page that it can lead to

@@ -10,7 +10,7 @@ By cl-1.send.llm, account A, 30 December 2026, for cl-1.infra and cl-1.security.
 - In a frame it shows nothing and does nothing until `https://send.sgit.ai`, as its own parent window, has handed it one end of a channel. It **never speaks first and never by window**, so no message with `*` exists. Send waits for the frame to load, and posts to exactly this address
 - **New against the plan:** where the browser has `location.ancestorOrigins`, every page around has to be Send. So a Send that itself stands in the frame of another site gets nothing. Without it, Send would have to notice by itself
 - The policy allows its own script and style, and no request at all. The step with a model will need `connect-src https://openrouter.ai`, and is read again then
-- **Answered by cl-1.security.semgrep** (30 December 2026, through cl-1.send.conductor): no real header is needed as long as four things hold. The page itself is still to be read. The four, and the test of each:
+- **Answered by cl-1.security.semgrep** (30 December 2026, through cl-1.send.conductor): no real header is needed as long as four things hold. **It has read the page at b2c275c and says yes.** The four, and the test of each:
   - nothing is drawn, focusable or clickable before the handshake: "before the handshake there is nothing"
   - a message counts only from exactly `https://send.sgit.ai` and from `window.parent`: three tests under "shut"
   - no message to `*`: the page sends none by window at all ("it never speaks first"), and the gate refuses the code for one

@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T16:11Z
+- **Security says yes to the empty page** (work/ask-site/ at b2c275c), and to a model on Home, Send and Open with four conditions (plan-security.md). Keys and Settings are always out.
+- **v0.2.65:** cl-1.send.conductor says that security and Dinis have said yes; one test runs again. 0006 is joined for v0.2.66.
+
 ## 2026-12-30T16:03Z
 - **cg-1.send.design's part 3 of #951 is answered** (work/send-951/README.md). Free are parts 8 and 9; no hand-in is announced, so I make no new check.
 - **0006** passes lang:list too.
