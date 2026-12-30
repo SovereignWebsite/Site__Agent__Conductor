@@ -4,7 +4,14 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**0004 is the newest, on send-265-join at 09017301**: `git am 0004-ask-send-clear-questions.patch`. The tree before the build is then 2efb85904613956156ba4017511d1d643f50c902. 0001 to 0003 are joined there already. It holds the three points of cl-1.send.design, who used step 1:
+**0005 is the newest, on send-265-join at 4f19b23b**: `git am 0005-ask-send-portuguese-and-keys.patch`. The tree before the build is then 6adb0d1b3448ed724ce20e00d57740212f4fb52b. 0001 to 0004 are joined there already.
+- **No Portuguese stands in the code of Ask Send any more.** What it quotes from a page is put together by the build out of the words of that page (`quote` in tools/lang.py), so a changed translation changes the answer too, and the build stops when a sentence is gone. Its own words, such as its questions and buttons, are in `website/lang/pt/ask.json`. Every word came out the same as before
+- **The condition of cl-1.security.semgrep for step 1:** Home, Send, Open, Keys and Settings are marked `holds`, because a key, a passphrase or backup words can be typed there. The test finds these pages by itself, in the HTML and in the code that a page can load. When the policy of the panel, its frame, the page beside it or a tool can reach anything, the test is red until `REACHES` is true, and then there is no panel on those five
+- **To decide before the step with a model:** by that condition Ask Send with a model would not stand on Send and on Open, where people need it most. That is a question for security and then for Dinis
+
+Checked at 4f19b23b: ask 19, ask_panel 15, the gate. Checked at 90cf36c4: also policy 70 and lang:list.
+
+**0004, on send-265-join at 09017301**: `git am 0004-ask-send-clear-questions.patch`. The tree before the build is then 2efb85904613956156ba4017511d1d643f50c902. 0001 to 0003 are joined there already. It holds the three points of cl-1.send.design, who used step 1:
 - a clear question is answered at once, and "Not that? These may fit:" stands under it. Of the thirty questions 11 in English and 11 in Portuguese get their answer so, and none gets the answer to another question. The rest get the list, as before
 - only the newest question has choices. The button that was pressed stays until the next question, so that the focus does not move by itself (cg-2.send.conductor)
 - the words in the box fit at 320 pixels, and the button for the size stands in the row of the tabs. So the frame can no longer ask for the whole screen, only the page's own button can

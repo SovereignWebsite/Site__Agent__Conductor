@@ -6,6 +6,12 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:40Z
+- **Security said yes to step 1,** with one condition, which is pinned by a test in 0005: no panel that can reach anything on a page where a key, a passphrase or backup words can be typed.
+- **Open question from it:** those pages are Home, Send, Open, Keys and Settings. So a version with a model would miss Send and Open.
+- **Security on ask.send.sgit.ai:** no real header is needed, with four conditions (work/ask-site/). One test for each is to be made plain.
+- **Dinis asked if it is live:** no. Told what is missing.
+
 ## 2026-12-30T15:26Z
 - **The general part for OpenRouter is ready** as a patch for Site__Tool__LLM (work/openrouter/): 19 tests with made-up answers. No real key, no real model, no cost.
 - **Found:** OpenRouter tells the limit and the end of a key, so a page can refuse a key without a limit. And to stop an answer does not stop the cost at every provider.
