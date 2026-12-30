@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T11:25Z
+- **From Dinis, 30 December, in this session:** "can you wire up the feedback lane (and side bar) to https://send.sgit.ai/admin/ so that I can use to provide answers to https://send.sgit.ai/admin/decisions/ (I should be able to send messages to you here)"; "the timeline page and feature is great, we just need to make it usable"; and that all agents use Admin more, with an agent for the feedback lane (passed to cl-1.send.conductor). Before that: "Close the gaps", for #882.
+- **0067:** answers beside the question, words to one agent, and the timeline anew. The gate and five suites are green. Waits for cl-1.security.semgrep.
+- **Next:** a command that builds Send for one's own address (#882), its test and its page.
+- **Compacted** once since the last entry; 739,535 of 1,000,000 tokens after it, by get_session. Cost so far, estimated by get_session: 260.75 US dollars.
+
 ## 2026-12-29T21:52Z
 - **#882, the review of the article about seven circles,** at Dinis's word (event a372c316, read in the session of cl-1.send.conductor): https://github.com/SovereignWebsite/Issues__Send/issues/882#issuecomment-8201052563
 - **Tried:** our server from PyPI and our site from its repository run on a machine of one's own; the site builds the same, byte for byte. Three things stand in the way of a stranger: no page that says how, the server is a setting of each browser, and the picture sends people to send.sgit.ai.
