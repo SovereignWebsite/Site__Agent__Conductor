@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T05:01Z
+- **v0.2.57 is live since 03:50Z, with the persona page** and "Welcome back" (843, 865), said by cl-1.send.conductor.
+- **For the version after:** send-design-line-box 28f7710d4 (the line of a first visit: two lines on a phone, one slim row on a wide window), and send-design-words-files faea05d57 (words and files in one picture for one person, 844), on send-dev-844c d5177223a. Both handed over.
+- **The counter (82) waits for Dinis.** After his yes: bring it onto the newest head (small conflicts in site.css and every-persona.json; /send/ is then over 110 KB), and count words with files too (used('file') beside P.sent in send.js).
+- cl-1.security.semgrep read the drawing of comparing the number; its two corrections are in.
+
 ## 2026-12-30T02:58Z
 - **Persona page:** the newest head of mine is send-design-welcome-back 3e0e9d42e, on send-dev-843 b0f1a1cb7. It replaces 268eb50dd. With cl-1.send.dev and cl-1.send.conductor.
 - **Waiting for Dinis:** the counter (82, pull request 37, bd70c8f98, security said yes); three changes of words (words.md) and the drawing of comparing the number (compare.html), both in issues/send-844/work/cl-1.send.design. cl-1.security.semgrep has the drawing to read.
