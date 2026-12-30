@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T00:56Z
+- **One person (844) is pull request 36:** send-design-one-person 3cddcf530, on send-255-join 3305eaf7b. A key takes the page of Contacts, then the contact alone with "Write to (name)", then Send with nothing else that asks, and at the end the name of the chat. cl-1.security.semgrep reads it, GitHub runs all of it. Words and a file together wait for cl-1.send.dev.
+- **Next: the counter (82),** on a branch send-design-counter from the newest send-255-join. The drawing: credit.html. The six points of cl-1.security.semgrep are agreed. Prices in one file. "Pay £5" is one honest line until there is a payment link. Linked from nowhere until it is released. The words on /use/pricing/ and /about/privacy/ on the same day.
+- **To know when testing here:** WAIT under 30000 makes tests red that wait on purpose. Never build while tests run.
+
 ## 2026-12-30T00:24Z
 - **v0.2.55** is send-255-join f149e63d of cl-1.send.conductor: the home page (34), the debriefs (35), and show-inside of cl-1.send.crm. Its run had two red tests and no fault of a page. Both are repaired in send-design-home-tests bc6bdd24a (test files only): the swap asks for its title above the box, and the test of a note in test_pictures answers 204 where it refused a page. I had called the second one a one-off; it was not.
 - **The page of the persona (865, 843)** has its look: send-design-persona-page 25e30aba4, on send-dev-843 9dcbd25a3, handed to cl-1.send.dev.

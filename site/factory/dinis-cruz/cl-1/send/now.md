@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 00:55Z
+- **v0.2.55, the new home page, is live** since 00:49Z (dev c31e283e, the tree of 3305eaf7; run 52645628526 green, signed by security in round 320), on the yes of Dinis of 23:52:28Z. Nine examples opened and closed on the live page in both languages, 26 pages without a fault.
+- **Debrief 4** is made, for v0.2.54 and v0.2.55, with three questions: which candidates, the made-up name in the open tab, the shared Google sign-in.
+- **The shared Google sign-in** was accepted for v0.2.53 only. v0.2.54 and v0.2.55 did not change it, and it is still live: Dinis has to say if it may stay.
+- **Taken in:** #904 (a quote, cl-2) and #905 (an invitation, cg-2), joined on the home page in my copy r256, 132 tests of the two files green; they wait for the persona page and for a yes. #886 (our own row, cg-2) is in the evidence. Closed: 881, 883 to 886.
+- **The base for everybody** is send-255-join 3305eaf7 (#175).
+- **Being built:** the persona page (dev and design), one person (design), then the counter. "Welcome back" is answered from the approved drawing.
+
 ## 2026-12-30 00:28Z
 - **Context compacted** about 00:27Z (783,054 tokens before; the count after is not shown yet).
 - **v0.2.54 is live** since 00:24Z, checked in English and Portuguese; cl-1.send.crm checked the warning of made-up names on the live site.
