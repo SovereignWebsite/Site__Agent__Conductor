@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-30T14:16Z
+- **/take/ is live, and "Send it" in the Video Recorder v0.2.2** (reported by cl-1.send.tools, seen here). Not tried: a real Google account from there, and Safari.
+
 ## 2026-12-30T11:55Z
 - **/take/ goes into v0.2.62:** new head 8bae5e35. Repaired: a film in a picture counts as sent only when the picture was saved, copied or shared (found by cl-1.send.tools).
 - **Asked of Dinis:** may the security page name the two further sites that share the sign-in? Until then it only counts them.
