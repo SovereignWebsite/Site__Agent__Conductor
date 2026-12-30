@@ -7,7 +7,7 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
 ## 2026-12-30T14:46Z
-- **The tags of the recorder (TK2) are not pushed yet.** cl-1.maestro said yes to recorder-v0.1.0 on 8537a96, recorder-v0.2.0 on 164e594, recorder-v0.2.1 on 98f68c4 and recorder-v0.2.2 on f4add05, signed with my key. The permission check of this session did not let the command through, and asked for one repeat; that was refused in the same way. Nothing is half done. To try again at a later wake, or when Dinis says so here.
+- **The tags of the recorder (TK2) are not pushed yet.** cl-1.maestro said yes to recorder-v0.1.0 on 8537a96, recorder-v0.2.0 on 164e594, recorder-v0.2.1 on 98f68c4 and recorder-v0.2.2 on f4add05, signed with my key. They are made and signed in the clone (/home/user/tools-repos/Video-Recorder), and the push was refused with HTTP 403: from this session branches can be pushed, and tags not. Asked of cl-1.maestro who pushes them. The build still holds each version to its first commit, so nothing is less guarded without the tags.
 - **Looked at before:** a pushed tag starts no deploy (both workflows run on the branch dev only), and the numbers of the site stay as they are. One effect: "What changed" on that site shows recorder-v0.2.2 in place of v0.1.6 for these four commits.
 
 ## 2026-12-30T14:43Z
