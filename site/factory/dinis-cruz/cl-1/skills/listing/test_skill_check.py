@@ -2,6 +2,7 @@
 import json, os, subprocess, sys, tempfile, unittest
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import skill_check as s
+REF = "https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/" + "b" * 40 + "/case-studies/skills/demo-1.0.0.json"
 GOOD = '---\nname: demo\ndescription: "Counts the words of a text. Use it for: a text."\nlicense: Apache-2.0\nmetadata:\n  version: "1.0.0"\n---\n\n# Demo\n\nRun `wc -w`.\n'
 
 class T(unittest.TestCase):
@@ -40,12 +41,18 @@ class T(unittest.TestCase):
     def one(self, **more):
         h = s.check(self.d)["hash"]; at = "2026-12-30T00:00Z"
         d = {"v": 1, "status": "draft", "name": "demo", "version": "1.0.0", "in_one_line": "x", "made_by": "x", "kept_by": "x", "licence": {"name": "Apache-2.0", "read_at_source": "yes"}, "from": {"address": "x", "commit": "x"}, "get": {"address": "x/1.0.0/"}, "works_with": "x", "hash": {"method": s.METHOD, "sha256": h},
-             "asks_for": {k: [] for k in s.ASKS}, "limits": [], "not_checked": [], "sources": [], "log": [{"at": at, "who": "x", "did": "x", "result": "x"}], "checks": [{"kind": "security-reading", "at": at, "who": "cl-1.security.semgrep@dinis", "what": "x", "result": "yes", "reference": "x", "of_sha256": h}], **more}
+             "asks_for": {k: [] for k in s.ASKS}, "limits": [], "not_checked": [], "sources": [], "log": [{"at": at, "who": "x", "did": "x", "result": "x"}], "checks": [{"kind": "security-reading", "at": at, "who": "cl-1.security.semgrep@dinis", "what": "x", "result": "yes", "reference": REF, "key": "sha256:" + "a" * 16, "of_sha256": h}], **more}
         f = os.path.join(self.t.name, "l.json")
         with open(f, "w") as o: json.dump(d, o)
         return s.listing(f, self.d)[1]
     def test_listing(self): self.assertEqual(self.one(status="listed"), [])
     def test_listed_without_reading(self): self.assertTrue(any("no security reading" in x for x in self.one(status="listed", checks=[])))
+    def test_another_reader(self):
+        h = s.check(self.d)["hash"]; c = {"kind": "security-reading", "at": "2026-12-30T00:00Z", "who": "cl-1.security.semgrep@dinis", "what": "x", "result": "yes", "reference": REF, "key": "sha256:" + "a" * 16, "of_sha256": h}
+        self.assertEqual(self.one(status="listed", checks=[c]), [])
+        for k, v in (("who", "cl-1.security.semgrep@dinis.example"), ("key", ""), ("reference", REF.replace("b" * 40, "dev")), ("of_sha256", "0" * 64), ("result", "no")):
+            self.assertTrue(any("no security reading" in x for x in self.one(status="listed", checks=[{**c, k: v}])), k)
+    def test_overrides(self): self.assertTrue(any("set aside" in x for x in self.one(status="listed", asks_for={**{k: [] for k in s.ASKS}, "overrides": ["line 3"]})))
     def test_off_after_any_change(self):
         self.assertEqual(self.one(status="listed"), []); f = os.path.join(self.t.name, "l.json"); self.put("SKILL.md", GOOD + "\n"); self.assertTrue(any("another hash" in x for x in s.listing(f, self.d)[1]))
     def test_words(self): self.assertTrue(any("'safe'" in x for x in self.one(in_one_line="A safe skill")))

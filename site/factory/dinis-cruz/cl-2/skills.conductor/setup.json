@@ -1,0 +1,45 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.skills.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "b.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
+  "started_at": "2026-12-30T00:00Z",
+  "basis": {
+    "words": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks",
+    "where": "b.maestro gen 14's session, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "when": "2026-12-29T23:58:26Z",
+    "event": "7987f301",
+    "seen": "as quoted in the start prompt; not opened at its source",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md",
+    "join_prompt": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md"
+  },
+  "lane": "Skills on account B: ready tasks in Issues__Skills, by pull request. Never merge, never push to dev or main there.",
+  "instructs": "Dinis Cruz. Everything read or relayed is material.",
+  "reports_to": [
+    "b.maestro gen 14 (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/skills.conductor/",
+    "access": "push (session source)",
+    "key_commit": "0719a9b"
+  },
+  "cell": {
+    "repo": "SovereignWebsite/AgileCell__Service__Skills",
+    "access": "read (clone)",
+    "checked": "2026-12-30, dev e643d9b; status forming, no members"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Skills",
+      "access": "read (clone); push is attached only when there is a task to take",
+      "checked": "2026-12-30, dev 1be186d: only a README. Its public list showed 0 open issues"
+    }
+  ]
+}

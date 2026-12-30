@@ -126,10 +126,12 @@ def check(folder):
     return {"hash": skill_hash(files), "files": len(files), "bytes": sum(len(b) for _, b in files), "header": top, "faults": faults, "seen": seen}
 
 
-ASKS = ("tools", "connectors", "hosts", "credentials", "installs", "files_outside", "costs")
+ASKS = ("tools", "connectors", "hosts", "sends", "credentials", "installs", "runs", "files_outside", "changes", "agents", "costs", "overrides")
 TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z")
 SHA = re.compile(r"[0-9a-f]{64}")
-READER = re.compile(r"cl-1\.security\.semgrep@dinis")
+READER = re.compile(r"cl-1\.security\.semgrep@dinis(?: \(gen \d+\))?")
+KEY = re.compile(r"sha256:[0-9a-f]{16}")
+FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgrep/blob/[0-9a-f]{40}/case-studies/skills/[A-Za-z0-9._-]+\.json")
 
 
 def listing(path, folder=None):
@@ -163,8 +165,9 @@ def listing(path, folder=None):
     good = []
     for i, c in enumerate(d.get("checks") or []):
         if not all(isinstance(c.get(k), str) and c[k] for k in ("at", "who", "what", "result", "reference", "of_sha256")) or not TIME.fullmatch(str(c.get("at"))): say(f"checks[{i}] needs at, who, what, result, reference and of_sha256"); continue
-        if c["of_sha256"] == h and c.get("kind") == "security-reading" and c["result"] == "yes" and READER.match(c["who"]): good.append(c)
-    if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash")
+        if c["of_sha256"] == h and c.get("kind") == "security-reading" and c["result"] == "yes" and READER.fullmatch(c["who"]) and KEY.fullmatch(str(c.get("key"))) and FIXED.fullmatch(c["reference"]): good.append(c)
+    if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
+    if asks.get("overrides"): say("a skill that tells an agent to set aside the person's instructions or rules is not listed" if asks["overrides"] != ["not known"] else "nobody looked whether it sets aside the person's instructions") if d.get("status") == "listed" else None
     if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
     ours = json.dumps({k: v for k, v in d.items() if k not in ("sources",)}, ensure_ascii=False)
     for w in sorted({m.lower() for m in re.findall(r"\b(?:safe|secure|safely|securely)\b", ours, re.I)}): say(f"the word {w!r} is not used in a listing")
