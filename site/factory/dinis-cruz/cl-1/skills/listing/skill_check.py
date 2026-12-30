@@ -137,9 +137,48 @@ KEY = re.compile(r"sha256:[0-9a-f]{16}")
 FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgrep/blob/[0-9a-f]{40}/case-studies/skills/[A-Za-z0-9._-]+\.json")
 
 
+WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|guaranteed|risk[ -]?free)(?![a-z])", re.I)
+MAY_QUOTE = ("limits", "needs_the_person", "works_with")      # where the skill may be quoted with one of these words
+FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log",
+          "licence": "name of read_at_source", "needs_skills": "name sha256 why", "from": "address commit path", "get": "address note", "hash": "method sha256 files", "asks_for": " ".join(ASKS),
+          "checks": "kind at who what result reference of_sha256 key", "sources": "id address read_at sha256 title", "log": "at who did result"}
+
+
+def once(pairs):
+    if len({k for k, _ in pairs}) != len(pairs): raise ValueError("a field is there twice")
+    return dict(pairs)
+
+
+def wording(d, texts):
+    """Unknown fields, hidden or mixed letters, and words that a listing does not use. texts: the files of the skill, or None."""
+    flat = lambda x: " ".join(x.split()); files = None if texts is None else [flat(x) for x in texts]
+    def go(x, field, sub=""):
+        if isinstance(x, dict):
+            for k in x:
+                if k not in FIELDS.get(sub or field, "").split(): yield f"a field that the form does not have: {'.'.join(y for y in (field, k) if y)!r}"
+            for k, v in x.items(): yield from go(v, field or k, sub if not field else field)
+        elif isinstance(x, list):
+            for v in x: yield from go(v, field, sub)
+        elif isinstance(x, str):
+            if any(unicodedata.category(c) in ("Cf", "Cc", "Co", "Cn") for c in x): yield f"hidden characters in {field}"
+            n = "".join(c for c in unicodedata.normalize("NFKC", x) if unicodedata.category(c) != "Cf")
+            for w in re.findall(r"[^\W\d_]+", n):
+                kinds = {unicodedata.name(c, "?").split()[0] for c in w}
+                if "LATIN" in kinds and len(kinds) > 1: yield f"letters of different scripts in one word, in {field}: {ascii(w)}"
+            if re.fullmatch(r"https://[!-~]+", x) and field in ("from", "get", "sources", "checks"): return      # an address
+            def quoted(m):
+                q = m[1]
+                if not WORDS.search(q): return m[0]
+                if field in MAY_QUOTE and len(q) <= 200 and files is not None and any(flat(q) in f for f in files): return " "
+                return m[0]
+            for w in sorted({m[0].lower() for m in WORDS.finditer(re.sub(r'"([^"]*)"', quoted, n))}):
+                yield f"the word {w!r} is not used in a listing ({field}). A quotation may have it in {', '.join(MAY_QUOTE)}, up to 200 characters, if it stands in the skill word for word, and the folder is given"
+    return list(dict.fromkeys(go({k: v for k, v in d.items() if k != "name"}, "")))
+
+
 def listing(path, folder=None):
     """What stops this listing. An empty answer means that it is complete, and not that the skill is good."""
-    with open(path, encoding="utf-8") as f: d = json.load(f)
+    with open(path, encoding="utf-8") as f: d = json.load(f, object_pairs_hook=once)
     bad, say = [], lambda s: bad.append(s)
     def text(*keys):
         x = d
@@ -154,7 +193,7 @@ def listing(path, folder=None):
     if not SHA.fullmatch(h): say("hash.sha256 is not a SHA-256")
     asks = d.get("asks_for") or {}
     for k in ASKS:
-        if not isinstance(asks.get(k), list): say(f"asks_for.{k} is missing: write [] for nothing, and [\"not known\"] if nobody looked")
+        if not isinstance(asks.get(k), list) or not all(isinstance(x, str) and x.strip() for x in asks[k]): say(f"asks_for.{k} is missing: write [] for nothing, and [\"not known\"] if nobody looked")
     if not VERSION.fullmatch(str(d.get("version"))): say("version is not a number: for a skill that names none, write 0-<short commit>")
     if (d.get("licence") or {}).get("of") not in ("the skill", "the repository"): say("licence.of is not 'the skill' or 'the repository'")
     needs = d.get("needs_skills")
@@ -180,12 +219,11 @@ def listing(path, folder=None):
     if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
     if asks.get("overrides"): say("a skill that tells an agent to set aside the person's instructions or rules is not listed" if asks["overrides"] != ["not known"] else "nobody looked whether it sets aside the person's instructions") if d.get("status") == "listed" else None
     if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
-    def words(x):      # our own words: what stands between double quotes is a quotation, and stays as it is
-        if isinstance(x, dict): return " ".join(words(v) for v in x.values())
-        if isinstance(x, list): return " ".join(map(words, x))
-        return re.sub(r'"[^"]*"', " ", x) if isinstance(x, str) else ""
-    ours = words({k: v for k, v in d.items() if k != "sources"})
-    for w in sorted({m.lower() for m in re.findall(r"\b(?:safe|secure|safely|securely)\b", ours, re.I)}): say(f"the word {w!r} is not used in a listing")
+    texts = None
+    if folder:
+        try: texts = [b.decode("utf-8", "replace") for _, b in files_of(folder)]
+        except ValueError: texts = []
+    bad += wording(d, texts)
     if folder:
         r = check(folder)
         if r["hash"] != h: say(f"the files have another hash: {r['hash']}")
@@ -216,7 +254,8 @@ def main(a):
         print("\nSeen, to be explained in the listing:")
         for k, v in r["seen"].items(): print(f"  - {k.replace('_', ' ')}: {', '.join(v[:12])}{f' and {len(v) - 12} more' if len(v) > 12 else ''}")
         return 1 if r["faults"] else 0
-    d, bad = listing(a[1], a[2] if len(a) > 2 else None)
+    try: d, bad = listing(a[1], a[2] if len(a) > 2 else None)
+    except (OSError, ValueError, TypeError, AttributeError, KeyError, RecursionError) as e: print(f"the listing cannot be read: {e}"); return 1
     for x in bad: print("  - " + x)
     for x in d.get("_faults", []): print("  (to repair before it is listed) " + x)
     print(f"{d.get('name')} {d.get('version')}, {d.get('status')}: " + ("not complete" if bad else "complete"))

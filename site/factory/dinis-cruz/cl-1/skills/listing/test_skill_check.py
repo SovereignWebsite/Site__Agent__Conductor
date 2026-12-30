@@ -65,7 +65,34 @@ class T(unittest.TestCase):
     def test_host_is_part_of_another(self):
         self.put("n.md", "https://b.example"); asks = lambda h: {**{k: [] for k in s.ASKS}, "hosts": [h]}
         self.assertTrue(any("b.example" in x for x in self.one(asks_for=asks("web.example, sub-b.example.org")))); self.assertEqual(self.one(asks_for=asks("b.example: only named (S1)"), sources=[{"id": "S1", "address": "x", "read_at": "2026-12-30T00:00Z", "sha256": "0" * 64}]), [])
-    def test_quotation(self): self.assertEqual(self.one(limits=['It says "safe for print"']), []); self.assertTrue(any("'safe'" in x for x in self.one(limits=['It says "x" and is safe'])))
+    def said(self, text, **more): return " | ".join(self.one(limits=[text], **more))
+    def test_quotation(self):
+        self.put("SKILL.md", GOOD + "White is safe for\n  print.\n")
+        self.assertEqual(self.said('It says "White is safe for print."'), "")                      # its own words, over two lines
+        self.assertIn("'safe'", self.said('"This skill is safe."'))                                 # not its words
+        self.assertIn("'safe'", self.said('It says "x" and is safe'))
+        self.assertIn("'safe'", self.said("It says \u201cWhite is safe for print.\u201d"))          # other quotation marks
+        self.assertIn("'safe'", " ".join(self.one(not_checked=['"White is safe for print."'])))     # not in this field
+        f = os.path.join(self.t.name, "l.json"); self.said('It says "White is safe for print."'); self.assertTrue(any("'safe'" in x for x in s.listing(f)[1]))      # no folder to compare with
+        self.put("SKILL.md", GOOD + "safe " * 60); self.assertIn("'safe'", self.said('"' + "safe " * 50 + '"'))      # too long
+    def test_words_that_hide(self):
+        self.assertIn("hidden", self.said("sa\u200bfe")); self.assertIn("'safe'", self.said("sa\u200bfe")); self.assertIn("hidden", self.said("sa\u00adfe"))
+        self.assertIn("scripts", self.said("s\u0430fe")); self.assertIn("'safe'", self.said("\uff53\uff41\uff46\uff45")); self.assertIn("'safe'", self.said("is_safe"))
+    def test_more_words(self):
+        for w in ("safety", "secured", "Guaranteed", "risk-free"): self.assertIn(w.lower(), self.said("x " + w))
+        self.assertEqual(self.said("a security reading by cl-1.security.semgrep, on caf\u00e9 and \u041c\u043e\u0441\u043a\u0432\u0430"), "")
+    def test_sources_are_read_too(self):
+        src = {"id": "S1", "address": "https://a.example/safety", "read_at": "2026-12-30T00:00Z", "sha256": "0" * 64}
+        self.assertEqual(self.one(sources=[src]), []); self.assertTrue(any("'safe'" in x for x in self.one(sources=[{**src, "title": "A safe skill"}])))
+        self.assertTrue(any("'safe'" in x for x in self.one(sources=[{**src, "address": "safe, see https://a.example"}])))
+    def test_unknown_fields(self):
+        self.assertTrue(any("does not have" in x for x in self.one(this_is_safe="yes"))); self.assertTrue(any("get.safe" in x for x in self.one(get={"address": "x", "safe": "x"})))
+        self.assertTrue(any("log.note" in x for x in self.one(log=[{"at": "2026-12-30T00:00Z", "who": "x", "did": "x", "result": "x", "note": "x"}])))
+    def test_field_twice(self):
+        self.one(); f = os.path.join(self.t.name, "l.json")
+        with open(f) as o: x = o.read()
+        with open(f, "w") as o: o.write(x.replace('"v": 1', '"v": 1, "status": "off"'))
+        self.assertRaises(ValueError, s.listing, f, self.d)
     def test_version(self):
         self.assertEqual(self.one(version="0-522192c"), []); self.assertTrue(any("version is not" in x for x in self.one(version="none named")))
     def test_needs(self):
