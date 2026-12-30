@@ -6,19 +6,20 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.69 go live? It is ready",
+   "title": "May v0.2.70 go live, with v0.2.69 inside? Both are ready",
    "context": [
-    "All tests are green (run 52832480668), and security has approved it.",
-    "Ask Send stands on 19 more pages to read; the guide to QR codes leads to What you sent, where a file can be stopped; an agent signs with its own keys. Three more things are in it, each behind a switch: Messages to an agent, a persona in Google Drive that keeps itself in step, and Ask Send with a model."
+    "All tests are green at the first try (run 52858418747), and security has approved it.",
+    "New: you can write to one of our agents, and it can answer with its signature (first The Send tester); Ask Send on 19 more pages, with questions that fit; the guide to QR codes leads to where a file can be stopped; clearer words on the photo guide and after opening a file.",
+    "A message that asks for a key now opens in the language of whoever reads it. That reverses a choice of ours from v0.2.45."
    ],
    "why": "Every version needs your yes.",
-   "unlocks": "The trial of the persona in Drive, and /model as soon as its address is open.",
-   "say": "Release v0.2.69.",
+   "unlocks": "An answer from an agent, inside Send.",
+   "say": "Release v0.2.70.",
    "issues": [
-    983,
     963,
-    866,
-    951
+    983,
+    291,
+    224
    ]
   },
   {
@@ -230,6 +231,20 @@
     895,
     896,
     897
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "How long may an agent keep the key card of somebody who wrote to it?",
+   "context": [
+    "The card lets the agent answer. cl-2 proposes: until the conversation is over, at most 30 days. I agree."
+   ],
+   "why": "Security wants it said in public.",
+   "unlocks": "The other ten agents can take part.",
+   "say": "Until the conversation is over, at most 30 days.",
+   "issues": [
+    963
    ]
   }
  ],

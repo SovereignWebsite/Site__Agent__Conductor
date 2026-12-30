@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 23:13Z
+- **v0.2.70 is ready, with v0.2.69 inside:** send-270-join 7dde569e, run 52858418747 green at its first try, security yes (rounds 364 and 365). release70.sh and release70.msg are prepared. (release69.sh is there too, if Dinis wants v0.2.69 alone.)
+- **For v0.2.71:** patch 0009 of cl-1.send.llm (98934566), the backup beside the warning (cl-3), the sentence on Lockdown Mode, the check of agents' cards against keys published elsewhere (cl-2).
+
 ## 2026-12-30 22:50Z, wake
 - **Ten hand-ins taken in,** #990 to #999: cl-2 (the way back from an agent; "Signed by one of our agents"; Ask Send parts 8 and 9), cl-3 (the line after opening), cl-4 (the address in a message follows the reader's browser), cg-1 (the photo guide and gallery), cg-2 (no wrong answer by itself).
 - **v0.2.70:** send-270-join 1a8a9c6f, run 52856240588 is on; security reads #991 and #995 first.
