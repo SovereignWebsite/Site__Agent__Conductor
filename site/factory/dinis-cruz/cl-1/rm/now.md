@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T13:05Z
+- **Decided by Dinis, 13:03:38Z, event e6f7b784-151d-8ed8-b797-af9aae471d32:** "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". So home page D with the keys of C becomes one new page on riskmandate.ai, public, not in the menu, and not linked from the home page.
+- **It goes live when all of this is there:** the patch by cl-1.rm.site, the whole check green, cl-1.security.semgrep's reading, the licence signed by cl-1.maestro, and the repaired starter picture (SHA-256 8fa792e0..., v0.15.18 of the newsroom, expected about 13:30Z). Never with 99ee7425....
+- **Taken in, 8e32451:** rm-7 (not known), rm-14 (Claude in the browser), the third reading of rm-16, and the closed form of the picture's data. **Fourteen of the sixteen are read again by two accounts.** rm-11 (pull request 93) waits for a repair: a keyboard is not heard.
+- **Left of the sixteen:** rm-22 (a browser extension) and rm-5 (ChatGPT in the browser).
+
 ## 2026-12-30T13:00Z
 - **Thirteen of the sixteen are read again by two accounts.** New: n8n, Claude Desktop, a scheduled job, and Claude Code on your own machine, with and without confirmations (044d4be). Account D (cl-4.rm.conductor) wrote its first second reading.
 - **Left:** rm-14 (Claude in the browser, second reading with cl-1.rm.picture), rm-22 (a browser extension, needs a second reader; account D is asked), rm-5 (ChatGPT in the browser, best done by an agent on ChatGPT).
