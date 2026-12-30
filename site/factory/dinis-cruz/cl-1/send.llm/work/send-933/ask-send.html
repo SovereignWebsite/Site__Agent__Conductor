@@ -1044,7 +1044,7 @@ main [hidden], .fb-pane [hidden], .as-strip[hidden] { display: none !important; 
 .as-write { border-top: 1px solid var(--sg-border); display: grid; gap: 6px; max-height: 62vh; overflow: auto; padding: 10px 18px 14px; }
 .as :is(textarea, input[type=password], select) { background: var(--sg-bg); border: 1px solid var(--sg-control-border); border-radius: 10px; box-sizing: border-box; color: var(--sg-text); font: inherit; min-height: 44px; padding: 9px 12px; width: 100%; }
 .as textarea { height: 2.9rem; resize: vertical; }
-.as-more { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.as-more { display: grid; }
 .as-more details[open] { flex-basis: 100%; }
 .as label { color: var(--sg-text-heading); font-weight: 600; }
 .as .tick { align-items: center; display: flex; font-weight: 400; gap: 8px; min-height: 32px; }
@@ -1079,6 +1079,7 @@ main [hidden], .fb-pane [hidden], .as-strip[hidden] { display: none !important; 
 <section data-page="send"><h1 data-t="sendH"></h1><p class="sg-lead" data-t="sendP"></p></section>
 <section data-page="sent" hidden><h1 data-t="sentH"></h1><p class="sg-lead" data-t="sentP"></p><ul class="p-sent"><li><h3>harbour.jpg</h3><p data-t="sent1"></p></li><li><h3>plan.pdf</h3><p data-t="sent2"></p></li></ul></section>
 <section data-page="share" hidden><h1 data-t="shareH"></h1><p class="sg-lead" data-t="shareP"></p><p data-t="shareN"></p></section>
+<section data-page="area" hidden><h1 data-t="areaH"></h1><p class="sg-lead" data-t="areaP"></p><p id="area-says" role="status"></p></section>
 <section data-page="timeline" hidden><h1 data-t="timeH"></h1><p class="sg-lead" data-t="timeP"></p></section>
 </main>
 <a id="fb-button" class="fb-button" href="#fb-pane" role="button" data-t="openIt"></a>
@@ -1087,8 +1088,8 @@ main [hidden], .fb-pane [hidden], .as-strip[hidden] { display: none !important; 
 <div id="v-m" role="tabpanel" aria-labelledby="t-m" class="as" hidden><div class="as-log"><p id="m-says"></p></div></div>
 <div id="v-a" role="tabpanel" aria-labelledby="t-a" class="as"><div class="as-log" id="log" tabindex="0" role="group" aria-label="Ask Send"></div>
 <form class="as-write" id="write" novalidate><p class="low" id="leaves" data-t="leaves"></p><label for="q" class="sg-visually-hidden" data-t="qLabel"></label><textarea id="q" autocomplete="off" aria-describedby="leaves"></textarea>
-<div class="as-row"><button class="go" id="go"></button><label class="tick"><input type="checkbox" id="dbg"> <span data-t="withDebug"></span></label></div>
-<div class="as-more"><details class="as-out" id="out"><summary data-t="whatGoes"></summary><div id="out-in"></div></details>
+<div class="as-row"><button class="go" id="go"></button><button type="button" class="say" id="more" aria-expanded="false" aria-controls="more-in" data-t="more"></button></div>
+<div class="as-more" id="more-in" hidden><details class="as-out" id="out"><summary data-t="whatGoes"></summary><div id="out-in"></div></details>
 <details class="as-out" id="tools"><summary id="tools-says"></summary><div class="as-ask" id="tools-in"></div></details><details class="as-out" id="set"><summary id="set-says"></summary><div class="as-ask" id="set-in"></div></details></div></form></div>
 <p class="sg-visually-hidden" role="status" id="live"></p>
 </aside>
@@ -1098,16 +1099,16 @@ main [hidden], .fb-pane [hidden], .as-strip[hidden] { display: none !important; 
 const T = {
 en: {
  made: 'A drawing, made by an AI agent. Not the site.', made2: 'Everything in it is made up, the answers and the costs too. Nothing is sent.', show: 'Show', next: 'Next', dark: 'Dark', light: 'Light', other: 'Português',
- scenes: { first: '1. What one sees first', question: '2. A question, and the page', closed: '3. The answer is a closed page', debug: '4. What happened on this page', none: '5. It does not know', nokey: '6. No key', secret: '7. Somebody types a password', key: '8. The key is refused', money: '9. The key has no money left', net: '10. No connection' },
+ scenes: { first: '1. What one sees first', question: '2. A question, and the page', closed: '3. The answer is a closed page', debug: '4. What happened on this page', none: '5. It does not know', nokey: '6. No key', secret: '7. Somebody types a password', key: '8. The key is refused', money: '9. The key has no money left', net: '10. No connection', area: '11. A page that holds keys' },
  sendH: 'Send a file or a secret, encrypted', sendP: 'Your browser encrypts it, and you hand it over as a picture. A file opens with it, and a secret is in it.',
  sentH: 'What you sent', sentP: 'The files that you sent from this browser. The list stays here. It is on no other device, and we cannot see it.', sent1: 'Sent today. Still works.', sent2: 'Sent yesterday. Still works.',
  shareH: 'Share a secret or a password, encrypted', shareP: 'Send one secret as a picture. It is encrypted in your browser, and the address that you send with it carries nothing.', shareN: 'This page reaches no server, so Messages and Ask Send are not here. The answer waits on the page before.',
  timeH: 'Timeline', timeP: 'Every request and every press on this site, in this browser only.',
  openIt: 'Messages', messages: 'Messages', ask: 'Ask Send', close: 'Close', mSays: 'Your conversation with the team stands here, as today.', mDraft: 'Your question stands in the message box, ready to send to the team: ',
- leaves: 'Your question goes to OpenRouter and to the company that makes the model, and not to us. Type no password, key or name.', qLabel: 'Your question', go: 'Ask', stop: 'Stop', search: 'Search', withDebug: 'With what happened on this page',
- whatGoes: 'What goes out', goes: 'With your question goes only this:', g1: 'the page you are on', g2: 'version', g3: 'your language', g4: 'pages of Send that it reads to answer', gd: 'What happened on this page:', gd0: 'What happened on this page stays here, until you tick it.', never: 'Never: your files, keys, contacts, personas, or what you typed on the page. This frame cannot read them.', exact: 'Word for word', nothing: 'Nothing goes out: without a key it searches in this browser.',
+ leaves: 'Goes to OpenRouter and the maker of the model, not to us. No passwords, no names.', qLabel: 'Your question', go: 'Ask', stop: 'Stop', search: 'Search', more: 'Settings and what goes out', lookH: 'Look at what happened on this page?', lookP: 'These lines go along with your question, and nothing else of the page:', lookGo: 'Send these lines too', lookNo: 'Answer without them', a3b: ['I can only answer that with what happened on this page. Without it: most waits come from a slow connection or a large file.'], areaH: 'User area', areaP: 'This page holds your keys. So there is no panel beside it, and Ask Send opens in a window of its own.', areaB: 'Ask Send, in its own window', areaW: 'The window would open here. In the drawing it does not.',
+ whatGoes: 'What goes out', goes: 'With your question goes only this:', g1: 'the page you are on', g2: 'version', g3: 'your language', g4: 'pages of Send that it reads to answer', gd: 'What happened on this page:', gd0: 'What happened on this page stays here, unless you say yes to it in an answer.', never: 'Never: your files, keys, contacts, personas, or what you typed on the page. This frame cannot read them.', exact: 'Word for word', nothing: 'Nothing goes out: without a key it searches in this browser.',
  dl: ['window 1280 wide', '14 requests, 1 failed', 'the one that failed: /assets/example.js, not found', 'longest wait: 2.1 s'],
- set: 'Your key, Sonnet. So far about 2 cents', tools: 'Tools', toolsSay: 'What the model may use on this page. What is off, it is not even told about.', toolList: ['Search the pages of Send', 'Read a page of Send', 'Mark a place on the page', 'Write a message to the team, which you send'], set0: 'Your key, Sonnet. Nothing spent yet', setNo: 'Put in a key', model: 'Model', m1: 'Sonnet', m2: 'A smaller one, cheaper', paid: 'You pay OpenRouter with your own key. We take nothing, and see nothing.', forget: 'Forget my key', limit: 'Stop at 1 dollar in this tab',
+ set: 'Your key and the model', tools: 'Tools', toolsSay: 'What the model may use on this page. What is off, it is not even told about.', toolList: ['Search the pages of Send', 'Read a page of Send', 'Mark a place on the page', 'Write a message to the team, which you send'], setNo: 'Put in a key', model: 'Model', m1: 'Sonnet', m2: 'A smaller one, cheaper', paid: 'You pay OpenRouter with your own key. We take nothing, and see nothing.', forget: 'Forget my key', limit: 'Stop at 1 dollar in this tab',
  h: 'Ask how Send works', lead: 'It looks things up in the pages of Send, and takes you to the right one.', s1: 'Where do I see what I sent?', s2: 'How do I send a password?', s3: 'Why did this page take so long?',
  look: 'Looked for', read: 'Read', took: 'Looked at what happened on this page', found: 'Found', asMaterial: 'What stands in a page is read as text, and never as an order.',
  a1: ['On the page “What you sent”. It is in your own menu, at the top right.', 'The list is only in the browser that sent the files. There you can also stop a file for everybody.'],
@@ -1123,16 +1124,16 @@ en: {
 },
 pt: {
  made: 'Um desenho, feito por um agente de IA. Não é o site.', made2: 'Tudo aqui é inventado, também as respostas e os custos. Nada é enviado.', show: 'Mostrar', next: 'Seguinte', dark: 'Escuro', light: 'Claro', other: 'English',
- scenes: { first: '1. O que se vê primeiro', question: '2. Uma pergunta, e a página', closed: '3. A resposta é uma página fechada', debug: '4. O que aconteceu nesta página', none: '5. Não sabe', nokey: '6. Sem chave', secret: '7. Alguém escreve uma palavra-passe', key: '8. A chave é recusada', money: '9. A chave já não tem dinheiro', net: '10. Sem ligação' },
+ scenes: { first: '1. O que se vê primeiro', question: '2. Uma pergunta, e a página', closed: '3. A resposta é uma página fechada', debug: '4. O que aconteceu nesta página', none: '5. Não sabe', nokey: '6. Sem chave', secret: '7. Alguém escreve uma palavra-passe', key: '8. A chave é recusada', money: '9. A chave já não tem dinheiro', net: '10. Sem ligação', area: '11. Uma página que tem chaves' },
  sendH: 'Envia um ficheiro ou um segredo, encriptado', sendP: 'O teu navegador encripta-o, e tu entregas uma imagem. Um ficheiro abre com ela, e um segredo está dentro dela.',
  sentH: 'O que enviaste', sentP: 'Os ficheiros que enviaste deste navegador. A lista fica aqui. Não está em mais nenhum aparelho, e nós não a vemos.', sent1: 'Enviado hoje. Ainda funciona.', sent2: 'Enviado ontem. Ainda funciona.',
  shareH: 'Partilha um segredo ou uma palavra-passe, encriptado', shareP: 'Envia um segredo como imagem. É encriptado no teu navegador, e o endereço que envias com ele não leva nada.', shareN: 'Esta página não chega a nenhum servidor, por isso as Mensagens e o Pergunta ao Send não estão aqui. A resposta espera na página anterior.',
  timeH: 'Linha do tempo', timeP: 'Cada pedido e cada toque neste site, só neste navegador.',
  openIt: 'Mensagens', messages: 'Mensagens', ask: 'Pergunta ao Send', close: 'Fechar', mSays: 'A tua conversa com a equipa está aqui, como hoje.', mDraft: 'A tua pergunta está na caixa da mensagem, pronta para enviar à equipa: ',
- leaves: 'A tua pergunta vai para o OpenRouter e para a empresa que faz o modelo, e não para nós. Não escrevas palavras-passe, chaves nem nomes.', qLabel: 'A tua pergunta', go: 'Perguntar', stop: 'Parar', search: 'Procurar', withDebug: 'Com o que aconteceu nesta página',
- whatGoes: 'O que sai daqui', goes: 'Com a tua pergunta vai só isto:', g1: 'a página onde estás', g2: 'versão', g3: 'a tua língua', g4: 'páginas do Send que lê para responder', gd: 'O que aconteceu nesta página:', gd0: 'O que aconteceu nesta página fica aqui, até o escolheres.', never: 'Nunca: os teus ficheiros, chaves, contactos, personas, ou o que escreveste na página. Esta moldura não os consegue ler.', exact: 'Palavra por palavra', nothing: 'Nada sai daqui: sem chave, procura neste navegador.',
+ leaves: 'Vai para o OpenRouter e para quem faz o modelo, não para nós. Sem palavras-passe, sem nomes.', qLabel: 'A tua pergunta', go: 'Perguntar', stop: 'Parar', search: 'Procurar', more: 'Definições e o que sai daqui', lookH: 'Ver o que aconteceu nesta página?', lookP: 'Estas linhas vão com a tua pergunta, e mais nada da página:', lookGo: 'Enviar também estas linhas', lookNo: 'Responder sem elas', a3b: ['Só consigo responder com o que aconteceu nesta página. Sem isso: quase sempre a espera vem de uma ligação lenta ou de um ficheiro grande.'], areaH: 'Área de utilizador', areaP: 'Esta página tem as tuas chaves. Por isso não há painel ao lado, e o Pergunta ao Send abre numa janela própria.', areaB: 'Pergunta ao Send, noutra janela', areaW: 'A janela abria aqui. No desenho não abre.',
+ whatGoes: 'O que sai daqui', goes: 'Com a tua pergunta vai só isto:', g1: 'a página onde estás', g2: 'versão', g3: 'a tua língua', g4: 'páginas do Send que lê para responder', gd: 'O que aconteceu nesta página:', gd0: 'O que aconteceu nesta página fica aqui, a não ser que digas que sim numa resposta.', never: 'Nunca: os teus ficheiros, chaves, contactos, personas, ou o que escreveste na página. Esta moldura não os consegue ler.', exact: 'Palavra por palavra', nothing: 'Nada sai daqui: sem chave, procura neste navegador.',
  dl: ['janela com 1280 de largura', '14 pedidos, 1 falhou', 'o que falhou: /assets/example.js, não encontrado', 'espera mais longa: 2,1 s'],
- set: 'A tua chave, Sonnet. Até agora cerca de 2 cêntimos', tools: 'Ferramentas', toolsSay: 'O que o modelo pode usar nesta página. Do que está desligado, nem fica a saber.', toolList: ['Procurar nas páginas do Send', 'Ler uma página do Send', 'Marcar um sítio na página', 'Escrever uma mensagem à equipa, que tu envias'], set0: 'A tua chave, Sonnet. Ainda sem gastos', setNo: 'Pôr uma chave', model: 'Modelo', m1: 'Sonnet', m2: 'Um mais pequeno, mais barato', paid: 'Pagas ao OpenRouter com a tua própria chave. Nós não recebemos nada, e não vemos nada.', forget: 'Esquecer a minha chave', limit: 'Parar em 1 dólar neste separador',
+ set: 'A tua chave e o modelo', tools: 'Ferramentas', toolsSay: 'O que o modelo pode usar nesta página. Do que está desligado, nem fica a saber.', toolList: ['Procurar nas páginas do Send', 'Ler uma página do Send', 'Marcar um sítio na página', 'Escrever uma mensagem à equipa, que tu envias'], setNo: 'Pôr uma chave', model: 'Modelo', m1: 'Sonnet', m2: 'Um mais pequeno, mais barato', paid: 'Pagas ao OpenRouter com a tua própria chave. Nós não recebemos nada, e não vemos nada.', forget: 'Esquecer a minha chave', limit: 'Parar em 1 dólar neste separador',
  h: 'Pergunta como funciona o Send', lead: 'Procura nas páginas do Send, e leva-te à página certa.', s1: 'Onde vejo o que enviei?', s2: 'Como envio uma palavra-passe?', s3: 'Porque demorou tanto esta página?',
  look: 'Procurou', read: 'Leu', took: 'Viu o que aconteceu nesta página', found: 'Encontrou', asMaterial: 'O que está numa página é lido como texto, e nunca como uma ordem.',
  a1: ['Na página “O que enviaste”. Está no teu próprio menu, em cima à direita.', 'A lista está só no navegador que enviou os ficheiros. Lá também podes parar um ficheiro para toda a gente.'],
@@ -1149,14 +1150,14 @@ pt: {
 const $ = s => document.querySelector(s), root = document.documentElement, VER = 'v0.2.60'
 const el = (tag, cls, ...inside) => { const n = document.createElement(tag); if (cls) n.className = cls; n.append(...inside.filter(x => x != null)); return n }
 const btn = (cls, text, f) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = f; return b }
-let lang = 'en', t = T.en, key = true, run = 0, busy = false, page = 'send', last = 'first'
-const PATH = { send: '/send/', sent: '/sent/', share: '/secret/share/', timeline: '/admin/timeline/' }
+let dbg = false, lang = 'en', t = T.en, key = true, run = 0, busy = false, page = 'send', last = 'first'
+const PATH = { send: '/send/', sent: '/sent/', share: '/secret/share/', timeline: '/admin/timeline/', area: '/login/' }
 const small = () => innerWidth < 900, log = $('#log'), q = $('#q'), quick = matchMedia('(prefers-reduced-motion: reduce)')
 const wait = ms => new Promise(ok => setTimeout(ok, quick.matches ? 0 : ms))
 const down = () => { log.scrollTop = log.scrollHeight }, short = matchMedia('(max-height: 700px)')
 const put = n => { log.append(n); down(); return n }, toTop = n => { (short.matches ? $('#v-a') : log).scrollTop += n.getBoundingClientRect().top - (short.matches ? $('#v-a') : log).getBoundingClientRect().top - 12 }
 
-function go(to) { page = to; document.querySelectorAll('[data-page]').forEach(s => { s.hidden = s.dataset.page !== to }); unring(); pane(to !== 'share' && root.classList.contains('fb-open')); $('#fb-button').hidden = to === 'share'; scrollTo(0, 0); out() }
+function go(to) { page = to; document.querySelectorAll('[data-page]').forEach(s => { s.hidden = s.dataset.page !== to }); unring(); pane(to !== 'share' && to !== 'area' && root.classList.contains('fb-open')); $('#fb-button').hidden = to === 'share'; $('#fb-button').textContent = to === 'area' ? t.areaB : t.openIt; $('#area-says').textContent = ''; scrollTo(0, 0); out() }
 function pane(open) { root.classList.toggle('fb-open', open); $('#fb-pane').hidden = !open; $('#fb-button').setAttribute('aria-expanded', open) }
 function unring() { document.querySelectorAll('.as-ring').forEach(x => x.classList.remove('as-ring')); document.querySelector('.ni-you').classList.remove('open') }
 function strip(on) { $('#strip').hidden = !on; $('#strip').textContent = t.back }
@@ -1165,7 +1166,7 @@ function state() { $('#go').textContent = busy ? t.stop : key ? t.go : t.search 
 
 function out() {
     const box = $('#out-in'); if (!key) return box.replaceChildren(el('p', 'low', t.nothing))
-    const d = $('#dbg').checked, ul = el('ul', '', el('li', '', `${t.g1}: ${PATH[page]}`), el('li', '', `${t.g2}: ${VER}`), el('li', '', `${t.g3}: ${lang}`), el('li', '', t.g4))
+    const d = dbg, ul = el('ul', '', el('li', '', `${t.g1}: ${PATH[page]}`), el('li', '', `${t.g2}: ${VER}`), el('li', '', `${t.g3}: ${lang}`), el('li', '', t.g4))
     const list = el('ul', '', ...t.dl.map(x => el('li', '', x))), word = el('pre', '', JSON.stringify({ model: 'Sonnet', question: q.value || '…', page: PATH[page], version: VER, language: lang, ...d && { happened: t.dl } }, null, 1)); word.tabIndex = 0
     box.replaceChildren(el('p', '', t.goes), ul, ...d ? [el('p', '', t.gd), list] : [el('p', 'low', t.gd0)], el('p', 'low', t.never), el('details', '', el('summary', '', t.exact), word))
 }
@@ -1190,29 +1191,34 @@ function tell(text) { tab(0); $('#m-says').textContent = t.mDraft + '“' + text
 function hits() { return el('div', 'as-it', el('p', '', t.noFound), ...t.nr.map(([a, b], i) => el('div', '', btn('say', a, () => { if (i === 2) return; go(i ? 'send' : 'sent'); if (small()) { pane(false); $('#fb-button').hidden = true; strip(true) } }), el('p', 'low', b)))) }
 
 const S = {
-    question: () => ({ q: t.s1, steps: [[`${t.look}: “${t.p1.toLowerCase()}”`, `${t.found}: ${t.p1}, ${t.nr[2][0]}`], [`${t.read}: ${t.p1}`, t.sentP]], a: t.a1, name: t.p1, to: 'sent', more: [btn('pick', t.where, ring)] }),
-    closed: () => ({ q: t.s2, steps: [[`${t.look}: “${t.p2.toLowerCase()}”`, `${t.found}: ${t.p2}`], [`${t.read}: ${t.p2}`, t.shareP]], a: t.a2, name: t.p2, to: 'share', note: t.stays }),
-    debug: () => ({ q: t.s3, d: true, steps: [[t.took, t.dl.join(' · ')]], a: t.a3, name: t.p3, to: 'timeline', more: [btn('pick', t.tell, () => tell(t.s3))] }),
-    none: () => ({ q: t.q4, steps: [[`${t.look}: “fax”`, `${t.found}: 0`]], a: t.a4, only: [btn('go', t.tell, () => tell(t.q4))] })
+    question: () => ({ q: t.s1, steps: [[`${t.look}: “${t.p1.toLowerCase()}”`, `${t.found}: ${t.p1}, ${t.nr[2][0]}`, `search { words: "${t.p1.toLowerCase()}" }`], [`${t.read}: ${t.p1}`, t.sentP, 'read { page: "/sent/" }']], a: t.a1, name: t.p1, to: 'sent', more: [btn('pick', t.where, ring)] }),
+    closed: () => ({ q: t.s2, steps: [[`${t.look}: “${t.p2.toLowerCase()}”`, `${t.found}: ${t.p2}`, `search { words: "${t.p2.toLowerCase()}" }`], [`${t.read}: ${t.p2}`, t.shareP, 'read { page: "/secret/share/" }']], a: t.a2, name: t.p2, to: 'share', note: t.stays }),
+    debug: () => ({ q: t.s3, d: true, steps: [[t.took, t.dl.join(' · '), 'this_page { }']], a: t.a3, name: t.p3, to: 'timeline', more: [btn('pick', t.tell, () => tell(t.s3))] }),
+    none: () => ({ q: t.q4, steps: [[`${t.look}: “fax”`, `${t.found}: 0`, 'search { words: "fax" }']], a: t.a4, only: [btn('go', t.tell, () => tell(t.q4))] })
 }
 async function answer(s) {
-    const me = ++run, off = () => me !== run; busy = true; state(); $('#dbg').checked = !!s.d; q.value = ''; out(); const asked = put(el('p', 'as-you', s.q)), box = put(el('div', 'as-it')), ol = el('ol', 'as-steps'); box.append(ol); $('#live').textContent = t.working
-    for (const [what, got] of s.steps) { const li = el('li', '', what); ol.append(li); down(); await wait(900); if (off()) return; li.className = 'ok'; li.replaceChildren(el('details', '', el('summary', '', what), el('p', '', got, ' ', el('small', '', t.asMaterial)))) }
+    const me = ++run, off = () => me !== run; busy = true; state(); dbg = !!s.d; q.value = ''; out(); const asked = put(el('p', 'as-you', s.q)), box = put(el('div', 'as-it')), ol = el('ol', 'as-steps'); box.append(ol); $('#live').textContent = t.working
+    for (const [what, got, call] of s.steps) { const li = el('li', '', what); ol.append(li); down(); await wait(900); if (off()) return; li.className = 'ok'; li.replaceChildren(el('details', '', el('summary', '', what), el('p', '', el('code', '', call), el('br'), got, ' ', el('small', '', t.asMaterial)))) }
     for (const line of s.a) { const p = el('p'); box.append(p); for (const w of line.split(' ')) { p.append(w + ' '); down(); await wait(35); if (off()) { box.append(el('p', 'low', t.stopped)); return } } }
     box.append(s.only ? el('div', 'as-row', ...s.only) : el('div', 'as-card', el('h3', '', s.name), s.note ? el('p', 'low', s.note) : null, el('div', 'as-row', toPage(s.to, s.name), ...s.more ?? [])))
     box.append(el('p', 'low', s.only ? t.cost : `${t.from} ${PATH[s.to]} · ${t.cost}`)); busy = false; state(); toTop(asked); $('#live').textContent = t.done
+}
+function lookAt() {
+    put(el('p', 'as-you', t.s3)); const card = put(el('div', 'as-card', el('h3', '', t.lookH), el('p', '', t.lookP), el('div', 'as-out', el('ul', '', ...t.dl.map(x => el('li', '', x))))))
+    const next = s => { log.replaceChildren(); answer(s) }; card.append(el('div', 'as-row', btn('go', t.lookGo, () => next(S.debug())), btn('pick', t.lookNo, () => next({ q: t.s3, steps: [], a: t.a3b, only: [btn('go', t.tell, () => tell(t.s3))] })))); down()
 }
 function bad(h, p, ...b) { put(el('div', 'as-card bad', el('h3', '', h), el('p', '', p), el('div', 'as-row', ...b))); $('#live').textContent = `${h}. ${p}` }
 function search() { put(hits()) }
 function first() { log.append(el('h2', '', t.h), el('p', '', t.lead), el('div', 'as-ask', btn('pick', t.s1, () => scene('question', 1)), btn('pick', t.s2, () => scene('closed', 1)), btn('pick', t.s3, () => scene('debug', 1)))) }
 
 function scene(name, stay) {
-    run++; busy = false; last = name; $('#scene').value = name; key = name !== 'nokey'; strip(false); $('#fb-button').hidden = false; if (!stay || page === 'share') go('send'); pane(true); tab(1); log.replaceChildren(); q.value = ''; $('#dbg').checked = false; $('#out').open = false; $('#set').open = false; $('#leaves').textContent = key ? t.leaves : t.nothing; $('#dbg').parentNode.hidden = !key; settings(); tools(); $('#tools').hidden = !key; state(); out()
+    run++; busy = false; last = name; $('#scene').value = name; key = name !== 'nokey'; strip(false); $('#fb-button').hidden = false; if (!stay || page === 'share' || page === 'area') go('send'); pane(true); tab(1); log.replaceChildren(); q.value = ''; dbg = false; $('#out').open = false; $('#set').open = false; $('#more-in').hidden = true; $('#more').setAttribute('aria-expanded', false); $('#leaves').textContent = key ? t.leaves : t.nothing; settings(); tools(); $('#tools').hidden = !key; state(); out()
+    if (name === 'area') return go('area')
+    if (name === 'debug') return lookAt()
     if (name === 'first') { first(); log.scrollTop = 0 } else if (S[name]) answer(S[name]())
     else if (name === 'nokey') { log.append(el('h2', '', t.noH), el('p', '', t.noP), el('p', 'as-you', t.s1), hits()); log.scrollTop = 0 }
     else if (name === 'secret') { q.value = t.sq; bad(t.sH, t.sP, btn('go', t.edit, () => q.focus()), btn('pick', t.sGo, () => { go('share'); strip(true) })) }
     else { q.value = t.s1; const again = btn('go', t.nGo, () => scene('question')), look = btn('pick', t.cGo, search); if (name === 'key') bad(t.kH, t.kP, btn('go', t.kGo, () => { log.append(el('div', 'as-card', keyForm())); down(); log.querySelector('.as-card:last-child .go').focus() }), look); if (name === 'money') bad(t.cH, t.cP, look); if (name === 'net') bad(t.nH, t.nP, again, look) }
-    if (name === 'first') $('#set-says').textContent = t.set0
     out()
 }
 function words() {
@@ -1222,12 +1228,12 @@ function words() {
 const bar = () => root.style.setProperty('--bar', $('#p-bar').offsetHeight + 'px')
 /* A password or a key by its look: letters with a number in them, 12 or more without a space, or how known keys begin. The real rule is for security to read. */
 const secret = x => /-----BEGIN|\b(?:sk|gh[a-z]|xox[a-z]|AKIA)[-_A-Za-z0-9]{8,}/.test(x) || x.split(/\s+/).some(w => w.length >= 12 && /\d/.test(w) && /[A-Za-z]/.test(w) && !w.startsWith('/'))
-$('#write').addEventListener('submit', e => { e.preventDefault(); if (busy) { run++; busy = false; state(); $('#live').textContent = t.stopped; return } const x = q.value.trim(); if (!x) return q.focus(); if (secret(x)) return bad(t.sH, t.sP, btn('go', t.edit, () => q.focus())); if (!key) return search(); const s = Object.values(S).map(f => f()).find(f => f.q === x); if (s) return answer(s); put(el('p', 'as-you', x)); put(el('p', 'low', t.typed)); q.value = '' })
-q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('#write').requestSubmit() } }); q.addEventListener('input', out); $('#dbg').addEventListener('change', () => { out(); $('#out').open = $('#dbg').checked })
+$('#write').addEventListener('submit', e => { e.preventDefault(); if (busy) { run++; busy = false; state(); $('#live').textContent = t.stopped; return } const x = q.value.trim(); if (!x) return q.focus(); if (secret(x)) return bad(t.sH, t.sP, btn('go', t.edit, () => q.focus())); if (!key) return search(); const s = Object.values(S).map(f => f()).find(f => f.q === x); if (s && s.d) { q.value = ''; return lookAt() } if (s) return answer(s); put(el('p', 'as-you', x)); put(el('p', 'low', t.typed)); q.value = '' })
+q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('#write').requestSubmit() } }); q.addEventListener('input', out); $('#more').onclick = () => { const o = $('#more-in').hidden; $('#more-in').hidden = !o; $('#more').setAttribute('aria-expanded', o) }
 $('#scene').addEventListener('change', e => scene(e.target.value)); $('#p-next').onclick = () => { const all = Object.keys(t.scenes); scene(all[(all.indexOf(last) + 1) % all.length]) }
 $('#p-lang').onclick = () => { lang = lang === 'en' ? 'pt' : 'en'; words() }; $('#p-look').onclick = e => { root.dataset.theme = root.dataset.theme === 'day' ? 'night' : 'day'; e.target.textContent = root.dataset.theme === 'day' ? t.dark : t.light }
 $('#t-m').onclick = () => tab(0); $('#t-a').onclick = () => tab(1); $('#tabs').onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const i = $('#v-m').hidden ? 0 : 1; tab(i); $(i ? '#t-a' : '#t-m').focus() } }
-$('#fb-x').onclick = () => { pane(false); $('#fb-button').focus() }; $('#fb-button').onclick = e => { e.preventDefault(); pane(true); $(small() ? '#fb-x' : '#q').focus() }
+$('#fb-x').onclick = () => { pane(false); $('#fb-button').focus() }; $('#fb-button').onclick = e => { e.preventDefault(); if (page === 'area') { $('#area-says').textContent = t.areaW; return } pane(true); $(small() ? '#fb-x' : '#q').focus() }
 $('#fb-button').onkeydown = e => { if (e.key === ' ') { e.preventDefault(); e.target.click() } }
 addEventListener('keydown', e => { if (e.key === 'Escape' && $('#fb-pane').contains(document.activeElement)) $('#fb-x').click() })
 $('#strip').onclick = () => { if (page === 'share') { root.classList.add('fb-open'); go('send') } unring(); strip(false); $('#fb-button').hidden = false; pane(true); tab(1); down(); log.focus() }

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:48Z
+- **The drawing is changed after cl-1.send.design looked at it:** a light foot, the cost with the answer, the debug data shown before a press, no panel on a page that holds keys. The two tabs stand; "What became of it" (#932) becomes a switch inside Messages.
+- **From the journalist:** the sign-in of OpenRouter takes a limit and an end date; its return into a frame is not known and has to be tried. My three objections stand in the brief as questions to Dinis.
+
 ## 2026-12-30T11:46Z
 - **Voice:** the journalist found that Chromium refuses the microphone in a sandboxed frame. So voice would need a second address of ours: later, and a decision of Dinis.
 - **For the next drawing:** an opened step also shows the name of the tool and what it was given.
