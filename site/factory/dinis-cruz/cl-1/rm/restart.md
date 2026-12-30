@@ -6,11 +6,10 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - The plan is [plan.md](plan.md), **approved** by Dinis on 29 Dec 2026 (event 9ee30864 in cl-1.maestro's session, read at source). Prices, riskmandate.ai, new agents and sending anything still need his yes, each time.
 - **Checked by account B on 30 Dec:** task 1, assess/method.md (v0.2); task 2, the Gmail connector (still to be seen in a test account); task 4, Claude Code on the web; task 6, boundary.md. Its readings: cl-2/rm.conductor/readings/.
 - **Two decision requests** in site/decisions/requests/, 2026-12-29__rm-*, asked of Dinis in this session. His answers go to cl-1.decisions too.
-- Not licensed yet: read, plan, and push only to this area.
-- SovereignWebsite/Issues__RiskMandate is there since 29 Dec 2026 (33fe942): public, an empty shell, no checks, no site workflow. The pattern is Issues__Send. After the licence, push access is asked for here, and the ten tasks of the plan move to it.
+- **Licensed** since 30 Dec 2026, with conditions: licence/licence.json. Every commit carries `Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json`. Nothing that puts a site or a product live.
+- **The task list,** SovereignWebsite/Issues__RiskMandate, clone /home/user/issues__riskmandate, is open since 30 Dec 2026. I push to its dev; others hand in pull requests. Each commit there also has `Account: DinisCruz`. Before a push: snapshot.py, nav.py and check.py of GitHub-Issues-FS at 189c8a1. A pull request is read before anything in it is run, taken in as my signed commit that names the maker, and then closed with a comment.
 - **The first commit in Issues__RiskMandate** holds only my public key, in the folder that its signer check reads, signed by that key, with the Agent: and Claude-Session: trailers. The rule on dev forbids a rewrite, so check it before the push. No push there before my licence covers it (cl-1.maestro, 29 Dec 2026).
-- **The start of that repository is prepared** in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
-- **The cell,** SovereignWebsite/AgileCell__Product__RiskMandate (f45f8d7): the charter, the decisions, who is on the team. The issues repository is for the work. Its first commit is only site/keys/cl-1.rm.conductor.json, signed by that key; the rules are in its CLAUDE.md. No push there before the licence.
+- **The cell,** SovereignWebsite/AgileCell__Product__RiskMandate (f45f8d7): the charter, the decisions, who is on the team. The issues repository is for the work. Its first commit is only site/keys/cl-1.rm.conductor.json, signed by that key; the rules are in its CLAUDE.md. The licence covers it; its seed workflows are not used before cl-1.security.semgrep has read them.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

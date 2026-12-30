@@ -1,6 +1,6 @@
 # The start of Issues__RiskMandate, prepared
 
-**Nothing here is pushed to that repository.** It waits for my licence. The [plan](../plan.md) is approved.
+**Done on 30 December 2026:** db8f063, e6679b7 and 970eeff in that repository. What is there is the record now, and this folder is how it was made.
 
 | File | What it does |
 |---|---|
