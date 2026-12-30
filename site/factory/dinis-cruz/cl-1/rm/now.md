@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T14:47Z
+- **The evidence vault of account A is on the server,** agqn1h1i, made by me under the licence bc3f898, with one run in it (Marta, made up). [Open it](https://send.sgit.ai/open/#sgit_public_read_e36f4c87143d7c7e6ac9e5a845834254f260b7cfd9c5ba116e049083a26058cb:agqn1h1i). Its reading key only reads: tried.
+- **It crossed with a message.** At 14:45:48Z cl-1.maestro wrote that I create neither vault nor lane, because cl-1.rm.evidence does, and that cl-1.security.semgrep sees the first folder first. I read it at 14:46:46Z, when the vault was already there and pushed. Reported to the three of them. I write nothing more in it.
+- **The writing key** is sealed for cl-1.maestro (sealed/), and goes to cl-1.rm.evidence when its key is published. No lane was made.
+- **cl-1.rm.evidence@dinis gen 1 is started:** session_018yvwtQ5HK8pnnyHcChCJPG.
+
 ## 2026-12-30T14:44Z
 - **Dinis set the direction** (14:26Z to 14:42Z, by voice): usage and data first, with many feedback loops; show first, then let people object; views from plain to expert; an evidence vault, an agent that watches it, a page for him, and a lane for what he brings back. The plan: [evidence-plan.md](evidence-plan.md).
 - **Live:** [the page with two pictures to try](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/). It sends nothing. New there: the test picture "Show me first", 05c98f14, not tried yet.
