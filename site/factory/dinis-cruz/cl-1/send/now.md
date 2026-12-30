@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 19:49Z
+- **v0.2.68 (with v0.2.67) still waits for the yes of Dinis.** Nothing in it changed: 9193b7b8.
+- **v0.2.69:** send-269-join 78a6ba3f, run 52827045209 is on. Taken in from the other accounts: #982 (cl-2: an agent signs with its own keys), #984 (cg-1: Ask Send on 19 more pages), #985 and #986 (cg-1: the QR guide leads to What you sent). /model stays on the 14 pages that security has read; the test names them.
+- **Not in:** the newer head of send-963-messages (over the size limit of /send/ by 1 KB; cl-1.send.dev moves the code), patch 0008 (waits until ask.send.sgit.ai is open).
+- **Ask Send with a model, v0.1.2:** it leaves out every route that may keep questions, so Dinis has no setting to turn off (cl-1.send.llm).
+
 ## 2026-12-30 19:22Z
 - **v0.2.68 is ready, with v0.2.67 inside:** send-268-join 9193b7b8, run 52820698379 green at its first try, security yes (round 363 and its word on 9193b7b8). release68.sh and release68.msg are prepared; the yes of Dinis is asked for.
 - **v0.2.69 is open, the base for every account:** send-269-join 839f0c3b, run 52822433438 is on. In it, each behind a switch: #963 (cl-1.send.dev), #866 step 2 (cl-1.send.drive), patch 0007 for /model (cl-1.send.llm). Security said yes to each.
