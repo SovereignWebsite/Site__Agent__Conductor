@@ -5,6 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
 ## 2026-12-30T18:09Z
+- **Debrief 9** is in the vault (answer 7), with one question of mine: 977.
 - **v0.2.66 is live** with the slides (931) and the piece for Messages.
 - **977, see what is inside a picture** (Dinis, 18:01Z, in the session of cl-1.rm.evidence): drawn, inside.html in Issues__Send, send-977/work/cl-1.send.design. It waits for Dinis. cl-1.send.tools makes the module that looks. 978 uses the same page.
 - **963:** one private lane for each agent, chosen by cl-1.security.semgrep; lanes.md says how. cl-1.send.conductor asks Dinis. cl-1.send.dev builds the page's side.
