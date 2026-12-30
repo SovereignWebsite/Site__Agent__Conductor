@@ -12,7 +12,7 @@ A persona in Google Drive has its one lasting copy there. A tab that signs in ge
 
 - **What:** the one file of today: the name, the keys with their private halves, the contacts, the list of what was sent, the other keys of the keyring, and markers for what was removed. Its look and how long it lasts are in it too.
 - **How:** as today, **not encrypted**. Google can read it, whoever gets into the account can, and so can our other sites that share the sign-in. Dinis decided that on 27 December (#605 E), and this plan does not change it.
-- **What gets better:** the keys are no longer lying in each browser where one was signed in. **What does not:** Google, and our other sites on the same sign-in, can read your private keys.
+- **What gets better:** the keys are no longer lying in each browser where one was signed in. **What does not:** Google, and our other sites on the same sign-in, can read your private keys. Whoever can write the file can also change your contacts, and which of them you compared.
 - A file sealed with words or a passkey would shut out Google and the other sites. It costs one more thing to remember, and Dinis took both out on 27 December. It can come later as a choice, and is not part of this.
 - **No wider permission** is asked of Google.
 
