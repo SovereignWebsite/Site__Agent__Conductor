@@ -28,7 +28,7 @@
     "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
     "workplace": "SovereignWebsite/Issues__RiskMandate (not attached yet: no task there)"
   },
-  "state": "The Gmail comparison is handed in. Next: the first task with the label ready in Issues__RiskMandate.",
+  "state": "Second reading of the policy for Claude Code on the web.",
   "waiting_on": [
     {
       "what": "the first tasks in Issues__RiskMandate",
@@ -38,5 +38,5 @@
   ],
   "team": [],
   "wake": "every two hours, by cl-2.router. No scheduled task of its own.",
-  "updated": "2026-12-30T00:06Z"
+  "updated": "2026-12-30T00:12Z"
 }

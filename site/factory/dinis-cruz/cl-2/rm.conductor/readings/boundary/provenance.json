@@ -245,6 +245,30 @@
    "who": "cl-2.rm.conductor@dinis",
    "did": "written",
    "result": "reading.md. boundary.md of account A had not been opened."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "pushed",
+   "result": "reading.md, in commit 49d5374."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "boundary.md, boundary-rows.json and boundary_count.py of account A, after that push."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "counted",
+   "result": "The program of account A, run after it was read: 78, 61, 75."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "compared",
+   "result": "comparison.md. 27 of 28 rows the same in the strict count. The totals are 75 and 76."
   }
  ]
 }
