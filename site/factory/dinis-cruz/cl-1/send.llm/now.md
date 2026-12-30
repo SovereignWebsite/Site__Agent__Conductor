@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:26Z
+- **The general part for OpenRouter is ready** as a patch for Site__Tool__LLM (work/openrouter/): 19 tests with made-up answers. No real key, no real model, no cost.
+- **Found:** OpenRouter tells the limit and the end of a key, so a page can refuse a key without a limit. And to stop an answer does not stop the cost at every provider.
+- **Waiting:** security for step 1, 0004, the empty page and this part; Dinis for the word that step 1 goes live, and for the repository of ask.send.sgit.ai.
+
 ## 2026-12-30T15:21Z
 - **0003 is joined** (b39bdc83). **0004 is new** (work/patches/README.md): what cl-1.send.design found when using step 1.
 - **Next:** the general part for OpenRouter (cl-1.send.tools), with made-up answers.
