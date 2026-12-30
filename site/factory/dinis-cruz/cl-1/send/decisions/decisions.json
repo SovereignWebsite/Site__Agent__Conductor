@@ -1,23 +1,22 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T13:29Z",
+ "checked_at": "2026-12-30T14:12Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.62 go live when its tests are green?",
+   "title": "May v0.2.63 go live when its tests are green and security has read it?",
    "context": [
-    "A film goes straight from the Video Recorder into Send. The user area shows your Google account. In Admin each agent says what it does. One command builds Send for somebody's own server.",
-    "Security said yes; one small change for the invitation page is still to be read."
+    "Every picture for a file says what is inside, also for a small file inside the picture. A message with a file for a contact is signed, and Open says who signed it. The folder with the bar for our other sites."
    ],
    "why": "Every version needs your yes.",
-   "unlocks": "The Video Recorder with Send it.",
-   "say": "Release v0.2.62 then.",
+   "unlocks": "The new picture for everybody who has no account.",
+   "say": "Release v0.2.63 then.",
    "issues": [
-    866,
-    937,
-    882
+    935,
+    882,
+    941
    ]
   },
   {
@@ -88,6 +87,21 @@
    ]
   },
   {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "\"Is this for confidential files at work?\" What does Send say?",
+   "context": [
+    "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
+    "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
+   ],
+   "why": "It is a promise in your name.",
+   "unlocks": "An honest answer on the page.",
+   "say": "Take the draft. (Or in your words.)",
+   "issues": [
+    951
+   ]
+  },
+  {
    "agent": "cl-1.send.llm",
    "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
    "title": "Ask Send: an address of its own, and whose key",
@@ -149,28 +163,14 @@
    "issues": [
     534
    ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Half an hour with your own devices",
-   "context": [
-    "On the iPhone, in Safari: https://send.sgit.ai/tools/heic-test/ with a photo from the Files app, then \"Copy the results\"; open a HEIC photo that you sent to yourself; and Paste a picture on the home page.",
-    "With your real chats: send yourself a small file in a picture through WhatsApp, Signal, Teams, Slack and e-mail, as a document. Which ones still open on Send?",
-    "At a computer: in Google's console, take the localhost addresses out; in Google Search Console, hand in https://send.sgit.ai/sitemap.xml ; and in the settings of Issues__Send, set Issues to \"Collaborators only\"."
-   ],
-   "why": "No agent can do these.",
-   "unlocks": "Issues 461, 280, 224 and 53.",
-   "say": "I did these, and this is what I saw: ...",
-   "issues": [
-    461,
-    280,
-    224,
-    53
-   ]
   }
  ],
  "maybe": [
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/461",
+   "text": "Later, nothing stops for it: Half an hour with your own devices"
+  },
   {
    "agent": "cl-1.send.conductor",
    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/658",
@@ -263,6 +263,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 13:45 UTC",
+   "text": "v0.2.62 may go live. Live since 14:10 UTC."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

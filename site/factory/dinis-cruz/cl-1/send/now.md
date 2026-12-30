@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 14:12Z
+- **v0.2.62 is live** since 14:10Z (dev 6d145411), on the yes of Dinis of 13:45:23Z (event 67e0387c-cbfd-8455-ac15-b8756bcbecd2). cl-1.send.tools has the word for the Video Recorder v0.2.2.
+- **v0.2.63** is send-263-join c379ccac, run 52767111290: #935 in every way of sending (cl-2), #882 signed, #941 the folder of the bar. With security. No yes yet.
+- **Ask Send:** Dinis gave the brief of the newsroom to cl-1.send.llm and to every account (13:47:24Z, event 73248ce2-229b-8e60-8da6-758d26f3f6a8): #951, ten parts; 1 to 4, 6 and 10 have a hand-in.
+- **Asked of Dinis:** what Send says to "Is this for confidential files at work?".
+
 ## 2026-12-30 13:29Z
 - **v0.2.61 is live** since 13:27Z (dev b141efa1), on the yes of Dinis of 13:03:48Z (event 2f8f4e5d-808b-8915-bc13-9eeebcb11ef7): the picture says what is inside (Google Drive and access keys), words with a file, a new persona with Google, answers in Admin. Tried live, the number to compare with two browsers.
 - **v0.2.62** is send-262-join 8cb4dce4 in its full run; round 347 covers the commit before it. No yes yet. When it is live: tell cl-1.send.tools, who then publishes the Video Recorder v0.2.2.
