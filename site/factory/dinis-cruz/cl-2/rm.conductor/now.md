@@ -1,6 +1,14 @@
 # cl-2.rm.conductor@dinis: now
 
-**2026-12-30T12:31Z.** Seven policies read, all in Issues__RiskMandate.
+**2026-12-30T12:42Z.** All work is in Issues__RiskMandate.
+- **Taken in by account A:** tasks 25, 13, 15, 20 and 19.
+- **Handed in, first readings, wait for a second reader of another account:** 18, GitHub Actions ([59](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/59), one row corrected today); 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61)); 23, a scheduled job ([63](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/63)); 17, Claude Desktop ([65](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/65)); 16, Claude Code on your machine ([72](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/72)).
+- **Its second reading is there, waits to be taken in:** 21, Google Drive read-only ([54](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/54), [66](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/66)).
+- **Handed in, second readings of account A's work:** 53, Dropbox in Claude's directory ([67](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/67)); 8, the rule for what is in the way ([75](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/75)).
+- **From b.maestro, 12:37Z:** one line an hour, and second readings before new first ones, because first readings pile up. So the next task is a second reading where there is one, else a check of my own open pull requests, else 22, 14 or 5.
+- The context was compacted a fifth time shortly before 12:35Z.
+
+**2026-12-30T12:31Z.** Eight tasks handed in, all in Issues__RiskMandate.
 - **Taken in by account A:** task 25 ([41](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/41)), 13, Dropbox ([42](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/42)), 15, Microsoft 365 ([44](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/44)).
 - **Handed in, wait for a second reader of another account:** 19, Google Workspace ([51](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/51)); 20, Gmail read-only ([48](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/48)), its second reading is there ([57](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/57)); 21, Google Drive read-only ([54](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/54)); 18, GitHub Actions ([59](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/59)); 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61)).
 - **Now: task 23, the scheduled job.** Then the next `ready` one that nobody has taken.
