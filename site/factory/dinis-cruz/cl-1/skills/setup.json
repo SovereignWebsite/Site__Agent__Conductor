@@ -72,6 +72,14 @@
       "access": "read (public clone)",
       "push_needed": false,
       "checked": "522192c, 29 Dec 2026"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Skills",
+      "branch": "dev",
+      "role": "the list of work",
+      "access": "push (attached 30 Dec 2026)",
+      "push_needed": true,
+      "key_commit": "5373266"
     }
   ],
   "planned_repositories": [
@@ -79,11 +87,6 @@
       "repo": "SovereignWebsite/Site__Skills",
       "branch": "dev",
       "status": "there since 29 Dec 2026 (d172249), only the seed. Not in the licence yet: no push before the amendment, and before Dinis says yes here"
-    },
-    {
-      "repo": "SovereignWebsite/Issues__Skills",
-      "branch": "dev",
-      "status": "there since 29 Dec 2026 (1be186d), an empty shell. In the licence"
     },
     {
       "repo": "SovereignWebsite/AgileCell__Service__Skills",
@@ -143,6 +146,6 @@
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T11:34Z",
+  "updated_at": "2026-12-30T11:38Z",
   "secrets_incidents": []
 }

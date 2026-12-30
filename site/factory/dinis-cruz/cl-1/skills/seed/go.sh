@@ -14,7 +14,7 @@ if [ "${GO:-}" = yes ]; then grep -q "Issues__Skills" "$here/../licence/licence.
 git -C "$repo" fetch -q origin dev; [ "$(git -C "$repo" rev-parse HEAD)" = "$(git -C "$repo" rev-parse FETCH_HEAD)" ] || stop "the clone is not at dev"
 for k in user.signingkey gpg.format commit.gpgsign gpg.ssh.program user.name user.email; do v=$(git -C "$home" config "$k" || true); [ -z "$v" ] || git -C "$repo" config "$k" "$v"; done
 echo "cl-1.skills.conductor@dinis $("$py" -c "import json,sys;print(json.load(open(sys.argv[1]))['ssh'])" "$home/site/keys/cl-1.skills.conductor.json")" > "$tmp/signers"
-say() { printf '%s\n\nAgent: cl-1.skills.conductor@dinis\nAccount: DinisCruz\nClaude-Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8\n' "$1"; }
+say() { printf '%s\n\nAgent: cl-1.skills.conductor@dinis\nAccount: DinisCruz\nLicence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json\nClaude-Session: https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8\n' "$1"; }
 signed() { git -C "$repo" -c gpg.ssh.allowedSignersFile="$tmp/signers" verify-commit HEAD || stop "the commit is not signed by my key"; }
 listed() { gh api "repos/$R/issues?state=all&per_page=100" --jq "$1"; }
 case $step in

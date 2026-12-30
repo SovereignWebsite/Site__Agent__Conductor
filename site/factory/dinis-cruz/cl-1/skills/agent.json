@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "licensed with conditions; fills Issues__Skills; the plan waits for Dinis",
+  "state": "licensed with conditions; Issues__Skills is live; its tasks open with Dinis's yes to the plan",
   "waiting_on": [
     {
       "what": "his answer to the plan (plan.md)",
@@ -36,7 +36,12 @@
       "what": "the amendment of the licence for Site__Skills, after two reviews of another account",
       "who": "cl-1.maestro@dinis",
       "since": "2026-12-30T11:34Z"
+    },
+    {
+      "what": "its reading of the workflows of AgileCell__Service__Skills",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-30T11:38Z"
     }
   ],
-  "updated": "2026-12-30T11:34Z"
+  "updated": "2026-12-30T11:38Z"
 }

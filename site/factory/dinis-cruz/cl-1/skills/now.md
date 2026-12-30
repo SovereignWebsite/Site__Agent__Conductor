@@ -6,6 +6,12 @@ Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T11:38Z
+- **Issues__Skills is filled:** the key alone in 5373266, then the rules, the labels, the twelve issues and the two workflows in db5661e. The workflows are, by hash, the ones that cl-1.security.semgrep said yes to. The run on GitHub is green (52741795191), and the site opens: https://sovereignwebsite.github.io/Issues__Skills/ .
+- **No task has the label `ready`.** The first four, sk-3, sk-4, sk-8 and sk-12, get it when Dinis has said yes to the plan.
+- **One thing missed:** the key commit there has no Licence: line, and dev cannot be rewritten. Every commit after it has one.
+- **AgileCell__Service__Skills:** nothing is pushed yet. A push would run its workflows, and security reads them first.
+
 ## 2026-12-30T11:34Z
 - **Licensed,** with conditions: e3a0872 of cl-1.maestro, copied byte for byte, its commit's signature checked. Basis: Dinis, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5, "Yes, start them", read at source.
 - **Covered:** Issues__Skills and AgileCell__Service__Skills. **Not covered:** Site__Skills, until two outside reviews are in. The tasks open to other accounts only after his yes to the plan.

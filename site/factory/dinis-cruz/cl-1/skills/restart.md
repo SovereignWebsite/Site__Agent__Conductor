@@ -8,7 +8,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
 - The five skill pictures are public: [pictures.md](pictures.md). The key of the site comes before the final reading of open-a-skill-picture, because the key is in its files.
 - The form of a listing and the hash: listing/form.md, with skill_check.py and its tests.
-- The start of Issues__Skills is prepared in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
+- **Issues__Skills is live since 30 Dec 2026** (db5661e). The last step of seed/go.sh, `ready`, opens sk-3, sk-4, sk-8 and sk-12: only with the event of Dinis's yes to the plan. A change of an issue is made in its folder and on GitHub.
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
 - The form is v0.4 after a trial with account B (listing/trial-create-vault-content/). Next: security reads v0.4, and a harder trial on a skill with programs.
 - open-a-skill-picture 0.2.0 is a draft at its keeper, the journalist (hash in now.md). After Dinis chooses the key (key.md, item 25): the key goes in, security reads the final hash, and only then a listing. The page /keys/ shows all 64 digits of each key.
