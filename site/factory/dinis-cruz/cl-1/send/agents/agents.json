@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T12:29Z",
+ "checked_at": "2026-12-30T12:43Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -73,22 +73,53 @@
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
      "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-     "now": "The card fix (666) is in v0.2.40; the user area is dressed; my half of personas (665) is built; the drop (652) waits for a yes",
+     "now": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar. The new pictures are built, for v0.2.61",
      "waits_for_dinis": [
       {
-       "what": "a yes for the vaults and lanes of Messages",
-       "since": "2026-12-28T12:06Z"
+       "what": "the £5 payment link from Stripe, for \"Pay £5\"",
+       "since": "2026-12-30T11:38Z"
       },
       {
-       "what": "the choice of the drop (652)",
-       "since": "2026-12-28T13:40Z"
+       "what": "a yes to the drawings: sending a file (936), your files (510)",
+       "since": "2026-12-30T11:12Z"
       },
       {
-       "what": "the lane, confirmed in his own words (DS1)",
-       "since": "2026-12-28T15:10Z"
+       "what": "a yes to the drawings: the slides (931), what became of it (932)",
+       "since": "2026-12-30T10:55Z"
+      },
+      {
+       "what": "a yes to the top bar for the demo and skill sites (941)",
+       "since": "2026-12-30T11:47Z"
       }
      ],
-     "updated": "2026-12-28T15:10Z"
+     "done": [
+      {
+       "when": "2026-12-30T11:49Z",
+       "text": "One top bar for all sites of Send, as a page to click",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
+      },
+      {
+       "when": "2026-12-30T11:36Z",
+       "text": "Built, not live yet: the picture of a file says what is inside, a film, a photo, a document",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-935/work/cl-1.send.design/pictures.html"
+      },
+      {
+       "when": "2026-12-30T11:31Z",
+       "text": "Live in v0.2.59: the counter that starts at £5.00, and the page where a payment comes back to",
+       "url": "https://send.sgit.ai/use/credit/"
+      },
+      {
+       "when": "2026-12-30T11:12Z",
+       "text": "Your files, like a drive, as a page to click",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html"
+      },
+      {
+       "when": "2026-12-30T11:05Z",
+       "text": "Sending a file, drawn anew in four steps, as a page to click",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html"
+      }
+     ],
+     "updated": "2026-12-30T12:24Z"
     },
     {
      "name": "cl-1.send.drive",
