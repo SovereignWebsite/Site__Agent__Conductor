@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 11:33Z
+- **v0.2.59 is live** since 11:31Z (dev 5eb998a3): the counter, and the page after a payment. Tried live in both languages. Next: the link from Stripe goes into PAY in website/assets/app/prices.mjs, one line, security reads it.
+- **v0.2.60** is send-260-join ef2d4490, run 52741228878. Then cl-2's walk (#605) and security's word, then it goes live on Dinis's yes in debrief 6.
+- **v0.2.61:** words and a file in one picture (send-dev-844c), #937 (send-260-drive d839dd14), Messages in a window (send-design-messages-window 976479f6), patch 0067 of cl-1.send.dev-ops (answers on Admin, the timeline anew), the link to the Video Recorder v0.2.1.
+- **Asked by Dinis, 11:25 to 11:27Z:** the skill repository alive (waits for one setting and the word "push"); skill sites on *.skill.send.sgit.ai; one top bar for all sites (#941); **cl-1.send.llm@dinis** (event a36ca0d9), started 11:28Z, session_018yvwtMNKAFwQxrFmWM2d6g.
+- **Decided by Dinis, 11:13Z:** "Name on, can be removed" (#935).
+- The list of decisions on Admin is cut from 21 to 9.
+
 ## 2026-12-30 11:12Z
 - **Two films from Dinis** (10:39Z and 10:42Z), sent with Send itself, opened and written down on this machine only. From them: #935 the picture says what is inside, #936 sending drawn anew, #937 a new persona with Google; comments on #931, #848, #510. #935 and #936 are drawn by cl-1.send.design and wait for the word of Dinis.
 - **Dinis's answers to debrief 6** (seen in the film, and signed in Messages): v0.2.60 "Yes, release it then", when tested, read and walked; the Stripe link "Today"; the shared Google sign-in may stay; the made-up name may stay in the tab, the name only. Number 5, the candidates, has no answer.
