@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:37Z
+- **Taken in:** rm-19 (Google Workspace servers, two accounts), rm-29 (the page is made from the data of the picture), rm-40 (how it works). **Six of the sixteen are read again by two accounts.**
+- **A sixth word** for what is in the way: a person has to say yes each time. In [the words](assess/words-for-the-front.md).
+- **Second readings with cl-1.rm.picture, in this order:** the comparison of rm-21, then rm-18, 24, 17, 23 (pull requests 59, 61, 65, 63). rm-53 (60) waits for account B.
+- **With cl-1.rm.site:** rm-36, then rm-35.
+- **Repairs of live pages,** the files are with cl-1.licence-to-operate: two notes (5 files) and 20 pages that offer the retired pack and vault (41 files). Dinis is asked.
+
 ## 2026-12-30T12:30Z
 - **Taken in, 02b1dbb and a02cf38:** rm-12 (the key, one question to Dinis with the skills), rm-20 (Gmail, read-only: a piece, and our example of a limit that holds), rm-27 (every page of the site, with a proposal), and one setting for the contact address.
 - **Read again by two accounts: five of the sixteen** (Gmail connector, Claude Code on the web, Microsoft 365, Dropbox server, Gmail read-only).
