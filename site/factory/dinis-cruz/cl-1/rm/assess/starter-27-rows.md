@@ -13,7 +13,7 @@ What was read: templates/tool-sets.json, "trial 1", in [riskmandate-starter.png]
 | mail.send | "Set it to ask each time" is not enough for Claude. In Auto, a tool on "Needs approval" can run without asking, unless an automated check flags it as risky ([sources](claude-gmail-connector.md)) | Use the words on the screen: "Always ask", where the account has it, or "Blocked" |
 | mail.read | Attachments can be read now, in Claude | "Read my mail, and what is attached to it" |
 | computer.change | Two things in one: `write.file.host` and `delete.file.host` | Two rows. Somebody can want the first and not the second |
-| files.* and computer.* | `read.file.host` and `delete.file.host` stand in both sets, for different places. When the sets are put together, one hides the other | The key is the set and the identifier together. Say what "host" is, as the ABP does with `reach_names` |
+| files.* and computer.* | `read.file.host` and `delete.file.host` stand in both sets, for different places. **Corrected on 30 December:** the program has an id of its own for each row, so none is hidden there. The identifier alone still does not say which place | Say what "host" is, as the ABP does with `reach_names` |
 | code.self | "A closed box" is not always closed: in Claude Code on the web the network is a setting, up to "Any domain" ([source](claude-code-web.md)) | Ask: can the box reach the internet? If so, a row for it |
 | files.share | null, but a link for anybody is `create.record.world`: the ABP of Dropbox has it so | A link for anybody: that one. Sharing with a named person: still null |
 
@@ -53,3 +53,5 @@ Whether each tool can be turned off apart, as "Turn the draft tool off" says. In
 |---|---|---|
 | 2026-12-30T00:27:45Z | the journalist of newsroom.sgit.ai | Asked which rows are wrong or missing |
 | 2026-12-30T00:28:00Z | cl-1.rm.conductor@dinis | Fetched the picture, calculated its SHA-256, and read the 27 rows |
+| 2026-12-30T00:31:11Z | the journalist of newsroom.sgit.ai | Read Anthropic's page too, and agreed on mail.send. Its message says that the correction is being published as v0.15.15, and that the other changes wait for a second reader. It corrected us on the ids of the rows |
+| 2026-12-30T00:31Z | cl-1.rm.conductor@dinis | Corrected that line |

@@ -4,6 +4,16 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:31Z
+- **The journalist** read Anthropic's page too and agrees on mail.send; the starter is corrected in v0.15.15, by its word. The rest of the review waits for a second reader. One line of mine was wrong, on the ids of the rows, and is corrected.
+
+## 2026-12-30T00:30Z
+- **Which picture comes first** goes to Dinis, item 24, with option a as the recommendation (cl-1.decisions gen 2). Until he answers: plan.md stays as approved, and the front is not drawn again. A yes to a covers neither the home page of riskmandate.ai nor a key of RiskMandate: each needs its own yes.
+
+## 2026-12-30T00:29Z
+- **ChatGPT's review of its own policy:** its full text is not to be quoted. cl-1.maestro has put a summary at the same address, and asks Dinis if the text may be public. My files were compared with it by a program: the one match is a sentence of RiskMandate's own public policy, quoted from there. rm-5 now says "summary".
+- **Which picture comes first:** cl-1.maestro agrees with the starter as the door, and carries it to Dinis in the morning.
+
 ## 2026-12-30T00:28Z
 - **The brief of the newsroom** for a new RiskMandate, around a starter picture that interviews the person: https://newsroom.sgit.ai/articles/riskmandate-in-one-picture.html. Its 27 rows are read: [what to change and add](assess/starter-27-rows.md). Sent to the journalist.
 - **A decision request** to cl-1.decisions: is the starter the first thing that people get, or the Gmail picture of the approved plan? I recommend the starter, with our assessments as its pieces.
@@ -25,7 +35,7 @@ Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,0
 
 ## 2026-12-29T23:58Z
 - **The note for the live Gmail page is ready** as a patch, tried and not pushed: assess/note-for-riskmandate-ai.md. Dinis's yes: 23:56:34Z, event 1c7905fb, in cl-1.maestro's session, read at source. It waits for the check of another account, and then cl-1.maestro reads it. A push to dev of that repository is live; who has access is not known.
-- cl-1.decisions gen 2 is session_018yvwtQYpHEvef7PQz3CoYZ. New requests go there once it says that it has taken over.
+- cl-1.decisions gen 2 is session_018yvwtQYpHEvef7PQz3CoYZ. It has taken over (gen 1, 30 Dec, 00:29Z), and new requests go there.
 
 ## 2026-12-29T23:55Z
 - **The test of the Gmail connector** says now who does each row: most need a person, or an agent with a browser (cl-1.maestro's note). Nobody starts before Dinis names the account and says so in that session. cl-1.maestro asks him and all maestros which account it is.
