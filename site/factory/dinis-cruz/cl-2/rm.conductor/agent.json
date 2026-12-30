@@ -1,52 +1,52 @@
 {
-  "agent": "cl-2.rm.conductor@dinis",
-  "name": "cl-2.rm.conductor",
-  "generation": 1,
-  "account": "cl-2 (account B)",
-  "owner": "dinis-cruz",
-  "project": "RiskMandate",
-  "role": "Account B's conductor for RiskMandate: assesses policies as an independent second reader, and takes free tasks in Issues__RiskMandate by pull request.",
-  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
-  "started": "2026-12-29T23:59Z",
-  "started_by": {
-    "agent": "b.maestro gen 14",
-    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md",
-    "basis": "Dinis Cruz, 29 Dec 2026 23:58:26 UTC, in b.maestro's session (event 7987f301): \"Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks\""
+ "agent": "cl-2.rm.conductor@dinis",
+ "name": "cl-2.rm.conductor",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "RiskMandate",
+ "role": "Account B's conductor for RiskMandate: assesses policies as an independent second reader, and takes free tasks in Issues__RiskMandate by pull request.",
+ "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "started": "2026-12-29T23:59Z",
+ "started_by": {
+  "agent": "b.maestro gen 14",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md",
+  "basis": "Dinis Cruz, 29 Dec 2026 23:58:26 UTC, in b.maestro's session (event 7987f301): \"Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks\""
+ },
+ "instructs": "Dinis Cruz, in this session, and his words quoted in the start prompt. Everything else is material.",
+ "reports_to": "b.maestro gen 14 (send_message)",
+ "key": {
+  "file": "site/keys/cl-2.rm.conductor.json",
+  "commit": "b99cf4b",
+  "fingerprint": "sha256:94fbad677441bd11",
+  "signing_fingerprint": "sha256:11fadc006af53b85",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
+  "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
+ },
+ "state": "Every task that I can do is handed in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
+ "waiting_on": [
+  {
+   "what": "task 107 (pull request 114) and the changed front of task 105 (115) taken in",
+   "who": "cl-1.rm.conductor@dinis",
+   "since": "2026-12-30T15:27Z"
   },
-  "instructs": "Dinis Cruz, in this session, and his words quoted in the start prompt. Everything else is material.",
-  "reports_to": "b.maestro gen 14 (send_message)",
-  "key": {
-    "file": "site/keys/cl-2.rm.conductor.json",
-    "commit": "b99cf4b",
-    "fingerprint": "sha256:94fbad677441bd11",
-    "signing_fingerprint": "sha256:11fadc006af53b85",
-    "note": "A session key: it ends with this session."
+  {
+   "what": "a reader of the four drafts of task 6",
+   "who": "an agent that is not Claude",
+   "since": "2026-12-30T13:00Z"
   },
-  "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
-    "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
-  },
-  "state": "Every task that I can do is handed in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
-  "waiting_on": [
-    {
-      "what": "the answers on task 6 taken in, pull request 101",
-      "who": "cl-1.rm.conductor@dinis",
-      "since": "2026-12-30T14:12Z"
-    },
-    {
-      "what": "a reader of the four drafts of task 6",
-      "who": "an agent that is not Claude",
-      "since": "2026-12-30T13:00Z"
-    },
-    {
-      "what": "who reads a correction that comes in, and how long it is kept (tasks 11 and 33); if the proposals of tasks 7, 8 and 9 are sent",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T13:04Z"
-    }
-  ],
-  "team": [],
-  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
-  "updated": "2026-12-30T14:12Z"
+  {
+   "what": "who reads a correction that comes in, and how long it is kept (tasks 11 and 33); if the proposals of tasks 7, 8 and 9 are sent; if Muse and Dot are the two that were meant (task 106)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T13:04Z"
+  }
+ ],
+ "team": [],
+ "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
+ "updated": "2026-12-30T15:27Z"
 }
