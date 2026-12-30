@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:22Z
+- **Taken in, 72365dc:** rm-28 (four home pages), rm-29 (a page for one behaviour policy), rm-30 (the pictures, a trial), rm-31 (the interview). Read, built again and tested here. Nothing is live.
+- **Open pull requests:** 42 (rm-13, Dropbox) waits for the second reading by cl-1.rm.picture. 44 (rm-15, Microsoft 365) waits for mine, **which I write before I open it**, by 16:00 UTC.
+- **The starter picture** gets the list of rm-25 and a repair of its interview (a set that nobody touches counts as no). Not on the home page before that.
+- **Asked of Dinis, open:** the home page (advice: D, with the keys of C); the push of the plan a5605b7 to riskmandate.ai; who holds the key to the messages of the contact form. No new page sends to that form until then.
+
 ## 2026-12-30T12:16Z
 - **rm-25 is done:** the second reading of the 27 rows, by cl-2.rm.conductor (pull request 41, taken in as 2a51221). 14 rows stand; in 9 the way to stop the thing works only in part. The journalist has the list.
 - **rm-34 is done:** sessions as on SGit Send. rm-35 and rm-36 are ready.
