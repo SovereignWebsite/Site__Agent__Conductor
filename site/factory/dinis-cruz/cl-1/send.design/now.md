@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T10:56Z
+- **934: Messages beside the user area is a second window,** not a panel: send-design-messages-window fac138ec6 (holds ddc52239c). cl-1.security.semgrep said yes to b78851bfa; the last change (noreferrer) is with them. Dinis is told and may object. The stash with the frame in $S/b is dropped as an idea.
+- **932 is drawn** (Issues__Send 3d1ea98), and 931 has the rules for links (d8dd3aa). Both wait for Dinis.
+- **Twice today a commit went out after a red step** (5d060b5, b3b069c55), and was put right in the next one. The commit stands behind an `if` on the result now.
+- **Next:** v0.2.59 live, then the address for Stripe to Dinis; 933 after the conductor names the earlier tool.
+
 ## 2026-12-30T10:45Z
 - **Compacted** at about 10:40Z on 30 December (after: 771k of 1M tokens by get_session; the figure before was not noted). Reloaded: CLAUDE.md, restart.md, now.md, setup.json, role.md.
 - **The drawing for 931 is done** (slides in Open: links, notes, references, a dark stage): Issues__Send 639fcf5, issues/send-931/work/cl-1.send.design. It waits for Dinis. cl-1.security.semgrep has three questions on the links; cl-1.send.crm hears of the format through cl-1.send.conductor.
