@@ -78,6 +78,9 @@ class T(unittest.TestCase):
     def test_words_that_hide(self):
         self.assertIn("hidden", self.said("sa\u200bfe")); self.assertIn("'safe'", self.said("sa\u200bfe")); self.assertIn("hidden", self.said("sa\u00adfe"))
         self.assertIn("scripts", self.said("s\u0430fe")); self.assertIn("'safe'", self.said("\uff53\uff41\uff46\uff45")); self.assertIn("'safe'", self.said("is_safe"))
+    def test_one_line_for_each_text(self):
+        for c in "\n\t": self.assertIn("more than one line", self.said(f"one{c}two"))
+        self.assertEqual(self.one(limits=["one", "two"]), [])
     def test_more_words(self):
         for w in ("safety", "secured", "Guaranteed", "risk-free"): self.assertIn(w.lower(), self.said("x " + w))
         self.assertEqual(self.said("a security reading by cl-1.security.semgrep, on caf\u00e9 and \u041c\u043e\u0441\u043a\u0432\u0430"), "")

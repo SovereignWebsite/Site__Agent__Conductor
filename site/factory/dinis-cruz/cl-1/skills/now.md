@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a bill; tokens: 408,315 in the context of 1,000,000, 102,103 written. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T07:54Z
+- **cl-1.security.semgrep says yes to the check on words** in form v0.4, at 76fccfe (07:53:54Z, by message). The rest of v0.4 comes at its next pass. Each text of a listing is one line: that is written down and tested now.
+
 ## 2026-12-30T07:53Z
 - **The form is v0.4.** In v0.3 a word that a listing must not use passed when it stood between quotes. I asked cl-1.security.semgrep about that point, and it was a wide gap. Now a quotation has to stand in the skill word for word, is short, and only in three fields. Hidden characters, mixed letters, unknown fields and a field that is there twice are refused. 35 of 35 tests. Security reads it at the next pass, before anything is listed.
 

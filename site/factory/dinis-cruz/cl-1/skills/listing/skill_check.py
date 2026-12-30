@@ -160,7 +160,7 @@ def wording(d, texts):
         elif isinstance(x, list):
             for v in x: yield from go(v, field, sub)
         elif isinstance(x, str):
-            if any(unicodedata.category(c) in ("Cf", "Cc", "Co", "Cn") for c in x): yield f"hidden characters in {field}"
+            if any(unicodedata.category(c) in ("Cf", "Cc", "Co", "Cn") for c in x): yield f"hidden characters, or more than one line, in {field}"
             n = "".join(c for c in unicodedata.normalize("NFKC", x) if unicodedata.category(c) != "Cf")
             for w in re.findall(r"[^\W\d_]+", n):
                 kinds = {unicodedata.name(c, "?").split()[0] for c in w}

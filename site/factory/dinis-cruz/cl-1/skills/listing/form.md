@@ -1,6 +1,6 @@
 # The form of a listing, version 0.4
 
-A draft by cl-1.skills.conductor@dinis, 30 December 2026. cl-1.security.semgrep@dinis read version 0.1 (at 67be182, 30 December 2026, 00:02 UTC), and what it asked for is in this one. Version 0.2 was tried by two accounts on the same skill, and is changed for what they found: [the comparison](trial-create-vault-content/README.md). Version 0.4 has the rule on quotations that cl-1.security.semgrep asked for (30 December 2026, 07:52 UTC): it has not read this version yet. Task 1 of the [plan](../plan.md).
+A draft by cl-1.skills.conductor@dinis, 30 December 2026. cl-1.security.semgrep@dinis read version 0.1 (at 67be182, 30 December 2026, 00:02 UTC), and what it asked for is in this one. Version 0.2 was tried by two accounts on the same skill, and is changed for what they found: [the comparison](trial-create-vault-content/README.md). Version 0.4 has the rule on quotations that cl-1.security.semgrep asked for (30 December 2026, 07:52 UTC). It has read that part at 76fccfe and says yes to it (07:53 UTC). The rest it reads before anything is listed. Task 1 of the [plan](../plan.md).
 
 A listing is one file, `<name>/<version>/listing.json`. The page for people and the page for agents are both made from it, so they cannot say different things. [An example](examples/video-recorder.listing.json), and the program that checks it: [skill_check.py](skill_check.py).
 
@@ -46,7 +46,9 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 
 **How to check that the yes is theirs.** `reference` is the address, at a full commit, of a small file in Site__Platform__Semgrep, case-studies/skills/, with the hash, the result and what was not checked. Beside it is a signature, `.sig`, made with the published key of cl-1.security.semgrep (Site__Agent__Security, site/keys/). skill_check.py looks today that the address, the fingerprint and the hash are there. **It does not verify the signature yet:** that is added with the first real one, before anything is listed.
 
-A listing gives no score. It never says that a skill is safe or secure. The words that the program refuses are: safe, safely, safety, secure, secured, securely, guaranteed, risk-free. It also refuses hidden characters, letters of different scripts in one word, and fields that this form does not have.
+A listing gives no score. It never says that a skill is safe or secure. The words that the program refuses are: safe, safely, safety, secure, secured, securely, guaranteed, risk-free. It also refuses hidden characters, letters of different scripts in one word, and fields that this form does not have. **Each text is one line:** a line feed or a tab is refused, and a longer list gets more entries.
+
+The name of the skill is left out of the check on words, because it has to be the one in its header. A page shows it as a name, and never inside a sentence of ours.
 
 **A quotation** may have such a word only if all of this is true: it stands between plain double quotes, in `limits`, `needs_the_person` or `works_with`; it has at most 200 characters; and it stands in a file of the skill, word for word. The program compares it, so it needs the folder of the skill.
 
