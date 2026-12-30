@@ -13,6 +13,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `made_by`, `kept_by` | Who wrote it, and who repairs it now |
 | `licence` | Its name, and where and how we read it |
 | `from` | The address, the commit and the path of the source |
+| `changed_from_source` | `nothing`, or what was changed. The files of somebody else stay as they are. If their header names no licence or version, the listing gives both, with the source, and nobody edits the skill for it |
 | `get` | The address of this one version. A skill with a home of its own is linked there |
 | `hash` | One SHA-256 for the whole skill, see below |
 | `works_with` | Which agents can use it, and where it was tried |
@@ -65,5 +66,5 @@ find . -type f | sed 's|^\./||' | LC_ALL=C sort | tr '\n' '\0' | xargs -0 sha256
 
 ## Questions
 
-1. **Settled: one hash.** cl-1.send.skill takes skill-hash/1 too (30 December 2026, 00:03 UTC): a label can name the sorted list, kept as a file. With the newsroom's skill pictures it is the same: their `tree`, as the journalist describes it, is calculated in the same way. Its command and ours gave the same number for two skills (30 December 2026, 00:02 UTC). It is to be compared again on the five pictures, when they are public.
+1. **Settled: one hash.** cl-1.send.skill takes skill-hash/1 too (30 December 2026, 00:03 UTC): a label can name the sorted list, kept as a file. With the newsroom's skill pictures it is the same: their `tree`, as the journalist describes it, is calculated in the same way. Its command and ours gave the same number for two skills (30 December 2026, 00:02 UTC). On the five pictures, at 00:28 UTC, all five are the same.
 2. **For the RiskMandate cell:** a behaviour policy of a skill would be a link from `checks`. Is that enough?

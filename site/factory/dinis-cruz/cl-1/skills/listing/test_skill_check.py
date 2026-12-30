@@ -40,7 +40,7 @@ class T(unittest.TestCase):
         self.assertEqual(r["hosts"], ["a.example"]); self.assertEqual(r["fetches_from_elsewhere"], ["n.md:1"]); self.assertEqual(r["asks_for_a_credential"], ["n.md:2"])
     def one(self, **more):
         h = s.check(self.d)["hash"]; at = "2026-12-30T00:00Z"
-        d = {"v": 1, "status": "draft", "name": "demo", "version": "1.0.0", "in_one_line": "x", "made_by": "x", "kept_by": "x", "licence": {"name": "Apache-2.0", "read_at_source": "yes"}, "from": {"address": "x", "commit": "x"}, "get": {"address": "x/1.0.0/"}, "works_with": "x", "hash": {"method": s.METHOD, "sha256": h},
+        d = {"v": 1, "status": "draft", "name": "demo", "version": "1.0.0", "in_one_line": "x", "made_by": "x", "kept_by": "x", "licence": {"name": "Apache-2.0", "read_at_source": "yes"}, "from": {"address": "x", "commit": "x"}, "get": {"address": "x/1.0.0/"}, "works_with": "x", "changed_from_source": "nothing", "hash": {"method": s.METHOD, "sha256": h},
              "asks_for": {k: [] for k in s.ASKS}, "limits": [], "not_checked": [], "sources": [], "log": [{"at": at, "who": "x", "did": "x", "result": "x"}], "checks": [{"kind": "security-reading", "at": at, "who": "cl-1.security.semgrep@dinis", "what": "x", "result": "yes", "reference": REF, "key": "sha256:" + "a" * 16, "of_sha256": h}], **more}
         f = os.path.join(self.t.name, "l.json")
         with open(f, "w") as o: json.dump(d, o)
@@ -52,6 +52,11 @@ class T(unittest.TestCase):
         self.assertEqual(self.one(status="listed", checks=[c]), [])
         for k, v in (("who", "cl-1.security.semgrep@dinis.example"), ("key", ""), ("reference", REF.replace("b" * 40, "dev")), ("of_sha256", "0" * 64), ("result", "no")):
             self.assertTrue(any("no security reading" in x for x in self.one(status="listed", checks=[{**c, k: v}])), k)
+    def test_files_of_others_stay_as_they_are(self):
+        self.put("SKILL.md", "---\nname: demo\ndescription: x\n---\n")
+        self.assertTrue(any("no licence" in x for x in self.one(status="listed")))
+        self.assertEqual(self.one(status="listed", made_by="somebody else"), [])
+        self.assertTrue(any("no version" in x for x in self.one(status="listed", made_by="somebody else", changed_from_source="the header")))
     def test_overrides(self): self.assertTrue(any("set aside" in x for x in self.one(status="listed", asks_for={**{k: [] for k in s.ASKS}, "overrides": ["line 3"]})))
     def test_off_after_any_change(self):
         self.assertEqual(self.one(status="listed"), []); f = os.path.join(self.t.name, "l.json"); self.put("SKILL.md", GOOD + "\n"); self.assertTrue(any("another hash" in x for x in s.listing(f, self.d)[1]))
