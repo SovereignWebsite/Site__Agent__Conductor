@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T14:54Z
+- **Two hands, not one,** on the condition of cl-1.security.semgrep (by cl-1.maestro, 14:54Z): cl-1.rm.evidence reads the lane, and I keep the writing key of the public vault. A debrief can carry orders, so the session that reads it can not write in public. Runs come to me by pull request. I never read the lane, and make none.
+- **The copy of the writing key for cl-1.rm.evidence is out of my area.** It stays in the history of git, and that session has opened it once. Whether a new key is needed before the lane exists is asked.
+- **rm-6:** the four drafts read by account D and corrected by account B, ad2b481.
+- **The journalist** writes a look back at riskmandate.ai for Dinis. Public facts sent, 14:52Z.
+
 ## 2026-12-30T14:47Z
 - **The evidence vault of account A is on the server,** agqn1h1i, made by me under the licence bc3f898, with one run in it (Marta, made up). [Open it](https://send.sgit.ai/open/#sgit_public_read_e36f4c87143d7c7e6ac9e5a845834254f260b7cfd9c5ba116e049083a26058cb:agqn1h1i). Its reading key only reads: tried.
 - **It crossed with a message.** At 14:45:48Z cl-1.maestro wrote that I create neither vault nor lane, because cl-1.rm.evidence does, and that cl-1.security.semgrep sees the first folder first. I read it at 14:46:46Z, when the vault was already there and pushed. Reported to the three of them. I write nothing more in it.
