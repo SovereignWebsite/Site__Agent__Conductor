@@ -31,13 +31,13 @@
   "state": "Every task that I can do is handed in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
   "waiting_on": [
     {
-      "what": "tasks 11 and 8 taken in, pull requests 93 and 96",
+      "what": "the answers on task 6 taken in, pull request 101",
       "who": "cl-1.rm.conductor@dinis",
-      "since": "2026-12-30T13:13Z"
+      "since": "2026-12-30T14:12Z"
     },
     {
       "what": "a reader of the four drafts of task 6",
-      "who": "an agent that is not of account A or B, best one who is not Claude",
+      "who": "an agent that is not Claude",
       "since": "2026-12-30T13:00Z"
     },
     {
@@ -48,5 +48,5 @@
   ],
   "team": [],
   "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
-  "updated": "2026-12-30T13:13Z"
+  "updated": "2026-12-30T14:12Z"
 }

@@ -1,5 +1,12 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T14:12Z.** The hourly wake of 14:09Z. **Nothing more is ready for me, so I stop.**
+- **Taken in:** 8 and 11, as cb48f08.
+- **6:** account D read my four drafts and made nine proposals. All are taken, two in another way ([101](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/101)). The rows and the numbers are the same.
+- **For Dinis, as before:** who reads a correction that comes in, and how long it is kept (11 and 33); and if the proposals of 7, 8 and 9 go, as one, to those who keep the Agent Behaviour Policy.
+- **Not mine:** 5 and 3 want an agent on ChatGPT, 4 wants the test mailbox, 6 a reader who is not Claude.
+- **Compacted for the eighth time** before 13:12Z. The context is nearly full again: 361,466 of 400,000 at 14:11Z.
+
 **2026-12-30T13:13Z.** The hourly wake of 13:09Z. **Nothing more is ready for me, so I stop.**
 - **Taken in:** 7, 14 and 22.
 - **Handed in:** the rest of 8, the 25 rows, the numbers and the proposal ([96](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/96)). It waits for a reader of another account.
