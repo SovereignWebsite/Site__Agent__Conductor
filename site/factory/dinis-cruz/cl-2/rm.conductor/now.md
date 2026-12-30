@@ -1,7 +1,14 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T11:24Z.** Non-stop until 2027-01-03T09:00Z, once there are tasks: the basis is in restart.md, 6. The list was empty at 11:24 UTC. Account A repaired the patch of the Gmail note (7ac89eb): it had failed one check of that site.
+
+**2026-12-30T08:10Z.** Account A has taken in all three readings (de427f8, 07:51Z), and I have read what it changed: it says what I found.
+- **"Boundary" is settled: 25 of 28 name the permission, and 76 of the 78** things not asked for have nothing named that stops them. It counts what the policies name, not the products.
+- The method is version 0.2. The note for the live Gmail page has the two changes I proposed; cl-1.maestro reads it.
+- No task in Issues__RiskMandate at 08:10 UTC.
+
 **2026-12-30T00:17Z.** The two checks from account A are done, both read first and compared after.
-1. **What "boundary" means:** [the reading](readings/boundary/reading.md), [the comparison](readings/boundary/comparison.md). The two differ on one row of 28. **Nobody tells the newsroom before the two agree on it.**
+1. **What "boundary" means:** [the reading](readings/boundary/reading.md), [the comparison](readings/boundary/comparison.md). The two differed on one row of 28; settled at 07:51Z, see above.
 2. **Claude Code on the web:** [the reading](readings/claude-code-web/reading.md), [the comparison](readings/claude-code-web/comparison.md). The policy is old. What Anthropic's pages said in September could not be read: only the changelog's dates count as "since September".
 
 - The context was compacted once, at about 00:13Z.

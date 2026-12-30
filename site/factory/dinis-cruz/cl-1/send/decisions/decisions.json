@@ -1,84 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-29T13:28Z",
+ "checked_at": "2026-12-30T11:29Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.dev",
-   "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-   "title": "May cl-1.send.dev push its sealed files?",
-   "context": [
-    "Your rule for names is built and tested. A permission check in the session of cl-1.send.dev stops the push of the encrypted file to its own repository."
-   ],
-   "why": "The rule for names cannot go live before that.",
-   "unlocks": "A small release with the names.",
-   "say": "Yes, push your sealed files to your own repository. (In its session.)",
-   "issues": []
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The tools: these ten, in this order?",
-   "context": [
-    "Make a picture smaller, cover a part for good, HEIC to JPEG, crop and turn, change the format, a picture that holds files, words on a picture, join several, check a file, record a video.",
-    "HEIC to JPEG waits for one try on your iPhone: send.sgit.ai/tools/heic-test/, with a photo that has nothing private in it."
-   ],
-   "why": "People who search for a tool find Send.",
-   "unlocks": "The work of cl-1.send.tools after the first one.",
-   "say": "The order is right. Or: the one that you want first.",
-   "issues": [
-    821
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A file: in a picture first, or Google Drive first?",
-   "context": [
-    "Today a new visitor who picks a file sees \"In your own Google Drive\" chosen, and one button: \"Sign in with Google and send\".",
-    "Every new AI visitor who sent a file stopped there. In a picture needs no account, and takes up to 20 MB.",
-    "I would start with the picture for a file up to 20 MB when nobody is signed in to Google, and with Google Drive for a larger one, or when somebody is signed in."
-   ],
-   "why": "It is the first thing that a new person sees after choosing a file.",
-   "unlocks": "The first minute (749), in v0.2.45.",
-   "say": "Picture first for small files.",
-   "issues": [
-    749
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Infographics by ChatGPT: which ones for the home page?",
-   "context": [
-    "19 small drawings: sovereignwebsite.github.io/Issues__Send/issues/send-823/work/cg-1.send.design/gallery/index.html",
-    "Three sheets, such as \"Who can open it?\": in issues/send-823/work/cg-2.send.conductor/ of Issues__Send.",
-    "My pick: the sheet \"Who can open it?\", and numbers 12, 13 and 14 as a row of three."
-   ],
-   "why": "The new home page needs pictures that say what Send does.",
-   "unlocks": "The new home page (#496).",
-   "say": "The numbers that you like, or: none, try again.",
-   "issues": [
-    823,
-    496
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Who runs Send, and what happens if it stops?",
-   "context": [
-    "Two AI visitors read the site to decide whether to trust it. Both understood how it works, and neither found who is behind it.",
-    "Proposed, for About and the foot of the home page: \"Send is run by [name], [country]. One person decides what is built, and AI agents write the code under written rules. Questions: [contact page].\"",
-    "And: \"If this service stops, a file in a picture still opens, because the code is public. Files in your own Google Drive stay there. Files on our server: we give [time] before we close it.\""
-   ],
-   "why": "In January strangers decide in a minute whether they trust us.",
-   "unlocks": "A clear line on About and on the home page.",
-   "say": "The name, the country, and how long a notice you want to promise.",
-   "issues": [
-    291
-   ]
-  },
   {
    "agent": "cl-1.send.skill",
    "session": "session_018yvwtQXVACgm5564kVGgks",
@@ -86,99 +10,62 @@
    "context": [
     "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
     "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
-    "Before it: in the settings of that repository, the environment github-pages must deploy from dev only."
+    "Before it, in the settings of that repository: Environments, github-pages, deploy from dev only.",
+    "The address after it: send-as-picture.skill.send.sgit.ai, as you asked on 30 December."
    ],
    "why": "Readers of the article find an empty repository today.",
    "unlocks": "The other accounts can test the skill.",
-   "say": "Yes, push the skill. (In its session, after the setting.)",
+   "say": "Setting done, push it.",
    "issues": []
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One minute with a made-up file in Google Drive: does Google show your name?",
+   "title": "The payment link at Stripe, £5",
    "context": [
-    "In Drive: Copy link on a file that Send made. Open it in a private window, not signed in. Is your name or address anywhere?",
-    "Paste the link of the made-up file in my session if you like: then we also ask Google what it tells a stranger."
+    "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
+    "I need only the address that begins with https://buy.stripe.com/ , never a key.",
+    "Make it when I say that v0.2.59 is live."
    ],
-   "why": "Only a real account can show it.",
-   "unlocks": "A true sentence on the page about security.",
-   "say": "No name anywhere. (Or: it shows my name.)",
+   "why": "Only you have the account at Stripe.",
+   "unlocks": "Paying for Send, with one line of code.",
+   "say": "Here is the link: ...",
    "issues": [
-    658
+    82
    ]
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May five more of our agents manage Issues__Send?",
+   "title": "Two drawings to click: sending a file, and What you sent as a drive",
    "context": [
-    "You said that the agents of this account may push. For Issues__Send that means a line for each one, with its public key, in rules/roles.json. cl-1.send.design has one. For cl-1.send.dev, cl-1.send.drive, cl-1.send.dev-ops, cl-1.send.crm and cl-1.send.tools the permissions of my session want your word here."
+    "Sending in four steps: https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html",
+    "Your files as a drive: https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html",
+    "From your two films of 30 December. The picture that says what is inside is decided, and being built."
    ],
-   "why": "It gives rights to other agents.",
-   "unlocks": "They put their own work in, without a pull request.",
-   "say": "Add all five.",
+   "why": "Your taste, before any code.",
+   "unlocks": "The build of both pages.",
+   "say": "Build both. (Or: change this first: ...)",
    "issues": [
-    652
-   ]
-  },
-  {
-   "agent": "cl-1.licence-to-operate",
-   "session": "session_018yvwtMuk2hgB66c4ojiTc6",
-   "title": "Open account C, so that four licences can move",
-   "context": [
-    "Two of the reviews of a licence come from account C. cl-1.send.drive, cl-1.send.design, cl-1.send.dev-ops and cl-1.send.crm wait for them."
-   ],
-   "why": "Only you can open a session on another account.",
-   "unlocks": "cl-1.send.drive may push its own branches.",
-   "say": "Open cl-3.maestro on account C.",
-   "issues": [
-    657
+    936,
+    510
    ]
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Your files in Drive: what comes first, who can open a file, or its folder?",
+   "title": "Which candidates go on the roadmap?",
    "context": [
-    "Asked by cl-2.send.conductor. Design B begins with who can open each file, with folders at the side. The other way is folders first, as in Google Drive. Both of us would take the first: only Send can say what is still out there."
+    "My three for January: see what is inside before you send (895), four plain lines when it opens (896), a page on what we do not do (897).",
+    "The other five are 898 to 902."
    ],
-   "why": "Your taste, and it shapes the page.",
-   "unlocks": "The design of the files page.",
-   "say": "Who can open it.",
+   "why": "Question 5 of debrief 6 has no answer yet.",
+   "unlocks": "The next tasks for the other accounts.",
+   "say": "Those three. (Or your own choice.)",
    "issues": [
-    657
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "For a new visitor: a picture first, and not Google Drive",
-   "context": [
-    "Somebody who drops a file and never signed in sees Google Drive chosen, and a large button \"Sign in with Google and send\". Both synthetic users stumbled there: \"It's picked Google Drive for me. I don't want to sign in.\"",
-    "My proposal: up to 20 MB, and with no sign-in to Google, \"In a picture\" is chosen. Google Drive stays one press away. Who is signed in to Google sees what they see today."
-   ],
-   "why": "It is what the title of the page promises, and it needs no account.",
-   "unlocks": "Issue 541.",
-   "say": "Yes, a picture first.",
-   "issues": [
-    541
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The three steps from our real pages, and the voice",
-   "context": [
-    "1. The three steps on the home page (498): the second version, from pictures of our real pages. My proposal: yes.",
-    "2. The voice for the four films (501): you said yes here at 17:04 UTC. The agent that makes them is on account B, and rightly does not spend on a word that it cannot read itself. One line in its session is enough."
-   ],
-   "why": "Both are ready and wait only for that.",
-   "unlocks": "Issues 498 and 501.",
-   "say": "Yes to the steps from the real pages. (And in the session of cl-2.send.conductor: yes to the ElevenLabs voice, about 25 US cents.)",
-   "issues": [
-    498,
-    501
+    895,
+    896,
+    897
    ]
   },
   {
@@ -197,70 +84,18 @@
    ]
   },
   {
-   "agent": "cl-1.send.crm",
-   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "title": "Outreach: send three test mails",
-   "context": [
-    "The trial vault is there, with made-up people. Its page \"Mails to send\" has three mails to your own accounts: a hello, a made-up login and a made-up file. The key of the vault is a file in that session.",
-    "Forgetting somebody works, with a new vault and the old one deleted. It takes about 10 seconds.",
-    "In the session of cl-2.crm.conductor, on account B: \"Yes, build the brief of cl-1.send.crm, in its order.\"",
-    "In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\" Without it the text of a mail stands in a web address, which is not good for real people."
-   ],
-   "why": "After these the first real people can be written to.",
-   "unlocks": "Issue 516.",
-   "say": "I sent the three, and this is what I saw: ...",
-   "issues": [
-    516,
-    195
-   ]
-  },
-  {
-   "agent": "cl-1.send.usage",
-   "session": "session_018yvwtLnatUnns3wJYjebLG",
-   "title": "Free transfers: who holds the key, and how many a day",
-   "context": [
-    "It has the daily limit ready, and waits for three answers.",
-    "1. That it holds the key that controls access keys and limits.",
-    "2. A narrower key, or the full one. My advice: the narrower one if the service can make it, or else the full one with its guard, which refuses all other calls.",
-    "3. Your number of free transfers for one day."
-   ],
-   "why": "Without it nobody can try our server without an access key.",
-   "unlocks": "Issue 279.",
-   "say": "You hold the key. The narrower one if there is one, or else the full one with the guard. And the number is ...",
-   "issues": [
-    279
-   ]
-  },
-  {
-   "agent": "cl-1.observability",
-   "session": "session_018yvwtP82VgYC5Qc148HBjo",
-   "title": "Count files that do not open, and the five privacy sentences",
-   "context": [
-    "1. May the site also count when a file does not open, with one word for the reason (482)? You can say this one here or there.",
-    "2. The five sentences about privacy for the first page (179): do you agree?"
-   ],
-   "why": "We learn when Send fails somebody, and people read in five sentences what we count.",
-   "unlocks": "Issues 482 and 179.",
-   "say": "Yes, count files that do not open. And the five sentences are good.",
-   "issues": [
-    482,
-    179
-   ]
-  },
-  {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "By voice: prices, and sealed access keys",
+   "title": "One minute with a made-up file in Google Drive: does Google show your name?",
    "context": [
-    "Issue 83: what each action on Send costs: a secret, a file through Google Drive, a file through our server.",
-    "Issue 17: five questions about giving people access keys in a safe way. I ask them one at a time when you say so."
+    "In Drive: Copy link on a file that Send made. Open it in a private window, not signed in. Is your name or address anywhere?",
+    "Paste the link of the made-up file in my session if you like: then we also ask Google what it tells a stranger."
    ],
-   "why": "Only you set a price.",
-   "unlocks": "Issues 82 and 83, and access keys that people can buy.",
-   "say": "Ask me the questions about prices.",
+   "why": "Only a real account can show it.",
+   "unlocks": "A true sentence on the page about security.",
+   "say": "No name anywhere. (Or: it shows my name.)",
    "issues": [
-    83,
-    17
+    658
    ]
   },
   {
@@ -285,64 +120,124 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Taste: the carousels, in one sitting",
+   "title": "Who runs Send, and what happens if it stops?",
    "context": [
-    "At https://send.sgit.ai/admin/media/ : four carousels. A button copies your answer. The swoosh and the films are settled or above."
+    "Two AI visitors read the site to decide whether to trust it. Both understood how it works, and neither found who is behind it.",
+    "Proposed, for About and the foot of the home page: \"Send is run by [name], [country]. One person decides what is built, and AI agents write the code under written rules. Questions: [contact page].\"",
+    "And: \"If this service stops, a file in a picture still opens, because the code is public. Files in your own Google Drive stay there. Files on our server: we give [time] before we close it.\""
    ],
-   "why": "They are ready to be used, on the site and for outreach.",
-   "unlocks": "Issues 188, 189 and 190.",
-   "say": "The look of account B for all of them.",
+   "why": "In January strangers decide in a minute whether they trust us.",
+   "unlocks": "A clear line on About and on the home page.",
+   "say": "The name, the country, and how long a notice you want to promise.",
    "issues": [
-    188,
-    189,
-    190
+    291
    ]
   },
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "An address for the trial copy of Send",
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "title": "Outreach: send three test mails",
    "context": [
-    "The whole site, with a made-up server and a made-up Google Drive inside the browser: no account, no cost, and a bar on every page that says what it is.",
-    "It needs an address of its own, or it would share its storage with the real Send."
+    "The trial vault is there, with made-up people. Its page \"Mails to send\" has three mails to your own accounts: a hello, a made-up login and a made-up file. The key of the vault is a file in that session.",
+    "Forgetting somebody works, with a new vault and the old one deleted. It takes about 10 seconds.",
+    "In the session of cl-2.crm.conductor, on account B: \"Yes, build the brief of cl-1.send.crm, in its order.\"",
+    "In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\" Without it the text of a mail stands in a web address, which is not good for real people."
    ],
-   "why": "People could try everything with nothing real in it, and so could our synthetic users.",
-   "unlocks": "Issue 311.",
-   "say": "Yes, put the trial copy at try.send.sgit.ai.",
+   "why": "After these the first real people can be written to.",
+   "unlocks": "Issue 516.",
+   "say": "I sent the three, and this is what I saw: ...",
    "issues": [
-    311
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Keep a secret in Send: may Google read it?",
-   "context": [
-    "A plan on paper: \"Keep it in my Send\", with a name and an end, sealed for the persona's own key.",
-    "On a second device it would come with the persona, through Google Drive. Google could then read it, as you accepted for a persona.",
-    "I would build it for one device first, with no Google, and not in January."
-   ],
-   "why": "It is the first time that Send would keep a secret for longer than a moment.",
-   "unlocks": "Step 2 of 488.",
-   "say": "One device first, no Google.",
-   "issues": [
-    488
+    516,
+    195
    ]
   }
  ],
  "maybe": [
   {
-   "agent": "ChatGPT designer",
-   "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-109/start-prompt.md",
-   "text": "Not a session yet. This link opens the prompt: paste it into a new ChatGPT conversation to start the design pass (issue 109)."
+   "agent": "cl-1.send.dev",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues",
+   "text": "Later, nothing stops for it: May cl-1.send.dev push its sealed files?"
   },
   {
-   "agent": "cl-3.maestro",
-   "session": "session_01Kw9UwEfSoyWnK3co9tP7Sg",
-   "text": "On account C. It has your answer on the two lanes (issue 15) through our maestro. It may still ask to hear it from you. Nothing to do unless it asks."
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/821",
+   "text": "Later, nothing stops for it: The tools: these ten, in this order?"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/823",
+   "text": "Later, nothing stops for it: Infographics by ChatGPT: which ones for the home page?"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/652",
+   "text": "Later, nothing stops for it: May five more of our agents manage Issues__Send?"
+  },
+  {
+   "agent": "cl-1.licence-to-operate",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/657",
+   "text": "Later, nothing stops for it: Open account C, so that four licences can move"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/657",
+   "text": "Later, nothing stops for it: Your files in Drive: what comes first, who can open a file, or its folder?"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/498",
+   "text": "Later, nothing stops for it: The three steps from our real pages, and the voice"
+  },
+  {
+   "agent": "cl-1.send.usage",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/279",
+   "text": "Later, nothing stops for it: Free transfers: who holds the key, and how many a day"
+  },
+  {
+   "agent": "cl-1.observability",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/482",
+   "text": "Later, nothing stops for it: Count files that do not open, and the five privacy sentences"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/83",
+   "text": "Later, nothing stops for it: By voice: prices, and sealed access keys"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/188",
+   "text": "Later, nothing stops for it: Taste: the carousels, in one sitting"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/311",
+   "text": "Later, nothing stops for it: An address for the trial copy of Send"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/488",
+   "text": "Later, nothing stops for it: Keep a secret in Send: may Google read it?"
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 11:13 UTC",
+   "text": "The name of the persona is printed on a picture by default, and can be removed (935)."
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 09:49 UTC",
+   "text": "The counter is released as built: a file 5p, a password 2p, from £5.00 (82)."
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 09:42 UTC",
+   "text": "v0.2.58 is released, the small repair of the persona."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -682,18 +577,6 @@
    "ask": "Do they say what the English says, in words you would use? Name a wrong one by its number. They go live after your reading, in a version of their own."
   },
   {
-   "title": "How Send compares: sending a password",
-   "text": "The first of eleven comparisons, with pictures. Sending is as quick with us, opening is harder, and we were not found in seven searches.",
-   "links": [
-    [
-     "Read it",
-     "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/compare/01-send-a-password/"
-    ]
-   ],
-   "issue": 338,
-   "ask": "Do we want to win on \"nobody else stores it, and nobody can read it\", or also offer a link as a second choice? You decided on 23 December that secrets go only as pictures."
-  },
-  {
    "title": "No # any more: two questions",
    "text": "Account B listed all 15 uses of a # on Send, and what takes their place. Links such as /use/pricing/#get-a-key only name a heading and carry no data. And a vault that everybody may read is shared with a # today.",
    "links": [
@@ -704,90 +587,6 @@
    ],
    "issue": 299,
    "ask": "May links to a heading stay? And a public vault: as a picture with its reading key, or on a page of ours that lists it?"
-  },
-  {
-   "title": "The key for free files",
-   "text": "The page part is built and switched off. The server gives such a key more than sending files, so two of us advise to wait until the server team has made keys that can only send, with a largest size and a longest life. Details are in the chat with cl-1.send.conductor, not here.",
-   "links": [
-    [
-     "Its session",
-     "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG"
-    ],
-    [
-     "The task",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/279"
-    ]
-   ],
-   "issue": 279,
-   "ask": "Shall we wait for that, or start before it?"
-  },
-  {
-   "title": "Send's server is in its own repository",
-   "text": "The 24 addresses of Send are in AgileCell__Backend__SGit-Send, in server/, without the vault code. Nothing is deployed. The CLAUDE.md there still says \"no server code\".",
-   "links": [
-    [
-     "The task",
-     "https://github.com/SovereignWebsite/Issues__Send/issues/287"
-    ],
-    [
-     "The code",
-     "https://github.com/SovereignWebsite/AgileCell__Backend__SGit-Send/tree/dev/server"
-    ]
-   ],
-   "issue": 287,
-   "ask": "May that line say: no server code in site/, and the server is in server/?"
-  },
-  {
-   "title": "Who does what in the outreach",
-   "text": "Account C proposes: the ambassador owns the words and the messages, account C the documentation, use cases, videos and research, and only you send. My one change: the use cases with the product on the page stay here.",
-   "links": [
-    [
-     "The proposal",
-     "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-22__to-cl-1-maestro__send-ambassador-review-and-outreach-split.md"
-    ]
-   ],
-   "issue": 195,
-   "ask": "Do you agree, with that change?"
-  },
-  {
-   "title": "Live: v0.1.18. Five designs of the home page, and plain words",
-   "text": "Today's page, One thing, By post, Workbench and The picture. Try them on your phone and on a computer.",
-   "links": [
-    [
-     "Compare them",
-     "https://send.sgit.ai/designs/"
-    ],
-    [
-     "When something goes wrong",
-     "https://send.sgit.ai/learn/problems/"
-    ]
-   ],
-   "issue": 115,
-   "ask": "Which one would you send to a friend, and what would you change?"
-  },
-  {
-   "title": "Live: v0.1.14. Please try it",
-   "text": "A file or a secret for a passphrase or for one person, your own key, contacts, and test agents. The best try: give Crumb's yellow picture and the prompt to ChatGPT in a new, empty chat, and then send Crumb something made up.",
-   "links": [
-    [
-     "Test agents",
-     "https://send.sgit.ai/test-agents/"
-    ],
-    [
-     "The send page",
-     "https://send.sgit.ai/send/"
-    ],
-    [
-     "Your key",
-     "https://send.sgit.ai/keys/"
-    ],
-    [
-     "Contacts",
-     "https://send.sgit.ai/contacts/"
-    ]
-   ],
-   "issue": 245,
-   "ask": "Did ChatGPT open it? And did your phone?"
   },
   {
    "title": "Say who agent@riskmandate.ai is",
@@ -814,82 +613,6 @@
    "ask": "Do you like them? Nobody posts them without your yes."
   },
   {
-   "title": "Bring in another account: the prompt",
-   "text": "Paste it into a new session on that account. It works for Claude, ChatGPT and others, and it asks for a loop of two hours.",
-   "links": [
-    [
-     "The prompt, with a copy button",
-     "https://send.sgit.ai/admin/join/"
-    ],
-    [
-     "How a task is taken",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-175/"
-    ]
-   ],
-   "issue": 175,
-   "ask": "Which accounts did you start? Then I look out for them."
-  },
-  {
-   "title": "Two design reviews say the same about the home page",
-   "text": "Accounts A and B looked on their own, and both put this first: \"Send a file\" is the main button on the home page, and it ends at an access key that we make by hand. \"Share a secret\" works at once, for everybody.",
-   "links": [
-    [
-     "Read it",
-     "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-239/work/cl-2/README.md"
-    ],
-    [
-     "The drawing",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-239/work/cl-2/drawing.svg"
-    ]
-   ],
-   "issue": 239,
-   "ask": "Should \"Share a secret\" be the first button of the home page?"
-  },
-  {
-   "title": "Six outreach pages, one for each group, by the Ambassador",
-   "text": "How it works in pictures, what works today, what is coming, and one button. On the first and the last, type a company's name.",
-   "links": [
-    [
-     "MSPs",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/msps.html"
-    ],
-    [
-     "Security consultancies",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/security-consultancies.html"
-    ],
-    [
-     "Handing over logins",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/handing-over-logins.html"
-    ],
-    [
-     "AI agents",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/ai-agents.html"
-    ],
-    [
-     "Papers from clients",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/client-documents.html"
-    ],
-    [
-     "Your own version",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-229/work/pages/your-own-version.html"
-    ]
-   ],
-   "issue": 229,
-   "ask": "Would you send these pages to somebody? And do we offer to make a version for a company now, or is that a plan?"
-  },
-  {
-   "title": "Try it on your phone: a secret as a picture",
-   "text": "Live on send.sgit.ai, with the six drawings by ChatGPT. A trial, so made-up secrets only. Make one, send it to yourself in a chat, and open it on another device.",
-   "links": [
-    [
-     "Open it on send.sgit.ai",
-     "https://send.sgit.ai/secret/"
-    ]
-   ],
-   "issue": 168,
-   "ask": "Did it open on your phone, and from which app?"
-  },
-  {
    "title": "The outreach strategy",
    "text": "Six groups tested side by side, MSPs first among the companies. The Ambassador is started, and makes the pages first. Three short drafts are ready for you to change.",
    "links": [
@@ -908,18 +631,6 @@
    ],
    "issue": 195,
    "ask": "Do you have accounts that you already use at Hacker News, Reddit and Lobsters? And which two MSPs would you talk to first? Say names in the session of the Ambassador, and not in an issue."
-  },
-  {
-   "title": "The Send agile cell",
-   "text": "It exists, and is almost empty. What it needs to be a real cell.",
-   "links": [
-    [
-     "The proposal",
-     "https://sovereignwebsite.github.io/Issues__Send/issues/send-231/"
-    ]
-   ],
-   "issue": 231,
-   "ask": "Who leads it?"
   },
   {
    "title": "Every review that Send needs",

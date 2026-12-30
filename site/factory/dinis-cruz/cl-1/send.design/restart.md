@@ -3,7 +3,9 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-**2026-12-30T02:24Z, newer than all below:** read the top of now.md. 37 (counter, 82) waits for Dinis; send-design-welcome-back is with cl-1.send.dev for the persona page.
+**2026-12-30T02:24Z, newer than all below:** read the top of now.md. the counter (82) has the yes of Dinis and goes as v0.2.59.
+
+**2026-12-30T10:45Z:** the payment page goes live with v0.2.59; then Dinis gets the return address for Stripe. The folder of a new issue in Issues__Send needs README.md, issue.json and ontology.json, or its check fails.
 
 **The state of the work, 2026-12-28T13:45Z.** The notes and bugs of Dinis come before everything else. He writes here, and through the feedback lane. He wants the title of the session kept current.
 

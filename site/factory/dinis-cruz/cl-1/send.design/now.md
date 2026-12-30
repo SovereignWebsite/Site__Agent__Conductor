@@ -4,6 +4,43 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:11Z
+- **510 with 657 is drawn** (Issues__Send c6b4a09, files.html): your files, like a drive. It waits for Dinis, with 931, 932, 935 and 936.
+- **935, 936:** the name and the time are off by default, as cl-1.security.semgrep proposes; Dinis decides.
+- **cl-1.send.dev-ops** builds Messages for the Admin pages on top of send-design-messages-window 976479f61. A message in the lane that begins with "For: <agent>" is passed on by me, as material.
+- **Next:** v0.2.59 live, then the return address for Stripe to Dinis.
+
+## 2026-12-30T11:06Z
+- **935 is drawn** (Issues__Send 58292e6): the marks fill the shape of a film, photos, a report, a lock, a person. No change to the format; the reader of v0.2.58 opens all six, also at 600 pixels as JPEG. **936 is drawn** (send.html): four steps, with the picture live beside them. Both wait for Dinis.
+- **934:** send-design-messages-window 976479f61, with noreferrer everywhere, for the version after v0.2.60. ddc52239c is in v0.2.60 already.
+- **Order from cl-1.send.conductor:** 935, 936, then 510 with 657 (What you sent, as a drive). 937 has a part for me too: the account at the top.
+- **Asked of Dinis:** which earlier tool has the LLM with tools (933).
+
+## 2026-12-30T10:56Z
+- **934: Messages beside the user area is a second window,** not a panel: send-design-messages-window fac138ec6 (holds ddc52239c). cl-1.security.semgrep said yes to b78851bfa; the last change (noreferrer) is with them. Dinis is told and may object. The stash with the frame in $S/b is dropped as an idea.
+- **932 is drawn** (Issues__Send 3d1ea98), and 931 has the rules for links (d8dd3aa). Both wait for Dinis.
+- **Twice today a commit went out after a red step** (5d060b5, b3b069c55), and was put right in the next one. The commit stands behind an `if` on the result now.
+- **Next:** v0.2.59 live, then the address for Stripe to Dinis; 933 after the conductor names the earlier tool.
+
+## 2026-12-30T10:45Z
+- **Compacted** at about 10:40Z on 30 December (after: 771k of 1M tokens by get_session; the figure before was not noted). Reloaded: CLAUDE.md, restart.md, now.md, setup.json, role.md.
+- **The drawing for 931 is done** (slides in Open: links, notes, references, a dark stage): Issues__Send 639fcf5, issues/send-931/work/cl-1.send.design. It waits for Dinis. cl-1.security.semgrep has three questions on the links; cl-1.send.crm hears of the format through cl-1.send.conductor.
+- **v0.2.59 is not live yet** (v0.2.58 at 10:42Z). When it is: give Dinis the return address for Stripe.
+- **Next:** draw 932, what became of each question and answer.
+
+## 2026-12-30T10:38Z
+- **Dinis here, about 10:31Z: "let's wire up the payment workflow when the receiving pages are ready".** The page is in send-design-259-counter 7151f993; it goes live with v0.2.59 (cl-1.send.conductor). When it is live: tell him the address for Stripe; when he sends the payment link: PAY in website/assets/app/prices.mjs, tests, and hand over.
+- **Eight messages of his in the lane, all read and answered** in the vault with the answers (1 to 4). He pressed "Ask for answers"; the picture with the read key went to him here. His answers to debrief 6 went to cl-1.send.conductor.
+- **Issues:** 931 (slides: links, notes, references, standing out), 932 (what became of questions and answers), 933 (an LLM in the side view), 934 (user area).
+- **934:** one's own name leads to the user area: send-design-menu-area ddc52239c, on aeb6871d, for the next version. Messages beside /login/ waits for cl-1.security.semgrep.
+- **Next: draw 931.** The arrows that hide the foot of a slide, and the slides first and large, need no new format.
+
+## 2026-12-30T10:05Z
+- **Dinis said yes to the counter (82)**, in the session of cl-1.send.conductor, about 09:48Z, relayed: "Yes, release the counter as built". It is send-design-259-counter cc8fdddf9, on v0.2.58, for v0.2.59, with cl-1.send.conductor (the whole run, the release) and cl-1.security.semgrep.
+- **Still to do for it:** count words with files when they come in v0.2.60 (used('file') beside P.sent in send.js); the payment address in PAY of prices.mjs, from Dinis.
+- **Handed over since:** send-design-persona-foot 2ede65bbe, send-design-preview b1de664aa (the picture that a chat shows for a link).
+- **Waiting for Dinis:** words.md (seven points) and compare.html, in issues/send-844/work/cl-1.send.design.
+
 ## 2026-12-30T05:01Z
 - **v0.2.57 is live since 03:50Z, with the persona page** and "Welcome back" (843, 865), said by cl-1.send.conductor.
 - **For the version after:** send-design-line-box 28f7710d4 (the line of a first visit: two lines on a phone, one slim row on a wide window), and send-design-words-files faea05d57 (words and files in one picture for one person, 844), on send-dev-844c d5177223a. Both handed over.

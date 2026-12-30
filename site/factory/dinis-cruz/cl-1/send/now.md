@@ -4,6 +4,33 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 11:12Z
+- **Two films from Dinis** (10:39Z and 10:42Z), sent with Send itself, opened and written down on this machine only. From them: #935 the picture says what is inside, #936 sending drawn anew, #937 a new persona with Google; comments on #931, #848, #510. #935 and #936 are drawn by cl-1.send.design and wait for the word of Dinis.
+- **Dinis's answers to debrief 6** (seen in the film, and signed in Messages): v0.2.60 "Yes, release it then", when tested, read and walked; the Stripe link "Today"; the shared Google sign-in may stay; the made-up name may stay in the tab, the name only. Number 5, the candidates, has no answer.
+- **v0.2.59** is 4f0f4016, run 52736857894. Two faults found by our machines were repaired; the second: the timeline recorder could have loaded on the page after a payment.
+- **v0.2.60** is send-260-join 06def42c, run 52737483975; security said yes to 54e8b7df (round 336); cl-2 is asked to walk it (#605).
+- **Asked by Dinis in cl-1.send.dev-ops's session:** agents report their work on /admin/, and an agent of its own for the feedback lane. It is started only on Dinis's yes in my session.
+
+## 2026-12-30 10:31Z
+- **Context compacted** at about 10:29Z (764k tokens used in all before it, threshold 784k).
+- **v0.2.59 (counter and the page after paying)** is d41f7132, full run 52731094632 in progress, security reads this exact head. Dinis's yes covers it.
+- **v0.2.60:** send-259-answer c2029e449 (cl-1.send.dev) answers cl-2's three findings; it is joined with the counter next. No yes yet.
+
+## 2026-12-30 09:55Z
+- **v0.2.58 is live** since 09:52Z (dev f7db0eac), tried in both languages. **Debrief 6** is sent: five questions (v0.2.60, the Stripe link, the shared Google sign-in, the made-up name, the candidates).
+- **Asked by Dinis at about 09:50Z:** the page that Stripe returns to and that tops up the £5, "Exactly like we are doing on the newsroom.sgit.ai payment workflow". /use/credit/thanks/?session_id=..., in v0.2.59 with the counter, by cl-1.send.design, on security's terms: a test payment adds nothing. Dinis makes the link; it goes into PAY in website/assets/app/prices.mjs.
+
+## 2026-12-30 09:50Z
+- **Yes of Dinis to v0.2.58** (09:42:13Z, event 73a2871d-4807-84e9-9bf6-007b98d1d51c): released as f7db0eac, deploying.
+- **Yes of Dinis to the counter** (09:49:00Z, event ca991b3b-4bc8-8604-997f-f99a2a549894): "Yes, release the counter as built": file 5p, Drive 5p, password 2p, the rest free, no payment link yet. It goes out alone on v0.2.58, as **v0.2.59**; cl-1.send.design brings it onto aeb6871d.
+- **The persona in full and the two pages** become **v0.2.60** (send-259-join 3202977f); cl-1.send.dev repairs three findings of cl-2 first. It has no yes yet.
+
+## 2026-12-30 08:44Z
+- **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair aeb6871d (with cl-2's #924), run 52706778499 green, signed in round 329. release58g.sh in my scratchpad.
+- **v0.2.59 is a candidate:** send-259-join 800abcbb, run 52714148074: the key from before moves into the persona, a first key belongs to it at once, the pages for a quote and an invitation, a new preview for links, the counting client v1.6.4. Security reads it, cl-2 is asked to walk it (#605).
+- **Next:** words and a file in one picture, after the three points of cl-2 (#844, cl-1.send.dev); #925 (cg-2) for the version after.
+- **Numbers of 29 December** (cl-1.observability): 170 views marked as people, 35 with any sign of a person.
+
 ## 2026-12-30 06:42Z
 - **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair 4cb9ad32, run 52685875705 green, signed in round 328; release58f.sh in my scratchpad.
 - **The full repair (B)** is with cl-1.send.dev (send-dev-843b); then design's 2ede65bb on top.

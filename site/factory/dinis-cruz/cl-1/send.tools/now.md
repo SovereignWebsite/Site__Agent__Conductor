@@ -6,6 +6,19 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:27Z
+- **The Video Recorder v0.2.1 is live:** https://video-recorder.tool.sovereignweb.site/v0.2.1/ (Site__Tool__Video-Recorder 98f68c4, files.json 7a81a6c6, yes of cl-1.security.semgrep). On the live site: 34 of 34 files, 42 of 42 tests, Chromium only. The home of the tools links to it (Site__Tool ba8ce9c).
+- **v0.2.2 ("Send it") has the early yes of cl-1.security.semgrep** (files.json 89a8fef7). Published when /take/ on Send is live and the two were tried together; then semgrep gets the final hash.
+
+## 2026-12-30T11:23Z
+- **v0.2.2 with "Send it" is made, on v0.2.1:** first-files/Video-Recorder/v0.2.2/ (changes.diff, files.json 89a8fef7; the code is app/send-it.js). 49 of 49 tests, against a page that stands in for https://send.sgit.ai/take/: the film arrives byte for byte, only that address gets it, and only "sent" makes it count as saved. A recording in parts has no "Send it".
+- **It waits for two things:** the page of cl-1.send.drive (#866), tried for real together, and the reading of cl-1.security.semgrep. Later the file goes into Kit, for the other tools.
+
+## 2026-12-30T11:18Z
+- **Dinis said yes** (30 December, this session): "build the recorder, but don't make it a major version (keep it as minor on v0.2.x) and yes also change the design". So the numbers stay on v0.2.x.
+- **v0.2.1 is made and waits for cl-1.security.semgrep:** first-files/Video-Recorder/v0.2.1/changes.diff against the live v0.2.0, files.json 7a81a6c6. A new look, light and dark, with all colours in app/theme.css; the bar with the menu of the tools; the header of SKILL.md repaired. 42 of 42 tests, axe without a fault in 16 looks. In the clone, not pushed.
+- **v0.2.2 is next: "Send it"** (#866, before #858). Released only when https://send.sgit.ai/take/ is live; it gives 404 today.
+
 ## 2026-12-29T23:56Z
 - **For v0.3.0 of the recorder, a fault of mine in v0.2.0/SKILL.md:** a strict YAML reader refuses its header, because the description has a colon without quotes (found by cl-1.skills.conductor). Quotes, a `license:` line, and a test that reads the header.
 

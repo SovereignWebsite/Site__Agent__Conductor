@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
 - **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. He accepted the risk for this release only: before the release after it, take the conditions of security back to him.
 - **#858:** a tool on another site gives its file to a window of Send. The shape of the messages is in the issue. It waits for the yes of Dinis; then I build /take/.
-- **For v0.2.54:** send-254-drive 18f97c79 (the window of Google opens in the press itself; What you sent and Drive). The sentence of security about the new key is in send-254-join already.
+- **#937 and #936 point 4:** send-260-drive b5348464, on send-260-join. Open: the sign of the connected Drive on the other pages, first /sent/, when cl-1.send.design has drawn it.
 - **Before a push to the site repo:** `git restore www` leaves new files under www/r/; take them out (`git status --short www`), they do not belong in a commit of mine.
 - **#840:** parts 1 to 4 are live. Part 5, keep a received file in this browser, is open.
 - **#865 and #866:** Google's button and Why Google Drive? are in send-253-join for v0.2.53. #866 is the way ahead for Drive; its step 2, in step by itself, is next. Dinis answered the question about Google's terms (event da89daf7).

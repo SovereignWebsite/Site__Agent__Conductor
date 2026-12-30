@@ -60,7 +60,8 @@
     "trigger_id": "trig_0113tnBSbG7ioAoCztkVs7vk",
     "basis": "the join prompt allows one scheduled task per conductor; cl-8.maestro's start prompt, step 6",
     "pause_rule": "pause after several empty wakes in a row, and say so to cl-8.maestro",
-    "also": "look at Issues__Skills (read-only clone) and wake cl-8.skills.conductor by message if its how-to page or tasks appear (cl-8.maestro's ask, 2026-12-30T00:04Z)"
+    "also": "look at Issues__Skills (read-only clone) and wake cl-8.skills.conductor by message if its how-to page or tasks appear (cl-8.maestro's ask, 2026-12-30T00:04Z)",
+    "state": "paused 2026-12-30T08:37Z after five empty wakes (00:37 to 08:37)"
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -71,7 +72,7 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-8.maestro@dinis"
   },
-  "title": "🟢 ⏳ 🧭 cl-8.rm.conductor@dinis (gen 1)",
+  "title": "🟢 💤 🧭 cl-8.rm.conductor@dinis (gen 1)",
   "memory": "Never use Claude's memory, even if available; state lives in the repositories.",
-  "updated_at": "2026-12-30T00:06Z"
+  "updated_at": "2026-12-30T08:37Z"
 }

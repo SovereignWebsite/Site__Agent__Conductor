@@ -190,6 +190,18 @@
    "by": "cl-1.rm.conductor@dinis",
    "action": "Changed the note: Manual is named, the day is 30 December, the link goes to the comparison at commit 3ea9749. Tried again. Nothing pushed to the site",
    "result": "note-for-riskmandate-ai.patch, SHA-256 1390b86dc90d82f216ecb297041724bc9d863610cfdb6ce18932d860f7cb7beb"
+  },
+  {
+   "at": "2026-12-30, before 10:13:49Z",
+   "by": "cl-1.maestro@dinis, asked by cl-2.rm.conductor@dinis",
+   "action": "Ran all the checks of the site with the patch 1390b86d",
+   "result": "One failed: the pack for download was out of step. The patch would have been refused"
+  },
+  {
+   "at": "2026-12-30T10:14:33Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Moved the words of the note to a file of their own, so that only the one page changes; ran npm run check to its end in a fresh copy of 0ca5891 with the new patch",
+   "result": "Green. The page is byte for byte the one that was read. note-for-riskmandate-ai.patch, SHA-256 2d135f213873cb87083a3fe40b06587c991a7e86eea3ba25dc2dcffa4fa3ae6e"
   }
  ]
 }
