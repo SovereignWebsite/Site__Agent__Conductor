@@ -1,0 +1,235 @@
+diff --git site/v0.2.1/SKILL.md site/v0.2.2/SKILL.md
+index ecd18bb..46af6f7 100644
+--- site/v0.2.1/SKILL.md
++++ site/v0.2.2/SKILL.md
+@@ -4,11 +4,11 @@ description: "Drive the Video Recorder in a browser through its JavaScript API:
+ license: Apache-2.0
+ ---
+ 
+-# Video Recorder v0.2.1: the JS API
++# Video Recorder v0.2.2: the JS API
+ 
+-The page: https://video-recorder.tool.sovereignweb.site/v0.2.1/
++The page: https://video-recorder.tool.sovereignweb.site/v0.2.2/
+ 
+-It records the screen, the camera and sound in the browser. It sends nothing: the film stays in the tab until it is saved.
++It records the screen, the camera and sound in the browser. The film stays in the tab until the person saves it, or gives it to SGit Send with "Send it".
+ 
+ ## Before you start
+ 
+@@ -27,7 +27,7 @@ await started                               // { status: 'recording', durationMs
+ await __tool.stopRecording()                // { status: 'stopped', durationMs: 5012 }
+ ```
+ 
+-To save, press the button in the new tab of the page: `#dl-btns button`. The API does not hand over the film.
++To save, press the button in the new tab of the page: `#dl-btns button`. "Send it" beside it opens https://send.sgit.ai/take/ in a new tab, and there the person chooses to whom it goes; press it only when they asked you to send. The API has no method for either. The API does not hand over the film.
+ 
+ ## Methods
+ 
+diff --git site/v0.2.1/app/js-api.js site/v0.2.2/app/js-api.js
+index 6166533..963305e 100644
+--- site/v0.2.1/app/js-api.js
++++ site/v0.2.2/app/js-api.js
+@@ -10,7 +10,7 @@
+ import { config, state } from '../engines/sg-recorder/recorder-pipeline.js'
+ import { SGA_RECORDER as EV } from '../engines/sg-recorder/recorder-events.js'
+ 
+-const VERSION = 'v0.2.1', KEY = 'video-recorder.js-api'
++const VERSION = 'v0.2.2', KEY = 'video-recorder.js-api'
+ const MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
+ const EVENTS = ['tool:ready', EV.RECORD_ARMED, EV.RECORD_START, EV.RECORD_PAUSE, EV.RECORD_RESUME, EV.RECORD_STOP, EV.ERROR]
+ const $ = id => document.getElementById(id)
+diff --git site/v0.2.1/app/recorder.css site/v0.2.2/app/recorder.css
+index 18c8cf9..8667c33 100644
+--- site/v0.2.1/app/recorder.css
++++ site/v0.2.2/app/recorder.css
+@@ -98,3 +98,14 @@ body { display: flex; flex-direction: column; }
+     .vr-by { min-width: 44px; justify-content: center; }
+     .vr-bar h1 { font-size: 17px; }
+ }
++
++/* "Send it" beside Save (send-it.js) */
++.vr-hand { display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; }
++.vr-send { border-color: var(--rec-accent); }
++.vr-send-says { margin: 6px 0 0; font-size: 13px; }
++.vr-send-says:empty { display: none; }
++@media (max-width: 1099px) {
++    .vr-hand { flex-wrap: nowrap; }
++    .vr-hand > * { flex: 1 1 0; }
++    .vr-send { min-height: 44px; margin-top: 0; }
++}
+diff --git site/v0.2.2/app/send-it.js site/v0.2.2/app/send-it.js
+new file mode 100644
+index 0000000..d01c540
+--- /dev/null
++++ site/v0.2.2/app/send-it.js
+@@ -0,0 +1,42 @@
++/* send-it.js: "Send it". The film goes from this window to a window of SGit Send, which asks the person who sends it, to whom and how (Issues__Send #866, version 1 of the messages).
++ *   - only a press opens it, and the film goes to https://send.sgit.ai and nowhere else: the window and the address of each message are checked, and postMessage names the address
++ *   - nothing leaves by the network from here (the policy of the page has connect-src 'none'); there is no copy, no address of the film, and no name of the person
++ *   - what comes back is one word: taken, sent or not-sent. Never a link, a key or who it went to
++ * Send says { is: 'ready', v: 1 } until the film is there. The answer, once: { is: 'file', v: 1, file } with a port, and the words come over that port. */
++const SEND = 'https://send.sgit.ai', PAGE = SEND + '/take/', PATIENCE = 20_000
++
++/** To be called in the press itself, or the browser does not open the window. tell(state, why) is called at each step; states: opening, blocked, no-answer, given, taken, sent, not-sent.
++ *  Gives { front(), over() }, or null when no window came. After sent or not-sent it is over. */
++export function sendIt(file, tell) {
++    const other = window.open(PAGE, '_blank')
++    if (!other) { tell('blocked'); return null }
++    const { port1, port2 } = new MessageChannel(); let given = false, over = false
++    const end = (state, why) => { if (over) return; over = true; clearInterval(watch); clearTimeout(slow); window.removeEventListener('message', hear); port1.close(); tell(state, why) }
++    const hear = e => {
++        if (e.source !== other || e.origin !== SEND || given || e.data?.is !== 'ready' || e.data.v !== 1) return
++        given = true; clearTimeout(slow); other.postMessage({ is: 'file', v: 1, file }, SEND, [port2]); tell('given')
++    }
++    port1.onmessage = ({ data }) => {
++        if (data?.is === 'taken') { if (!over) tell('taken') } else if (data?.is === 'sent') end('sent')
++        else if (data?.is === 'not-sent') end('not-sent', ['closed', 'stopped', 'large'].includes(data.why) ? data.why : 'stopped')
++    }
++    window.addEventListener('message', hear)
++    const watch = setInterval(() => { if (other.closed) { clearInterval(watch); setTimeout(end, 800, 'not-sent', 'closed') } }, 500)          // a last word, "sent", may still be on its way
++    const slow = setTimeout(() => tell('no-answer'), PATIENCE)          // it goes on listening: a slow page may still come
++    tell('opening')
++    return { front: () => other.focus(), over: () => over }
++}
++
++const SAYS = { opening: 'Send opens in a new tab.', blocked: 'Your browser did not open Send. Allow new tabs for this site, or save the film.', 'no-answer': 'Send does not answer. Save the film, and choose it on send.sgit.ai.', given: 'The film goes to Send.',
++    taken: 'Send has the film. Choose there how it goes.', sent: 'Sent. The film is still here too.', closed: 'Send was closed, and the film was not sent. It is still here.', stopped: 'The film was not sent. It is still here.', large: 'The film is too large for Send. Save it.' }
++
++/** The button and what it says. film() gives the File of now; sent() is called when Send says that it was sent. */
++export function sendButton(film, sent) {
++    const button = Object.assign(document.createElement('button'), { type: 'button', className: 'rec-btn rec-btn--dl vr-send', textContent: 'Send it' }), says = Object.assign(document.createElement('p'), { className: 'vr-note vr-send-says' })
++    says.setAttribute('role', 'status'); button.setAttribute('aria-description', 'With SGit Send, in a new tab'); let now = null
++    button.addEventListener('click', () => {
++        if (now && !now.over()) return now.front()          // one window for one film: a second press brings it to the front
++        now = sendIt(film(), (state, why) => { says.textContent = SAYS[why] ?? SAYS[state]; says.dataset.state = state; button.textContent = state === 'given' || state === 'taken' ? 'Back to Send' : 'Send it'; if (state === 'sent') sent() })
++    })
++    return { button, says }
++}
+diff --git site/v0.2.1/app/ui-recording-tab.js site/v0.2.2/app/ui-recording-tab.js
+index 063a5f5..93af1e4 100644
+--- site/v0.2.1/app/ui-recording-tab.js
++++ site/v0.2.2/app/ui-recording-tab.js
+@@ -2,6 +2,7 @@
+  * recording shows: its name, length and size, the player, and Save for each track. Written with elements and textContent: the name is a word from
+  * the person, never markup. Their upload, their token kept in the browser, the copy of a link and the hand-offs to other tools are not here; "send it"
+  * comes when the recorder has its own address. A file is saved with a clean name of our own, as one download: no folder is asked for. */
++import { sendButton } from './send-it.js'
+ const VIZ_MODES = [['smooth-eq', 'Smooth EQ'], ['mirror-eq', 'Mirror EQ'], ['mirror-wave', 'Mirror Wave'], ['bars', 'Bars'], ['mirror-bars', 'Mirror Bars'], ['waveform', 'Waveform'], ['circular-wave', 'Circular Wave'], ['circular-bars', 'Circular Bars'], ['blob', 'Blob']]
+ const SPEEDS = [['1', '1× (real-time)'], ['2', '2× faster'], ['4', '4× faster'], ['8', '8× faster']]
+ 
+@@ -41,10 +42,13 @@ function save(blob, filename) {
+ export function initRecordingTab(container, primaryBlob, blobs, durationMs, sizeBytes, name, opts = {}) {
+     const { vizWasHidden = false, vizMode = 'smooth-eq', onRegenerate = null, audioSource = 'mic', back = null } = opts, safe = cleanName(name)
+     const player = h('sg-video-player', { id: 'rec-player', label: String(name) }), buttons = h('div', { class: 'rec-dl-btns', id: 'dl-btns' })
++    const ext = blob => blob.type.includes('mp4') ? 'mp4' : 'webm'
++    const parts = Object.entries(blobs ?? {}).filter(([, b]) => b); let film = blobs?.combined ? ['combined', blobs.combined] : parts.length === 1 ? parts[0] : null          // what "Send it" gives: the whole film. In parts, with no whole one, there is no "Send it": one part would go, and the others would seem to have gone too
++    const send = film && sendButton(() => new File([film[1]], `${safe}-${film[0]}.${ext(film[1])}`, { type: film[1].type.split(';')[0] }), () => unsaved.delete(container))
+     const toRecording = back && h('button', { type: 'button', class: 'rec-btn rec-btn--dl vr-back vr-narrow-only', id: 'vr-back', text: '← Back to Recording' })          // #480: on a phone, the named way back; this recording stays in its tab
+     if (toRecording) toRecording.addEventListener('click', () => back())
+-    const sections = [h('div', { class: 'rec-tab__section' }, h('div', { class: 'rec-tab__section-title', text: 'Save' }), buttons, toRecording,
+-        h('p', { class: 'vr-note vr-wide-only', text: 'The recording is only in this browser until you save it.' }))]
++    const sections = [h('div', { class: 'rec-tab__section' }, h('div', { class: 'rec-tab__section-title', text: send ? 'Save or send' : 'Save' }), h('div', { class: 'vr-hand' }, buttons, send?.button), send?.says, toRecording,
++        h('p', { class: 'vr-note vr-wide-only', text: 'The film is only in this browser until you save it' + (send ? ' or send it.' : '.') }))]
+     let regen = null
+     if (vizWasHidden) {
+         const mode = h('select', { id: 'regen-mode', class: 'vr-select' }, ...VIZ_MODES.map(([v, l]) => { const o = h('option', { value: v, text: l }); if (v === vizMode) o.selected = true; return o }))
+@@ -65,7 +69,6 @@ export function initRecordingTab(container, primaryBlob, blobs, durationMs, size
+         const b = h('button', { type: 'button', class: `rec-btn rec-btn--dl${primary ? ' rec-btn--dl-primary' : ''}`, text: `${label}  ${formatBytes(blob.size)}` })
+         b.addEventListener('click', () => { save(blob, file); unsaved.delete(container) }); if (first) buttons.prepend(b); else buttons.append(b)
+     }
+-    const ext = blob => blob.type.includes('mp4') ? 'mp4' : 'webm'
+     for (const [key, label, primary] of [['combined', Object.values(blobs ?? {}).filter(Boolean).length > 1 ? '⬇ Combined' : '⬇ Save the film', true], ['screen', '⬇ Screen', false], ['camera', '⬇ Camera', false], ['audio', audioSource === 'screen' ? '⬇ Audio (tab)' : '⬇ Audio (mic)', false]]) {
+         const blob = blobs?.[key]; if (blob) add(blob, label, `${safe}-${key}.${ext(blob)}`, primary)
+     }
+@@ -75,7 +78,7 @@ export function initRecordingTab(container, primaryBlob, blobs, durationMs, size
+         regen.says.textContent = speed > 1 ? `Making it at ${speed}× speed (the picture only; save the sound on its own for clean sound)…` : 'Making it… (the sound plays back in real time)'
+         try {
+             const blob = await onRegenerate(regen.mode.value, speed); player.whenReady().then(() => player.setBlob(blob)).catch(() => {})
+-            add(blob, '⬇ Regenerated Viz', `${safe}-viz-regen.${ext(blob)}`, true, true); regen.says.textContent = '✓ Done: the player and Save have the new one.'; regen.says.className = 'vr-note vr-good'
++            add(blob, '⬇ Regenerated Viz', `${safe}-viz-regen.${ext(blob)}`, true, true); film = ['viz-regen', blob]; regen.says.textContent = '✓ Done: the player, Save and Send have the new one.'; regen.says.className = 'vr-note vr-good'
+         } catch (err) { regen.says.textContent = `It did not work: ${err?.message ?? err}`; regen.says.className = 'vr-note vr-bad' }
+         finally { regen.go.disabled = false; regen.go.textContent = '↺ Regenerate Again' }
+     })
+diff --git site/v0.2.1/files.json site/v0.2.2/files.json
+index 79ac5da..91e8eab 100644
+--- site/v0.2.1/files.json
++++ site/v0.2.2/files.json
+@@ -1,23 +1,24 @@
+ {
+- "version": "v0.2.1",
++ "version": "v0.2.2",
+  "licence": "Apache-2.0",
+  "source": [
+   "https://github.com/the-cyber-boardroom/SGraph-AI__Tools at a905a5cae8498d3f104234353b229c4c5c0af6e5, Video Recorder v0.1.64",
+   "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder, v0.1.0 and what changed since"
+  ],
+  "sha256": {
+-  "SKILL.md": "427c57325432b26343a2c23b3e54d0fa8391c31aa695d4929ae657f8d30f3bff",
++  "SKILL.md": "689408325be74431ea021049b3184e581d09be867991169a114341c4c888da3c",
+   "api/recorder-events.js": "ac2b8803f302348ac0959ae575ce335ffe892d41eb74093f544befec624b113d",
+-  "app/js-api.js": "27dfaa7c3c38971be3983b60c97e26f710a3b8ea98d8863d13cc867d22e46537",
++  "app/js-api.js": "d400e7ee194c551bacc7089ba5e8c6a81a4a5f8be9547d301779fade72e788b6",
+   "app/known.js": "4ad339adb07323bec21a84759de012993b3ca2d07aa40f74cfa9209252ac5c52",
+   "app/markup.js": "c1cf1b677bd831628e95e436ecfbf8bc2cc2d430ba6bf4eb05dced9171d85e87",
+   "app/menu.js": "9701d81acb68e6de12831dcd183db9f73691f642263d572946381dec1ef04f94",
+   "app/recorder-api.js": "c483a473452b203420997412835e9b22449ccf4be10c4c4cb91a17db3d2ce68f",
+-  "app/recorder.css": "9618558812c92a277af0e1dd50429801022e84782ded65d18f240e5751866ee4",
++  "app/recorder.css": "b2ac9024276ae65a20bb8e1e1538b4e855881ba83299ce5bcebc9f14233a58a7",
++  "app/send-it.js": "424248b57b6d613aa2c5a433de57de3439246bee015e2927c320d5090165fcae",
+   "app/sg-component.js": "dfb898f65f5f4e96211ce86c5e11c06d48724b9bdf21da54628c1f2f560933c2",
+   "app/theme.css": "d479a7d1d5c49c30b03bc3ffeb3ee3f16bbcf0430505e78c2eccb32ec8d34696",
+   "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
+-  "app/ui-recording-tab.js": "77d383be749101958457c4bcd1622d7b2e0f38a4818cc408d00efde221a52139",
++  "app/ui-recording-tab.js": "a310c11c64341585361303a8dcab23ec1fd2246a094ff1f1c852c9b89f17abba",
+   "engines/sg-audio-viz/sg-audio-viz-draw.js": "af3022f5a3c064966671c4bf19f183088ffea29b2fa184f7c60bac658776b95e",
+   "engines/sg-audio-viz/sg-audio-viz.js": "4eba02d5b42729c6541087cf3a6b5f45188088bf1702588ca19c2a6706ca73cb",
+   "engines/sg-capture/sg-capture.js": "2304b2d0d641da13293184ac775d4556c99de448acdbc0342070c7a337f8e67c",
+@@ -33,7 +34,7 @@
+   "engines/sg-recording-size/sg-recording-size.js": "8f211cdf5167a304524fc73cfcb49f4f629e58971eb0b01255b858d24fcea88f",
+   "engines/sg-video-player/sg-video-player.js": "62b2459a67ab0b918be5b0601f15fa59ddc0183e4ec1f1395460efcc92283291",
+   "engines/sg-video-recorder/sg-video-recorder.js": "273c1f52e35e73d765103e39a2fa33313706c772d956ad97bfaf7419974c8ecb",
+-  "index.html": "65376d826635547100ce2d7baa731a563a7440128c5932337d152148a700d94f",
++  "index.html": "dc17bb85133eadbaa76f860fb6928a8deaa22719bf8973ecec071618c72323fc",
+   "styles/controls.css": "a069201078af942c43a79c90aadea114aca670f066cfc23cddd39d150fe21ed0",
+   "styles/preview.css": "b85e9e299379d528c346c5aad1658cd5920973abba2ef080de4fd4f92ee581a2",
+   "styles/recorder.css": "557c050d073808f199271d6882eda9d9936f8bfdf5b16279d63a3a22377f7941",
+diff --git site/v0.2.1/index.html site/v0.2.2/index.html
+index 1eb51ce..3c4806a 100644
+--- site/v0.2.1/index.html
++++ site/v0.2.2/index.html
+@@ -6,13 +6,13 @@
+ <meta name="referrer" content="no-referrer">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Video Recorder: screen, camera and sound, in your browser</title>
+-<meta name="description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
++<meta name="description" content="Record your screen, your camera and sound in the browser. Save the film on your device, or send it with SGit Send. There is no account.">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Video Recorder">
+ <meta property="og:locale" content="en_GB">
+-<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.1/">
++<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.2/">
+ <meta property="og:title" content="Video Recorder: screen, camera and sound, in your browser">
+-<meta property="og:description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
++<meta property="og:description" content="Record your screen, your camera and sound in the browser. Save the film on your device, or send it with SGit Send. There is no account.">
+ <meta property="og:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
+ <meta property="og:image:type" content="image/jpeg">
+ <meta property="og:image:width" content="1200">
+@@ -20,7 +20,7 @@
+ <meta property="og:image:alt" content="Video Recorder">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Video Recorder: screen, camera and sound, in your browser">
+-<meta name="twitter:description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
++<meta name="twitter:description" content="Record your screen, your camera and sound in the browser. Save the film on your device, or send it with SGit Send. There is no account.">
+ <meta name="twitter:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
+ <meta name="color-scheme" content="light dark">
+ <link rel="stylesheet" href="./app/theme.css">
+@@ -49,7 +49,7 @@
+ <a class="vr-by" href="https://send.sgit.ai/" aria-label="Powered by SGit Send"><span>powered by</span><svg class="vr-logo" aria-hidden="true" viewBox="2 3 334 58" width="132" height="23"><g fill="currentColor"><path d="M3 3L38 14L29 30ZM6 61L27 40L22 51ZM25 49L30 39H46Z"/><path class="sg-logo__two" d="M32 30L40 15L47 25ZM2 38L51 26Q57 24 63 30Q56 28 47 37Z"/></g><g class="sg-logo__two" transform="translate(80 11)" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M27 6C20 0 3 1 3 12C3 24 27 17 27 29C27 40 10 41 2 34"/><path transform="translate(34 0)" d="M32 8C22 -2 3 3 3 21C3 38 21 43 33 34V23H22"/><path transform="translate(75 0)" d="M4 15V38M4 2V7"/><path transform="translate(87 0)" d="M6 7V30Q6 40 17 38M1 15H16"/></g><g transform="translate(203 11)" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"><path d="M27 6C20 0 3 1 3 12C3 24 27 17 27 29C27 40 10 41 2 34"/><path transform="translate(34 0)" d="M4 26H26C26 10 3 10 3 26C3 38 16 42 25 35"/><path transform="translate(68 0)" d="M4 15V41M4 25C4 11 26 10 26 24V41"/><path transform="translate(102 0)" d="M27 1V41M27 26.5A12 12 0 1 1 3 26.5A12 12 0 1 1 27 26.5"/></g></svg><svg class="vr-bird" aria-hidden="true" viewBox="0 0 66 64" width="34" height="33"><g fill="currentColor"><path d="M3 3L38 14L29 30ZM6 61L27 40L22 51ZM25 49L30 39H46Z"/><path class="sg-logo__two" d="M32 30L40 15L47 25ZM2 38L51 26Q57 24 63 30Q56 28 47 37Z"/></g></svg></a>
+ </header>
+ <aside class="vr-head" aria-label="Good to know">
+-<p class="vr-from">It records in your browser. You save the film.</p>
++<p class="vr-from">It records in your browser. You save the film or send it.</p>
+ <p class="vr-warn">A shared screen is recorded whole. Share one tab.</p>
+ </aside>
+ <main id="layout-wrap"></main>
