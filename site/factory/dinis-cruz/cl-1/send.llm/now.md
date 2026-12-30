@@ -6,6 +6,9 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:34Z
+- **Security says yes to v0.1.2** (ae414b71, tree 987b564c) and to 0008 (5c33319c), at 19:34 UTC. Dinis is asked for the release.
+
 ## 2026-12-30T19:33Z
 - **v0.1.1 promised too much,** as cl-1.security.semgrep found while reading 0008: some routes may keep questions to look for abuse. **v0.1.2** (work/ask-model/0004) leaves those out, and looks at OpenRouter's public list before the first question. It is the version to release first, and has to be read. My question to Dinis about v0.1.1 falls away.
 
