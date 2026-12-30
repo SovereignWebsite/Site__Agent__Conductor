@@ -26,9 +26,14 @@
       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:41Z"
+    },
+    {
+      "what": "may the key of Ask Send wait in sessionStorage of its own address, though the guide of OpenRouter says never",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T12:49Z"
     }
   ],
-  "updated": "2026-12-30T12:24Z",
+  "updated": "2026-12-30T12:49Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {

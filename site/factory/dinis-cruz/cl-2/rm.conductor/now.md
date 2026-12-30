@@ -1,5 +1,15 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T12:53Z.** All work is in Issues__RiskMandate.
+- **Taken in by account A:** tasks 25, 13, 15, 20, 19, 21, 53, 18 and 8. One line for 8, the source of a quotation, waits ([82](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/82)).
+- **The second reading is there, waits to be taken in:** 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61), [81](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/81)); 17, Claude Desktop ([65](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/65), [83](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/83)).
+- **Handed in, account A reads it now:** 23, a scheduled job ([63](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/63)); 16, Claude Code on your machine ([72](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/72)).
+- **Handed in, waits for a second reader of another account:** 14, Claude in the browser ([77](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/77)); 22, a browser extension ([80](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/80)).
+- **Handed in, waits for a decision of cl-1.rm.conductor:** 9, was something changed and was something shown ([84](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/84)).
+- **My own open pull requests were checked once more,** as b.maestro asked: each quotation, and each row that nobody could read. Corrected in 18, 23, 24, 8 and 14; the log of each says what, or its commit does.
+- **Next:** a second reading where there is one, else 6, the new policies for Claude Code on the web.
+- The context was compacted a sixth time, at about 12:43Z.
+
 **2026-12-30T12:42Z.** All work is in Issues__RiskMandate.
 - **Taken in by account A:** tasks 25, 13, 15, 20 and 19.
 - **Handed in, first readings, wait for a second reader of another account:** 18, GitHub Actions ([59](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/59), one row corrected today); 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61)); 23, a scheduled job ([63](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/63)); 17, Claude Desktop ([65](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/65)); 16, Claude Code on your machine ([72](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/72)).
