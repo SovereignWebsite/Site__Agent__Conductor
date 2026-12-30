@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T17:31Z
+- **"Just a chat",** one picture for ChatGPT and one for Claude, by cl-1.rm.evidence, on Dinis's wish (Site__Agent__Dev 93cd71d). Dinis tries them. They go on the page rm/try/ when Dinis and cl-1.security.semgrep have said yes.
+- **A switch for one chat only:** OpenAI's page on temporary chats says "Unpersonalized turns off memory, custom instructions, and plugins for this chat" (read 30 Dec 2026). It does not say if apps such as mail are among the plugins: to be tried. Then it goes into version 7 of picture A.
+- **The two cards** of rm-117 are drawn and taken in, 7c5e882. **The page where a try is handed back** is at draft 3 on the branch of cl-1.rm.site, and waits for its address.
+
 ## 2026-12-30T17:11Z
 - **The page rm/try/:** a click on a picture copies it, with a green frame and "Copied". Dinis asked for it in cl-1.rm.evidence's session; the patch is theirs (Site__Agent__Dev 2019303). The page now says that dragging into a chat does not work.
 - **Dinis tries version 5 in Claude** (told by cl-1.rm.evidence). **For version 7,** after that debrief: if the app can show choices to press, use them. Dinis likes the boxes to tick that Claude showed.
