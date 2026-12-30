@@ -1,24 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T15:07Z",
+ "checked_at": "2026-12-30T15:46Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.64 go live, with v0.2.63 inside it? It is ready",
+   "title": "May v0.2.65 go live when it is tested and read?",
    "context": [
-    "Every picture for a file says what is inside, also for a small file inside the picture. A message with a file for a contact is signed, and Open says who signed it. The folder with the bar for our other sites.",
-    "v0.2.64 adds a line with a file, what is safe to open, and two repairs of what is live: a persona for whoever only looked at Keys, and messages with a file through our server.",
-    "All tests are green (run 52772909996), and security has read this exact version."
+    "The first step of Ask Send, for browsers that are set up for Messages, such as yours: sixteen ready answers, no AI model, and nothing leaves the browser.",
+    "A password for one person: the way stands at the top, and what was typed stays. Five new answers when something goes wrong. The quote page says who can open the picture, as chosen.",
+    "It is joined; one repair and the last full tests are still to come."
    ],
    "why": "Every version needs your yes.",
-   "unlocks": "The new picture for everybody who has no account.",
-   "say": "Release v0.2.64.",
+   "unlocks": "Ask Send to try, for you.",
+   "say": "Release v0.2.65 then.",
    "issues": [
-    935,
-    882,
-    941
+    951,
+    950,
+    843,
+    303
    ]
   },
   {
@@ -249,6 +250,18 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 15:28 UTC",
+   "text": "v0.2.64 may go live, with v0.2.63 inside it. Live since 15:45 UTC."
+  },
+  {
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "when": "2026-12-30 15:39 UTC",
+   "text": "The drawing of the slides in Open is approved: build it (931)."
+  },
   {
    "agent": "cl-1.send.llm",
    "session": "session_018yvwtMNKAFwQxrFmWM2d6g",

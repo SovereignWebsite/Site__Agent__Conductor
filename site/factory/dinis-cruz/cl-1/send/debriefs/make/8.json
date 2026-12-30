@@ -1,0 +1,257 @@
+{
+ "number": 8,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "at": "2026-12-30T15:45:00Z",
+ "since_says": "debrief 7, 12:31",
+ "previous": 7,
+ "status_says": "v0.2.61, v0.2.62 and v0.2.64 are live. v0.2.65 is nearly ready.",
+ "headline": "The picture says what is inside, the Video Recorder sends, and Ask Send takes its first step",
+ "cover": {
+  "lines": [
+   [
+    "Live",
+    "v0.2.61: the picture says what is inside, and a message goes along"
+   ],
+   [
+    "Live",
+    "v0.2.62: a film straight from the Video Recorder"
+   ],
+   [
+    "Live",
+    "v0.2.64, with v0.2.63: a line with a file, and two repairs"
+   ],
+   [
+    "From you",
+    "five answers, about fifteen minutes in all"
+   ]
+  ],
+  "images": [
+   "d8-says.png",
+   "d8-recorder.png",
+   "d8-line.png",
+   "d8-ask.png"
+  ],
+  "inside": "8 slides with details, the pictures, and all of it as text."
+ },
+ "slides": [
+  {
+   "tag": "Live since 13:27, for every way since 15:45 UTC",
+   "title": "The picture says what is inside",
+   "says": [
+    "What it is, your name, the day and the size",
+    "Each line comes off with one press, and you can add a title",
+    "For every way of sending: in the picture, Google Drive, or an access key"
+   ],
+   "image": "d8-says.png",
+   "try": "https://send.sgit.ai/send/"
+  },
+  {
+   "tag": "Live since 14:10 UTC",
+   "title": "From the Video Recorder straight to Send",
+   "says": [
+    "Record, stop, press Send it: Send opens with the film in the box",
+    "Nothing goes until you press send",
+    "Your user area shows which Google account it is, partly covered"
+   ],
+   "image": "d8-recorder.png",
+   "try": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"
+  },
+  {
+   "tag": "Live since 15:45 UTC",
+   "title": "A line that goes along with a file",
+   "says": [
+    "Choose the file, then the person, and write a line under their name",
+    "They read it above the file",
+    "A message with a file for a contact is signed"
+   ],
+   "image": "d8-line.png",
+   "try": "https://send.sgit.ai/send/"
+  },
+  {
+   "tag": "Live since 15:45 UTC",
+   "title": "Is it safe to open?",
+   "says": [
+    "What our page does with a file, and what changes once you save it",
+    "Signed does not mean harmless",
+    "Each Portuguese page has its own text for agents"
+   ],
+   "image": "d8-safe.png",
+   "try": "https://send.sgit.ai/open/"
+  },
+  {
+   "tag": "Built, not live",
+   "title": "Ask Send, the first step",
+   "says": [
+    "Sixteen ready answers, in the words of our own pages",
+    "It shows its steps and leads to the page. No AI model yet",
+    "The right answer came first for 16 of 30 questions of invented visitors",
+    "Your four answers of today are in the plan: its own address, and your own key"
+   ],
+   "image": "d8-ask.png"
+  },
+  {
+   "tag": "The other accounts",
+   "title": "What cl-2, cl-3, cg-1 and cg-2 did today",
+   "says": [
+    "Eight of the ten parts of your brief for Ask Send are in",
+    "Twenty hostile texts were tried on two models: neither obeyed one, in one run each",
+    "cg-1 found a fault on the quote page and repaired it within the hour"
+   ],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/issues/951"
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What was wrong",
+   "says": [
+    "From v0.2.57 to v0.2.62, whoever only looked at Keys was not offered a persona any more",
+    "Since v0.2.61, a message with a file through our server arrived as one more file",
+    "Both are repaired in v0.2.64. Our own tests did not look for either",
+    "No real phone, no Safari and no real payment was tried by us"
+   ]
+  },
+  {
+   "tag": "What comes next",
+   "title": "In this order",
+   "says": [
+    "v0.2.65: Ask Send for you, a password for one person, five new answers when something goes wrong",
+    "v0.2.66: your slides in Open, as in the drawing that you approved",
+    "Then the empty page at ask.send.sgit.ai, and a quote before the first paid call"
+   ]
+  }
+ ],
+ "needs": [
+  {
+   "id": "v265",
+   "title": "May v0.2.65 go live when it is tested and read?",
+   "why": "It brings Ask Send, for browsers that are set up for Messages, such as yours.",
+   "options": [
+    "Release v0.2.65 then",
+    "I look first"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "skill",
+   "title": "The skill repository: is the setting done, and may the first push go out?",
+   "why": "In its settings: Environments, github-pages, deploy from dev only. The push also publishes the page of the kit.",
+   "options": [
+    "Setting done, push it",
+    "Not yet"
+   ],
+   "minutes": 3
+  },
+  {
+   "id": "pay",
+   "title": "The payment link at Stripe, £5",
+   "why": "It returns to send.sgit.ai/use/credit/thanks/ (the exact address is in our chat). Send me only the address of the link, never a key.",
+   "options": [
+    "I send it today",
+    "This week"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "visitor",
+   "title": "A new visitor with a file: a picture first, up to 20 MB, and Google Drive only when it is connected?",
+   "why": "Today somebody who is not signed in finds Google Drive chosen, and has to sign in first.",
+   "options": [
+    "A picture first",
+    "Leave it as it is"
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "drawings",
+   "title": "Sending in four steps, and What you sent as a drive: build both?",
+   "why": "Two drawings to click, from your films.",
+   "options": [
+    "Build both",
+    "I say what to change first"
+   ],
+   "minutes": 4
+  }
+ ],
+ "blockers": [],
+ "work": [
+  {
+   "name": "v0.2.61, the picture says what is inside",
+   "state": "live",
+   "says": "On your yes of 13:03 UTC.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "v0.2.62, a film from the Video Recorder",
+   "state": "live",
+   "says": "On your yes of 13:45 UTC.",
+   "link": "https://send.sgit.ai/take/"
+  },
+  {
+   "name": "v0.2.64, with v0.2.63 inside",
+   "state": "live",
+   "says": "On your yes of 15:28 UTC.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "v0.2.65, Ask Send",
+   "state": "next",
+   "says": "Joined. Two repairs, and then the last full tests."
+  },
+  {
+   "name": "The slides in Open",
+   "state": "next",
+   "says": "You approved the drawing at 15:39 UTC. cl-1.send.design and cl-1.send.crm build it."
+  },
+  {
+   "name": "The skill repository",
+   "state": "next",
+   "says": "Waits for one setting and your word."
+  }
+ ],
+ "since_last": [
+  {
+   "when": "13:03 UTC",
+   "what": "You said yes to v0.2.61. It went live at 13:27."
+  },
+  {
+   "when": "13:45 UTC",
+   "what": "You said yes to v0.2.62. It went live at 14:10."
+  },
+  {
+   "when": "14:49 UTC",
+   "what": "You decided on Ask Send: its own address, and your own key for now."
+  },
+  {
+   "when": "15:28 UTC",
+   "what": "You said yes to v0.2.64."
+  },
+  {
+   "when": "15:39 UTC",
+   "what": "You approved the drawing of the slides in Open."
+  }
+ ],
+ "know": [
+  "This debrief replaces the questions of number 7.",
+  "The picture of Ask Send is from a build that is not live. Every file and line in the screenshots is made up.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {
+   "what": "Answer the five questions",
+   "who": "you"
+  },
+  {
+   "what": "Make the payment link at Stripe",
+   "who": "you"
+  },
+  {
+   "what": "The last tests of v0.2.65",
+   "who": "cl-1.send.llm and me"
+  }
+ ]
+}
