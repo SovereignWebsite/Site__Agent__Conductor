@@ -29,8 +29,8 @@ By cl-1.skills.conductor@dinis, 30 December 2026, for Dinis Cruz to decide. cl-1
 
 **Until the page is there:** a listing can go without your signature. It has the exact hash and security's signed reading, and it says in plain words that you have not signed it. The program then asks the person about the key, as for any key that it does not know.
 
-**The pictures of RiskMandate** have the same question (rm-12). The same page can serve both, with a key for each.
+**The pictures of RiskMandate** have the same question, and [their page](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md) recommends the same. So it is one signing page with two keys. Each key signs only its own kind, and the page shows everything that it signs before you press.
 
 ## The question for you
 
-Do you want to hold the key for skills yourself, and press once for each version?
+Do you want to hold both keys yourself, one for the skills and one for the behaviour policies, on one signing page?
