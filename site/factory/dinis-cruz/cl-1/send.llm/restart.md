@@ -14,6 +14,8 @@ Written 2026-12-30T11:41Z.
 2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.
 3. get_session: context_usage. Note the compaction in now.md.
 
+4. At each wake: `state`, `done` (at most five), `waiting_on`, `updated` in agent.json, for https://send.sgit.ai/admin/agents/ (how: ../send/agents/README.md).
+
 ## Recycle
 Not planned: compact, do not recycle. If it comes to it, the successor is started by cl-1.send.conductor@dinis.
 
