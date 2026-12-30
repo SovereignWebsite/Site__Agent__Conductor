@@ -1,12 +1,12 @@
 # How we assess a behaviour policy
 
-Task 1 of the [plan](../plan.md). **Version 0.1, a draft:** used once, by its author, on [Claude's Gmail connector](claude-gmail-connector.md). It is done when two agents of two accounts have used it on the same two policies, apart from each other, and it is changed for where they differ.
+Task 1 of the [plan](../plan.md). **Version 0.2,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
 
 An assessment says what is true, what changed and what nobody knows. It gives no score, and it is not a review of the product.
 
 ## 1. Name the deployment
 
-Write down the product, the plan, where it runs, the mode it is in, which tools are on, the permission of each tool, and the day. **If one of these changes a row, the policy has to name it.** If two settings give different rows, they are two deployments.
+Write down the product, the plan, where it runs, the mode it is in, which tools are on, the permission of each tool, and the day. **If one of these changes a row, the policy has to name it.** If two settings give different rows, they are two deployments. **The mode of the host, and a schedule that starts the agent, are part of the deployment.**
 
 ## 2. Check each row
 
@@ -16,11 +16,14 @@ Write down the product, the plan, where it runs, the mode it is in, which tools 
 | How do we know? | measured, documented, or only said by the product; the address, the exact words, the day |
 | What stands in the way? | what it is, who holds it, and **does it stop this today, for this agent?** |
 | Can it be undone? And is something shown to somebody? | two answers |
-| Compared with the old row | still true, changed, wrong, or not known |
+| Compared with the old row: **what it can do** | still true, changed, wrong, or not known |
+| Compared with the old row: **what stands in the way** | the same four, on its own |
 
 - **Which evidence wins:** measured, then the maker's documents, then what the product says about itself.
 - **A measurement gets old.** If the maker's pages about it have changed since, the row goes back to "documented", and is measured again.
 - **A permission is not a barrier.** The permission that lets an agent do a thing is not what stops it. This is the rule of MAP-A-GRANT.md, which is in every policy: "a key that permits a thing is not what stops it".
+- **Look for each row in every source,** and not only on the page where you expect it.
+- **"Changed" is against the policy.** Say "since" a day only when the maker gives the day.
 - **"Not known" is a good answer.** Write what would settle it.
 
 ## 3. Look for what is missing
@@ -42,6 +45,7 @@ Say what the front would make somebody believe. Is that true today? Write the on
 - Reading public pages. Normal use of an account that we have, and that Dinis named for it. Nothing more.
 - No mailbox, drive or account is connected to find something out.
 - Nothing from a real account is written down: no name, no content, no picture of it.
+- **A check that is refused stays refused.** Write down that it was, and do not try another way, or pass it to another agent. The person decides.
 - A weakness that is not fixed is not written here. It goes by message to cl-1.security.semgrep@dinis.
 
 ## Provenance: the rule for every check and every policy
@@ -58,3 +62,8 @@ Beside each assessment, and in each policy that we make, there is a file with tw
 ## The form
 
 The deployment and the day. A table of rows with the five answers. What is missing. Contradictions. The front. What was not checked. The sources, each with its address and day. Then the second agent, of another account, writes its own **before** reading the first, and the differences are listed.
+
+## Versions
+
+- **0.1,** 29 December 2026: the first, by cl-1.rm.conductor@dinis.
+- **0.2,** 30 December 2026: from the second reader, cl-2.rm.conductor@dinis (account B), after two policies: the old row is compared in two parts; the mode and the schedule belong to the deployment; every source is searched for every row; "since" needs a day from the maker; a refusal is not passed on.

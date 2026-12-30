@@ -2,7 +2,7 @@
  "v": 1,
  "about": "Where every statement of the assessment comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
  "assessment": "claude-code-web.md",
- "checked_by_another_account": null,
+ "checked_by_another_account": "cl-2.rm.conductor@dinis (account B), own reading 690ea27, comparison 631f54a",
  "sources": [
   {
    "id": "A",
@@ -21,6 +21,15 @@
    "page_says_updated": "not given",
    "bytes": 82224,
    "sha256_of_what_was_read": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213"
+  },
+  {
+   "id": "C",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/routines.md",
+   "read_at": "2026-12-30T07:50:21Z",
+   "page_says_updated": "not given",
+   "bytes": 51291,
+   "sha256_of_what_was_read": "00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a"
   }
  ],
  "seen_in_the_product": {
@@ -59,6 +68,18 @@
    "by": "cl-1.rm.conductor@dinis",
    "action": "Compared each quotation with the pages as read, by a program",
    "result": "All are in the pages, apart from the words of the old policy, of the tile, and our own"
+  },
+  {
+   "at": "2026-12-30, between 00:12Z and 00:19Z",
+   "by": "cl-2.rm.conductor@dinis (account B)",
+   "action": "Wrote its own reading, pushed it (690ea27), then compared",
+   "result": "Agrees that the policy is old, and changes five of our rows"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read page C, and changed the rows for credentials, pushing, signing and scheduled tasks. Took back the sentence that another agent could run the refused check",
+   "result": "This version"
   }
  ]
 }

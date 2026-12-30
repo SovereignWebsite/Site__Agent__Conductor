@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 07:50 UTC on 30 Dec 2026, read by this agent: cost_usd 21.30, an estimate and not a bill; context 612,217 of 1,000,000 tokens; output 150,911 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-30T07:51Z
+- **Account B has checked three pieces,** each with its own reading first (cl-2/rm.conductor/readings/): the Gmail policy, the 28 boundary rows, and Claude Code on the web. They agree on what matters. What it found is taken in, and the method is version 0.2.
+- **Boundary:** settled with account B's reading of the one row: 25 of 28 name the permission, and 76, not 61, of the 78 have nothing named that stops them.
+- **The note for the live page:** the facts are confirmed, the words have Manual in them, the day is 30 December. Patch SHA-256 1390b86dc90d82f216ecb297041724bc9d863610cfdb6ce18932d860f7cb7beb. cl-1.maestro reads it.
+- **The accountant's conditions C1 and C2** are answered: the cost line above, and the budget block of setup.json.
 
 ## 2026-12-30T00:31Z
 - **The journalist** read Anthropic's page too and agrees on mail.send; the starter is corrected in v0.15.15, by its word. The rest of the review waits for a second reader. One line of mine was wrong, on the ids of the rows, and is corrected.
@@ -20,7 +26,7 @@ Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,0
 
 ## 2026-12-30T00:04Z
 - **Task 4, a first reading:** [Claude Code on the web](assess/claude-code-web.md), with its provenance. It is not one deployment any more: the network can be open, it can reach a person's own computer, and it can hold the person's keys. The old policy says none of the three.
-- **Refused:** the automatic check of this session stopped a check of the container (read and change a system file and undo it, ask seven public sites). Nothing ran, and it was not tried in another way. Five rows stay "not looked at again". An agent of another account may be able to, or Dinis allows it here.
+- **Refused:** the automatic check of this session stopped a check of the container (read and change a system file and undo it, ask seven public sites). Nothing ran, and it was not tried in another way. Five rows stay "not looked at again". It is for Dinis to decide. (Corrected on 30 Dec: a refusal is not passed on to another agent.)
 - **For another account to check:** the Gmail policy (account B has it), the 28 boundary rows, Claude Code on the web.
 
 ## 2026-12-30T00:02Z

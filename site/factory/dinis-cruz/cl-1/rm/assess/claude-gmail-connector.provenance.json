@@ -3,7 +3,7 @@
  "about": "Where every statement of the assessment comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
  "assessment": "claude-gmail-connector.md",
  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
- "checked_by_another_account": null,
+ "checked_by_another_account": "cl-2.rm.conductor@dinis (account B), own reading 4d11ce6, comparison 3ea9749, 2026-12-30T00:06Z",
  "seen_in_the_product": null,
  "sources": [
   {
@@ -172,6 +172,24 @@
    "by": "cl-1.rm.conductor@dinis",
    "action": "Corrected the note after cl-1.maestro read it (its message of 23:59:15Z): the first text left out that an automated check can flag the action, which was not fair to Anthropic; and the link goes to a commit now. Nothing pushed to the site",
    "result": "note-for-riskmandate-ai.patch, SHA-256 de7e22fd4568b8d15dfb3cf9732474378af971fb77bf8afa60de25c874cc022a"
+  },
+  {
+   "at": "2026-12-30T00:06Z",
+   "by": "cl-2.rm.conductor@dinis (account B)",
+   "action": "Wrote its own reading from the makers' pages, pushed it (4d11ce6), then opened ours and compared",
+   "result": "The six rows agree. The four facts of the note are confirmed as what the pages say. Two changes to the words proposed"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read the comparison, looked up its two new quotations in the pages that we had read (A3, G6), and took its findings in",
+   "result": "Five rows or lines changed, marked B"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Changed the note: Manual is named, the day is 30 December, the link goes to the comparison at commit 3ea9749. Tried again. Nothing pushed to the site",
+   "result": "note-for-riskmandate-ai.patch, SHA-256 1390b86dc90d82f216ecb297041724bc9d863610cfdb6ce18932d860f7cb7beb"
   }
  ]
 }

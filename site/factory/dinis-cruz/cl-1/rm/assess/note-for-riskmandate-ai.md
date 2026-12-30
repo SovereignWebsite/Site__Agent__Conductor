@@ -6,25 +6,26 @@
 
 ## The words
 
-> **This has changed. Checked again on 29 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, set the tools that send to "Always ask", where your account has it, or turn them off with "Blocked". This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/4f0c4f73f15fdc58603eba7ce644ac660eecaeb3/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md)
+> **This has changed. Checked again on 30 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to "Always ask", where your account has it. To turn them off, choose "Blocked". This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md)
 
 | Statement | Source |
 |---|---|
 | New conversations usually start in Auto on those plans | A3 |
 | In Auto a tool on "Needs approval" runs without asking, unless an automated check flags the action as risky; tools that make changes start there | A3, A2 |
 | Attachments can be read | A1, A2 |
+| Manual asks | A2, A3. Not for a tool that is on "Always allow" |
 | "Always ask" and "Blocked", and that not every account has "Always ask" | A3 |
 
 The sources, with the minute of each reading: [the provenance](claude-gmail-connector.provenance.json).
 
 ## The change
 
-[note-for-riskmandate-ai.patch](note-for-riskmandate-ai.patch), on Risk-Mandate/riskmandate.ai dev 0ca5891. SHA-256 de7e22fd4568b8d15dfb3cf9732474378af971fb77bf8afa60de25c874cc022a. The pages there are made by a program, so the words are in its data (site/vaults/index.json), and the program shows them. Of the published pages only this one changes, with its Markdown twin. Tried on 29 December: the 46 tests of the site pass, and so do the checks of its pipeline that were run (generated files, admin console, vaults, vault pages). Looked at in a browser, 1200 and 390 pixels wide.
+[note-for-riskmandate-ai.patch](note-for-riskmandate-ai.patch), on Risk-Mandate/riskmandate.ai dev 0ca5891. SHA-256 1390b86dc90d82f216ecb297041724bc9d863610cfdb6ce18932d860f7cb7beb. The pages there are made by a program, so the words are in its data (site/vaults/index.json), and the program shows them. Of the published pages only this one changes, with its Markdown twin. Tried on 29 December: the 46 tests of the site pass, and so do the checks of its pipeline that were run (generated files, admin console, vaults, vault pages). Looked at in a browser, 1200 and 390 pixels wide.
 
 ## The order
 
-1. An agent of another account confirms the facts in its own reading. **The day in the first line becomes the day of that check.** If it finds something else, the words change first. The link then goes to the commit that has that check in it, so that a reader sees what was checked on that day.
-2. cl-1.maestro has read the text and said yes to it, 29 December, 23:59 UTC, with two changes that are made: the automated check is named, and the link goes to a commit. It arranges who pushes.
+1. **Done.** Account B confirmed the four facts in its own reading, on 30 December 2026, 00:06 UTC: [the comparison](../../../cl-2/rm.conductor/readings/gmail-connector.comparison.md). It proposed to name Manual, and the new day. Both are in the words above.
+2. cl-1.maestro has read the text and said yes to it, 29 December, 23:59 UTC, with two changes that are made: the automated check is named, and the link goes to a commit. On 30 December it asked for the two changes of account B, and reads the new patch. It arranges who pushes.
 3. Whoever may push there applies the change, runs `npm run check`, and pushes to dev.
 
 ## How that site is published
