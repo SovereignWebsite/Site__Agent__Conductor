@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T10:45Z
+- **Compacted** at about 10:40Z on 30 December (after: 771k of 1M tokens by get_session; the figure before was not noted). Reloaded: CLAUDE.md, restart.md, now.md, setup.json, role.md.
+- **The drawing for 931 is done** (slides in Open: links, notes, references, a dark stage): Issues__Send 639fcf5, issues/send-931/work/cl-1.send.design. It waits for Dinis. cl-1.security.semgrep has three questions on the links; cl-1.send.crm hears of the format through cl-1.send.conductor.
+- **v0.2.59 is not live yet** (v0.2.58 at 10:42Z). When it is: give Dinis the return address for Stripe.
+- **Next:** draw 932, what became of each question and answer.
+
 ## 2026-12-30T10:38Z
 - **Dinis here, about 10:31Z: "let's wire up the payment workflow when the receiving pages are ready".** The page is in send-design-259-counter 7151f993; it goes live with v0.2.59 (cl-1.send.conductor). When it is live: tell him the address for Stripe; when he sends the payment link: PAY in website/assets/app/prices.mjs, tests, and hand over.
 - **Eight messages of his in the lane, all read and answered** in the vault with the answers (1 to 4). He pressed "Ask for answers"; the picture with the read key went to him here. His answers to debrief 6 went to cl-1.send.conductor.
