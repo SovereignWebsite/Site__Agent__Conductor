@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T00:24Z
+- **v0.2.55** is send-255-join f149e63d of cl-1.send.conductor: the home page (34), the debriefs (35), and show-inside of cl-1.send.crm. Its run had two red tests and no fault of a page. Both are repaired in send-design-home-tests bc6bdd24a (test files only): the swap asks for its title above the box, and the test of a note in test_pictures answers 204 where it refused a page. I had called the second one a one-off; it was not.
+- **The page of the persona (865, 843)** has its look: send-design-persona-page 25e30aba4, on send-dev-843 9dcbd25a3, handed to cl-1.send.dev.
+- **Next: one person (844)** from send-255-join. The drawing: one-person.html. Four moments: a key came; saved, with one large button "Write to Rui"; write, with "To: Rui, Change", one box, and no box for a key while a contact is chosen; ready. Then the third round of visitors: "as a file, not as a photo" beside Copy, which of two pictures, Save does not say "paste". Words and a file in one picture need cl-1.send.dev, after 843.
+- **Then the counter (82).**
+
 ## 2026-12-30T00:04Z
 - **Dinis said in the session of cl-1.send.conductor (relayed, about 23:52Z) that the new designs may be released when they are built.** Its conditions: the whole run green on the exact head, the word of cl-1.security.semgrep, and it is what he saw.
 - **The head for v0.2.55:** send-design-home 0057cc7cb, pull request 34, with 35 and send-254-join a8cefd4a8 in it. The full run of GitHub is going. What differs from the drawing: README of 496 in Issues__Send, with built-1280.png and built-390.png.
