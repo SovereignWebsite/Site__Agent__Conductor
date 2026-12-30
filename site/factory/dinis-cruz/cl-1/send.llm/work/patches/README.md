@@ -4,6 +4,13 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
+**0004 is the newest, on send-265-join at 09017301**: `git am 0004-ask-send-clear-questions.patch`. The tree before the build is then 2efb85904613956156ba4017511d1d643f50c902. 0001 to 0003 are joined there already. It holds the three points of cl-1.send.design, who used step 1:
+- a clear question is answered at once, and "Not that? These may fit:" stands under it. Of the thirty questions 12 in English and 12 in Portuguese get their answer so, and none gets the answer to another question. The rest get the list, as before
+- only the newest question has choices. The button that was pressed stays until the next question, so that the focus does not move by itself (cg-2.send.conductor)
+- the words in the box fit at 320 pixels, and the button for the size stands in the row of the tabs. So the frame can no longer ask for the whole screen, only the page's own button can
+
+Checked: ask 17, ask_panel 15, feedback_page 8, policy 70, the gate. Not checked: the whole set, Safari, Firefox, a real phone.
+
 **0003 comes on top of send-265-join at 575e5673** (v0.2.65), which joined the first form of 0001 and 0002: `git am 0003-ask-send-second-form.patch`. The tree before the build is then 66e235441dde27f9f79faf644f8095500447a487. It brings what the second form changed, and the repair of the search ([the thirty questions](../send-951/thirty-now.md)). Checked: 16, 14 and 70 tests (ask, ask_panel, policy) and the gate.
 
 ## `0001-ask-send-lists.patch`

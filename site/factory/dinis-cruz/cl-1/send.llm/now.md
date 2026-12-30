@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:21Z
+- **0003 is joined** (b39bdc83). **0004 is new** (work/patches/README.md): what cl-1.send.design found when using step 1.
+- **Next:** the general part for OpenRouter (cl-1.send.tools), with made-up answers.
+
 ## 2026-12-30T15:12Z
 - **The first commit of ask.send.sgit.ai is ready** as a patch (work/ask-site/): an empty page that answers Send alone, its gate, ten tests and the deploy. It waits for the repository (Dinis, by hand), for security, and for a change of my licence before I push there.
 - **Next:** the general part for OpenRouter (cl-1.send.tools), with made-up answers.
