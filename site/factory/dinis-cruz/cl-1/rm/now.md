@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T18:06Z
+- **riskmandate.ai, release 1.41.27, is ready and not live:** the people of the company are brought up to date, on Dinis's word (18:02:06Z, event 18ef96ac-03ef-41ef-9127-e9c7d6308ce5). A local commit, 5f3604de on f4691d03, tree 98697031, worktree people, branch rm-people. It waits for the yes of cl-1.security.semgrep and of Dinis. The counting release comes after it, as 1.41.28.
+- **New, by Dinis** (18:01:36Z, event 3f5659be-800d-4d7a-b18e-44b710febb82, in cl-1.rm.evidence's session): "now we need a nice UI version of pic1 in riskmandate.ai and sgit.ai", which is the page "See what is inside a picture". Proposed to cl-1.send.conductor: its cell builds one viewer, and cl-1.rm.site makes our page around it.
+- **"Just a chat"** has a page of its own, by cl-1.rm.evidence, on Dinis's word: version 7.
+- **Deletion by the code:** the notes leave the records and the totals, and older encrypted versions of the vault keep them. The privacy page says exactly that. Dinis has to know it before the page is live.
+
 ## 2026-12-30T18:02Z
 - **Counting on riskmandate.ai:** "Yes to all 3" (Dinis, 18:01:43Z, event 520c13fd-862b-463b-a354-cc52d5c469f5): the notes have no end date, Dinis and cl-1.observability read them, and a browser's notes are deleted by its code. cl-1.rm.site writes the words, cl-1.observability says how a deletion works. Not yet a yes to put it live.
 - **Picture B:** the journalist makes a fifth starter with both corrections, after the article.
