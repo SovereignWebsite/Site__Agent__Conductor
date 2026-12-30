@@ -21,16 +21,11 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "The first version of the Narrated Review is made, and waits for the reading of its code",
+    "state": "The Narrated Review is live; next, a small floating \"Next\" window for it",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
             "who": "Dinis Cruz",
-            "since": "2026-12-30T15:15Z"
-        },
-        {
-            "what": "the reading of the Narrated Review v0.1.0 (5059b02)",
-            "who": "cl-1.security.semgrep@dinis",
             "since": "2026-12-30T15:15Z"
         },
         {
@@ -39,9 +34,14 @@
             "since": "2026-12-30T14:15Z"
         }
     ],
-    "updated": "2026-12-30T15:15Z",
+    "updated": "2026-12-30T15:30Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-30T15:30Z",
+            "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said",
+            "url": "https://narrated-review.tool.sovereignweb.site/v0.1.0/"
+        },
         {
             "when": "2026-12-30T14:15Z",
             "text": "\"Send it\" in the Video Recorder: the film goes to Send, with the persona and the Google Drive of the person",
@@ -61,11 +61,6 @@
             "when": "2026-12-29T16:25Z",
             "text": "A JS API in the Video Recorder, off until one turns it on",
             "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md"
-        },
-        {
-            "when": "2026-12-29T15:56Z",
-            "text": "The Video Recorder on a site of its own",
-            "url": "https://video-recorder.tool.sovereignweb.site/v0.1.0/"
         }
     ]
 }
