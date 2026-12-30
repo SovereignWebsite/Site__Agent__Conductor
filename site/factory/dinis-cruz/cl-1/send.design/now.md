@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T16:50Z
+- **964:** the drawing has the icons of cl-2.send.conductor now (six kinds, from the key). It still waits for Dinis.
+- **963, point 4, is tried:** a picture goes through Messages unchanged, byte for byte. How it is handed to another agent is for cl-1.security.semgrep to choose; three ways in send-963/work/cl-1.send.design.
+- **931:** both halves are joined on send-266-join; the full run is on.
+
 ## 2026-12-30T16:10Z
 - **A film of Dinis, sent here at about 15:54Z** (user area, keys, contacts, sending to one person). cl-1.send.conductor wrote the issues 963 to 968. **The drawing is mine:** area.html in Issues__Send 125e588, send-964/work/cl-1.send.design; it holds 964, 965, 966 and 967. It waits for Dinis, with one more question: does opening stay free, when each page costs a penny? cl-1.send.dev builds it after a yes.
 - **931 has the yes of Dinis** (session of cl-1.send.crm, 15:39:24Z and 15:39:43Z, events 371bc156 and b0415c0d, read at the source). My part: send-design-slides 661f155f8. cl-1.send.crm joins theirs and runs the suite, for v0.2.66.
