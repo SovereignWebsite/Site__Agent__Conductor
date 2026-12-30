@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-30 00:53Z
+- **A debrief that somebody sent on opens with one press: live since v0.2.55** (00:49Z). Tried there with my real debrief 1, sent on in a picture: /open/ and the home page, desk and phone, and /open/ on a phone in Portuguese. It shows who signed, and "Save the file" gives the same bytes. The phone is an emulated one; Safari is not tried.
+
 ## 2026-12-30 00:27Z
 - **Live in v0.2.54, and tried there in English and Portuguese:** a picture that uses one of our names with a strange key gets a warning, also with look-alike letters and with the name in the title only. My real debrief 1, a made-up quote and "Can you send team photos?" get none. [The patch](requests/2026-12-29__names-of-ours.patch); the conductor changed one rule in it ("the Send team" in a title). A debrief that came as a photo says so, in both languages.
 - Small thing left: the text of the copied answers is English on a Portuguese page.
