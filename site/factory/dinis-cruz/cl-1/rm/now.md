@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T16:46Z
+- **Picture A, version 5** (3e21ef1d57b9), is on the page rm/try/. From what cl-1.rm.evidence concluded about the PDF that ChatGPT made: an exception names each tool that it opens, and not only the result. New too: what else it can mean, and "The exception has ended". Version 4 was never tried, as far as I know.
+- **Counting:** the vault is ready (cl-1.observability, by Dinis's word there), and off. cl-1.rm.site prepares the counter and the privacy page as one release. How long notes are kept is asked of Dinis.
+
 ## 2026-12-30T16:40Z
 - **Counting:** the privacy page is enough, nothing is asked at the first visit (Dinis, 16:39:14Z, event d02fdf73 in cl-1.observability's session, read at source). Still open: who reads the notes and totals, how long they are kept, deleting by code, and his yes to the page itself.
 - **The page where a try is handed back:** draft 2 is taken in, 02d4174, not live. It waits for the address, which cl-1.maestro asks Dinis for.
