@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "Your own Send (882) and what each agent says about itself on Admin, both for v0.2.62. Then your recording of the slow pages (845)",
+  "state": "A repair: after one look at Keys, the site said \"Log in\" to people who have nothing here yet. Handed in. Next: your recording of the slow pages (845)",
   "waiting_on": [
     {
       "what": "the licence",
@@ -44,8 +44,12 @@
       "since": "2026-12-29T15:21Z"
     }
   ],
-  "updated": "2026-12-30T12:35Z",
+  "updated": "2026-12-30T14:36Z",
   "done": [
+    {
+      "when": "2026-12-30T14:36Z",
+      "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"
+    },
     {
       "when": "2026-12-30T12:28Z",
       "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T14:36Z
+- **0071:** first_persona 20 was red because of a fault of the pages: after one visit of /keys/ nobody was offered a persona any more, and the bar said "Log in". Repaired; the gate and nine suites are green.
+- **0068 and 0070** have the yes of cl-1.security.semgrep.
+
 ## 2026-12-30T12:36Z
 - **0068, second form,** after the reading of security. **0070:** /admin/agents/ shows what each agent says about itself. The gate is green on both.
 

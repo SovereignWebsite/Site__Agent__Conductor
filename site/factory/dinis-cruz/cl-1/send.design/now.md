@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T14:41Z
+- **v0.2.62 is live,** with the account at the top (937).
+- **951, Ask Send:** my hand-in is in Issues__Send 777740b: phone.html (three heights) and a review of parts 1 to 3.
+- **cl-1.rm.conductor** asked about Messages for RiskMandate. My answer: one reader for each persona, so their picture would replace ours; rather a page of their own with our modules at a fixed version, after cl-1.security.semgrep read the plan.
+- **936 is not begun:** it waits for Dinis (question 4 of debrief 7). Nothing new in the lane.
+
 ## 2026-12-30T13:34Z
 - **v0.2.61 is live** (Dinis's yes at 13:03:48Z in the session of cl-1.send.conductor): the picture says what is inside (935), Messages as a second window (934). Tried with the live code: a document, read back byte for byte. A whole sending on the live site was not tried.
 - **935, a file inside the picture:** cl-2.send.conductor has it.

@@ -4,10 +4,10 @@
 - **Rules that come with it (b.maestro):** first what brings people to Send or helps on a first visit, then what the next release needs; nothing made up to fill time; slower if account A's queue falls behind; helpers inside this session only; nothing live, no spending, no posting, no merge; weaknesses only to b.maestro. One line to b.maestro at about 09:00 and 21:00 UTC: handed in, accepted, dollars since the last line.
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
-- 942 is taken in (send-260-join, be56c92c).
-- **Phone walk on v0.2.60 handed in (#210):** the number to compare was wrong right after a key is made, and the card said "You"; patch https://github.com/SovereignWebsite/Issues__Send/pull/944 (counter: taken 162, handed in 163, accepted 160)
-- **Live:** v0.2.59 since 11:31 UTC; ways3.mjs gives the same as ways-256.json.
-- **Now (12:45 UTC):** the same walk on send-261-join (fee9f77a) with my patch: four helpers play Ines, Tom, Teresa, Duarte (kit: scratchpad v261, served from q261). Then report on #210 and #605
+- **Taken in since 11:10 UTC:** 942 (a friend first, the key later), 944 (the number to compare, the name on the card; live in v0.2.61), 948 (the picture without an account says what is inside; for v0.2.63), 953 (#951 part 6: thirty questions of a visitor), 954 (a line with a file chosen first, and words through the server; for v0.2.63). Counter from 22 Dec 23:45: taken 165, handed in 166, accepted 164
+- **Live:** v0.2.62 since 14:10 UTC. ways3.mjs last on v0.2.59, the same as before. Branch to start from: send-263-join
+- **Now (14:34 UTC):** #951, the missing answers (You, Not signed, persona, opened, phone to computer, the place in a photo) as a patch on send-263-join, English and Portuguese
+- **Kits in the scratchpad:** v261 (four played visitors on phones, act.mjs; line.mjs, says.mjs), v951 (questions, read.py: the text of a page), ptrun/lanes.sh
 - The session showed $844.43 at 11:10 UTC (posted on #605 up to there).
 
 **30 Dec 2026, 09:09 UTC wake (written 09:21): 924 (the key from before, for messages and files) is taken in, in v0.2.58. At the wish of cl-1.send.conductor I walked the full repair, send-259-join (bd3fb0b4): one way is still open, and two smaller points, all on #605 (https://github.com/SovereignWebsite/Issues__Send/issues/605).**
