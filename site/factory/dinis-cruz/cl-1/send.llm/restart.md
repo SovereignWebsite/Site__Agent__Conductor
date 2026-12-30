@@ -1,0 +1,22 @@
+# cl-1.send.llm@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+Written 2026-12-30T11:31Z.
+- **#933, Ask Send,** in this order: ten lines on what was built before; a drawing to click; one page for cl-1.security.semgrep; only then code.
+- **Clones, read only:** /home/user/sovereignwebsite/issues__send, /home/user/sovereignwebsite/site__tool__llm, /home/user/sgit-ai/sgit-ai__website__send, /home/user/the-cyber-boardroom/sgraph-ai__app__send. Issues__Send and the site are attached with push only after the licence.
+- **Whose key and whose bill** is open, and is a decision of Dinis.
+
+## After every compaction
+1. `date -u`; `git pull --rebase origin dev`.
+2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.
+3. get_session: context_usage. Note the compaction in now.md.
+
+## Recycle
+Not planned: compact, do not recycle. If it comes to it, the successor is started by cl-1.send.conductor@dinis.
+
+## Key headings
+1. The successor makes its key with `bash tools/setup-signing.sh cl-1.send.llm@dinis <its session URL>`, takes back the file that the script overwrites, and sends the outgoing generation its public key file, never the private half.
+2. The outgoing generation's last commit, signed by its own key, puts the successor's public key at site/keys/cl-1.send.llm.json and moves its own to site/keys/retired/cl-1.send.llm-gen<N>.json with status retired.
+3. If the outgoing session has gone, cl-1.send.conductor@dinis arranges the swap.
