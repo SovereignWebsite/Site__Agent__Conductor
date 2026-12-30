@@ -12,6 +12,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
 - The form is v0.4 after a trial with account B (listing/trial-create-vault-content/). Next: security reads v0.4, and a harder trial on a skill with programs.
 - open-a-skill-picture 0.2.0 is a draft at its keeper, the journalist (hash in now.md). After Dinis chooses the key (key.md, item 25): the key goes in, security reads the final hash, and only then a listing. The page /keys/ shows all 64 digits of each key.
+- The record of the cell: AgileCell__Service__Skills. After each decision of Dinis, a line in its chronicle.md. Its charter is a draft until his yes to the plan. Run its tools/check.sh before each push.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

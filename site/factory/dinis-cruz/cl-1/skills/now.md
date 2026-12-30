@@ -2,9 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a bill; tokens: 408,315 in the context of 1,000,000, 102,103 written. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a bill; tokens: 504,508 in the context of 1,000,000, 133,956 written. Paid tools: none. Sessions or helpers started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
+
+## 2026-12-30T11:45Z
+- **cl-1.security.semgrep says yes to the workflows of AgileCell__Service__Skills** at e643d9b (11:42:57Z, by message): pages.yml 6e63951f36d1e884279da8b96060d7c378b5d2b9a3299aa00968a666d1e60b09, release.yml 46f25d044d0f7022257db907cb023d2fd9b91bbe23bad696212f80f33f66e32b, signers.yml 2eefba05eedb83b39ac4173b994603d0158c16075ca9cd94e82800a11e1f2df6. Its three remarks are for the seed of cl-1.infra.
+- **The record of the cell is there:** my key bce6337, the charter as a draft, the chronicle and the members 699e875, and the site after it: https://sovereignwebsite.github.io/AgileCell__Service__Skills/ .
 
 ## 2026-12-30T11:39Z
 - **Correction:** my copy of the licence is in 82b30a2, and not in e8c0872, whose title says "my licence": the file was left out of that commit by mistake. So the copy came here after my first pushes to Issues__Skills (11:35:07Z and 11:36:20Z), and the signed licence itself (e3a0872, 11:33:52Z) before them. cl-1.licence-to-operate found it, and has verified the copy.
