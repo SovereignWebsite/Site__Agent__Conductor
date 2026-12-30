@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T17:58Z",
+ "checked_at": "2026-12-30T18:05Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -54,13 +54,13 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Ask Send: the repository for ask.send.sgit.ai",
+   "title": "Ask Send: the domain and the DNS entry for ask.send.sgit.ai",
    "context": [
-    "You decided on the address at 14:49 UTC. The empty page is ready and read by security. It needs a public repository, SGit-AI/SGit-AI__Website__Send__Ask, and one DNS entry; cl-1.infra has the steps."
+    "The repository is made, and the empty page is published there on your yes (18:00 UTC). The address needs the domain setting and one DNS entry; cl-1.infra has the exact steps."
    ],
-   "why": "Only you make repositories and DNS entries.",
+   "why": "Only you change DNS entries.",
    "unlocks": "The empty page, and then the step with a model, with a quote first.",
-   "say": "The repository is made.",
+   "say": "The DNS entry is made.",
    "issues": [
     933,
     951

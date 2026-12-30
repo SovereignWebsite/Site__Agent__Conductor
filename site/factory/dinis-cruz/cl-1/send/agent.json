@@ -105,7 +105,7 @@
    "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
   }
  ],
- "state": "v0.2.65 is live. v0.2.66 has its yes, and is in its tests",
+ "state": "v0.2.66 is live. v0.2.67 is being joined",
  "waiting_on": [
   {
    "what": "the payment link of Stripe, £5",
@@ -118,7 +118,7 @@
    "since": "2026-12-30T11:29Z"
   }
  ],
- "updated": "2026-12-30T16:57Z",
+ "updated": "2026-12-30T18:05Z",
  "files": {
   "charter": "charter.md",
   "backlog": "backlog.md",
@@ -126,6 +126,11 @@
   "cell_start_prompt": "cell-start-prompt.md"
  },
  "done": [
+  {
+   "when": "2026-12-30T18:03Z",
+   "text": "v0.2.66 is live: the slides, and our agents to choose",
+   "url": "https://send.sgit.ai/versions/"
+  },
   {
    "when": "2026-12-30T16:28Z",
    "text": "v0.2.65 is live: Ask Send, the first step",
@@ -144,11 +149,6 @@
   {
    "when": "2026-12-30T14:10Z",
    "text": "v0.2.62 is live: a film from the Video Recorder, the Google account in the user area, your own Send",
-   "url": "https://send.sgit.ai/versions/"
-  },
-  {
-   "when": "2026-12-30T13:27Z",
-   "text": "v0.2.61 is live: the picture says what is inside, a message goes along with a file, a new persona with Google",
    "url": "https://send.sgit.ai/versions/"
   }
  ]

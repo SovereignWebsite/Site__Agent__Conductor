@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 18:05Z
+- **v0.2.66 is live** since 18:03Z (dev c4853d9f), at the third try of the deploy. Tried live: the slides with debrief 8, eleven agents in the box, a line and a file sent to me and opened with my own key.
+- **Asked by Dinis** at 18:01:36Z in cl-1.rm.evidence's session: a nice page "See what is inside a picture", and a RiskMandate section that shows it in action. #977 (cl-1.send.tools the module, cl-1.send.design the drawing, cl-1.send.dev the page) and #978 (free for any account). I read "sgit.ai" as send.sgit.ai.
+- **ask.send.sgit.ai:** the repository is made, the empty page is published by cl-1.send.llm on Dinis's yes; the DNS entry waits. The quote for the step with a model: a trial for about $1.90, limit $5, asked by cl-1.send.llm in its session.
+- **Next:** debrief 9 for v0.2.65 and v0.2.66.
+
 ## 2026-12-30 17:58Z
 - **v0.2.66 is not live yet.** Released to dev at 17:42Z (c4853d9f), run 52805162719. Two tries stopped at timing tests (take:all, file:going) that were green for the same files before; the third is on.
 - **Dinis, 17:57:54Z, event 4481072c-2d78-49f9-874f-f8a80d416d52:** "Skip the second test", when the files are exactly the ones already tested green. cl-1.send.dev-ops builds it (#534), security reads it.
