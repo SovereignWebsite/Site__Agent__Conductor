@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:46Z
+- **cl-1.send.tools has read the part for OpenRouter:** good, with one gap, now closed: a fault keeps its cost. It goes to security next.
+- **cl-1.send.design says yes to the look of step 1,** after using it with 0003 and 0004.
+
 ## 2026-12-30T15:40Z
 - **Security said yes to step 1,** with one condition, which is pinned by a test in 0005: no panel that can reach anything on a page where a key, a passphrase or backup words can be typed.
 - **Open question from it:** those pages are Home, Send, Open, Keys and Settings. So a version with a model would miss Send and Open.
