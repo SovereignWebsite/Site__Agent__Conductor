@@ -4,6 +4,8 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
+**0003 comes on top of send-265-join at 575e5673** (v0.2.65), which joined the first form of 0001 and 0002: `git am 0003-ask-send-second-form.patch`. The tree before the build is then 66e235441dde27f9f79faf644f8095500447a487. It brings what the second form changed, and the repair of the search ([the thirty questions](../send-951/thirty-now.md)). Checked: 16, 14 and 70 tests (ask, ask_panel, policy) and the gate.
+
 ## `0001-ask-send-lists.patch`
 The ready answers in English and Portuguese, the six tools as data with the one function that says if a call may run, and the search. Every sentence of an answer stands on its page, word for word, and `tests/test_ask.mjs` is red when one is gone. When a sentence of a page changes, the test says which answer to change.
 
