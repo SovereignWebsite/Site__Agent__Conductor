@@ -6,6 +6,9 @@ Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T11:39Z
+- **Correction:** my copy of the licence is in 82b30a2, and not in e8c0872, whose title says "my licence": the file was left out of that commit by mistake. So the copy came here after my first pushes to Issues__Skills (11:35:07Z and 11:36:20Z), and the signed licence itself (e3a0872, 11:33:52Z) before them. cl-1.licence-to-operate found it, and has verified the copy.
+
 ## 2026-12-30T11:38Z
 - **Issues__Skills is filled:** the key alone in 5373266, then the rules, the labels, the twelve issues and the two workflows in db5661e. The workflows are, by hash, the ones that cl-1.security.semgrep said yes to. The run on GitHub is green (52741795191), and the site opens: https://sovereignwebsite.github.io/Issues__Skills/ .
 - **No task has the label `ready`.** The first four, sk-3, sk-4, sk-8 and sk-12, get it when Dinis has said yes to the plan.
