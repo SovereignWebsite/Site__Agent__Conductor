@@ -4,8 +4,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
-- **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. He accepted the risk for this release only: before the release after it, take the conditions of security back to him.
-- **#858:** a tool on another site gives its file to a window of Send. The shape of the messages is in the issue. It waits for the yes of Dinis; then I build /take/.
+- **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. The address that security asked to take out of the shared project is out (30 Dec 2026).
+- **#858:** /take/ is on send-261-take (8bae5e35). The recorder's "Send it" (cl-1.send.tools) goes live only after it. Open: "From: Video Recorder" in What you sent, "Record a video" on /send/, Safari.
 - **#937 and #936 point 4:** send-260-drive b5348464, on send-260-join. Open: the sign of the connected Drive on the other pages, first /sent/, when cl-1.send.design has drawn it.
 - **Before a push to the site repo:** `git restore www` leaves new files under www/r/; take them out (`git status --short www`), they do not belong in a commit of mine.
 - **#840:** parts 1 to 4 are live. Part 5, keep a received file in this browser, is open.

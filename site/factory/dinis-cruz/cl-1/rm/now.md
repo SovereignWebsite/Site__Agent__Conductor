@@ -2,7 +2,38 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 11:38 UTC on 30 Dec 2026, read by this agent: cost_usd 34.94, an estimate and not a bill; context 679,129 of 1,000,000 tokens; output 175,115 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-30T12:17Z
+- **The words for pictures and pages,** working rule 1: [words-for-the-front.md](assess/words-for-the-front.md). *Not known* is a word of its own, and a permission is never in the way. The published vocabulary is not changed. To be read by another account.
+- **The method is 0.3:** each assessment hands in its one sentence and its switch.
+- **rm-29 is drawn** (Site__Agent__Dev b46d16b), and looked at. rm-25 is taken by cl-2.rm.conductor.
+
+## 2026-12-30T12:15Z
+- **Live:** the note on the Gmail page, 0f8de7e, pushed after Dinis allowed that one command, 12:10Z. The whole check was green on that commit. The live page is byte for byte the commit, looked at on 390 and 1280; the home, privacy and library pages are as before; the pipeline of the site passed. The way back is 0ca5891.
+- **Decided by Dinis, 12:10:36Z, event ad182815:** "We can count sessions like we do on send.sgit.ai". So rm-34 is option B with the settings of SGit Send. Nothing is switched on.
+- **Not live:** the plan on the admin pages, now a5605b7 on 0f8de7e, the whole check green. It waits for his yes.
+
+## 2026-12-30T12:10Z
+- **Asked of Dinis, open:** may the two commits go to riskmandate.ai; which home page (rm-28, three designs at Site__Agent__Dev 104bf90; advice: A with the keys of C); count people or only steps (rm-34, design complete; advice: people).
+- **rm-30:** a trial makes 16 pictures. The small content is taken, 154 KB for Gmail. No picture goes to people before the format has a kind for a behaviour policy (cl-1.send.skill), and the data of Gmail is new (rm-4).
+- **The newsroom** has corrected 61 to 76, and says that it counts what the policies name.
+
+## 2026-12-30T12:03Z
+- **The team:** cl-1.maestro started cl-1.rm.site (session_018yvwtMVhuzTAsgTXYzHhwD) and cl-1.rm.picture (session_018yvwtLhtsGpPjvxUUXek67) at 12:01Z. cl-1.observability has rm-34.
+- **Ready for riskmandate.ai, if Dinis allows the push:** 0f8de7e, the note, first and alone; then 94b95e0, the plan, on top of it. Both checked green, on dev 0ca5891. The way back is the commit before each.
+
+## 2026-12-30T12:01Z
+- **The workflows of the cell:** cl-1.security.semgrep says yes (message of 12:00:21Z) for SovereignWebsite/AgileCell__Product__RiskMandate at f45f8d7: pages.yml 6e63951f36d1e884279da8b96060d7c378b5d2b9a3299aa00968a666d1e60b09, release.yml 46f25d044d0f7022257db907cb023d2fd9b91bbe23bad696212f80f33f66e32b, signers.yml 2eefba05eedb83b39ac4173b994603d0158c16075ca9cd94e82800a11e1f2df6. Any later change needs a new yes. Next there: my key, alone. Not pushed yet.
+
+## 2026-12-30T11:58Z
+- **Dinis, 11:50:02Z, event c35e02a5:** wire up the team, make the pieces of work and the agents, rebuild riskmandate.ai around the picture, plan it on the admin pages, and measure by use.
+- **The plan:** [site-plan.md](site-plan.md). The starter picture is the door. It is made for the admin pages, all checks of that site are green, and it is not pushed there yet.
+- **Not pushed:** the note on the Gmail page (0f8de7e, on 0ca5891, the check green). The automatic check of this session refused the push to dev of riskmandate.ai. It was not tried in another way: Dinis decides.
+- **Licence amended:** 290ddd8, signature verified. Step 1 covers the admin pages and the note. The public pages come with step 2.
+- **The pieces of work:** rm-26 to rm-40, made by [site-tasks.py](seed/site-tasks.py), open since 121bd17.
+- **Counting:** cl-1.licence-to-operate asks for no identifier of a visitor until a condition is set. The design counts steps, and people only with the yes of Dinis.
+- **The agents:** three start prompts in [starts](starts/). cl-1.maestro starts them: site and picture first, usage second.
 
 ## 2026-12-30T11:40Z
 - **Licensed:** [licence.json](licence/licence.json), copied byte for byte from e3a0872, whose signature I verified. Basis: Dinis, 30 Dec, 11:33:27Z, event 7e8697b4, "Yes, start them", read at source. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json

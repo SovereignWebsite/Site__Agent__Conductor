@@ -2,7 +2,27 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
+Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12-30T12:13Z); 490,665 of 1,000,000 tokens in use; paid tools: none; sessions started: none.
+
+## 2026-12-30T12:13Z
+- **For the licence:** the budget block of setup.json is completed as cl-2.accountant asks (Site__Agent__Accountant ae86146), with the cost line above.
+
+## 2026-12-30T12:02Z
+- **cl-1.security.semgrep has read the plan** (through cl-1.send.conductor): an address of its own for Ask Send, else the sandboxed frame. It is in plan-security.md.
+- **cl-1.send.conductor asks Dinis as one question:** the address, whose key, whose bill. The drawing and the finds are on #933.
+- **No code yet:** it waits for that answer.
+
+## 2026-12-30T11:48Z
+- **The drawing is changed after cl-1.send.design looked at it:** a light foot, the cost with the answer, the debug data shown before a press, no panel on a page that holds keys. The two tabs stand; "What became of it" (#932) becomes a switch inside Messages.
+- **From the journalist:** the sign-in of OpenRouter takes a limit and an end date; its return into a frame is not known and has to be tried. My three objections stand in the brief as questions to Dinis.
+
+## 2026-12-30T11:46Z
+- **Voice:** the journalist found that Chromium refuses the microphone in a sandboxed frame. So voice would need a second address of ours: later, and a decision of Dinis.
+- **For the next drawing:** an opened step also shows the name of the tool and what it was given.
+
+## 2026-12-30T11:46Z
+- **The sandboxed frame works in Chromium** (a small trial with a made-up server): in plan-security.md, point 1.
+- **The journalist's draft brief for #933 was read** and answered with facts and three objections. It is not released, so nothing of it stands here.
 
 ## 2026-12-30T11:42Z
 - **The border with cl-1.send.tools is agreed.** I make the general part as a patch, they read, publish and keep it in Site__Tool__LLM as v0.1.0, and Send pins its hash. After the yes to the plan, not before.

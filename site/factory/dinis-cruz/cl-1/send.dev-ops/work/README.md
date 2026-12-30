@@ -279,6 +279,10 @@ For photo:pages 4, red once in run 52571398671. Since #749 what sends is hidden 
 
 At Dinis's word of 30 December 2026 (#228, #654, #655, #845). Messages opens as a drawer on eight pages of Admin, named in DRAWER of tools/sitekit.py. "Answer" at each question and "Write to them" at each agent put a line above the box: for whom, and to what. What is signed begins with `For: <agent>`, `Answer to: <title>` and `In decisions.json with the SHA-256 <64 hex>, waiting <n>` (or `review <n>`), and then the words. The timeline is new: visits, moments, quick requests in one line, a search, the servers, and "Hand it to an agent". Second form, with the two additions of cl-1.security.semgrep, who said yes to the first (a6fefa93): /keys/ names what is kept, and Drive check has no drawer, because it holds a key of Google in memory.
 
+`0068-Your-own-Send-one-command-builds-these-pages-for-ano.patch`, on send-261-join eb3b1114. sha256 b2d821abc56adcb9e3f4c8af244fb6952f809ce605ae96bbcd33ddd5d048789f
+
+For #882, at Dinis's word "Close the gaps". `node tools/own.mjs --site … --server … --to …` builds a copy of the site for somebody's own address and server; /use/your-own/ says how to run both; tests/test_own.mjs sends a file with a copy and opens it in a second browser, with no request to us. And /settings/ keeps an access key that was pasted before its code had come.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

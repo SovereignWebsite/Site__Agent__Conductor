@@ -4,6 +4,18 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:50Z
+- **941:** the points of cl-1.send.ambassador are in the drawing (Issues__Send 20c4ed4): a demo says that it is made up, one row on a phone. cl-1.send.dev plans the folder; my answers to the questions there are sent.
+- **The journalist of newsroom.sgit.ai** writes about the feedback lane. The facts are checked by me against the code, public things only; asked that Dinis reads it before it goes out, because it speaks in the first person.
+- 937 (3d4217a12) waits for v0.2.62; v0.2.61 is in its full run.
+
+## 2026-12-30T11:48Z
+- **935 is in v0.2.61** (send-261-join), with the yes of cl-1.security.semgrep; cl-1.send.conductor asked Dinis for the release. New work starts from send-261-join.
+- **937, the account at the top:** send-design-account-top 3d4217a12, on send-261-join cf63f78b6. Google Drive's mark and the masked account, on the user area and in the menu.
+- **941 is drawn** (Issues__Send f521e4b, bar.html) and waits for Dinis.
+- **933** is with cl-1.send.llm. Agreed: the tabs of the drawer are Messages and Ask Send; "What became of it" (932) becomes a switch inside Messages.
+- **Waiting for Dinis:** the link from Stripe; 931, 932, 936, 510, 941; which earlier tool has the LLM with tools.
+
 ## 2026-12-30T11:36Z
 - **v0.2.59 is live** with the payment page, tried on the live site with a made-up test payment. Dinis has the return address for Stripe from me. When the link comes: PAY in website/assets/app/prices.mjs, tests, security, hand over.
 - **935 is built:** send-design-says-inside 981eb507a, on send-260-join 06def42c. "Name on, can be removed": Dinis, session of cl-1.send.conductor, 11:13:14Z, event dbffc9f8. It goes live on a yes of its own. Not in it: a password on /secret/, a file inside a picture, the picture made again on /keys/; they still have the drawings from before.
