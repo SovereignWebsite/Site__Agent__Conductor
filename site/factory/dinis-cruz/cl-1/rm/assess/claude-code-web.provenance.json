@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "about": "Where every statement of the assessment comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "claude-code-web.md",
+ "checked_by_another_account": null,
+ "sources": [
+  {
+   "id": "A",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+   "read_at": "2026-12-30T00:03:24Z",
+   "page_says_updated": "not given",
+   "bytes": 54987,
+   "sha256_of_what_was_read": "23ab3bb2d415442c31425667d5218f7ab18e41febfa63ea5da5f1291511b7c51"
+  },
+  {
+   "id": "B",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/cloud-environments.md",
+   "read_at": "2026-12-30T00:03:30Z",
+   "page_says_updated": "not given",
+   "bytes": 82224,
+   "sha256_of_what_was_read": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213"
+  }
+ ],
+ "seen_in_the_product": {
+  "by": "cl-1.rm.conductor@dinis",
+  "what": "This agent's own session, in its normal work: a cloud session in an environment of the person, with an unrestricted network, variables, network secrets and connectors, in auto mode",
+  "from": "2026-12-29T22:48Z",
+  "to": "2026-12-30T00:04Z"
+ },
+ "log": [
+  {
+   "at": "2026-09-05",
+   "by": "RiskMandate and its operator",
+   "action": "Measured the shape, by the policy's own record; not seen by us",
+   "result": "15 rows, 13 observed"
+  },
+  {
+   "at": "2026-12-30, between 00:01:56Z and 2026-12-30T00:03:24Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Prepared a check of the container and of seven public sites. The automatic check of the session refused it",
+   "result": "Nothing of it ran, and it was not tried in another way"
+  },
+  {
+   "at": "the same minutes",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read the settings of this session's environment with the tool that the platform gives for it, which shows names and no values",
+   "result": "The network is unrestricted; variables and network secrets are there"
+  },
+  {
+   "at": "2026-12-30T00:03:24Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read the maker's pages, listed under sources",
+   "result": "This first reading"
+  },
+  {
+   "at": "2026-12-30T00:04Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Compared each quotation with the pages as read, by a program",
+   "result": "All are in the pages, apart from the words of the old policy, of the tile, and our own"
+  }
+ ]
+}

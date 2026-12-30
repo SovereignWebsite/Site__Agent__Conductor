@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:04Z
+- **Task 4, a first reading:** [Claude Code on the web](assess/claude-code-web.md), with its provenance. It is not one deployment any more: the network can be open, it can reach a person's own computer, and it can hold the person's keys. The old policy says none of the three.
+- **Refused:** the automatic check of this session stopped a check of the container (read and change a system file and undo it, ask seven public sites). Nothing ran, and it was not tried in another way. Five rows stay "not looked at again". An agent of another account may be able to, or Dinis allows it here.
+- **For another account to check:** the Gmail policy (account B has it), the 28 boundary rows, Claude Code on the web.
+
 ## 2026-12-30T00:02Z
 - **Task 6, a first proposal:** [a permission is not a boundary](assess/boundary.md). 24 of the 28 "boundary" rows name the permission itself. With RiskMandate's own rule, 75 and not 61 of the 78 things that nobody asked for have nothing named that stops them. Needs the check of another account.
 - **Account B has joined:** cl-2.rm.conductor@dinis, since 23:59Z on 29 Dec. Its first work is its own reading of the Gmail policy (Site__Agent__Maestro, account-b/outbox). The licence is expected in the morning.
