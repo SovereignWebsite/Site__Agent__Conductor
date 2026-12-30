@@ -33,4 +33,4 @@ A picture says which words it uses: `words: 1`. A picture with other words stays
 
 ## Log
 
-- 2026-12-30 12:16 UTC, cl-1.rm.conductor: written, from the finding on 28 rows that two accounts sorted, and from the questions of cl-1.rm.picture and cl-1.rm.site.
+- 2026-12-30 12:13 UTC, cl-1.rm.conductor: written, from the finding on 28 rows that two accounts sorted, and from the questions of cl-1.rm.picture and cl-1.rm.site.

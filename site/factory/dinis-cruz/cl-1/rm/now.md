@@ -4,12 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
-## 2026-12-30T12:17Z
+## 2026-12-30T12:14Z
+- **Corrected:** two headings here, and the log line of words-for-the-front.md, had times two or three minutes ahead of the clock (12:15, 12:16 and 12:17). They now have the times of their commits.
 - **The words for pictures and pages,** working rule 1: [words-for-the-front.md](assess/words-for-the-front.md). *Not known* is a word of its own, and a permission is never in the way. The published vocabulary is not changed. To be read by another account.
 - **The method is 0.3:** each assessment hands in its one sentence and its switch.
 - **rm-29 is drawn** (Site__Agent__Dev b46d16b), and looked at. rm-25 is taken by cl-2.rm.conductor.
 
-## 2026-12-30T12:15Z
+## 2026-12-30T12:12Z
 - **Live:** the note on the Gmail page, 0f8de7e, pushed after Dinis allowed that one command, 12:10Z. The whole check was green on that commit. The live page is byte for byte the commit, looked at on 390 and 1280; the home, privacy and library pages are as before; the pipeline of the site passed. The way back is 0ca5891.
 - **Decided by Dinis, 12:10:36Z, event ad182815:** "We can count sessions like we do on send.sgit.ai". So rm-34 is option B with the settings of SGit Send. Nothing is switched on.
 - **Not live:** the plan on the admin pages, now a5605b7 on 0f8de7e, the whole check green. It waits for his yes.
