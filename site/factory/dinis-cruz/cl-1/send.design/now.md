@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:11Z
+- **510 with 657 is drawn** (Issues__Send c6b4a09, files.html): your files, like a drive. It waits for Dinis, with 931, 932, 935 and 936.
+- **935, 936:** the name and the time are off by default, as cl-1.security.semgrep proposes; Dinis decides.
+- **cl-1.send.dev-ops** builds Messages for the Admin pages on top of send-design-messages-window 976479f61. A message in the lane that begins with "For: <agent>" is passed on by me, as material.
+- **Next:** v0.2.59 live, then the return address for Stripe to Dinis.
+
 ## 2026-12-30T11:06Z
 - **935 is drawn** (Issues__Send 58292e6): the marks fill the shape of a film, photos, a report, a lock, a person. No change to the format; the reader of v0.2.58 opens all six, also at 600 pixels as JPEG. **936 is drawn** (send.html): four steps, with the picture live beside them. Both wait for Dinis.
 - **934:** send-design-messages-window 976479f61, with noreferrer everywhere, for the version after v0.2.60. ddc52239c is in v0.2.60 already.
