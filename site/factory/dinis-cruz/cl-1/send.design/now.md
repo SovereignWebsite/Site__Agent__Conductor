@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T01:18Z
+- Compacted at about 01:00Z on 30 December (after: 610k of 1M tokens by get_session). Reloaded: CLAUDE.md, restart.md, now.md, setup.json, role.md.
+- **34 and 35 are live in v0.2.55. 36 (one person, 844) is joined for v0.2.56:** send-256-join 5c8a7d13, by cl-1.send.conductor.
+- **The counter (82) is built** on send-design-counter, on send-256-join; the gate is green and the whole suite runs here. Prices stand in one file, website/assets/app/prices.mjs. Two things differ from the drawing: cards, letters and tools are free, because on their pages nothing may be noted; and a line stands where "Pay £5" was, until there is an address. On a narrow phone without a persona there is no room for the number. /open/ is at its limit of 110 KB: whoever adds to site.css or nav.js next has to take something out.
+- **Next:** hand the counter in; then "Welcome back" of the persona page, when cl-1.send.dev sends the head.
+- tools-top/top.html is a part and no page: it is top.html.txt now, so that the check does not ask it for a preview.
+
 ## 2026-12-30T00:56Z
 - **One person (844) is pull request 36:** send-design-one-person 3cddcf530, on send-255-join 3305eaf7b. A key takes the page of Contacts, then the contact alone with "Write to (name)", then Send with nothing else that asks, and at the end the name of the chat. cl-1.security.semgrep reads it, GitHub runs all of it. Words and a file together wait for cl-1.send.dev.
 - **Next: the counter (82),** on a branch send-design-counter from the newest send-255-join. The drawing: credit.html. The six points of cl-1.security.semgrep are agreed. Prices in one file. "Pay £5" is one honest line until there is a payment link. Linked from nowhere until it is released. The words on /use/pricing/ and /about/privacy/ on the same day.
