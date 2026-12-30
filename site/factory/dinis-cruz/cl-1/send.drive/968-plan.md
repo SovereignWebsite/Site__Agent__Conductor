@@ -12,7 +12,7 @@ A persona in Google Drive has its one lasting copy there. A tab that signs in ge
 
 - **What:** the one file of today: the name, the keys with their private halves, the contacts, the list of what was sent, the other keys of the keyring, and markers for what was removed. Its look and how long it lasts are in it too.
 - **How:** as today, **not encrypted**. Google can read it, whoever gets into the account can, and so can our other sites that share the sign-in. Dinis decided that on 27 December (#605 E), and this plan does not change it.
-- **What gets better:** the keys are no longer lying in each browser where one was signed in. **What does not:** everything about Google.
+- **What gets better:** the keys are no longer lying in each browser where one was signed in. **What does not:** Google, and our other sites on the same sign-in, can read your private keys.
 - A file sealed with words or a passkey would shut out Google and the other sites. It costs one more thing to remember, and Dinis took both out on 27 December. It can come later as a choice, and is not part of this.
 - **No wider permission** is asked of Google.
 
@@ -69,10 +69,10 @@ Contacts, Keys and the pages for secrets cannot reach Google, on purpose, and th
 
 **What cl-1.security.semgrep asks of the frame** (first reading, 30 December): the sign-in stays in the frame, which answers only "ok" or a reason. It listens only to Send, and runs only inside Send. It takes one message of one form, reads the whole file with exact fields and a limit of size, and writes only to the one file that it knows, with a limit on how often. The file is signed by the persona's own key and has a counter that only goes up, so nobody can put an old copy back.
 
-**Two of these points meet something that is settled already, and are open:**
+**Two of these points met something that is settled already:**
 
 - **"On an address of its own, and not send.sgit.ai."** The reason is good: on the same address it shares its storage with every page of Send. It means a new address, and that address set up with Google, so it needs the word of Dinis (E below). Browsers also keep the storage of such a frame apart, so how the sign-in gets into it has to be tried, in Safari first
-- **"The file is already encrypted."** By the decision of 27 December it is not. Without that, the signature and the fixed form are what stops misuse. Security has to say if that is enough
+- **"The file is already encrypted."** By the decision of 27 December it is not. **Security, 30 December: enough for writing**, if the form is strict: exact fields at every level, each value of a known kind and length, and a limit for the whole file. A page of ours that was attacked could still write a false persona. That is accepted, because such a page holds the keys already; each site that reads the file checks the same strict form, and the page names the version history of Drive as the way back
 
 ## 6. From today's personas to this
 
@@ -89,7 +89,7 @@ Never by itself. In the user area: **"Let it live only in Google Drive"**.
 
 | Step | Changes a promise? | Needs Dinis? |
 |---|---|---|
-| 1. In step by itself, where a page may reach Google (#866, step 2). Good alone, and everything after stands on it | no | no: wished for in #866 |
+| 1. In step by itself, where a page may reach Google (#866, step 2). Good alone, and everything after stands on it. **Built, 30 December, as a trial** | no | for everybody: when Dinis has tried it |
 | 2. The frame for the closed pages | yes, a line on the security page | **yes**, if it gets an address of its own: E |
 | 3. A persona that lives only in Drive, for **new** ones, behind a switch, first for Dinis | yes | **yes**: A, B, C |
 | 4. The move for personas of today | yes | **yes**: D |

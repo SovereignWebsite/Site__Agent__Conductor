@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-30T19:03Z
+- **#866 step 2, in step by itself:** built as a trial, send-269-step 1dcd94fa, on send-268-join a1bdcab8. Offered only at /login/drive/?try=in-step. For v0.2.69.
+- **#968:** security has read the plan and accepts the way of writing, with a strict form. They want a note on a trial in Safari with a made-up account before step 2. Nothing of steps 2 to 5 before Dinis has answered A to E.
+
 ## 2026-12-30T18:51Z
 - **#968, a persona in Google Drive lives there:** the plan is on the issue (https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649). Nothing is built. It waits for security (how the closed pages write to Drive) and for four answers of Dinis. Base for a later branch: send-268-join.
 - **A ZIP from the Narrated Review into /take/:** asked of Dinis, and of security.
