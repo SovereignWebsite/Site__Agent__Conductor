@@ -1,14 +1,15 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T14:12Z",
+ "checked_at": "2026-12-30T14:45Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.63 go live when its tests are green and security has read it?",
+   "title": "May v0.2.63 go live? It is ready",
    "context": [
-    "Every picture for a file says what is inside, also for a small file inside the picture. A message with a file for a contact is signed, and Open says who signed it. The folder with the bar for our other sites."
+    "Every picture for a file says what is inside, also for a small file inside the picture. A message with a file for a contact is signed, and Open says who signed it. The folder with the bar for our other sites.",
+    "Its tests are green (run 52770972148) and security has read it. After it comes v0.2.64, which repairs a live fault: whoever only looked at Keys is not offered a persona any more."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "The new picture for everybody who has no account.",
