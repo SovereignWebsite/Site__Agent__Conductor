@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T17:42Z
+- **Picture B, the starter:** the newsroom has a fourth one, acd11b819590 (v0.15.22): "not needed for this job", the words switch nothing off, no colour that judges. I read it. One sentence is too strong, and it was my mistake: "a switch counts for every chat". Some hold for one chat: the toggle of a connector in Claude, and Unpersonalized in a temporary chat of ChatGPT (makers' pages, read today). Sent to the journalist. With that corrected, it is shown to Dinis for riskmandate.ai, where 8fa792e0 stays for now.
+- **"Just a chat"** is at version 4 and stays off the page: "After my own try" (Dinis, told by cl-1.rm.evidence).
+- **For version 7 of picture A:** step 8 says that to disconnect stops a tool in every chat. That is right for disconnecting. Add that a switch for this chat alone comes first, where there is one.
+
 ## 2026-12-30T17:31Z
 - **"Just a chat",** one picture for ChatGPT and one for Claude, by cl-1.rm.evidence, on Dinis's wish (Site__Agent__Dev 93cd71d). Dinis tries them. They go on the page rm/try/ when Dinis and cl-1.security.semgrep have said yes.
 - **A switch for one chat only:** OpenAI's page on temporary chats says "Unpersonalized turns off memory, custom instructions, and plugins for this chat" (read 30 Dec 2026). It does not say if apps such as mail are among the plugins: to be tried. Then it goes into version 7 of picture A.
