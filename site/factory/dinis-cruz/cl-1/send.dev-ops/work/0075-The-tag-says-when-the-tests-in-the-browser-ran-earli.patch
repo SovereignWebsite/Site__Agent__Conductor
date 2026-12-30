@@ -1,0 +1,63 @@
+From 7806c43d4f513b9127830a6bc29373702b862578 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 18:12:11 +0000
+Subject: [PATCH] The tag says when the tests in the browser ran earlier, and
+ the token goes to GitHub's API alone
+
+Two small points of cl-1.security.semgrep from the reading of the change before it (#534).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/deploy-pages.yml | 4 +++-
+ tests/test_green.mjs               | 3 ++-
+ tools/green.py                     | 4 +++-
+ 3 files changed, 8 insertions(+), 3 deletions(-)
+
+diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
+index 2bd20d7a7..c7571adc7 100644
+--- a/.github/workflows/deploy-pages.yml
++++ b/.github/workflows/deploy-pages.yml
+@@ -47,7 +47,9 @@ jobs:
+             echo "$v already tags this commit"
+           else
+             git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+-            git tag -a "$v" -m "send.sgit.ai $v" -m "All tests: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/${TESTED:-$GITHUB_RUN_ID}" && git push origin "$v"
++            runs=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs; tests="All tests: $runs/$GITHUB_RUN_ID"
++            if [ -n "$TESTED" ]; then tests="The tests in the browser: $runs/$TESTED, an earlier run with exactly the same files. All other checks: $runs/$GITHUB_RUN_ID"; fi
++            git tag -a "$v" -m "send.sgit.ai $v" -m "$tests" && git push origin "$v"
+           fi
+   deploy:
+     needs: [gate, tag]
+diff --git a/tests/test_green.mjs b/tests/test_green.mjs
+index 059bc80a1..bd022c8c1 100644
+--- a/tests/test_green.mjs
++++ b/tests/test_green.mjs
+@@ -49,5 +49,6 @@ test('the workflows: only the deploy asks, only the tests in the browser can be
+     assert.equal(ci.split("needs.known.outputs.run == ''").length - 1, 3); assert.match(job('parts'), /if: needs\.known\.outputs\.run == ''/); for (const t of ['The app, end to end', 'The storyboards, validated']) assert.match(step(t), /^if: needs\.known/)
+     for (const t of ['No private key in what', 'The copy of the API, byte for byte']) assert.doesNotMatch(step(t), /if:/, t); assert.doesNotMatch(job('gate'), /known/); assert.doesNotMatch(job('app').split('steps:')[0], /if:/)
+     assert.match(job('known'), /ASK: \$\{\{ inputs\.known && /); assert.match(ci, /known:\n +description: [^\n]+\n +type: boolean\n +default: false/); assert.equal(ci.split('workflow_dispatch:')[1].split('workflow_call:')[0].includes('known'), false, 'not by hand on ci.yml')
+-    assert.match(deploy, /known: \$\{\{ !inputs\.full \}\}/); for (const w of [ci, deploy]) assert.doesNotMatch(w, /actions: (read|write)/)
++    assert.match(deploy, /known: \$\{\{ !inputs\.full \}\}/); for (const w of [ci, deploy]) assert.doesNotMatch(w, /actions: (read|write)/); assert.match(deploy, /if \[ -n "\$TESTED" \]; then tests="The tests in the browser: [^"]*an earlier run/, 'the tag says that they ran earlier')
++    assert.doesNotMatch(read('tools/green.py'), /headers=\{[^}]*Authorization/, 'the token does not go along to another host')
+ })
+diff --git a/tools/green.py b/tools/green.py
+index 65b468118..6ccc4925d 100644
+--- a/tools/green.py
++++ b/tools/green.py
+@@ -76,8 +76,10 @@ def main(repository):
+ 
+     def ask(path):
+         for token in dict.fromkeys((os.environ.get('GH_TOKEN'), None)):          # the runs of a public repository can be read with no token, so this one needs no more rights
++            asks = urllib.request.Request('https://api.github.com' + path, headers={'Accept': 'application/vnd.github+json'})
++            if token: asks.add_unredirected_header('Authorization', f'Bearer {token}')          # it goes to this host alone, and not along when the answer sends us on
+             try:
+-                with urllib.request.urlopen(urllib.request.Request('https://api.github.com' + path, headers={'Accept': 'application/vnd.github+json', **({'Authorization': f'Bearer {token}'} if token else {})}), timeout=30) as r: return json.load(r)
++                with urllib.request.urlopen(asks, timeout=30) as r: return json.load(r)
+             except OSError as e: last = e
+         raise last
+ 
+-- 
+2.43.0
+

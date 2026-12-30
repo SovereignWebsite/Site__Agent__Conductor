@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T18:12Z
+- **0072, 0073 and 0074** are joined for v0.2.67; 0072 and 0074 have the yes of cl-1.security.semgrep. **0075** has their two small points.
+
 ## 2026-12-30T18:08Z
 - **Dinis decided item 21 of #534:** "Skip the second test" (event 4481072c, in the session of cl-1.send.conductor). **0074** does it. Waits for cl-1.security.semgrep.
 - **0072, second form:** yes of cl-1.security.semgrep, and their condition is in.
