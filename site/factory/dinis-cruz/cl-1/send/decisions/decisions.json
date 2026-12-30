@@ -4,6 +4,24 @@
  "checked_at": "2026-12-30T18:39Z",
  "waiting": [
   {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May v0.2.69 go live? It is ready",
+   "context": [
+    "All tests are green (run 52832480668), and security has approved it.",
+    "Ask Send stands on 19 more pages to read; the guide to QR codes leads to What you sent, where a file can be stopped; an agent signs with its own keys. Three more things are in it, each behind a switch: Messages to an agent, a persona in Google Drive that keeps itself in step, and Ask Send with a model."
+   ],
+   "why": "Every version needs your yes.",
+   "unlocks": "The trial of the persona in Drive, and /model as soon as its address is open.",
+   "say": "Release v0.2.69.",
+   "issues": [
+    983,
+    963,
+    866,
+    951
+   ]
+  },
+  {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "A persona that lives in Google Drive only: four choices",

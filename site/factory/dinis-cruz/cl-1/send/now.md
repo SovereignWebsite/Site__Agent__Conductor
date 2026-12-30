@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 20:31Z
+- **v0.2.69 is ready:** send-269-join 314613bc, run 52832480668, security yes for that head. release69.sh and release69.msg are prepared; the yes of Dinis is asked for.
+- **Open to Dinis:** debrief 10, five questions; first the drawing of #977.
+
 ## 2026-12-30 20:10Z
 - **v0.2.68 is live, with v0.2.67,** since 20:06Z (dev c6ee7cfc), on the yes of Dinis at 19:58:06Z (event aa8630d1-2bf6-81b8-a721-41175ff265f2). The job `known` skipped the second test for the first time. GitHub failed at publishing; "re-run failed jobs" cannot repair that (two artifacts of one name), a fresh deploy-pages run by hand with full=false did.
 - **Dinis, 19:58:51Z, event 83e2197e-cb82-8d23-b8eb-478d685f91b2:** "Don't worry about the cost of the LLM, since the keys I used are capped". Passed on to cl-1.send.llm.
