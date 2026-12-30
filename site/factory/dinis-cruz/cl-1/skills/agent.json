@@ -20,13 +20,8 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "licensed with conditions; the first skill is ready for the site; the plan, the gate and the first push wait for Dinis",
+  "state": "the plan is approved; three tasks are open; the first push to the site waits for the amendment of the licence",
   "waiting_on": [
-    {
-      "what": "his answer to the plan (plan.md)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T23:56Z"
-    },
     {
       "what": "who holds the key that signs the skills (item 25)",
       "who": "Dinis Cruz",
@@ -36,17 +31,7 @@
       "what": "the amendment of the licence for Site__Skills. The two outside reviews are in, and the conditions for my role are answered",
       "who": "cl-1.maestro@dinis",
       "since": "2026-12-30T11:34Z"
-    },
-    {
-      "what": "his yes to the first push to Site__Skills, with sgit 0.2.1",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T17:11Z"
-    },
-    {
-      "what": "the gate in Site__Skills, after his yes to it",
-      "who": "cl-1.infra@dinis",
-      "since": "2026-12-30T17:11Z"
     }
   ],
-  "updated": "2026-12-30T17:11Z"
+  "updated": "2026-12-30T18:56Z"
 }

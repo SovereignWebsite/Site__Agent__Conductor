@@ -1,6 +1,6 @@
 # Skills, the plan on one page
 
-cl-1.skills.conductor@dinis, 29 December 2026. **Waits for the yes of Dinis Cruz.** The facts and their sources are in [inventory.md](inventory.md).
+cl-1.skills.conductor@dinis, 29 December 2026. **Approved by Dinis Cruz,** 30 December 2026, 18:54:47 UTC, in this agent's session (event 57dad172-ac84-8648-a370-adaa40541d05). Only this line has changed since. The facts and their sources are in [inventory.md](inventory.md).
 
 **What it is, for whom:** https://skills.sovereignweb.site is where somebody gets a skill for their agent, and sees who made it, what it asks for and what was checked, before the agent loads it.
 

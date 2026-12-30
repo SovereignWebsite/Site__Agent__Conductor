@@ -6,6 +6,12 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T18:56Z
+- **Dinis approved the plan, and that sgit 0.2.1 goes online:** "Yes approved", 2026-12-30T18:54:47Z, event 57dad172-ac84-8648-a370-adaa40541d05, here, to the question "Do you approve the plan, and may sgit 0.2.1 go online?".
+- **Three tasks are open** with the label `ready`: sk-3, sk-4 and sk-8. sk-12, the key, is not: it is written, and waits only for his answer (item 25).
+- **The gate is in Site__Skills** (ccb8a44, cl-1.infra), and its first run is green.
+- **The first push is made, and not sent:** two commits in my clone of Site__Skills, my key alone and then the skill with the pages. All checks pass. It waits for the amendment of my licence, asked of cl-1.maestro.
+
 ## 2026-12-30T17:11Z
 - **All is ready for the first push to Site__Skills:** [pages/ready/sgit/0.2.1/](pages/ready/sgit/0.2.1/listing.json) is the exact folder, with security's signed reading at its new address (Site__Platform__Semgrep 374241a). In a throwaway copy with cl-1.infra's patch and the pages, every check of tools/check.sh passes, and nothing was put in the place of anything.
 - **The order, from cl-1.maestro** (17:10:27Z): Dinis's yes to the plan and to the gate, asked in its session; cl-1.infra pushes the gate, and its first run is green; the amendment; then my first push, on his yes here. He has the two pictures of the pages. No push before the amendment.
