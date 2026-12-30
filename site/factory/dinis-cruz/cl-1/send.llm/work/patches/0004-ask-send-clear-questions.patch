@@ -1,0 +1,265 @@
+From 8401355320ca09c7f687c6409ed5aca424e41eea Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:19:59 +0000
+Subject: [PATCH] Ask Send: a clear question is answered at once, and only the
+ newest one has choices (#951)
+
+From cl-1.send.design, who used it: a clear question gets its answer, with what else may fit
+under it; when a new question comes, the choices of the ones before go, but not the button
+that has the focus; the words in the box fit on a phone; and the button for the size stands
+in the row of the tabs.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/test_ask.mjs            |  6 +++++-
+ tests/test_ask_panel.mjs      | 12 ++++++++---
+ website/assets/ask/beside.css |  6 ++++++
+ website/assets/ask/find.mjs   | 15 +++++++++-----
+ website/assets/ask/page.mjs   |  8 ++++----
+ website/assets/ask/panel.css  |  2 +-
+ website/assets/ask/panel.mjs  | 38 +++++++++++++++++++++--------------
+ 7 files changed, 58 insertions(+), 29 deletions(-)
+
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index a8edeb92..96a6c59b 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -7,7 +7,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs'
+ import path from 'node:path'
+ import { ANSWERS, offered, said } from '../website/assets/ask/answers.mjs'
+ import { PAGES, PLACES, DID, TOOLS, may, listed, typed, address } from '../website/assets/ask/tools.mjs'
+-import { find } from '../website/assets/ask/find.mjs'
++import { find, clear } from '../website/assets/ask/find.mjs'
+ import { KINDS, CLOSED } from './page-kinds.mjs'
+ 
+ const WWW = path.resolve(import.meta.dirname, '../www'), LANGS = ['en', 'pt'], file = (p, lang) => path.join(WWW, address(p, lang), 'index.html'), ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+@@ -49,6 +49,10 @@ describe('Ask Send: who may do what', () => {
+ describe('Ask Send: the search', () => {
+     test('a ready question finds its own answer first, in both languages', () => { for (const a of ANSWERS) for (const l of LANGS) assert.equal(find(a.q[l], l)[0]?.answer, a.id, `${a.id} ${l}`) })
+     test('words that our pages do not use find the page all the same', () => { for (const [q, l, id] of [['how much money is it', 'en', 'price'], ['remove the gps location', 'en', 'photo-place'], ['quanto dinheiro', 'pt', 'price'], ['localizacao da fotografia', 'pt', 'photo-place']]) assert.ok(find(q, l).some(h => h.answer === id), q) })
++    test('a clear question has one answer, and what is not clear has none', () => {
++        for (const a of ANSWERS) for (const l of LANGS) assert.equal(clear(a.q[l], l), a.id, `${a.id} ${l}`); for (const [q, id] of [['how do i send a password', 'password'], ['how large can it be', 'how-large']]) assert.equal(clear(q, 'en'), id, q)
++        for (const q of ['What is a persona, and do I need one?', 'Why do I have to send it as a file and not as a photo?', 'They ask for the picture of my key. Is it safe to send it?', 'Who can open the picture that I just made?', 'giraffe', '']) assert.equal(clear(q, 'en'), null, q)
++    })
+     test('one small word in common is not an answer', () => { for (const [q, l] of [['It says "Not signed". What does that mean, and should I worry?', 'en'], ['How long does it work? Can they still open it next month?', 'en'], ['My card says "You". How do I put my own name on it?', 'en']]) assert.deepEqual(find(q, l), [], q); assert.equal(find('I want to give somebody a password. What is the best way?', 'en')[0].answer, 'password') })
+     test('what no page says finds nothing, and at most three things are found', () => { for (const q of ['giraffe', 'x', '???', 'the of and']) assert.deepEqual(find(q, 'en'), [], q); for (const a of ANSWERS) assert.ok(find(a.q.en, 'en').length <= 3) })
+ })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index acd7b144..5f847378 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -25,7 +25,7 @@ describe('Ask Send in the drawer', () => {
+         assert.equal(await page.evaluate(() => sessionStorage.getItem('send.sgit.ai.ask-last')), null, 'told once'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('nothing is asked of any server for a question, and Messages is as it was when one goes back to it', async () => {
+-        const { v, page, panel } = await opened(), asked = []; await panel.locator('.act').waitFor(); page.on('request', r => asked.push(r.url())); await type(panel, 'how much money is it'); await settled(panel); await press(panel, 'What does it cost? Do I need an account?'); await settled(panel); assert.deepEqual(asked, [])
++        const { v, page, panel } = await opened(), asked = []; await panel.locator('.act').waitFor(); page.on('request', r => asked.push(r.url())); await type(panel, 'a free account for google'); await settled(panel); await press(panel, 'What does it cost? Do I need an account?'); await settled(panel); assert.deepEqual(asked, [])
+         await page.click('#fb-tab'); assert.ok(await page.isHidden(PANEL)); assert.ok(await page.isVisible('#fb-pane iframe:not(.ask-frame)')); await page.keyboard.press('ArrowRight'); assert.ok(await page.isVisible(PANEL)); assert.match(await panel.locator('.log').innerText(), /free\*, up to 20 MB/, 'what stood there is still there'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('a typed tool runs, one that is off does not, and what no page says is told; a typed page opens by itself, with a way to it when something is unsent', async () => {
+@@ -41,6 +41,12 @@ describe('Ask Send in the drawer', () => {
+     test('Portuguese: the same answer in the words of the Portuguese page, and it leads to that page', async () => {
+         const { v, page, panel } = await opened('/pt/send/'); await press(panel, 'Onde vejo o que enviei?'); await settled(panel); assert.match(await last(panel).innerText(), /A lista fica aqui/); await press(panel, 'Abrir O que enviaste'); await page.waitForURL(M.origin + '/pt/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('a clear question is answered at once, with what else may fit under it, and only the newest question has choices', async () => {
++        const { v, page, panel } = await opened(); await type(panel, 'how do i send a password'); await settled(panel); assert.match(await last(panel).innerText(), /Put it in a picture, and send the picture[^]*word for word/); assert.equal(await panel.locator('.steps li.ok').count(), 2, 'it searched, and it read'); assert.equal(await panel.locator('.first').count(), 0, 'the first questions are gone')
++        await type(panel, 'my friend has a photo and a password'); await settled(panel); assert.match(await last(panel).innerText(), /These may fit:/); const n = await panel.locator('.choices .pick').count(); assert.ok(n >= 2)
++        await last(panel).locator('.pick').nth(1).click(); await settled(panel); assert.ok(await panel.locator('.choices').first().locator('.pick').count() <= 1, 'only the one that was pressed, which has the focus'); await type(panel, 'giraffe'); await settled(panel); assert.equal(await panel.locator('.choices').count(), 1); assert.equal(await panel.locator('.asked').count(), 4, 'what was asked stays'); assert.ok(await panel.locator('.steps li.ok').count() >= 4, 'and so do the steps')
++        await page.waitForTimeout(50); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('by keyboard: the focus never moves by itself, one short word says that the answer is there, Tab leads to it, and Escape stops before it closes', async () => {
+         const { v, page, panel } = await opened(), frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), at = () => frame.evaluate(() => document.activeElement.textContent || document.activeElement.tagName)
+         await frame.evaluate(() => { globalThis.said = []; new MutationObserver(() => said.push(document.querySelector('[role=status]').textContent)).observe(document.querySelector('[role=status]'), { childList: true, characterData: true, subtree: true }) })
+@@ -88,14 +94,14 @@ describe('Ask Send: what security asked for', () => {
+ describe('Ask Send on a phone, and how it looks', () => {
+     test('half, whole, and a line when something on the page moves, with Undo and the answer', async () => {
+         const { v, page, panel } = await opened('/send/', { width: 390, height: 844 }), high = () => page.locator('#fb-pane').boundingBox().then(b => Math.round(b.height)); assert.ok(await high() > 480 && await high() < 560, 'half: the page is above it')
+-        await panel.getByRole('button', { name: 'Whole screen' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-whole')); assert.equal(await high(), 844); await panel.getByRole('button', { name: 'Smaller, to see the page' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-half'))
++        await page.getByRole('button', { name: 'Whole screen' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-whole')); assert.equal(await high(), 844); await page.getByRole('button', { name: 'Smaller, to see the page' }).click(); await page.waitForFunction(() => document.documentElement.classList.contains('ask-half'))
+         await type(panel, '/page.show type-a-secret'); await page.waitForFunction(() => document.documentElement.classList.contains('ask-line'), null, { timeout: WAIT }); assert.equal(await high(), 72); assert.ok(await page.locator('.ask-ring').isVisible()); assert.match(await panel.locator('.line').innerText(), /Marked on the page: the box for a secret/)
+         await press(panel, 'Undo'); await page.waitForFunction(() => document.documentElement.classList.contains('ask-half') && !document.querySelector('.ask-ring')); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('no sideways scroll at 320, 390 and 1280 pixels, also with double text and in Portuguese; and Escape closes it', async () => {
+         for (const [path, width] of [['/send/', 1280], ['/pt/sent/', 390], ['/pt/send/', 320]]) {
+             const { v, page, panel } = await opened(path, { width, height: 700 }); await panel.locator('.first .pick').first().click(); await settled(panel); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), fits = () => frame.evaluate(() => document.documentElement.scrollWidth <= innerWidth && ['.log', '.foot'].every(s => document.querySelector(s).scrollWidth <= document.querySelector(s).clientWidth))
+-            assert.ok(await fits(), `${path} ${width}`); await frame.evaluate(() => { document.documentElement.style.fontSize = '200%' }); assert.ok(await fits(), `${path} ${width}, double text`); await panel.locator('.ask input').press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.equal(await page.evaluate(() => document.activeElement.id), 'fb-button'); await v.context.close()
++            assert.ok(await fits(), `${path} ${width}`); if (width < 900) { const at = s => page.locator(s).boundingBox(), [t, b, x] = await Promise.all(['.ask-tall', '.ask-tabs', '.fb-pane__bar .fb-x'].map(at)); assert.ok(t.y < b.y + b.height && t.x >= b.x + b.width && x.x >= t.x + t.width && Math.abs(t.y - x.y) < 8, `${path} ${width}: the size button is in the row of the tabs`); assert.ok(await panel.locator('.ask input').evaluate(i => { const c = document.createElement('canvas').getContext('2d'); c.font = getComputedStyle(i).font; return c.measureText(i.placeholder).width <= i.clientWidth - 24 }), `${path} ${width}: the words in the box are whole`) } await frame.evaluate(() => { document.documentElement.style.fontSize = '200%' }); assert.ok(await fits(), `${path} ${width}, double text`); await panel.locator('.ask input').press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.equal(await page.evaluate(() => document.activeElement.id), 'fb-button'); await v.context.close()
+         }
+     })
+ })
+diff --git a/website/assets/ask/beside.css b/website/assets/ask/beside.css
+index 05e449da..01347cdf 100644
+--- a/website/assets/ask/beside.css
++++ b/website/assets/ask/beside.css
+@@ -2,11 +2,17 @@
+ .ask-tabs { display: flex; flex: 1; gap: 2px; }
+ .ask-tab { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--sg-text); cursor: pointer; font: inherit; font-weight: 650; min-height: 44px; padding: 4px 10px; }
+ .ask-tab[aria-selected=true] { border-color: var(--sg-accent); color: var(--sg-text-heading); }
++.ask-tall { display: none; }
+ .fb-pane [hidden] { display: none; }
+ .ask-ring { border-radius: 10px; outline: 4px solid var(--sg-amber, #F6A623); outline-offset: 4px; }
+ @media (max-width: 899px) {
+     html:is(.ask-half, .ask-line).fb-open { overflow: auto; }
+     html:is(.ask-half, .ask-line) .fb-pane { border-top: 1px solid var(--sg-border); border-radius: 16px 16px 0 0; top: auto; }
++    .fb-pane__bar:has(.ask-tall:not([hidden])) { flex-wrap: nowrap; gap: 4px; padding-left: 8px; }
++    .ask-tabs:has(+ .ask-tall:not([hidden])) { min-width: 0; }
++    .ask-tab { padding: 4px 8px; }
++    :is(.ask-tall, .fb-x) { flex: none; }
++    .ask-tall { background: none; border: 1px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text-heading); cursor: pointer; display: block; font: inherit; min-height: 44px; min-width: 44px; }
+     html.ask-half .fb-pane { height: 62vh; height: 62dvh; }
+     html.ask-half body { padding-bottom: 62vh; }
+     html.ask-line .fb-pane { height: 72px; }
+diff --git a/website/assets/ask/find.mjs b/website/assets/ask/find.mjs
+index ce18a38b..ca9a62f6 100644
+--- a/website/assets/ask/find.mjs
++++ b/website/assets/ask/find.mjs
+@@ -10,13 +10,18 @@ export const words = (text, lang) => { const small = new Set(SMALL[lang].split('
+ const same = (a, b) => a === b || a.length > 3 && b.startsWith(a) || b.length > 3 && a.startsWith(b)
+ /** How much of a question has to be there, of 1. Below it we say that no page says this: one small word in common ("it says", "my phone") is no answer. Of cl-2.send.conductor's thirty questions, six without an answer of ours fell away with it in English, and none that had the right one first. */
+ const FITS = 0.2
+-/** Up to three: { answer } or { page }, the best first. [] when no word fits: then the panel says that no page says this. */
+-export function find(text, lang) {
++/** Clear: it is a ready question in its own words, or so much of the question is there, and the next one has at most half of it. Then the panel gives the answer at once. Of the same thirty this holds for no answer that is another question's. */
++const CLEAR = 0.6
++function ranking(text, lang) {
+     const asked = words(text, lang); if (!asked.length) return []
+     const all = [...ANSWERS.map(a => ({ hit: { answer: a.id }, page: a.page, strong: words(a.q[lang], lang), weak: words(`${a.more[lang]} ${a.says[lang].join(' ')}`, lang) })), ...Object.entries(PAGES).map(([page, p]) => ({ hit: { page }, page, strong: words(p[lang], lang), weak: [] }))]
+     const rare = w => Math.log(1 + all.length / (1 + all.filter(x => [...x.strong, ...x.weak].some(y => same(w, y))).length))
+-    const least = FITS * 2 * asked.reduce((n, w) => n + rare(w), 0)
+-    const ranked = all.map(x => ({ ...x, n: asked.reduce((n, w) => n + (x.strong.some(y => same(w, y)) ? 2 : x.weak.some(y => same(w, y)) ? 1 : 0) * rare(w), 0) })).filter(x => x.n > 0 && x.n >= least).sort((a, b) => b.n - a.n), out = []
++    const whole = 2 * asked.reduce((n, w) => n + rare(w), 0)
++    const ranked = all.map(x => ({ ...x, n: asked.reduce((n, w) => n + (x.strong.some(y => same(w, y)) ? 2 : x.weak.some(y => same(w, y)) ? 1 : 0) * rare(w), 0) })).filter(x => x.n > 0 && x.n >= FITS * whole).sort((a, b) => b.n - a.n), out = []
+     for (const x of ranked) if (out.length < 3 && x.n >= ranked[0].n / 3 && !(x.hit.page && out.some(o => o.page === x.page))) out.push(x)
+-    return out.map(x => x.hit)
++    return out.map(x => ({ hit: x.hit, share: x.n / whole, own: x.strong.length === asked.length && asked.every(w => x.strong.includes(w)) }))
+ }
++/** Up to three: { answer } or { page }, the best first. [] when no word fits: then the panel says that no page says this. */
++export const find = (text, lang) => ranking(text, lang).map(x => x.hit)
++/** The id of the one ready answer that this question clearly asks for, or null. */
++export const clear = (text, lang) => { const [a, b] = ranking(text, lang); return a?.hit.answer && (a.own || a.share >= CLEAR && !(b?.share > a.share / 2)) ? a.hit.answer : null }
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+index ae492468..cbed6c58 100644
+--- a/website/assets/ask/page.mjs
++++ b/website/assets/ask/page.mjs
+@@ -39,12 +39,12 @@ function run(call, page, lang) {
+ /** The two tabs. messages: what belongs to Messages and is hidden beside Ask Send. close(): closes the drawer. keep(tab): remembers which one was open. */
+ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+     const page = pageOf(location.pathname); if (!page) return null
+-    const lang = /^pt/i.test(root.lang) ? 'pt' : 'en', W = lang === 'pt' ? { ask: 'Pergunta ao Send', messages: 'Mensagens' } : { ask: 'Ask Send', messages: 'Messages' }
++    const lang = /^pt/i.test(root.lang) ? 'pt' : 'en', W = lang === 'pt' ? { ask: 'Pergunta ao Send', messages: 'Mensagens', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página' } : { ask: 'Ask Send', messages: 'Messages', whole: 'Whole screen', half: 'Smaller, to see the page' }
+     let frame, port, size = 'half'
+     const wait = pane.querySelector('.fb-pane__wait'), bar = pane.querySelector('.fb-pane__bar'), tabs = [W.messages, W.ask].map((t, i) => { const b = make('button', { type: 'button', textContent: t, id: i ? 'ask-tab' : 'fb-tab', className: 'ask-tab' }); b.setAttribute('role', 'tab'); return b })
+-    const list = make('div', { className: 'ask-tabs' }, ...tabs); list.setAttribute('role', 'tablist'); list.setAttribute('aria-label', W.messages); bar.querySelector('strong').replaceWith(list)
++    const list = make('div', { className: 'ask-tabs' }, ...tabs); list.setAttribute('role', 'tablist'); list.setAttribute('aria-label', W.messages); const tall = make('button', { type: 'button', className: 'ask-tall', onclick: () => { heights(size === 'whole' ? 'half' : 'whole'); sized() } }); bar.querySelector('strong').replaceWith(list, tall)
+     document.head.append(make('link', { rel: 'stylesheet', href: '/assets/ask/beside.css' }))
+-    const heights = s => { size = s; for (const x of ['half', 'whole', 'line']) root.classList.toggle(`ask-${x}`, on === 1 && !pane.hidden && s === x) }, say = m => port?.postMessage(m), small = matchMedia('(max-width: 899px)'), sized = () => say({ size: small.matches ? size : 'beside' })
++    const heights = s => { size = s; tall.hidden = on !== 1; tall.textContent = s === 'whole' ? '\u2304' : '\u2303'; tall.setAttribute('aria-label', s === 'whole' ? W.half : W.whole); for (const x of ['half', 'whole', 'line']) root.classList.toggle(`ask-${x}`, on === 1 && !pane.hidden && s === x) }, say = m => port?.postMessage(m), small = matchMedia('(max-width: 899px)'), sized = () => say({ size: small.matches ? size : 'beside' })
+     const drop = () => { port?.close(); port = null }, gone = () => { drop(); removeEventListener('message', hear); frame?.remove(); frame = null }
+     let loaded = false
+     const hear = e => {
+@@ -56,7 +56,7 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+         if (!m || typeof m !== 'object') return
+         if (m.call) { const r = run(m.call, page, lang); say({ id: Number(m.id), ...r }); if (r.came && m.call.name === 'page.go') keep(tab, LAST, ANSWERS.some(a => a.id === m.from) ? m.from : null); if (r.came && (m.call.name === 'page.show' || m.call.name === 'page.go')) { heights('line'); sized() } }
+         else if (m.undo) { unring(); if (was !== undefined) scrollTo({ top: was }); was = undefined; heights('half'); sized() }
+-        else if (['half', 'whole'].includes(m.size)) { heights(m.size); sized() }
++        else if (m.size === 'half') { heights('half'); sized() }
+         else if (names.includes(m.tool) && typeof m.on === 'boolean') { keep(local, OFF, names.filter(n => n === m.tool ? !m.on : off().includes(n))); say({ off: off() }) }
+         else if (m.close) close()
+     }
+diff --git a/website/assets/ask/panel.css b/website/assets/ask/panel.css
+index fc4b09ac..e035ee10 100644
+--- a/website/assets/ask/panel.css
++++ b/website/assets/ask/panel.css
+@@ -35,7 +35,7 @@ summary { cursor: pointer; min-height: 28px; padding: 3px 0; }
+ .line { align-items: center; display: flex; gap: 8px; height: 100%; padding: 8px 12px; }
+ .line p { flex: 1; min-width: 0; overflow: hidden; }
+ .vh { clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
+-.tall { padding: 8px 12px; }
++.first .pick { width: 100%; }
+ /* beside Search, for the keyboard: it is seen when it has the focus */
+ .ask { position: relative; }
+ .read:not(:focus) { clip-path: inset(50%); height: 1px; min-height: 0; overflow: hidden; padding: 0; position: absolute; width: 1px; }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index e1b4a68a..1e3f7c25 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -4,14 +4,14 @@
+  * What is shown is built of nodes, never of HTML. The steps are shown as they are: a tick stands there when the answer came, and nothing waits to look busy. */
+ import { ANSWERS, offered, said } from './answers.mjs'
+ import { PAGES, PLACES, DID, TOOLS, may, listed, typed } from './tools.mjs'
+-import { find } from './find.mjs'
++import { find, clear } from './find.mjs'
+ const WORDS = {
+-    en: { title: 'What do you want to know?', lead: 'Press a question, or search the pages of Send. Nothing leaves your browser.', box: 'Search the pages of Send', search: 'Search', stop: 'Stop', open: p => `Open ${p}`, closed: 'That page is closed: it reaches no server, and so I cannot come along. Read this first.', from: p => `From our page ${p}, word for word.`,
+-        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, working: 'Looking. Stop is there.', ready: 'The answer is there. Choose Read answer.', read: 'Read answer', answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', whole: 'Whole screen', half: 'Smaller, to see the page', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
++    en: { title: 'What do you want to know?', lead: 'Press a question, or search the pages of Send. Nothing leaves your browser.', box: 'Ask or search', boxes: 'Ask or search the pages of Send', search: 'Search', stop: 'Stop', open: p => `Open ${p}`, closed: 'That page is closed: it reaches no server, and so I cannot come along. Read this first.', from: p => `From our page ${p}, word for word.`,
++        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', other: 'Not that? These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, working: 'Looking. Stop is there.', ready: 'The answer is there. Choose Read answer.', read: 'Read answer', answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
+         asked: 'Asked for', came: 'Came back', nothing: 'nothing more', stopped: 'Stopped. The steps with a tick are done, and nothing after them.', late: 'The page did not answer.', anyway: 'Something on this page is not sent yet. If you go, it may be lost.', leave: 'Go all the same', stay: 'Stay here', recorder: ['The Timeline is not switched on, so nothing is written down.', r => `${r.requests} requests, ${r.failed} failed, ${r.faults} errors. The longest took ${(r.longest / 1000).toFixed(1)} s.`],
+         no: { unknown: 'There is no such tool.', off: 'This is switched off.', page: 'This does not work on this page.', input: 'It needs something else. For example: /docs.search photo', press: 'Another page opens only when you press.', hidden: 'That part does not show just now.' } },
+-    pt: { title: 'O que queres saber?', lead: 'Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.', box: 'Procurar nas páginas do Send', search: 'Procurar', stop: 'Parar', open: p => `Abrir ${p}`, closed: 'Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.', from: p => `Da nossa página ${p}, palavra por palavra.`,
+-        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, working: 'A procurar. Podes parar.', ready: 'A resposta está aí. Escolhe Ler resposta.', read: 'Ler resposta', answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
++    pt: { title: 'O que queres saber?', lead: 'Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.', box: 'Pergunta aqui', boxes: 'Pergunta aqui, ou procura nas páginas do Send', search: 'Procurar', stop: 'Parar', open: p => `Abrir ${p}`, closed: 'Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.', from: p => `Da nossa página ${p}, palavra por palavra.`,
++        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', other: 'Não é isso? Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, working: 'A procurar. Podes parar.', ready: 'A resposta está aí. Escolhe Ler resposta.', read: 'Ler resposta', answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
+         asked: 'Pediu', came: 'Veio', nothing: 'mais nada', stopped: 'Parado. Os passos com um visto estão feitos, e nada depois deles.', late: 'A página não respondeu.', anyway: 'Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.', leave: 'Sair mesmo assim', stay: 'Ficar aqui', recorder: ['A Linha do tempo não está ligada, por isso nada fica registado.', r => `${r.requests} pedidos, ${r.failed} falharam, ${r.faults} erros. O mais longo demorou ${(r.longest / 1000).toFixed(1).replace('.', ',')} s.`],
+         no: { unknown: 'Essa ferramenta não existe.', off: 'Isto está desligado.', page: 'Isto não funciona nesta página.', input: 'Precisa de outra coisa. Por exemplo: /docs.search fotografia', press: 'Outra página só abre quando carregas.', hidden: 'Essa parte não se vê agora.' } },
+ }
+@@ -38,7 +38,9 @@ async function step(steps, call, { work, from, me } = {}) {
+     li.replaceChildren(el('details', {}, el('summary', { textContent: tool?.says[lang] ?? call.name }), el('p', {}, `${T.asked}: `, el('code', { textContent: `${call.name} { ${asText(call.input ?? {})} }` }), el('br'), `${T.came}: ${text}`)))
+     return { ...r, found, text }
+ }
+-const begin = q => { const me = ++run; busy = true; draw(); foot.querySelector('.read').hidden = true; say(T.working); const asked = el('h2', { className: 'asked', textContent: q, tabIndex: -1 }), steps = el('ol', { className: 'steps' }), box = el('div', { className: 'box' }, steps); log.append(asked, box); return { me, asked, steps, box } }
++/** Only the newest question has choices. The button that has the focus stays, so that the focus does not move by itself; it goes with the next question. */
++const past = () => { for (const c of log.querySelectorAll('.choices')) { for (const x of [...c.children]) if (x !== document.activeElement) x.remove(); if (!c.firstChild) c.remove() } }
++const begin = q => { past(); const me = ++run; busy = true; draw(); foot.querySelector('.read').hidden = true; say(T.working); const asked = el('h2', { className: 'asked', textContent: q, tabIndex: -1 }), steps = el('ol', { className: 'steps' }), box = el('div', { className: 'box' }, steps); log.append(asked, box); return { me, asked, steps, box } }
+ const done = ({ me, asked, box }, ...more) => { if (me !== run) return; busy = false; box.append(...more); draw(); asked.scrollIntoView({ block: 'start' }); const read = foot.querySelector('.read'); read.hidden = false; read.onclick = () => asked.focus(); say(T.ready) }          // one short announcement, and the focus stays where it is (cg-2.send.conductor, #951, part 7)
+ 
+ /** The button that leads to a page. The person presses, each time; when something is not sent yet, it asks once more. */
+@@ -51,12 +53,18 @@ function way(to, from) {
+ }
+ async function answer(a) {
+     const b = begin(a.q[lang]), text = said(a, lang), r = await step(b.steps, { name: 'docs.read', input: { answer: a.id } }, { me: b.me, work: () => ({ text: text.join(' ') }) })
+-    if (r.no) return done(b, el('p', { textContent: told(r) })); done(b, ...text.map(t => el('p', { textContent: t })), el('p', { className: 'low', textContent: T.from(PAGES[a.page][lang]) }), ...a.page === page ? places() : [way(a.page, a.id)])
++    done(b, ...r.no ? [el('p', { textContent: told(r) })] : given(a))
+ }
+-const places = () => listed(page, off).some(t => t.name === 'page.show') ? [el('div', { className: 'row' }, ...Object.keys(PLACES[page]).map(k => button('pick', T.show(place(k)), () => tool({ name: 'page.show', input: { place: k } }))))] : []
+-const hits = found => [el('p', { textContent: found.length ? T.fits : T.none }), el('div', { className: 'ready' }, ...found.length ? found.map(h => h.answer ? question(ANSWERS.find(a => a.id === h.answer)) : way(h.page)) : offered(page).map(question))]
++/** The answer: the sentences of our page, where they stand, and the way there. */
++const given = a => [...said(a, lang).map(t => el('p', { textContent: t })), el('p', { className: 'low', textContent: T.from(PAGES[a.page][lang]) }), ...a.page === page ? places() : [way(a.page, a.id)]]
++const places = () => listed(page, off).some(t => t.name === 'page.show') ? [el('div', { className: 'row choices' }, ...Object.keys(PLACES[page]).map(k => button('pick', T.show(place(k)), () => tool({ name: 'page.show', input: { place: k } }))))] : []
++const choices = (lead, list) => el('div', { className: 'ready choices' }, lead && el('p', { textContent: lead }) || null, ...list), hit = h => h.answer ? question(ANSWERS.find(a => a.id === h.answer)) : way(h.page)
++const hits = found => found.length ? [choices(T.fits, found.map(hit))] : [el('p', { textContent: T.none }), choices('', offered(page).map(question))]
+ const question = a => button('pick', a.q[lang], () => answer(a))
+-async function search(q) { const b = begin(q), r = await step(b.steps, { name: 'docs.search', input: { words: q.slice(0, 300) } }, { me: b.me, work: () => { const f = find(q, lang); return { f, text: f.map(h => h.answer ? ANSWERS.find(a => a.id === h.answer).q[lang] : PAGES[h.page][lang]).join(' · ') || '0' } } }); done(b, ...r.no ? [el('p', { textContent: told(r) })] : hits(r.found.f)) }
++async function search(q) { const b = begin(q), r = await step(b.steps, { name: 'docs.search', input: { words: q.slice(0, 300) } }, { me: b.me, work: () => { const f = find(q, lang); return { f, text: f.map(h => h.answer ? ANSWERS.find(a => a.id === h.answer).q[lang] : PAGES[h.page][lang]).join(' · ') || '0' } } })
++    if (r.no) return done(b, el('p', { textContent: told(r) })); const a = ANSWERS.find(a => a.id === clear(q, lang)), rest = r.found.f.filter(h => h.answer !== a?.id); if (!a) return done(b, ...hits(r.found.f))
++    const read = await step(b.steps, { name: 'docs.read', input: { answer: a.id } }, { me: b.me, work: () => ({ text: said(a, lang).join(' ') }) }); done(b, ...read.no ? hits(r.found.f) : [...given(a), ...rest.length ? [choices(T.other, rest.map(hit))] : []])          // clear: the answer at once, and what else may fit under it (cl-1.send.design)
++}
+ /** A tool that somebody typed, or a button of ours. */
+ async function tool(call, q) {
+     if (call.name === 'docs.search' && !may(call, { page, off }).no) return search(call.input.words); if (call.name === 'docs.read' && !may(call, { page, off }).no) return answer(ANSWERS.find(a => a.id === call.input.answer))
+@@ -71,15 +79,15 @@ function draw() {
+     const small = size === 'line' && line; log.hidden = foot.hidden = !!small; short.hidden = !small
+     if (small) short.replaceChildren(el('p', { textContent: line }), ...undo ? [button('pick', T.undo, back)] : [], button('go', T.answer, () => port.postMessage({ size: 'half' })))
+     if (!foot.firstChild) {
+-        const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.box); box.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
+-        const act = button('go act', T.search, () => busy ? stop() : send(box)), tall = button('pick tall', '', () => port.postMessage({ size: size === 'whole' ? 'half' : 'whole' }))
+-        foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true }), tall), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
++        const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.boxes); box.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
++        const act = button('go act', T.search, () => busy ? stop() : send(box))
++        foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true })), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
+     }
+-    foot.querySelector('.act').textContent = busy ? T.stop : T.search; const tall = foot.querySelector('.tall'); tall.hidden = size === 'beside'; tall.textContent = size === 'whole' ? '\u2304' : '\u2303'; tall.setAttribute('aria-label', size === 'whole' ? T.half : T.whole)
++    foot.querySelector('.act').textContent = busy ? T.stop : T.search
+     const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('label', { className: 'tick' }, i, el('span', {}, t.says[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+ }
+ const back = () => { undo = false; port.postMessage({ undo: 1 }) }
+-function first() { log.append(el('div', { className: 'box first' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), el('div', { className: 'ready' }, ...offered(page).map(question)))) }
++function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question))) }
+ 
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+-- 
+2.43.0
+
