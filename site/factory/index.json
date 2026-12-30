@@ -449,6 +449,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.dev-ops/agent.json"
         },
         {
+          "agent": "cl-1.send.llm@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: where a language model helps a person",
+          "path": "/factory/dinis-cruz/cl-1/send.llm/agent.json"
+        },
+        {
           "agent": "cl-1.send.design@dinis",
           "account": "cl-1",
           "project": "SGit Send: how it looks and feels",
