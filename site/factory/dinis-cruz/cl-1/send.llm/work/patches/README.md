@@ -9,7 +9,7 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 - of the thirty questions the right answer comes first for 23 in English and 23 in Portuguese; before it was 16 and 16
 - nothing in the panel, its policy or its tools is changed, but for one closed page that it can lead to
 
-Checked: ask 19, ask_panel 15, the gate. lang:list is still running.
+Checked: ask 19, ask_panel 15, lang:list, the gate.
 
 **0005, on send-265-join at 4f19b23b**: `git am 0005-ask-send-portuguese-and-keys.patch`. The tree before the build is then 6adb0d1b3448ed724ce20e00d57740212f4fb52b. 0001 to 0004 are joined there already.
 - **No Portuguese stands in the code of Ask Send any more.** What it quotes from a page is put together by the build out of the words of that page (`quote` in tools/lang.py), so a changed translation changes the answer too, and the build stops when a sentence is gone. Its own words, such as its questions and buttons, are in `website/lang/pt/ask.json`. Every word came out the same as before
