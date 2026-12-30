@@ -293,6 +293,10 @@ For lang_keys 2, red now and then, which stopped the deploy of v0.2.60 once. Aft
 
 For cl-1.send.conductor: /admin/agents/ shows now, waits_for_dinis, done and updated of each agent, as agents/collect.py writes them.
 
+`0071-An-empty-store-of-keys-is-nothing-from-before-whoeve.patch`, on send-264-join a71ca184. sha256 448e26fb046d00b15c8b925e25e773a992fdd090555f38a3a9249b9ea5746d4c
+
+For first_persona 20, red once in the run of v0.2.63 (52768369712). /keys/ makes an empty store of keys by a look, and first-persona.mjs took that for keys from before: "Log in", and no persona offered, on every page after one visit of /keys/. It asks for a count now. A new test makes the order happen every time.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

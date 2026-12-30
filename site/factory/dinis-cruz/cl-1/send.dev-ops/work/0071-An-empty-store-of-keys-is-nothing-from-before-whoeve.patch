@@ -1,0 +1,91 @@
+From 9d5ab9294466514f25b6b1aa24787eda7e096c9e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 14:36:05 +0000
+Subject: [PATCH] An empty store of keys is nothing from before: whoever once
+ looked at /keys/ is offered a persona again
+
+/keys/ makes its store by a look. first-persona.mjs took a store that is there for keys from
+before, so after one visit of /keys/ every page said "Log in" and offered no persona, with
+nothing kept. When its code came later than that of /keys/, it was so on the first visit
+too: that is first_persona 20, red in the run of v0.2.63. Now the store is asked for a
+count, and only where it is there. One that does not open counts as full.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_first_persona.mjs          | 10 ++++++++++
+ website/assets/app/first-persona.mjs  |  8 +++++---
+ website/assets/app/identity-store.mjs |  8 ++++++++
+ 3 files changed, 23 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index f87da0201..46c71b314 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -267,6 +267,16 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         assert.deepEqual(v.faults, [])
+     })
+ 
++    test('an empty store of keys, which /keys/ makes by a look, is nothing from before: the persona is offered there when its code comes late, on the next page and on /login/, and nobody without anything reads "Log in"', async () => {
++        const v = await visitor(), { page } = v; await asTest(v); await v.context.route('**/app/first-persona.mjs', async r => { await page.waitForFunction(async () => (await indexedDB.databases()).some(d => d.name === 'send.sgit.ai.keys'), null, { timeout: WAIT }); await r.continue() }, { times: 1 })
++        const bar = () => page.textContent('a.nl.sign'); await go(page, '/keys/'); await offered(page); assert.equal(await bar(), 'You'); for (const at of ['/keys/', '/']) { await go(page, at); await offered(page); assert.equal(await bar(), 'You', at) }
++        await go(page, '/login/'); await page.waitForLoadState('networkidle'); assert.doesNotMatch(await page.innerText('main'), /Welcome back/); assert.deepEqual((await stored(page)).accounts, [], 'and nothing is kept')
++        // one contact in it is something, as before; and a store that does not open here is taken for full
++        await page.evaluate(async () => { const I = await import('/assets/app/identity-store.mjs'), d = await I.db('send.sgit.ai.keys'), w = d.transaction('contacts', 'readwrite'); w.objectStore('contacts').put({ fingerprint: 'sha256:0123456789abcdef', name: 'Made up' }); await I.done(w); d.close() }); await go(page, '/'); await page.waitForFunction(() => document.querySelector('a.nl.sign').textContent === 'Log in', null, { timeout: WAIT }); assert.equal(await page.locator('#first-line').count(), 0)
++        await page.evaluate(async () => { const { db } = await import('/assets/app/identity-store.mjs'); (await db('send.sgit.ai.keys'))?.close(); await new Promise(ok => { const r = indexedDB.deleteDatabase('send.sgit.ai.keys'); r.onsuccess = r.onblocked = ok }); await new Promise(ok => { const r = indexedDB.open('send.sgit.ai.keys', 1); r.onupgradeneeded = () => r.result.createObjectStore('mine', { keyPath: 'fingerprint' }); r.onsuccess = () => { r.result.close(); ok() } }) }); await go(page, '/'); await page.waitForFunction(() => document.querySelector('a.nl.sign').textContent === 'Log in', null, { timeout: WAIT })
++        assert.deepEqual(v.faults, []); await v.context.close()
++    })
++
+     test('the card says "You" when nobody typed a name, also after a longer look at the page, so Keys asks for the name before the picture goes out: then the card, its file and the bar have it, and the question is gone', async () => {
+         for (const look of [false, true]) {
+             const v = await visitor(), { page } = v; if (look) await asTest(v); await go(page, '/keys/'); if (look) await offered(page)          // the persona is ready in memory, with a made-up name that the page never showed
+diff --git a/website/assets/app/first-persona.mjs b/website/assets/app/first-persona.mjs
+index d221ad876..85fe70c11 100644
+--- a/website/assets/app/first-persona.mjs
++++ b/website/assets/app/first-persona.mjs
+@@ -29,9 +29,11 @@ export function mayOffer(win = globalThis, { here = false } = {}) {          //
+     } catch { return false }
+ }
+ 
+-/** No database of keys or contacts from before: those are a question only the person can answer ("Welcome back"). Without databases(), no. */
++/** No keys and no contacts from before: those are a question only the person can answer ("Welcome back"). An empty store is nothing: /keys/ makes one by a look, and whoever had been there once was told "Log in" and offered
++ *  no persona (30 December 2026). It is asked for a count, and only where it is there. Any other store of keys is one of a persona. Without databases(), no. */
++const OLD = 'send.sgit.ai.keys', oldIsFull = async () => (await import('./identity-store.mjs')).oldIsFull()
+ export async function nothingBefore(win = globalThis) {
+-    try { const all = await win.indexedDB.databases(); return !all.some(d => String(d.name).startsWith('send.sgit.ai.keys')) } catch { return false }
++    try { const all = await win.indexedDB.databases(); const has = all.map(d => String(d.name)).filter(n => n.startsWith(OLD)); return !has.some(n => n !== OLD) && !(has.length && await oldIsFull()) } catch { return false }
+ }
+ 
+ /** #843 "Welcome back": no persona, and keys, contacts or keys of vaults from before (cl-1.send.conductor). The bar then says "Log in", and /login/ the rest. */
+@@ -40,7 +42,7 @@ export async function oldHere(win = globalThis) {
+         const { localStorage: L, sessionStorage: S } = win
+         if (JSON.parse(L.getItem(ACCOUNTS) || '[]').length || L.getItem(HERE) || S.getItem(TAB)) return false
+         let ring = []; try { ring = JSON.parse(L.getItem(RING))?.entries ?? [] } catch { /* none */ }
+-        return ring.some(e => e.kind !== 'send-transfer') || (await win.indexedDB.databases()).some(d => d.name === 'send.sgit.ai.keys')          // a list of what was sent, alone, is not it
++        return ring.some(e => e.kind !== 'send-transfer') || (await win.indexedDB.databases()).some(d => d.name === OLD) && await oldIsFull()          // a list of what was sent, alone, is not it
+     } catch { return false }
+ }
+ function loginBar() { const bar = document.querySelector('a.nl.sign'); if (bar && !bar.hasAttribute('data-identity')) bar.textContent = SAYS.en.login }
+diff --git a/website/assets/app/identity-store.mjs b/website/assets/app/identity-store.mjs
+index 637159b9f..32be2d6d6 100644
+--- a/website/assets/app/identity-store.mjs
++++ b/website/assets/app/identity-store.mjs
+@@ -18,6 +18,14 @@ export async function contactsIn(name) { const d = name && await db(name); if (!
+ /** How many keys of its own a store holds, without reading them: a count, so that no private part comes into the page for it (security, 30 Dec). */
+ export async function keysCount(name) { const d = name && await db(name); if (!d) return 0; try { return d.objectStoreNames.contains('mine') ? await ask(d.transaction('mine').objectStore('mine').count()) : 0 } finally { d.close() } }
+ 
++/** Whether the old store holds anything: two counts, and nothing of what is in it. A page such as /keys/ makes the store by a look, so that it is there says nothing about somebody. One that does not open here counts as full: never tell
++ *  somebody with keys that there is nothing. */
++export async function oldIsFull() {
++    if (!(await indexedDB.databases()).some(d => d.name === OLD)) return false
++    const d = await db(OLD); if (!d) return true
++    try { for (const s of STORES) if (d.objectStoreNames.contains(s) && await ask(d.transaction(s).objectStore(s).count())) return true; return false } finally { d.close() }
++}
++
+ /** The name of the key from before, for the persona that takes it in: the name on its card, or the one it was kept with (security, 30 Dec). */
+ export async function nameBefore() {
+     for (const k of await keysIn(OLD).catch(() => [])) {
+-- 
+2.43.0
+
