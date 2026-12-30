@@ -111,7 +111,7 @@ index 0000000..405bc23
 +    return { button, says }
 +}
 diff --git site/v0.2.1/app/ui-recording-tab.js site/v0.2.2/app/ui-recording-tab.js
-index 063a5f5..93af1e4 100644
+index 063a5f5..93ec27c 100644
 --- site/v0.2.1/app/ui-recording-tab.js
 +++ site/v0.2.2/app/ui-recording-tab.js
 @@ -2,6 +2,7 @@
@@ -128,7 +128,7 @@ index 063a5f5..93af1e4 100644
      const player = h('sg-video-player', { id: 'rec-player', label: String(name) }), buttons = h('div', { class: 'rec-dl-btns', id: 'dl-btns' })
 +    const ext = blob => blob.type.includes('mp4') ? 'mp4' : 'webm'
 +    const parts = Object.entries(blobs ?? {}).filter(([, b]) => b); let film = blobs?.combined ? ['combined', blobs.combined] : parts.length === 1 ? parts[0] : null          // what "Send it" gives: the whole film. In parts, with no whole one, there is no "Send it": one part would go, and the others would seem to have gone too
-+    const send = film && sendButton(() => new File([film[1]], `${safe}-${film[0]}.${ext(film[1])}`, { type: film[1].type.split(';')[0] }), () => unsaved.delete(container))
++    const send = film && sendButton(() => new File([film[1]], `${safe}${film[0] === 'combined' ? '' : '-' + film[0]}.${ext(film[1])}`, { type: film[1].type.split(';')[0] }), () => unsaved.delete(container))
      const toRecording = back && h('button', { type: 'button', class: 'rec-btn rec-btn--dl vr-back vr-narrow-only', id: 'vr-back', text: '← Back to Recording' })          // #480: on a phone, the named way back; this recording stays in its tab
      if (toRecording) toRecording.addEventListener('click', () => back())
 -    const sections = [h('div', { class: 'rec-tab__section' }, h('div', { class: 'rec-tab__section-title', text: 'Save' }), buttons, toRecording,
@@ -156,7 +156,7 @@ index 063a5f5..93af1e4 100644
          finally { regen.go.disabled = false; regen.go.textContent = '↺ Regenerate Again' }
      })
 diff --git site/v0.2.1/files.json site/v0.2.2/files.json
-index 79ac5da..45a4c56 100644
+index 79ac5da..7d69011 100644
 --- site/v0.2.1/files.json
 +++ site/v0.2.2/files.json
 @@ -1,23 +1,24 @@
@@ -185,7 +185,7 @@ index 79ac5da..45a4c56 100644
    "app/theme.css": "d479a7d1d5c49c30b03bc3ffeb3ee3f16bbcf0430505e78c2eccb32ec8d34696",
    "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
 -  "app/ui-recording-tab.js": "77d383be749101958457c4bcd1622d7b2e0f38a4818cc408d00efde221a52139",
-+  "app/ui-recording-tab.js": "a310c11c64341585361303a8dcab23ec1fd2246a094ff1f1c852c9b89f17abba",
++  "app/ui-recording-tab.js": "6816f66703a28e192790f24d8956b5be2142c750de76c9006e2797463dc54d90",
    "engines/sg-audio-viz/sg-audio-viz-draw.js": "af3022f5a3c064966671c4bf19f183088ffea29b2fa184f7c60bac658776b95e",
    "engines/sg-audio-viz/sg-audio-viz.js": "4eba02d5b42729c6541087cf3a6b5f45188088bf1702588ca19c2a6706ca73cb",
    "engines/sg-capture/sg-capture.js": "2304b2d0d641da13293184ac775d4556c99de448acdbc0342070c7a337f8e67c",

@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:51Z
+- **"Send it" and /take/ tried together** (send-261-take at 9fa0dd8, both pages at their real addresses inside my browser; first-files/Video-Recorder/v0.2.2/joint.cjs.txt). Good: the film arrives byte for byte, sound alone too, a change of persona keeps it, "Do not send it" and a closed window are said.
+- **One fault, on the side of Send:** in the way "In a picture" it says "sent" when the picture is made, before it is saved. Who closes both then loses the film without a question. Told to cl-1.send.drive. v0.2.2 waits for the repair.
+- The film goes to Send with a plain name now, without "-combined": the person who gets it sees that name.
+
 ## 2026-12-30T11:41Z
 - **Site__Tool__LLM: the border with cl-1.send.llm (Ask Send, Issues__Send #933).** The general part that talks to OpenRouter goes there as a fixed version; the panel, its tools and its words stay in Send, which pins the version. cl-1.send.llm makes the patch, from sg-llm.js of SGraph-AI__App__Send; cl-1.security.semgrep reads it, and I read and publish it. The content of a message can be a list of parts, so that Transcribe and the Narrated Review can send sound through the same module.
 

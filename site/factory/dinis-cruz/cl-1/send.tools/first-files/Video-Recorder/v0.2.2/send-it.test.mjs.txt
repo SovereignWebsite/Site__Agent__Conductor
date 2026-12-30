@@ -32,7 +32,7 @@ test('a press opens Send, and the whole film arrives once, byte for byte, with a
     const f = await film({ name: '<b>My</b> trip' }), w = await f.press(); await f.until('given')
     const [d] = await Promise.all([f.page.waitForEvent('download'), f.page.click('#dl-btns button')]), hash = await w.evaluate(async () => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await file.arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join(''))
     assert.equal(hash, execFileSync('sha256sum', [await d.path()]).toString().slice(0, 64), 'the film of Save')
-    const got = await w.evaluate(() => got); assert.equal(got.length, 1); assert.deepEqual({ ...got[0], size: 0 }, { origin: new URL(base).origin, keys: ['is', 'v', 'file'], v: 1, ports: 1, name: d.suggestedFilename(), type: got[0].type, size: 0 }); assert.match(got[0].name, /^bmyb-trip-combined\.(mp4|webm)$/); assert.match(got[0].type, /^video\/(mp4|webm)$/)
+    const got = await w.evaluate(() => got); assert.equal(got.length, 1); assert.deepEqual({ ...got[0], size: 0 }, { origin: new URL(base).origin, keys: ['is', 'v', 'file'], v: 1, ports: 1, name: d.suggestedFilename().replace('-combined', ''), type: got[0].type, size: 0 }); assert.match(got[0].name, /^bmyb-trip\.(mp4|webm)$/); assert.match(got[0].type, /^video\/(mp4|webm)$/)
     await w.evaluate(() => port.postMessage({ is: 'taken' })); await f.until('taken'); assert.equal(await f.page.textContent('.vr-send'), 'Back to Send')
     await w.evaluate(() => port.postMessage({ is: 'sent' })); await f.until('sent'); assert.equal(await f.page.textContent('.vr-send'), 'Send it')
     assert.deepEqual(f.out, ['https://send.sgit.ai/take/'], 'one window, and no other request'); assert.deepEqual(f.faults, []); await f.context.close()
@@ -72,7 +72,7 @@ test('a second press brings the same window to the front, and a browser that ope
 })
 test('a recording in parts, with no whole film, has Save for each part and no "Send it"; all streams together send the whole one', async () => {
     const f = await film({ parts: 'separate', send: false }); assert.ok(await f.page.locator('#dl-btns button').count() > 1); assert.equal(await f.page.locator('.vr-send').count(), 0); await f.context.close()
-    const g = await film({ parts: 'combined+separate' }), w = await g.press(); await g.until('given'); assert.match(await w.evaluate(() => got[0].name), /-combined\./); await g.context.close()
+    const g = await film({ parts: 'combined+separate' }), w = await g.press(); await g.until('given'); assert.match(await w.evaluate(() => got[0].name), /^my-trip\./); await g.context.close()
 })
 test('the API of the page cannot send', async () => {
     const f = await film(); await f.page.click('#vr-api summary'); await f.page.click('#vr-api-on'); assert.deepEqual(await f.page.evaluate(() => __tool.meta.getMethods().filter(m => /send|save|film|file|take/i.test(m))), []); await f.context.close()
