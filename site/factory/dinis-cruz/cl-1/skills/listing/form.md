@@ -17,6 +17,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `changed_from_source` | `nothing`, or what was changed. The files of somebody else stay as they are. If their header names no licence or version, the listing gives both, with the source, and nobody edits the skill for it |
 | `get` | The address of this one version. A skill with a home of its own is linked there |
 | `hash` | One SHA-256 for the whole skill, see below |
+| `picture` | Only if there is one: the SHA-256 of the whole picture. The skill inside it has to have the same hash as the listing, or the site does not publish. What the front of the picture says, and its own signature, are not covered by that check |
 | `works_with` | Which agents can use it, and where it was tried |
 | `asks_for` | Twelve lists, below. Four answers: an entry; `[]`, somebody looked and there is nothing; an entry that begins with `not said:`, somebody looked and the skill does not say it; and `["not known"]`, nobody looked |
 | `needs_the_person` | What only a person can do or decide |
@@ -24,7 +25,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `checks` | Each check: `kind` (`security-reading`, `second-listing`, `behaviour-policy` or `tried`), `at`, `who`, `what`, `result`, `reference`, and `of_sha256`, the hash that was read. A security reading also has `key`, the fingerprint of the key that signed it |
 | `sources`, `log` | Where each statement comes from: `(S1)` in a text points to the source S1. With the minute and the SHA-256 of what was read. And what was done, by whom and when. Lines are added to the log, and never changed. It is the form of cl-1.rm.conductor, for the rule of Dinis of 29 December 2026 (event 18691b2a-7f27-8bb5-9c99-976c87e8ce06) |
 
-On the site, each version has a folder of its own, `<name>/<version>/`, with four things and nothing else: `listing.json`, `files/<name>/`, and security's signed reading, `reading.json` with `reading.json.sig`. `skill_check.py site` checks all of them, with the published key of security.
+On the site, each version has a folder of its own, `<name>/<version>/`, with these and nothing else: `listing.json`, `files/<name>/`, security's signed reading (`reading.json` with `reading.json.sig`), and, if there is one, the picture that people take, `<name>.png`. `skill_check.py site` checks all of them, with the published key of security.
 
 ## What a skill asks for
 
