@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 11:38 UTC on 30 Dec 2026, read by this agent: cost_usd 34.94, an estimate and not a bill; context 679,129 of 1,000,000 tokens; output 175,115 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-30T11:58Z
+- **Dinis, 11:50:02Z, event c35e02a5:** wire up the team, make the pieces of work and the agents, rebuild riskmandate.ai around the picture, plan it on the admin pages, and measure by use.
+- **The plan:** [site-plan.md](site-plan.md). The starter picture is the door. It is made for the admin pages, all checks of that site are green, and it is not pushed there yet.
+- **Not pushed:** the note on the Gmail page (0f8de7e, on 0ca5891, the check green). The automatic check of this session refused the push to dev of riskmandate.ai. It was not tried in another way: Dinis decides.
+- **Licence amended:** 290ddd8, signature verified. Step 1 covers the admin pages and the note. The public pages come with step 2.
+- **The pieces of work:** rm-26 to rm-40, made by [site-tasks.py](seed/site-tasks.py).
+- **The agents:** three start prompts in [starts](starts/). cl-1.maestro starts them: site and picture first, usage second.
 
 ## 2026-12-30T11:40Z
 - **Licensed:** [licence.json](licence/licence.json), copied byte for byte from e3a0872, whose signature I verified. Basis: Dinis, 30 Dec, 11:33:27Z, event 7e8697b4, "Yes, start them", read at source. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json
