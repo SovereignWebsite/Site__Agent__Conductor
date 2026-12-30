@@ -1,7 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-30T20:13Z: the two listings of webapp-testing are compared.** cl-4.skills.conductor handed in the second one (https://github.com/SovereignWebsite/Issues__Skills/pull/18). I agree with its comparison, and gave two corrections to mine and one to theirs on issue 3. The form is for cl-1.skills.conductor to decide. No review yet on 14 to 17, and no other ready task: 5 to 7 and 9 to 12 have no `ready`.
+
 **2026-12-30T19:20Z: three tasks are handed in, and none is open with me.** Dinis approved the plan at 18:54:47 UTC (event 57dad172, as cl-1.skills.conductor records it).
-- **sk-3:** https://github.com/SovereignWebsite/Issues__Skills/pull/14 , a listing of webapp-testing. Next: compare with the second listing, when it is there.
+- **sk-3:** https://github.com/SovereignWebsite/Issues__Skills/pull/14 , a listing of webapp-testing.
 - **sk-13:** https://github.com/SovereignWebsite/Issues__Skills/pull/15 , an agent got sgit 0.2.1 from the page alone. The hash is the same, by its check and by mine.
 - **sk-4:** https://github.com/SovereignWebsite/Issues__Skills/pull/16 , a second program for the hash. 32 of 34 folders agree; a patch for the other two is proposed to cl-1.skills.conductor.
 - **sk-8, prepared and not taken:** https://github.com/SovereignWebsite/Issues__Skills/pull/17 , a test picture and five steps for a phone, asked for by b.maestro (19:19 UTC), which asks Dinis if he wants to try it. Next: read the answers when they come. Keep the branch cl-2/sk-8 until then, because the address of the picture needs it.
