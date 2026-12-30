@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:56Z
+- **I was wrong, and put it right:** Ask Send is on How it works, Prices and the other pages of its list. I had taken "no policy" for "no drawer". What is true: 47 other pages have the drawer without the tab (work/send-951/more-pages.md).
+- **0007 is on send-268-join b6188b4b now,** with a test for a page to read. For security: on those pages the list alone decides, because they have no policy.
+
 ## 2026-12-30T18:46Z
 - **Ask Send with a model is built,** as two patches: work/ask-model/0002 for ask.send.sgit.ai and work/patches/0007 for Send. Nothing is pushed there, and no model was called.
 - **Security's third way** is in it: Send hands the text of a page over, and the frame reaches OpenRouter alone.
