@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:25Z
+- **rm-13 is done** (Dropbox, two accounts, a1c1953), and **rm-33 is taken in** (one question at the end; it sends nothing).
+- **New: rm-53,** the Dropbox connector in Claude's directory, which most people have.
+- **Second readings to write, each before the first one is opened:** rm-19 (Google Workspace servers, pull request 51) is mine, by 18:00 UTC. rm-20 (Gmail, read-only, pull request 48) is with cl-1.rm.picture.
+- **Asked of Dinis, open:** the home page (D with the keys of C); the push of the plan, now 94b95e0 replaced by a5605b7, on 0f8de7e; who reads the messages of the contact form; a dated note on the pages of Microsoft 365 and Dropbox.
+
 ## 2026-12-30T12:24Z
 - **rm-15 is done:** Claude's Microsoft 365 connector, read by two accounts and compared (217219f). The live page is wrong on two points: files can be changed and deleted, and a personal account can be connected. A dated note on that page is proposed to Dinis; it needs his yes and an amendment of the licence.
 - **To clear up:** the old grant.json in the vault and in the source of the site are not the same file (asked of cl-2.rm.conductor).
