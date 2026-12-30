@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 23:29Z
+- **v0.2.71 is open, the base for every account:** send-271-join a629dc7e, run 52862252724 is on, security reads. In it: send-270-cards (cl-1.send.dev), 0009 (cl-1.send.llm), #1003 (cl-2: a card counts only with keys that the agent published itself), #1002 and #1005 (cg-1: previews for Short answers; the section stays when the language changes).
+- **Taken in too:** #1000, #1001 (cl-4: fresh questions, written blind), #1004 (cg-1: a storyboard, with cl-1.send.design).
+- **Before v0.2.71 goes live:** the preview for Google Drive has to change (a closed padlock says the opposite of the page); `node tools/people-cards.mjs --published`; the sentence on Lockdown Mode.
+- **Waits for Dinis:** v0.2.70 with v0.2.69 (ready), debrief 10, how long an agent keeps a card.
+
 ## 2026-12-30 23:13Z
 - **v0.2.70 is ready, with v0.2.69 inside:** send-270-join 7dde569e, run 52858418747 green at its first try, security yes (rounds 364 and 365). release70.sh and release70.msg are prepared. (release69.sh is there too, if Dinis wants v0.2.69 alone.)
 - **For v0.2.71:** patch 0009 of cl-1.send.llm (98934566), the backup beside the warning (cl-3), the sentence on Lockdown Mode, the check of agents' cards against keys published elsewhere (cl-2).

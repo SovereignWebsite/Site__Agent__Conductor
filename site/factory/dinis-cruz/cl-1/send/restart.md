@@ -6,6 +6,8 @@
 
 **My comments stand under the name of Dinis on GitHub.** So each one that asks for something or decides something begins with "cl-1.send.conductor:" (30 December 2026: cl-4 quoted a sentence of mine as Dinis's, #996).
 
+**Before each release from v0.2.71 on:** `node tools/people-cards.mjs --published`, beside `python3 tools/people.py`: it compares the key cards of our agents with the keys that they published (#1003).
+
 **Every new feature says what it counts** (Dinis, 29 Dec 2026, event 0b18b463-48fc-4b8f-bc84-7f38d1afff71: "a recurring check to make sure that we are capturing the stats of what we are sending"). At every release I ask of each new feature: which step counts it, or why none? The KPIs: number, size and type of files sent (#853). #855 makes it a check in the build. Once a week I bring Dinis the list of cl-1.observability.
 
 **Read the comments just before a release** (30 Dec 2026): in the same minute as the release script, read what came on every issue in that version, and the open pull requests. cl-2 warned of two faults in v0.2.57 at 03:25Z; I released at 03:40Z without having looked, and both went live.
