@@ -5,11 +5,11 @@
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
-- **Handed in, waiting:** 969 (#713: agent.py and agent.mjs take a key card, so step 4 on /test-agents/ works), 970 (#967: an icon for each persona, from its key, with a page to click)
-- **Counter from 22 Dec 23:45:** taken 170, handed in 171, accepted 167
+- **Handed in, waiting:** 969 (#713: agent.py and agent.mjs take a key card, so step 4 on /test-agents/ works), 970 (#967: an icon for each persona, from its key, with a page to click), 971 (#951: the thirty questions on v0.2.65), 972 (#963: send.mjs signs a file)
+- **Counter from 22 Dec 23:45:** taken 172, handed in 173, accepted 167
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
-- **Live:** v0.2.64 since 15:45 UTC; v0.2.65 on its way. ways3.mjs on v0.2.64: as v0.2.59, but for the two programs of 969. Branch to start from: send-266-join
-- **Next:** a walk of v0.2.65 when it is live, as somebody new; questions.json can then name the answers of 957. Signing files with send.mjs, when somebody wants it. Free on #951: 8 and 9
+- **Live:** v0.2.65 since 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-266-join
+- **Next:** the answers to the four that wait; a walk of v0.2.65 or v0.2.66 as somebody new. Free on #951: 8 and 9
 - **Kits in the scratchpad:** v261 (four played visitors), v951 (questions, read.py), w90/ways45 (ways3.mjs; ways4.mjs signedFiles with WWWDIR for a branch; step4.mjs; lampcard.mjs), v967 (icons), ptrun/lanes.sh
 - The session showed $844.43 at 11:10 UTC (posted on #605 up to there).
 
