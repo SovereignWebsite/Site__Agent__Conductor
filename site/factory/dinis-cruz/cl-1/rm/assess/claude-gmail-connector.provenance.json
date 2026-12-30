@@ -148,6 +148,30 @@
    "by": "Dinis Cruz",
    "action": "Said that an account of his with a test mailbox can be used. Event c2078daf-78b2-8881-959f-4a2125d6485c in this agent's session",
    "result": "The test is written, gmail-connector-test.md. Not run"
+  },
+  {
+   "at": "2026-12-29T23:54:26Z",
+   "by": "Dinis Cruz",
+   "action": "Asked for full provenance of dates and actions. Event 18691b2a-7f27-8bb5-9c99-976c87e8ce06 in this agent's session",
+   "result": "This file"
+  },
+  {
+   "at": "2026-12-29T23:56:34Z",
+   "by": "Dinis Cruz",
+   "action": "Said yes to a dated note on the live page, after another account has confirmed the facts. Event 1c7905fb-891f-84ce-bf2c-623279585e77 in cl-1.maestro's session",
+   "result": "approved, with that condition"
+  },
+  {
+   "at": "2026-12-29T23:58Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Wrote the note as a change to the site, tried it, and looked at it in a browser. Nothing pushed",
+   "result": "note-for-riskmandate-ai.patch, SHA-256 6a2f77c38bc8918baa09562a788840bad86643609a3dd1e6639357b90d293baf"
+  },
+  {
+   "at": "2026-12-29T23:59Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Corrected the note after cl-1.maestro read it (its message of 23:59:15Z): the first text left out that an automated check can flag the action, which was not fair to Anthropic; and the link goes to a commit now. Nothing pushed to the site",
+   "result": "note-for-riskmandate-ai.patch, SHA-256 de7e22fd4568b8d15dfb3cf9732474378af971fb77bf8afa60de25c874cc022a"
   }
  ]
 }
