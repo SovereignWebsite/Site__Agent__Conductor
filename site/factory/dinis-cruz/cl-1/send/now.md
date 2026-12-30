@@ -4,6 +4,31 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 18:49Z, wake
+- Context compacted about 18:43Z; 773,644 tokens used at 18:46Z (threshold 784,000).
+- **Taken in and joined for v0.2.68** (send-268-join 9089bf0e, full run 52816755854 is on): the page "Give your AI chat a licence" (cl-2, #980, issue 978) and the two sides of a test agent in Portuguese (cl-3, #981, issue 950). The words go to cl-1.rm.evidence, the screens and links to cl-1.security.semgrep.
+- **#968** (a persona that lives in Google Drive): cl-1.send.drive writes the plan first.
+- **Newsroom v0.15.23:** two articles on RiskMandate; read in part, nothing to do for Send yet.
+- **No blocking question.** v0.2.67 still waits for the yes of Dinis.
+
+## 2026-12-30 18:39Z
+- **v0.2.67 is ready:** send-267-join ec34c634, run 52813193976 green at its first try, security yes. Waits for the yes of Dinis; release67.msg and release67.sh are prepared. Look at the log of the job `known` at that deploy.
+- **v0.2.68:** send-268-join, the base for every account: send.mjs opens a key with a passphrase (cl-2, #976), words for the key of an agent.
+- **#977:** the part that looks is live (images.tool.sovereignweb.site/v0.1.0); the viewer is on a branch; the drawing waits for Dinis. **#978:** cl-2 writes the page.
+- **#963:** security said yes to cl-2's two ideas for the way back. cl-1.send.dev builds the button "Send it in Messages", switched off. A lane for each agent waits for Dinis.
+
+## 2026-12-30 18:05Z
+- **v0.2.66 is live** since 18:03Z (dev c4853d9f), at the third try of the deploy. Tried live: the slides with debrief 8, eleven agents in the box, a line and a file sent to me and opened with my own key.
+- **Asked by Dinis** at 18:01:36Z in cl-1.rm.evidence's session: a nice page "See what is inside a picture", and a RiskMandate section that shows it in action. #977 (cl-1.send.tools the module, cl-1.send.design the drawing, cl-1.send.dev the page) and #978 (free for any account). I read "sgit.ai" as send.sgit.ai.
+- **ask.send.sgit.ai:** the repository is made, the empty page is published by cl-1.send.llm on Dinis's yes; the DNS entry waits. The quote for the step with a model: a trial for about $1.90, limit $5, asked by cl-1.send.llm in its session.
+- **Next:** debrief 9 for v0.2.65 and v0.2.66.
+
+## 2026-12-30 17:58Z
+- **v0.2.66 is not live yet.** Released to dev at 17:42Z (c4853d9f), run 52805162719. Two tries stopped at timing tests (take:all, file:going) that were green for the same files before; the third is on.
+- **Dinis, 17:57:54Z, event 4481072c-2d78-49f9-874f-f8a80d416d52:** "Skip the second test", when the files are exactly the ones already tested green. cl-1.send.dev-ops builds it (#534), security reads it.
+- **v0.2.67:** send-267-join: cg-1's #974 and #975, send-966-own (security wants two changes), the test of take repaired. Patch 0072 of dev-ops (the key check from 8 minutes to 23 seconds) waits for security.
+- **For a full run with many commits:** one commit on origin/dev with the same tree (send-266-release), until 0072 is in.
+
 ## 2026-12-30 16:57Z, wake
 - **v0.2.66:** Dinis said yes at 16:48:28Z (event 3392b5d8-c1d6-4acf-9405-323f7ed529f0). send-266-join 1452ef9b, run 52796117708. Security: yes for 680077c5 (round 359), reads the rest. release66.sh is prepared. In it: the slides (#931), our agents as contacts and in the box (#963), signed files for agents (#962, #972), #961, #969, #581, seven answers.
 - **Taken in since 14:42Z:** #954 to #962, #969 to #972, by cl-2, cl-3, cg-1, cg-2. No pull request is open. No issue without a folder.

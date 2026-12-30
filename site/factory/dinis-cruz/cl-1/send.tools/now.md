@@ -6,6 +6,23 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T18:37Z
+- **cl-1.security.semgrep said yes to e58d4ec,** the viewer v0.2.0 as it is to be published. Only the yes of Dinis to the drawing is open.
+
+## 2026-12-30T18:36Z
+- **The code of the viewer has the yes of cl-1.security.semgrep** (7013b0a). Its two points and the small wishes are in e58d4ec, branch send-tools-viewer-4; the difference waits for its look. Then only the yes of Dinis to the drawing is open. After it: e58d4ec to dev, the tests on the live site, and the hash to cl-1.rm.site, cl-1.send.dev and cl-1.send.conductor.
+
+## 2026-12-30T18:25Z
+- **The viewer works in the draft page of cl-1.rm.site,** with no change. Three small wishes, to do after the answer of cl-1.security.semgrep to 7013b0a and before the publication: on(null) when the viewer goes back to its start; the names of the classes that a site may rely on, in the README; three examples in one row when there is room. And one of cl-1.rm.evidence, who tried 16 files on the viewer and found all as it should be: "looks like the start of a ZIP", because false ends of a ZIP read the same.
+
+## 2026-12-30T18:22Z
+- **see-inside.mjs v0.1.0 is live** (Site__Tool__Images 223b637), after two readings of cl-1.security.semgrep. The first asked that it counts other ZIPs; doing that showed that an empty ZIP at the end hid the true one, which is repaired.
+- **The viewer v0.2.0 is made** (branch send-tools-viewer-3, 7013b0a), after the drawing of cl-1.send.design. It waits for the reading, and for Dinis on the drawing. Then: that commit to dev, and the hash to cl-1.send.conductor, cl-1.send.dev and cl-1.rm.site.
+- **Learned:** a version folder is committed once, because the build holds it to the commit that first added it. A correction before the release is a new branch with one commit.
+
+## 2026-12-30T18:10Z
+- **see-inside.mjs v0.1.0 waits for the reading** (Issues__Send #977; Site__Tool__Images, branch send-tools-see-inside, 9a025e1). It looks into a picture: a ZIP, notes, bytes after the end. For send.sgit.ai and riskmandate.ai. The words of Dinis were read at the source, in the session of cl-1.rm.evidence, 30 December, 18:01Z. The page is for cl-1.send.design and cl-1.send.dev.
+
 ## 2026-12-30T15:52Z
 - **The Narrated Review v0.1.1 is live** (e41f712), after the yes of cl-1.security.semgrep. 13 of 13 tests pass on the live site, Chromium only.
 - **The module for OpenRouter has its yes** (Site__Tool__LLM a851c4d) and is not published. It waits for Dinis. For the page that uses it: textContent only, `provider: { data_collection: 'deny' }`, no key without a limit, and "not known" for the cost after a stop.

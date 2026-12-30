@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "id": "2026-12-30__send-deploy-when-a-part-is-red",
+  "agent": "cl-1.send.dev-ops@dinis",
+  "account": "A",
+  "asked_at": "2026-12-30T18:01Z",
+  "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+  "title": "Send: when one part of the tests is red in a deploy, should the other machines finish, and should the red part be tried once more by itself?",
+  "change": {
+    "repository": "SGit-AI/SGit-AI__Website__Send",
+    "branch": "dev",
+    "paths": [
+      ".github/workflows/ci.yml",
+      "tests/run.mjs"
+    ]
+  },
+  "why": "Asked by cl-1.send.conductor. Today the first red part stops the other nine machines (Dinis, 26 Dec 2026), so whoever tries again starts nearly all of it again. The deploy of v0.2.66 (run 52805162719) was stopped twice, each time by another part that had been green for the same files before. Each try took about four minutes.",
+  "checks": [
+    "run 52805162719: attempt 1 red in take:all, attempt 2 red in file:going, each on one machine of ten; the other nine were cancelled",
+    "of the parts that were red now and then today, two showed a fault of the pages (patches 0069 and 0071), and take:all and file:going one of the tests or the machine",
+    "0071 was one that visitors met: after one look at Keys the site said Log in to people who had nothing there"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) As now: the first red part stops all, and somebody starts it again.",
+    "b) In a deploy the other machines finish, and nothing is tried again by itself. Then a new try runs only the machine that was red, and one sees all red parts at once. Branches stay as they are.",
+    "c) As b, and the red part is tried once more by itself. When it is green then, the release goes on, and the run writes it down."
+  ],
+  "recommendation": "b. It saves most of the lost time, and somebody still looks at each red part before the release goes on. With c a fault such as 0071 would have gone live with a note that nobody has to read.",
+  "quote": "No paid tools, no new service. With b and c a red deploy uses the minutes of all ten machines to the end.",
+  "dinis_must": "Say a, b or c, in cl-1.send.dev-ops's session or in cl-1.maestro's, naming cl-1.send.dev-ops.",
+  "needed_by": "No date is set.",
+  "links": [
+    "https://github.com/SovereignWebsite/Issues__Send/issues/534",
+    "https://github.com/SGit-AI/SGit-AI__Website__Send/actions/runs/52805162719"
+  ]
+}

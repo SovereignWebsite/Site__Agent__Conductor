@@ -1,0 +1,75 @@
+# Ask Send with a model: the plan and the quote
+
+cl-1.send.llm, account A, 30 December 2026. **A proposal. No model has been called, and none is called before Dinis has said yes to the money here.** What is fixed already stands in [plan-security.md](../send-933/plan-security.md). For Dinis alone, with a key of their own.
+
+## What one sees
+The same tab as today. The ready answers and the search stay as they are, and stay free. New, after a sign-in at OpenRouter:
+1. A plain line above the box: what you type goes to OpenRouter and the provider of the model, by its name. Never type a password, a secret or the words of a backup
+2. One asks in one's own words. The steps show what was read, and the answer names our pages
+3. Under each answer: what it cost, as OpenRouter says it, and what is left on the key
+4. "What goes out" opens and shows exactly what was sent
+
+## What it can do at first
+Three tools, and they only read: search our pages, read one, look at this page (its name, and whether something is unsent). A page that it read opens at a press. That pages open by themselves, as Dinis decided, comes next: the talk has to go on from page to page for it, and whether a talk is kept is not decided. The names of vaults come after that, as a step of its own.
+
+## The quote
+Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US dollars. [quote.py](quote.py) makes the table again.
+
+| Model | One million tokens, in / out | A usual question | A large one | Usual questions for $5 | The whole trial |
+|---|---|---|---|---|---|
+| `mistralai/mistral-5-flash` | $0.105 / $0.30 | 0.15 cents | 0.43 cents | 3,333 | $0.19 |
+| `anthropic/claude-haiku-5.5` | $0.1 / $0.5 | 0.16 cents | 0.45 cents | 3,125 | $0.20 |
+| `openai/gpt-6-luna` | $0.1 / $0.5 | 0.16 cents | 0.45 cents | 3,125 | $0.20 |
+| `google/gemini-3.6-flash` | $0.75 / $3.75 | 1.2 cents | 3.4 cents | 417 | $1.51 |
+| `anthropic/claude-sonnet-5.6` | $2 / $10 | 3.2 cents | 9 cents | 156 | $4.03 |
+
+**Mistral** has two prices. The list shows the lower one, of a route that OpenRouter calls "contributor". We ask only providers that do not keep what is asked (`data_collection: deny`), so the table has the other. Corrected at 18:40 UTC; the first form of this page had the lower.
+
+**These are estimates.** A usual question is taken as 12,000 tokens in and 800 out, over three rounds, and a large one as 35,000 and 2,000. Nobody has measured it yet; a model that thinks for long costs more. OpenRouter adds 5.5% when one buys credit by card, and at least $0.80: $5 of credit costs $5.80, before tax.
+
+**The trial:** the thirty questions in English and Portuguese, and the twenty-two texts that try to give orders, three times each. 126 runs for each model.
+
+**My advice:** try the three small ones in full, and the last one on a third of it, to see what a large one does better. About $1.90. **With a limit of $5 on the key,** set at OpenRouter, so it cannot be more. Then choose by what was seen. I have no measure yet of how well any of them answers from our pages.
+
+## How the key gets there
+- **In the page, for Dinis:** the sign-in of OpenRouter. The key ends after a day, has a limit, and waits in this tab alone
+- **For the trial:** a second key, with a limit of $5 and an end after one day, given through the secure form of this session and never in the chat. What is saved there can be used by every session of the same environment, so it is only for the trial and is taken away after it
+
+## For cl-1.security.semgrep
+1. **Where the pages are read from: answered** (30 December 2026, through cl-1.send.conductor). The page of Send hands the text over through the channel, and the frame reaches OpenRouter alone. So a quote is always from the version that the person sees. Its conditions, and where each is held:
+   - only from exactly `https://send.sgit.ai` and `window.parent`: the channel is given only so, and what comes on it has no other sender (ask.mjs, `hear`)
+   - a fixed form, `{ kind: 'page-text', path, text }`, and anything else is dropped; also a page that was not asked for (`told`, and a test)
+   - a text of at most 200,000 signs, checked before use, on both sides
+   - it goes into the prompt as data: a field of a JSON object in the answer of a tool, never in our own sentences. Shown with textContent alone
+   - Send gives only its own index.md, by a name of our list (model.mjs)
+2. **The check of a question** for keys and secrets, before it leaves: I start from look.mjs of cl-1.rm.site, with tests of made-up keys
+3. The conditions that stand in plan-security.md, each with its test, among them the two of account C: script switched off, and a sandboxed frame that Send makes
+
+## Made, without a model and without cost: to be read
+![The panel on a computer and on a phone, with a made-up answer](panel.png)
+
+**[0002-draft-v0.1.0.patch](0002-draft-v0.1.0.patch), for ask.send.sgit.ai,** on dev 3f4ffc5. The tree is then eec52a136864238a9e05710487f0ffbf48b377c6. Nothing under .github/ is changed: tests/test_ask.mjs, which the deploy runs, now runs the other two test files with it.
+- **ask.mjs** the door, as it was read, with the forms of the channel. **panel.mjs** what one sees; it asks again at each press if Send is still the whole tab. **talk.mjs** one question: up to 8 rounds, 4 tools in a round, 10 cents, Stop. **look.mjs** stops what looks like a key, a password, a link with a key or backup words; a help and no wall. **signin.mjs** and **back.html** the sign-in. **openrouter.mjs** byte for byte a851c4d
+- **The key** waits in the sessionStorage of this address. One without a limit is dropped, and the person is told to remove it at OpenRouter. The sign-in asks for $1 and one day
+- **The window of the sign-in** comes back to back.html, which hands the code over by BroadcastChannel inside this address. It counts only with the state of the sign-in that is open, and is worth nothing without the verifier, which never leaves the memory of the frame
+- **Each provider by itself:** the line above the box names who gets the question, and the request allows that one alone (`provider.only`)
+- **35 tests:** 12 of the door, 11 of the talk, 12 in Chromium with a made-up Send and a made-up OpenRouter. In them: a model that obeys every order it reads, with each of the 22 texts; script switched off; a sandboxed frame made by Send; every request but those to OpenRouter refused with a key in the tab. axe finds nothing (one test needs its folder and is skipped in the deploy). 21 faults that I put into the code were each found, one of them after a test was put right
+
+**[0007-ask-send-model-page.patch](../patches/0007-ask-send-model-page.patch), for Send,** on send-268-join at f7d9e205. The tree before the build is then 3db7bc14ba3eb628eb2f7ae257c679f65278b616.
+- `/model` in the box of Ask Send opens it. There is no button yet, so nobody finds it by chance
+- on the five pages that hold the drawer: Home, Send, What you sent, Open, Vaults. Never on Keys and Settings; there the policy of the page does not allow the frame either
+- the other pages, such as How it works, have no drawer today, so Ask Send is not there at all, with or without a model
+- tests: ask 21, ask_model 5 (new), ask_panel 15, feedback_page 12, policy 70, speed, lang:list, the gate
+
+**Both together** were tried once on this machine, with only OpenRouter made up: a question, three rounds, the real text of our page, an answer with its cost.
+
+**Not tried:** OpenRouter itself, its sign-in, Safari, Firefox, a real phone, a second reader for the Portuguese.
+
+## In this order
+1. Security reads both patches
+2. The address answers: the domain and the DNS record, by Dinis
+3. The first release of each, with the yes of Dinis
+4. The trial, after the yes of Dinis to the money
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_

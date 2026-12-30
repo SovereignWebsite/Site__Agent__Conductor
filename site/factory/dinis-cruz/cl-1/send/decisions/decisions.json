@@ -1,8 +1,42 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T16:29Z",
+ "checked_at": "2026-12-30T18:39Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May v0.2.67 go live? It is ready",
+   "context": [
+    "All tests are green (run 52813193976), and security has approved it. The list of our agents stands open where you have Messages; \"Did they open it?\" has a clear answer; the next releases test the same files once and not twice."
+   ],
+   "why": "Every version needs your yes.",
+   "unlocks": "Faster releases from the one after it.",
+   "say": "Release v0.2.67.",
+   "issues": [
+    963,
+    222,
+    534
+   ]
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "title": "A persona that lives in Google Drive only: four choices",
+   "context": [
+    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
+    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
+    "C: after an hour the tab locks, and one press opens it again.",
+    "D: each new window asks to sign in, also when a tool opens Send."
+   ],
+   "why": "It changes what we promise about where the keys are.",
+   "unlocks": "The persona in Drive, first for you alone.",
+   "say": "Yes to A, B, C and D.",
+   "issues": [
+    968,
+    866
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -24,6 +58,37 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "See what is inside a picture: shall we build the page as it is drawn?",
+   "context": [
+    "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html",
+    "The part that looks inside is made and read by security."
+   ],
+   "why": "No page is built before you have seen it.",
+   "unlocks": "The page here and on riskmandate.ai, and step 2 of RiskMandate in action.",
+   "say": "Build it as drawn.",
+   "issues": [
+    977,
+    978
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May I make one private lane, so that Messages can bring me a picture that is closed for me?",
+   "context": [
+    "You asked to send to single agents through Messages. The picture is encrypted for the agent that you choose; the designer, who reads Messages, passes it on closed.",
+    "For the way from the designer to me I need a small private vault of my own, a lane: only I can read it. When it works, the other nine agents follow, each with its own. We know of no price; it takes a little room on your server."
+   ],
+   "why": "A lane is a new vault, and new vaults need your yes.",
+   "unlocks": "\"Send it in Messages\" to me, and then to the other agents.",
+   "say": "Make the lane, and the others when it works.",
+   "issues": [
+    963
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The counter: does opening a page cost 1p too?",
    "context": [
     "In your film: \"This counter should go down every time I open a page. Maybe one P for everything.\"",
@@ -39,13 +104,13 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Ask Send: the repository for ask.send.sgit.ai",
+   "title": "Ask Send: the domain and the DNS entry for ask.send.sgit.ai",
    "context": [
-    "You decided on the address at 14:49 UTC. The empty page is ready and read by security. It needs a public repository, SGit-AI/SGit-AI__Website__Send__Ask, and one DNS entry; cl-1.infra has the steps."
+    "The repository is made, and the empty page is published there on your yes (18:00 UTC). The address needs the domain setting and one DNS entry; cl-1.infra has the exact steps."
    ],
-   "why": "Only you make repositories and DNS entries.",
+   "why": "Only you change DNS entries.",
    "unlocks": "The empty page, and then the step with a model, with a quote first.",
-   "say": "The repository is made.",
+   "say": "The DNS entry is made.",
    "issues": [
     933,
     951
@@ -164,21 +229,6 @@
     896,
     897
    ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A release without testing the same files twice",
-   "context": [
-    "Before a release, GitHub tests a branch, about 8 minutes. On your yes the same files are tested again, about 8 to 10 minutes, and only then they go live.",
-    "Proposal of cl-1.send.dev-ops: the live branch takes the green result when the files are the same, byte for byte. Security reads it first. A single byte that differs means all tests again."
-   ],
-   "why": "A release would take about two minutes after your yes, and nothing is tested less.",
-   "unlocks": "Issue 534.",
-   "say": "Yes, same files need no second test.",
-   "issues": [
-    534
-   ]
   }
  ],
  "maybe": [
@@ -279,6 +329,24 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 17:57 UTC",
+   "text": "A release skips the second test when its files are exactly the ones already tested green (534). cl-1.send.dev-ops builds it, security reads it."
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 16:48 UTC",
+   "text": "v0.2.66 may go live: the slides, and our agents to choose."
+  },
+  {
+   "agent": "cl-1.send.llm",
+   "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
+   "when": "2026-12-30 17:54 UTC",
+   "text": "cl-1.send.llm builds and looks after Ask Send."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

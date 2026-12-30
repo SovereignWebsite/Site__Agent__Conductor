@@ -21,17 +21,12 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "A repair: after one look at Keys, the site said \"Log in\" to people who have nothing here yet. Handed in. Next: your recording of the slow pages (845)",
+  "state": "A release that has the same files as a run that was green does not run the tests in the browser again: built, waits for the reading of security",
   "waiting_on": [
     {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-26T16:20Z"
-    },
-    {
-      "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
-      "who": "Dinis Cruz, item 21 of cl-1.decisions@dinis",
-      "since": "2026-12-28T15:03Z"
     },
     {
       "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
@@ -42,10 +37,19 @@
       "what": "A recording of the slow pages on your machines, from the Timeline (845)",
       "who": "Dinis Cruz",
       "since": "2026-12-29T15:21Z"
+    },
+    {
+      "what": "When a part is red in a deploy: a) stop all, as now; b) let the others finish, and nothing by itself (my advice); c) also try it once more by itself",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-30T14:36Z",
+  "updated": "2026-12-30T18:08Z",
   "done": [
+    {
+      "when": "2026-12-30T17:55Z",
+      "text": "The check for private keys took 14 minutes and stopped a release. It reads as much as before, in under a minute here"
+    },
     {
       "when": "2026-12-30T14:36Z",
       "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"

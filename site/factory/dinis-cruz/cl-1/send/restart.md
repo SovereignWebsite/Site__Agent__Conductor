@@ -8,7 +8,7 @@
 
 **Read the comments just before a release** (30 Dec 2026): in the same minute as the release script, read what came on every issue in that version, and the open pull requests. cl-2 warned of two faults in v0.2.57 at 03:25Z; I released at 03:40Z without having looked, and both went live.
 
-**Before every push of the site: `python3 tools/check.py` and `python3 tools/good.py .`, with the dot.** Without the dot good.py ends in an error, and a filter for FAIL hides it: I ran it so all of 30 December, and v0.2.66 went red for a colour without a name. A check that prints nothing has to be seen to pass once.
+**Before every push of the site: `python3 tools/check.py` and `python3 tools/good.py .`, with the dot.** Without the dot good.py ends in an error, and a filter for FAIL hides it: I ran it so all of 30 December, and v0.2.66 went red for a colour without a name. A check that prints nothing has to be seen to pass once. **And `node tests/run.mjs --list`:** a new test file has to stand in tests/parts.json, or the full run stops at the gate (52816755854, 30 December).
 
 **Every version gets one numbered debrief** (Dinis, 29 Dec 2026, about 16:22Z: "One per version"): debriefs/README.md says how. It is made when the version is live, at most 8 slides, with screenshots of the live site, and goes to cl-1.send.design for Messages too. Dinis says which ones were seen: the list stands in debriefs/list.json.
 

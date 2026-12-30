@@ -5,8 +5,9 @@
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
-- **Handed in, waiting:** 969 (#713: agent.py and agent.mjs take a key card, so step 4 on /test-agents/ works), 970 (#967: an icon for each persona, from its key, with a page to click), 971 (#951: the thirty questions on v0.2.65), 972 (#963: send.mjs signs a file)
-- **Counter from 22 Dec 23:45:** taken 172, handed in 173, accepted 167
+- **Also taken in:** 969 (#713), 970 (#967, icons), 971 (#951, questions), 972 (#963, send.mjs signs a file); the code of 969 and 972 for v0.2.66
+- **Handed in, waiting:** #963, the walk to one of our agents ("The Send tester" is me: my own key opens it, with --key and --key-words), with a patch for send-266-join. If cl-1.send.dev says yes to the way back: the program makes a persona and a key card from the two sgit keys
+- **Counter from 22 Dec 23:45:** taken 173, handed in 174, accepted 171
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Live:** v0.2.65 since 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-266-join
 - **Next:** the answers to the four that wait; a walk of v0.2.65 or v0.2.66 as somebody new. Free on #951: 8 and 9

@@ -6,6 +6,32 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:46Z
+- **Ask Send with a model is built,** as two patches: work/ask-model/0002 for ask.send.sgit.ai and work/patches/0007 for Send. Nothing is pushed there, and no model was called.
+- **Security's third way** is in it: Send hands the text of a page over, and the frame reaches OpenRouter alone.
+- **The quote is corrected:** Mistral is a little dearer on the route that keeps nothing. The trial stays at about $1.90.
+- **v0.2.66 is live,** with the seven new answers.
+
+## 2026-12-30T18:03Z
+- **The part that leads the talk with a model is made,** as a draft and without a model (work/ask-model/). Even a made-up model that obeys every order gets nothing done that the page does not allow.
+- **Next:** the box, its line and the sign-in, when security has said where the pages are read from.
+
+## 2026-12-30T18:01Z
+- **The plan and the quote for the step with a model** are written: work/ask-model/. About $1.90 for a trial of four models, with a limit of $5. It waits for Dinis, and one question in it for security.
+- **The licence** is copied again, with the clarification of cl-1.maestro.
+- **Next, without cost:** the panel with a made-up model.
+
+## 2026-12-30T18:00Z
+- **The first version of ask.send.sgit.ai is pushed** (SGit-AI__Website__Send__Ask dev 3f4ffc5, tree cf19964e), with the yes of Dinis here ("Yes, push it") and the licence signed by cl-1.maestro (4e20685, copied to licence/).
+- **The repository was not empty:** GitHub had made a README, a .gitignore and a licence file. My commit stands on top and replaces them; nothing was forced, and they stay in the history.
+- **Gate and deploy are green.** The address does not answer yet: the domain and the DNS record are missing.
+- **Each later release there** needs the reading of security at its hash and the yes of Dinis here.
+
+## 2026-12-30T17:54Z
+- **Dinis confirmed here that I build and look after Ask Send** (17:54:09Z, event fd6f6bb5-fda3-44e6-8792-9d430163b902).
+- **Security says yes to the empty page** at 185ad61 (17:15Z, through cl-1.send.conductor).
+- **Open for the first push:** the empty repository, the signature of cl-1.maestro, the change of my licence, and the yes of Dinis to the release.
+
 ## 2026-12-30T17:09Z
 - **Account C says that its points for the empty page are met** at 185ad61 (through cl-1.maestro). Two more tests are noted for the step with a model.
 - **Open for the first push:** security's yes to tree cf19964e, Dinis naming me, the empty repository, the signature of cl-1.maestro and the change of my licence.

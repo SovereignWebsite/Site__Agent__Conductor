@@ -4,6 +4,36 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T18:30Z
+- **riskmandate.ai 1.41.27 is live,** 0c5a24f3, on Dinis's word of 18:27:46Z (event 9bef90a4-70ff-41de-8448-fb9404e69269), read by cl-1.security.semgrep at the same tree. Compared: 216 files the same, 2 gone. The way back: revert it; dev was f4691d03.
+- **Ready, not live:** 1.41.28, the fifth starter picture with "not needed", branch rm-starter5, tree 36363eb4; security reads it, then Dinis. The counting release follows as 1.41.29.
+- **"Just a chat", version 7,** was posted by Dinis on LinkedIn and in WhatsApp groups; an article follows. The public place for answers is issue 102 of Issues__RiskMandate, with a welcome on top.
+- **"See what is inside a picture"** works as a draft, pull request 129. It waits for the reading of cl-1.security.semgrep, because dev of Issues__RiskMandate is published as a site with its scripts. So the hand-back page of rm-102 is public at github.io since today, which I had called not live. Asked security.
+
+## 2026-12-30T18:06Z
+- **riskmandate.ai, release 1.41.27, is ready and not live:** the people of the company are brought up to date, on Dinis's word (18:02:06Z, event 18ef96ac-03ef-41ef-9127-e9c7d6308ce5). A local commit, 5f3604de on f4691d03, tree 98697031, worktree people, branch rm-people. It waits for the yes of cl-1.security.semgrep and of Dinis. The counting release comes after it, as 1.41.28.
+- **New, by Dinis** (18:01:36Z, event 3f5659be-800d-4d7a-b18e-44b710febb82, in cl-1.rm.evidence's session): "now we need a nice UI version of pic1 in riskmandate.ai and sgit.ai", which is the page "See what is inside a picture". Proposed to cl-1.send.conductor: its cell builds one viewer, and cl-1.rm.site makes our page around it.
+- **"Just a chat"** has a page of its own, by cl-1.rm.evidence, on Dinis's word: version 7.
+- **Deletion by the code:** the notes leave the records and the totals, and older encrypted versions of the vault keep them. The privacy page says exactly that. Dinis has to know it before the page is live.
+
+## 2026-12-30T18:02Z
+- **Counting on riskmandate.ai:** "Yes to all 3" (Dinis, 18:01:43Z, event 520c13fd-862b-463b-a354-cc52d5c469f5): the notes have no end date, Dinis and cl-1.observability read them, and a browser's notes are deleted by its code. cl-1.rm.site writes the words, cl-1.observability says how a deletion works. Not yet a yes to put it live.
+- **Picture B:** the journalist makes a fifth starter with both corrections, after the article.
+
+## 2026-12-30T17:42Z
+- **Picture B, the starter:** the newsroom has a fourth one, acd11b819590 (v0.15.22): "not needed for this job", the words switch nothing off, no colour that judges. I read it. One sentence is too strong, and it was my mistake: "a switch counts for every chat". Some hold for one chat: the toggle of a connector in Claude, and Unpersonalized in a temporary chat of ChatGPT (makers' pages, read today). Sent to the journalist. With that corrected, it is shown to Dinis for riskmandate.ai, where 8fa792e0 stays for now.
+- **"Just a chat"** is at version 4 and stays off the page: "After my own try" (Dinis, told by cl-1.rm.evidence).
+- **For version 7 of picture A:** step 8 says that to disconnect stops a tool in every chat. That is right for disconnecting. Add that a switch for this chat alone comes first, where there is one.
+
+## 2026-12-30T17:31Z
+- **"Just a chat",** one picture for ChatGPT and one for Claude, by cl-1.rm.evidence, on Dinis's wish (Site__Agent__Dev 93cd71d). Dinis tries them. They go on the page rm/try/ when Dinis and cl-1.security.semgrep have said yes.
+- **A switch for one chat only:** OpenAI's page on temporary chats says "Unpersonalized turns off memory, custom instructions, and plugins for this chat" (read 30 Dec 2026). It does not say if apps such as mail are among the plugins: to be tried. Then it goes into version 7 of picture A.
+- **The two cards** of rm-117 are drawn and taken in, 7c5e882. **The page where a try is handed back** is at draft 3 on the branch of cl-1.rm.site, and waits for its address.
+
+## 2026-12-30T17:11Z
+- **The page rm/try/:** a click on a picture copies it, with a green frame and "Copied". Dinis asked for it in cl-1.rm.evidence's session; the patch is theirs (Site__Agent__Dev 2019303). The page now says that dragging into a chat does not work.
+- **Dinis tries version 5 in Claude** (told by cl-1.rm.evidence). **For version 7,** after that debrief: if the app can show choices to press, use them. Dinis likes the boxes to tick that Claude showed.
+
 ## 2026-12-30T17:07Z
 - **Picture A, version 6** (823fee2b1514), is on the page rm/try/. Dinis wants the two cards that ChatGPT made out of the box (his words, in cl-1.rm.evidence's cards.md, 712de59): the working licence, and one exception. New line at the end of an exception: "Not approved, and used all the same". The debrief question asks for it too. A no to a harm has a line of its own, "must not happen".
 - **The counting release** is prepared and taken in, 647d2a1, not live. Three answers of Dinis are open: how long notes are kept, who reads them, deletion by the code.

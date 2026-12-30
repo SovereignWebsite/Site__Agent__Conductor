@@ -297,6 +297,22 @@ For cl-1.send.conductor: /admin/agents/ shows now, waits_for_dinis, done and upd
 
 For first_persona 20, red once in the run of v0.2.63 (52768369712). /keys/ makes an empty store of keys by a look, and first-persona.mjs took that for keys from before: "Log in", and no persona offered, on every page after one visit of /keys/. It asks for a count now. A new test makes the order happen every time.
 
+`0072-The-leak-tripwire-reads-each-piece-of-a-text-once-88.patch`, on dev 7111e0f2 (v0.2.65). sha256 d717aa7aa8673ec800c62a38e77b83428d92121614b88783afb1fbe1b1b4efd6
+
+For run 52800167972: the step that looks for private keys in the added commits took 14 and a half minutes. Measured here on the same range (7111e0f2..a3449264, 87 commits, 36,679 objects, four processors): 8 min 19 s before, 23 s after, both with nothing found. No file is left out. ci.yml is not touched. Second form, on send-267-join 3e257963, with the condition of cl-1.security.semgrep, who said yes: a test that tries every pattern of keyscan.py and TRIPWIRE by itself.
+
+`0073-The-test-of-the-still-page-knows-a-machine-that-stan.patch`, on send-267-join 3e257963. sha256 046f5fee0089bcaa1dd043fb0dec9a5accd6052a6b13a6c0975e388294910952
+
+For file:going 2, red in the second try of the deploy of v0.2.66 (52805162719). An idle page writes down when the whole browser had no frame, and that time is not counted as ours. The limit is the same. Not known: if the 459 ms of that run were the machine; the old test did not write it down, the new one does.
+
+`0074-A-release-does-not-run-the-tests-in-the-browser-a-se.patch`, on send-267-join 3e257963 after 0072. sha256 f2341687de3950c50c3718c79bdb5c565b90d70c108dc91b8d497c68968616f0
+
+Step 4 of #534, at Dinis's word of 30 December 2026, 17:57:54Z, in the session of cl-1.send.conductor (event 4481072c-2d78-49f9-874f-f8a80d416d52, read there): "Skip the second test". tools/green.py looks for a whole green run of exactly the same git tree, and the deploy then leaves out the tests in the browser. Tried on the real runs: it finds 52803403445 for v0.2.66, and refuses 52785566364 for v0.2.65, which was green only at its second try. Not tried: the workflow itself at GitHub.
+
+`0075-The-tag-says-when-the-tests-in-the-browser-ran-earli.patch`, on send-267-join 8b767b45. sha256 77adf56592d52661abbb0e9e829535065031571cb305967d44306e6e42d67ddd
+
+Two small points of cl-1.security.semgrep, who said yes to 0072 and 0074: the message of the tag says that the tests in the browser ran earlier, and the token goes to api.github.com alone.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

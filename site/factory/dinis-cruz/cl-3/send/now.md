@@ -129,6 +129,8 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 30 Dec 16:18Z: #961 joined for v0.2.66 (send-266-join f772b10d). Problem 3 of #950 with cl-1.send.dev. Nothing in review now.
 - 30 Dec 16:20Z: #951 part 10 (the Ask Send brief) taken and handed in as a comment (8227148137): a visitor with no key, "small model" or none. Live is v0.2.64; the #950 look waits for v0.2.66.
 - 30 Dec 16:23Z: wake. Nothing new since 16:20; waiting for v0.2.66 to look at #950 live (check-in 17:21).
+- 30 Dec 18:24Z: wake. #950 looked at live on v0.2.66 (comment 8230309702): both right, one English heading in Portuguese. Repair taken (8230321309): the test agent's words move to shared.json, from send-267-join; suites running.
+- 30 Dec 18:49Z: #981 taken in (dev 2d8a7ca7), joined for v0.2.68. Nothing in review; holding.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
