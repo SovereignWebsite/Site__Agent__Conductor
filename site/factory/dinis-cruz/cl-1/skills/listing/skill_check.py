@@ -131,6 +131,8 @@ ASKS = ("tools", "connectors", "hosts", "sends", "credentials", "installs", "run
 TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z")
 SHA = re.compile(r"[0-9a-f]{64}")
 READER = re.compile(r"cl-1\.security\.semgrep@dinis(?: \(gen \d+\))?")
+KINDS = ("security-reading", "second-listing", "behaviour-policy", "tried")
+VERSION = re.compile(r"[0-9][0-9A-Za-z.+-]*")
 KEY = re.compile(r"sha256:[0-9a-f]{16}")
 FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgrep/blob/[0-9a-f]{40}/case-studies/skills/[A-Za-z0-9._-]+\.json")
 
@@ -144,7 +146,7 @@ def listing(path, folder=None):
         for k in keys: x = x.get(k) if isinstance(x, dict) else None
         if not isinstance(x, str) or not x.strip(): say(f"{'.'.join(keys)} is missing")
         return x if isinstance(x, str) else ""
-    for k in (("name",), ("version",), ("in_one_line",), ("made_by",), ("kept_by",), ("licence", "name"), ("licence", "read_at_source"), ("from", "address"), ("from", "commit"), ("get", "address"), ("works_with",), ("changed_from_source",)): text(*k)
+    for k in (("name",), ("version",), ("in_one_line",), ("made_by",), ("kept_by",), ("licence", "name"), ("licence", "of"), ("licence", "read_at_source"), ("from", "address"), ("from", "commit"), ("get", "address"), ("works_with",), ("changed_from_source",)): text(*k)
     if d.get("v") != 1: say("v is not 1")
     if d.get("status") not in ("draft", "listed", "off"): say("status is not draft, listed or off")
     h = text("hash", "sha256")
@@ -153,10 +155,17 @@ def listing(path, folder=None):
     asks = d.get("asks_for") or {}
     for k in ASKS:
         if not isinstance(asks.get(k), list): say(f"asks_for.{k} is missing: write [] for nothing, and [\"not known\"] if nobody looked")
+    if not VERSION.fullmatch(str(d.get("version"))): say("version is not a number: for a skill that names none, write 0-<short commit>")
+    if (d.get("licence") or {}).get("of") not in ("the skill", "the repository"): say("licence.of is not 'the skill' or 'the repository'")
+    needs = d.get("needs_skills")
+    if not isinstance(needs, list) or not all(isinstance(n, dict) and all(isinstance(n.get(k), str) and n[k] for k in ("name", "sha256", "why")) and (SHA.fullmatch(n["sha256"]) or n["sha256"] == "not known") for n in needs): say("needs_skills is a list, and each has name, sha256 (or \"not known\") and why")
+    if d.get("status") == "listed" and str(d.get("kept_by")).startswith("not known"): say("a skill that nobody keeps is not listed: who repairs it?")
     for k in ("limits", "not_checked", "checks", "sources", "log"):
         if not isinstance(d.get(k), list): say(f"{k} is missing")
     for i, s in enumerate(d.get("sources") or []):
         if not all(isinstance(s.get(k), str) and s[k] for k in ("id", "address", "read_at", "sha256")) or not TIME.fullmatch(str(s.get("read_at"))) or not SHA.fullmatch(str(s.get("sha256"))): say(f"sources[{i}] needs id, address, read_at and sha256")
+    known = {s.get("id") for s in d.get("sources") or []}
+    for w in sorted(set(re.findall(r"\((S\d+)\b", json.dumps(d, ensure_ascii=False))) - known): say(f"({w}) is not in sources")
     last = ""
     for i, a in enumerate(d.get("log") or []):
         if not all(isinstance(a.get(k), str) and a[k] for k in ("at", "who", "did", "result")) or not TIME.fullmatch(str(a.get("at"))): say(f"log[{i}] needs at, who, did and result"); continue
@@ -166,11 +175,16 @@ def listing(path, folder=None):
     good = []
     for i, c in enumerate(d.get("checks") or []):
         if not all(isinstance(c.get(k), str) and c[k] for k in ("at", "who", "what", "result", "reference", "of_sha256")) or not TIME.fullmatch(str(c.get("at"))): say(f"checks[{i}] needs at, who, what, result, reference and of_sha256"); continue
+        if c.get("kind") not in KINDS: say(f"checks[{i}].kind is not one of: " + ", ".join(KINDS))
         if c["of_sha256"] == h and c.get("kind") == "security-reading" and c["result"] == "yes" and READER.fullmatch(c["who"]) and KEY.fullmatch(str(c.get("key"))) and FIXED.fullmatch(c["reference"]): good.append(c)
     if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
     if asks.get("overrides"): say("a skill that tells an agent to set aside the person's instructions or rules is not listed" if asks["overrides"] != ["not known"] else "nobody looked whether it sets aside the person's instructions") if d.get("status") == "listed" else None
     if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
-    ours = json.dumps({k: v for k, v in d.items() if k not in ("sources",)}, ensure_ascii=False)
+    def words(x):      # our own words: what stands between double quotes is a quotation, and stays as it is
+        if isinstance(x, dict): return " ".join(words(v) for v in x.values())
+        if isinstance(x, list): return " ".join(map(words, x))
+        return re.sub(r'"[^"]*"', " ", x) if isinstance(x, str) else ""
+    ours = words({k: v for k, v in d.items() if k != "sources"})
     for w in sorted({m.lower() for m in re.findall(r"\b(?:safe|secure|safely|securely)\b", ours, re.I)}): say(f"the word {w!r} is not used in a listing")
     if folder:
         r = check(folder)
@@ -181,7 +195,8 @@ def listing(path, folder=None):
         faults = [x for x in r["faults"] if not (kept and x in (NO_LICENCE, NO_VERSION))]
         if d.get("status") == "listed": bad += [f"in the files: {x}" for x in faults]
         else: d["_faults"] = faults
-        missing = [x for x in r["seen"].get("hosts", []) if x not in " ".join(map(str, asks.get("hosts") or []))]
+        named = {x.lower().rstrip(".") for e in asks.get("hosts") or [] for x in re.findall(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*", str(e))}
+        missing = [x for x in r["seen"].get("hosts", []) if x not in named]
         if missing: say("hosts in the files that the listing does not name: " + ", ".join(missing))
     return d, bad
 

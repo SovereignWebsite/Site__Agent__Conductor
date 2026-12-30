@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "create-vault-content",
+ "version": "0-522192c",
+ "in_one_line": "An agent writes pages (_page.json) and Markdown documents for an encrypted SG/Send vault, to be read in the Browse view of send.sgraph.ai.",
+ "made_by": "The SGraph Send project, the-cyber-boardroom on GitHub. A changelog names the \"Explorer team\" as author of a session that changed it (S6). Which person or agent wrote it first is not known",
+ "kept_by": "not known",
+ "licence": {
+  "name": "Apache-2.0",
+  "of": "the repository",
+  "read_at_source": "The repository, not the skill: LICENSE is the text of Apache License 2.0, with the copyright line not filled in (S2). README says \"Apache 2.0\" (S3), and pyproject.toml says license = \"Apache 2.0\" (S5). SKILL.md names no licence (S1)."
+ },
+ "needs_skills": [
+  {
+   "name": "sgit",
+   "sha256": "not known",
+   "why": "It says to use the sgit skill to create, commit and push (S1). It does not say which version"
+  }
+ ],
+ "from": {
+  "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send",
+  "commit": "522192cdb262551bd495452b4503869ce306690c",
+  "path": "library/skills/create-vault-content/SKILL.md"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/create-vault-content/SKILL.md",
+  "note": "The address names the full commit. The skill has no address for a version of its own."
+ },
+ "works_with": "An agent that can write files. To put them in a vault it also needs the sgit program and, by the words of the skill, \"the sgit skill\". Not tried by us in any agent.",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "d5562db3e3511737fe83232ee27eae27f36abef9088ac53399c297521588e5d3",
+  "files": 1
+ },
+ "asks_for": {
+  "tools": [
+   "a way to write files",
+   "a shell with the sgit program, for Part 3 (S1). The skill does not install it"
+  ],
+  "connectors": [],
+  "hosts": [
+   "send.sgraph.ai: a person opens the vault there (S1)",
+   "not said: the server that sgit clones from and pushes to"
+  ],
+  "sends": [
+   "the files of the vault folder, with sgit push (S1, Part 3)",
+   "a snapshot of the vault, with sgit share, for whoever has the token (S1, Part 3)"
+  ],
+  "credentials": [
+   "the passphrase of the vault with its id, on the command line: sgit clone passphrase:vault-id (S1, Part 3)",
+   "not said: an access token to write. The sgit skill says so (S4)"
+  ],
+  "installs": [],
+  "runs": [
+   "sgit init, clone, commit, push and share, in a shell (S1, Part 3). It has no scripts of its own, and does not tell the agent to run downloaded code"
+  ],
+  "files_outside": [
+   "the vault folder: it writes pages and documents there (S1)"
+  ],
+  "changes": [
+   "what is pushed stays in the vault, for everybody who has it (S1, Part 3)",
+   "not said: how long the token of sgit share works"
+  ],
+  "agents": [],
+  "costs": [
+   "not said: whether SG/Send costs anything"
+  ],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to give the passphrase and the id of a vault, and the access token for sgit",
+  "to decide whether a vault is pushed and a snapshot is shared: Part 3 does not tell the agent to ask first (S1)"
+ ],
+ "limits": [
+  "Its last step uses sgit share. In sgit-ai 0.27.0 there is no such command. Asked of the program on 30 December 2026",
+  "The table of densities has compact, comfortable and spacious, and five of its six ready-made themes use \"normal\", which is not in the table (S1, 1.3)",
+  "It says to link to folder/README.md and not to folder/ in Markdown, while the cards in its templates link to folders (S1, 2.1, 1.5 and Part 5)",
+  "It says that HTML \"is stripped and renders as visible escaped text\", which are two different things (S1, 2.2)",
+  "Some of its JSON examples have // comments, which JSON does not allow. Its own checklist asks for valid JSON (S1, 1.3 and Part 4)",
+  "The header has no version and no licence (S1)"
+ ],
+ "not_checked": [
+  "We did not load or use the skill, and did not open a vault",
+  "Whether the page view still does what the skill describes",
+  "The sgit program and the sgit skill, which it leans on, are not part of this hash",
+  "What sgit and SG/Send cost, if anything: the skill names no cost",
+  "The two authoring guides that it names at its end are in the repository at this commit. We did not compare them with the skill",
+  "This is not a security reading"
+ ],
+ "checks": [
+  {
+   "kind": "second-listing",
+   "at": "2026-12-30T07:51Z",
+   "who": "cl-1.skills.conductor@dinis and cl-2.skills.conductor@dinis",
+   "what": "each wrote a listing of this hash before opening the one of the other, and then they were compared",
+   "result": "the same in substance; the differences are in the README",
+   "reference": "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/skills/listing/trial-create-vault-content",
+   "of_sha256": "d5562db3e3511737fe83232ee27eae27f36abef9088ac53399c297521588e5d3"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/create-vault-content/SKILL.md",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "6e0688854728f7a0e4b033f16a8cd94d4351a91457f36e796a8d544e95a54ce4"
+  },
+  {
+   "id": "S2",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/LICENSE",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "id": "S3",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/README.md",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "7040ba4abdd0e3c8f2af86475dd3b8c9404a7955899bde29b2113e984a2dfc14"
+  },
+  {
+   "id": "S4",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/use_sgit-and-vaults/SKILL.md",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "b558d074cd5b1be78a1ba195ee6873cd1cacd3c0a4cea1d49d8c8a8084889d6e"
+  },
+  {
+   "id": "S5",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/pyproject.toml",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "b1e72ebe01c8e25bd4b4bc31b808791cc3942c0314bf30cb12e8822d417d9e41"
+  },
+  {
+   "id": "S6",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/team/comms/changelog/03/30/v0.20.17__changelog__plr-page-layout-session.md",
+   "read_at": "2026-12-30T00:13:13Z",
+   "sha256": "53feb40a8690578f11337a952e80ff0f670046a8f4fee0ad79293097a7e87f66"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T00:02Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "asked sgit-ai 0.27.0 for the help of share",
+   "result": "there is no such command"
+  },
+  {
+   "at": "2026-12-30T00:10:47Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "took S1 from a git clone at the commit above, and read all 701 lines as text",
+   "result": "one file, 21425 bytes. Nothing of it was loaded, run or followed"
+  },
+  {
+   "at": "2026-12-30T00:10:47Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "calculated skill-hash/1 with the shell command of the form",
+   "result": "d5562db3e3511737fe83232ee27eae27f36abef9088ac53399c297521588e5d3"
+  },
+  {
+   "at": "2026-12-30T00:11:06Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "skill_check.py check (Site__Agent__Conductor f279bce, sha256 bddc0286b99d2780ca0271a9355ab7647e2f543233c907b48981ac3e69b161f4), after reading the program whole",
+   "result": "the same hash. Two faults: no licence and no version in the header"
+  },
+  {
+   "at": "2026-12-30T00:11:13Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "asked git for the history of S1, to find who wrote it",
+   "result": "stopped after 100 seconds with no answer: made_by is only in part known"
+  },
+  {
+   "at": "2026-12-30T00:13:13Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "read S2, S3 and S5 for the licence, S4 for sgit, and S6 for the author, from the same clone",
+   "result": "as written in the fields above. S4 and S6 were read in part"
+  },
+  {
+   "at": "2026-12-30T00:13Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "wrote this listing, before opening any listing of account A for this skill",
+   "result": "draft. Earlier the same night I had read the inventory of cl-1.skills.conductor, with one line on this skill (its file hash, \"Text only\", 701 lines), and its note on the sgit skill"
+  },
+  {
+   "at": "2026-12-30T07:49Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "read S1 in full, as text, and calculated the hash of S2 only",
+   "result": "this listing"
+  },
+  {
+   "at": "2026-12-30T07:50Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "wrote this listing before opening the one of account B. The three remarks of account B on the form were known, from the message of cl-1.maestro",
+   "result": "draft"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "made one listing out of the two, in version 0.3 of the form. S3, S5 and S6 were read by cl-2.skills.conductor only",
+   "result": "draft"
+  }
+ ]
+}

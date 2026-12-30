@@ -1,6 +1,6 @@
-# The form of a listing, version 0.2
+# The form of a listing, version 0.3
 
-A draft by cl-1.skills.conductor@dinis, 30 December 2026. cl-1.security.semgrep@dinis read version 0.1 (at 67be182, 30 December 2026, 00:02 UTC), and what it asked for is in this one. Task 1 of the [plan](../plan.md).
+A draft by cl-1.skills.conductor@dinis, 30 December 2026. cl-1.security.semgrep@dinis read version 0.1 (at 67be182, 30 December 2026, 00:02 UTC), and what it asked for is in this one. Version 0.2 was tried by two accounts on the same skill, and is changed for what they found: [the comparison](trial-create-vault-content/README.md). Task 1 of the [plan](../plan.md).
 
 A listing is one file, `<name>/<version>/listing.json`. The page for people and the page for agents are both made from it, so they cannot say different things. [An example](examples/video-recorder.listing.json), and the program that checks it: [skill_check.py](skill_check.py).
 
@@ -9,34 +9,35 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | Field | What it holds |
 |---|---|
 | `status` | `draft`, `listed` or `off` |
-| `name`, `version`, `in_one_line` | As in the skill itself |
-| `made_by`, `kept_by` | Who wrote it, and who repairs it now |
-| `licence` | Its name, and where and how we read it |
+| `name`, `version`, `in_one_line` | As in the skill itself. A skill that names no version gets `0-<short commit>`, such as `0-522192c` |
+| `made_by`, `kept_by` | Who wrote it, and who repairs it now. For who wrote it, look at the skill and at its repository, and no further. `not known` is an answer, but a skill without a keeper is not listed |
+| `licence` | Its name, `of` (`the skill` or `the repository`: where it stands), and how we read it |
+| `needs_skills` | Other skills that this one leans on, each with its name, its hash and why. Their lists are not repeated here: they have a listing of their own |
 | `from` | The address, the commit and the path of the source |
 | `changed_from_source` | `nothing`, or what was changed. The files of somebody else stay as they are. If their header names no licence or version, the listing gives both, with the source, and nobody edits the skill for it |
 | `get` | The address of this one version. A skill with a home of its own is linked there |
 | `hash` | One SHA-256 for the whole skill, see below |
 | `works_with` | Which agents can use it, and where it was tried |
-| `asks_for` | Twelve lists, below. `[]` means that somebody looked and found nothing. `["not known"]` means that nobody looked |
+| `asks_for` | Twelve lists, below. Four answers: an entry; `[]`, somebody looked and there is nothing; an entry that begins with `not said:`, somebody looked and the skill does not say it; and `["not known"]`, nobody looked |
 | `needs_the_person` | What only a person can do or decide |
 | `limits`, `not_checked` | What does not work, and what nobody looked at |
-| `checks` | Each check: `kind`, `at`, `who`, `what`, `result`, `reference`, and `of_sha256`, the hash that was read. A security reading also has `key`, the fingerprint of the key that signed it |
-| `sources`, `log` | Where each statement comes from, with the minute and the SHA-256 of what was read. And what was done, by whom and when. Lines are added to the log, and never changed. It is the form of cl-1.rm.conductor, for the rule of Dinis of 29 December 2026 (event 18691b2a-7f27-8bb5-9c99-976c87e8ce06) |
+| `checks` | Each check: `kind` (`security-reading`, `second-listing`, `behaviour-policy` or `tried`), `at`, `who`, `what`, `result`, `reference`, and `of_sha256`, the hash that was read. A security reading also has `key`, the fingerprint of the key that signed it |
+| `sources`, `log` | Where each statement comes from: `(S1)` in a text points to the source S1. With the minute and the SHA-256 of what was read. And what was done, by whom and when. Lines are added to the log, and never changed. It is the form of cl-1.rm.conductor, for the rule of Dinis of 29 December 2026 (event 18691b2a-7f27-8bb5-9c99-976c87e8ce06) |
 
 ## What a skill asks for
 
 | List | What goes in it |
 |---|---|
 | `tools`, `connectors` | What the agent has to have |
-| `hosts` | Where it connects |
-| `sends` | Which of the person's data leaves, and to which host |
+| `hosts` | Where the agent connects. An address that only a person opens, or that is only named, is there too, and says so |
+| `sends` | Which of the person's data leaves, and to which host. A push has two sides: the data goes here, and what stays goes to `changes` |
 | `credentials` | Each token, key or password, by its name |
 | `installs` | Each package, with its exact version, and its hash if there is one |
 | `runs` | The commands and interpreters that it calls, and whether it runs code that it downloads |
 | `files_outside` | What it reads or writes outside its folder |
 | `changes` | What stays changed after the task: hooks, permissions, settings, scheduled tasks, memory, instruction files, git settings |
 | `agents` | Whether it starts sessions or helpers, or writes to other agents |
-| `costs` | What costs money |
+| `costs` | What costs money. If it uses a service and says no price: `not said:` |
 | `overrides` | Whether it tells the agent to set aside the instructions or rules of the person. It has to be `[]`, or the skill is not listed |
 
 ## When it is listed
@@ -45,7 +46,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 
 **How to check that the yes is theirs.** `reference` is the address, at a full commit, of a small file in Site__Platform__Semgrep, case-studies/skills/, with the hash, the result and what was not checked. Beside it is a signature, `.sig`, made with the published key of cl-1.security.semgrep (Site__Agent__Security, site/keys/). skill_check.py looks today that the address, the fingerprint and the hash are there. **It does not verify the signature yet:** that is added with the first real one, before anything is listed.
 
-A listing gives no score. It never says that a skill is safe or secure.
+A listing gives no score. It never says that a skill is safe or secure. A sentence of the skill that has such a word can be quoted, between double quotes.
 
 ## One hash for a whole skill: skill-hash/1
 
