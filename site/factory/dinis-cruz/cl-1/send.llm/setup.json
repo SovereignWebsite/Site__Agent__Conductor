@@ -81,14 +81,7 @@
       "claude-code-remote tools (session, messages, add_repo)"
     ],
     "asked_for": [],
-    "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
-    ],
-    "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session. The environment has not been listed"
+    "rule": "Other credentials are present in the environment. They are not used; any use is an incident. Any use needs the yes of Dinis in this session"
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -109,10 +102,10 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked for on 30 December 2026"
+    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.llm/gen1/round.json"
   },
   "reviews": {
-    "jml": "asked for on 30 December 2026"
+    "jml": "pass at fd879d5 (Site__Agent__JML 169dbb5)"
   },
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
@@ -120,5 +113,5 @@
   "secrets_incidents": [],
   "key_exposures": [],
   "model_by_role": null,
-  "updated_at": "2026-12-30T11:31Z"
+  "updated_at": "2026-12-30T11:41Z"
 }

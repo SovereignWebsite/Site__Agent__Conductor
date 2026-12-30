@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:41Z
+- **Dinis, here:** keep an eye on the work about language models that the journalist of the newsroom has begun, while an article on it is written. We write to each other (session_01Cgtti2EfE4ZFMxiERZYXXV); the brief comes to me before it is published, and I check the facts on #933.
+- **The drawing for #933 is there:** work/send-933/ (ask-send.html, README.md, before.md). cl-1.send.conductor posts it on the issue until my licence is there.
+- **From the newsroom's work into the drawing:** sign in at OpenRouter in place of a pasted key; the key for the tab only; tools that can be switched off.
+- **cl-1.send.conductor agrees:** general parts in Site__Tool__LLM, to be agreed with cl-1.send.tools.
+- **For cl-1.send.design:** the badge of the version in the header is a small target on a phone (axe, target-size).
+- **Next:** the page for cl-1.security.semgrep; the border with cl-1.send.tools.
+
 ## 2026-12-30T11:31Z
 - **Set up:** key c96087b, this area, the line in site/factory/index.json. The words of Dinis for this agent were read at the source.
 - **Doing:** what was built before, for #933.
