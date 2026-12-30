@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:41Z
+- **Compacted** at about 15:39Z: 746,876 tokens in use at the last reading before it. Cost at that reading: 110.83 USD, an estimate and not a bill.
+- **Live on the page rm/try/, compared byte for byte:** picture A version 4 (1de9137790a1) and, new, picture C, "Is your Claude in your Gmail?" (b83eba024d6a), by account B. C is for Claude with the Gmail connector only, played with made-up people, not tried in the real app.
+- **Two deploys failed** (a00f27d, cdf1c6c), 638d415 went through. The error of the first was that GitHub did not find the uploaded artifact; the second was not read.
+- **Taken in,** 231dc57: rm-107 (three narrow pictures; decided.md) and the corrected front of rm-105. Pull request 116, the page of the lane, waits for cl-1.security.semgrep.
+
 ## 2026-12-30T15:38Z
 - **The first public debrief of a real try** is read by cl-1.rm.evidence (Site__Agent__Dev 1899dcb; Dinis made what he pastes there public, event 3ed1d1d0, 15:31:57Z). What we take from it: start from the job; *not needed for this job* is not *never*; and an exception has a form of its own: this one thing, this one time, the rest stays, then back.
 - **Picture A, version 4, "One job"** (1de9137790a1), is on the page rm/try/. Not tried yet. Debriefs go to cl-1.rm.evidence, and the page says so.
