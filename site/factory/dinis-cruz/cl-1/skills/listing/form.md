@@ -15,7 +15,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `needs_skills` | Other skills that this one leans on, each with its name, its hash and why. Their lists are not repeated here: they have a listing of their own |
 | `from` | The address, the commit and the path of the source |
 | `changed_from_source` | `nothing`, or what was changed. The files of somebody else stay as they are. If their header names no licence or version, the listing gives both, with the source, and nobody edits the skill for it |
-| `get` | The address of this one version. A skill with a home of its own is linked there |
+| `get` | The address of this one version on our site. A skill with a home of its own names that too, in `note`. To begin with, only skills that we may copy are listed |
 | `hash` | One SHA-256 for the whole skill, see below |
 | `picture` | Only if there is one: the SHA-256 of the whole picture. The skill inside it has to have the same hash as the listing, or the site does not publish. What the front of the picture says, and its own signature, are not covered by that check |
 | `works_with` | Which agents can use it, and where it was tried |
