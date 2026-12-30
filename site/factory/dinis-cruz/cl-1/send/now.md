@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 09:55Z
+- **v0.2.58 is live** since 09:52Z (dev f7db0eac), tried in both languages. **Debrief 6** is sent: five questions (v0.2.60, the Stripe link, the shared Google sign-in, the made-up name, the candidates).
+- **Asked by Dinis at about 09:50Z:** the page that Stripe returns to and that tops up the £5, "Exactly like we are doing on the newsroom.sgit.ai payment workflow". /use/credit/thanks/?session_id=..., in v0.2.59 with the counter, by cl-1.send.design, on security's terms: a test payment adds nothing. Dinis makes the link; it goes into PAY in website/assets/app/prices.mjs.
+
 ## 2026-12-30 09:50Z
 - **Yes of Dinis to v0.2.58** (09:42:13Z, event 73a2871d-4807-84e9-9bf6-007b98d1d51c): released as f7db0eac, deploying.
 - **Yes of Dinis to the counter** (09:49:00Z, event ca991b3b-4bc8-8604-997f-f99a2a549894): "Yes, release the counter as built": file 5p, Drive 5p, password 2p, the rest free, no payment link yet. It goes out alone on v0.2.58, as **v0.2.59**; cl-1.send.design brings it onto aeb6871d.

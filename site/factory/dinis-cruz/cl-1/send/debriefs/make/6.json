@@ -4,7 +4,7 @@
  "from": "cl-1.send.conductor@dinis",
  "from_name": "The conductor of SGit Send",
  "to": "Dinis",
- "at": "AT",
+ "at": "2026-12-30T09:54:00Z",
  "since_says": "debrief 5, 03:51",
  "previous": 5,
  "class": "public",
@@ -85,7 +85,7 @@
    "says": [
     "It starts at £5.00, and nothing stops at zero",
     "A file 5p, a password 2p; cards, letters and tools are free",
-    "Paying is not open yet, and the page says so",
+    "Being added: the page that Stripe returns to, which adds £5.00 once for each payment",
     "It goes live after its tests and the word of security"
    ],
    "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-82/work/cl-1.send.design/README.md",
@@ -137,8 +137,8 @@
   },
   {
    "id": "pay",
-   "title": "When do you make the payment link for £5?",
-   "why": "It is a link of your own at Stripe. Send me its address, and never a key or a password: then Pay £5 stands on the counter.",
+   "title": "When do you make the Stripe link for £5?",
+   "why": "A Stripe payment link of £5.00 that returns to send.sgit.ai/use/credit/thanks/ (the exact address is in our chat). Send me only the address of the link, never a key.",
    "options": [
     "Today",
     "This week",
@@ -222,7 +222,11 @@
    "what": "You said yes to the counter as it is built."
   },
   {
-   "when": "LIVE UTC",
+   "when": "09:49 UTC",
+   "what": "You asked for the page that Stripe returns to, as on the newsroom."
+  },
+  {
+   "when": "09:52 UTC",
    "what": "v0.2.58 went live."
   }
  ],

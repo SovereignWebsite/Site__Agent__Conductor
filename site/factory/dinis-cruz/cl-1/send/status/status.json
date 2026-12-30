@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T08:44Z",
+ "checked_at": "2026-12-30T09:55Z",
  "working": [
   {
    "issue": 888,
    "who": "cl-2.send.conductor",
    "what": "A page for sending a quote",
-   "state": "in the candidate v0.2.59; waits for the yes of Dinis"
+   "state": "in the candidate v0.2.60; waits for the yes of Dinis"
   },
   {
    "issue": 887,
    "who": "cg-2.send.conductor",
    "what": "A page for an invitation",
-   "state": "in the candidate v0.2.59; waits for the yes of Dinis"
+   "state": "in the candidate v0.2.60; waits for the yes of Dinis"
   },
   {
    "issue": 903,
@@ -43,13 +43,13 @@
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "live, v0.2.57, with two faults; v0.2.58 (small repair) waits for the yes of Dinis; the full repair is in the candidate v0.2.59"
+   "state": "the small repair is live, v0.2.58; the full one comes in v0.2.60"
   },
   {
    "issue": 82,
    "who": "cl-1.send.design",
    "what": "What it costs, as a small number at the top, with a page behind it",
-   "state": "built, site pull request 37; the prices differ from the drawing, so it waits for a look by Dinis"
+   "state": "approved by Dinis; comes as v0.2.59, with the page that Stripe returns to; the link at Stripe is made by Dinis"
   },
   {
    "issue": 857,
