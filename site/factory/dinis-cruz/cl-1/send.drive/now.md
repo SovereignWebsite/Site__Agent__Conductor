@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-30T11:30Z
+- **#937 goes into v0.2.61:** send-260-drive b5348464. Security said yes, with the condition that the words beside the press say what follows; they are in. The suite send_program passes too.
+
 ## 2026-12-30T11:22Z
 - **Built, #937 and point 4 of #936:** send-260-drive d839dd14, on send-260-join 06def42c. From "A new persona", Continue with Google makes a new persona in the account that is chosen; the one in use is not touched. With cl-1.send.conductor and security.
 - **Answered for design:** the logo of Google Drive in a picture (#935), the bin and the room (#510).

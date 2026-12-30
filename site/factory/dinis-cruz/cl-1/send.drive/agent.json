@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "send-260-drive d839dd14 (#937, #936 point 4); next /take/ (#858) or the page for all files (#842), as Dinis says",
+  "state": "send-260-drive b5348464 (#937, #936 point 4); next /take/ (#858) or the page for all files (#842), as Dinis says",
   "waiting_on": [
     {
       "what": "his yes to #858: a tool gives its file to a window of Send",
