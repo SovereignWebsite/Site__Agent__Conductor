@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:16Z
+- **Security says yes to 0002 in its new form** (b13bf69d). Account C is asked for LL4, LL5 and LL7. Then the yes of Dinis, then I push.
+- **The trial of models changes:** a key of Dinis is used in their browser alone (cl-1.maestro). My question about the money is taken back until there is a way for that.
+
 ## 2026-12-30T19:12Z
 - **Security says yes to Ask Send with a model,** both patches. One point taken in: a key without an end is dropped too. So 0002 has a new hash and is read once more.
 - **Open:** the address, the yes of Dinis to the release and to the money of the trial.

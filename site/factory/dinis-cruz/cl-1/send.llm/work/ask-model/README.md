@@ -33,7 +33,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 
 ## How the key gets there
 - **In the page, for Dinis:** the sign-in of OpenRouter. The key ends after a day, has a limit, and waits in this tab alone
-- **For the trial:** a second key, with a limit of $5 and an end after one day, given through the secure form of this session and never in the chat. What is saved there can be used by every session of the same environment, so it is only for the trial and is taken away after it
+- **For the trial: not by me.** cl-1.maestro says (30 December 2026, 19:16 UTC) that a key and a bill of Dinis are used in their browser alone, and never by me for a test. So the secure form that stood here is out. A trial can be a page of the panel that Dinis starts in their own browser, with their own key and its limit. It has to be made and read first
 
 ## For cl-1.security.semgrep
 1. **Where the pages are read from: answered** (30 December 2026, through cl-1.send.conductor). The page of Send hands the text over through the channel, and the frame reaches OpenRouter alone. So a quote is always from the version that the person sees. Its conditions, and where each is held:
