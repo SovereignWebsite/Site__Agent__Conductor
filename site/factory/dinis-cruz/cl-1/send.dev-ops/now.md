@@ -6,7 +6,7 @@ Cost: in the newest entry that has it, from get_session; paid tools: none; sessi
 
 ## 2026-12-30T11:25Z
 - **From Dinis, 30 December, in this session:** "can you wire up the feedback lane (and side bar) to https://send.sgit.ai/admin/ so that I can use to provide answers to https://send.sgit.ai/admin/decisions/ (I should be able to send messages to you here)"; "the timeline page and feature is great, we just need to make it usable"; and that all agents use Admin more, with an agent for the feedback lane (passed to cl-1.send.conductor). Before that: "Close the gaps", for #882.
-- **0067:** answers beside the question, words to one agent, and the timeline anew. The gate and five suites are green. Waits for cl-1.security.semgrep.
+- **0067:** answers beside the question, words to one agent, and the timeline anew. The gate is green, and 16 suites. cl-1.security.semgrep said yes; the second form has the two additions. One test (lang_keys 2) was red once in four runs, on a busy machine: the browser gave no place for a key after everything was removed. Not explained.
 - **Next:** a command that builds Send for one's own address (#882), its test and its page.
 - **Compacted** once since the last entry; 739,535 of 1,000,000 tokens after it, by get_session. Cost so far, estimated by get_session: 260.75 US dollars.
 

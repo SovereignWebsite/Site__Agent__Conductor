@@ -1,4 +1,4 @@
-From 76f05acec72ecda1f4b48a296cb745644661ef2e Mon Sep 17 00:00:00 2001
+From f24ca67b039d92e167cda401f827a1315169b8af Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 11:25:04 +0000
 Subject: [PATCH] Admin: a question is answered beside it, and the timeline
@@ -20,27 +20,29 @@ Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
- tests/test_feedback_page.mjs             |  23 +++++
+ tests/test_feedback_page.mjs             |  24 +++++
  tests/test_policy.mjs                    |   3 +-
  tests/test_timeline.mjs                  |  22 +++-
  tools/sitekit.py                         |   5 +-
  website/assets/admin.css                 |   1 +
  website/assets/app/admin.js              |  42 ++++++--
+ website/assets/app/device.js             |   5 +
  website/assets/feedback/button.mjs       |   9 +-
  website/assets/feedback/feedback.css     |   3 +
  website/assets/feedback/page.mjs         |  28 ++++--
  website/assets/recorder/timeline.css     |  34 +++++--
  website/assets/recorder/timeline.js      | 122 +++++++++++++++++------
  website/data/features.json               |   4 +-
+ website/lang/pt/keys-device.json         |   5 +
  website/pages/admin/decisions/index.html |   2 +-
  website/pages/admin/timeline/index.html  |  18 ++--
- 14 files changed, 242 insertions(+), 74 deletions(-)
+ 16 files changed, 253 insertions(+), 74 deletions(-)
 
 diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
-index 5113a40e9..650a364cd 100644
+index 5113a40e9..77457cbcc 100644
 --- a/tests/test_feedback_page.mjs
 +++ b/tests/test_feedback_page.mjs
-@@ -145,6 +145,29 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+@@ -145,6 +145,30 @@ describe('feedback on a device: the picture, the page, the button and the lane',
          const other = http.createServer((q, r) => { r.writeHead(200, { 'content-type': 'text/html' }); r.end(`<iframe src="${M.origin}/feedback/?in=drawer"></iframe>`) }).listen(0, '127.0.0.1'); await new Promise(ok => other.on('listening', ok))
          try { const bad = await v.context.newPage(), stopped = new Promise(ok => bad.on('pageerror', e => ok(e.message))); await bad.goto(`http://127.0.0.1:${other.address().port}/`); assert.equal(await stopped, 'Messages opens only on this site.'); assert.equal(await bad.frames()[1].evaluate(() => document.body.childElementCount), 0, 'it shows nothing there') } finally { other.close() }
      })
@@ -59,6 +61,7 @@ index 5113a40e9..650a364cd 100644
 +        await page.reload(); await page.waitForSelector('#said', { timeout: WAIT }); await ready(); down = true; await page.click('#d1 .a-do button'); await sign.waitFor(); await inside.locator('#fb-text').fill('No, made up.'); await go(page, '/admin/agents/'); await ready(); await page.waitForSelector('.a-do button'); assert.equal(await page.locator('.a-do').count(), 1, 'only a name that can be one'); assert.match(await sign.innerText(), /question one/); assert.equal(await inside.locator('#fb-text').inputValue(), 'No, made up.')
 +        await page.click('.a-do button'); await inside.locator('#fb-for:has-text("For made.up-one")').waitFor(); assert.doesNotMatch(await sign.innerText(), /Answer to/); assert.equal(await inside.locator('#fb-text').inputValue(), 'No, made up.', 'the words stay'); await sign.locator('button').click(); assert.ok(await sign.isHidden())
 +        await go(page, '/admin/decisions/'); await ready(); await page.click('#d1 .a-do button'); await sign.waitFor(); await inside.locator('#fb-send').click(); await inside.locator('[data-state=failed]').waitFor({ timeout: WAIT }); assert.deepEqual(await titles('ask'), ['Made-up question one?']); down = false; await inside.locator('.fb-again').click(); await page.waitForFunction(() => document.querySelectorAll('section[aria-labelledby=said] h3').length === 2, null, { timeout: WAIT })
++        const kept = await v.context.newPage(); await go(kept, '/keys/'); await kept.click('#browser-notes > summary'); await kept.waitForFunction(() => /Questions in Admin that were answered from here/.test(document.querySelector('#browser-notes').innerText), null, { timeout: WAIT }); await kept.close()          // and /keys/ says what is kept
 +        // the frame takes one form only, and only from the page around it
 +        const say = d => page.evaluate(d => document.querySelector('#fb-pane iframe').contentWindow.postMessage(d, location.origin), d); for (const d of [{ fb: 'about', to: 'A b' }, { fb: 'about', to: 'x', title: 'two\nlines' }, { fb: 'about', to: 'x', title: 'turned \u202e' }, { fb: 'about', to: 'x', title: 'x'.repeat(301) }, { fb: 'about', to: 'x', seen: 'ab'.repeat(8) }, { fb: 'about', to: 'x', item: 'one' }, { to: 'x' }, 'about', null]) await say(d)
 +        await inside.locator('html').evaluate(() => postMessage({ fb: 'about', to: 'itself' }, location.origin)); await page.waitForTimeout(300); assert.ok(await sign.isHidden()); await say({ fb: 'about', to: 'x', text: 'Two\nlines' }); await sign.waitFor(); assert.equal(await inside.locator('#fb-text').inputValue(), 'Two\nlines')
@@ -71,7 +74,7 @@ index 5113a40e9..650a364cd 100644
          const v = await visitor(), { page } = v; await go(page, '/feedback/'); await page.waitForFunction(() => /needs the picture/.test(document.querySelector('#feedback')?.textContent), null, { timeout: WAIT })
          await go(page, '/'); await page.waitForLoadState('networkidle'); assert.equal(await page.locator('#fb-button').count(), 0)
 diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
-index 911d3ff21..e2174c143 100644
+index 911d3ff21..6823834df 100644
 --- a/tests/test_policy.mjs
 +++ b/tests/test_policy.mjs
 @@ -107,11 +107,12 @@ describe('the policy of the app pages, as published', { concurrency: 3 }, () =>
@@ -84,7 +87,7 @@ index 911d3ff21..e2174c143 100644
          const v = await visitor(), { page } = v, frames = p => page.evaluate(async p => { window.violations = []; const f = document.createElement('iframe'); f.src = p; document.body.append(f); await new Promise(ok => { f.onload = ok; setTimeout(ok, 3000) }); await new Promise(ok => setTimeout(ok, 100)); return window.violations.length ? 'refused' : 'shown' }, p)
          for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const drawer = 'https://send.sgit.ai/feedback/', briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749)
 -            assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), /connect-src https:[ ;]/.test(rule) && p !== 'feedback', `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
-+            assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), (/connect-src https:[ ;]/.test(rule) || ADMIN.includes(p)) && p !== 'feedback', `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
++            assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), (/connect-src https:[ ;]/.test(rule) || ADMIN.includes(p)) && !['feedback', 'admin/drive-check'].includes(p), `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
          await page.goto(SITE + '/'); for (const p of ['/index.html', '/designs/2/', '/designs/5/', '/designs/8/']) assert.equal(await frames(p), 'shown', p); for (const p of ['/', '/designs/', '/learn/', '/send/', '/keys/', FAR + '/']) assert.equal(await frames(p), 'refused', p); assert.equal(v.stranger, 0)
          await page.goto(SITE + '/send/'); assert.equal(await frames('/designs/2/'), 'refused')
          for (const [p, what] of [['/', 'iframe'], ['/designs/4/', 'iframe'], ['/designs/7/', 'iframe'], ['/send/', '.view img'], ['/keys/', '.view img']]) { await page.goto(SITE + p); { const a = page.locator('[data-designs]').first(); if (!await a.isVisible()) await page.locator('nav.site .sign').hover(); await a.click() } await page.locator('dialog li button').nth(2).click(); await page.locator('dialog ' + what).waitFor(); await page.waitForTimeout(300); assert.equal(await page.evaluate(() => window.violations), undefined, p) }
@@ -141,7 +144,7 @@ index 5cd9680dd..5b778b55c 100644
      const v = await visitor({ server: false }), { page } = v, line = await record(v); await line.evaluate(k => { for (let i = 1; i <= 4; i++) localStorage.setItem(`${k}${Date.now() - 86400000 + i}.old${i}`, JSON.stringify({ page: { at: i, path: '/old/' }, list: [{ k: 'note', t: 0, what: 'x'.repeat(400000) }] })) }, KEPT)
      await go(page, '/open/'); await page.waitForSelector('#send-recorder'); await page.waitForTimeout(1500); const names = await page.evaluate(k => Object.keys(localStorage).filter(x => x.startsWith(k)).sort(), KEPT); assert.ok(!names.some(n => n.endsWith('.old1'))); assert.ok(names.some(n => n.endsWith('.old4'))); assert.ok(await page.evaluate(k => Object.keys(localStorage).filter(x => x.startsWith(k)).reduce((n, x) => n + localStorage.getItem(x).length, 0), KEPT) <= 1500000); await v.context.close()
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index 98223dbe4..4dd49a2ba 100644
+index 98223dbe4..fda78b095 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
 @@ -550,6 +550,9 @@ class Site:
@@ -159,7 +162,7 @@ index 98223dbe4..4dd49a2ba 100644
              else: rules[at] += ' ' + self.cfg['host'] + '/briefing/'
          if closed: rules.insert(-4, 'frame-src ' + self.cfg['host'] + '/count/')     # the counting frame only; connect-src stays shut (Issues__Send #206)
 -        elif server and not strict and page['url'] != '/feedback/':          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277)
-+        elif (server or page['url'] in self.DRAWER) and not strict and page['url'] != '/feedback/':          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277), and on the pages of Admin that DRAWER names, where Dinis answers (#228, 30 December 2026)
++        elif (server or page['url'] in self.DRAWER) and not strict and page['url'] not in {'/feedback/', '/admin/drive-check/'}:          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277), and on the pages of Admin that DRAWER names, where Dinis answers (#228, 30 December 2026). Not on Drive check: it holds a key of Google in memory, which the drawer could read
              drawer, at = self.cfg['host'] + '/feedback/', next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
              if at is None: rules.insert(-4, 'frame-src ' + drawer)
              else: rules[at] += ' ' + drawer
@@ -259,6 +262,29 @@ index 815b750cf..08a8104fe 100644
                  ...look.length ? [card('/admin/decisions/?see=look', `${look.length} to look at`, look[0].title, 'See them')] : [], ...pieces, ...sum ? [] : [el('p', {}, 'Nothing waits for you.')], from(d)); $('#waits-n').textContent = sum; $('#waits-n').hidden = !sum
          } catch { const box = el('div', { className: 'a-lost' }); again(box, show); waiting.replaceChildren(box, ...pieces) }
      })()
+diff --git a/website/assets/app/device.js b/website/assets/app/device.js
+index 187cfd65e..d61664b8c 100644
+--- a/website/assets/app/device.js
++++ b/website/assets/app/device.js
+@@ -119,6 +119,10 @@ function browserNotes(counted, identity, tabOnly) {
+         ['send.sgit.ai.contact', 'Contact chosen for the next send'],
+         ['send.sgit.ai.for', 'Public key chosen for the next send'],
+         ['send.sgit.ai.try-drive', 'Google Drive trial in this tab'],
++        ['send.sgit.ai.feedback-on', 'Messages is set up'],
++        ['send.sgit.ai.messages-look', 'Messages beside the page: open or closed, and its width'],
++        ['send.sgit.ai.answered', 'Questions in Admin that were answered from here'],
++        ['send.sgit.ai.recorder', 'The timeline in Admin records'],
+         ['send.secret.done', 'Step to count after making or opening a secret'],
+         ['sg.obs.off', 'Pause for counting visits'],
+         ['sg.obs.vid', 'Browser number for counting visits'],
+@@ -129,6 +133,7 @@ function browserNotes(counted, identity, tabOnly) {
+         const scoped = /^send\.sgit\.ai\.acct\.[A-Za-z0-9_-]{22}\/(.+)$/.exec(key)
+         if (scoped?.[1] === 'send.sgit.ai.keyring.v1') return 'Keyring for one persona'
+         if (scoped?.[1] === 'send.sgit.ai.removed') return 'Record of items removed from one persona'
++        if (/^send\.sgit\.ai\.rec\.\d+\.[a-z0-9]+$/.test(key)) return 'One visit of a page, for the timeline in Admin'
+         return known.get(key) ?? 'Other entry'
+     }
+     function list(get) {
 diff --git a/website/assets/feedback/button.mjs b/website/assets/feedback/button.mjs
 index 0f6dfb9a5..fbecc82fe 100644
 --- a/website/assets/feedback/button.mjs
@@ -604,6 +630,43 @@ index d9bca6a71..18135b9e6 100644
        ]
      },
      {
+diff --git a/website/lang/pt/keys-device.json b/website/lang/pt/keys-device.json
+index d0a561fe8..3ec5a5baf 100644
+--- a/website/lang/pt/keys-device.json
++++ b/website/lang/pt/keys-device.json
+@@ -29,6 +29,8 @@
+  "Keys and contacts in this tab": "Chaves e contactos neste separador",
+  "Keys and contacts of this persona": "Chaves e contactos desta persona",
+  "Language of the pages": "Língua das páginas",
++ "Messages beside the page: open or closed, and its width": "Mensagens ao lado da página: abertas ou fechadas, e a largura",
++ "Messages is set up": "As Mensagens estão configuradas",
+  "Nobody can bring it back, and we cannot either: we have no copy.": "Ninguém o consegue trazer de volta, nem nós: não temos cópia.",
+  "None": "Nenhuma",
+  "None yet. You can save one only now, in this tab: open \"Save a backup of this key\" below.": "Ainda nenhuma. Só a podes guardar agora, neste separador: abre \"Guardar uma cópia de segurança desta chave\", mais abaixo.",
+@@ -38,6 +40,7 @@
+  "Notice that a persona expired": "Aviso de que uma persona expirou",
+  "Notice that a temporary persona was removed": "Aviso de que uma persona temporária foi removida",
+  "Number at the top, and what was used": "Número no topo, e o que foi usado",
++ "One visit of a page, for the timeline in Admin": "Uma visita a uma página, para a linha do tempo da Administração",
+  "Other entry": "Outra entrada",
+  "Page colours": "Cores da página",
+  "Pages count again, until you pause it once more on What this site counts (/about/privacy/).": "As páginas voltam a contar, até fazeres outra vez pausa em O que este site conta (/about/privacy/).",
+@@ -45,6 +48,7 @@
+  "Personas saved in this browser": "Personas guardadas neste navegador",
+  "Progress towards badges": "Progresso para ganhar distintivos",
+  "Public key chosen for the next send": "Chave pública escolhida para o próximo envio",
++ "Questions in Admin that were answered from here": "Perguntas da Administração respondidas a partir daqui",
+  "Record of items removed from one persona": "Registo de itens retirados de uma persona",
+  "Refresh counts and lists": "Atualizar contagens e listas",
+  "Reminder to finish moving contacts": "Lembrete para terminar a transferência de contactos",
+@@ -69,6 +73,7 @@
+  "The list of 1 file that you sent.": "A lista de 1 ficheiro que enviaste.",
+  "The list of {} files that you sent.": "A lista de {} ficheiros que enviaste.",
+  "The pause of the counting.": "A pausa da contagem.",
++ "The timeline in Admin records": "A linha do tempo da Administração está a gravar",
+  "There is nothing to remove": "Não há nada para tirar",
+  "This browser did not allow a check here.": "Este navegador não deixou verificar o que está aqui.",
+  "This browser did not let us remove all of it. Close every other tab of Send, load this page again, and try once more.": "Este navegador não nos deixou tirar tudo. Fecha todos os outros separadores do Send, carrega esta página outra vez, e tenta de novo.",
 diff --git a/website/pages/admin/decisions/index.html b/website/pages/admin/decisions/index.html
 index 4ab719917..02ece3758 100644
 --- a/website/pages/admin/decisions/index.html

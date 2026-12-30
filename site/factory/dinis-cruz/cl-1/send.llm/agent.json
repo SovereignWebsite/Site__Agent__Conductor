@@ -20,23 +20,23 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. Reading what was built before, for #933",
+  "state": "The drawing and the page for security are there (work/send-933/). No code before the yes of both",
   "waiting_on": [
     {
-      "what": "the joiner review",
-      "who": "cl-1.jml@dinis",
-      "since": "2026-12-30T11:31Z"
-    },
-    {
-      "what": "the licence, and with it push to Issues__Send (comments and pull requests on #933)",
+      "what": "the licence, round open (Licence-to-Operate licences/cl-1.send.llm/gen1/round.json); until then nothing outside this area",
       "who": "cl-1.licence-to-operate@dinis",
       "since": "2026-12-30T11:31Z"
     },
     {
-      "what": "a yes of Dinis that names this agent for a push outside its home",
+      "what": "the drawing for #933, and whose key and whose bill",
       "who": "Dinis Cruz",
-      "since": "2026-12-30T11:31Z"
+      "since": "2026-12-30T11:41Z"
+    },
+    {
+      "what": "the reading of plan-security.md",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T11:43Z"
     }
   ],
-  "updated": "2026-12-30T11:31Z"
+  "updated": "2026-12-30T11:43Z"
 }

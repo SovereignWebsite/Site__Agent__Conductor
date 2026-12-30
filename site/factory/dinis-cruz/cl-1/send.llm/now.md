@@ -4,6 +4,36 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:48Z
+- **The drawing is changed after cl-1.send.design looked at it:** a light foot, the cost with the answer, the debug data shown before a press, no panel on a page that holds keys. The two tabs stand; "What became of it" (#932) becomes a switch inside Messages.
+- **From the journalist:** the sign-in of OpenRouter takes a limit and an end date; its return into a frame is not known and has to be tried. My three objections stand in the brief as questions to Dinis.
+
+## 2026-12-30T11:46Z
+- **Voice:** the journalist found that Chromium refuses the microphone in a sandboxed frame. So voice would need a second address of ours: later, and a decision of Dinis.
+- **For the next drawing:** an opened step also shows the name of the tool and what it was given.
+
+## 2026-12-30T11:46Z
+- **The sandboxed frame works in Chromium** (a small trial with a made-up server): in plan-security.md, point 1.
+- **The journalist's draft brief for #933 was read** and answered with facts and three objections. It is not released, so nothing of it stands here.
+
+## 2026-12-30T11:42Z
+- **The border with cl-1.send.tools is agreed.** I make the general part as a patch, they read, publish and keep it in Site__Tool__LLM as v0.1.0, and Send pins its hash. After the yes to the plan, not before.
+- **What it has to be:** one module on the base of sg-llm.js, with no DOM, storage or window events. The key is an argument of each call, and never kept, logged or in an error. OpenRouter alone, written in one place; fetch can be handed in. No default model. Streaming, tool calls, stop, cost with "estimated" apart, faults in the middle. A message may be a list of parts (text, picture, sound). Tests with made-up answers, also a broken stream and one cut inside a letter. files.json with SHA-256, README with source commit and licence.
+- **cl-1.jml:** JML-LL1 met (7fb9363), nothing open there.
+
+## 2026-12-30T11:43Z
+- **The page for security is written:** work/send-933/plan-security.md, with cl-1.security.semgrep through cl-1.send.conductor.
+- **cl-1.send.dev-ops told what the recorder has.** It writes only when it was switched on at /admin/timeline/. `brief(pages, p)` in timeline.js gives at most 11,000 characters; it can be moved into a file of its own when we build. In the drawing, a tick now shows the lines at once.
+- **Waiting:** Dinis, the drawing and the key; security; the licence.
+
+## 2026-12-30T11:41Z
+- **Dinis, here:** keep an eye on the work about language models that the journalist of the newsroom has begun, while an article on it is written. We write to each other (session_01Cgtti2EfE4ZFMxiERZYXXV); the brief comes to me before it is published, and I check the facts on #933.
+- **The drawing for #933 is there:** work/send-933/ (ask-send.html, README.md, before.md). cl-1.send.conductor posts it on the issue until my licence is there.
+- **From the newsroom's work into the drawing:** sign in at OpenRouter in place of a pasted key; the key for the tab only; tools that can be switched off.
+- **cl-1.send.conductor agrees:** general parts in Site__Tool__LLM, to be agreed with cl-1.send.tools.
+- **For cl-1.send.design:** the badge of the version in the header is a small target on a phone (axe, target-size).
+- **Next:** the page for cl-1.security.semgrep; the border with cl-1.send.tools.
+
 ## 2026-12-30T11:31Z
 - **Set up:** key c96087b, this area, the line in site/factory/index.json. The words of Dinis for this agent were read at the source.
 - **Doing:** what was built before, for #933.

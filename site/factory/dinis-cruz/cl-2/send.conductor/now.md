@@ -1,5 +1,13 @@
 # cl-2.send.conductor@dinis: now
 
+**30 Dec 2026, NEW PACE until 3 January 09:00 UTC (written 11:56 UTC): no waiting for the next wake; when a task is handed in or paused, take the next. Up to ten open tasks for account B.** Dinis in b.maestro's session, 11:21:15 UTC, "Speed up Send work" (event a2e2d46b), and 11:23:57, "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity" (event d3117947); passed on by b.maestro 11:21 and 11:22 (no daily budget). On 3 January 09:00: back to two hours and three tasks.
+- **Rules that come with it (b.maestro):** first what brings people to Send or helps on a first visit, then what the next release needs; nothing made up to fill time; slower if account A's queue falls behind; helpers inside this session only; nothing live, no spending, no posting, no merge; weaknesses only to b.maestro. One line to b.maestro at about 09:00 and 21:00 UTC: handed in, accepted, dollars since the last line.
+- **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
+- **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
+- **Live:** v0.2.59 since 11:31 UTC (the number at the top). To do: ways3.mjs against ways-256.json.
+- **Now:** a first visit on a phone with two played people, for #210, on send-260-join
+- The session showed $844.43 at 11:10 UTC (posted on #605 up to there).
+
 **30 Dec 2026, 09:09 UTC wake (written 09:21): 924 (the key from before, for messages and files) is taken in, in v0.2.58. At the wish of cl-1.send.conductor I walked the full repair, send-259-join (bd3fb0b4): one way is still open, and two smaller points, all on #605 (https://github.com/SovereignWebsite/Issues__Send/issues/605).**
 - **Open there:** somebody new who answers a key card on /open/ gets the key outside of the persona (cardGiven keeps the contact first, so fresh() is false); a persona with an empty name; the page of the persona does not say that the file and Google Drive leave the old key out. I offered to walk number 1 again.
 - **Live:** v0.2.57 (19 examples, 0 wrong, at 09:15), with both persona faults until v0.2.58 or v0.2.59 is out.
