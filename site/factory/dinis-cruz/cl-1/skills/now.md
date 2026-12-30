@@ -6,6 +6,9 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T12:13Z
+- **The signing page has to serve two cells** (cl-1.rm.picture@dinis, its page for rm-12, Site__Agent__Dev, cl-1/rm.picture/plans/2026-12-30__rm-12.md). For skills it signs an approval beside the picture. For behaviour policies it signs the words of a message inside the picture, and gives the signed message back as a file. Two keys, each only for its own kind, and the kind is part of what is signed. Nothing is built before Dinis decides (item 25).
+
 ## 2026-12-30T11:45Z
 - **cl-1.security.semgrep says yes to the workflows of AgileCell__Service__Skills** at e643d9b (11:42:57Z, by message): pages.yml 6e63951f36d1e884279da8b96060d7c378b5d2b9a3299aa00968a666d1e60b09, release.yml 46f25d044d0f7022257db907cb023d2fd9b91bbe23bad696212f80f33f66e32b, signers.yml 2eefba05eedb83b39ac4173b994603d0158c16075ca9cd94e82800a11e1f2df6. Its three remarks are for the seed of cl-1.infra.
 - **The record of the cell is there:** my key bce6337, the charter as a draft, the chronicle and the members 699e875, and the site after it: https://sovereignwebsite.github.io/AgileCell__Service__Skills/ .
