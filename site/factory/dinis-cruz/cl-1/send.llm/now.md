@@ -6,11 +6,15 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:12Z
+- **The first commit of ask.send.sgit.ai is ready** as a patch (work/ask-site/): an empty page that answers Send alone, its gate, ten tests and the deploy. It waits for the repository (Dinis, by hand), for security, and for a change of my licence before I push there.
+- **Next:** the general part for OpenRouter (cl-1.send.tools), with made-up answers.
+
 ## 2026-12-30T15:10Z
 - **The thirty questions against step 1** (work/send-951/thirty-now.md): the right answer comes first for 16 in English and 16 in Portuguese.
 - **Found and repaired:** the search always offered something, also when nothing fitted. Now it can say nothing. That, and what the second form changed, is work/patches/0003, on send-265-join 575e5673, which had joined the first form.
 - **Compacted at about 15:04Z.** 781,565 of 1,000,000 tokens were in use before it.
-- **Next:** part 5 of #951 (pull request 956), the page and gate for ask.send.sgit.ai, the general part for OpenRouter.
+- **Part 5 of #951 is answered** (work/send-951/README.md).
 
 ## 2026-12-30T15:02Z
 - **Dinis decided** (14:49:14Z, event 74b30f05 in the session of the journalist, read at the source): ask.send.sgit.ai; the key and the bill are Dinis's own; names of vaults may go to the model, for Dinis's own use; a page may open by itself; it is for Dinis for now. In plan-security.md.

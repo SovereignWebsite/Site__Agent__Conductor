@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:14Z
+- **Step 2 is licensed** (18a5287, then d06aef7): the public pages of riskmandate.ai, each release with Dinis's yes. The lane is with cl-1.rm.evidence, licensed too. The vault is mine.
+- **Release 1.41.26 is ready and not live:** two dated notes (Microsoft 365, Dropbox), and the retired pack gone from eighteen pages. Local commit 3504a8d2, branch rm-repairs, tree 4e62fbdf; the patch is in rm-27/work/repairs. Waits for Dinis's yes (asked 15:11Z) and for cl-1.security.semgrep. The way back: e20e442d.
+- **The page for Dinis's feedback:** cl-1.rm.site builds it, cl-1.rm.evidence makes the lane. An address of its own, try.riskmandate.ai, is asked of him by cl-1.maestro.
+- **Five folders of runs** have security's yes and come by pull request; then they go in the vault s6u7z8er, hashes compared.
+
 ## 2026-12-30T15:03Z
 - **Version 2 of "Show me first" was played** by the made-up Marta and Teo (cl-1.rm.evidence, Site__Agent__Dev 2146ecc). Marta knows that a number switches nothing off, and believes now that her words do. Neither switched anything off: "tonight", "later". What stops them is the moment, and not understanding.
 - **Version 2 stays** until a person has tried it. The list for version 3: a number *or a word* switches nothing off; the switch before the promise; one thing for today that takes a minute.

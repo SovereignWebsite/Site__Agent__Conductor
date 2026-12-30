@@ -33,9 +33,14 @@
       "since": "2026-12-30T15:02Z"
     }
   ],
-  "updated": "2026-12-30T15:10Z",
+  "updated": "2026-12-30T15:12Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T15:12Z",
+      "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
+    },
     {
       "when": "2026-12-30T15:10Z",
       "text": "Thirty questions of visitors, tried on Ask Send: which get the right answer, and which do not yet",
@@ -55,11 +60,6 @@
       "when": "2026-12-30T12:02Z",
       "text": "The plan of what Ask Send may send out, and what not, read by security",
       "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/plan-security.md"
-    },
-    {
-      "when": "2026-12-30T11:48Z",
-      "text": "A drawing of Ask Send to click, in English and Portuguese. All made up",
-      "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html"
     }
   ]
 }
