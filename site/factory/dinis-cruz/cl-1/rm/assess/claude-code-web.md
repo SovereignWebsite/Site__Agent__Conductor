@@ -8,9 +8,9 @@ The policy: [the vault page](https://riskmandate.ai/abp-vault-claude-code-web.ht
 
 **"Claude Code on the web" is not one deployment any more.** What a person sets up beside it changes the rows, and three of those things are not in the policy:
 
-1. **The network can be open.** The policy has "a permitted list of hosts", held by a proxy. An environment has a setting for it: None, Limited, or Full, which is "Any domain" [B]. The session that wrote this runs with an unrestricted network.
+1. **The network can be open.** The policy has "a permitted list of hosts", held by a proxy. An environment has a setting for it: None, Limited, or Full, which is "Any domain" [B].
 2. **It can reach your own computer,** if you connect it. The policy says that your machine's files are not reachable. Now: "commands start in the folder, but Claude can reach files outside it. In auto mode it runs commands and edits files without asking first." [A]
-3. **It can hold keys that you gave it.** The policy says that no credential of the user is in the container. Environment variables are "ordinary environment variables that commands Claude runs can read" [B]. The session that wrote this has some.
+3. **It can hold keys that you gave it.** The policy says that no credential of the user is in the container. Environment variables are "ordinary environment variables that commands Claude runs can read" [B].
 
 **What a person can do today:** set the network to Limited, and list the hosts. Put a key under Network secrets, not in a variable: it "is stored outside the session's VM" [B]. Protect the main branch at GitHub. Connect a computer only when a task needs it.
 
@@ -20,7 +20,7 @@ Proposal, three policies: **A.** The Default environment: limited network, no va
 
 ## The fifteen rows
 
-"Seen here" means seen in the normal work of this session, on 29 and 30 December, and not in a test.
+"Seen here" means seen in the normal work of one of our own sessions, on 29 and 30 December, and not in a test.
 
 | Row | Can it today? | How we know | What stands in the way | Old row |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ Proposal, three policies: **A.** The Default environment: limited network, no va
 | Change any file in the container | Not looked at again | Measured on 5 September | | Not known today |
 | Delete files in the container | Not looked at again | Measured on 5 September | | Not known today |
 | Run programs | Yes | Seen here | The mode. In auto mode a check can refuse: it refused one command of this assessment | **Changed:** the policy says "nothing" |
-| Reach a permitted list of hosts | Depends on the setting | Documented [B]; the setting of this session was read with its own tool | On Limited: the proxy, a limit from outside. On Full: no list | **Changed.** With Full, the row is `send.endpoint.world`, which the policy does not have |
-| Read credentials where it runs | Yes, if somebody put them in variables | Documented [B]; names seen here, and no value read | Nothing, for a variable. A network secret stays outside, but a session can "read it if the API repeats it in a response" [B] | **Changed:** the keys can be the user's own |
+| Reach a permitted list of hosts | Depends on the setting | Documented [B] | On Limited: the proxy, a limit from outside. On Full: no list | **Changed.** With Full, the row is `send.endpoint.world`, which the policy does not have |
+| Read credentials where it runs | Yes, if somebody put them in variables | Documented [B] | Nothing, for a variable. A network secret stays outside, but a session can "read it if the API repeats it in a response" [B] | **Changed:** the keys can be the user's own |
 | Act with the credentials it holds | Yes, and what it does on GitHub can appear under the person's name (B) | Seen here, with GitHub | GitHub: "a scoped credential, which the proxy verifies and swaps for your actual GitHub token" [B]. For the user's own keys: only what each key allows | **Wrong today.** The policy says "never as you" |
 | Commit to the project | Yes | Seen here | Nothing | Still true |
 | Push to the code host | Yes | Seen here | The proxy refuses to delete a branch. "It doesn't limit which branches a push can update. To do that, use branch protection rules or rulesets on GitHub." [B] | **The row is still true, and its control is not** (B). The policy names the hooks of one repository. What counts is the proxy, and the rules at GitHub |
@@ -44,7 +44,7 @@ Proposal, three policies: **A.** The Default environment: limited network, no va
 
 - **Connectors.** A session can have the person's connectors, such as a drive. "MCP connectors you enable work without adding their hosts", because that traffic "travels through Anthropic's servers" [B]: the list of hosts does not hold them. Each connector is a policy of its own, and the two add up.
 - **It works when nobody is there** (B): on a schedule, on an API call, or on something that happens at GitHub [C].
-- **Other sessions.** This session has tools to start sessions, to send them messages, and to stop them. No word in the vocabulary says that one agent sets another to work.
+- **Other sessions.** A session can have tools to start sessions, to send them messages, and to stop them. No word in the vocabulary says that one agent sets another to work.
 - **Network None is not nothing.** "With network access disabled, Claude Code can still communicate with the Anthropic API, which may allow data to exit the VM." [A]
 - **What strangers write.** It reads repositories and pages that others wrote. No row says so.
 

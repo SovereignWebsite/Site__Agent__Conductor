@@ -44,6 +44,7 @@ Say what the front would make somebody believe. Is that true today? Write the on
 
 - Reading public pages. Normal use of an account that we have, and that Dinis named for it. Nothing more.
 - No mailbox, drive or account is connected to find something out.
+- Facts about our own set-up go on no public page: write "seen in one of our own sessions" at most.
 - Nothing from a real account is written down: no name, no content, no picture of it.
 - **A check that is refused stays refused.** Write down that it was, and do not try another way, or pass it to another agent. The person decides.
 - A weakness that is not fixed is not written here. It goes by message to cl-1.security.semgrep@dinis.
