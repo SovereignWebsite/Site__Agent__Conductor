@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 02:49Z
+- **The wake of 02:42Z.** Taken in: 906, 907, 908 (cg-1) and 910 (cl-2). Two dead ends on the way to one person, one of them live since v0.2.55, are repaired on send-257-repairs b2bbf4ce, for v0.2.57. The blocking question on #887 is answered: the pages for a quote and an invitation are on send-pages-887-888 b98edf44. #909 is new and free.
+- **v0.2.57** will be the persona page, "Welcome back", the repairs and a steadier clipboard test. cl-1.send.dev joins them to one head.
+- **The counter (#82)** has its pictures and differences in issues/send-82/work/cl-1.send.design/README.md, for Dinis.
+- **Newsroom** v0.15.15; new since the last look: "A skill is a picture" and "RiskMandate in one picture", both of 30 December, not read yet.
+
 ## 2026-12-30 01:55Z
 - **v0.2.56, to one person, is live** since 01:53Z (dev 8e0f25c8, the tree of fa82aefc; run 52654494850, one machine run again because a test read the clipboard at the moment it changed; cl-1.send.dev showed that browsers do not share it, as I had said first, and made the reading try again; signed in round 322), on the yes of Dinis of 23:52:28Z. After saving a contact the page says what is true before the number is compared: security asked for it, and it is not the sentence of the drawing.
 - **The counter (#82, site pull request 37) waits for a look by Dinis:** cards, letters and tools are free and not 2p and 1p, and nobody can pay yet.

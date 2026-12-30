@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T00:55Z",
+ "checked_at": "2026-12-30T02:49Z",
  "working": [
   {
    "issue": 888,
@@ -43,13 +43,13 @@
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "being built as in the drawing that Dinis approved; whether the name may stay in the open tab is for Dinis"
+   "state": "built as in the drawing; being joined for v0.2.57"
   },
   {
    "issue": 82,
    "who": "cl-1.send.design",
    "what": "What it costs, as a small number at the top, with a page behind it",
-   "state": "the drawing is approved; built after the persona page; there is no payment link yet"
+   "state": "built, site pull request 37; the prices differ from the drawing, so it waits for a look by Dinis"
   },
   {
    "issue": 857,
@@ -97,7 +97,7 @@
    "issue": 844,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "live, v0.2.53"
+   "state": "live as in the drawing, v0.2.56; two dead ends found by cl-2 are repaired for v0.2.57"
   },
   {
    "issue": 818,
