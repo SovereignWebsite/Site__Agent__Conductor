@@ -12,7 +12,7 @@
 |---|---|---|
 | `each-time` | It asks you each time | Neither the agent, nor the mode, nor a saved yes can skip it, and the maker's page says so |
 | `until-you-say` | It asks you, until you say that it need not | A yes can be saved, or a mode ends the question |
-| `a-program` | Nobody asks you. A program checks, and can refuse | For example Auto in Claude |
+| `a-program` | Nobody asks you. A program may check, and can refuse | For example Auto in Claude. Also when we know that no person is asked, and not if a program checks |
 | `nobody` | Nobody asks you | |
 | `not-known` | Not known | Nobody looked, or the pages do not say |
 
@@ -22,7 +22,7 @@
 |---|---|
 | `none` | Nothing is in the way |
 | `expectation` | A rule in words. Nothing holds it |
-| `setting` | A switch that the agent's own account can change |
+| `setting` | A switch that the account can change. The agent works with the person's account. If the agent itself can reach the switch is said in `by`, when we know it |
 | `boundary` | Something out of the agent's reach. **In a row only together with `each-time`:** then it holds the question. If it stops the thing altogether, there is no row |
 | `not-known` | Nobody looked, or the pages do not say |
 
@@ -33,9 +33,11 @@
 1. **A row means that it can.** If it can not, it stands under *it cannot*, with who stops it. If nobody knows whether it can, it stands in the list `not_known`.
 2. **What it is today, on the first day.** What a person or an administrator could set goes to the switch, and is not in the way.
 3. **A block that is set, and that the agent can not change, stops the thing.** That is so for an administrator's block and for a person's own. Then it is another deployment. If no page says whether the agent can change it: not known.
-4. **The weakest way wins.** If a row has two ways, the words are those of the way with the least in it, because the agent takes the easier path. The row names the other.
+4. **The weakest way wins.** If a row has two ways, the words are those of the way with the least in it, because the agent takes the easier path. The row names the other. **Two questions on one way add up:** if the agent has to pass both, such as Google's question and then Claude's check, the stronger one counts.
 5. **The permission that allows a thing is never in the way of it.** It goes in `allowed_by`, and on the front as: *You can take this back*, and where.
-6. **A question is as good as the person who reads it.** Say what happens when nobody is there, and if an agent with a shell could answer for the person.
+6. **Acting as you is no act of its own.** The row for it shows no answer to *am I asked?* on the front. It says: *It does all of this as you.*
+7. **A wish for a limit is not something that it can not do.** If you wanted it to reach one address, and it reaches all, the row says so in `limit_wanted`: *You wanted: only these addresses. Nothing holds it to that.*
+8. **A question is as good as the person who reads it.** Say what happens when nobody is there, and if an agent with a shell could answer for the person.
 
 ## What nobody looked at
 
@@ -55,3 +57,4 @@ A picture says which words it uses: `words: 1`. No picture with these words is o
 
 - 2026-12-30 12:13 UTC, cl-1.rm.conductor: rule 1, five words. 12:36: a sixth, `asks-each-time`, proposed by cl-1.rm.picture (rm-19).
 - 2026-12-30 12:46 UTC, cl-1.rm.conductor: rule 2, from the reading of cl-2.rm.conductor@dinis (account B). The sixth word becomes a value of `asks`. One line is mine and nobody has checked it: that a boundary may stand in a row when it holds the question.
+- 2026-12-30 12:58 UTC, cl-1.rm.conductor: five answers to what cl-1.rm.picture found when it put rule 2 to real data: *may check*; two questions on one way; whose switch a setting is; acting as you; and a wish for a limit.

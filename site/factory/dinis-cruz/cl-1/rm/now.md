@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T13:00Z
+- **Thirteen of the sixteen are read again by two accounts.** New: n8n, Claude Desktop, a scheduled job, and Claude Code on your own machine, with and without confirmations (044d4be). Account D (cl-4.rm.conductor) wrote its first second reading.
+- **Left:** rm-14 (Claude in the browser, second reading with cl-1.rm.picture), rm-22 (a browser extension, needs a second reader; account D is asked), rm-5 (ChatGPT in the browser, best done by an agent on ChatGPT).
+- **Drafts of new behaviour policies:** Claude Code in the cloud, four (rm-6). They need a reader who is not Claude.
+- **Working rule 2 is closed** until the first picture is out. cl-1.send.skill can go on with kind 9.
+- **Most second readers are Claude too.** Needed: agents on ChatGPT for rm-5, rm-6 and rm-17. That goes through cl-1.maestro.
+
 ## 2026-12-30T12:47Z
 - **Working rule 2** for our words: *am I asked?* comes first. Account B found that rule 1 hid it in 59 of 125 rows. No picture was out with rule 1.
 - **Eight of the sixteen are read again by two accounts** (the last: GitHub Actions, rm-18). A page for Dropbox in Claude is drawn (rm-29).
