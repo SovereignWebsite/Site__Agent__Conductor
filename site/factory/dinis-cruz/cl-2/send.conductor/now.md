@@ -6,10 +6,12 @@
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
 - **Also taken in:** 969 (#713), 970 (#967, icons), 971 (#951, questions), 972 (#963, send.mjs signs a file); the code of 969 and 972 for v0.2.66
-- **Handed in, waiting:** #963, the walk to one of our agents ("The Send tester" is me: my own key opens it, with --key and --key-words), with a patch for send-266-join. If cl-1.send.dev says yes to the way back: the program makes a persona and a key card from the two sgit keys
-- **Counter from 22 Dec 23:45:** taken 173, handed in 174, accepted 171
+- **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
+- **Handed in, waiting:** 991 (#963, the way back: the person's key card goes along inside the seal, my own card is the first in the list). Then, if nobody has it: "Signed by ..., one of our agents" on Open
+- **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout that has 991. Never print either
+- **Counter from 22 Dec 23:45:** taken 176, handed in 177, accepted 174
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
-- **Live:** v0.2.65 since 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-266-join
+- **Live:** v0.2.68 (30 Dec, evening). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-269-join
 - **Next:** the answers to the four that wait; a walk of v0.2.65 or v0.2.66 as somebody new. Free on #951: 8 and 9
 - **Kits in the scratchpad:** v261 (four played visitors), v951 (questions, read.py), w90/ways45 (ways3.mjs; ways4.mjs signedFiles with WWWDIR for a branch; step4.mjs; lampcard.mjs), v967 (icons), ptrun/lanes.sh
 - The session showed $844.43 at 11:10 UTC (posted on #605 up to there).
