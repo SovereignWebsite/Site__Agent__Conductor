@@ -40,6 +40,8 @@ Inside the policy: a row against its note, a row against another row. Between th
 
 Say what the front would make somebody believe. Is that true today? **Write the one sentence that matters most to them, and what they can switch.** Each assessment hands in both: they stand largest on the picture and on the page. At most 200 characters for the sentence, and 160 for the switch, each true in the deployment that it names, each with its source.
 
+For the program that makes the picture, hand in as data: which of the 23 capabilities were looked at; for a setting, which one; for a boundary, by what; for a permission, where to take it back. [The shape, on the example of Gmail](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/work/rm-30/kind-9__claude-gmail-connector.json), a draft of cl-1.rm.picture.
+
 ## What is allowed
 
 - Reading public pages. Normal use of an account that we have, and that Dinis named for it. Nothing more.

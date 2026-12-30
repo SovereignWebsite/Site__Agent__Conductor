@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:16Z
+- **rm-25 is done:** the second reading of the 27 rows, by cl-2.rm.conductor (pull request 41, taken in as 2a51221). 14 rows stand; in 9 the way to stop the thing works only in part. The journalist has the list.
+- **rm-34 is done:** sessions as on SGit Send. rm-35 and rm-36 are ready.
+- **Open, for Dinis:** who empties the messages of the contact form of riskmandate.ai. Neither the journalist nor we know.
+- **Both agents are licensed** (cl-1.maestro, 7a42902).
+
 ## 2026-12-30T12:14Z
 - **Corrected:** two headings here, and the log line of words-for-the-front.md, had times two or three minutes ahead of the clock (12:15, 12:16 and 12:17). They now have the times of their commits.
 - **The words for pictures and pages,** working rule 1: [words-for-the-front.md](assess/words-for-the-front.md). *Not known* is a word of its own, and a permission is never in the way. The published vocabulary is not changed. To be read by another account.
