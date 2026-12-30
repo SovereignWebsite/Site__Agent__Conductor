@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The plan for a persona that lives only in Google Drive is written, and waits for security and for Dinis. Nothing of it is built.",
+  "state": "A persona in Google Drive that keeps itself in step is built as a trial, and waits for its release. The plan for a persona that lives only there waits for Dinis.",
   "waiting_on": [
     {
       "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
@@ -54,12 +54,12 @@
       "since": "2026-12-30T14:16Z"
     },
     {
-      "what": "reading the plan of #968, the closed pages above all",
+      "what": "reading send-269-step 1dcd94fa",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-30T18:51Z"
+      "since": "2026-12-30T19:03Z"
     }
   ],
-  "updated": "2026-12-30T18:51Z",
+  "updated": "2026-12-30T19:03Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {
