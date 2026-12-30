@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:38Z
+- **The first public debrief of a real try** is read by cl-1.rm.evidence (Site__Agent__Dev 1899dcb; Dinis made what he pastes there public, event 3ed1d1d0, 15:31:57Z). What we take from it: start from the job; *not needed for this job* is not *never*; and an exception has a form of its own: this one thing, this one time, the rest stays, then back.
+- **Picture A, version 4, "One job"** (a168b345b0bf), is on the page rm/try/. Not tried yet. Debriefs go to cl-1.rm.evidence, and the page says so.
+- **Who takes what:** the behaviour policy as a picture and the licence, cl-1.rm.picture; a page for it, cl-1.rm.site, after the page of the lane; the data, the review and the tests for each release, cl-1.rm.evidence.
+
 ## 2026-12-30T15:28Z
 - **Release 1.41.26 of riskmandate.ai is live,** f4691d03, on Dinis's word of 15:25:49Z (event 52b68288-060a-48d8-8f28-dc4f474efb71: "Put 1.41.26 live"), read by cl-1.security.semgrep at the same tree. The live pages that were changed are the same as the commit, byte for byte. The way back: revert it; dev was e20e442d.
 - **Dinis tries picture B in ChatGPT now.** His debriefs go to cl-1.rm.evidence from here on, to keep the context of this session (he asked, 15:27Z). It sends me what it concludes.
