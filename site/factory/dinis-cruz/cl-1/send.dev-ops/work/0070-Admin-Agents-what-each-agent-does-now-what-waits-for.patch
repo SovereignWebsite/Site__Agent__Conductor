@@ -1,0 +1,79 @@
+From 7cddc128f001f4d1baf542433cc525768ae070f2 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 12:36:49 +0000
+Subject: [PATCH] Admin, Agents: what each agent does now, what waits for
+ Dinis, what is done, and how old that is
+
+Asked for by cl-1.send.conductor, for Dinis's words of 30 December 2026 that agents use Admin
+to report work and to talk with him. The words come from each agent's own agent.json, so a
+field of another form is left out alone, and the rest of the page stays.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_admin.mjs        | 7 +++++++
+ website/assets/admin.css    | 1 +
+ website/assets/app/admin.js | 9 ++++++++-
+ 3 files changed, 16 insertions(+), 1 deletion(-)
+
+diff --git a/tests/test_admin.mjs b/tests/test_admin.mjs
+index 7ab953e44..212c12271 100644
+--- a/tests/test_admin.mjs
++++ b/tests/test_admin.mjs
+@@ -69,6 +69,13 @@ describe('Admin', { concurrency: 3 }, () => {
+             const text = await page.innerText('main'); assert.doesNotMatch(text, /Yes, number|session_|Copy these words|Open the session/, at); assert.equal(await page.locator('a[href*="claude.ai"]').count(), 0, at); assert.deepEqual(v.sent.filter(r => !r.startsWith('GET') && !r.includes('/append/write/')), []); await v.context.close()
+         }
+     })
++    test('what each agent says about itself: now, what waits for Dinis, what is done and how old it is; and a field of another form is left out alone', async () => {
++        const back = min => new Date(Date.now() - min * 60000).toISOString().slice(0, 16) + 'Z', all = files()['agents/agents.json'], [one, two] = all.accounts[0].agents
++        Object.assign(one, { now: 'It builds <b>x</b>', updated: back(180), waits_for_dinis: [{ what: 'A made-up yes', since: back(60 * 24 * 3) }, { what: 5 }], done: [{ when: back(30), text: 'A page is live', url: 'https://send.sgit.ai/keys/' }, { text: 'No date', url: 'https://stranger.example/' }] }); Object.assign(two, { now: 'turned \u202e', updated: 'yesterday', waits_for_dinis: 'x', done: [null] })
++        const v = await open('/admin/agents/', { answer: { 'agents/agents.json': all } }), { page } = v; await page.waitForSelector('.a-list li'); const card = n => page.locator('#data > section').first().locator('> .a-list > li').nth(n); await card(0).locator('details summary').click()
++        assert.match(await card(0).innerText(), /Now: It builds <b>x<\/b>\s+Waits for you:\s+A made-up yes, asked 3 days ago\s+[^]*Done lately \(2\)\s+A page is live send\.sgit\.ai\/keys\/ 3[01] minutes ago\s+No date\s+It said this 3 hours ago/); assert.equal(await card(0).locator('a').count(), 1); assert.match(await card(1).innerText(), /^x\.two waits\s+Rests$/)
++        await look(page, 'admin-agents-said'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('a file of another form is refused whole: a wrong type, a missing field, too long, letters that turn the text, too large, not JSON', async () => {
+         const of = put({}).answer['decisions/decisions.json'], bad = { type: put({ title: 5 }), object: put({ why: { toString: 1 } }), missing: put({ why: undefined }), issue: put({ issues: ['7'] }), list: put({ context: 'one' }), long: put({ title: 'a'.repeat(301) }), turned: put({ title: 'Say \u202eon' }), hidden: put({ title: 'a\u0007b' }), link: put({}, { review: [{ title: 'x', text: 'y', ask: 'z', issue: 1, links: [['a', 'b', 'c']] }] }), time: put({}, { checked_at: '<b>' }), large: put({}, { more: 'x'.repeat(200001) }), many: put({}, { waiting: Array(201).fill(of.waiting[0]) }), nothing: { answer: { 'decisions/decisions.json': null } } }
+         for (const [name, options] of Object.entries(bad)) { if (options.answer['decisions/decisions.json'] === null) options.answer['decisions/decisions.json'] = [null]; const v = await open('/admin/decisions/', options); await v.page.waitForSelector('[role=alert]'); assert.match(await v.page.innerText('#data'), /This did not load/, name); assert.equal(await v.page.locator('.a-card').count(), 0, name); assert.deepEqual(v.faults, [], name); await v.context.close() }
+diff --git a/website/assets/admin.css b/website/assets/admin.css
+index 4c937c02a..7135f2e52 100644
+--- a/website/assets/admin.css
++++ b/website/assets/admin.css
+@@ -17,6 +17,7 @@
+ .a-card h3,.a-list h2,.a-list h3{margin:0;font-size:1.12rem;letter-spacing:-.01em;line-height:1.35}.a-card p,.a-card ul,.a-list p{margin:0}.a-card blockquote{margin:0;padding:10px 14px;border-left:4px solid var(--sg-accent);background:var(--sg-tint);border-radius:6px}
+ #data,.a-list,.a-list li,.a-card{grid-template-columns:minmax(0,1fr)}#data{display:grid;gap:26px}.a-from{margin:0;overflow-wrap:anywhere}#data section{gap:14px}#data section>p{margin:0}.a-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+ .a-list li{display:grid;gap:6px;margin:0;background:var(--sg-panel);border:1px solid var(--sg-border);border-radius:15px;padding:16px 18px;overflow-wrap:anywhere}
++.a-list .a-own ul{list-style:disc;margin:4px 0 0;padding-left:1.3em;display:grid;gap:4px}.a-list .a-own li{display:list-item;background:none;border:0;border-radius:0;padding:0}.a-waits{border-left:4px solid var(--sg-amber);padding-left:12px}.a-own>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--sg-accent);font-weight:650}
+ .a-do{display:flex}.a-said{border-left:4px solid var(--sg-accent);padding-left:12px;font-weight:650}
+ .a-state{display:inline-block;padding:1px 9px;border-radius:8px;border:1px solid var(--sg-control-border);font-size:.88rem;font-weight:600}.a-state[data-state=works]{background:var(--sg-tint);border-color:var(--sg-accent)}
+ .a-page summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650}
+diff --git a/website/assets/app/admin.js b/website/assets/app/admin.js
+index 08a8104fe..fea7730b9 100644
+--- a/website/assets/app/admin.js
++++ b/website/assets/app/admin.js
+@@ -28,6 +28,10 @@ const FORMS = {
+     numbers: has({ v: x => x === 1, checked_at: maybe(time), numbers: all(has({ name: SHORT, meaning: LONG, today: LONG, issue, weeks: all(has({ week: time, value: count }), 600) })) })
+ }
+ 
++/** What an agent says about itself: it comes from its own agent.json, by many hands. So a field of another form is left out alone, and the rest of the page stays. */
++const said = g => ({ now: LONG(g.now) && g.now, updated: time(g.updated) && g.updated, waits: (Array.isArray(g.waits_for_dinis) ? g.waits_for_dinis : []).slice(0, 5).filter(has({ what: LONG })), done: (Array.isArray(g.done) ? g.done : []).slice(0, 5).filter(has({ text: LONG })) })
++/** How long ago, in words. */
++function ago(stamp) { const m = Math.max(0, Math.round((Date.now() - new Date(stamp.replace('Z', ':00Z'))) / 60000)), h = Math.round(m / 60), d = Math.round(h / 24); return m < 2 ? 'just now' : m < 90 ? `${m} minutes ago` : h < 36 ? `${h} hours ago` : `${d} days ago` }
+ /** An address that this page may link to, or null. */
+ const safe = href => { try { const u = new URL(href); return u.protocol === 'https:' && !u.port && !u.username && !u.password && !u.search && !u.hash && Object.hasOwn(PLACES, u.host) && PLACES[u.host].test(u.pathname) ? u.href : null } catch { return null } }
+ const brief = href => href.replace(/^https:\/\//, '').replace(/^([^/]+)\/.{24,}\/([^/]+)\/?$/, '$1/.../$2')
+@@ -81,7 +85,10 @@ const draw = {
+     },
+     status: d => [from(d), el('ul', { className: 'a-list' }, ...d.working.map(w => el('li', {}, el('h2', {}, w.what), el('p', {}, ...lines(w.state)), el('small', {}, w.who, ' · ', ...issues([w.issue])), ask(w.who, null, 'Write to them', true))))],
+     agents(d) {
+-        const said = g => g.state !== undefined && el('span', { className: 'a-state', 'data-state': g.state }, Object.hasOwn(d.states, g.state) ? d.states[g.state] : g.state), them = all => el('ul', { className: 'a-list' }, ...all.map(g => el('li', {}, el('h3', {}, g.name, ' ', said(g)), el('p', {}, ...lines(g.does)), ask(g.name, null, 'Write to them', true))))
++        const state = g => g.state !== undefined && el('span', { className: 'a-state', 'data-state': g.state }, Object.hasOwn(d.states, g.state) ? d.states[g.state] : g.state), them = all => el('ul', { className: 'a-list' }, ...all.map(g => { const s = said(g); return el('li', {}, el('h3', {}, g.name, ' ', state(g)), el('p', {}, ...lines(g.does)), s.now && el('p', {}, el('b', {}, 'Now: '), ...lines(s.now)),
++            s.waits.length > 0 && el('div', { className: 'a-own a-waits' }, el('b', {}, 'Waits for you:'), el('ul', {}, ...s.waits.map(w => el('li', {}, ...lines(w.what), time(w.since) && el('small', {}, `, asked ${ago(w.since)}`))))),
++            s.done.length > 0 && el('details', { className: 'a-own' }, el('summary', {}, `Done lately (${s.done.length})`), el('ul', {}, ...s.done.map(x => el('li', {}, ...lines(x.text), ...safe(x.url) ? [' ', el('a', { href: safe(x.url) }, brief(safe(x.url)))] : [], time(x.when) && el('small', {}, ` ${ago(x.when)}`))))),
++            s.updated && el('small', { className: Date.now() - new Date(s.updated.replace('Z', ':00Z')) > 2 * DAY ? 'a-old' : '' }, `It said this ${ago(s.updated)}`), ask(g.name, null, 'Write to them', true)) }))
+         return [from(d), ...d.accounts.map(a => el('section', {}, el('h2', {}, a.name), el('p', {}, [a.ai, a.job].filter(Boolean).join('. ')), them(a.agents))), el('section', {}, el('h2', {}, 'Who helps'), them(d.helpers))]
+     },
+     numbers: d => [from(d), el('ul', { className: 'a-list' }, ...d.numbers.map(n => { const w = n.weeks.at(-1); return el('li', {}, el('h2', {}, n.name), el('p', {}, n.meaning), el('strong', {}, w ? `${w.value} in the week of ${w.week}` : 'No number yet'), !w && el('p', {}, n.today), el('small', {}, ...issues([n.issue]))) }))]
+-- 
+2.43.0
+

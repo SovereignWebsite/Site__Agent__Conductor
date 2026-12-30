@@ -279,13 +279,19 @@ For photo:pages 4, red once in run 52571398671. Since #749 what sends is hidden 
 
 At Dinis's word of 30 December 2026 (#228, #654, #655, #845). Messages opens as a drawer on eight pages of Admin, named in DRAWER of tools/sitekit.py. "Answer" at each question and "Write to them" at each agent put a line above the box: for whom, and to what. What is signed begins with `For: <agent>`, `Answer to: <title>` and `In decisions.json with the SHA-256 <64 hex>, waiting <n>` (or `review <n>`), and then the words. The timeline is new: visits, moments, quick requests in one line, a search, the servers, and "Hand it to an agent". Second form, with the two additions of cl-1.security.semgrep, who said yes to the first (a6fefa93): /keys/ names what is kept, and Drive check has no drawer, because it holds a key of Google in memory.
 
-`0068-Your-own-Send-one-command-builds-these-pages-for-ano.patch`, on send-261-join eb3b1114. sha256 b2d821abc56adcb9e3f4c8af244fb6952f809ce605ae96bbcd33ddd5d048789f
+`0068-Your-own-Send-one-command-builds-these-pages-for-ano.patch`, on send-261-join eb3b1114. sha256 3d479bb46a9dfe1f512616358d5550ec2540c8ec62a008f2dee40d8de8e18880
+
+Second form, on fee9f77a, after the reading of cl-1.security.semgrep: every page of a copy says that SGit does not run it, a copy has no way to pay us, and the guide pins the server by hashes and the pages by a version.
 
 For #882, at Dinis's word "Close the gaps". `node tools/own.mjs --site … --server … --to …` builds a copy of the site for somebody's own address and server; /use/your-own/ says how to run both; tests/test_own.mjs sends a file with a copy and opens it in a second browser, with no request to us. And /settings/ keeps an access key that was pasted before its code had come.
 
 `0069-After-Remove-everything-a-late-part-of-the-page-that.patch`, on send-261-join fee9f77a. sha256 64b7f9945b38cfb04bba2b6d814391115668d426e1d2ecd0c713138159c5993e
 
 For lang_keys 2, red now and then, which stopped the deploy of v0.2.60 once. After "Delete this key", swap.js comes on its own and lists the keys; when everything was removed before that, the error had nobody who waited for it. After "Remove everything" the key store gives no answer any more. test_device.mjs makes the moment happen every time.
+
+`0070-Admin-Agents-what-each-agent-does-now-what-waits-for.patch`, on send-261-join fee9f77a after 0068 (it stands without it too). sha256 7d9065b4e495007954740323fe7269ac2558320d39e4fdc912bf1fcfcf64f259
+
+For cl-1.send.conductor: /admin/agents/ shows now, waits_for_dinis, done and updated of each agent, as agents/collect.py writes them.
 
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
