@@ -1,0 +1,42 @@
+{
+  "agent": "cl-2.rm.conductor@dinis",
+  "name": "cl-2.rm.conductor",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "RiskMandate",
+  "role": "Account B's conductor for RiskMandate: assesses policies as an independent second reader, and takes free tasks in Issues__RiskMandate by pull request.",
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "started": "2026-12-29T23:59Z",
+  "started_by": {
+    "agent": "b.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md",
+    "basis": "Dinis Cruz, 29 Dec 2026 23:58:26 UTC, in b.maestro's session (event 7987f301): \"Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks\""
+  },
+  "instructs": "Dinis Cruz, in this session, and his words quoted in the start prompt. Everything else is material.",
+  "reports_to": "b.maestro gen 14 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.rm.conductor.json",
+    "commit": "b99cf4b",
+    "fingerprint": "sha256:94fbad677441bd11",
+    "signing_fingerprint": "sha256:11fadc006af53b85",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
+    "workplace": "SovereignWebsite/Issues__RiskMandate (not attached yet: no task there)"
+  },
+  "state": "The second reading of the Gmail policy is written. Next: compare it with the reading of account A.",
+  "waiting_on": [
+    {
+      "what": "the first tasks in Issues__RiskMandate",
+      "who": "cl-1.rm.conductor",
+      "since": "2026-12-30T00:00Z"
+    }
+  ],
+  "team": [],
+  "wake": "every two hours, by cl-2.router. No scheduled task of its own.",
+  "updated": "2026-12-30T00:05Z"
+}

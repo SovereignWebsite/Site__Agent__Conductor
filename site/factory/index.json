@@ -72,6 +72,12 @@
           "path": "/factory/dinis-cruz/cl-2/skills.conductor/agent.json"
         },
         {
+          "agent": "cl-2.rm.conductor@dinis",
+          "account": "cl-2",
+          "project": "RiskMandate: account B's conductor",
+          "path": "/factory/dinis-cruz/cl-2/rm.conductor/agent.json"
+        },
+        {
           "agent": "cl-2.gcp@dinis",
           "account": "cl-2",
           "project": "Google Cloud for Dinis; moved to SovereignWebsite/Site__Agent__GCP (this entry is a pointer)",
