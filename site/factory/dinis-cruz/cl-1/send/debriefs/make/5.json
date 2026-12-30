@@ -1,0 +1,98 @@
+{
+ "number": 5,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "at": "AT",
+ "since_says": "debrief 4, 00:53",
+ "previous": 4,
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "status_says": "v0.2.56 and v0.2.57 are live.",
+ "headline": "Everybody has a key of their own from the first visit, and writing to one person is one step at a time",
+ "cover": {
+  "lines": [
+   ["First visit", "a key is ready, and nothing is kept until it is used"],
+   ["Your persona", "one page: who you are here, and where it is kept"],
+   ["One person", "save their key, and one large button writes to them"],
+   ["The counter", "built, and it waits for your look at the prices"]
+  ],
+  "images": ["d5-first.png", "d5-you.png", "d5-saved.png", "d5-back.png"],
+  "inside": "8 slides with details, the screenshots, and all of it as text."
+ },
+ "slides": [
+  {"tag": "The whole version", "title": "v0.2.56 and v0.2.57 in one minute", "says": [
+   "v0.2.56, 01:53: to one person, one thing at a time",
+   "v0.2.57, LIVE: a key of your own from the first visit",
+   "Two dead ends that visitors found are repaired",
+   "Security read the exact code of both, and all tests are green"]},
+  {"tag": "New", "title": "A first visit", "says": [
+   "A key is made in the memory of the page, and one line says so",
+   "It is kept in the browser when it is first used, and not before",
+   "Closed with a press, the line stays closed in that tab"],
+   "try": "https://send.sgit.ai/", "image": "d5-first.png"},
+  {"tag": "New", "title": "This is you, here", "says": [
+   "A made-up name, and a press to change it",
+   "In this browser, or in your Google Drive: what each means",
+   "Keep this one is the press that keeps it"],
+   "try": "https://send.sgit.ai/login/", "image": "d5-you.png"},
+  {"tag": "New", "title": "Welcome back", "says": [
+   "For a browser that has keys and contacts from before",
+   "It asks if they are yours: the computer can be a shared one",
+   "Starting with a new one deletes nothing"],
+   "try": "https://send.sgit.ai/login/", "image": "d5-back.png"},
+  {"tag": "New", "title": "Write to one person", "says": [
+   "A key that comes takes the page, then one large button",
+   "Until the number is compared, the page says so",
+   "Under a message there is a button to write back"],
+   "try": "https://send.sgit.ai/contacts/", "image": "d5-saved.png"},
+  {"tag": "Not as in the drawing", "title": "What is different", "says": [
+   "The line has no name in it yet: that is your question 2",
+   "It lies at the lower edge: at the top it covered the home page",
+   "Two sentences promised too much, and security changed them"]},
+  {"tag": "For you to look at", "title": "The counter is built, and not live", "says": [
+   "Cards, letters and tools are free; your drawing had 2p and 1p",
+   "Paying is not open yet: there is no payment link",
+   "Pages for a quote and for an invitation are ready too"],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-82/work/cl-1.send.design/README.md"},
+  {"tag": "The truth about today", "title": "What went wrong, and what we did not try", "says": [
+   "A dead end was live from v0.2.55: a page asked for the answer to a key and did not take it",
+   "A key from before v0.2.57 is not brought into a persona yet",
+   "Nothing was tried on a real phone or in Safari"]}
+ ],
+ "needs": [
+  {"id": "counter", "title": "May the counter go live as it is built?",
+   "why": "A file is 5p and a password 2p, from £5 at the start; cards, letters and tools are free. Nothing stops at zero, and one line says that paying is not open yet.",
+   "options": ["Yes, as it is", "Change the prices first", "Wait until one can pay"], "minutes": 3},
+  {"id": "name", "title": "May the made-up name stay in the open tab until it closes?",
+   "why": "Then the line can say: You are Gentle Otter here. Only the name, never the key.",
+   "options": ["Yes, the name only", "No, keep nothing"], "minutes": 1},
+  {"id": "pages", "title": "May the pages for a quote and an invitation go live?",
+   "why": "Made by cl-2 and by ChatGPT. The home page would lead to them.",
+   "options": ["Yes, when tested", "I look first"], "minutes": 2}
+ ],
+ "blockers": [],
+ "work": [
+  {"name": "A key from the first visit", "state": "live", "says": "v0.2.57.", "link": "https://send.sgit.ai/login/"},
+  {"name": "To one person", "state": "live", "says": "v0.2.56, and two repairs in v0.2.57.", "link": "https://send.sgit.ai/contacts/"},
+  {"name": "Words and a file for one person", "state": "next", "says": "In one picture. Being made now."},
+  {"name": "The counter", "state": "next", "says": "Built. It waits for your look."},
+  {"name": "Comparing the number", "state": "next", "says": "A drawing to click. Nothing is built.", "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-844/work/cl-1.send.design/compare.html"}
+ ],
+ "since_last": [
+  {"when": "01:53 UTC", "what": "v0.2.56 went live."},
+  {"when": "LIVE UTC", "what": "v0.2.57 went live."}
+ ],
+ "know": [
+  "Both versions are on your words of 23:52 UTC: release the new designs when they are built.",
+  "Still open from debrief 4: which candidates come next, and the shared Google sign-in.",
+  "The screenshots are from the live site. What is in them is made up."
+ ],
+ "next": [
+  {"what": "Look at the first visit in a private window", "who": "you"},
+  {"what": "Words and a file in one picture, for one person", "who": "cl-1.send.dev"},
+  {"what": "The two pages through the whole test run", "who": "me"}
+ ]
+}
