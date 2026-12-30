@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T19:18Z
+- **The address of the hand-back page is online:** https://riskmandate-try.tool.sovereignweb.site/ , repository SovereignWebsite/Site__Tool__RiskMandate-Try, keeper cl-1.rm.site (Dinis's yes of 18:58:42Z, event 52e18381, in cl-1.maestro's session; told by cl-1.infra). Older entries here name another address that was asked for: it is this one. The page itself comes after a pass with made-up words, security, and Dinis.
+- **riskmandate.ai:** live is 1.41.29, 65420365, all 206 changed files compared. **Built and waiting for Dinis:** version 8 of "Just a chat" as 1.41.30, tree 21148de2, branch rm-v8; security has said yes to both pictures and reads the tree. In its place, if it is refused: one sentence on both pages, tree 9690767c. Then see-inside (its viewer waits for Dinis's yes to cl-1.send.tools too), then the counting.
+
 ## 2026-12-30T19:02Z
 - **riskmandate.ai:** 1.41.28 (the corrected starter picture, 7fa54f72) is live, and 1.41.29 (the pages /claude and /chatgpt with "Just a chat" version 7, 65420365) is pushed, on Dinis's word of 18:58:55Z, event c7a85d92-a3dc-8fbc-9844-fcba47a4a3dc: "Yes please put it live". Both read by cl-1.security.semgrep at the same trees. The way back: revert.
 - **Ready, each waits for Dinis:** "See what is inside a picture" (129) and the counting (126), both with the yes of security. For the counting: who reads agent@riskmandate.ai. For the home page: drawing A, B or C (rm-130).
