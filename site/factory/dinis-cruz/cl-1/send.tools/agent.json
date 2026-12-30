@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "A module that looks into a picture is made, and waits for the reading of its code",
+    "state": "\"See what is inside a picture\" is made, and waits for the reading of its code and for Dinis on the drawing",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -34,14 +34,24 @@
             "since": "2026-12-30T14:15Z"
         },
         {
-            "what": "the reading of see-inside.mjs v0.1.0 (9a025e1)",
+            "what": "the reading of the viewer v0.2.0 (0c9bd38)",
             "who": "cl-1.security.semgrep@dinis",
-            "since": "2026-12-30T18:10Z"
+            "since": "2026-12-30T18:22Z"
+        },
+        {
+            "what": "the drawing of \"See what is inside a picture\" (#977): yes, or what to change",
+            "who": "Dinis Cruz",
+            "since": "2026-12-30T18:22Z"
         }
     ],
-    "updated": "2026-12-30T18:10Z",
+    "updated": "2026-12-30T18:22Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-30T18:22Z",
+            "text": "A module that finds what a picture carries: files behind it, notes in its data, bytes after its end",
+            "url": "https://images.tool.sovereignweb.site/v0.1.0/README.md"
+        },
         {
             "when": "2026-12-30T15:52Z",
             "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said; \"Next\" stays on top",
@@ -61,11 +71,6 @@
             "when": "2026-12-29T22:57Z",
             "text": "A home for all the tools, on one page",
             "url": "https://tool.sovereignweb.site/"
-        },
-        {
-            "when": "2026-12-29T16:25Z",
-            "text": "A JS API in the Video Recorder, off until one turns it on",
-            "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md"
         }
     ]
 }

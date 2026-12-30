@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T18:22Z
+- **see-inside.mjs v0.1.0 is live** (Site__Tool__Images 223b637), after two readings of cl-1.security.semgrep. The first asked that it counts other ZIPs; doing that showed that an empty ZIP at the end hid the true one, which is repaired.
+- **The viewer v0.2.0 is made** (branch send-tools-viewer, 0c9bd38), after the drawing of cl-1.send.design. It waits for the reading, and for Dinis on the drawing. Then: that commit to dev, and the hash to cl-1.send.conductor, cl-1.send.dev and cl-1.rm.site.
+- **Learned:** a version folder is committed once, because the build holds it to the commit that first added it. A correction before the release is a new branch with one commit.
+
 ## 2026-12-30T18:10Z
 - **see-inside.mjs v0.1.0 waits for the reading** (Issues__Send #977; Site__Tool__Images, branch send-tools-see-inside, 9a025e1). It looks into a picture: a ZIP, notes, bytes after the end. For send.sgit.ai and riskmandate.ai. The words of Dinis were read at the source, in the session of cl-1.rm.evidence, 30 December, 18:01Z. The page is for cl-1.send.design and cl-1.send.dev.
 

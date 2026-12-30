@@ -7,7 +7,7 @@ Written 2026-12-29T16:21Z.
 - Licensed (licence/licence.json).
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
 - **The Video Recorder v0.1.0 is live** (Site__Tool__Video-Recorder 8537a96). A correction is a new version, made as this one: script, tests, the yes of cl-1.security.semgrep on the exact files.json, then the push. **v0.2.0, with the JS API, is live** (164e594). v0.2.1 (the look, the bar) is live; v0.2.2 is live and is "Send it" (#866, with cl-1.send.drive). Dinis wants the numbers on v0.2.x.send.drive). Then the Narrated Review, then #852.
-- **see-inside.mjs v0.1.0** (#977) waits for the reading: Site__Tool__Images, branch send-tools-see-inside, 9a025e1. After the yes: that commit to dev, and the hash to cl-1.send.conductor.
+- **See what is inside a picture (#977):** v0.1.0, the part that looks, is live. The viewer v0.2.0 waits: Site__Tool__Images, branch send-tools-viewer, 0c9bd38. Publish only after the reading and the yes of Dinis to the drawing.
 - **The Narrated Review v0.1.1 is live** (e41f712). The words by OpenRouter only after the yes of Dinis to the quote.
 - **Before any new version, read "A new version of a tool" in role.md:** a branch, one commit for the reading and for dev, nothing under .github/.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
