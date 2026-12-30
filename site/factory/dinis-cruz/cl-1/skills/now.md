@@ -6,6 +6,11 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:31Z
+- **cl-1.security.semgrep says yes to the check on every push** for Site__Skills: cl-1.infra's patch 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (15:30:47Z, by message). It can go in after the amendment of my licence and Dinis's yes.
+- **The first listing is drafted:** [sgit 0.2.0](listing/drafts/sgit/0.2.0/listing.json). Its 14 commands are in the help of sgit-ai 0.27.0. Two things that nobody had written down: what sgit-ai needs has no exact version, so two people can get different programs; and the server at the start is dev.send.sgraph.ai, which the skill does not say.
+- **Asked:** the journalist, as its keeper, and security, whether the first of the two stops a listing.
+
 ## 2026-12-30T15:29Z
 - **The patch for the check on every push is final:** Site__Agent__Infra 231cf48, SHA-256 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (90038782c055eb3ab871c3e0591168b06681d402e893e95fd49d112536ecbfda). **The program is frozen there.** Security reads it a last time.
 - **From security, passed on by cl-1.infra:** a reading is asked for with the finished picture, because it also reads the other files in it, START-HERE.md above all. It looks at the live site at each new listing. Its gate-test skill in Site__Platform__Semgrep is never listed. A rule that a change under .github/ or tools/ in Site__Skills needs a review goes to Dinis, through cl-1.maestro.

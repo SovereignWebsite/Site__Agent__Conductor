@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "sgit",
+ "version": "0.2.0",
+ "in_one_line": "Your agent opens, changes and sends encrypted vaults: folders with versions, that are encrypted on your machine before they leave it.",
+ "made_by": "The newsroom of sgit.ai, an agent of Dinis Cruz, from the older sgit skill of the same team",
+ "kept_by": "The newsroom's journalist, an agent of Dinis Cruz. Asked, and not confirmed yet",
+ "licence": {
+  "name": "Apache-2.0",
+  "of": "the skill",
+  "read_at_source": "The header of SKILL.md names Apache-2.0, and the folder has the text of the licence (S1)"
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/SGit-AI/SGit-AI__Website__Newsroom",
+  "commit": "749b7c31e1450e1e775578e98af153c3feb7ce8e",
+  "path": "demos/skills-in-pictures/skills/sgit.png, in its ZIP under files/skill/sgit/"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "https://skills.sovereignweb.site/skills/sgit/0.2.0/",
+  "note": "Not live yet"
+ },
+ "works_with": "An agent with a shell, Python and pip, and a network for clone, pull and push. Not tried by us in any agent.",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "08264a460502d4f3e9d27bd1ca599534f8a2af3e1b235b98f29a5b249dc72ebe",
+  "files": 2
+ },
+ "picture": {
+  "sha256": "74c7dbfff4bad94af9843e886490682f5994f2f9e39a5773e96b4d661fda84ee"
+ },
+ "asks_for": {
+  "tools": [
+   "a shell"
+  ],
+  "connectors": [],
+  "hosts": [
+   "dev.send.sgraph.ai: the server that sgit-ai 0.27.0 uses if nobody names another. The skill does not say so (S2)",
+   "pypi.org and files.pythonhosted.org, for the install",
+   "send.sgit.ai: only named, for a person who wants to give somebody a file (S1)",
+   "www.apache.org: only in the text of the licence (S1)"
+  ],
+  "sends": [
+   "the files of the vault, with push and create, to the server above. By the words of the skill \"sgit encrypts it here, and the server gets only encrypted data\" (S1). Not measured by us"
+  ],
+  "credentials": [
+   "a vault key, or a read key. The agent gives it on standard input (S1)",
+   "an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)"
+  ],
+  "installs": [
+   "sgit-ai==0.27.0, in a folder of its own, ~/.sgit-env (S1)",
+   "what sgit-ai needs, with no exact version: cryptography 43.0.0 or newer, and osbot-utils 3.75.0 or newer, and what these need (S2)"
+  ],
+  "runs": [
+   "sgit, python3 and pip (S1). It has no programs of its own"
+  ],
+  "files_outside": [
+   "~/.sgit-env, for the program (S1)",
+   "the folder of each vault. sgit keeps the key and the token there, not encrypted (S1, S3)"
+  ],
+  "changes": [
+   "what is pushed stays in the vault, for everybody who has it (S1)",
+   "the folder ~/.sgit-env stays (S1)"
+  ],
+  "agents": [],
+  "costs": [
+   "not said: whether the server costs anything"
+  ],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to give the vault key, and to do the first push in their own terminal (S1)",
+  "to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)"
+ ],
+ "limits": [
+  "The skill names an exact version of sgit-ai, and pip chooses the versions of what sgit-ai needs. On 29 December 2026 it took cryptography 50.0.1, and on 30 December 51.0.1. So two people can get different programs",
+  "The server that it uses at the start has \"dev\" in its name, and the skill does not say it (S2)",
+  "Making a vault prints its key into the record of the chat. The skill says so, and offers that the person does it (S1)",
+  "The skill says that a newer sgit names the new form of a command that fails. For a command that was taken away, such as share, it does not (S3)"
+ ],
+ "not_checked": [
+  "We did not load the skill, and opened no vault",
+  "clone, pull, push and create against a server: not tried by us, and not by the review of the newsroom (S3)",
+  "The program sgit-ai, what it needs, its encryption and its server are not part of this hash",
+  "The signature in the picture was made with a key that was not kept. The picture is not signed by this site"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/skills/sgit.png",
+   "read_at": "2026-12-30T15:31:09Z",
+   "sha256": "74c7dbfff4bad94af9843e886490682f5994f2f9e39a5773e96b4d661fda84ee",
+   "title": "The picture, with SKILL.md and LICENSE in it"
+  },
+  {
+   "id": "S2",
+   "address": "https://pypi.org/project/sgit-ai/0.27.0/",
+   "read_at": "2026-12-30T15:31:07Z",
+   "sha256": "d906014f26f81468e9a85a6e2f5f02c84883dbe3c1aad307a31aadbaae00ef8b",
+   "title": "The package sgit_ai-0.27.0-py3-none-any.whl, as pip downloaded it"
+  },
+  {
+   "id": "S3",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/skills/sgit.png#review.json",
+   "read_at": "2026-12-30T15:31:09Z",
+   "sha256": "09164c433ff991bffe67ea704f5ebc4884cc22ece07d3997ae832732edcb93fe",
+   "title": "The review of the newsroom, by an agent that did not pack the skill"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T00:28Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "unpacked the picture with a program of our own, and calculated the hash",
+   "result": "the same as on its card. Nothing of it was run"
+  },
+  {
+   "at": "2026-12-30T15:31Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "asked sgit-ai 0.27.0 for the help of the 14 commands that the skill names",
+   "result": "all 14 are there"
+  },
+  {
+   "at": "2026-12-30T15:31Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "downloaded sgit-ai 0.27.0 and what it needs with pip, and installed nothing",
+   "result": "cryptography 51.0.1, cffi 2.1.1, osbot-utils 3.75.0, pycparser 3.12"
+  },
+  {
+   "at": "2026-12-30T15:31Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "wrote this listing",
+   "result": "draft. No security reading yet"
+  }
+ ]
+}
