@@ -2,7 +2,7 @@
 
 Handed in as patches: I push no branch of the site until Dinis says so. **Nothing of Ask Send goes live without the yes of Dinis.**
 
-**Step 1, both on send-264-join at 089a62c8** (second form, 15:10 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
+**Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
 ## `0001-ask-send-lists.patch`
 The ready answers in English and Portuguese, the six tools as data with the one function that says if a call may run, and the search. Every sentence of an answer stands on its page, word for word, and `tests/test_ask.mjs` is red when one is gone. When a sentence of a page changes, the test says which answer to change.
