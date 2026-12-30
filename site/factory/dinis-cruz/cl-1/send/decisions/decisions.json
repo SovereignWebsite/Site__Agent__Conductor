@@ -58,14 +58,16 @@
    "context": [
     "Sending in four steps: https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html",
     "Your files as a drive: https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html",
-    "From your two films of 30 December. The picture that says what is inside is decided, and being built."
+    "From your two films of 30 December. The picture that says what is inside is decided, and being built.",
+    "An older drawing for the page of all files, by cl-2 (842), begins with the files too. cl-1.send.drive and I would build the new one, which takes in both."
    ],
    "why": "Your taste, before any code.",
    "unlocks": "The build of both pages.",
    "say": "Build both. (Or: change this first: ...)",
    "issues": [
     936,
-    510
+    510,
+    842
    ]
   },
   {
@@ -167,6 +169,16 @@
   }
  ],
  "maybe": [
+  {
+   "agent": "cl-1.send.crm",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/889",
+   "text": "Later: are the slides that a visitor makes private at first, or open? Our advice: private, and open with one press."
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/658",
+   "text": "Later: may the security page name the two further sites that share the sign-in at Google? Our advice: yes. Which ones: asked in the session of cl-1.send.drive."
+  },
   {
    "agent": "cl-1.send.conductor",
    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/291",
