@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:29Z
+- **ChatGPT's review of its own policy:** its full text is not to be quoted. cl-1.maestro has put a summary at the same address, and asks Dinis if the text may be public. My files were compared with it by a program: the one match is a sentence of RiskMandate's own public policy, quoted from there. rm-5 now says "summary".
+- **Which picture comes first:** cl-1.maestro agrees with the starter as the door, and carries it to Dinis in the morning.
+
 ## 2026-12-30T00:28Z
 - **The brief of the newsroom** for a new RiskMandate, around a starter picture that interviews the person: https://newsroom.sgit.ai/articles/riskmandate-in-one-picture.html. Its 27 rows are read: [what to change and add](assess/starter-27-rows.md). Sent to the journalist.
 - **A decision request** to cl-1.decisions: is the starter the first thing that people get, or the Gmail picture of the approved plan? I recommend the starter, with our assessments as its pieces.
