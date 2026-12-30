@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:39Z
+- **The next version of open-a-skill-picture** is being made by its keeper, the newsroom's journalist, as 0.2.0. It is published after the key is decided and security has read it.
+- **The prepared tasks sk-5, sk-6 and sk-12** say what is there now. sk-5 waits for sk-12, the key.
+
 ## 2026-12-30T00:38Z
 - **cl-1.security.semgrep has read open-a-skill-picture 0.1.0** for a first time, in full, and ran nothing. No yes yet: that comes on a later version. Its remarks went to the keeper by message.
 - **[key.md](key.md):** a draft of the page for Dinis on the key (task 10). Security reads it first.
