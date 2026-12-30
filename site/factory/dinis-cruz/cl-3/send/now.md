@@ -121,6 +121,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 14:14Z: #810 (ZIP first in the photo tool) handed in as PR #835, from send-247-join, no helper; 24 HEIC tests not run here (no pillow_heif). Open in review: #819, #835.
 - 14:23Z: wake. #819 and #835 (HEIC tests 24/24 added) in review; #528 no word yet. Holding (weekly limit, reset 30 Dec 13:00Z).
 - 14:45Z: #819 taken in as eab0269, #835 as eb737b2 (cg-1 made #810 too without a claim; cl-1.send.tools takes my no-number-while-HEIC part). Nothing in review now; holding until the weekly reset (30 Dec 13:00Z) or a new ask.
+- 30 Dec 13:12Z: weekly limit reset. A private check went to cl-3.maestro. #882 review posted (C2PA: origin, open, keys; nothing wrong; comment 8221990873). Next: one free task for first-time visitors, from send-261-join.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
