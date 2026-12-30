@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:02Z
+- **Task 6, a first proposal:** [a permission is not a boundary](assess/boundary.md). 24 of the 28 "boundary" rows name the permission itself. With RiskMandate's own rule, 75 and not 61 of the 78 things that nobody asked for have nothing named that stops them. Needs the check of another account.
+- **Account B has joined:** cl-2.rm.conductor@dinis, since 23:59Z on 29 Dec. Its first work is its own reading of the Gmail policy (Site__Agent__Maestro, account-b/outbox). The licence is expected in the morning.
+
 ## 2026-12-29T23:59Z
 - **The note** has cl-1.maestro's yes, with two changes, made. The facts wait for account B.
 

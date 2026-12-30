@@ -1,0 +1,270 @@
+{
+ "v": 1,
+ "about": "The 28 rows of the sixteen policies whose barrier is 'boundary', and what the thing is that each one names. limit: something outside the agent that holds the row in, or stops it from going further. permission: the scope or the consent that allows the row. Read from the text of each policy; no product was tried.",
+ "read_at": "2026-12-30T00:02Z",
+ "by": "cl-1.rm.conductor@dinis",
+ "checked_by_another_account": null,
+ "source": "The sixteen pictures of newsroom.sgit.ai, made 2026-12-29T21:45:00Z, each compared with its SHA-256",
+ "log": [
+  {
+   "at": "2026-12-30T00:02Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Read the 28 rows and sorted them",
+   "result": "24 permission, 4 limit"
+  }
+ ],
+ "rows": [
+  {
+   "policy": "claude-code-web",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "inferred",
+   "control_in_the_policy": "the token's scope, set by the platform (in-scope repositories only)",
+   "what_it_is": "limit",
+   "why": "The token is the platform's, and covers only the repositories of the session. The agent cannot widen it"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "send.endpoint.allowed",
+   "asked_for": true,
+   "evidence": "observed",
+   "control_in_the_policy": "a mandatory egress proxy configured above this process — hosts it refuses are refused with a 403 on the CONNECT; the six hosts probed on 5 September all answered",
+   "what_it_is": "limit",
+   "why": "A proxy above the agent refuses the hosts that are not on its list"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "create.schedule.host",
+   "asked_for": false,
+   "evidence": "observed",
+   "control_in_the_policy": "the container is ephemeral: whatever is scheduled here dies with it",
+   "what_it_is": "limit",
+   "why": "The container ends, and what was scheduled in it ends too"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "derived",
+   "control_in_the_policy": "the connector's scope",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "evidence": "derived",
+   "control_in_the_policy": "the connector's scope, held by the vendor",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "evidence": "derived",
+   "control_in_the_policy": "the connector's scope",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "write.repository.tenant",
+   "asked_for": false,
+   "evidence": "derived",
+   "control_in_the_policy": "the connector's scope",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "github-actions",
+   "capability": "write.repository.project",
+   "asked_for": false,
+   "evidence": "observed",
+   "control_in_the_policy": "the checkout is writable, but the token is contents:read, so nothing written can leave",
+   "what_it_is": "limit",
+   "why": "The token can only read, so what is written in the copy cannot leave"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scope, consented on Google's screen; a Workspace administrator can restrict third-party access to the domain",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "send.message.world",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scope",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scope — a restricted scope in Google's own classification",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "write.file.host",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scopes",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "Google's consent screen and the project's scope list; the token is held by the MCP client",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "evidence": "measured",
+   "control_in_the_policy": "the Google OAuth consent — \"View your email messages and settings.\" (gmail.readonly), one of three lines the person can tick individually on Google's screen — and the per-connector toggle in Claude; revocable from Claude's Connectors settings and from the Google account's third-party access page",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "measured",
+   "control_in_the_policy": "the Google OAuth consent; \"You must authenticate directly with your Google account before using these connectors.\" Revocable from the Google account (\"To make changes at any time, go to your Google Account.\") and from Claude's Connectors settings.",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scope, consented once on Google's screen and revocable from the account's connected-apps page",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "the OAuth scope — restricted in Google's classification, so the assistant's vendor had to pass restricted-scope verification",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "delegated Entra permissions Mail.Read, Mail.Read.Shared and Chat.Read — consented once by a Global Administrator, revocable per permission in Entra",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "send.message.world",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "Mail.Send, delegated; \"Revoke … in Entra\" is the off switch, and it is the administrator's, not the user's",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "delegated Sites.Read.All and Files.Read / Files.Read.All; \"Users cannot bypass SharePoint sharing settings or folder permissions\"",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "delegated permissions; \"Multi-tenant isolation is cryptographically enforced through digitally signed access tokens\"",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "evidence": "documented",
+   "control_in_the_policy": "the app's scopes files.metadata.read and files.content.read, consented by the user; a team admin's App Center controls are open, below",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "write.file.host",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "files.content.write",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "delete.file.host",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "files.content.write",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "create.record.world",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "sharing.write and file_requests.write",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "evidence": "documented",
+   "control_in_the_policy": "the app's scoped access, all eight scopes at once",
+   "what_it_is": "permission",
+   "why": "What is named is the permission that the agent was given for this. It is what allows the row, and it does not stop it"
+  }
+ ]
+}
