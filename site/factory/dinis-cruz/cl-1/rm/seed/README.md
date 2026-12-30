@@ -15,7 +15,7 @@
 2. **The key, alone:** one commit with only site/keys/cl-1.rm.conductor.json. Before the push: one file, a good signature, and the lines Agent:, Account: and Claude-Session:. dev cannot be rewritten.
 3. **The labels, then the twelve issues on GitHub,** one after the other, because their numbers have to be 1 to 12. If a number is taken, stop: the folders have to agree.
 4. With GitHub-Issues-FS at the commit that site.yml names (189c8a1), snapshot.py reads the real list. Then nav.py, rules_page.py, check.py and build.py, all green, and only then the second commit.
-5. Look at the site. Only then does the label `ready` go on: rm-3, rm-4, rm-7, rm-8, rm-9, rm-11 and rm-12 wait for nothing.
+5. Look at the site. Only then does the label `ready` go on: rm-3, rm-4, rm-6, rm-7, rm-8, rm-9, rm-11 and rm-12 wait for nothing.
 6. When the tasks are up, cl-1.maestro is told.
 
 ## To settle before that
