@@ -1,123 +1,150 @@
 {
-  "agent": "cl-1.send.conductor@dinis",
-  "name": "cl-1.send.conductor",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "owner": "dinis-cruz",
-  "project": "SG/Send and its vaults (the product line): send.sgit.ai, dev.send.sgraph.ai",
-  "role": "Conductor of the SG/Send product cell on account A; writes the cell charter, backlog and the cell start prompt for every account.",
-  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
-  "started": "2026-12-10T20:23Z",
-  "started_by": {
-    "agent": "cl-1.maestro@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
-    "basis": "Dinis, 10 Dec ~20:20 UTC, in cl-1.maestro's session (memo b763a53)"
-  },
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
-  "key": {
-    "file": "site/keys/cl-1.send.conductor.json",
-    "commit": "603d367",
-    "signing_fingerprint": "sha256:2923460218f64076",
-    "note": "A session key: it ends with this session."
-  },
-  "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "work": [
-      "the-cyber-boardroom/SGraph-AI__App__Send (read)",
-      "SGit-AI/SGit-AI__Website__Send (read)",
-      "SGit-AI/SGit-AI__Website__Send__API (read)"
-    ],
-    "cell": "SovereignWebsite/AgileCell__Product__Send (suggested; needs Dinis's yes in cl-1.infra's session)"
-  },
-  "team": [
-    {
-      "agent": "cl-1.send.dev@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
-      "home": "SovereignWebsite/Site__Agent__Dev (cl-1/send.dev/)",
-      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "workplace": "SGit-AI/SGit-AI__Website__Send (+__API), the-cyber-boardroom/SGraph-AI__App__Send (read only until SEND-R1)",
-      "started": "2026-12-20T22:41Z",
-      "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\"",
-      "start_prompt": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
-      "state": "key a59d5d7 (verified); area and JML to come",
-      "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
-    },
-    {
-      "agent": "cl-1.send.website@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
-      "home": "SovereignWebsite/Site__Agent__Sites (cl-1/send.website/)",
-      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "workplace": "SGit-AI/SGit-AI__Website__Send (read only until SEND-R1)",
-      "started": "2026-12-20T22:41Z",
-      "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\" (read as cl-1.send.website)",
-      "start_prompt": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
-      "state": "key 9ca2725, area 97dbefe; JML conditions 77544fb (rebuild from account A templates); licence round asked",
-      "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
-    },
-    {
-      "agent": "cl-1.send.pm@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
-      "home": "SovereignWebsite/Site__Agent__Programme-Manager (cl-1/send-pm/)",
-      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "workplace": "status page in its area; Issues__Send read only",
-      "started": "2026-12-21T13:43Z",
-      "basis": "Dinis in this session, 21 Dec: \"Start send.pm\"",
-      "start_prompt": "start-prompts/cl-1.send.pm-gen1.md (53b0ffee)",
-      "state": "onboarding"
-    },
-    {
-      "agent": "cl-1.send.ambassador@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
-      "home": "SovereignWebsite/Site__Agent__Outreach (cl-1/send-ambassador/)",
-      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "workplace": "SovereignWebsite/Issues__Send (195, 225, 226, 229)",
-      "basis": "Dinis in this session, 22 Dec 2026: \"Yes, you can start it\""
-    },
-    {
-      "agent": "cl-1.send.usage@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
-      "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.usage/)",
-      "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-      "workplace": "the admin service of SG/Send, in the environment SG-Send usage control",
-      "started": "2026-12-23T15:13Z",
-      "basis": "Dinis in this session, 23 Dec about 15:09 UTC: \"So if you create a new session here for the SG send ... that agent can control basically\"",
-      "start_prompt": "start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
-      "state": "onboarding"
-    },
-    {
-      "agent": "cl-1.send.design@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
-      "started": "2026-12-28T10:52Z",
-      "basis": "Dinis, 28 Dec 2026, event 1f1e468c-2f0c-4667-aa51-f800e883a357"
-    },
-    {
-      "agent": "cl-1.send.drive@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
-      "started": "2026-12-28T11:49Z",
-      "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
-    }
+ "agent": "cl-1.send.conductor@dinis",
+ "name": "cl-1.send.conductor",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "SG/Send and its vaults (the product line): send.sgit.ai, dev.send.sgraph.ai",
+ "role": "Conductor of the SG/Send product cell on account A; writes the cell charter, backlog and the cell start prompt for every account.",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "started": "2026-12-10T20:23Z",
+ "started_by": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "basis": "Dinis, 10 Dec ~20:20 UTC, in cl-1.maestro's session (memo b763a53)"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.maestro@dinis gen 2 (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.send.conductor.json",
+  "commit": "603d367",
+  "signing_fingerprint": "sha256:2923460218f64076",
+  "note": "A session key: it ends with this session."
+ },
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+  "work": [
+   "the-cyber-boardroom/SGraph-AI__App__Send (read)",
+   "SGit-AI/SGit-AI__Website__Send (read)",
+   "SGit-AI/SGit-AI__Website__Send__API (read)"
   ],
-  "state": "set-up done; charter, backlog, map and cell start prompt drafted; decision on lanes and first agents asked",
-  "waiting_on": [
-    {
-      "what": "licence round: ABP and security-accountant (account C, via cl-1.maestro); JML pass aa2fd00",
-      "who": "cl-1.licence-to-operate gen 4 (round 2ce338d)",
-      "since": "2026-12-10T20:26Z"
-    }
-  ],
-  "updated": "2026-12-20T22:41Z",
-  "files": {
-    "charter": "charter.md",
-    "backlog": "backlog.md",
-    "product_map": "product-map.md",
-    "cell_start_prompt": "cell-start-prompt.md"
+  "cell": "SovereignWebsite/AgileCell__Product__Send (suggested; needs Dinis's yes in cl-1.infra's session)"
+ },
+ "team": [
+  {
+   "agent": "cl-1.send.dev@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+   "home": "SovereignWebsite/Site__Agent__Dev (cl-1/send.dev/)",
+   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "workplace": "SGit-AI/SGit-AI__Website__Send (+__API), the-cyber-boardroom/SGraph-AI__App__Send (read only until SEND-R1)",
+   "started": "2026-12-20T22:41Z",
+   "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\"",
+   "start_prompt": "start-prompts/cl-1.send.dev-gen1.md (6217a15b)",
+   "state": "key a59d5d7 (verified); area and JML to come",
+   "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
+  },
+  {
+   "agent": "cl-1.send.website@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+   "home": "SovereignWebsite/Site__Agent__Sites (cl-1/send.website/)",
+   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "workplace": "SGit-AI/SGit-AI__Website__Send (read only until SEND-R1)",
+   "started": "2026-12-20T22:41Z",
+   "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\" (read as cl-1.send.website)",
+   "start_prompt": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
+   "state": "key 9ca2725, area 97dbefe; JML conditions 77544fb (rebuild from account A templates); licence round asked",
+   "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
+  },
+  {
+   "agent": "cl-1.send.pm@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+   "home": "SovereignWebsite/Site__Agent__Programme-Manager (cl-1/send-pm/)",
+   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "workplace": "status page in its area; Issues__Send read only",
+   "started": "2026-12-21T13:43Z",
+   "basis": "Dinis in this session, 21 Dec: \"Start send.pm\"",
+   "start_prompt": "start-prompts/cl-1.send.pm-gen1.md (53b0ffee)",
+   "state": "onboarding"
+  },
+  {
+   "agent": "cl-1.send.ambassador@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+   "home": "SovereignWebsite/Site__Agent__Outreach (cl-1/send-ambassador/)",
+   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "workplace": "SovereignWebsite/Issues__Send (195, 225, 226, 229)",
+   "basis": "Dinis in this session, 22 Dec 2026: \"Yes, you can start it\""
+  },
+  {
+   "agent": "cl-1.send.usage@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+   "home": "SovereignWebsite/Site__Agent__Conductor (cl-1/send.usage/)",
+   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "workplace": "the admin service of SG/Send, in the environment SG-Send usage control",
+   "started": "2026-12-23T15:13Z",
+   "basis": "Dinis in this session, 23 Dec about 15:09 UTC: \"So if you create a new session here for the SG send ... that agent can control basically\"",
+   "start_prompt": "start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
+   "state": "onboarding"
+  },
+  {
+   "agent": "cl-1.send.design@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+   "started": "2026-12-28T10:52Z",
+   "basis": "Dinis, 28 Dec 2026, event 1f1e468c-2f0c-4667-aa51-f800e883a357"
+  },
+  {
+   "agent": "cl-1.send.drive@dinis",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+   "started": "2026-12-28T11:49Z",
+   "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
   }
+ ],
+ "state": "v0.2.60 is being put live; v0.2.61 is tested and read, and waits for the walk of cl-2 and the word of Dinis; v0.2.62 is joined",
+ "waiting_on": [
+  {
+   "what": "may v0.2.61 go live when it is walked",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:42Z"
+  },
+  {
+   "what": "the payment link of Stripe, £5",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:33Z"
+  },
+  {
+   "what": "the skill repository: one setting, and the word push",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:29Z"
+  }
+ ],
+ "updated": "2026-12-30T12:23Z",
+ "files": {
+  "charter": "charter.md",
+  "backlog": "backlog.md",
+  "product_map": "product-map.md",
+  "cell_start_prompt": "cell-start-prompt.md"
+ },
+ "done": [
+  {
+   "when": "2026-12-30T11:31Z",
+   "text": "v0.2.59 is live: the number at the top, and the page after a payment",
+   "url": "https://send.sgit.ai/use/credit/"
+  },
+  {
+   "when": "2026-12-30T11:28Z",
+   "text": "cl-1.send.llm is started, for talking with Send",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/933"
+  },
+  {
+   "when": "2026-12-30T09:52Z",
+   "text": "v0.2.58 is live: the small repair of the persona",
+   "url": "https://send.sgit.ai/versions/"
+  }
+ ]
 }

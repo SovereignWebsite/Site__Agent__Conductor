@@ -1,5 +1,11 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T12:18Z.** The tasks are there, and the non-stop pace is on.
+- **Task 25, the 27 rows of the starter picture:** [done](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/41), and taken in by account A as 2a51221. Its list of changes goes to the journalist.
+- **Task 13, Dropbox:** [handed in](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/42). It waits for a second reader of another account.
+- **Now: task 15, the Microsoft 365 connector in Claude.**
+- A commit in Issues__RiskMandate also has an `Account:` line. The context was compacted a second time, at about 12:12Z.
+
 **2026-12-30T11:24Z.** Non-stop until 2027-01-03T09:00Z, once there are tasks: the basis is in restart.md, 6. The list was empty at 11:24 UTC. Account A repaired the patch of the Gmail note (7ac89eb): it had failed one check of that site.
 
 **2026-12-30T08:10Z.** Account A has taken in all three readings (de427f8, 07:51Z), and I have read what it changed: it says what I found.

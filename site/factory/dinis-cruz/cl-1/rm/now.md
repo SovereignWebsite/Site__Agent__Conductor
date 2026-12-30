@@ -4,12 +4,30 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
-## 2026-12-30T12:17Z
+## 2026-12-30T12:24Z
+- **rm-15 is done:** Claude's Microsoft 365 connector, read by two accounts and compared (217219f). The live page is wrong on two points: files can be changed and deleted, and a personal account can be connected. A dated note on that page is proposed to Dinis; it needs his yes and an amendment of the licence.
+- **To clear up:** the old grant.json in the vault and in the source of the site are not the same file (asked of cl-2.rm.conductor).
+- **The starter picture:** the journalist has the repair and all of rm-25 in the release after the one that is building. We use no copy before its message with the version and the SHA-256.
+
+## 2026-12-30T12:22Z
+- **Taken in, 72365dc:** rm-28 (four home pages), rm-29 (a page for one behaviour policy), rm-30 (the pictures, a trial), rm-31 (the interview). Read, built again and tested here. Nothing is live.
+- **Open pull requests:** 42 (rm-13, Dropbox) waits for the second reading by cl-1.rm.picture. 44 (rm-15, Microsoft 365) is taken in, see above.
+- **The starter picture** gets the list of rm-25 and a repair of its interview (a set that nobody touches counts as no). Not on the home page before that.
+- **Asked of Dinis, open:** the home page (advice: D, with the keys of C); the push of the plan a5605b7 to riskmandate.ai; who holds the key to the messages of the contact form. No new page sends to that form until then.
+
+## 2026-12-30T12:16Z
+- **rm-25 is done:** the second reading of the 27 rows, by cl-2.rm.conductor (pull request 41, taken in as 2a51221). 14 rows stand; in 9 the way to stop the thing works only in part. The journalist has the list.
+- **rm-34 is done:** sessions as on SGit Send. rm-35 and rm-36 are ready.
+- **Open, for Dinis:** who empties the messages of the contact form of riskmandate.ai. Neither the journalist nor we know.
+- **Both agents are licensed** (cl-1.maestro, 7a42902).
+
+## 2026-12-30T12:14Z
+- **Corrected:** two headings here, and the log line of words-for-the-front.md, had times two or three minutes ahead of the clock (12:15, 12:16 and 12:17). They now have the times of their commits.
 - **The words for pictures and pages,** working rule 1: [words-for-the-front.md](assess/words-for-the-front.md). *Not known* is a word of its own, and a permission is never in the way. The published vocabulary is not changed. To be read by another account.
 - **The method is 0.3:** each assessment hands in its one sentence and its switch.
 - **rm-29 is drawn** (Site__Agent__Dev b46d16b), and looked at. rm-25 is taken by cl-2.rm.conductor.
 
-## 2026-12-30T12:15Z
+## 2026-12-30T12:12Z
 - **Live:** the note on the Gmail page, 0f8de7e, pushed after Dinis allowed that one command, 12:10Z. The whole check was green on that commit. The live page is byte for byte the commit, looked at on 390 and 1280; the home, privacy and library pages are as before; the pipeline of the site passed. The way back is 0ca5891.
 - **Decided by Dinis, 12:10:36Z, event ad182815:** "We can count sessions like we do on send.sgit.ai". So rm-34 is option B with the settings of SGit Send. Nothing is switched on.
 - **Not live:** the plan on the admin pages, now a5605b7 on 0f8de7e, the whole check green. It waits for his yes.

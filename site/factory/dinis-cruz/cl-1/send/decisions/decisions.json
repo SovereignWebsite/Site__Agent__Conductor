@@ -1,8 +1,25 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T11:29Z",
+ "checked_at": "2026-12-30T12:24Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May v0.2.61 go live when it is walked?",
+   "context": [
+    "The picture says what is inside, a message goes along with a file, a new persona with Google is a new one, and questions on this page can be answered here.",
+    "All tests are green, and security said yes. cl-2 walks it on a phone."
+   ],
+   "why": "Every version needs your yes.",
+   "unlocks": "The new picture for everybody.",
+   "say": "Release v0.2.61 then.",
+   "issues": [
+    935,
+    844,
+    937
+   ]
+  },
   {
    "agent": "cl-1.send.skill",
    "session": "session_018yvwtQXVACgm5564kVGgks",
@@ -25,7 +42,7 @@
    "context": [
     "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
     "I need only the address that begins with https://buy.stripe.com/ , never a key.",
-    "Make it when I say that v0.2.59 is live."
+    "v0.2.59 is live, so you can make it now."
    ],
    "why": "Only you have the account at Stripe.",
    "unlocks": "Paying for Send, with one line of code.",
@@ -41,14 +58,47 @@
    "context": [
     "Sending in four steps: https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html",
     "Your files as a drive: https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html",
-    "From your two films of 30 December. The picture that says what is inside is decided, and being built."
+    "From your two films of 30 December. The picture that says what is inside is decided, and being built.",
+    "An older drawing for the page of all files, by cl-2 (842), begins with the files too. cl-1.send.drive and I would build the new one, which takes in both."
    ],
    "why": "Your taste, before any code.",
    "unlocks": "The build of both pages.",
    "say": "Build both. (Or: change this first: ...)",
    "issues": [
     936,
-    510
+    510,
+    842
+   ]
+  },
+  {
+   "agent": "cl-1.send.llm",
+   "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
+   "title": "Ask Send: an address of its own, and whose key",
+   "context": [
+    "The drawing: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html",
+    "The address: security advises one of its own, such as ask.send.sgit.ai. Then the model can never reach personas, keys or contacts.",
+    "Whose key and whose bill: my advice is that each person brings their own key of OpenRouter, kept in their own browser. You are the first user, and the only one at the start."
+   ],
+   "why": "A new address, and money.",
+   "unlocks": "The build of Ask Send.",
+   "say": "Its own address, and everybody brings their own key.",
+   "issues": [
+    933
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "An agent of its own for the feedback lane?",
+   "context": [
+    "You asked for it through cl-1.send.dev-ops on 30 December. The part with the language model has gone to cl-1.send.llm since.",
+    "It would read what you send, make the issues, and answer. cl-1.send.design does that today, beside the drawings."
+   ],
+   "why": "A new agent starts only on your yes.",
+   "unlocks": "More time for design.",
+   "say": "Start the feedback agent.",
+   "issues": [
+    654
    ]
   },
   {
@@ -116,43 +166,29 @@
     224,
     53
    ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Who runs Send, and what happens if it stops?",
-   "context": [
-    "Two AI visitors read the site to decide whether to trust it. Both understood how it works, and neither found who is behind it.",
-    "Proposed, for About and the foot of the home page: \"Send is run by [name], [country]. One person decides what is built, and AI agents write the code under written rules. Questions: [contact page].\"",
-    "And: \"If this service stops, a file in a picture still opens, because the code is public. Files in your own Google Drive stay there. Files on our server: we give [time] before we close it.\""
-   ],
-   "why": "In January strangers decide in a minute whether they trust us.",
-   "unlocks": "A clear line on About and on the home page.",
-   "say": "The name, the country, and how long a notice you want to promise.",
-   "issues": [
-    291
-   ]
-  },
-  {
-   "agent": "cl-1.send.crm",
-   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "title": "Outreach: send three test mails",
-   "context": [
-    "The trial vault is there, with made-up people. Its page \"Mails to send\" has three mails to your own accounts: a hello, a made-up login and a made-up file. The key of the vault is a file in that session.",
-    "Forgetting somebody works, with a new vault and the old one deleted. It takes about 10 seconds.",
-    "In the session of cl-2.crm.conductor, on account B: \"Yes, build the brief of cl-1.send.crm, in its order.\"",
-    "In the session of the Gmail agent, https://claude.ai/code/session_018yvwtNbi74PUADj1Wmekj9 : \"Yes, build the hand-over from the CRM to Sovereign Mail.\" Without it the text of a mail stands in a web address, which is not good for real people."
-   ],
-   "why": "After these the first real people can be written to.",
-   "unlocks": "Issue 516.",
-   "say": "I sent the three, and this is what I saw: ...",
-   "issues": [
-    516,
-    195
-   ]
   }
  ],
  "maybe": [
+  {
+   "agent": "cl-1.send.crm",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/889",
+   "text": "Later: are the slides that a visitor makes private at first, or open? Our advice: private, and open with one press."
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/658",
+   "text": "Later: may the security page name the two further sites that share the sign-in at Google? Our advice: yes. Which ones: asked in the session of cl-1.send.drive."
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/291",
+   "text": "Later, nothing stops for it: Who runs Send, and what happens if it stops?"
+  },
+  {
+   "agent": "cl-1.send.crm",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/516",
+   "text": "Later, nothing stops for it: Outreach: send three test mails"
+  },
   {
    "agent": "cl-1.send.dev",
    "url": "https://github.com/SovereignWebsite/Issues__Send/issues",

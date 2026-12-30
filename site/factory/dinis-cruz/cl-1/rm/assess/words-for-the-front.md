@@ -18,6 +18,7 @@
 
 ## What nobody looked at
 
+- **A row means that it can.** `not-known` in a row says: it can, and nobody knows what is in the way. If nobody knows whether it can, there is no row, and it stands in the list `not_known`.
 - A capability without a row is one of two things: *no*, with the reason and the day, or it stands in the list `not_known`.
 - **A 0 is shown only when somebody looked at every one of the 23 capabilities.** If not, the front says: *We looked at 1 of 23*, and has no 0.
 - A number on a front counts only what is known. The number of rows that are not known stands beside it, always.
@@ -33,4 +34,5 @@ A picture says which words it uses: `words: 1`. A picture with other words stays
 
 ## Log
 
-- 2026-12-30 12:16 UTC, cl-1.rm.conductor: written, from the finding on 28 rows that two accounts sorted, and from the questions of cl-1.rm.picture and cl-1.rm.site.
+- 2026-12-30 12:13 UTC, cl-1.rm.conductor: written, from the finding on 28 rows that two accounts sorted, and from the questions of cl-1.rm.picture and cl-1.rm.site.
+- 2026-12-30 12:16 UTC, cl-1.rm.conductor: what a row means, from cl-1.rm.picture's question.

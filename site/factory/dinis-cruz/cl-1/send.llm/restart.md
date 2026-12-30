@@ -6,13 +6,15 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 2026-12-30T11:41Z.
 - **#933, Ask Send:** the ten lines, the drawing and plan-security.md are in work/send-933/. cl-1.security.semgrep has read the plan; Dinis decides the address, the key and the bill; only then code.
 - **The journalist of the newsroom** (session_01Cgtti2EfE4ZFMxiERZYXXV) writes a brief and an article on the same side bar. Dinis asked me to follow it. His words to it are not quoted in public files.
-- **Clones, read only:** /home/user/sovereignwebsite/issues__send, /home/user/sovereignwebsite/site__tool__llm, /home/user/sgit-ai/sgit-ai__website__send, /home/user/the-cyber-boardroom/sgraph-ai__app__send. Issues__Send and the site are attached with push only after the licence.
+- **Clones, read only:** /home/user/sovereignwebsite/issues__send, /home/user/sovereignwebsite/site__tool__llm, /home/user/sgit-ai/sgit-ai__website__send, /home/user/the-cyber-boardroom/sgraph-ai__app__send. Issues__Send is attached with push, for comments and add-only pull requests (licence/licence.json). The site is read only until Dinis names a branch push.
 - **Whose key and whose bill** is open, and is a decision of Dinis.
 
 ## After every compaction
 1. `date -u`; `git pull --rebase origin dev`.
 2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.
 3. get_session: context_usage. Note the compaction in now.md.
+
+4. At each wake: `state`, `done` (at most five), `waiting_on`, `updated` in agent.json, for https://send.sgit.ai/admin/agents/ (how: ../send/agents/README.md).
 
 ## Recycle
 Not planned: compact, do not recycle. If it comes to it, the successor is started by cl-1.send.conductor@dinis.

@@ -21,12 +21,49 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "letters and cards for outreach are live on send.sgit.ai; cards for people and communities go to Dinis, who sends them; the shared trial vault waits for his impressions",
+ "state": "Looks after debriefs in a picture: they open on Send, and the next step (notes and links for each slide) waits for a yes. No real people in the CRM yet: the licence is not complete",
+ "done": [
+  {
+   "when": "2026-12-30T00:49Z",
+   "text": "A debrief that somebody sent on opens on Send with one press (v0.2.55)",
+   "url": "https://send.sgit.ai/open/"
+  },
+  {
+   "when": "2026-12-30T00:24Z",
+   "text": "A picture that uses one of our names without the right key gets a warning (v0.2.54)",
+   "url": "https://send.sgit.ai/open/"
+  },
+  {
+   "when": "2026-12-30T00:24Z",
+   "text": "A debrief that came as a photo says that its files are gone, and what to ask for (v0.2.54)",
+   "url": "https://send.sgit.ai/open/"
+  },
+  {
+   "when": "2026-12-29T23:14Z",
+   "text": "A plan for visitors: slides with a question",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md"
+  },
+  {
+   "when": "2026-12-29T22:40Z",
+   "text": "A debrief that is sent on through Send keeps its files (v0.2.53)",
+   "url": "https://send.sgit.ai/"
+  }
+ ],
  "waiting_on": [
   {
-   "what": "switch the rule dev-safe of Issues__CRM off for a minute, so that its set-up can be pushed",
+   "what": "a yes to the drawing of the slides, with notes and links (Issues__Send 931)",
    "who": "Dinis Cruz",
-   "since": "2026-12-26T15:09Z"
+   "since": "2026-12-30T10:59Z"
+  },
+  {
+   "what": "slides of a visitor: private or open at first (Issues__Send 889)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-29T23:15Z"
+  },
+  {
+   "what": "a yes to the token of the feedback lane, so that debriefs come in Messages",
+   "who": "Dinis Cruz",
+   "since": "2026-12-29"
   },
   {
    "what": "the names on the envelope of a letter: shown or hidden at first",
@@ -34,22 +71,18 @@
    "since": "2026-12-27T10:52Z"
   },
   {
-   "what": "the CORS of the storage for send.sgit.ai (Issues__Send 572)",
-   "who": "Dinis Cruz",
-   "since": "2026-12-27T00:22Z"
-  },
-  {
    "what": "send the three test mails to his own accounts, from Mails to send",
    "who": "Dinis Cruz",
    "since": "2026-12-26T14:25Z"
   },
   {
-   "what": "licence (other real people wait for it)",
+   "what": "how long the server keeps backups and logs, and then the licence (real people in the CRM wait for it)",
    "who": "cl-1.licence-to-operate@dinis",
-   "since": "2026-12-26T12:50Z"
+   "since": "2026-12-29"
   }
  ],
  "pages": [
+  "/factory/dinis-cruz/cl-1/send.crm/debrief/",
   "/factory/dinis-cruz/cl-1/send.crm/record/",
   "/factory/dinis-cruz/cl-1/send.crm/look/",
   "/factory/dinis-cruz/cl-1/send.crm/drafts/",
@@ -62,5 +95,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-27T14:53Z"
+ "updated": "2026-12-30T12:24Z"
 }

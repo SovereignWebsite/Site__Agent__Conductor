@@ -20,18 +20,31 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Security has read the plan. The drawing, the address, the key and the bill wait for Dinis; no code before",
+  "state": "Ask Send, a helper beside the page that answers questions about Send: drawn and planned, not built. Waits for the answer of Dinis",
   "waiting_on": [
-    {
-      "what": "the licence, round open (Licence-to-Operate licences/cl-1.send.llm/gen1/round.json); until then nothing outside this area",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-30T11:31Z"
-    },
     {
       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:41Z"
     }
   ],
-  "updated": "2026-12-30T12:02Z"
+  "updated": "2026-12-30T12:24Z",
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
+  "done": [
+    {
+      "when": "2026-12-30T12:02Z",
+      "text": "The plan of what Ask Send may send out, and what not, read by security",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/plan-security.md"
+    },
+    {
+      "when": "2026-12-30T11:48Z",
+      "text": "A drawing of Ask Send to click, in English and Portuguese. All made up",
+      "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html"
+    },
+    {
+      "when": "2026-12-30T11:41Z",
+      "text": "What we had built before to talk with a language model, and what is used again",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
+    }
+  ]
 }
