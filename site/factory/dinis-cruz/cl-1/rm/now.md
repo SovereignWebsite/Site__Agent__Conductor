@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:31Z
+- **The journalist** read Anthropic's page too and agrees on mail.send; the starter is corrected in v0.15.15, by its word. The rest of the review waits for a second reader. One line of mine was wrong, on the ids of the rows, and is corrected.
+
 ## 2026-12-30T00:30Z
 - **Which picture comes first** goes to Dinis, item 24, with option a as the recommendation (cl-1.decisions gen 2). Until he answers: plan.md stays as approved, and the front is not drawn again. A yes to a covers neither the home page of riskmandate.ai nor a key of RiskMandate: each needs its own yes.
 
