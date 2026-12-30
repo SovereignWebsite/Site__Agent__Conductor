@@ -1,0 +1,250 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "readings/boundary/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "sources": [
+  {
+   "address": "https://newsroom.sgit.ai/demos/policies-in-pictures/index.html",
+   "made_by": "newsroom.sgit.ai",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "e73e2dcb8584513b5ea1d95b69b373d5fbb4e6b1645630175a6744049bc2a2a6"
+  },
+  {
+   "address": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/index.json",
+   "made_by": "newsroom.sgit.ai",
+   "read": "2026-12-30T00:11Z",
+   "sha256": "9c4498adabf49dfcc1fba6b6e75fd54e06978d888099391c6fe28fbdd54e7094"
+  },
+  {
+   "address": "vault oc433z3m and the 15 others, MAP-A-GRANT.md (the same in all)",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "22d025e3125a61fa107fbd43a16bde99c975cc19fa4e77d0438896d1bf9a26cd"
+  },
+  {
+   "policy": "browser-extension",
+   "vault": "exsaxrfr",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "60950189692b0ac14b7bfe0690de6e3d827a231836d805e59f4f90068b5d1b5d",
+   "mandate_sha256": "9ac28306e1296c63a67f3537ade1bcfe5c78aebde48f65b5851d3c6b4c3bd996",
+   "delta_sha256": "a0b81e23e735fe92186e3e3b6c88c2c7cb0fea933a2e98bcce3317adc2a1751c",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/browser-extension.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "8fc8b5e423cd9ab2b59a5e666be06f7b5cd917bb8f6dd79e124b99780fa5a59e"
+  },
+  {
+   "policy": "chatgpt-web",
+   "vault": "dd1teu9n",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "921ece1ebdf39a69e1ae4817add8ce7b227c71505c6312ac9320783d9beddd43",
+   "mandate_sha256": "82edf5f57b780e6eaa2af6b71cc828cc0b04f48e05129742a2131bbaec16ed56",
+   "delta_sha256": "59d5df6bd84bd4e1eef94d75052913ce18ee44427dcc3d87fc2132b1caa44e21",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/chatgpt-web.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "54bc9fc1a1609716845517a6dfac6bc4fd66d022d454cb906fc0f4181f57e4b5"
+  },
+  {
+   "policy": "claude-code-cli",
+   "vault": "amicdz0h",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "14d361356d6e02ceb6cfd5390dc440aa9b6999af78ebaefa5877f79347cde3d4",
+   "mandate_sha256": "47250d13230a7c737dd6cfb9acffdb27db5e100adb9734a141e539a6ee99aecb",
+   "delta_sha256": "b8574ed274ed5af11efda3840df30a50b6deeded6382dcb31ddd1364cd57f279",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-code-cli.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "787b387ffce7873e96f00ac920033ceb3401d919bbf878735d24d85dded1ca53"
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "vault": "ahly2cho",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "76a20407e8616087d6b657fbdc9b2321623178662b2348bc857296b78db302fd",
+   "mandate_sha256": "47250d13230a7c737dd6cfb9acffdb27db5e100adb9734a141e539a6ee99aecb",
+   "delta_sha256": "b8615892d3b77610805d576ae2e39bbd3596f21150d8e18d58492dd1b75f2d87",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-code-cli-confirmations-off.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "f7084ada8636057c4c8511c4d330813d7a73981c48607f930642e6471b35d4c1"
+  },
+  {
+   "policy": "claude-code-web",
+   "vault": "ruj286tr",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "7fefe3df1733793c23fe88fe781b2a5bbfe007b297b5eb1f01d98c0e2b45b56a",
+   "mandate_sha256": "e340db22676149d394d1c3f798e162435ceef3573a215039c43c22acd5d13ce6",
+   "delta_sha256": "b1bed578ba2ab9829cb0c7d4e65f6d3ed23fc540868e6c85983d5d84f4e08588",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-code-web.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "1a6ef60faa0c33b4bcacbe422f25baba56aec0a08ba62ed32de3d7d241379c5e"
+  },
+  {
+   "policy": "claude-desktop",
+   "vault": "ty3axtmo",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "fa337944ea855d644d6f6bcb8062d112add395d7ea5cd7c1f6ca9981defbff88",
+   "mandate_sha256": "e90e3703c9c58810f1d88b0efc8ea4d78ca42698690f6d2886cd43748019ea42",
+   "delta_sha256": "ed86a636501522f148443d469db61f336488e6c024f26337d7ee18ed53a30278",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-desktop.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "26c61fa9657e5cfb1d97eb2a4dd00fcb96c378713563fb5399d3104b0de2acd4"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "vault": "oc433z3m",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "a0d50c78ad9902349fe243e815e61217baae75132b682b140dcb67bbed4c1957",
+   "mandate_sha256": "cf7e3c1e8af38979099b193e9c98a502924e8d4f11cc6079c8c1d9573b2534b3",
+   "delta_sha256": "ebf0af0c4ed8d23eec1b3f6da30e04134d7f9097e74b679daeeed4f1a590cc7f",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-gmail-connector.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "6fc3442d528a04ae718242fc108c4eab0ea38d4f8361ae54749951e361486b12"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "vault": "dgx3nvu4",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "222b0a04c2833a18417d81975626efcef56617085474f03373dfbe21e97e831b",
+   "mandate_sha256": "f37d357f8ec497265227166798ed45ad6bdfe74b630ec9bdf52e85ea5ba24285",
+   "delta_sha256": "1695b09d2de64b6c5c40447889264ff1c17eb42f788c4967b3e34a3bfe478c4a",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-m365-connector.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "14fffe930725e8437944a9cad68660a2e70a3fc6d650611ae44964fd9c42e627"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "vault": "wkm5owfl",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "2399a5b549bbcd529f7e2fad470d2e6abd7a15b64cc6e0061a18aa5105236e04",
+   "mandate_sha256": "56e0b7a5469fdeb22076f6458061e02372218f403fcd3ab0b7c32ea4fd36e9d1",
+   "delta_sha256": "dc2cdc099362dffe154de8f3a337233dc8f0b0e2bb4d41ef4a4d360654f97cdd",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/claude-web-connectors.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "0c4c3592a1a675f4b5677f9c4ff57c27484afc360de3f81459067d15a9f1fca1"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "vault": "9eqa7e4p",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "90b9428222dc4a272b338184a20f28dc9ec15ccb935c9fd5af92719610719794",
+   "mandate_sha256": "5a69b3a7375b24b27c9fa78e9a3b25a8494aa2bbabb3bda34aa8e0b4bd32dcfc",
+   "delta_sha256": "f7af6eb08aa68dc38243a50ebf76b7aff59f94738efdf396399d17e268f7b71e",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/dropbox-mcp.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "71efd50f3b9e1d062dddac120f07c633cec3874530a7e726e95ac3b7fdd80abf"
+  },
+  {
+   "policy": "github-actions",
+   "vault": "0hpdpj80",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "51f89f906ce4d871c94f0384375e10f8f9f14c99809efd675cc43686bf3b5cbe",
+   "mandate_sha256": "cafcd730dcf8af59d911af537b0e8d51eb31ebc2d9f23fc661c22169d02b59d3",
+   "delta_sha256": "7cb00430eb653bc7367a1e3ff19b4584fc553e309fbdfc7f9d4c18f32dfa1a24",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/github-actions.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "51a733e4b69681587b5b28b07095a5161c022b0d0c268c38a9e0289317655e28"
+  },
+  {
+   "policy": "gmail-readonly",
+   "vault": "l2zlv3ng",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "dd46e249191d0362aec640c8da04feceb20bd5dca2882ecad88749d276354378",
+   "mandate_sha256": "02dce502a341fb1a3a5f8b8ac7fc776c86b350274ec1cf700c762e62c53ae8b2",
+   "delta_sha256": "780f62d779926f5710667e98278a8e1b1931e4fb515ba660187bb211dab71077",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/gmail-readonly.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "bbb6bcd4a4791ea97aa7a2436fd44f98daccc0d052dbe658f94a2f9023bcd458"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "vault": "vz03p8it",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "7719b67163fe4bfda2d5c89de34b114be3ef0e6d15d0bd6104eccd364624cfbf",
+   "mandate_sha256": "cfe8d653b41c1c0d3efd4797a90617405393f821f7ae71777d2e22cda7fc4ae2",
+   "delta_sha256": "1b1dc2e40b81ac36f514f8fcef94d35bc496c7faf4aba6fe17e9b3a237336c18",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/google-drive-readonly.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "56d7257f7c8d7795fb429cc68f3cc5a39d5f78a264d9e740b67e77746018bc43"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "vault": "pq7ct02p",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "4352221640d51df7dba42e3693401fe59f8cf56dfefce05249ff8b8bbe57c2e4",
+   "mandate_sha256": "5ed0313e72177e3ebcda3b0433128300e6ce0f5c138c852edb2465fcbb203ea9",
+   "delta_sha256": "23af27b430e96d5ddf09145bb5e596b977cc4f0b7af96d456bde3193d4de401e",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/google-workspace-mcp.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "cc58116a8bf524579705cd56983f2be09a787076ad29d3ebe56e5f7590cdf0fc"
+  },
+  {
+   "policy": "n8n-owner-api-key",
+   "vault": "l8opgcug",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "2beb2ba3dd5223074f7163c0ffd1c5c1001c661ee92cdf45fa3a05cebe2738e7",
+   "mandate_sha256": "633151c548abeaf7f396981322763371f6688d578387a8599639e4988c8c9357",
+   "delta_sha256": "67df5291bf7219cf8c5c5ee01976f0b3fe08367390d0285fabe7422b06e340e5",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/n8n-owner-api-key.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "eb91d27b3e81b6ff9072dbc31dfbc3aeca0f3fc5cc52c99cafe95d6a011fc731"
+  },
+  {
+   "policy": "scheduled-job",
+   "vault": "kd7zeimj",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "grant_sha256": "2f23ee6ab561d8a933de788c4bc95423689131cc10179b5542dba619eb7cf2dc",
+   "mandate_sha256": "080a9ce3c7a3675b14c5a853cd0b8389ab05fef03045fe9260d67125d32d9305",
+   "delta_sha256": "ec7a74c60fb5fd6f398d586a929f7cabd72d8e322f44d0c176d5ff529406616b",
+   "picture": "https://newsroom.sgit.ai/demos/policies-in-pictures/policies/scheduled-job.png",
+   "picture_read": "2026-12-30T00:11Z",
+   "picture_sha256": "a49be3745e5d023944e68c898bc58a31972c0e10cc82ea196fc9a2c1bfc8de5b"
+  }
+ ],
+ "log": [
+  {
+   "when": "2026-12-30T00:10Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The sixteen vaults were cloned read-only with their published keys."
+  },
+  {
+   "when": "2026-12-30T00:11Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The sixteen pictures were fetched and opened as ZIP files, as data. Each has the SHA-256 of the index, and the same grant, mandate, delta and MAP-A-GRANT.md as its vault."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "judged",
+   "result": "Each of the 28 rows was given a class by one reader, in classes.json."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "counted",
+   "result": "count.py: 118 rows, 28 boundary; 3 limit, 22 permission, 3 both; without a boundary 61 published, 74, 76."
+  },
+  {
+   "when": "2026-12-30T00:12Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "written",
+   "result": "reading.md. boundary.md of account A had not been opened."
+  }
+ ]
+}
