@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 17:58Z
+- **v0.2.66 is not live yet.** Released to dev at 17:42Z (c4853d9f), run 52805162719. Two tries stopped at timing tests (take:all, file:going) that were green for the same files before; the third is on.
+- **Dinis, 17:57:54Z, event 4481072c-2d78-49f9-874f-f8a80d416d52:** "Skip the second test", when the files are exactly the ones already tested green. cl-1.send.dev-ops builds it (#534), security reads it.
+- **v0.2.67:** send-267-join: cg-1's #974 and #975, send-966-own (security wants two changes), the test of take repaired. Patch 0072 of dev-ops (the key check from 8 minutes to 23 seconds) waits for security.
+- **For a full run with many commits:** one commit on origin/dev with the same tree (send-266-release), until 0072 is in.
+
 ## 2026-12-30 16:57Z, wake
 - **v0.2.66:** Dinis said yes at 16:48:28Z (event 3392b5d8-c1d6-4acf-9405-323f7ed529f0). send-266-join 1452ef9b, run 52796117708. Security: yes for 680077c5 (round 359), reads the rest. release66.sh is prepared. In it: the slides (#931), our agents as contacts and in the box (#963), signed files for agents (#962, #972), #961, #969, #581, seven answers.
 - **Taken in since 14:42Z:** #954 to #962, #969 to #972, by cl-2, cl-3, cg-1, cg-2. No pull request is open. No issue without a folder.
