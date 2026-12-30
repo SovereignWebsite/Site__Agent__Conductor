@@ -59,7 +59,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 - `/model` in the box of Ask Send opens it. There is no button yet, so nobody finds it by chance
 - on the 14 open pages of the list of Ask Send, but Keys and Settings: Home, Send, What you sent, Open, Vaults, and the pages to read, such as How it works and Prices. **Corrected at 18:56 UTC:** the first form of this page said that the pages to read have no drawer. They have
 - **for security:** Home, Send, What you sent, Open and Vaults have a policy, and it now names the frame. Keys and Settings have one that does not. The pages to read have no policy at all today, so there the list in tools.mjs alone decides (`mayAsk`)
-- tests: ask 21, ask_model 6 (new), ask_panel 15, feedback_page 12, policy 70, the gate. In its first form, on f7d9e205, also speed and lang:list; both run again now
+- tests: ask 21, ask_model 6 (new), ask_panel 15, feedback_page 12, policy 70, speed, lang:list, the gate
 
 **Both together** were tried once on this machine, with only OpenRouter made up: a question, three rounds, the real text of our page, an answer with its cost.
 
