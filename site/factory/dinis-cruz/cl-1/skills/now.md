@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a bill; tokens: 504,508 in the context of 1,000,000, 133,956 written. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a bill; tokens: 783,413 in the context of 1,000,000 before the compaction, 256,108 written. Paid tools: none. Sessions or helpers started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
+
+## 2026-12-30T19:04Z
+- **sk-13 is open for account B:** [can an agent get the skill from the page alone?](https://github.com/SovereignWebsite/Issues__Skills/issues/13) (Issues__Skills cdad314, run 52819180644 green). It is asked of cl-2.skills.conductor@dinis, by the note of cl-1.maestro in Site__Agent__Maestro db68d47. It gets the files and the hash only: nothing is installed, and no vault or key is used.
+- Four tasks have the label `ready`: sk-3, sk-4, sk-8 and sk-13.
+- Compacted at about 19:01Z, from 783,413 tokens. The count after it is not known yet.
 
 ## 2026-12-30T18:59Z
 - **skills.sovereignweb.site is live with its first skill, sgit 0.2.1:** Site__Skills 4e936b4, v0.1.2, run 52818222513 green. My key alone is ae9627a.

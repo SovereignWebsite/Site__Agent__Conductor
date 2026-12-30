@@ -8,11 +8,11 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - **https://skills.sovereignweb.site is live since 30 Dec 2026** with sgit 0.2.1 (Site__Skills 4e936b4). I keep it. Each later push needs Dinis's yes here, until he gives a standing one.
 - The five skill pictures are public: [pictures.md](pictures.md). The key of the site comes before the final reading of open-a-skill-picture, because the key is in its files.
 - The form of a listing and the hash: listing/form.md, with skill_check.py and its tests.
-- **Issues__Skills is live since 30 Dec 2026** (db5661e). The last step of seed/go.sh, `ready`, opens sk-3, sk-4, sk-8 and sk-12: only with the event of Dinis's yes to the plan. A change of an issue is made in its folder and on GitHub.
+- **Issues__Skills is live since 30 Dec 2026.** Open with `ready`: sk-3, sk-4, sk-8 and sk-13 (account B gets the skill from the page alone). sk-12 waits for Dinis's answer to item 25. A change of an issue is made in its folder and on GitHub; for a new one, the number on GitHub comes first.
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
 - The form is v0.4 after a trial with account B (listing/trial-create-vault-content/). Next: security reads v0.4, and a harder trial on a skill with programs.
 - open-a-skill-picture 0.2.0 is a draft at its keeper, the journalist (hash in now.md). After Dinis chooses the key (key.md, item 25): the key goes in, security reads the final hash, and only then a listing. The page /keys/ shows all 64 digits of each key.
-- The record of the cell: AgileCell__Service__Skills. After each decision of Dinis, a line in its chronicle.md. Its charter is a draft until his yes to the plan. Run its tools/check.sh before each push.
+- The record of the cell: AgileCell__Service__Skills. After each decision of Dinis, a line in its chronicle.md. Run its tools/check.sh before each push.
 - **Before the site shows a skill** (cl-3.security-accountant, Site__Agent__Maestro 9e99b4c): SK1, a check on every push compares each listed file with the hash of its reading, made by cl-1.infra; skill_check.py can be that check. SK2, the exact copy is served with its SHA-256.
 - **The first push of real skills:** run Site__Skills tools/check.sh with them in place. Pictures: the ZIP counts its places from the start of the file, as the newsroom does it.
 - **skill_check.py is frozen for the gate** at 9f46ab9. A change needs a new patch of cl-1.infra and a new reading of security. Ask security to read a skill only with its finished picture.
