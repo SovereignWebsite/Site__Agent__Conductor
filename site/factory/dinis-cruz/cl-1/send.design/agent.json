@@ -49,8 +49,18 @@
       "since": "2026-12-30T13:10Z"
     }
   ],
-  "updated": "2026-12-30T13:34Z",
+  "updated": "2026-12-30T14:41Z",
   "done": [
+    {
+      "when": "2026-12-30T14:41Z",
+      "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
+      "url": "https://send.sgit.ai/login/"
+    },
+    {
+      "when": "2026-12-30T13:56Z",
+      "text": "Ask Send on a phone, as a page to press, with a review",
+      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
+    },
     {
       "when": "2026-12-30T13:34Z",
       "text": "Live in v0.2.61: the picture of a file says what is inside; Messages as a second window beside the user area",
@@ -65,16 +75,6 @@
       "when": "2026-12-30T11:31Z",
       "text": "Live in v0.2.59: the counter that starts at £5.00, and the page where a payment comes back to",
       "url": "https://send.sgit.ai/use/credit/"
-    },
-    {
-      "when": "2026-12-30T11:12Z",
-      "text": "Your files, like a drive, as a page to click",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html"
-    },
-    {
-      "when": "2026-12-30T11:05Z",
-      "text": "Sending a file, drawn anew in four steps, as a page to click",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html"
     }
   ]
 }
