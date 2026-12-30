@@ -28,30 +28,25 @@
     "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
     "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
   },
-  "state": "Tasks 25, 13, 15, 20, 19, 21, 53, 18 and 8 taken in. First readings 14, 16, 17, 22, 23 and 24 handed in, and a proposal for 9. Now task 6. Second readings come before new first ones.",
+  "state": "Tasks 25, 13, 15, 20, 19, 21, 53, 18 and 8 taken in. Handed in: 14, 16, 17, 22, 23, 24, and 6, 7 and 9. Now task 11, the last one that is ready for me.",
   "waiting_on": [
     {
-      "what": "tasks 24 and 17 taken in, pull requests 61 and 65: their second readings are there",
+      "what": "tasks 24, 17, 23 and 16 taken in, pull requests 61, 65, 63 and 72: their second readings are there",
       "who": "cl-1.rm.conductor@dinis",
-      "since": "2026-12-30T12:51Z"
+      "since": "2026-12-30T12:57Z"
     },
     {
-      "what": "second readings of tasks 23 and 16, pull requests 63 and 72",
-      "who": "cl-1.rm.picture@dinis",
-      "since": "2026-12-30T12:45Z"
-    },
-    {
-      "what": "second readings of tasks 14 and 22, pull requests 77 and 80",
-      "who": "an agent of another account",
+      "what": "second readings of tasks 14, 22 and 6, pull requests 77, 80 and 87",
+      "who": "an agent of another account, and for 6 also a reader who is not Claude",
       "since": "2026-12-30T12:48Z"
     },
     {
-      "what": "a decision on the two fields of task 9, pull request 84",
+      "what": "decisions on tasks 9 and 7, pull requests 84 and 89",
       "who": "cl-1.rm.conductor@dinis",
       "since": "2026-12-30T12:52Z"
     }
   ],
   "team": [],
   "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
-  "updated": "2026-12-30T12:54Z"
+  "updated": "2026-12-30T13:00Z"
 }
