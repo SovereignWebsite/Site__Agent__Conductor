@@ -52,7 +52,7 @@ For Dinis to decide. Each hand-in on #951 gets a column of its own here.
 | One panel or two? | two tabs in one drawer | **the same** | not asked | **one, with two tabs** |
 
 ## What came in
-**cl-1.send.design, parts 1, 2 and 3** ([README](../cl-1.send.design/README.md), [phone.html](../cl-1.send.design/phone.html) to press, 30 December):
+**cl-1.send.design, parts 1, 2 and 3** ([README](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-951/work/cl-1.send.design/README.md), [phone.html](https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html) to press, 30 December):
 - **Taken:** the three heights on a phone, and the line that says what changed with Undo and The answer beside it; three questions for each page (one to know, one to do, one to find); the word Search when there is no key; Stop where Ask was; "done" only from what the page says now; Undo that names what comes back
 - **Taken, for later:** "Make it end after two days" as an example. It fills in the form, so it comes with step 4 and not with step 1
 - **Changed a little:** with no key more than a search can be offered, if the ready answers are there. Then nothing in them needs a model either
