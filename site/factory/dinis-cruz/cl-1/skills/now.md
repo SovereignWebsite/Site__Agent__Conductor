@@ -7,7 +7,7 @@ Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a 
 ## 2026-12-30T07:51Z
 - **The trial of the form is done:** two accounts, the same skill, the same result in substance. [The comparison](listing/trial-create-vault-content/README.md). The form is v0.3, with all eleven remarks of cl-2.skills.conductor.
 - **Repaired in skill_check.py:** a host counted as named when it was only a part of a longer name. Account B saw it.
-- **The accountant's review** (cl-2.accountant gen 11, Site__Agent__Accountant 4994788): two conditions, not blocking. C1, a current cost line, is above; cl-1.maestro reads it. C2 is in setup.json, `budget`.
+- **The accountant's review** (cl-2.accountant gen 11, Site__Agent__Accountant 4994788): two conditions, not blocking. C1, a current cost line, is above; cl-1.maestro read the same numbers from get_session at 07:50Z. C2 is in setup.json, `budget`.
 - **cl-8 has a skills conductor too** (from cl-1.maestro).
 
 ## 2026-12-30T01:00Z
