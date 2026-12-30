@@ -1,0 +1,272 @@
+From 8a3bd425413d31b88ac62d4a0a8de652136fc983 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:49:10 +0000
+Subject: [PATCH] #931: notes, links and references for a slide of a debrief:
+ the format, and the way of a link
+
+beside.mjs gives what stands beside one slide: slides[].notes, .links [{ title, url }] and .refs [{ title, url } or { title, file }]. All of it is optional, and the format stays
+debrief/1: a page from before leaves it out. An address counts as a link only by links.mjs: https, no name or password before the site, no other port, nothing hidden in it.
+The frame does not open a link. It hands the address to the page around it, which looks again with the same rules and asks first (leave.mjs), with the site alone and then the whole
+address, and a word when it seems to carry a key. The sandbox of the frame and the policy of the pages do not change. The new tab learns nothing of the page it came from.
+view.mjs is cl-1.send.design's: it calls beside(slide, { see, has, leave }) and passes no leave where the picture uses one of our names with a strange key. The new test of the page
+needs that part too.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing.mjs              |  9 +++++++++
+ tests/test_briefing_page.mjs         | 13 +++++++++++++
+ website/assets/briefing/beside.mjs   | 25 +++++++++++++++++++++++++
+ website/assets/briefing/frame.css    |  7 +++++++
+ website/assets/briefing/in-frame.mjs |  2 ++
+ website/assets/briefing/leave.mjs    | 16 ++++++++++++++++
+ website/assets/briefing/links.mjs    | 14 ++++++++++++++
+ website/assets/briefing/page.mjs     |  3 ++-
+ website/lang/pt/briefing.json        |  5 +++++
+ website/lang/pt/open-briefing.json   |  7 ++++++-
+ 10 files changed, 99 insertions(+), 2 deletions(-)
+ create mode 100644 website/assets/briefing/beside.mjs
+ create mode 100644 website/assets/briefing/leave.mjs
+ create mode 100644 website/assets/briefing/links.mjs
+
+diff --git a/tests/test_briefing.mjs b/tests/test_briefing.mjs
+index 1a88a711d..a2024cd24 100644
+--- a/tests/test_briefing.mjs
++++ b/tests/test_briefing.mjs
+@@ -7,6 +7,7 @@ import { read, mayBe, LIMITS } from '../website/assets/briefing/read.mjs'
+ import { strip } from '../website/assets/secret/photo-data.mjs'
+ import { check, idOf, MOST } from '../website/assets/briefing/reply.mjs'
+ import { signerOf, numberOf, pretends, SIGNERS } from '../website/assets/briefing/signers.mjs'
++import { linkOf } from '../website/assets/briefing/links.mjs'
+ import { crc32 } from '../website/assets/app/zip.js'
+ import { parcel, zip, PNG, P, te, sha } from './parcel.mjs'
+ 
+@@ -86,3 +87,11 @@ test('a name of one of our agents, or one that looks like it, without the key of
+     for (const x of ['Clara', 'cl. 2 of the contract', 'Class 3b', 'ana@example.org', 'Dinis', 'Cla. Moreau', 'CG Smith', 'clo.e', 'Denise', 'ada@dinner.example']) assert.equal(pretends(null, [x]), null, `nobody of ours: ${x}`)
+     for (const x of ['Send team photos', 'Can you send team photos?', 'What the team sends']) assert.equal(pretends(null, ['Ana'], [x]), null, `a good title: ${x}`); assert.equal(pretends(null, ['Send team'])?.maker, true)
+ })
++
++test('an address of a briefing (#931): https alone, and the site as the browser reads it; ours is from our own list; one that carries a key is told', () => {
++    assert.deepEqual(linkOf('https://send.sgit.ai/login/'), { href: 'https://send.sgit.ai/login/', host: 'send.sgit.ai', ours: true, key: false })
++    for (const x of ['https://github.com/SovereignWebsite/Issues__Send/issues/931', 'https://example.com/a?b=c#part-2', 'https://example.com/2026-12-30__notes-and-links-for-slides.md']) { const l = linkOf(x); assert.equal(l.ours, false, x); assert.equal(l.key, false, x) }
++    for (const x of ['http://example.com/', 'javascript:alert(1)', 'data:text/html,x', 'blob:https://send.sgit.ai/x', '//example.com/', 'example.com', 'https://send.sgit.ai@example.com/', 'https://a:b@example.com/', 'https://@example.com/', 'https:\\\\example.com', 'https://send.sgit.ai\\@example.com/', 'https://example.com:8443/', 'https://localhost/', 'https://exa mple.com/', 'https://exam\u202eple.com/', 'https://example.com/\n', ' https://example.com/', '', null, 5, {}, 'https://example.com/' + 'a'.repeat(300)]) assert.equal(linkOf(x), null, String(x).slice(0, 60))
++    for (const x of ['https://send.sgit.ai.example.com/', 'https://xsend.sgit.ai/', 'https://s\u0435nd.sgit.ai/']) assert.equal(linkOf(x).ours, false, x); assert.match(linkOf('https://s\u0435nd.sgit.ai/').host, /^xn--/)
++    for (const x of ['https://send.sgit.ai/open/#1a2B3c4D5e6F7g8H9i0J1k2L', 'https://example.com/?token=abcdef123', 'https://example.com/x?a=1&api_key=abcdef']) assert.equal(linkOf(x).key, true, x)
++})
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 29206091b..d0ce0f0e4 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -84,6 +84,19 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         for (const x of [p, f]) assert.ok(await x.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window'); await p.waitForTimeout(400); assert.deepEqual(asked.filter(u => /count/.test(u) && !/\/assets\//.test(u) || !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), [])
+         assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); await look(p, `inside-shown${at === '/' ? '-home' : ''}-${width}`); assert.deepEqual(w.faults, []); await w.context.close()
+     })
++    for (const [lang, width] of [['en', 1280], ['pt', 390]]) test(`${lang}, ${width} px: beside its slide stand notes, links, what it rests on and its question; a link asks on the page around, and only there it opens (#931)`, async () => {
++        const v = await visitor({ viewport: { width, height: 844 }, locale: lang === 'pt' ? 'pt-PT' : 'en-GB' }), { page } = v, p = (await go(page, '/open/'), await slide(page)), d = { ...D, from: 'Quiet Heron', needs: [{ title: 'Shall we?', slide: 's/2.png', options: ['Yes', 'No'] }], slides: [{ file: 's/1.png', title: 'One', notes: 'First line\nSecond <b>line</b>', links: [{ title: 'Ours', url: 'https://send.sgit.ai/login/' }, { title: 'Theirs', url: 'https://example.com/?token=abcdef123' }, { title: 'Bad', url: 'javascript:parent.EVIL=1' }], refs: [{ title: 'The list', file: 'read.md' }, { title: 'Gone', file: 'no.md' }] }, { file: 's/2.png', title: 'Two' }] }
++        const see = async d => { await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(Buffer.from(await parcel({ 'debrief.json': JSON.stringify(d), 'read.md': '# Hello', 's/1.png': p, 's/2.png': p })))); return inside(page) }
++        let f = await see(d); await page.waitForTimeout(300); assert.equal(await f.textContent('#b-slides h2 + p'), 'First line\nSecond <b>line</b>'); assert.equal(await f.locator('#b-slides .b-link').count(), 3); assert.equal(await f.locator('#b-view a').count(), 0); assert.match(await f.innerText('#b-slides'), /javascript:parent/); assert.equal(await f.locator('#b-needs').count(), 0); await noFault(page, `briefing-beside-${lang}`); await look(page, `briefing-beside-${lang}`)
++        await v.context.route('https://send.sgit.ai/login/', r => r.fulfill({ contentType: 'text/html', body: 'there' })); await f.locator('.b-link', { hasText: 'Ours' }).click(); await page.waitForSelector('#briefing-leave[open]', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /Esta liga\u00e7\u00e3o fica no Send/ : /This link stays on Send/); assert.equal(await page.innerText('.briefing-leave-host'), 'send.sgit.ai'); assert.equal(await page.locator('.briefing-leave-key').count(), 0); await noFault(page, `briefing-leave-${lang}`); await look(page, `briefing-leave-${lang}`)
++        const [tab] = await Promise.all([v.context.waitForEvent('page', { timeout: WAIT }), page.click('#briefing-leave-go')]); await tab.waitForLoadState(); assert.equal(tab.url(), 'https://send.sgit.ai/login/'); assert.deepEqual(await tab.evaluate(() => [window.opener, document.referrer]), [null, '']); await tab.close(); assert.equal(await page.locator('#briefing-leave').count(), 0); await page.waitForTimeout(600)
++        await f.locator('.b-link', { hasText: 'Theirs' }).click(); await page.waitForSelector('.briefing-leave-key', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /sai da imagem/ : /leaves the picture/); await page.click('#briefing-leave-stay'); assert.equal(await page.locator('#briefing-leave').count(), 0); assert.equal(v.context.pages().length, 1); await page.waitForTimeout(600)
++        // the page around looks at the address again: what a frame with a fault could say opens no question
++        for (const url of ['javascript:parent.EVIL=1', 'http://example.com/', 'https://send.sgit.ai@example.com/', { href: 'https://example.com/' }]) await f.evaluate(url => parent.postMessage({ what: 'send.sgit.ai/briefing/link', url }, '*'), url); await page.evaluate(() => postMessage({ what: 'send.sgit.ai/briefing/link', url: 'https://example.com/' }, '*')); await page.waitForTimeout(400); assert.equal(await page.locator('#briefing-leave').count(), 0)
++        await f.locator('.b-link', { hasText: 'The list' }).click(); assert.equal(await f.innerText('#b-files pre'), '# Hello')
++        await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /seguinte|Next/i : /^Next/ }).first().click(); assert.equal(await f.locator('#b-slides h2 + p').count(), 0); await f.locator('#b-slides .b-choices button').first().click(); await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /anterior|antes|Before/i : /[Bb]efore/ }).first().click(); assert.equal(await f.innerText('#b-slides h2 + p').then(t => t.slice(0, 5)), 'First'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /1\. Shall we\?: Yes/)
++        f = await see({ ...d, from: 'cl-1.send.crm@dinis' }); await f.waitForSelector('#b-false', { timeout: WAIT }); assert.equal(await f.locator('.b-link', { hasText: /Ours|Theirs/ }).count(), 0); assert.match(await f.innerText('#b-slides'), /https:\/\/send\.sgit\.ai\/login\//); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
+     })
+diff --git a/website/assets/briefing/beside.mjs b/website/assets/briefing/beside.mjs
+new file mode 100644
+index 000000000..efac1fc3d
+--- /dev/null
++++ b/website/assets/briefing/beside.mjs
+@@ -0,0 +1,25 @@
++/* beside.mjs: what stands beside one slide of a briefing (Issues__Send #931, the drawing of cl-1.send.design that Dinis chose, 30 December 2026): notes, links, and what the slide rests on.
++ *   slides[]: { file, title, notes: text, links: [{ title, url }], refs: [{ title, url } or { title, file }] }. All of it can be missing, and a page from before leaves it out.
++ * Notes are plain text. A link is a button that hands its address to the page around the frame, which asks (leave.mjs). An address that is no link by links.mjs stays words. */
++import { h, button } from '../app/ui.js'
++import { linkOf } from './links.mjs'
++
++export const MOST = { notes: 2000, links: 6, refs: 6 }
++const str = (x, most) => (typeof x === 'string' ? x : '').replace(/[\p{Cc}\p{Cf}]/gu, c => c === '\n' ? '\n' : ' ').slice(0, most).trim()
++const list = (x, most) => (Array.isArray(x) ? x : []).filter(y => y && typeof y === 'object' && !Array.isArray(y)).slice(0, most)
++const own = x => h('span', { translate: 'no' }, x), press = (says, go) => button(own(says), go, '', { class: 'b-link' })          // own: what the maker wrote, so the page does not translate it
++
++/** slide: the raw entry of slides[]. see(name): opens a file of the same picture. has(name): is it there? leave(url): hands an address to the page around the frame, or null where no link
++ *  may be pressed: outside of a frame, and when the picture uses one of our names with a strange key. Gives an element, or null when there is nothing beside this slide. */
++export function beside(slide, { see, has, leave = null }) {
++    const words = str(slide?.notes, MOST.notes)
++    const one = ({ title, url, file }) => {
++        const name = str(title, 90), at = str(url, 300), l = linkOf(url), f = str(file, 200)
++        if (l && leave) return h('li', {}, press(name || l.host, () => leave(l.href)), h('small', {}, own(l.href.replace(/^https:\/\//, ''))))
++        if (!at && f && has(file)) return h('li', {}, press(name || f, () => see(file)), h('small', {}, own(f), ', ', h('span', {}, 'in this picture')))
++        return (name || at || f) && h('li', {}, own(name), h('small', {}, own(at || f)), !at && f && h('small', {}, 'This file is not in the picture.'))
++    }
++    const links = list(slide?.links, MOST.links).map(one).filter(Boolean), refs = list(slide?.refs, MOST.refs).map(one).filter(Boolean)
++    if (!words && !links.length && !refs.length) return null
++    return h('div', {}, words && [h('h2', {}, 'Notes'), h('p', { translate: 'no' }, words)], links.length > 0 && [h('h3', {}, 'Links on this slide'), h('ul', {}, links)], refs.length > 0 && [h('h3', {}, 'What it rests on'), h('ul', {}, refs)])
++}
+diff --git a/website/assets/briefing/frame.css b/website/assets/briefing/frame.css
+index d6fd57a7a..1ca73ffb1 100644
+--- a/website/assets/briefing/frame.css
++++ b/website/assets/briefing/frame.css
+@@ -7,3 +7,10 @@
+ .o-panel:has(.briefing-frame) > :is(#print-note, .o-safe, #next-back) { display: none; }
+ /* who only opens a debrief is not told how it would be sent on: that line comes with "Send it on as a file" */
+ #send-form:has(.briefing-frame) #photo-data { display: none; }
++/* the question before a link of the briefing opens (leave.mjs) */
++.briefing-leave { background: var(--sg-panel, var(--sg-bg)); border: 1px solid var(--sg-border); border-radius: 14px; color: var(--sg-text); max-width: min(34rem, calc(100vw - 2rem)); padding: 20px; }
++.briefing-leave::backdrop { background: rgb(0 0 0 / .55); }
++.briefing-leave h2 { font-size: 1.25rem; margin: 0 0 8px; }
++.briefing-leave-host { font-size: 1.2rem; font-weight: 800; margin: 8px 0; overflow-wrap: anywhere; }
++.briefing-leave code { display: block; overflow-wrap: anywhere; white-space: normal; }
++.briefing-leave-key { border-left: 5px solid var(--sg-warn); margin: 12px 0; padding-left: 12px; }
+diff --git a/website/assets/briefing/in-frame.mjs b/website/assets/briefing/in-frame.mjs
+index 2eb279dc3..9256c37e7 100644
+--- a/website/assets/briefing/in-frame.mjs
++++ b/website/assets/briefing/in-frame.mjs
+@@ -1,6 +1,7 @@
+ /* in-frame.mjs: loaded by /open/ and by the box of the home page, only when a picture has a briefing in it. Shows it in a frame of /briefing/, a page that can talk to nobody. */
+ import { TAKE, HERE, REPLY } from './words.mjs'
+ import { check } from './reply.mjs'
++import { LINK } from './links.mjs'
+ export { mayBe } from './read.mjs'
+ /** The frame has an origin of its own (sandbox without allow-same-origin): it cannot reach the storage, the keys or the page around it, also when our code in it has a fault
+  *  (cl-1.security.semgrep, 29 December 2026). So it is known by its window and by the origin "null", and what goes in has no address: frame-src allows only our page there.
+@@ -17,5 +18,6 @@ export async function inFrame(place, file, { onReply = null } = {}) {
+         addEventListener('message', here); place.replaceChildren(f)
+     })
+     if (onReply) { const heard = e => { if (!f.isConnected) return removeEventListener('message', heard); if (!from(e) || e.data?.what !== REPLY) return; const r = check(e.data.reply); if (r) onReply(r) }; addEventListener('message', heard) }
++    const pressed = e => { if (!f.isConnected) return removeEventListener('message', pressed); if (from(e) && e.data?.what === LINK && typeof e.data.url === 'string') import('./leave.mjs').then(m => f.isConnected && m.ask(e.data.url, f)).catch(() => {}) }; addEventListener('message', pressed)          // a link of the briefing: this page looks at it again, and asks (#931)
+     return f
+ }
+diff --git a/website/assets/briefing/leave.mjs b/website/assets/briefing/leave.mjs
+new file mode 100644
+index 000000000..fb9fc3344
+--- /dev/null
++++ b/website/assets/briefing/leave.mjs
+@@ -0,0 +1,16 @@
++/* leave.mjs: asks before a link of a briefing opens (Issues__Send #931). It runs on the page around the frame, and loads with the first press on a link. The frame only hands out the
++ * address: a tab opened from the frame would stay in its sandbox, and the frame needs no new permission this way. The person opens the link, by a press on a real link: a new tab, that
++ * learns nothing of the page it came from. */
++import { h } from '../app/ui.js'
++import { linkOf } from './links.mjs'
++let box = null, closed = 0
++/** x: what the frame said, looked at again here. One question at a time, and none in the half second after one was closed. back: gets the focus afterwards. */
++export function ask(x, back) {
++    const l = linkOf(x); if (!l || box || Date.now() - closed < 500) return
++    const done = () => { if (!box) return; const was = box; box = null; closed = Date.now(); if (was.open) was.close(); was.remove(); back?.focus({ preventScroll: true }) }
++    box = h('dialog', { class: 'briefing-leave', id: 'briefing-leave', 'aria-labelledby': 'briefing-leave-title' }, h('h2', { id: 'briefing-leave-title' }, l.ours ? 'This link stays on Send' : 'This link leaves the picture'),
++        h('p', {}, 'Whoever made these slides chose it. It opens in a new tab, at:'), h('p', { class: 'briefing-leave-host', translate: 'no' }, l.host), h('code', { translate: 'no' }, l.href),
++        l.key && h('p', { class: 'briefing-leave-key' }, 'This address seems to have a key in it. Whoever sees the address can use the key.'),
++        h('p', { class: 'row-actions' }, h('a', { class: 'btn', id: 'briefing-leave-go', href: l.href, target: '_blank', rel: 'noopener noreferrer', referrerpolicy: 'no-referrer', onclick: () => setTimeout(done) }, 'Open it'), h('button', { type: 'button', class: 'btn secondary', id: 'briefing-leave-stay', onclick: done }, 'Stay here')))
++    box.addEventListener('close', done); document.body.append(box); box.showModal(); box.querySelector('#briefing-leave-stay').focus()
++}
+diff --git a/website/assets/briefing/links.mjs b/website/assets/briefing/links.mjs
+new file mode 100644
+index 000000000..a0bc88c56
+--- /dev/null
++++ b/website/assets/briefing/links.mjs
+@@ -0,0 +1,14 @@
++/* links.mjs: an address that whoever made a briefing marked as a link (Issues__Send #931). Used on both sides of the frame: view.mjs shows with it what can be pressed, and the page
++ * around it looks again, by itself, before it asks. Rules settled with cl-1.security.semgrep, 30 December 2026: only https; an address with a name or a password before the site,
++ * or on another port, is no link; the site is named as the browser reads it, so letters that only look like another site show as xn--. */
++export const LINK = 'send.sgit.ai/briefing/link', LONGEST = 300
++const OURS = ['send.sgit.ai']          // our own list, never what the picture says
++/** Letters and numbers with no sense, as a key has, or a word such as key or token before them: whoever has the whole address has the key too. A name of a page with a date in it is none. */
++const KEY = /[#/=](?=[\w-]*\d)(?=[\w-]*[a-z])(?=[\w-]*[A-Z])[\w-]{20,}|[#=][0-9a-f]{32,}|[?&#](?:[\w-]*[_-])?(?:key|token|secret|password|passphrase|signature|sig|code|auth)=[^&#]{6,}/
++/** null when it is no link, else { href, host, ours, key }. */
++export function linkOf(x) {
++    if (typeof x !== 'string' || !x || x.length > LONGEST || !/^https:\/\//i.test(x) || /[\s\\\p{Cc}\p{Cf}]/u.test(x)) return null
++    let u; try { u = new URL(x) } catch { return null }
++    if (u.protocol !== 'https:' || u.username || u.password || u.port || /^https:\/\/[^/?#]*@/i.test(x) || !u.hostname.includes('.')) return null
++    return { href: u.href, host: u.hostname, ours: OURS.includes(u.hostname), key: KEY.test(u.href.slice(u.origin.length).replace(/([?&#][\w-]*=)/g, w => w.toLowerCase())) }
++}
+diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
+index e5fd48640..3ee8448bd 100644
+--- a/website/assets/briefing/page.mjs
++++ b/website/assets/briefing/page.mjs
+@@ -4,6 +4,7 @@ import { read, BriefingError } from './read.mjs'
+ import { signerOf, numberOf } from './signers.mjs'
+ import { show } from './view.mjs'
+ import { TAKE, HERE, REPLY } from './words.mjs'
++import { LINK } from './links.mjs'
+ 
+ // In the language of the browser or of the page around it, as in ../secret/start.mjs
+ let lang = /[?&]lang=(\w\w)\b/.exec(location.search)?.[1]
+@@ -17,7 +18,7 @@ async function open(bytes, give = null) {
+     const mine = ++round; says.classList.remove('error'); says.textContent = 'Checking the picture, in this browser…'; $('b-view').hidden = true
+     try {
+         const got = await read(bytes), name = signerOf(got.key), number = name ? '' : await numberOf(got.key); if (mine !== round) return
+-        await show($('b-view'), got, { name, number, give }); if (mine !== round) return
++        await show($('b-view'), got, { name, number, give, leave: framed ? url => window.parent.postMessage({ what: LINK, url }, location.origin) : null }); if (mine !== round) return
+         says.textContent = ''; $('b-door').hidden = true; $('b-view').hidden = false;          // the page around it puts the focus on this frame
+     } catch (e) { if (mine !== round) return; says.classList.add('error'); says.textContent = e instanceof BriefingError ? e.message : 'This picture could not be shown.' }
+ }
+diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
+index 4e30b4505..92e4aa5ec 100644
+--- a/website/lang/pt/briefing.json
++++ b/website/lang/pt/briefing.json
+@@ -19,11 +19,13 @@
+  "It says that it is from {}.": "Diz que é de {!}.",
+  "It uses the name of one of ours, and is not signed with their key.": "Usa o nome de um dos nossos, e não está assinada com a chave desse nome.",
+  "Later": "Mais tarde",
++ "Links on this slide": "Ligações deste diapositivo",
+  "Live": "No ar",
+  "Look": "Ver",
+  "Look at {}": "Ver {!}",
+  "Made on {}.": "Feita a {}.",
+  "Next slide": "Diapositivo seguinte",
++ "Notes": "Notas",
+  "Nothing is needed from you": "Não é preciso nada de ti",
+  "Now": "Agora",
+  "Number {}, version {}.": "Número {!}, versão {!}.",
+@@ -45,6 +47,7 @@
+  "The reason:": "A razão:",
+  "The slides": "Os diapositivos",
+  "The slides. The arrow keys go on and back": "Os diapositivos. As teclas das setas andam para a frente e para trás",
++ "This file is not in the picture.": "Este ficheiro não está na imagem.",
+  "This is the beginning. Save it to read the rest.": "Isto é o começo. Guarda-o para ler o resto.",
+  "This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque lê a imagem no teu navegador. Liga-o e carrega a página outra vez.",
+  "This picture could not be shown.": "Não foi possível mostrar esta imagem.",
+@@ -60,12 +63,14 @@
+  "What happened since the last time": "O que aconteceu desde a última vez",
+  "What is blocked": "O que está parado",
+  "What is needed from you": "O que é preciso de ti",
++ "What it rests on": "Em que se baseia",
+  "Where each thing stands": "Como está cada coisa",
+  "Whole screen": "Ecrã inteiro",
+  "Working": "Em curso",
+  "Worth knowing": "Vale a pena saber",
+  "Your answers": "As tuas respostas",
+  "Your question or note": "A tua pergunta ou nota",
++ "in this picture": "nesta imagem",
+  "{} answer": "{} resposta",
+  "{} answers": "{} respostas",
+  "{} files inside": "{} ficheiros lá dentro",
+diff --git a/website/lang/pt/open-briefing.json b/website/lang/pt/open-briefing.json
+index db446ce19..1987aaf20 100644
+--- a/website/lang/pt/open-briefing.json
++++ b/website/lang/pt/open-briefing.json
+@@ -3,9 +3,14 @@
+  "Send it on as a file": "Enviar como ficheiro",
+  "Show what is in it": "Mostrar o que está lá dentro",
+  "Somebody sent you this picture, or do you want to send it on?": "Enviaram-te esta imagem, ou queres enviá-la a alguém?",
++ "Stay here": "Ficar aqui",
+  "The briefing in the picture": "O relatório na imagem",
+  "The page that shows a briefing did not come. Check the connection, and give the picture again.": "A página que mostra um relatório não chegou. Vê a ligação, e dá a imagem outra vez.",
+  "They are signed, and not encrypted. They are shown on a page that can talk to nobody.": "Estão assinados, e não encriptados. São mostrados numa página que não pode falar com ninguém.",
++ "This address seems to have a key in it. Whoever sees the address can use the key.": "Este endereço parece ter uma chave lá dentro. Quem vir o endereço pode usar a chave.",
+  "This is the front of a picture that had files in it, but it came as a photo, so the files are gone. Ask the sender to send the same picture once more, as a file or a document, not as a photo.": "Isto é a frente de uma imagem que tinha ficheiros lá dentro, mas chegou como fotografia, por isso os ficheiros perderam-se. Pede a quem te enviou que mande a mesma imagem outra vez, como ficheiro ou documento, e não como fotografia.",
+- "This picture has several signed files in it.": "Esta imagem tem vários ficheiros assinados lá dentro."
++ "This link leaves the picture": "Esta ligação sai da imagem",
++ "This link stays on Send": "Esta ligação fica no Send",
++ "This picture has several signed files in it.": "Esta imagem tem vários ficheiros assinados lá dentro.",
++ "Whoever made these slides chose it. It opens in a new tab, at:": "Foi escolhida por quem fez estes diapositivos. Abre num separador novo, em:"
+ }
+-- 
+2.43.0
+
