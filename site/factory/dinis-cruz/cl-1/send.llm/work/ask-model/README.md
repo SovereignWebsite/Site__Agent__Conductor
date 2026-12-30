@@ -59,7 +59,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 - `/model` in the box of Ask Send opens it. There is no button yet, so nobody finds it by chance
 - on the five pages that hold the drawer: Home, Send, What you sent, Open, Vaults. Never on Keys and Settings; there the policy of the page does not allow the frame either
 - the other pages, such as How it works, have no drawer today, so Ask Send is not there at all, with or without a model
-- tests: ask 21, ask_model 5 (new), ask_panel 15, feedback_page 12, policy 70, the gate. speed and lang:list are still running
+- tests: ask 21, ask_model 5 (new), ask_panel 15, feedback_page 12, policy 70, speed, lang:list, the gate
 
 **Both together** were tried once on this machine, with only OpenRouter made up: a question, three rounds, the real text of our page, an answer with its cost.
 
