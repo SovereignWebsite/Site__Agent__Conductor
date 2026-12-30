@@ -1,25 +1,54 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T15:46Z",
+ "checked_at": "2026-12-30T16:29Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.65 go live when it is tested and read?",
+   "title": "The new user area: shall we build it as it is drawn?",
    "context": [
-    "The first step of Ask Send, for browsers that are set up for Messages, such as yours: sixteen ready answers, no AI model, and nothing leaves the browser.",
-    "A password for one person: the way stands at the top, and what was typed stays. Five new answers when something goes wrong. The quote page says who can open the picture, as chosen.",
-    "It is joined; one repair and the last full tests are still to come."
+    "From your film of this afternoon: the navigation stays at the top (Home, Inbox, Files, People, Your key, Badges, Settings), with an icon for you and a list of what you did.",
+    "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
    ],
-   "why": "Every version needs your yes.",
-   "unlocks": "Ask Send to try, for you.",
-   "say": "Release v0.2.65 then.",
+   "why": "No code is written before you have seen it.",
+   "unlocks": "The user area, Contacts, Keys and messages in the new look.",
+   "say": "Build it as drawn.",
    "issues": [
-    951,
-    950,
-    843,
-    303
+    964,
+    965,
+    966,
+    967
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The counter: does opening a page cost 1p too?",
+   "context": [
+    "In your film: \"This counter should go down every time I open a page. Maybe one P for everything.\"",
+    "Today the page Prices says that reading, and opening what somebody sent you, is free. My advice: only what one does costs, so that nobody is afraid to look around."
+   ],
+   "why": "It changes what the page Prices promises.",
+   "unlocks": "The counter as you want it.",
+   "say": "Only what one does.",
+   "issues": [
+    82
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "Ask Send: the repository for ask.send.sgit.ai",
+   "context": [
+    "You decided on the address at 14:49 UTC. The empty page is ready and read by security. It needs a public repository, SGit-AI/SGit-AI__Website__Send__Ask, and one DNS entry; cl-1.infra has the steps."
+   ],
+   "why": "Only you make repositories and DNS entries.",
+   "unlocks": "The empty page, and then the step with a model, with a quote first.",
+   "say": "The repository is made.",
+   "issues": [
+    933,
+    951
    ]
   },
   {
@@ -250,6 +279,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 15:54 UTC",
+   "text": "v0.2.65 may go live: the first step of Ask Send. Live since 16:28 UTC."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

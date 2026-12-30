@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 16:29Z
+- **v0.2.65 is live** since 16:28Z (dev 7111e0f2), on the yes of Dinis of 15:54:43Z (event cf3f436d-1525-4867-8623-782ef93b7bf1): Ask Send, the first step. Tried live in both languages.
+- **A film of Dinis** (8:48, on the user area) became #963 to #968. cl-1.send.design drew the user area; Dinis is asked. The film stays private, on this machine.
+- **Sending to our agents (#963):** works live for five agents, tried with my own key. Six more are in v0.2.66. cl-1.send.dev builds the choice in the box; "Send it in Messages" is planned, security reads first.
+- **v0.2.66:** send-266-join f772b10d: #961, #962 (signed files could not be opened by the program for agents, live since v0.2.64), 0006, design's piece. To come: the slides of #931 (both halves are ready, security reads), send.dev's branch for #963.
+
 ## 2026-12-30 15:46Z
 - **v0.2.64 is live** since 15:45Z (dev c74ebc71), with v0.2.63 inside, on the yes of Dinis of 15:28:22Z (event e30428df-25a2-40a5-b33e-6cff307b4d60). Tried live: a line with a file, read by the person; the persona after a look at Keys; both languages.
 - **Debrief 8** is made. The page of all numbered debriefs: debriefs/ here; Admin, Debriefs links to it from v0.2.65 on.

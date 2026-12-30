@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T15:46Z",
+ "checked_at": "2026-12-30T16:29Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,7 +21,7 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.64 is live. v0.2.65 (Ask Send, the first step) is being joined",
+     "now": "v0.2.65 is live. v0.2.66 (our agents as contacts, the slides) is being joined",
      "waits_for_dinis": [
       {
        "what": "the payment link of Stripe, £5",
@@ -33,6 +33,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T16:28Z",
+       "text": "v0.2.65 is live: Ask Send, the first step",
+       "url": "https://send.sgit.ai/versions/"
+      },
       {
        "when": "2026-12-30T15:45Z",
        "text": "v0.2.64 is live: a line with a file, what is safe to open, and two repairs",
@@ -52,14 +57,9 @@
        "when": "2026-12-30T13:27Z",
        "text": "v0.2.61 is live: the picture says what is inside, a message goes along with a file, a new persona with Google",
        "url": "https://send.sgit.ai/versions/"
-      },
-      {
-       "when": "2026-12-30T12:28Z",
-       "text": "v0.2.60 is live: your key from before comes along, and pages for a quote and an invitation",
-       "url": "https://send.sgit.ai/use-cases/send-a-quote/"
       }
      ],
-     "updated": "2026-12-30T15:46Z"
+     "updated": "2026-12-30T16:29Z"
     },
     {
      "name": "cl-1.send.dev",
@@ -101,19 +101,19 @@
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
      "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-     "now": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar, a word beside the number",
+     "now": "The user area with its own navigation is drawn and waits for a yes; the slides in Open are being built",
      "waits_for_dinis": [
       {
        "what": "the £5 payment link from Stripe, for \"Pay £5\"",
        "since": "2026-12-30T11:38Z"
       },
       {
-       "what": "a yes to the drawings: sending a file (936), your files (510)",
-       "since": "2026-12-30T11:12Z"
+       "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
+       "since": "2026-12-30T16:10Z"
       },
       {
-       "what": "a yes to the drawings: the slides (931), what became of it (932)",
-       "since": "2026-12-30T10:55Z"
+       "what": "a yes to the drawings: sending a file (936), your files (510)",
+       "since": "2026-12-30T11:12Z"
       },
       {
        "what": "a yes to the top bar for the demo and skill sites (941)",
@@ -125,6 +125,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T16:08Z",
+       "text": "The user area with its own navigation, people, inbox and key, as a page to click",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
+      },
       {
        "when": "2026-12-30T14:41Z",
        "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
@@ -144,14 +149,9 @@
        "when": "2026-12-30T11:49Z",
        "text": "One top bar for all sites of Send, as a page to click",
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
-      },
-      {
-       "when": "2026-12-30T11:31Z",
-       "text": "Live in v0.2.59: the counter that starts at £5.00, and the page where a payment comes back to",
-       "url": "https://send.sgit.ai/use/credit/"
       }
      ],
-     "updated": "2026-12-30T14:41Z"
+     "updated": "2026-12-30T16:10Z"
     },
     {
      "name": "cl-1.send.drive",
@@ -260,12 +260,8 @@
      "does": "Looks after relations: who we know, who waits for an answer, and the next step. It drafts, and Dinis sends",
      "state": "works",
      "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-     "now": "Looks after debriefs in a picture: they open on Send, and the next step (notes and links for each slide) waits for a yes. No real people in the CRM yet: the licence is not complete",
+     "now": "Slides of a debrief with notes and links: Dinis said yes to the drawing, and I make the format and the links, with cl-1.send.design. No real people in the CRM yet: the licence is not complete",
      "waits_for_dinis": [
-      {
-       "what": "a yes to the drawing of the slides, with notes and links (Issues__Send 931)",
-       "since": "2026-12-30T10:59Z"
-      },
       {
        "what": "slides of a visitor: private or open at first (Issues__Send 889)",
        "since": "2026-12-29T23:15Z"
@@ -310,7 +306,7 @@
        "url": "https://send.sgit.ai/"
       }
      ],
-     "updated": "2026-12-30T12:24Z"
+     "updated": "2026-12-30T15:41Z"
     },
     {
      "name": "cl-1.send.ambassador",
@@ -384,14 +380,19 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Step 1 of Ask Send is joined as v0.2.65 and waits for security, the whole tests and Dinis. One small patch more, after cl-1.send.design used it: a clear question is answered at once",
+     "now": "Step 1 of Ask Send has the yes of security, and comes with v0.2.65 when its last test is green. The step with a model waits for the site ask.send.sgit.ai",
      "waits_for_dinis": [
       {
-       "what": "the site for ask.send.sgit.ai, by hand (steps with cl-1.infra); and the word that step 1 goes live, when security and the tests are done",
+       "what": "the repository and the address for ask.send.sgit.ai, by hand (steps with cl-1.infra)",
        "since": "2026-12-30T15:02Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T15:26Z",
+       "text": "The part with which our pages can ask a language model at OpenRouter, tried with made-up answers only",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/openrouter/README.md"
+      },
       {
        "when": "2026-12-30T15:12Z",
        "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
@@ -411,14 +412,9 @@
        "when": "2026-12-30T13:52Z",
        "text": "A review of the brief for Ask Send, with ideas and the advice for each question, side by side",
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/README.md"
-      },
-      {
-       "when": "2026-12-30T12:02Z",
-       "text": "The plan of what Ask Send may send out, and what not, read by security",
-       "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/plan-security.md"
       }
      ],
-     "updated": "2026-12-30T15:21Z"
+     "updated": "2026-12-30T16:11Z"
     }
    ]
   },
