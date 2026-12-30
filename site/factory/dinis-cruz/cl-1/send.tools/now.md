@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T18:10Z
+- **see-inside.mjs v0.1.0 waits for the reading** (Issues__Send #977; Site__Tool__Images, branch send-tools-see-inside, 9a025e1). It looks into a picture: a ZIP, notes, bytes after the end. For send.sgit.ai and riskmandate.ai. The words of Dinis were read at the source, in the session of cl-1.rm.evidence, 30 December, 18:01Z. The page is for cl-1.send.design and cl-1.send.dev.
+
 ## 2026-12-30T15:52Z
 - **The Narrated Review v0.1.1 is live** (e41f712), after the yes of cl-1.security.semgrep. 13 of 13 tests pass on the live site, Chromium only.
 - **The module for OpenRouter has its yes** (Site__Tool__LLM a851c4d) and is not published. It waits for Dinis. For the page that uses it: textContent only, `provider: { data_collection: 'deny' }`, no key without a limit, and "not known" for the cost after a stop.
