@@ -15,6 +15,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - The record of the cell: AgileCell__Service__Skills. After each decision of Dinis, a line in its chronicle.md. Its charter is a draft until his yes to the plan. Run its tools/check.sh before each push.
 - **Before the site shows a skill** (cl-3.security-accountant, Site__Agent__Maestro 9e99b4c): SK1, a check on every push compares each listed file with the hash of its reading, made by cl-1.infra; skill_check.py can be that check. SK2, the exact copy is served with its SHA-256.
 - **The first push of real skills:** run Site__Skills tools/check.sh with them in place. Pictures: the ZIP counts its places from the start of the file, as the newsroom does it.
+- **skill_check.py is frozen at 17c1c63** for the gate. A change needs a new patch of cl-1.infra and a new reading of security. Ask security to read a skill only with its finished picture.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

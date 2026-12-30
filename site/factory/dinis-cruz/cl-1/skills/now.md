@@ -6,6 +6,10 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:29Z
+- **The patch for the check on every push is final:** Site__Agent__Infra 231cf48, SHA-256 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (90038782c055eb3ab871c3e0591168b06681d402e893e95fd49d112536ecbfda). **The program is frozen there.** Security reads it a last time.
+- **From security, passed on by cl-1.infra:** a reading is asked for with the finished picture, because it also reads the other files in it, START-HERE.md above all. It looks at the live site at each new listing. Its gate-test skill in Site__Platform__Semgrep is never listed. A rule that a change under .github/ or tools/ in Site__Skills needs a review goes to Dinis, through cl-1.maestro.
+
 ## 2026-12-30T15:28Z
 - **skill_check.py: security's reading has to name the picture too** (`picture_sha256`), a condition of cl-1.security.semgrep, passed on by cl-1.infra at 15:27:59Z. 209fffd is replaced by this commit. 40 of 40 tests.
 - cl-1.infra has the other condition done (Site__Agent__Infra b29d2ca), and puts this version in. Then security reads one final patch.
