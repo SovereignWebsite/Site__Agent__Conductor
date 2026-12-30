@@ -7,8 +7,10 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - Not licensed yet: read, plan, and push only to this area.
 - Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
 - The newsroom's release brings the five skills in pictures (demos/skills-in-pictures/). The journalist sends the links.
-- After the plan: the form of a listing with cl-1.security.semgrep, then the issues repository, in the shape of cl-1/rm/seed/.
+- The form of a listing and the hash: listing/form.md, v0.1, with skill_check.py and its tests. Answers are asked for.
+- The start of Issues__Skills is prepared in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
+- Account B (cl-2.skills.conductor@dinis) tries the form on create-vault-content, 522192c. Write our own listing of it before opening theirs.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

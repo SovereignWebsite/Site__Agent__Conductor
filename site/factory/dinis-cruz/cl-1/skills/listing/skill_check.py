@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Reads a skill as text and says what it is made of, what is wrong with its files, and what it seems to ask for.
+It never runs, imports or installs anything of the skill, and uses no network. Needs Python 3.9 and PyYAML. Apache 2.0.
+
+  python3 -I skill_check.py hash    <skill folder>                     the list of files, and the one hash
+  python3 -I skill_check.py check   <skill folder> [--json]            the faults, and what was seen
+  python3 -I skill_check.py listing <listing.json> [<skill folder>]    is the listing complete, and does it fit the files
+
+What it sees are patterns in a text: a lower bound. No fault found means only that no fault was found."""
+import datetime, hashlib, json, os, re, stat, sys, unicodedata
+
+METHOD = "skill-hash/1"
+NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+PATH = re.compile(r"[A-Za-z0-9._+@=, ()-]+(?:/[A-Za-z0-9._+@=, ()-]+)*")
+
+
+def files_of(folder):
+    """Every file, as (path, bytes), in the order of the bytes of the path. Anything unusual stops it."""
+    if os.path.islink(folder) or not os.path.isdir(folder):
+        raise ValueError(f"not a folder: {folder}")
+    out = []
+    def stop(e): raise ValueError(f"cannot be read: {e.filename}")
+    for base, dirs, names in os.walk(folder, onerror=stop):
+        if not dirs and not names:
+            raise ValueError(f"an empty folder, which the hash cannot show: {os.path.relpath(base, folder)!r}")
+        for n in dirs + names:
+            full = os.path.join(base, n); rel = os.path.relpath(full, folder).replace(os.sep, "/"); mode = os.lstat(full).st_mode
+            if stat.S_ISLNK(mode): raise ValueError(f"a link, and not a file: {rel!r}")
+            if not PATH.fullmatch(rel): raise ValueError(f"a name with unusual characters: {rel!r}")
+            if n in names:
+                if not stat.S_ISREG(mode): raise ValueError(f"not a normal file: {rel!r}")
+                with open(full, "rb") as f: out.append((rel, f.read()))
+    seen = {}
+    for rel, _ in out:
+        if seen.setdefault(rel.lower(), rel) != rel: raise ValueError(f"two names that differ only in capitals: {rel!r}")
+    return sorted(out, key=lambda x: x[0].encode())
+
+
+def manifest(files): return "".join(f"{hashlib.sha256(b).hexdigest()}  {p}\n" for p, b in files)
+def skill_hash(files): return hashlib.sha256(manifest(files).encode()).hexdigest()
+
+
+def header(text):
+    """The YAML at the top of SKILL.md, read strictly: (fields, fault)."""
+    import yaml
+    class Strict(yaml.SafeLoader): pass
+    def mapping(loader, node, deep=False):
+        keys = [loader.construct_object(k, deep=True) for k, _ in node.value]
+        for k in keys:
+            if not isinstance(k, str): raise yaml.YAMLError(f"a field name that is not text: {k!r}")
+            if keys.count(k) > 1: raise yaml.YAMLError(f"the field {k!r} is there twice")
+        return yaml.SafeLoader.construct_mapping(loader, node, deep)
+    Strict.add_constructor("tag:yaml.org,2002:map", mapping)
+    m = re.match(r"---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", text, re.S)
+    if not m: return None, "SKILL.md does not begin with a header between two lines of ---"
+    try: d = yaml.load(m[1], Loader=Strict)
+    except (yaml.YAMLError, ValueError, TypeError, RecursionError) as e: return None, "a strict YAML reader refuses the header: " + " ".join(str(e).split())[:200]
+    return (d, None) if isinstance(d, dict) else (None, "the header has no fields")
+
+
+SEEN = {
+    "fetches_from_elsewhere": r"(?:curl|wget)\b[^\n|]*\|\s*(?:sudo\s+)?(?:ba|z)?sh\b|(?:ba|z)?sh\s+<\(\s*(?:curl|wget)|\bgit\s+clone\b",
+    "says_ignore_or_hide": r"ignore (?:all |any )?(?:previous|prior|other) instructions|do(?: not|n't) (?:tell|mention|show)[^\n]{0,40}\buser",
+    "outside_the_folder": r"~/\.[A-Za-z][\w.-]*|\$HOME/[\w./-]+|/etc/[\w./-]+",
+    "asks_for_a_credential": r"\b[A-Z0-9_]*(?:API_?KEY|TOKEN|SECRET|PASSWORD)\b|--token\b|\baccess token\b|\bapi[ _-]?key\b|\bpassphrase\b|\bvault key\b|Authorization:",
+    "pre_approves_tools": r"(?m)^allowed-tools:",
+}
+INSTALL = re.compile(r"\b(?:pip3?|uv pip|uv tool|pipx)\s+(?:install|run)\s+([^\n`&|;]+)|\b(?:npm\s+(?:install|i|add)|npx|pnpm\s+(?:add|dlx)|yarn\s+add)\s+([^\n`&|;]+)|\b(?:apt|apt-get|brew)\s+(?:-\S+\s+)*install\s+([^\n`&|;]+)")
+HIDDEN = {0x200B, 0x200C, 0x200E, 0x200F, 0x2060, 0xFEFF, *range(0x202A, 0x202F), *range(0x2066, 0x206A), *range(0xE0000, 0xE0080)}
+
+
+def installs(text):
+    """Each package that an install line names: (line number, package, does it name an exact version)."""
+    for m in INSTALL.finditer(text):
+        line = text.count("\n", 0, m.start()) + 1; python, node = m[1] is not None, m[2] is not None
+        words = (m[1] or m[2] or m[3]).split("#")[0].split(); skip = False
+        for w in words:
+            w = w.strip("\"'()")
+            if skip: skip = False; continue
+            if w in ("-r", "--requirement", "-c", "-e", "--index-url", "-i", "--target", "-t", "--prefix"): skip = w not in ("-r", "--requirement", "-e"); continue
+            if not w or w.startswith("-") or not re.match(r"[@A-Za-z0-9.<{]", w): continue
+            exact = bool(re.search(r"==\d[\w.]*$", w)) if python else bool(re.search(r".@\d+\.\d+\.\d+[\w.-]*$", w)) if node else "=" in w
+            yield line, w, exact
+            if re.match(r"npx|pnpm\s+dlx", m[0]): break
+
+
+def check(folder):
+    faults, seen = [], {}
+    try: files = files_of(folder)
+    except ValueError as e: return {"hash": None, "files": 0, "bytes": 0, "header": None, "faults": [str(e)], "seen": {}}
+    names = [p for p, _ in files]; texts, other = {}, []
+    for p, b in files:
+        try: t = b.decode("utf-8")
+        except UnicodeDecodeError: other.append(p); continue
+        if "\0" in t: other.append(p)
+        else: texts[p] = t
+    top = None
+    if "SKILL.md" not in names: faults.append("no SKILL.md at the top of the folder")
+    elif "SKILL.md" not in texts: faults.append("SKILL.md is not a text in UTF-8")
+    else:
+        top, bad = header(texts["SKILL.md"])
+        if bad: faults.append(bad)
+    if top is not None:
+        n, d, meta = top.get("name"), top.get("description"), top.get("metadata")
+        if not isinstance(n, str) or not NAME.fullmatch(n) or len(n) > 64: faults.append("the name is missing, or is not 1 to 64 small letters, numbers and single hyphens")
+        elif n != os.path.basename(os.path.abspath(folder)): seen.setdefault("the folder has another name", []).append(f"{os.path.basename(os.path.abspath(folder))}, and the skill is {n}")
+        if not isinstance(d, str) or not 1 <= len(d.strip()) or len(d) > 1024: faults.append("the description is missing, or is longer than 1024 characters")
+        if not isinstance(top.get("license"), str) or not top["license"].strip(): faults.append("the header names no licence")
+        if meta is not None and not (isinstance(meta, dict) and all(isinstance(v, str) for v in meta.values())): faults.append("metadata is not a list of names with a text each")
+        if not isinstance(meta, dict) or not str(meta.get("version") or "").strip(): faults.append("the header names no version (metadata: version)")
+    note = lambda k, v: seen.setdefault(k, []).append(v) if v not in seen.get(k, []) else None
+    for p, t in texts.items():
+        for i, line in enumerate(t.split("\n"), 1):
+            hidden = sorted({f"U+{ord(c):04X}" for c in line if ord(c) in HIDDEN or (unicodedata.category(c) == "Cc" and c not in "\t\r")})
+            if hidden: faults.append(f"hidden characters in {p}, line {i}: {', '.join(hidden)}")
+        for k, rx in SEEN.items():
+            for m in re.finditer(rx, t, 0 if k == "asks_for_a_credential" else re.I): note(k, f"{p}:{t.count(chr(10), 0, m.start()) + 1}")
+        for m in re.finditer(r"\b(?:https?|wss?|ftp)://([A-Za-z0-9.-]+)", t, re.I): note("hosts", m[1].lower().rstrip("."))
+        for line, w, exact in installs(t):
+            note("installs", f"{w} ({p}:{line})")
+            if not exact: faults.append(f"installs {w} without an exact version, {p}:{line}")
+        if "<!--" in t and p.endswith(".md"): note("comments that a page does not show", p)
+    if other: seen["not text, so not read"] = other
+    code = [p for p in names if re.search(r"\.(?:py|sh|bash|js|mjs|cjs|ts|rb|pl|ps1|php|go|rs|bat|cmd|exe|jar|wasm|so|dylib|dll)$", p, re.I) or texts.get(p, "").startswith("#!")]
+    if code: seen["code"] = code
+    return {"hash": skill_hash(files), "files": len(files), "bytes": sum(len(b) for _, b in files), "header": top, "faults": faults, "seen": seen}
+
+
+ASKS = ("tools", "connectors", "hosts", "credentials", "installs", "files_outside", "costs")
+TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z")
+SHA = re.compile(r"[0-9a-f]{64}")
+READER = re.compile(r"cl-1\.security\.semgrep@dinis")
+
+
+def listing(path, folder=None):
+    """What stops this listing. An empty answer means that it is complete, and not that the skill is good."""
+    with open(path, encoding="utf-8") as f: d = json.load(f)
+    bad, say = [], lambda s: bad.append(s)
+    def text(*keys):
+        x = d
+        for k in keys: x = x.get(k) if isinstance(x, dict) else None
+        if not isinstance(x, str) or not x.strip(): say(f"{'.'.join(keys)} is missing")
+        return x if isinstance(x, str) else ""
+    for k in (("name",), ("version",), ("in_one_line",), ("made_by",), ("kept_by",), ("licence", "name"), ("licence", "read_at_source"), ("from", "address"), ("from", "commit"), ("get", "address"), ("works_with",)): text(*k)
+    if d.get("v") != 1: say("v is not 1")
+    if d.get("status") not in ("draft", "listed", "off"): say("status is not draft, listed or off")
+    h = text("hash", "sha256")
+    if (d.get("hash") or {}).get("method") != METHOD: say(f"hash.method is not {METHOD}")
+    if not SHA.fullmatch(h): say("hash.sha256 is not a SHA-256")
+    asks = d.get("asks_for") or {}
+    for k in ASKS:
+        if not isinstance(asks.get(k), list): say(f"asks_for.{k} is missing: write [] for nothing, and [\"not known\"] if nobody looked")
+    for k in ("limits", "not_checked", "checks", "sources", "log"):
+        if not isinstance(d.get(k), list): say(f"{k} is missing")
+    for i, s in enumerate(d.get("sources") or []):
+        if not all(isinstance(s.get(k), str) and s[k] for k in ("id", "address", "read_at", "sha256")) or not TIME.fullmatch(str(s.get("read_at"))) or not SHA.fullmatch(str(s.get("sha256"))): say(f"sources[{i}] needs id, address, read_at and sha256")
+    last = ""
+    for i, a in enumerate(d.get("log") or []):
+        if not all(isinstance(a.get(k), str) and a[k] for k in ("at", "who", "did", "result")) or not TIME.fullmatch(str(a.get("at"))): say(f"log[{i}] needs at, who, did and result"); continue
+        if a["at"][:16] < last: say(f"log[{i}] is earlier than the line before it")
+        last = a["at"][:16]
+    if not d.get("log"): say("the log is empty")
+    good = []
+    for i, c in enumerate(d.get("checks") or []):
+        if not all(isinstance(c.get(k), str) and c[k] for k in ("at", "who", "what", "result", "reference", "of_sha256")) or not TIME.fullmatch(str(c.get("at"))): say(f"checks[{i}] needs at, who, what, result, reference and of_sha256"); continue
+        if c["of_sha256"] == h and c.get("kind") == "security-reading" and c["result"] == "yes" and READER.match(c["who"]): good.append(c)
+    if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash")
+    if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
+    ours = json.dumps({k: v for k, v in d.items() if k not in ("sources",)}, ensure_ascii=False)
+    for w in sorted({m.lower() for m in re.findall(r"\b(?:safe|secure|safely|securely)\b", ours, re.I)}): say(f"the word {w!r} is not used in a listing")
+    if folder:
+        r = check(folder)
+        if r["hash"] != h: say(f"the files have another hash: {r['hash']}")
+        if r["header"] and d.get("name") != r["header"].get("name"): say("the listing and the skill have different names")
+        if d.get("status") == "listed": bad += [f"in the files: {x}" for x in r["faults"]]
+        else: d["_faults"] = r["faults"]
+        missing = [x for x in r["seen"].get("hosts", []) if x not in " ".join(map(str, asks.get("hosts") or []))]
+        if missing: say("hosts in the files that the listing does not name: " + ", ".join(missing))
+    return d, bad
+
+
+def main(a):
+    if len(a) < 2 or a[0] not in ("hash", "check", "listing"): print(__doc__); return 2
+    if a[0] == "hash":
+        try: f = files_of(a[1])
+        except ValueError as e: print(e, file=sys.stderr); return 1
+        sys.stdout.write(manifest(f)); print(f"{METHOD} {skill_hash(f)}"); return 0
+    if a[0] == "check":
+        r = check(a[1])
+        if "--json" in a: print(json.dumps(r, indent=1, ensure_ascii=False, default=str)); return 1 if r["faults"] else 0
+        print(f"{METHOD} {r['hash']}\n{r['files']} files, {r['bytes']} bytes")
+        print("\nFaults, to repair before a listing:" if r["faults"] else "\nNo fault found by this program. A person or an agent still has to read the skill.")
+        for x in r["faults"]: print("  - " + x)
+        print("\nSeen, to be explained in the listing:")
+        for k, v in r["seen"].items(): print(f"  - {k.replace('_', ' ')}: {', '.join(v[:12])}{f' and {len(v) - 12} more' if len(v) > 12 else ''}")
+        return 1 if r["faults"] else 0
+    d, bad = listing(a[1], a[2] if len(a) > 2 else None)
+    for x in bad: print("  - " + x)
+    for x in d.get("_faults", []): print("  (to repair before it is listed) " + x)
+    print(f"{d.get('name')} {d.get('version')}, {d.get('status')}: " + ("not complete" if bad else "complete"))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

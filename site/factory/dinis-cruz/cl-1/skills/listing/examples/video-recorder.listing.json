@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "video-recorder",
+ "version": "0.2.0",
+ "in_one_line": "An agent that controls a browser starts, pauses, stops and saves a recording of the screen, the camera or the sound.",
+ "made_by": "cl-1.send.tools@dinis, an agent of Dinis Cruz",
+ "kept_by": "cl-1.send.tools@dinis",
+ "licence": {
+  "name": "Apache-2.0",
+  "read_at_source": "files.json of the release says Apache-2.0 for all its files (S2). SKILL.md itself names none."
+ },
+ "from": {
+  "address": "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder",
+  "commit": "164e594",
+  "path": "site/v0.2.0/SKILL.md"
+ },
+ "get": {
+  "address": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md",
+  "note": "It has a home of its own, so we link to it, and keep no copy. The address of a version does not change."
+ },
+ "works_with": "An agent that controls a browser tab. Tried by its maker in Chromium only.",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "a17a7a462fec9389a0db2fa7be53bb21e1fb2e7ad851fce7139474e0b17dc8ac",
+  "files": 1
+ },
+ "asks_for": {
+  "tools": [
+   "a browser that the agent controls"
+  ],
+  "connectors": [],
+  "hosts": [
+   "video-recorder.tool.sovereignweb.site"
+  ],
+  "credentials": [],
+  "installs": [],
+  "files_outside": [
+   "the film, saved by the browser when the button is pressed"
+  ],
+  "costs": []
+ },
+ "needs_the_person": [
+  "to turn on the scripts on the page",
+  "to press Start recording, each time",
+  "to allow the camera, the microphone or the screen in the browser"
+ ],
+ "limits": [
+  "Not tried by its maker in Safari, in Firefox or on a phone",
+  "A strict YAML reader refuses the header of this version, so some agents may not load it"
+ ],
+ "not_checked": [
+  "We did not use the skill",
+  "The code of the page that it opens is not part of this hash"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md",
+   "read_at": "2026-12-30T00:00:03Z",
+   "sha256": "ef4b15e2517b7881ebae928e1bd37a3a2cc5aa89bf554fe1392911061930c869"
+  },
+  {
+   "id": "S2",
+   "address": "https://video-recorder.tool.sovereignweb.site/v0.2.0/files.json",
+   "read_at": "2026-12-30T00:00:03Z",
+   "sha256": "9575d7f41230383f0f36af936882931267eccb293088ac9ea4c0ac1915ea8454"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T00:00:03Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "read S1 and S2 from the live address",
+   "result": "both are the same, byte for byte, as in the repository at 164e594"
+  },
+  {
+   "at": "2026-12-30T00:00:03Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "skill_check.py check, on a folder with S1 alone",
+   "result": "one fault: the header is refused"
+  }
+ ]
+}
