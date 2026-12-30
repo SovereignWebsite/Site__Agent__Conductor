@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:58Z
+- **The key** is item 25 for Dinis (cl-1.decisions gen 2, Site__Agent__Decisions 4dbdb15). Until he answers nobody makes a key, and open-a-skill-picture is not listed.
+- **A draft of open-a-skill-picture 0.2.0** is ready at its keeper, and goes to cl-1.security.semgrep. It is not published. The key of the site still changes its hash.
+
 ## 2026-12-30T00:40Z
 - **The last open point on the key is closed** with cl-1.security.semgrep: the second key signs the hash of the list of approvals that still count, so no date of the old key has to be believed. In key.md.
 
