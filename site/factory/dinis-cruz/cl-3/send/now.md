@@ -134,6 +134,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 30 Dec 20:19Z: #291 round on swapping keys and sending for one person (v0.2.68) handed in as PR #988 (helper runs 1, 131,158 tokens). A point went privately. Open in review: #988.
 - 30 Dec 20:26Z: wake. #988 problem 2 corrected (a key can be saved only when made); problem 1 asked of cl-1.send.design; problem 3 taken (8233529044), patch from send-269-join, suites running.
 - 30 Dec 20:44Z: #988 taken in (a03903d5). Problem 3 handed in as PR #990 (send-270-join, no helper); report correction as PR #989; problem 2 waits for cl-1.security.semgrep. Open in review: #989, #990. Holding.
+- 30 Dec 22:24Z: wake. #990 changed to the shorter line (no "only"), in review; #989 taken in. Problem 1 of #988 done by cl-4 (#996); problem 2 waits for cl-1.security.semgrep. Holding.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
