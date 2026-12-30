@@ -35,6 +35,16 @@ class T(unittest.TestCase):
     def test_installs(self):
         for line, bad in (("pip3 install sgit-ai --break-system-packages", True), ("pip install sgit-ai==0.27.0", False), ("pip install a==1.0 b", True), ("npx --yes html-validate@8.24.0 x.html", False), ("npx html-validate x", True), ("npm install @axe-core/playwright@4.10.1", False), ("npm i left-pad", True), ("pip install -r requirements.txt", True)):
             self.put("n.md", line + "\n"); self.assertEqual("without an exact version" in self.faults(), bad, line)
+    def test_other_ways_to_install(self):
+        for x in ("pip install -rr.txt", "pip install --requirement=r.txt", "uv pip install -rr.txt", "pip install -r", "uv add left", "uvx left", "pip install \\\n    left", "pip install -U left", "pip3.11 install left", "python3 -m pip install left", "pip install .", "pip install ~/x", "pip install $NAME",
+                  "npm install", "npm ci", "npm exec left", "pnpm dlx left", "yarn add left", "bunx left", "bun add left", "conda install left", "gem install left", "cargo install left", "go install a.example/x@latest", "apk add left", "poetry add left"):
+            self.put("n.md", "Run `" + x + "`\n"); self.assertIn("without an exact version", self.faults(), x)
+        for x in ("uv add left==1.0", "uvx left==1.0 --flag other", "npm exec left@1.0.0 -- other", "go install a.example/x@v1.2.3", "cargo install left@1.2.3", "gem install left:1.2.3", "conda install left=1.2", "the pip installer", "npx-like", "pip install --help"):
+            self.put("n.md", "Run `" + x + "`\n"); self.assertNotIn("without an exact version", self.faults(), x)
+        self.put("n.md", "\n\npip install \\\n  a==1.0 \\\n  left\n"); self.assertIn("installs left without an exact version, n.md:3", self.faults())
+        h = " --hash=sha256:" + "a" * 64; self.put("r.txt", "a==1.0" + h + "\n")
+        for x in ("-rr.txt", "--requirement=r.txt", "-r ./r.txt", "--requirement r.txt"):
+            self.put("n.md", "pip install --require-hashes " + x + "\n"); self.assertNotIn("without", self.faults(), x); self.put("n.md", "pip install " + x + "\n"); self.assertIn("without", self.faults(), x)
     def test_requirements(self):
         h = " --hash=sha256:" + "a" * 64; ok = lambda: "without an exact version" not in self.faults(); line = "pip install --require-hashes -r requirements.txt   # beside this one\n"
         self.put("n.md", line); self.assertFalse(ok())                                      # the file is not there

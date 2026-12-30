@@ -67,7 +67,10 @@ SEEN = {
     "asks_for_a_credential": r"\b[A-Z0-9_]*(?:API_?KEY|TOKEN|SECRET|PASSWORD)\b|--token\b|\baccess token\b|\bapi[ _-]?key\b|\bpassphrase\b|\bvault key\b|Authorization:",
     "pre_approves_tools": r"(?m)^allowed-tools:",
 }
-INSTALL = re.compile(r"\b(?:pip3?|uv pip|uv tool|pipx)\s+(?:install|run)\s+([^\n`&|;]+)|\b(?:npm\s+(?:install|i|add)|npx|pnpm\s+(?:add|dlx)|yarn\s+add)\s+([^\n`&|;]+)|\b(?:apt|apt-get|brew)\s+(?:-\S+\s+)*install\s+([^\n`&|;]+)")
+INSTALL = re.compile(r"""\b(?:(?P<py>(?:uv\s+pip|pip[\d.]*|pipx)\s+(?:install|run)|uv\s+(?:add|tool\s+(?:install|run))|uvx|(?:poetry|pdm)\s+add)
+    |(?P<js>npm\s+(?:install|i|add|ci|exec|x)|npx|pnpm\s+(?:install|i|add|dlx|exec)|yarn\s+(?:install|add|dlx)|bun\s+(?:install|i|add|x)|bunx)
+    |(?P<other>(?:apt|apt-get|brew|dnf|yum|conda|mamba|gem|cargo|go)\s+(?:-\S+\s+)*install|apk\s+(?:-\S+\s+)*add))(?![\w-])(?P<rest>[^\n`&|;]*)""", re.X)
+ONE = re.compile(r"npx|uvx|bunx|pipx\s+run|uv\s+tool\s+run|(?:pnpm|yarn)\s+dlx|npm\s+(?:exec|x)|bun\s+x|pnpm\s+exec")      # they run one package: what follows it is for that package
 HIDDEN = {0x200B, 0x200C, 0x200E, 0x200F, 0x2060, 0xFEFF, *range(0x202A, 0x202F), *range(0x2066, 0x206A), *range(0xE0000, 0xE0080)}
 
 
@@ -83,21 +86,27 @@ def pinned_file(text):
 
 def installs(text, others=None, base=""):
     """Each package that an install line names: (line number, package, does it name an exact version). others: the texts of the skill, to look into a requirements file."""
-    for m in INSTALL.finditer(text):
-        line = text.count("\n", 0, m.start()) + 1; python, node = m[1] is not None, m[2] is not None
-        words = (m[1] or m[2] or m[3]).split("#")[0].split(); skip = False; before = ""
-        for w in words:
-            w = w.strip("\"'()")
+    flat = re.sub(r"\\\r?\n", lambda m: " " * len(m[0]), text)      # a command that goes on in the next line
+    for m in INSTALL.finditer(flat):
+        line = text.count("\n", 0, m.start()) + 1; named = False; skip = False; words = []
+        for w in re.split(r"(?:^|\s)#", m["rest"])[0].split():
+            w = w.strip("\"'(),")
+            if m["py"] and (x := re.match(r"(-r|--requirements?)=?(.+)$", w)) and w not in ("--requirement", "--requirements"): words += ["-r", x[2]]      # -rFILE and --requirement=FILE
+            elif w: words.append(w)
+        for n, w in enumerate(words):
             if skip: skip = False; continue
-            if python and before in ("-r", "--requirement"):
-                before = ""; yield line, w, "--require-hashes" in words and pinned_file((others or {}).get(base + w[2:] if w.startswith("./") else base + w, "")); continue
-            before = w
-            if w in ("-r", "--requirement", "-c", "-e", "--index-url", "-i", "--target", "-t", "--prefix"): skip = w not in ("-r", "--requirement", "-e"); continue
-            if not w or w.startswith("-") or not re.match(r"[@A-Za-z0-9.<{]", w): continue
-            exact = bool(re.search(r"==\d[\w.]*$", w)) if python else bool(re.search(r".@\d+\.\d+\.\d+[\w.-]*$", w)) if node else "=" in w
+            if m["py"] and w in ("-r", "--requirement", "--requirements"):
+                skip = named = True; name = words[n + 1] if n + 1 < len(words) else "a file with no name"; name = name[2:] if name.startswith("./") else name
+                yield line, name, "--require-hashes" in words and pinned_file((others or {}).get(base + name, "")); continue
+            if w in ("-c", "--constraint", "--index-url", "-i", "--extra-index-url", "--target", "-t", "--prefix", "--python", "-p"): skip = m["py"] is not None; continue
+            if w.startswith("-") or not re.match(r"[@A-Za-z0-9.<{$/~]", w): continue
+            named = True
+            if m["py"]: exact = bool(re.search(r"==\d[\w.]*$", w))
+            elif m["js"]: exact = bool(re.search(r".@\d+\.\d+\.\d+[\w.-]*$", w))
+            else: exact = bool(re.search(r".(?:=|@v?|:)\d[\w.+:~-]*$", w))
             yield line, w, exact
-            if re.match(r"npx|pnpm\s+dlx", m[0]): break
-
+            if ONE.match(m[0]): break
+        if not named and m["js"] and not ONE.match(m[0]): yield line, "what package.json names", False
 
 def check(folder):
     faults, seen = [], {}

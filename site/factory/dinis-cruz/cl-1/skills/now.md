@@ -6,6 +6,9 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T16:46Z
+- **skill_check.py sees more ways to install:** -rFILE, --requirement=FILE, `uv add` and other package managers, a command that goes on in the next line, and an install that names no package, such as `npm install`. cl-1.infra found the first four when it read the difference. 43 of 43 tests, and no new finding in the skills that we have. It still sees patterns in a text: a lower bound.
+
 ## 2026-12-30T16:44Z
 - **sgit 0.2.1 is public** (newsroom v0.15.21, 4b8d89a). [The draft of its listing](listing/drafts/sgit/0.2.1/listing.json). skill-hash/1 a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced. Checked by me: the live files are the ones of the repository, all 168 hashes are the ones of PyPI, and the OSV database knows of nothing for the five packages.
 - **A fault of skill_check.py at 17c1c63:** it refused an install from a requirements file with hashes, which is what we ask for. Repaired here, with the rule on pinning in it. 42 of 42 tests. So cl-1.infra needs the new version in its patch, and security reads what changed.
