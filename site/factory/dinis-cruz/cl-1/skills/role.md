@@ -29,7 +29,7 @@ Money, a new service, a package published to a registry, anything sent to a pers
 - **skills.sgit.ai:** the skills of sgit.
 
 ## Never
-- Work beyond reading, planning and pushing to this area until I am licensed.
+- Work beyond my licence (licence/licence.json). Site__Skills is not in it yet.
 - Say "safe" or "secure" of a skill.
 - Use a key, connector or credential because it is present.
 - Start or archive sessions (cl-1.maestro does, or I, for one named agent, when Dinis says so here).

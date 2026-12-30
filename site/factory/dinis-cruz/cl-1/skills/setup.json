@@ -78,17 +78,17 @@
     {
       "repo": "SovereignWebsite/Site__Skills",
       "branch": "dev",
-      "status": "there since 29 Dec 2026 (d172249), only the seed. No push before the licence covers it and Dinis says yes here"
+      "status": "there since 29 Dec 2026 (d172249), only the seed. Not in the licence yet: no push before the amendment, and before Dinis says yes here"
     },
     {
       "repo": "SovereignWebsite/Issues__Skills",
       "branch": "dev",
-      "status": "there since 29 Dec 2026 (1be186d), an empty shell. No push before the licence covers it"
+      "status": "there since 29 Dec 2026 (1be186d), an empty shell. In the licence"
     },
     {
       "repo": "SovereignWebsite/AgileCell__Service__Skills",
       "branch": "dev",
-      "status": "there since 29 Dec 2026 (e643d9b), from the cell seed. No push before the licence covers it"
+      "status": "there since 29 Dec 2026 (e643d9b), from the cell seed. In the licence"
     }
   ],
   "key": {
@@ -134,14 +134,15 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.maestro@dinis"
   },
-  "title": "🟢 ⏳ 🎻 cl-1.skills.conductor@dinis (gen 1)",
+  "title": "🟢 🪪 ⏳ 🎻 cl-1.skills.conductor@dinis (gen 1)",
   "licence": {
-    "file": "site/factory/dinis-cruz/cl-1/skills/licence/licence.json, once it is issued",
-    "state": "asked of cl-1.licence-to-operate@dinis on 2026-12-29; not issued. Until then: read, plan, and push only to the home area",
-    "commit": ""
+    "file": "site/factory/dinis-cruz/cl-1/skills/licence/licence.json",
+    "state": "licensed with conditions, issued 2026-12-30T11:33Z by cl-1.maestro@dinis (gen 2). Not Site__Skills: that comes by amendment, after two outside reviews. Tasks open to other accounts only after Dinis's yes to the plan",
+    "commit": "e3a0872 of SovereignWebsite/Site__Agent__Maestro__Claude__1",
+    "basis": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5, 'Yes, start them', read at source"
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T07:51Z",
+  "updated_at": "2026-12-30T11:34Z",
   "secrets_incidents": []
 }

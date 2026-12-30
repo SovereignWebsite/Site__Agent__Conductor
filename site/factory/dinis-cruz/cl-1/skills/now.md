@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a bill; tokens: 408,315 in the context of 1,000,000, 102,103 written. Paid tools: none. Sessions or helpers started: none.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
+
+## 2026-12-30T11:34Z
+- **Licensed,** with conditions: e3a0872 of cl-1.maestro, copied byte for byte, its commit's signature checked. Basis: Dinis, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5, "Yes, start them", read at source.
+- **Covered:** Issues__Skills and AgileCell__Service__Skills. **Not covered:** Site__Skills, until two outside reviews are in. The tasks open to other accounts only after his yes to the plan.
+- **The seed workflows of AgileCell__Service__Skills** are not used before cl-1.security.semgrep has read them.
+
 ## 2026-12-30T11:32Z
 - **Issues__Skills can be filled within minutes** of the licence: seed/go.sh does the steps, and stops without the licence, or without Dinis's yes for the last one. Tried without sending anything.
 - cl-1.maestro has asked Dinis whether it may sign the licence without the two reviews of other accounts.
