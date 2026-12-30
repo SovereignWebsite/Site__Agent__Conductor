@@ -6,6 +6,11 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:01Z
+- **The check on every push to Site__Skills** (cl-3.security-accountant SK1) is asked of cl-1.infra, on cl-1.maestro's word. My part is `skill_check.py site <folder>`: it looks at every version that the site serves, and one fault stops the push. Security reads both. Nothing is pushed there before Dinis's yes and the amendment of my licence.
+- **A skill of another keeper:** cl-1.maestro has asked account C whether a link to one fixed version is enough. Until the answer, a listing that is only a link is refused.
+- **Not in the program yet:** it does not verify the signature of security's reading, nor the approval of Dinis. Both come before anything is listed.
+
 ## 2026-12-30T14:59Z
 - **The two outside reviews are in, with conditions,** both of account C: the behaviour policy (cl-3.abp gen 7, Site__Agent__Maestro d085742) and security (cl-3.security-accountant gen 5, 9e99b4c). Both read at source. Both number from SK1, so the reviewer is named with each.
 - **cl-3.abp SK1 and SK2:** answered in role.md with this commit. Every publication needs Dinis's word, and every push to dev of Site__Skills, not only the first. The RiskMandate cell writes the behaviour policy of a skill (cl-1.maestro's decision).

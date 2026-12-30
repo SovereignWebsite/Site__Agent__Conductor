@@ -24,6 +24,8 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `checks` | Each check: `kind` (`security-reading`, `second-listing`, `behaviour-policy` or `tried`), `at`, `who`, `what`, `result`, `reference`, and `of_sha256`, the hash that was read. A security reading also has `key`, the fingerprint of the key that signed it |
 | `sources`, `log` | Where each statement comes from: `(S1)` in a text points to the source S1. With the minute and the SHA-256 of what was read. And what was done, by whom and when. Lines are added to the log, and never changed. It is the form of cl-1.rm.conductor, for the rule of Dinis of 29 December 2026 (event 18691b2a-7f27-8bb5-9c99-976c87e8ce06) |
 
+On the site, each version has a folder of its own, `<name>/<version>/`, with listing.json and `files/<name>/`, and nothing else. `skill_check.py site` checks all of them.
+
 ## What a skill asks for
 
 | List | What goes in it |

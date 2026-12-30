@@ -5,6 +5,7 @@ It never runs, imports or installs anything of the skill, and uses no network. N
   python3 -I skill_check.py hash    <skill folder>                     the list of files, and the one hash
   python3 -I skill_check.py check   <skill folder> [--json]            the faults, and what was seen
   python3 -I skill_check.py listing <listing.json> [<skill folder>]    is the listing complete, and does it fit the files
+  python3 -I skill_check.py site    <folder with the skills of the site>  every skill that the site serves; one fault stops the push
 
 What it sees are patterns in a text: a lower bound. No fault found means only that no fault was found."""
 import datetime, hashlib, json, os, re, stat, sys, unicodedata
@@ -241,12 +242,40 @@ def listing(path, folder=None):
     return d, bad
 
 
+def site(root):
+    """root/<name>/<version>/ has listing.json and files/<name>/, and nothing else. Only what is listed may be there."""
+    bad, seen = [], 0
+    if os.path.islink(root) or not os.path.isdir(root): return [f"not a folder: {root}"], 0
+    def inside(p, want=None):
+        for n in sorted(os.listdir(p)):
+            full = os.path.join(p, n)
+            if os.path.islink(full): bad.append(f"a link: {full}")
+            elif want is not None and n not in want: bad.append(f"not of a listing: {full}")
+            elif os.path.isdir(full) == (n == "listing.json" and want is not None): bad.append(f"not where it belongs: {full}")
+            else: yield n, full
+    for name, a in inside(root):
+        for version, b in inside(a):
+            there = dict(inside(b, ("listing.json", "files"))); seen += 1; at = f"{name}/{version}"
+            if set(there) != {"listing.json", "files"}: bad.append(f"{at}: it needs listing.json and files, a listing that is only a link is not served yet"); continue
+            if [n for n, _ in inside(there["files"])] != [name]: bad.append(f"{at}: files has to hold one folder, {name}"); continue
+            try: d, faults = listing(there["listing.json"], os.path.join(there["files"], name))
+            except (OSError, ValueError, TypeError, AttributeError, KeyError, RecursionError) as e: bad.append(f"{at}: the listing cannot be read: {e}"); continue
+            if d.get("status") != "listed": bad.append(f"{at}: its status is {d.get('status')}, so the site does not serve it")
+            if (d.get("name"), d.get("version")) != (name, version): bad.append(f"{at}: the folder and the listing have different names")
+            bad += [f"{at}: {x}" for x in faults]
+    return bad, seen
+
+
 def main(a):
-    if len(a) < 2 or a[0] not in ("hash", "check", "listing"): print(__doc__); return 2
+    if len(a) < 2 or a[0] not in ("hash", "check", "listing", "site"): print(__doc__); return 2
     if a[0] == "hash":
         try: f = files_of(a[1])
         except ValueError as e: print(e, file=sys.stderr); return 1
         sys.stdout.write(manifest(f)); print(f"{METHOD} {skill_hash(f)}"); return 0
+    if a[0] == "site":
+        bad, n = site(a[1])
+        for x in bad: print("  - " + x)
+        print(f"{n} versions, {len(bad)} faults"); return 1 if bad else 0
     if a[0] == "check":
         r = check(a[1])
         if "--json" in a: print(json.dumps(r, indent=1, ensure_ascii=False, default=str)); return 1 if r["faults"] else 0

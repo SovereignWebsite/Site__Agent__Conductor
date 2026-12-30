@@ -105,5 +105,21 @@ class T(unittest.TestCase):
         self.assertEqual(self.one(needs_skills=[{"name": "sgit", "sha256": "not known", "why": "x"}]), []); self.assertTrue(any("needs_skills" in x for x in self.one(needs_skills=["sgit"])))
     def test_no_keeper(self): self.assertTrue(any("nobody keeps" in x for x in self.one(status="listed", kept_by="not known")))
     def test_source_missing(self): self.assertTrue(any("(S9)" in x for x in self.one(limits=["x (S9, 1.3)"])))
+    def test_site(self):
+        import shutil
+        self.assertEqual(self.one(status="listed"), []); r = os.path.join(self.t.name, "skills"); v = os.path.join(r, "demo", "1.0.0"); os.makedirs(os.path.join(v, "files"))
+        shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); f = os.path.join(v, "files", "demo"); shutil.copytree(self.d, f)
+        self.assertEqual(s.site(r), ([], 1)); bad = lambda: " | ".join(s.site(r)[0])
+        with open(os.path.join(f, "SKILL.md"), "a") as o: o.write("x")
+        self.assertIn("another hash", bad()); shutil.copy(os.path.join(self.d, "SKILL.md"), f); self.assertEqual(bad(), "")
+        with open(os.path.join(v, "extra.zip"), "w") as o: o.write("x")
+        self.assertIn("not of a listing", bad()); os.remove(os.path.join(v, "extra.zip"))
+        os.symlink("1.0.0", os.path.join(r, "demo", "latest")); self.assertIn("a link", bad()); os.remove(os.path.join(r, "demo", "latest"))
+        os.rename(v, v[:-1] + "1"); self.assertIn("different names", bad()); os.rename(v[:-1] + "1", v)
+        self.one(status="off"); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("does not serve it", bad())
+        shutil.rmtree(os.path.join(v, "files")); self.assertIn("only a link", bad())
+        for n in ("readme.txt", "x.json", "listing.json"):
+            with open(os.path.join(r, n), "w") as o: o.write("x")
+        self.assertEqual(bad().count("not where it belongs"), 3); self.assertIn("not a folder", s.site(os.path.join(r, "none"))[0][0])
     def test_log_order(self): self.assertTrue(any("earlier" in x for x in self.one(log=[{"at": t, "who": "x", "did": "x", "result": "x"} for t in ("2026-12-30T00:01Z", "2026-12-30T00:00Z")])))
 if __name__ == "__main__": unittest.main()
