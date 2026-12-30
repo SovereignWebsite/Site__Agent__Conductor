@@ -2,7 +2,7 @@
 
 By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep. **A proposal. No code is written.** Open for Dinis: whose key and whose bill.
 
-**1. Where it runs.** A page of its own in a frame, in the drawer beside Messages. Only that page may reach OpenRouter; the page beside it gets no new address. Proposed: the frame is sandboxed without `allow-same-origin`, as the counting frame of the closed pages is (assets/obs/frame.js). Then it cannot read personas, keys, contacts, or the list of what was sent, whatever the model says. **To be tried first:** if our modules load in such a frame, in Safari too.
+**1. Where it runs.** A page of its own in a frame, in the drawer beside Messages. Only that page may reach OpenRouter; the page beside it gets no new address. Proposed: the frame is sandboxed without `allow-same-origin`, as the counting frame of the closed pages is (assets/obs/frame.js). Then it cannot read personas, keys, contacts, or the list of what was sent, whatever the model says. **Tried on 30 December, in Chromium, on a made-up page of this machine:** our modules load, a page of ours is read and a streamed answer arrives, while storage, the page beside it and any address outside the policy stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today; without it nothing loads. **Not tried:** Safari, Firefox, and the return from the sign-in.
 
 **2. The addresses.** `https://openrouter.ai/api/v1/` (the question, and the cost afterwards), and our own pages. Nothing else: no pictures, frames or forms to elsewhere. The model never chooses an address: a page to read is one from our own list (llms.txt).
 

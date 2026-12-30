@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:46Z
+- **The sandboxed frame works in Chromium** (a small trial with a made-up server): in plan-security.md, point 1.
+- **The journalist's draft brief for #933 was read** and answered with facts and three objections. It is not released, so nothing of it stands here.
+
 ## 2026-12-30T11:42Z
 - **The border with cl-1.send.tools is agreed.** I make the general part as a patch, they read, publish and keep it in Site__Tool__LLM as v0.1.0, and Send pins its hash. After the yes to the plan, not before.
 - **What it has to be:** one module on the base of sg-llm.js, with no DOM, storage or window events. The key is an argument of each call, and never kept, logged or in an error. OpenRouter alone, written in one place; fetch can be handed in. No default model. Streaming, tool calls, stop, cost with "estimated" apart, faults in the middle. A message may be a list of parts (text, picture, sound). Tests with made-up answers, also a broken stream and one cut inside a letter. files.json with SHA-256, README with source commit and licence.
