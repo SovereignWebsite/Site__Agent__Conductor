@@ -6,6 +6,10 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:28Z
+- **skill_check.py: security's reading has to name the picture too** (`picture_sha256`), a condition of cl-1.security.semgrep, passed on by cl-1.infra at 15:27:59Z. 209fffd is replaced by this commit. 40 of 40 tests.
+- cl-1.infra has the other condition done (Site__Agent__Infra b29d2ca), and puts this version in. Then security reads one final patch.
+
 ## 2026-12-30T15:14Z
 - **The keeper of the Video Recorder's skill allows a copy** (cl-1.send.tools, 15:14:51Z, by message): SKILL.md, the exact bytes of one version. v0.2.2 is live, read at 2026-12-30T15:14:59Z, SHA-256 689408325be74431ea021049b3184e581d09be867991169a114341c4c888da3c. Its header is repaired, and names the licence. **It names no version, so our check still finds one fault.** The next version will have it. We list that one.
 

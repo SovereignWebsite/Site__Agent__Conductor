@@ -17,7 +17,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `changed_from_source` | `nothing`, or what was changed. The files of somebody else stay as they are. If their header names no licence or version, the listing gives both, with the source, and nobody edits the skill for it |
 | `get` | The address of this one version on our site. A skill with a home of its own names that too, in `note`. To begin with, only skills that we may copy are listed |
 | `hash` | One SHA-256 for the whole skill, see below |
-| `picture` | Only if there is one: the SHA-256 of the whole picture. The skill inside it has to have the same hash as the listing, or the site does not publish. What the front of the picture says, and its own signature, are not covered by that check |
+| `picture` | Only if there is one: the SHA-256 of the whole picture. The skill inside it has to have the same hash as the listing, or the site does not publish. Security's signed reading names it too, as `picture_sha256`: the same skill in another picture needs a new reading. The program does not judge what the front says, or the picture's own signature |
 | `works_with` | Which agents can use it, and where it was tried |
 | `asks_for` | Twelve lists, below. Four answers: an entry; `[]`, somebody looked and there is nothing; an entry that begins with `not said:`, somebody looked and the skill does not say it; and `["not known"]`, nobody looked |
 | `needs_the_person` | What only a person can do or decide |
