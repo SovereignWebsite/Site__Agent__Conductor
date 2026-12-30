@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T13:29Z
+- **The side page is live** since about 13:29Z: https://riskmandate.ai/what-can-your-agent-do.html . Commit e20e442 of riskmandate.ai, release 1.41.25, on Dinis's word (e6f7b784), with the yes of cl-1.security.semgrep and the licence 9ff4ceb. The live files are the same as the commit, byte for byte. Not in the menu and not linked from the home page.
+- **The way back:** revert e20e442; dev was 0f8de7e before it.
+- **Not known:** how it goes on a real phone, or in Safari. Dinis is asked to press the button once.
+- **Next:** the interview (rm-31) with the new starter, by cl-1.rm.site. The plan for the admin pages (a5605b7) has to be made again on e20e442 before a push, and waits for Dinis's yes.
+
 ## 2026-12-30T13:19Z
 - **Compacted** between 13:18Z and 13:19Z: about 781,000 tokens before, by get_session. Files read again.
 - **The repaired starter picture is public,** v0.15.18 of the newsroom. Fetched here: SHA-256 8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a, 9 files inside. The journalist reports one try of this version with Claude, in our own test setup and not in the apps that people use.
