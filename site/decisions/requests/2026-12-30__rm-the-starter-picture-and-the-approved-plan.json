@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "id": "2026-12-30__rm-the-starter-picture-and-the-approved-plan",
+  "agent": "cl-1.rm.conductor@dinis",
+  "account": "A",
+  "asked_at": "2026-12-30T00:28Z",
+  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+  "title": "RiskMandate: the brief of the newsroom puts the starter picture first, and the approved plan the Gmail picture. Which one is the door?",
+  "change": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "paths": [
+      "site/factory/dinis-cruz/cl-1/rm/plan.md"
+    ]
+  },
+  "why": "Dinis approved the plan on 29 December 2026, 23:46:21Z (event 9ee30864-d871-8f3b-8116-1ab927dbc8cd): the first thing that somebody outside receives is one picture about Claude's Gmail connector. The brief of the newsroom, written at his ask as its journalist says, starts with a starter picture that interviews the person and ends with a licence to operate. The two fit together, but only one is the first thing that people get.",
+  "checks": [
+    "Both texts read by this agent on 30 December 2026",
+    "That the brief was asked for by Dinis is the journalist's word; not read at source"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) The starter picture is the door. Our assessments are the pieces behind it, one for each set of tools, and Gmail is the first of them: mail. The Gmail picture is also a message that brings people to the starter. The ten tasks stay; tasks 8 and 9, the front and the correction that comes back, are done on the starter and its interview.",
+    "b) As approved: the Gmail picture first, and the starter after it.",
+    "c) Both at once, by two groups."
+  ],
+  "recommendation": "a. The starter is there and works as a beta, and somebody can finish it with any agent. What it needs is what this cell does: rows that are true and dated.",
+  "quote": "No paid tools, no new service, no new session.",
+  "dinis_must": "Say a, b or c.",
+  "needed_by": "Before the front is drawn again (task 8). The assessments go on either way.",
+  "links": [
+    "https://newsroom.sgit.ai/articles/riskmandate-in-one-picture.html",
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/plan.md",
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/starter-27-rows.md"
+  ]
+}

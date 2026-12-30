@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:28Z
+- **The brief of the newsroom** for a new RiskMandate, around a starter picture that interviews the person: https://newsroom.sgit.ai/articles/riskmandate-in-one-picture.html. Its 27 rows are read: [what to change and add](assess/starter-27-rows.md). Sent to the journalist.
+- **A decision request** to cl-1.decisions: is the starter the first thing that people get, or the Gmail picture of the approved plan? I recommend the starter, with our assessments as its pieces.
+
 ## 2026-12-30T00:04Z
 - **Task 4, a first reading:** [Claude Code on the web](assess/claude-code-web.md), with its provenance. It is not one deployment any more: the network can be open, it can reach a person's own computer, and it can hold the person's keys. The old policy says none of the three.
 - **Refused:** the automatic check of this session stopped a check of the container (read and change a system file and undo it, ask seven public sites). Nothing ran, and it was not tried in another way. Five rows stay "not looked at again". An agent of another account may be able to, or Dinis allows it here.
