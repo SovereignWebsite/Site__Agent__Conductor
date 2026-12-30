@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T19:02Z
+- **riskmandate.ai:** 1.41.28 (the corrected starter picture, 7fa54f72) is live, and 1.41.29 (the pages /claude and /chatgpt with "Just a chat" version 7, 65420365) is pushed, on Dinis's word of 18:58:55Z, event c7a85d92-a3dc-8fbc-9844-fcba47a4a3dc: "Yes please put it live". Both read by cl-1.security.semgrep at the same trees. The way back: revert.
+- **Ready, each waits for Dinis:** "See what is inside a picture" (129) and the counting (126), both with the yes of security. For the counting: who reads agent@riskmandate.ai. For the home page: drawing A, B or C (rm-130).
+- **"Just a chat", version 8,** by cl-1.rm.evidence: "once" is one result, because version 7 made a second PDF without asking. It waits for security and Dinis. Then it replaces version 7 on both pages.
+- **Dinis on the goal** (18:31:15Z, event d1481763-6d6b-4419-923c-759e419b58a4): a page for each app, the message, and usage. The comparison with and without the picture is ready: rm-118.
+
 ## 2026-12-30T18:30Z
 - **riskmandate.ai 1.41.27 is live,** 0c5a24f3, on Dinis's word of 18:27:46Z (event 9bef90a4-70ff-41de-8448-fb9404e69269), read by cl-1.security.semgrep at the same tree. Compared: 216 files the same, 2 gone. The way back: revert it; dev was f4691d03.
 - **Ready, not live:** 1.41.28, the fifth starter picture with "not needed", branch rm-starter5, tree 36363eb4; security reads it, then Dinis. The counting release follows as 1.41.29.
