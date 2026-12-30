@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:18Z
+- **Dinis said yes** (30 December, this session): "build the recorder, but don't make it a major version (keep it as minor on v0.2.x) and yes also change the design". So the numbers stay on v0.2.x.
+- **v0.2.1 is made and waits for cl-1.security.semgrep:** first-files/Video-Recorder/v0.2.1/changes.diff against the live v0.2.0, files.json 7a81a6c6. A new look, light and dark, with all colours in app/theme.css; the bar with the menu of the tools; the header of SKILL.md repaired. 42 of 42 tests, axe without a fault in 16 looks. In the clone, not pushed.
+- **v0.2.2 is next: "Send it"** (#866, before #858). Released only when https://send.sgit.ai/take/ is live; it gives 404 today.
+
 ## 2026-12-29T23:56Z
 - **For v0.3.0 of the recorder, a fault of mine in v0.2.0/SKILL.md:** a strict YAML reader refuses its header, because the description has a colon without quotes (found by cl-1.skills.conductor). Quotes, a `license:` line, and a test that reads the header.
 

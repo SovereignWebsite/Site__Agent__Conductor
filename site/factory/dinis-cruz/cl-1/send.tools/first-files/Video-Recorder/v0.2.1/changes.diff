@@ -1,0 +1,635 @@
+diff --git site/v0.2.0/SKILL.md site/v0.2.1/SKILL.md
+index f0edaa0..ecd18bb 100644
+--- site/v0.2.0/SKILL.md
++++ site/v0.2.1/SKILL.md
+@@ -1,11 +1,12 @@
+ ---
+ name: video-recorder
+-description: Drive the Video Recorder in a browser through its JavaScript API: choose what is recorded, ask to start, pause, stop, and save the film. Use it when you control a browser tab with this page open.
++description: "Drive the Video Recorder in a browser through its JavaScript API: choose what is recorded, ask to start, pause, stop, and save the film. Use it when you control a browser tab with this page open."
++license: Apache-2.0
+ ---
+ 
+-# Video Recorder v0.2.0: the JS API
++# Video Recorder v0.2.1: the JS API
+ 
+-The page: https://video-recorder.tool.sovereignweb.site/v0.2.0/
++The page: https://video-recorder.tool.sovereignweb.site/v0.2.1/
+ 
+ It records the screen, the camera and sound in the browser. It sends nothing: the film stays in the tab until it is saved.
+ 
+diff --git site/v0.2.0/app/js-api.js site/v0.2.1/app/js-api.js
+index 1e1546a..6166533 100644
+--- site/v0.2.0/app/js-api.js
++++ site/v0.2.1/app/js-api.js
+@@ -10,7 +10,7 @@
+ import { config, state } from '../engines/sg-recorder/recorder-pipeline.js'
+ import { SGA_RECORDER as EV } from '../engines/sg-recorder/recorder-events.js'
+ 
+-const VERSION = 'v0.2.0', KEY = 'video-recorder.js-api'
++const VERSION = 'v0.2.1', KEY = 'video-recorder.js-api'
+ const MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
+ const EVENTS = ['tool:ready', EV.RECORD_ARMED, EV.RECORD_START, EV.RECORD_PAUSE, EV.RECORD_RESUME, EV.RECORD_STOP, EV.ERROR]
+ const $ = id => document.getElementById(id)
+@@ -132,7 +132,7 @@ export function initJsApi() {
+         h('p', { class: 'vr-note', text: 'For a program that drives this page: a test, or an AI agent in your browser. While it is on, any script that runs in this tab can see whether it records and for how long, change the settings, pause and stop.' }),
+         h('p', { class: 'vr-note', text: 'It starts nothing without your press, and it does not hand over the film. This browser remembers your choice until you turn it off here.' }),
+         h('p', { class: 'vr-note' }, 'It is ', h('code', { text: 'window.__tool' }), '. ', h('a', { href: './SKILL.md', target: '_blank', rel: 'noopener', text: 'How a program uses it' })))))
+-    sign.hidden = true; document.querySelector('.vr-head h1').append(' ', sign)
++    sign.hidden = true; document.querySelector('.vr-bar h1').after(sign)
+     window.addEventListener('storage', e => { if ((e.key === KEY || e.key === null) && e.newValue !== 'on' && on) turn(false, false) })          // turned off in one tab: off in all of them
+     let kept = false; try { kept = localStorage.getItem(KEY) === 'on' } catch {}
+     turn(kept, false)
+diff --git site/v0.2.0/app/known.js site/v0.2.1/app/known.js
+index 5626bd2..419896a 100644
+--- site/v0.2.0/app/known.js
++++ site/v0.2.1/app/known.js
+@@ -2,19 +2,19 @@
+  * templates and styles of the three components, which sg-component.js takes from here and never fetches. Do not change by hand. */
+ export const KNOWN = Object.freeze(new Map([
+  [
+-  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:#a3adbf\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
++  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:var(--rec-muted)\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
+   "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" data-vr-style=\"0\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" data-vr-style=\"0\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" data-vr-style=\"0\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" data-vr-style=\"0\">\n                        <label class=\"ctrl-label\">Layout <span data-vr-style=\"1\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    "
+  ],
+  [
+-  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:#a3adbf\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
++  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:var(--rec-muted)\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
+   "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                >Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" data-vr-style=\"0\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" data-vr-style=\"0\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" data-vr-style=\"0\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" data-vr-style=\"0\">\n                        <label class=\"ctrl-label\">Layout <span data-vr-style=\"1\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    "
+  ],
+  [
+-  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:#a3adbf\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
++  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:var(--rec-muted)\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
+   "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    >Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" data-vr-style=\"0\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" data-vr-style=\"0\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" data-vr-style=\"0\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" data-vr-style=\"0\">\n                        <label class=\"ctrl-label\">Layout <span data-vr-style=\"1\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    "
+  ],
+  [
+-  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:#a3adbf\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
++  "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" style=\"display:none\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" style=\"display:none\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" style=\"display:none\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" style=\"display:none\">\n                        <label class=\"ctrl-label\">Layout <span style=\"font-size:0.8em;color:var(--rec-muted)\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    ",
+   "\n        <section class=\"ctrl-panel\">\n            <h2 class=\"ctrl-panel__title\">Recording</h2>\n\n            <div class=\"ctrl-row\" id=\"row-name\">\n                <label class=\"ctrl-label\" for=\"rec-name\">Recording name</label>\n                <input id=\"rec-name\" class=\"ctrl-select\" type=\"text\"\n                       placeholder=\"e.g. Team Meeting\"\n                       autocomplete=\"off\" spellcheck=\"false\" />\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-mode\">\n                <label class=\"ctrl-label\">Mode</label>\n                <div class=\"mode-builder\" id=\"mode-builder\">\n\n                    <div class=\"mode-col\" id=\"col-screen\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🖥</span>\n                            <span class=\"mode-col__name\">Screen</span>\n                        </div>\n                        <button class=\"mode-col__toggle\" id=\"toggle-screen\"\n                                disabled title=\"Screen capture unsupported\">Off</button>\n                    </div>\n\n                    <div class=\"mode-col\" id=\"col-audio\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">🎙</span>\n                            <span class=\"mode-col__name\">Audio</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"audio-opts\">\n                            <button class=\"mode-col__opt\" data-audio=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-audio=\"mic\">Mic</button>\n                            <button class=\"mode-col__opt\" data-audio=\"screen\" id=\"audio-opt-screen\"\n                                    title=\"Captures audio from the tab or screen you share. Works best when sharing a browser tab — tick 'Share tab audio' in the picker.\">Tab</button>\n                        </div>\n                    </div>\n\n                    <div class=\"mode-col mode-col--cam\" id=\"col-cam\">\n                        <div class=\"mode-col__hd\">\n                            <span class=\"mode-col__icon\">📷</span>\n                            <span class=\"mode-col__name\">Camera / Viz</span>\n                        </div>\n                        <div class=\"mode-col__opts\" id=\"cam-opts\">\n                            <button class=\"mode-col__opt\" data-cam=\"none\">Off</button>\n                            <button class=\"mode-col__opt\" data-cam=\"camera\"\n                                    disabled title=\"Camera unsupported\">Camera</button>\n                            <button class=\"mode-col__opt\" data-cam=\"viz\">Viz</button>\n                        </div>\n                    </div>\n\n                </div>\n            </div>\n\n            <div class=\"ctrl-row\" id=\"row-viz-style\" data-vr-style=\"0\">\n                <label class=\"ctrl-label\" for=\"viz-style-select\">Viz style</label>\n                <select id=\"viz-style-select\" class=\"ctrl-select\">\n                    <option value=\"smooth-eq\">Smooth EQ (filled spectrum)</option>\n                    <option value=\"mirror-eq\">Mirror EQ</option>\n                    <option value=\"mirror-wave\">Mirror Wave (ribbon)</option>\n                    <option value=\"mirror-bars\">Mirror Bars</option>\n                    <option value=\"circular-bars\">Circular Bars</option>\n                    <option value=\"circular-wave\">Circular Wave</option>\n                    <option value=\"blob\">Blob</option>\n                    <option value=\"waveform\">Waveform</option>\n                </select>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--actions\" id=\"row-actions\">\n                <button id=\"btn-preview\" class=\"ctrl-btn ctrl-btn--preview\" data-vr-style=\"0\">\n                    👁 Preview\n                </button>\n                <button id=\"btn-record\" class=\"ctrl-btn ctrl-btn--record\">\n                    ● Start Recording\n                </button>\n                <button id=\"btn-pause\" class=\"ctrl-btn ctrl-btn--pause\" data-vr-style=\"0\" disabled>\n                    ⏸ Pause\n                </button>\n                <button id=\"btn-stop\" class=\"ctrl-btn ctrl-btn--stop\" disabled>\n                    ■ Stop\n                </button>\n            </div>\n\n            <div class=\"ctrl-row ctrl-row--status\" id=\"row-status\">\n                <span class=\"ctrl-timer\" id=\"rec-timer\">0s</span>\n                <sg-recording-size id=\"rec-size\" threshold-mb=\"500\" warn-at-percent=\"80\" label=\"Size\"></sg-recording-size>\n            </div>\n\n            <div class=\"ctrl-row\">\n                <span class=\"ctrl-status\" id=\"ctrl-status\">Ready</span>\n            </div>\n\n            <details class=\"ctrl-options\" id=\"row-options\" open>\n                <summary class=\"ctrl-options__summary\">Options</summary>\n                <div class=\"ctrl-options__body\">\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label ctrl-label--normal\">Output streams — how many files are recorded</label>\n                        <div class=\"ctrl-toggle-group\" id=\"rec-mode-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"combined\">1 stream</button>\n                            <button class=\"ctrl-toggle\" data-value=\"combined+separate\">All streams</button>\n                            <button class=\"ctrl-toggle\" data-value=\"separate\">Split</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\">\n                        <label class=\"ctrl-label\">Quality</label>\n                        <div class=\"ctrl-toggle-group\" id=\"quality-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"1000000\">1 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"2500000\">2.5 Mbps</button>\n                            <button class=\"ctrl-toggle\" data-value=\"5000000\">5 Mbps</button>\n                        </div>\n                    </div>\n                    <div class=\"ctrl-row\" id=\"row-layout\" data-vr-style=\"0\">\n                        <label class=\"ctrl-label\">Layout <span data-vr-style=\"1\">(screen+camera only)</span></label>\n                        <div class=\"ctrl-toggle-group\" id=\"layout-group\">\n                            <button class=\"ctrl-toggle\" data-value=\"landscape\">Landscape</button>\n                            <button class=\"ctrl-toggle\" data-value=\"shorts\">Vertical (Shorts 9:16)</button>\n                            <button class=\"ctrl-toggle\" data-value=\"infographic\"\n                                    title=\"For a tall/vertical shared tab (e.g. a portrait infographic): screen maximised on top, title + camera side by side at the bottom. Size your tab tall to fill the frame — the preview shows the exact framing.\">Infographic (tall tab)</button>\n                        </div>\n                    </div>\n                </div>\n            </details>\n        </section>\n    "
+  ],
+  [
+@@ -38,14 +38,14 @@ export const KNOWN = Object.freeze(new Map([
+   "<span class=\"rec-indicator__dot\"></span><span class=\"rec-indicator__label\"></span>"
+  ]
+ ]))          // the string that comes -> the markup that the policy gives out
+-export const STYLES = Object.freeze(["display:none", "font-size:0.8em;color:#a3adbf"])          // the inline styles, set by markup.js through el.style
++export const STYLES = Object.freeze(["display:none", "font-size:0.8em;color:var(--rec-muted)"])          // the inline styles, set by markup.js through el.style
+ export const TEMPLATES = Object.freeze({
+  "sg-video-player": {
+   "css": ":host {\n    display: block;\n    height: 100%;\n    font-family: system-ui, sans-serif;\n}\n\n.sg-vp {\n    display: flex;\n    flex-direction: column;\n    gap: 8px;\n    height: 100%;\n}\n\n.sg-vp__label {\n    font-size: 12px;\n    color: rgba(226, 232, 240, 0.6);\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n    padding: 0 2px;\n    flex-shrink: 0;\n}\n\n.sg-vp__wrap {\n    flex: 1;\n    min-height: 0;\n    position: relative;\n    width: 100%;\n    background: #000;\n    border-radius: 8px;\n    overflow: hidden;\n    border: 1px solid rgba(255,255,255,0.1);\n}\n\n.sg-vp__video {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: contain;\n    background: #000;\n}\n\n/* Tint native controls slightly to match dark theme */\n.sg-vp__video::-webkit-media-controls-panel {\n    background: linear-gradient(transparent, rgba(0,0,0,0.6));\n}\n",
+   "html": "<div class=\"sg-vp\">\n  <span class=\"sg-vp__label\" style=\"display:none\"></span>\n  <div class=\"sg-vp__wrap\">\n    <video\n      class=\"sg-vp__video\"\n      controls\n      playsinline\n      preload=\"metadata\">\n    </video>\n  </div>\n</div>\n"
+  },
+  "sg-recording-size": {
+-  "css": ":host {\n    display: inline-block;\n    font-family: system-ui, sans-serif;\n}\n\n.sg-rs {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    padding: 4px 10px;\n    background: rgba(255,255,255,0.05);\n    border: 1px solid rgba(255,255,255,0.12);\n    border-radius: 6px;\n    transition: border-color 0.2s, background 0.2s;\n}\n\n.sg-rs__label {\n    font-size: 12px;\n    color: #b4bdcc;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n    user-select: none;\n}\n\n.sg-rs__value {\n    font-family: 'SF Mono', 'Fira Code', monospace;\n    font-size: 14px;\n    font-weight: 600;\n    color: #e2e8f0;\n    min-width: 6ch;\n    text-align: right;\n}\n\n/* Warn state */\n.sg-rs--warn {\n    border-color: rgba(251, 191, 36, 0.5);\n    background: rgba(251, 191, 36, 0.08);\n}\n.sg-rs--warn .sg-rs__value {\n    color: #fbbf24;\n}\n\n/* Limit state */\n.sg-rs--limit {\n    border-color: rgba(239, 68, 68, 0.6);\n    background: rgba(239, 68, 68, 0.1);\n}\n.sg-rs--limit .sg-rs__value {\n    color: #ef4444;\n}\n",
++  "css": ":host {\n    display: inline-block;\n    font-family: system-ui, sans-serif;\n}\n\n.sg-rs {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    padding: 4px 10px;\n    background: var(--rec-raise-0);\n    border: 1px solid var(--rec-border);\n    border-radius: 6px;\n    transition: border-color 0.2s, background 0.2s;\n}\n\n.sg-rs__label {\n    font-size: 12px;\n    color: var(--rec-muted);\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n    user-select: none;\n}\n\n.sg-rs__value {\n    font-family: 'SF Mono', 'Fira Code', monospace;\n    font-size: 14px;\n    font-weight: 600;\n    color: var(--rec-text);\n    min-width: 6ch;\n    text-align: right;\n}\n\n/* Warn state */\n.sg-rs--warn {\n    border-color: rgba(251, 191, 36, 0.5);\n    background: rgba(251, 191, 36, 0.08);\n}\n.sg-rs--warn .sg-rs__value {\n    color: #fbbf24;\n}\n\n/* Limit state */\n.sg-rs--limit {\n    border-color: rgba(239, 68, 68, 0.6);\n    background: rgba(239, 68, 68, 0.1);\n}\n.sg-rs--limit .sg-rs__value {\n    color: #ef4444;\n}\n",
+   "html": "<div class=\"sg-rs\">\n  <span class=\"sg-rs__label\">Recording size</span>\n  <span class=\"sg-rs__value\">0 B</span>\n</div>\n"
+  },
+  "sg-audio-viz": {
+diff --git site/v0.2.1/app/menu.js site/v0.2.1/app/menu.js
+new file mode 100644
+index 0000000..6c4ca31
+--- /dev/null
++++ site/v0.2.1/app/menu.js
+@@ -0,0 +1,13 @@
++/* menu.js: the menu of the tools. It is a <details>, so it opens and closes without this file. Here: Escape and a press elsewhere close it, and the arrow keys go through it. */
++const menu = document.querySelector('.vr-menu')
++if (menu) {
++    const top = menu.querySelector('summary'), links = [...menu.querySelectorAll('nav a')], close = back => { if (menu.open) { menu.open = false; if (back) top.focus() } }
++    document.addEventListener('pointerdown', e => { if (!menu.contains(e.target)) close(false) })
++    menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) close(false) })
++    menu.addEventListener('keydown', e => {
++        if (e.key === 'Escape') { if (menu.open) { e.preventDefault(); close(true) } return }
++        const at = links.indexOf(document.activeElement), to = { ArrowDown: at + 1, ArrowUp: at < 0 ? links.length - 1 : at - 1, Home: 0, End: links.length - 1 }[e.key]
++        if (to === undefined || (!menu.open && e.key !== 'ArrowDown')) return
++        e.preventDefault(); menu.open = true; links[(to + links.length) % links.length].focus()
++    })
++}
+diff --git site/v0.2.0/app/recorder-api.js site/v0.2.1/app/recorder-api.js
+index ad0e89d..dea2aee 100644
+--- site/v0.2.0/app/recorder-api.js
++++ site/v0.2.1/app/recorder-api.js
+@@ -9,6 +9,7 @@ import { config, state, startPipeline, stopPipeline, pausePipeline, resumePipeli
+ import { init as initShell } from '../ui/ui-shell.js'
+ import { unsaved } from './ui-recording-tab.js'
+ import { initJsApi } from './js-api.js'
++import './menu.js'
+ import '../engines/sg-recording-size/sg-recording-size.js'          // their manifest loader loaded these two; we import them
+ import '../engines/sg-video-player/sg-video-player.js'
+ 
+diff --git site/v0.2.0/app/recorder.css site/v0.2.1/app/recorder.css
+index 7c40ecc..18c8cf9 100644
+--- site/v0.2.0/app/recorder.css
++++ site/v0.2.1/app/recorder.css
+@@ -1,17 +1,17 @@
+ /* recorder.css: ours (Issues__Send #416). The styles that their page held in a <style> of its own, and those of our recording tab, which their
+  * markup held as inline styles: the policy of the page allows only stylesheets of this site. */
+-html, body { margin: 0; padding: 0; height: 100%; background: #0a0a18; color: #e2e8f0; font-family: system-ui, sans-serif; overflow: hidden; }
++html, body { margin: 0; padding: 0; height: 100%; background: var(--rec-bg); color: var(--rec-text); font-family: system-ui, sans-serif; overflow: hidden; }
+ body { display: flex; flex-direction: column; }
+-.vr-head { flex: 0 0 auto; padding: 6px 14px; border-bottom: 1px solid #1e293b; background: #0d0d1a; }
+-.vr-from, .vr-warn { margin: 2px 0; font-size: 12px; line-height: 1.4; color: #94a3b8; }
+-.vr-warn { color: #fbbf24; }
++.vr-head { flex: 0 0 auto; padding: 5px 14px; border-bottom: 1px solid var(--rec-border); }
++.vr-from, .vr-warn { margin: 1px 0; font-size: 12px; line-height: 1.4; color: var(--rec-muted); }
++.vr-warn { color: var(--rec-warn); }
+ #layout-wrap { flex: 1; min-height: 0; }
+-.vr-note { font-size: 11px; color: var(--rec-muted, #94a3b8); margin: 0 0 8px; line-height: 1.5; }
+-.vr-good { color: #34d399; }
+-.vr-bad { color: #ef4444; }
+-.vr-warn-title { color: #fbbf24; }
++.vr-note { font-size: 11px; color: var(--rec-muted); margin: 0 0 8px; line-height: 1.5; }
++.vr-good { color: var(--rec-success); }
++.vr-bad { color: var(--rec-danger); }
++.vr-warn-title { color: var(--rec-warn); }
+ .vr-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+-.vr-select { min-width: 120px; background: rgba(0, 0, 0, 0.4); border: 1px solid var(--rec-border, #334155); border-radius: 6px; color: var(--rec-text, #e2e8f0); font-size: 12px; padding: 6px 8px; cursor: pointer; }
++.vr-select { min-width: 120px; background: var(--rec-field); border: 1px solid var(--rec-border); border-radius: 6px; color: var(--rec-text); font-size: 12px; padding: 6px 8px; cursor: pointer; }
+ 
+ /* #478 (cg-1.send.design): on a narrow screen the two panels are stacked (patched ui-shell.js), and the controls make room: the mode groups wrap,
+  * Start has a row of its own, and no label is cut. Where both fit side by side (1100 px and wider), their layout stays as it was. */
+@@ -27,7 +27,7 @@ body { display: flex; flex-direction: column; }
+     .ctrl-panel:has(.rec-indicator:is([data-state="preparing"], [data-state="live"], [data-state="paused"])) #row-mode { display: none; }          /* while it records the mode cannot change: Stop and the time move up */
+ }
+ @media (max-width: 600px) {
+-    .vr-head { padding: 4px 10px; }
++    .vr-head { padding: 3px 10px; }
+     .vr-from, .vr-warn { font-size: 11px; line-height: 1.3; }
+     .ctrl-panel { gap: 10px; padding: 10px 10px 16px; }
+ }
+@@ -36,7 +36,7 @@ body { display: flex; flex-direction: column; }
+  * full row, and a named button leads back to Recording. */
+ @media (max-width: 1099px) {
+     .rec-tab__header { order: -2; padding: 6px 10px; }
+-    .rec-tab__actions { order: -1; max-height: none; padding: 8px 10px; gap: 8px; border-top: 0; border-bottom: 1px solid var(--rec-border, #334155); }
++    .rec-tab__actions { order: -1; max-height: none; padding: 8px 10px; gap: 8px; border-top: 0; border-bottom: 1px solid var(--rec-border); }
+     .rec-tab__section-title { margin-bottom: 4px; }
+     .rec-dl-btns { flex-direction: column; flex-wrap: nowrap; }
+     .rec-dl-btns .rec-btn, .vr-back { width: 100%; min-height: 44px; margin-top: 6px; }
+@@ -53,19 +53,48 @@ body { display: flex; flex-direction: column; }
+ }
+ 
+ /* #483: the question before a clip that is not saved is discarded */
+-.vr-dialog { margin: auto; max-width: min(26rem, calc(100vw - 2rem)); padding: 16px; border: 1px solid #334155; border-radius: 10px; background: #0d0d1a; color: #e2e8f0; }
++.vr-dialog { margin: auto; max-width: min(26rem, calc(100vw - 2rem)); padding: 16px; border: 1px solid var(--rec-border); border-radius: 10px; background: var(--rec-card); color: var(--rec-text); }
+ .vr-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+ .vr-dialog h2 { margin: 0 0 8px; font-size: 16px; overflow-wrap: anywhere; }
+-.vr-dialog p { margin: 0 0 14px; font-size: 13px; color: #94a3b8; line-height: 1.4; }
++.vr-dialog p { margin: 0 0 14px; font-size: 13px; color: var(--rec-muted); line-height: 1.4; }
+ .vr-dialog .rec-btn { flex: 1 1 8rem; min-height: 44px; }
+ .vr-framed { padding: 14px; font-size: 16px; }
+-.vr-framed a { color: #7dd3fc; }
++.vr-framed a { color: var(--rec-link); }
+ 
+ /* the JS API (js-api.js): its switch, and the sign while it is on */
+ .vr-api-switch { display: flex; gap: 10px; align-items: center; min-height: 44px; font-size: 14px; cursor: pointer; }
+ .vr-api-switch input { width: 20px; height: 20px; flex: 0 0 auto; accent-color: #0f766e; }
+ #vr-api .vr-note { font-size: 13px; }
+-#vr-api a { color: #7dd3fc; }
+-.vr-api-sign { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid #fbbf24; border-radius: 4px; color: #fbbf24; font-weight: 600; }
++#vr-api a { color: var(--rec-link); }
++.vr-api-sign { display: inline-block; font-size: 12px; white-space: nowrap; padding: 0 6px; border: 1px solid currentColor; border-radius: 4px; color: var(--rec-warn); font-weight: 600; }
+ .vr-api-sign[hidden] { display: none; }
+ .vr-dialog .rec-btn:disabled { opacity: 0.6; cursor: default; }
++
++/* the bar of the tools: where one is, the way to the others, and Send (cl-1.send.design, 29 December 2026) */
++.vr-bar { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 4px 14px; border-top: 4px solid #0f766e; border-bottom: 1px solid var(--rec-border); background: var(--rec-card); }
++.vr-bar h1 { font-size: 18px; line-height: 1.2; letter-spacing: -0.01em; }
++.vr-bar a { color: inherit; text-decoration: none; }
++.vr-by { margin-left: auto; display: flex; align-items: center; gap: 8px; min-height: 44px; }
++.vr-by span { font-size: 13px; color: var(--rec-muted); }
++.vr-by svg { display: block; }
++.sg-logo__two { color: var(--rec-logo); }
++.vr-by .vr-bird { display: none; }
++.vr-menu { position: relative; }
++.vr-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1px solid var(--rec-border); border-radius: 8px; font-size: 14px; font-weight: 600; }
++.vr-menu summary::-webkit-details-marker { display: none; }
++.vr-menu summary::after { content: '▾'; margin-left: 6px; color: var(--rec-muted); }
++.vr-menu nav { position: absolute; z-index: 1000; top: calc(100% + 6px); left: 0; width: min(290px, calc(100vw - 20px)); max-height: calc(100dvh - 80px); overflow-y: auto; padding: 8px; border: 1px solid var(--rec-border); border-radius: 12px; background: var(--rec-card); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35); }
++.vr-menu nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: 15px; }
++.vr-menu nav a:hover { background: var(--rec-raise-2); }
++.vr-menu nav a[aria-current] { background: var(--rec-raise); font-weight: 600; }
++.vr-menu nav p { margin: 8px 12px 2px; font-size: 12px; color: var(--rec-muted); line-height: 1.4; }
++.vr-menu nav p a { display: inline; padding: 0; min-height: 0; font-size: inherit; text-decoration: underline; }
++:focus-visible { outline: 3px solid var(--rec-focus); outline-offset: 2px; }
++.vr-menu nav a:focus-visible { outline-offset: -3px; }
++@media (max-width: 600px) {
++    .vr-bar { gap: 8px; padding: 2px 10px; min-height: 48px; }
++    .vr-by span, .vr-by .vr-logo { display: none; }
++    .vr-by .vr-bird { display: block; }
++    .vr-by { min-width: 44px; justify-content: center; }
++    .vr-bar h1 { font-size: 17px; }
++}
+diff --git site/v0.2.1/app/theme.css site/v0.2.1/app/theme.css
+new file mode 100644
+index 0000000..26bbc89
+--- /dev/null
++++ site/v0.2.1/app/theme.css
+@@ -0,0 +1,18 @@
++/* theme.css: every colour of the recorder, light and dark, near those of SGit Send. Nothing else here. */
++:root {
++    color-scheme: light dark;
++    --rec-bg: #f7faf9; --rec-card: #ffffff; --rec-surface: #ffffff; --rec-border: #cddad6; --rec-text: #0d1628; --rec-muted: #4b5a68;
++    --rec-accent: #0f766e; --rec-link: #0f766e; --rec-logo: #0f766e; --rec-focus: #0f766e; --rec-danger: #b91c1c; --rec-success: #0f766e; --rec-warn: #92400e;
++    --rec-field: #ffffff; --rec-raise-0: #f1f6f4; --rec-raise: #e6efec; --rec-raise-2: #d8e6e2; --rec-radius: 10px;
++}
++@media (prefers-color-scheme: dark) {
++    :root {
++        --rec-bg: #081420; --rec-card: #0b1a29; --rec-surface: #0f2132; --rec-border: #2b4257; --rec-text: #f1f5f9; --rec-muted: #a9b8c6;
++        --rec-accent: #5eead4; --rec-link: #5eead4; --rec-logo: #5eead4; --rec-focus: #5eead4; --rec-danger: #f87171; --rec-success: #5eead4; --rec-warn: #fbbf24;
++        --rec-field: #0b1a29; --rec-raise-0: #0d1e2e; --rec-raise: #173048; --rec-raise-2: #1f3d59;
++    }
++}
++sg-layout {
++    --sgl-bg: var(--rec-bg); --sgl-surface: var(--rec-surface); --sgl-surface-hover: var(--rec-raise); --sgl-border: var(--rec-border);
++    --sgl-accent: var(--rec-accent); --sgl-text: var(--rec-text); --sgl-text-muted: var(--rec-muted);
++}
+diff --git site/v0.2.0/app/ui-recording-tab.js site/v0.2.1/app/ui-recording-tab.js
+index de5ac25..063a5f5 100644
+--- site/v0.2.0/app/ui-recording-tab.js
++++ site/v0.2.1/app/ui-recording-tab.js
+@@ -66,7 +66,7 @@ export function initRecordingTab(container, primaryBlob, blobs, durationMs, size
+         b.addEventListener('click', () => { save(blob, file); unsaved.delete(container) }); if (first) buttons.prepend(b); else buttons.append(b)
+     }
+     const ext = blob => blob.type.includes('mp4') ? 'mp4' : 'webm'
+-    for (const [key, label, primary] of [['combined', '⬇ Combined', true], ['screen', '⬇ Screen', false], ['camera', '⬇ Camera', false], ['audio', audioSource === 'screen' ? '⬇ Audio (tab)' : '⬇ Audio (mic)', false]]) {
++    for (const [key, label, primary] of [['combined', Object.values(blobs ?? {}).filter(Boolean).length > 1 ? '⬇ Combined' : '⬇ Save the film', true], ['screen', '⬇ Screen', false], ['camera', '⬇ Camera', false], ['audio', audioSource === 'screen' ? '⬇ Audio (tab)' : '⬇ Audio (mic)', false]]) {
+         const blob = blobs?.[key]; if (blob) add(blob, label, `${safe}-${key}.${ext(blob)}`, primary)
+     }
+     if (!buttons.children.length) buttons.append(h('span', { class: 'vr-note', text: 'No files available.' }))
+diff --git site/v0.2.0/engines/sg-layout/sg-layout.js site/v0.2.1/engines/sg-layout/sg-layout.js
+index cafb32c..5ba20f9 100644
+--- site/v0.2.0/engines/sg-layout/sg-layout.js
++++ site/v0.2.1/engines/sg-layout/sg-layout.js
+@@ -234,7 +234,7 @@ const SHADOW_STYLES = `
+ }
+ .sgl-tab-close:hover {
+     color: var(--sgl-text);
+-    background: rgba(255,255,255,0.1);
++    background: var(--sgl-surface-hover);
+ }
+ 
+ /* Single-tab mode — title group keeps title + close together */
+@@ -279,7 +279,7 @@ const SHADOW_STYLES = `
+     border-radius: 3px;
+ }
+ .sgl-header-close-btn:hover {
+-    background: rgba(255,255,255,0.1);
++    background: var(--sgl-surface-hover);
+     color: var(--sgl-text);
+ }
+ 
+diff --git site/v0.2.0/files.json site/v0.2.1/files.json
+index 7e3a2b3..79ac5da 100644
+--- site/v0.2.0/files.json
++++ site/v0.2.1/files.json
+@@ -1,27 +1,29 @@
+ {
+- "version": "v0.2.0",
++ "version": "v0.2.1",
+  "licence": "Apache-2.0",
+  "source": [
+   "https://github.com/the-cyber-boardroom/SGraph-AI__Tools at a905a5cae8498d3f104234353b229c4c5c0af6e5, Video Recorder v0.1.64",
+   "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder, v0.1.0 and what changed since"
+  ],
+  "sha256": {
+-  "SKILL.md": "ef4b15e2517b7881ebae928e1bd37a3a2cc5aa89bf554fe1392911061930c869",
++  "SKILL.md": "427c57325432b26343a2c23b3e54d0fa8391c31aa695d4929ae657f8d30f3bff",
+   "api/recorder-events.js": "ac2b8803f302348ac0959ae575ce335ffe892d41eb74093f544befec624b113d",
+-  "app/js-api.js": "a166cdbb04c7ee619990b8df88d072e46516d383172a190c3e9c0f43d2c05f98",
+-  "app/known.js": "4b63514bb7796c118207c54e3fa6568040a7706fecdde6695463181663df8bcf",
++  "app/js-api.js": "27dfaa7c3c38971be3983b60c97e26f710a3b8ea98d8863d13cc867d22e46537",
++  "app/known.js": "4ad339adb07323bec21a84759de012993b3ca2d07aa40f74cfa9209252ac5c52",
+   "app/markup.js": "c1cf1b677bd831628e95e436ecfbf8bc2cc2d430ba6bf4eb05dced9171d85e87",
+-  "app/recorder-api.js": "5ad612f83b1e01c7cfa48fd775f904d48b40a758afeceb4aa710e7fb1afad89c",
+-  "app/recorder.css": "9e4953d299d60cccfd471f446027bf9331596c2884ece926dd01213523601670",
++  "app/menu.js": "9701d81acb68e6de12831dcd183db9f73691f642263d572946381dec1ef04f94",
++  "app/recorder-api.js": "c483a473452b203420997412835e9b22449ccf4be10c4c4cb91a17db3d2ce68f",
++  "app/recorder.css": "9618558812c92a277af0e1dd50429801022e84782ded65d18f240e5751866ee4",
+   "app/sg-component.js": "dfb898f65f5f4e96211ce86c5e11c06d48724b9bdf21da54628c1f2f560933c2",
++  "app/theme.css": "d479a7d1d5c49c30b03bc3ffeb3ee3f16bbcf0430505e78c2eccb32ec8d34696",
+   "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
+-  "app/ui-recording-tab.js": "adae980aa068faf24e64702466d04567ec8f531c2eebe57f676bde500ef205aa",
++  "app/ui-recording-tab.js": "77d383be749101958457c4bcd1622d7b2e0f38a4818cc408d00efde221a52139",
+   "engines/sg-audio-viz/sg-audio-viz-draw.js": "af3022f5a3c064966671c4bf19f183088ffea29b2fa184f7c60bac658776b95e",
+   "engines/sg-audio-viz/sg-audio-viz.js": "4eba02d5b42729c6541087cf3a6b5f45188088bf1702588ca19c2a6706ca73cb",
+   "engines/sg-capture/sg-capture.js": "2304b2d0d641da13293184ac775d4556c99de448acdbc0342070c7a337f8e67c",
+   "engines/sg-layout/sg-layout-events.js": "5917241a82a59db6b91135c696f252146e6178978dddf1dbfaefc94ece8ef966",
+   "engines/sg-layout/sg-layout.css": "661d58f99ad2f06b985ec46fbee5f03fcd55efcd67cbc451a51aa259a87daa11",
+-  "engines/sg-layout/sg-layout.js": "c4dbfeac95bf5c7e0b3c33a5f2812764494b782597ab6e66c6c0518c2ba5478e",
++  "engines/sg-layout/sg-layout.js": "5dcfdcb4e575d2180fa04eeb7694a5256c28038a5744a8f6ab09d8d25dc2355b",
+   "engines/sg-recorder/camera-warmup.js": "6fa6d512c8a137f17dea44776e20f3ce5ae24372b7318ed89d5a93c3a902fe65",
+   "engines/sg-recorder/merge-infographic.js": "f9f54a3fb9d69e3dfbe18cae0e1dd6b122757bbcebcc82bc8691244908705308",
+   "engines/sg-recorder/merge-vertical.js": "5c1cef04d6f8e7863f0c6183f0410421009def86e6722bcf0afb71294399f996",
+@@ -31,11 +33,11 @@
+   "engines/sg-recording-size/sg-recording-size.js": "8f211cdf5167a304524fc73cfcb49f4f629e58971eb0b01255b858d24fcea88f",
+   "engines/sg-video-player/sg-video-player.js": "62b2459a67ab0b918be5b0601f15fa59ddc0183e4ec1f1395460efcc92283291",
+   "engines/sg-video-recorder/sg-video-recorder.js": "273c1f52e35e73d765103e39a2fa33313706c772d956ad97bfaf7419974c8ecb",
+-  "index.html": "e72d4914844fa1d3647cd3b49445f34010db081e9c03a8b2091ce86c5ae0cee3",
+-  "styles/controls.css": "80cb65ff61ea425d15ef4d98052340d170de3f160509c8867cdedd272af1387d",
++  "index.html": "65376d826635547100ce2d7baa731a563a7440128c5932337d152148a700d94f",
++  "styles/controls.css": "a069201078af942c43a79c90aadea114aca670f066cfc23cddd39d150fe21ed0",
+   "styles/preview.css": "b85e9e299379d528c346c5aad1658cd5920973abba2ef080de4fd4f92ee581a2",
+-  "styles/recorder.css": "db1cd760437b32bba1d5872acb9ab03e90856720ec85cbb6fdf4f48805f05f18",
+-  "ui/ui-controls.js": "2fd14de317f5abb6e47e2ead012dabd07c176a03afc24d9e8db9d4ea5de87c61",
++  "styles/recorder.css": "557c050d073808f199271d6882eda9d9936f8bfdf5b16279d63a3a22377f7941",
++  "ui/ui-controls.js": "c2d8e13d488c7fedd74e5bef437bc8605eeb9b1dbcd699671e80c07b722445ff",
+   "ui/ui-rec-indicator.js": "aab61bb0604fbb14902057a48b77c54219ec54102a8db8effd194984bd8c467f",
+   "ui/ui-shell.js": "171ac0a5b9af58c50211e4f98d2c9c82b1f57aec209f59d4f2b935d65ec63779"
+  }
+diff --git site/v0.2.0/index.html site/v0.2.1/index.html
+index 06ac88d..1eb51ce 100644
+--- site/v0.2.0/index.html
++++ site/v0.2.1/index.html
+@@ -10,7 +10,7 @@
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Video Recorder">
+ <meta property="og:locale" content="en_GB">
+-<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.0/">
++<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.1/">
+ <meta property="og:title" content="Video Recorder: screen, camera and sound, in your browser">
+ <meta property="og:description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
+ <meta property="og:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
+@@ -22,6 +22,8 @@
+ <meta name="twitter:title" content="Video Recorder: screen, camera and sound, in your browser">
+ <meta name="twitter:description" content="Record your screen, your camera and sound in the browser, and save the film on your device. Nothing is uploaded, and there is no account.">
+ <meta name="twitter:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
++<meta name="color-scheme" content="light dark">
++<link rel="stylesheet" href="./app/theme.css">
+ <link rel="stylesheet" href="./engines/sg-layout/sg-layout.css">
+ <link rel="stylesheet" href="./styles/recorder.css">
+ <link rel="stylesheet" href="./styles/controls.css">
+@@ -30,11 +32,26 @@
+ <script type="module" src="./app/recorder-api.js"></script>
+ </head>
+ <body>
+-<header class="vr-head">
+-<h1 class="vr-from">Video Recorder</h1>
+-<p class="vr-from">It records in this browser and sends nothing anywhere; you save what you recorded. Made from the Video Recorder of SGraph-AI__Tools (Apache 2.0).</p>
+-<p class="vr-warn">When you share a screen, everything on it is in the recording, messages that pop up too. Share one window or tab when you can.</p>
++<header class="vr-bar">
++<details class="vr-menu"><summary>Tools</summary><nav aria-label="Tools">
++<p>Sovereign Website tools</p>
++<a href="./" aria-current="page">Video Recorder</a>
++<a href="https://send.sgit.ai/tools/photo-data/">Clean a photo</a>
++<a href="https://send.sgit.ai/tools/password/">Make a password</a>
++<a href="https://send.sgit.ai/tools/cards/">Make a card</a>
++<a href="https://tool.sovereignweb.site/">All tools</a>
++<p>SGit Send</p>
++<a href="https://send.sgit.ai/send/">Send a file</a>
++<a href="https://send.sgit.ai/sent/">What you sent</a>
++<p>Made from the Video Recorder of <a href="https://github.com/the-cyber-boardroom/SGraph-AI__Tools">SGraph-AI__Tools</a> (Apache 2.0)</p>
++</nav></details>
++<h1>Video Recorder</h1>
++<a class="vr-by" href="https://send.sgit.ai/" aria-label="Powered by SGit Send"><span>powered by</span><svg class="vr-logo" aria-hidden="true" viewBox="2 3 334 58" width="132" height="23"><g fill="currentColor"><path d="M3 3L38 14L29 30ZM6 61L27 40L22 51ZM25 49L30 39H46Z"/><path class="sg-logo__two" d="M32 30L40 15L47 25ZM2 38L51 26Q57 24 63 30Q56 28 47 37Z"/></g><g class="sg-logo__two" transform="translate(80 11)" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M27 6C20 0 3 1 3 12C3 24 27 17 27 29C27 40 10 41 2 34"/><path transform="translate(34 0)" d="M32 8C22 -2 3 3 3 21C3 38 21 43 33 34V23H22"/><path transform="translate(75 0)" d="M4 15V38M4 2V7"/><path transform="translate(87 0)" d="M6 7V30Q6 40 17 38M1 15H16"/></g><g transform="translate(203 11)" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"><path d="M27 6C20 0 3 1 3 12C3 24 27 17 27 29C27 40 10 41 2 34"/><path transform="translate(34 0)" d="M4 26H26C26 10 3 10 3 26C3 38 16 42 25 35"/><path transform="translate(68 0)" d="M4 15V41M4 25C4 11 26 10 26 24V41"/><path transform="translate(102 0)" d="M27 1V41M27 26.5A12 12 0 1 1 3 26.5A12 12 0 1 1 27 26.5"/></g></svg><svg class="vr-bird" aria-hidden="true" viewBox="0 0 66 64" width="34" height="33"><g fill="currentColor"><path d="M3 3L38 14L29 30ZM6 61L27 40L22 51ZM25 49L30 39H46Z"/><path class="sg-logo__two" d="M32 30L40 15L47 25ZM2 38L51 26Q57 24 63 30Q56 28 47 37Z"/></g></svg></a>
+ </header>
++<aside class="vr-head" aria-label="Good to know">
++<p class="vr-from">It records in your browser. You save the film.</p>
++<p class="vr-warn">A shared screen is recorded whole. Share one tab.</p>
++</aside>
+ <main id="layout-wrap"></main>
+ <noscript><p class="vr-from">The recorder needs JavaScript.</p></noscript>
+ </body>
+diff --git site/v0.2.0/styles/controls.css site/v0.2.1/styles/controls.css
+index cc1b626..c51e823 100644
+--- site/v0.2.0/styles/controls.css
++++ site/v0.2.1/styles/controls.css
+@@ -45,7 +45,7 @@
+ }
+ 
+ .ctrl-select {
+-    background: rgba(0,0,0,0.4);
++    background: var(--rec-field);
+     border: 1px solid var(--rec-border);
+     border-radius: 6px;
+     color: var(--rec-text);
+@@ -77,12 +77,12 @@
+ }
+ 
+ .ctrl-btn--preview {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+     border: 1px solid var(--rec-border);
+     flex: 0 0 auto;
+ }
+-.ctrl-btn--preview:hover:not(:disabled) { background: rgba(255,255,255,0.14); }
++.ctrl-btn--preview:hover:not(:disabled) { background: var(--rec-raise-2); }
+ 
+ .ctrl-btn--record {
+     background: #0f766e;
+@@ -138,12 +138,12 @@
+ .ctrl-btn--download-sec:hover { background: rgba(13,148,136,0.25); }
+ 
+ .ctrl-btn--new {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+     border: 1px solid var(--rec-border);
+     width: 100%;
+ }
+-.ctrl-btn--new:hover:not(:disabled) { background: rgba(255,255,255,0.14); }
++.ctrl-btn--new:hover:not(:disabled) { background: var(--rec-raise-2); }
+ 
+ .ctrl-options {
+     border-top: 1px solid var(--rec-border);
+@@ -182,7 +182,7 @@
+     padding: 10px 12px;
+     border: 1px solid var(--rec-border);
+     border-radius: 8px;
+-    background: rgba(255,255,255,0.03);
++    background: var(--rec-raise-0);
+ }
+ 
+ .ctrl-toggle-group {
+@@ -195,7 +195,7 @@
+ .ctrl-toggle {
+     flex: 1;
+     padding: 7px 6px;
+-    background: rgba(0,0,0,0.3);
++    background: var(--rec-field);
+     border: none;
+     border-right: 1px solid var(--rec-border);
+     color: var(--rec-muted);
+@@ -213,7 +213,7 @@
+     color: #fff;
+ }
+ .ctrl-toggle:hover:not(.ctrl-toggle--active):not(:disabled) {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+ }
+ .ctrl-toggle:disabled {
+@@ -225,7 +225,7 @@
+     font-family: 'SF Mono', 'Fira Code', monospace;
+     font-size: 20px;
+     font-weight: 700;
+-    color: #dc2626;
++    color: var(--rec-danger);
+     min-width: 4ch;
+ }
+ 
+@@ -250,7 +250,7 @@
+     display: flex;
+     flex-direction: column;
+     gap: 5px;
+-    background: rgba(0,0,0,0.35);
++    background: var(--rec-field);
+     padding: 7px 6px;
+     min-width: 0;
+ }
+@@ -282,7 +282,7 @@
+     padding: 6px 4px;
+     border: 1px solid var(--rec-border);
+     border-radius: 6px;
+-    background: rgba(0,0,0,0.4);
++    background: var(--rec-field);
+     color: var(--rec-muted);
+     font-size: 11px;
+     font-weight: 700;
+@@ -298,7 +298,7 @@
+ }
+ 
+ .mode-col__toggle:hover:not(:disabled):not(.mode-col__toggle--on) {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+ }
+ 
+@@ -319,7 +319,7 @@
+     padding: 5px 2px;
+     border: none;
+     border-right: 1px solid var(--rec-border);
+-    background: rgba(0,0,0,0.4);
++    background: var(--rec-field);
+     color: var(--rec-muted);
+     font-size: 10px;
+     font-weight: 700;
+@@ -339,7 +339,7 @@
+ }
+ 
+ .mode-col__opt:hover:not(:disabled):not(.mode-col__opt--active) {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+ }
+ 
+@@ -385,7 +385,7 @@
+ .rec-indicator[data-state="preparing"] {
+     background: rgba(245, 158, 11, 0.14);
+     border: 1px solid rgba(245, 158, 11, 0.55);
+-    color: #f59e0b;
++    color: var(--rec-warn);
+ }
+ .rec-indicator[data-state="preparing"] .rec-indicator__dot {
+     background: #f59e0b;
+@@ -406,7 +406,7 @@
+ 
+ /* Paused — distinct from both preparing (no pulse) and live (not red). */
+ .rec-indicator[data-state="paused"] {
+-    background: rgba(217, 119, 6, 0.92);
++    background: #b45309;
+     border: 1px solid #b45309;
+     color: #fff;
+ }
+diff --git site/v0.2.0/styles/recorder.css site/v0.2.1/styles/recorder.css
+index 8038139..dd485a5 100644
+--- site/v0.2.0/styles/recorder.css
++++ site/v0.2.1/styles/recorder.css
+@@ -1,17 +1,5 @@
+-/* recorder.css — dark theme tokens, global styles, recording tab styles */
+-
+-:root {
+-    --rec-bg:       #0a0a18;
+-    --rec-surface:  #111127;
+-    --rec-border:   rgba(255,255,255,0.08);
+-    --rec-text:     #e2e8f0;
+-    --rec-muted:    #a3adbf;
+-    --rec-accent:   #6366f1;
+-    --rec-danger:   #ef4444;
+-    --rec-success:  #34d399;
+-    --rec-warn:     #fbbf24;
+-    --rec-radius:   10px;
+-}
++/* recorder.css — the colours are in app/theme.css; global styles, recording tab styles */
++
+ 
+ *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+@@ -163,11 +151,11 @@ sg-site-header { flex-shrink: 0; }
+ .rec-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+ 
+ .rec-btn--dl {
+-    background: rgba(255,255,255,0.08);
++    background: var(--rec-raise);
+     color: var(--rec-text);
+     border: 1px solid var(--rec-border);
+ }
+-.rec-btn--dl:hover:not(:disabled) { background: rgba(255,255,255,0.14); }
++.rec-btn--dl:hover:not(:disabled) { background: var(--rec-raise-2); }
+ 
+ .rec-btn--dl-primary {
+     background: #0f766e;
+@@ -204,7 +192,7 @@ sg-site-header { flex-shrink: 0; }
+ }
+ 
+ .rec-input {
+-    background: rgba(0,0,0,0.3);
++    background: var(--rec-field);
+     border: 1px solid var(--rec-border);
+     border-radius: 6px;
+     color: var(--rec-text);
+@@ -234,7 +222,7 @@ sg-site-header { flex-shrink: 0; }
+ .rec-progress-bar {
+     flex: 1;
+     height: 4px;
+-    background: rgba(255,255,255,0.1);
++    background: var(--rec-raise);
+     border-radius: 2px;
+     overflow: hidden;
+ }
+diff --git site/v0.2.0/ui/ui-controls.js site/v0.2.1/ui/ui-controls.js
+index cc62cbc..ad6b8f1 100644
+--- site/v0.2.0/ui/ui-controls.js
++++ site/v0.2.1/ui/ui-controls.js
+@@ -162,7 +162,7 @@ export function initControls(container, state, config, api, emit) {
+                         </div>
+                     </div>
+                     <div class="ctrl-row" id="row-layout" style="display:none">
+-                        <label class="ctrl-label">Layout <span style="font-size:0.8em;color:#a3adbf">(screen+camera only)</span></label>
++                        <label class="ctrl-label">Layout <span style="font-size:0.8em;color:var(--rec-muted)">(screen+camera only)</span></label>
+                         <div class="ctrl-toggle-group" id="layout-group">
+                             <button class="ctrl-toggle" data-value="landscape">Landscape</button>
+                             <button class="ctrl-toggle" data-value="shorts">Vertical (Shorts 9:16)</button>
+@@ -471,7 +471,7 @@ export function initControls(container, state, config, api, emit) {
+         _renderTimer();  // freeze the display at the correct paused value
+         btnPause.textContent = '▶ Resume';
+         btnPause.classList.add('is-paused');
+-        statusEl.style.color = '#d97706';
++        statusEl.style.color = 'var(--rec-warn)';
+         statusEl.textContent = 'Paused';
+     });
+ 
+@@ -490,12 +490,12 @@ export function initControls(container, state, config, api, emit) {
+         if (kind === 'video') {
+             // Video loss is fatal — pipeline will auto-stop; warn the user now
+             // so they're not confused by the recording ending unexpectedly.
+-            statusEl.style.color = '#f87171';
++            statusEl.style.color = 'var(--rec-danger)';
+             statusEl.textContent =
+                 `⚠ ${source} video stopped unexpectedly — recording is saving now.`;
+         } else {
+             // Audio loss: recording continues but user should know
+-            statusEl.style.color = '#fbbf24';
++            statusEl.style.color = 'var(--rec-warn)';
+             statusEl.textContent =
+                 `⚠ ${source} audio track lost — recording continues without audio.`;
+         }
+@@ -506,7 +506,7 @@ export function initControls(container, state, config, api, emit) {
+     window.addEventListener(SGA_RECORDER.ERROR, (e) => {
+         if (state.status !== 'recording') return;
+         const { step, message } = e.detail;
+-        statusEl.style.color = '#f87171';
++        statusEl.style.color = 'var(--rec-danger)';
+         statusEl.textContent = `⚠ Recorder error (${step}): ${message} — saving what was captured.`;
+     });
+ 
