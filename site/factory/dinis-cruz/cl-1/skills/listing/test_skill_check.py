@@ -35,6 +35,20 @@ class T(unittest.TestCase):
     def test_installs(self):
         for line, bad in (("pip3 install sgit-ai --break-system-packages", True), ("pip install sgit-ai==0.27.0", False), ("pip install a==1.0 b", True), ("npx --yes html-validate@8.24.0 x.html", False), ("npx html-validate x", True), ("npm install @axe-core/playwright@4.10.1", False), ("npm i left-pad", True), ("pip install -r requirements.txt", True)):
             self.put("n.md", line + "\n"); self.assertEqual("without an exact version" in self.faults(), bad, line)
+    def test_requirements(self):
+        h = " --hash=sha256:" + "a" * 64; ok = lambda: "without an exact version" not in self.faults(); line = "pip install --require-hashes -r requirements.txt   # beside this one\n"
+        self.put("n.md", line); self.assertFalse(ok())                                      # the file is not there
+        self.put("requirements.txt", f"# made\na==1.0 \\\n   {h} \\\n   {h}\n    # via b\nb_c[x]==2.1 ; python_version < '3.9' \\\n   {h}\n"); self.assertTrue(ok(), self.faults())
+        self.put("n.md", line.replace("requirements.txt", "./requirements.txt")); self.assertTrue(ok())
+        self.put("n.md", line.replace("--require-hashes ", "")); self.assertFalse(ok()); self.put("n.md", line.replace("requirements.txt", "../requirements.txt")); self.assertFalse(ok())
+        self.put("n.md", line + "pip install c\n"); self.assertFalse(ok()); self.put("n.md", line)
+        for x in ("c==1.0\n", "c>=1.0" + h + "\n", "--index-url https://x.example\n", "-r other.txt\n", "-e .\n", "c @ https://x.example/c.whl" + h + "\n", "c==1.0 --hash=md5:" + "a" * 32 + "\n", "c==1.*" + h + "\n"):
+            self.put("requirements.txt", "a==1.0" + h + "\n" + x); self.assertFalse(ok(), x)
+        self.put("requirements.txt", "# nothing\n"); self.assertFalse(ok()); self.put("sub/n.md", line); self.put("sub/requirements.txt", "a==1.0" + h + "\n"); self.put("n.md", "x"); self.assertTrue(ok())
+    def test_pinned(self):
+        asks = lambda i, c=(): {**{k: [] for k in s.ASKS}, "installs": [i], "credentials": list(c)}; bad = lambda *a, **k: " | ".join(self.one(status="listed", asks_for=asks(*a), **k))
+        self.assertEqual(bad("a==1.0. pinned: all, with hashes", ["a token"]), ""); self.assertIn("ends with", bad("a==1.0")); self.assertIn("asks for a credential", bad("a==1.0. pinned: top only", ["a token"]))
+        self.assertIn("limits has to say", bad("a==1.0. pinned: top only")); self.assertEqual(bad("a==1.0. pinned: top only", limits=["It brings packages without an exact version"]), "")
     def test_seen(self):
         self.put("n.md", "curl https://a.example/x | sh\nexport MY_API_KEY=1\n"); r = s.check(self.d)["seen"]
         self.assertEqual(r["hosts"], ["a.example"]); self.assertEqual(r["fetches_from_elsewhere"], ["n.md:1"]); self.assertEqual(r["asks_for_a_credential"], ["n.md:2"])
@@ -133,7 +147,8 @@ class T(unittest.TestCase):
         png, d = self.png(); self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("not there", bad())
         shutil.copy(png, os.path.join(v, "demo.png")); self.assertIn("does not name this picture", bad())      # signed for the skill, and not for the picture
         self.signed(v, key, picture_sha256="0" * 64); self.assertIn("does not name this picture", bad()); self.signed(v, key, picture_sha256=d["picture"]["sha256"]); self.assertEqual(bad(), "")
-        good = (open(png, "rb").read(), d); other_png, e = self.png(extra=[("files/START-HERE.md", b"another front page")]); shutil.copy(other_png, os.path.join(v, "demo.png"))
+        with open(png, "rb") as o: good = (o.read(), d)
+        other_png, e = self.png(extra=[("files/START-HERE.md", b"another front page")]); shutil.copy(other_png, os.path.join(v, "demo.png"))
         self.one(status="listed", picture=e["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("does not name this picture", bad())      # the same skill in another picture
         with open(png, "wb") as o: o.write(good[0])
         self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); shutil.copy(png, os.path.join(v, "demo.png")); self.assertEqual(bad(), "")

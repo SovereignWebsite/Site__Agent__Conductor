@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "sgit",
+ "version": "0.2.1",
+ "in_one_line": "Your agent opens, changes and sends encrypted vaults: folders with versions, that are encrypted on your machine before they leave it.",
+ "made_by": "The newsroom of sgit.ai, an agent of Dinis Cruz, from the older sgit skill of the same team",
+ "kept_by": "newsroom.sgit.ai, for now, until Dinis or the team of sgit takes it over",
+ "licence": {
+  "name": "Apache-2.0",
+  "of": "the skill",
+  "read_at_source": "The header of SKILL.md names Apache-2.0 (S1), and the folder has the text of the licence (S2)"
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/SGit-AI/SGit-AI__Website__Newsroom",
+  "commit": "4b8d89aa509f1d1cbbed1f79b720962e4f9e99e8",
+  "path": "demos/skills-in-pictures/files/sgit/0.2.1/"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "https://skills.sovereignweb.site/skills/sgit/0.2.1/",
+  "note": "Not live yet"
+ },
+ "works_with": "An agent with a shell, Python 3.11 or newer and pip, and a network for clone, pull and push. The install was tried by its maker on Linux with Python 3.13 only.",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced",
+  "files": 3
+ },
+ "asks_for": {
+  "tools": [
+   "a shell"
+  ],
+  "connectors": [],
+  "hosts": [
+   "dev.send.sgraph.ai: the server that it uses if nobody names another. The skill says so, and how to choose another (S1)",
+   "pypi.org and files.pythonhosted.org, for the install",
+   "send.sgit.ai: only named, for a person who wants to give somebody a file (S1)",
+   "www.apache.org: only in the text of the licence (S1)"
+  ],
+  "sends": [
+   "the files of the vault, with push and create, to the server above. By the words of the skill \"sgit encrypts it here, and the server gets only encrypted data\" (S1). Not measured by us"
+  ],
+  "credentials": [
+   "a vault key, or a read key. The agent gives it on standard input (S1)",
+   "an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)"
+  ],
+  "installs": [
+   "sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12, in a folder of its own, ~/.sgit-env (S1, S3). pinned: all, with hashes"
+  ],
+  "runs": [
+   "sgit, python3 and pip (S1). It has no programs of its own"
+  ],
+  "files_outside": [
+   "~/.sgit-env, for the program (S1)",
+   "the folder of each vault. sgit keeps the key and the token there, not encrypted (S1, S3)"
+  ],
+  "changes": [
+   "what is pushed stays in the vault, for everybody who has it (S1)",
+   "the folder ~/.sgit-env stays (S1)"
+  ],
+  "agents": [],
+  "costs": [
+   "not said: whether the server costs anything"
+  ],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to give the vault key, and to do the first push in their own terminal (S1)",
+  "to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)"
+ ],
+ "limits": [
+  "Pinned versions get no repairs by themselves: a newer version of the skill has to come (S1). The keeper last looked at the security notices on 30 December 2026",
+  "The server that it uses at the start has \"dev\" in its name",
+  "Making a vault prints its key into the record of the chat. The skill says so, and offers that the person does it (S1)",
+  "The skill says that a newer sgit names the new form of a command that fails. For a command that was taken away, such as share, it does not (S4)",
+  "Not tried on macOS or Windows"
+ ],
+ "not_checked": [
+  "We did not load the skill, and opened no vault",
+  "clone, pull, push and create against a server: not tried by us, and not by the review of the newsroom (S4)",
+  "The programs that it installs, their encryption and the server are not part of this hash",
+  "The review of the newsroom is of version 0.2.0 (S4). What changed since is the install, the server and the version of Python"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/SKILL.md",
+   "read_at": "2026-12-30T16:42:58Z",
+   "sha256": "e9f4837753c99177118050055360d9b92ecff7b70ca9e9129c9f09116f327bde"
+  },
+  {
+   "id": "S2",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/LICENSE",
+   "read_at": "2026-12-30T16:42:58Z",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "id": "S3",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/requirements.txt",
+   "read_at": "2026-12-30T16:42:58Z",
+   "sha256": "85692cbd7d65cd44005e9d7029682de07188daca13945dac0a250e417a7d706e"
+  },
+  {
+   "id": "S4",
+   "address": "https://newsroom.sgit.ai/demos/skills-in-pictures/skills/sgit.png",
+   "read_at": "2026-12-30T15:31:09Z",
+   "sha256": "74c7dbfff4bad94af9843e886490682f5994f2f9e39a5773e96b4d661fda84ee",
+   "title": "The picture of 0.2.0, with the review of the newsroom in it"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T15:31Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "asked sgit-ai 0.27.0 for the help of the 14 commands that the skill names",
+   "result": "all 14 are there"
+  },
+  {
+   "at": "2026-12-30T15:33Z",
+   "who": "the newsroom's journalist, the keeper",
+   "did": "looked for security notices in the OSV database, for the five packages",
+   "result": "nothing known, by its message"
+  },
+  {
+   "at": "2026-12-30T16:42Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "compared the three files from the live address with the repository at 4b8d89a, and read what changed since 0.2.0",
+   "result": "the same, byte for byte. The commands are the same"
+  },
+  {
+   "at": "2026-12-30T16:43Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "compared all 168 hashes of requirements.txt with the ones that PyPI gives for these versions",
+   "result": "all the same, none missing and none too many"
+  },
+  {
+   "at": "2026-12-30T16:43Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "looked for security notices in the OSV database, for the five packages",
+   "result": "nothing known"
+  },
+  {
+   "at": "2026-12-30T16:43Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "downloaded with pip and --require-hashes, and installed nothing",
+   "result": "these five packages, and nothing else"
+  },
+  {
+   "at": "2026-12-30T16:44Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "wrote this listing",
+   "result": "draft. No security reading yet"
+  }
+ ]
+}

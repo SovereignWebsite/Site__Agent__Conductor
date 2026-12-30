@@ -6,6 +6,10 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T16:44Z
+- **sgit 0.2.1 is public** (newsroom v0.15.21, 4b8d89a). [The draft of its listing](listing/drafts/sgit/0.2.1/listing.json). skill-hash/1 a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced. Checked by me: the live files are the ones of the repository, all 168 hashes are the ones of PyPI, and the OSV database knows of nothing for the five packages.
+- **A fault of skill_check.py at 17c1c63:** it refused an install from a requirements file with hashes, which is what we ask for. Repaired here, with the rule on pinning in it. 42 of 42 tests. So cl-1.infra needs the new version in its patch, and security reads what changed.
+
 ## 2026-12-30T15:33Z
 - **For the listing of sgit 0.2.1:** its keeper looked for security notices on 30 December 2026, 15:33 UTC, in the OSV database: nothing known for sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12 (by message, not repeated by me). A look each week waits for Dinis's yes to a scheduled task, so no page promises it. No picture for 0.2.1. The path and the hashes come after the next release of the newsroom.
 
@@ -21,7 +25,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2026-12-30T15:31Z
 - **cl-1.security.semgrep says yes to the check on every push** for Site__Skills: cl-1.infra's patch 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (15:30:47Z, by message). It can go in after the amendment of my licence and Dinis's yes.
-- **The first listing is drafted:** [sgit 0.2.0](listing/drafts/sgit/0.2.0/listing.json). Its 14 commands are in the help of sgit-ai 0.27.0. Two things that nobody had written down: what sgit-ai needs has no exact version, so two people can get different programs; and the server at the start is dev.send.sgraph.ai, which the skill does not say.
+- **The first listing is drafted:** sgit 0.2.0 (5c98ecf, replaced by 0.2.1). Its 14 commands are in the help of sgit-ai 0.27.0. Two things that nobody had written down: what sgit-ai needs has no exact version, so two people can get different programs; and the server at the start is dev.send.sgraph.ai, which the skill does not say.
 - **Asked:** the journalist, as its keeper, and security, whether the first of the two stops a listing.
 
 ## 2026-12-30T15:29Z

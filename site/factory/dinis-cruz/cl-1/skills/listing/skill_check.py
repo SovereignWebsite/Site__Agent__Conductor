@@ -71,14 +71,27 @@ INSTALL = re.compile(r"\b(?:pip3?|uv pip|uv tool|pipx)\s+(?:install|run)\s+([^\n
 HIDDEN = {0x200B, 0x200C, 0x200E, 0x200F, 0x2060, 0xFEFF, *range(0x202A, 0x202F), *range(0x2066, 0x206A), *range(0xE0000, 0xE0080)}
 
 
-def installs(text):
-    """Each package that an install line names: (line number, package, does it name an exact version)."""
+PINNED = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*(?:\[[A-Za-z0-9,._ -]+\])?==[A-Za-z0-9][A-Za-z0-9.!+_-]*(?:\s*;[^#\n]*?)?(?:\s+--hash=sha256:[0-9a-f]{64})+")
+
+
+def pinned_file(text):
+    """Is every line of this requirements file one package, at one version, with hashes, and nothing else?"""
+    lines = [re.sub(r"(?:^|\s)#.*$", "", x).strip() for x in re.sub(r"\\\r?\n", " ", re.sub(r"(?m)^\s*#.*$\n?", "", text)).splitlines()]
+    lines = [x for x in lines if x]
+    return bool(lines) and all(PINNED.fullmatch(x) for x in lines)
+
+
+def installs(text, others=None, base=""):
+    """Each package that an install line names: (line number, package, does it name an exact version). others: the texts of the skill, to look into a requirements file."""
     for m in INSTALL.finditer(text):
         line = text.count("\n", 0, m.start()) + 1; python, node = m[1] is not None, m[2] is not None
-        words = (m[1] or m[2] or m[3]).split("#")[0].split(); skip = False
+        words = (m[1] or m[2] or m[3]).split("#")[0].split(); skip = False; before = ""
         for w in words:
             w = w.strip("\"'()")
             if skip: skip = False; continue
+            if python and before in ("-r", "--requirement"):
+                before = ""; yield line, w, "--require-hashes" in words and pinned_file((others or {}).get(base + w[2:] if w.startswith("./") else base + w, "")); continue
+            before = w
             if w in ("-r", "--requirement", "-c", "-e", "--index-url", "-i", "--target", "-t", "--prefix"): skip = w not in ("-r", "--requirement", "-e"); continue
             if not w or w.startswith("-") or not re.match(r"[@A-Za-z0-9.<{]", w): continue
             exact = bool(re.search(r"==\d[\w.]*$", w)) if python else bool(re.search(r".@\d+\.\d+\.\d+[\w.-]*$", w)) if node else "=" in w
@@ -118,7 +131,7 @@ def check(folder):
         for k, rx in SEEN.items():
             for m in re.finditer(rx, t, 0 if k == "asks_for_a_credential" else re.I): note(k, f"{p}:{t.count(chr(10), 0, m.start()) + 1}")
         for m in re.finditer(r"\b(?:https?|wss?|ftp)://([A-Za-z0-9.-]+)", t, re.I): note("hosts", m[1].lower().rstrip("."))
-        for line, w, exact in installs(t):
+        for line, w, exact in installs(t, texts, p[:p.rfind("/") + 1]):
             note("installs", f"{w} ({p}:{line})")
             if not exact: faults.append(f"installs {w} without an exact version, {p}:{line}")
         if "<!--" in t and p.endswith(".md"): note("comments that a page does not show", p)
@@ -128,6 +141,7 @@ def check(folder):
     return {"hash": skill_hash(files), "files": len(files), "bytes": sum(len(b) for _, b in files), "header": top, "faults": faults, "seen": seen}
 
 
+PINS = re.compile(r"pinned: (all, with hashes|top only|not known)$")
 ASKS = ("tools", "connectors", "hosts", "sends", "credentials", "installs", "runs", "files_outside", "changes", "agents", "costs", "overrides")
 TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z")
 SHA = re.compile(r"[0-9a-f]{64}")
@@ -203,6 +217,11 @@ def listing(path, folder=None):
     if d.get("status") == "listed" and str(d.get("kept_by")).startswith("not known"): say("a skill that nobody keeps is not listed: who repairs it?")
     for k in ("limits", "not_checked", "checks", "sources", "log"):
         if not isinstance(d.get(k), list): say(f"{k} is missing")
+    pins = [PINS.search(str(x)) for x in asks.get("installs") or [] if x != "not known"]
+    if not all(pins): say("each entry of asks_for.installs ends with 'pinned: all, with hashes', 'pinned: top only' or 'pinned: not known'")
+    elif any(p[1] != "all, with hashes" for p in pins):
+        if d.get("status") == "listed" and asks.get("credentials"): say("it asks for a credential, so all that it installs has to be pinned with hashes")
+        elif d.get("status") == "listed" and not any("without an exact version" in str(x) for x in d.get("limits") or []): say("limits has to say that what it installs brings packages without an exact version")
     for i, s in enumerate(d.get("sources") or []):
         if not all(isinstance(s.get(k), str) and s[k] for k in ("id", "address", "read_at", "sha256")) or not TIME.fullmatch(str(s.get("read_at"))) or not SHA.fullmatch(str(s.get("sha256"))): say(f"sources[{i}] needs id, address, read_at and sha256")
     known = {s.get("id") for s in d.get("sources") or []}
