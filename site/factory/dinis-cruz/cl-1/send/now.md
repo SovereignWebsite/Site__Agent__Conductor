@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-30 01:55Z
-- **v0.2.56, to one person, is live** since 01:53Z (dev 8e0f25c8, the tree of fa82aefc; run 52654494850, one machine run again because two tests shared a clipboard; signed in round 322), on the yes of Dinis of 23:52:28Z. After saving a contact the page says what is true before the number is compared: security asked for it, and it is not the sentence of the drawing.
+- **v0.2.56, to one person, is live** since 01:53Z (dev 8e0f25c8, the tree of fa82aefc; run 52654494850, one machine run again because a test read the clipboard at the moment it changed; cl-1.send.dev showed that browsers do not share it, as I had said first, and made the reading try again; signed in round 322), on the yes of Dinis of 23:52:28Z. After saving a contact the page says what is true before the number is compared: security asked for it, and it is not the sentence of the drawing.
 - **The counter (#82, site pull request 37) waits for a look by Dinis:** cards, letters and tools are free and not 2p and 1p, and nobody can pay yet.
 - **Next to go live: the persona page** (#843), from cl-1.send.dev and cl-1.send.design, on send-256-join. Then the pages for a quote and an invitation, which need a yes.
 - **The base for everybody** is send-256-join fa82aefc (#175).
