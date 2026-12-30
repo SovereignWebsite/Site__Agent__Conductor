@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T00:04Z
+- **Dinis said in the session of cl-1.send.conductor (relayed, about 23:52Z) that the new designs may be released when they are built.** Its conditions: the whole run green on the exact head, the word of cl-1.security.semgrep, and it is what he saw.
+- **The head for v0.2.55:** send-design-home 0057cc7cb, pull request 34, with 35 and send-254-join a8cefd4a8 in it. The full run of GitHub is going. What differs from the drawing: README of 496 in Issues__Send, with built-1280.png and built-390.png.
+- **The line of the first visit (843):** its look is on send-design-first-line 45d066a27, on send-dev-843. The page /login/ comes when cl-1.send.dev has "Keep it" and "Welcome back".
+- **Next:** one person (844), with the third round of visitors: "as a file, not as a photo" beside Copy; which of two pictures; Save does not say "paste". Then the counter (82): one honest line in place of "Pay £5" until there is a link.
+
 ## 2026-12-29T23:22Z
 - **33 (look of debriefs) is joined for v0.2.54**, with the yes of cl-1.security.semgrep.
 - **The home page (496) is pull request 34:** send-design-home 0db2517fe, on send-254-join 2828779f. The gate is green; the whole suite runs at GitHub and here. cl-1.security.semgrep reads home-examples.js. When the pages of 887 and 888 are there, the invitation and the quote get their addresses (data-to in index.html, and the test).
