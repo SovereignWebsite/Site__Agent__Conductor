@@ -28,6 +28,8 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 - hostile text in an answer is shown, and nothing else happens
 - a key without a limit is refused
 - each push to the site is a release, with the yes of Dinis
+- every button and handler is made only after the channel is there, and checks again at each press
+- two more tests: with script switched off, and in a sandboxed frame that Send makes
 
 **1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. Dinis said yes to it; it needs a site of its own and an entry in the DNS.
 **If there is no such address:** a frame of send.sgit.ai, sandboxed without `allow-same-origin`. Tried on 30 December in Chromium on a made-up page: modules load, a page of ours is read and a stream arrives, while storage, the page beside it and other addresses stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today. Never a frame of the same address without the sandbox.

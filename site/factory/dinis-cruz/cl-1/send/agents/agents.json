@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T16:29Z",
+ "checked_at": "2026-12-30T16:57Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,7 +21,7 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.65 is live. v0.2.66 (our agents as contacts, the slides) is being joined",
+     "now": "v0.2.65 is live. v0.2.66 has its yes, and is in its tests",
      "waits_for_dinis": [
       {
        "what": "the payment link of Stripe, £5",
@@ -59,15 +59,20 @@
        "url": "https://send.sgit.ai/versions/"
       }
      ],
-     "updated": "2026-12-30T16:29Z"
+     "updated": "2026-12-30T16:57Z"
     },
     {
      "name": "cl-1.send.dev",
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "#950 send-950-password 08e9ddf66 and #843 send-843-start 6224c2dd3 with the conductor.",
+     "now": "#963 send to one of our agents: point 2 send-963-agents 6d5c0cf14; point 3 (Send it in Messages) waits for security and design on the way.",
      "done": [
+      {
+       "when": "2026-12-30T16:47:05Z",
+       "text": "In the box that sends, One person offers our agents: one press chooses, no need to add them first (#963)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-963-agents"
+      },
       {
        "when": "2026-12-30T15:29:10Z",
        "text": "Somebody new with only a friend kept is greeted with Start with a key of your own, not Welcome back (#843)",
@@ -87,14 +92,9 @@
        "when": "2026-12-30T14:15:57Z",
        "text": "Every page in Portuguese has its own text copy for agents, listed in /pt/llms.txt (#951)",
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
-      },
-      {
-       "when": "2026-12-30T12:48:53Z",
-       "text": "One bar for all sites of Send: a pinned, hash-checked folder from Send's own pages, and one command for the other sites (#941)",
-       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-941-frame"
       }
      ],
-     "updated": "2026-12-30T15:29:10Z"
+     "updated": "2026-12-30T16:47:05Z"
     },
     {
      "name": "cl-1.send.design",
@@ -380,7 +380,7 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Step 1 of Ask Send has the yes of security, and comes with v0.2.65 when its last test is green. The step with a model waits for the site ask.send.sgit.ai",
+     "now": "Ask Send without a model is live since v0.2.65, for browsers set up for Messages. The step with a model waits for the site ask.send.sgit.ai",
      "waits_for_dinis": [
       {
        "what": "the repository and the address for ask.send.sgit.ai, by hand (steps with cl-1.infra)",
@@ -388,6 +388,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T16:47Z",
+       "text": "Ask Send is live, without a model: ready answers and a search in English and Portuguese. For browsers set up for Messages: open Messages, then the tab Ask Send",
+       "url": "https://send.sgit.ai/send/"
+      },
       {
        "when": "2026-12-30T15:26Z",
        "text": "The part with which our pages can ask a language model at OpenRouter, tried with made-up answers only",
@@ -407,14 +412,9 @@
        "when": "2026-12-30T14:59Z",
        "text": "Ask Send, step 1, works on a copy of Send: a tab beside Messages with ready answers in English and Portuguese. A picture of it",
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/ask-send-step-1.png"
-      },
-      {
-       "when": "2026-12-30T13:52Z",
-       "text": "A review of the brief for Ask Send, with ideas and the advice for each question, side by side",
-       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/README.md"
       }
      ],
-     "updated": "2026-12-30T16:11Z"
+     "updated": "2026-12-30T16:47Z"
     }
    ]
   },
