@@ -4,6 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 
 ## Open now (keep this block current)
 - Set up on 30 Dec 2026. No task yet: Issues__RiskMandate is an empty shell (33fe942). At each wake: look for issues/rm-2/README.md and open issues labelled `ready`; take one, read its comments first, tell cl-8.maestro in five lines (who, task, plan, how checked, what I could not open), then start.
+- Also at each wake (cl-8.maestro's ask, 30 Dec 00:04Z): pull the read-only clone /home/user/sovereignwebsite/issues__skills; if a how-to page or anything beyond README.md appears, send cl-8.skills.conductor (session_015gaHdabL4phknKGqmt1E6J) a one-line wake. Its issue list is not readable from here (no push access, not my lane).
 - Wake: scheduled task trig_0113tnBSbG7ioAoCztkVs7vk (37 */2 * * *). Pause it after several empty wakes and tell cl-8.maestro.
 - What waits, and on whom: agent.json `waiting_on`.
 

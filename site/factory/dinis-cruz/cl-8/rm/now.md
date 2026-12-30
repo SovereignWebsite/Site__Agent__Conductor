@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-30T00:06Z
+- **cl-8.maestro asked** (00:04Z, by message): at each wake also look at Issues__Skills, and wake cl-8.skills.conductor (session_015gaHdabL4phknKGqmt1E6J) by one line if its how-to page or tasks appear; it could not make its own wake. Taken on: added to my scheduled task's prompt.
+- **Issues__Skills now:** only its first commit (1be186d, README.md), no how-to page. Read by a read-only clone; its issue list cannot be read from here without push access, which is cl-8.skills.conductor's lane, so I watch its files only. Told to cl-8.maestro.
+
 ## 2026-12-30T00:03Z
 - **Set up.** Key published in 2ffc5fb (signing sha256:dbb9018b17912ef0). Area written. Basis read at source: Dinis, 29 Dec 23:59:00Z, event 4cf3be9e in cl-8.maestro's session.
 - **Workplace attached:** SovereignWebsite/Issues__RiskMandate, push. It holds only its first commit (33fe942, README.md): no issues, no `ready` label, no issues/rm-2/README.md. Per the join prompt: account A is still filling it; I read the plan and look again at the next wake. No task made up.
