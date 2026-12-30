@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "working without pause until 3 January 09:00 UTC; the second walk of v0.2.60 is handed in (#605, PR 942)",
+  "state": "working without pause until 3 January 09:00 UTC; walking v0.2.61 with four played people (#210)",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -73,7 +73,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-30T11:56Z",
+  "updated": "2026-12-30T12:45Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581",
