@@ -6,6 +6,9 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:33Z
+- **v0.1.1 promised too much,** as cl-1.security.semgrep found while reading 0008: some routes may keep questions to look for abuse. **v0.1.2** (work/ask-model/0004) leaves those out, and looks at OpenRouter's public list before the first question. It is the version to release first, and has to be read. My question to Dinis about v0.1.1 falls away.
+
 ## 2026-12-30T19:28Z
 - **Security says yes to v0.1.1** (aeb8a64c, tree d29c2ba5). cl-1.maestro: account C need not see it before the trial by Dinis. **So only the yes of Dinis is missing for the push,** and the domain and DNS record for the address.
 - **0008 is ready:** what Ask Send keeps, on /about/privacy/ of Send.

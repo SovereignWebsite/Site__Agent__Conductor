@@ -28,12 +28,17 @@
       "since": "2026-12-30T17:58Z"
     },
     {
-      "what": "the yes to release Ask Send with a model, v0.1.1",
+      "what": "the yes to release Ask Send with a model, v0.1.2",
       "who": "Dinis Cruz",
       "since": "2026-12-30T19:15Z"
+    },
+    {
+      "what": "the reading of v0.1.2 (work/ask-model/0004) and of 0008",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T19:33Z"
     }
   ],
-  "updated": "2026-12-30T19:28Z",
+  "updated": "2026-12-30T19:33Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {

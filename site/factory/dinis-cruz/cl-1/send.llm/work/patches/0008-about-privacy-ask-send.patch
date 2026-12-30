@@ -1,4 +1,4 @@
-From 8ec4adc8996e802d25699095a0b6bb8033bf033b Mon Sep 17 00:00:00 2001
+From 250d7a7529dba5716eec37294f1d979468e68096 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 19:26:45 +0000
 Subject: [PATCH] What Ask Send keeps, and who keeps what with a model
@@ -12,7 +12,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  1 file changed, 9 insertions(+)
 
 diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
-index 14f47a79..f0696fcd 100644
+index 14f47a79..075e3266 100644
 --- a/website/pages/about/privacy/index.html
 +++ b/website/pages/about/privacy/index.html
 @@ -46,6 +46,15 @@ description: send.sgit.ai counts page views, six steps and four counts of the fi
@@ -25,7 +25,7 @@ index 14f47a79..f0696fcd 100644
 +<ul>
 +<li><strong>What goes out:</strong> your question, your last few questions with their answers, the name of the page that you are on, if something on it is not sent yet, and the text of our own pages that were read for the answer. It never takes a file, the name of a file, a key, a contact or what you typed on the page. "What goes out" shows it, word for word.</li>
 +<li><strong>Who gets it:</strong> OpenRouter, and the provider that stands above the box. We do not get it. A check in your browser stops what looks like a key or a password, but it cannot know every one: so do not type any.</li>
-+<li><strong>How long they keep it:</strong> each question asks OpenRouter to use only a route of that provider that keeps neither the question nor the answer once it is answered. OpenRouter says that it does not keep them either, unless you switched that on in your account. It keeps numbers, such as the length and the cost, and does not say for how long; and it samples a few questions to sort them by subject, without your name. The exceptions: what looks like sexual abuse of children can be kept and reported, as the law asks, and if your account there allows it, a provider may keep something to prevent abuse. This is by OpenRouter's own pages on <a href="https://openrouter.ai/docs/guides/privacy/data-collection">data collection</a> and <a href="https://openrouter.ai/docs/guides/features/zdr">zero data retention</a>, read on 30 December 2026.</li>
++<li><strong>How long they keep it:</strong> each question asks OpenRouter to use only a route of that provider that keeps neither the question nor the answer once it is answered. Some of OpenRouter's routes may keep them to look for abuse, and an account there allows those by default. So before the first question the panel looks at the public list of OpenRouter: if that provider has such a route for the model, or none that keeps nothing, your question is not sent. OpenRouter says that it does not keep them either, unless you switched that on in your account. It keeps metadata, such as the number of tokens and the time it took, and does not say for how long; and it samples a small number of questions to sort them by subject, stored without your account. The exception, for both: what looks like sexual abuse of children can be kept, reviewed by people and reported, as the law asks. This is by OpenRouter's own pages on <a href="https://openrouter.ai/docs/guides/privacy/data-collection">data collection</a> and <a href="https://openrouter.ai/docs/guides/features/zdr">zero data retention</a>, read on 30 December 2026.</li>
 +<li><strong>Your key for OpenRouter</strong> waits in that one tab of your browser, at that address. It goes when you sign out or close the tab. A key without a limit or without an end is not used.</li>
 +</ul>
  <h2>See it, or switch it off</h2>
