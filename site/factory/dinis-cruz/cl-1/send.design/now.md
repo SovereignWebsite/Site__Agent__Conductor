@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T19:16Z
+- **963, the button "Send it to (name) in Messages"** is built by cl-1.send.dev (send-963-messages 790c3d45a): Messages itself sends. Read and tried by me; five repairs asked for (the id of the message, no second message after a failure, hide the button after it went, the line in sight, no charge for a failure). Off until a lane exists.
+- **977:** cl-1.send.tools has the viewer with my repairs, be4a775 on send-tools-viewer-2 (not looked at again). It waits for Dinis.
+
 ## 2026-12-30T18:09Z
 - **Debrief 9** is in the vault (answer 7), with one question of mine: 977.
 - **v0.2.66 is live** with the slides (931) and the piece for Messages.
