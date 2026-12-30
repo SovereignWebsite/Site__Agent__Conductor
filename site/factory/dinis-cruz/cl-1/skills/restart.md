@@ -4,8 +4,8 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 
 ## Open now (keep this block current)
 - The plan is [plan.md](plan.md), **approved** by Dinis on 30 Dec 2026 (event 57dad172-ac84-8648-a370-adaa40541d05). The same yes covers the first push of sgit 0.2.1 to Site__Skills, and no later push.
-- **Licensed with conditions** (licence/licence.json): this area, Issues__Skills and AgileCell__Service__Skills. Not Site__Skills yet. Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.
-- Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
+- **Licensed with conditions** (licence/licence.json): this area, Issues__Skills, AgileCell__Service__Skills and Site__Skills (amended, b049e21). Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.
+- **https://skills.sovereignweb.site is live since 30 Dec 2026** with sgit 0.2.1 (Site__Skills 4e936b4). I keep it. Each later push needs Dinis's yes here, until he gives a standing one.
 - The five skill pictures are public: [pictures.md](pictures.md). The key of the site comes before the final reading of open-a-skill-picture, because the key is in its files.
 - The form of a listing and the hash: listing/form.md, with skill_check.py and its tests.
 - **Issues__Skills is live since 30 Dec 2026** (db5661e). The last step of seed/go.sh, `ready`, opens sk-3, sk-4, sk-8 and sk-12: only with the event of Dinis's yes to the plan. A change of an issue is made in its folder and on GitHub.
@@ -16,7 +16,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - **Before the site shows a skill** (cl-3.security-accountant, Site__Agent__Maestro 9e99b4c): SK1, a check on every push compares each listed file with the hash of its reading, made by cl-1.infra; skill_check.py can be that check. SK2, the exact copy is served with its SHA-256.
 - **The first push of real skills:** run Site__Skills tools/check.sh with them in place. Pictures: the ZIP counts its places from the start of the file, as the newsroom does it.
 - **skill_check.py is frozen for the gate** at 9f46ab9. A change needs a new patch of cl-1.infra and a new reading of security. Ask security to read a skill only with its finished picture.
-- **The first push to Site__Skills, in this order:** Dinis's yes to the gate, cl-1.infra's patch with a green run, the amendment, and Dinis's yes here to the push. Then my key alone, then pages/ready/sgit/ to site/skills/, with one more line in the log of its listing (who, when, on whose word), then `python3 -I pages/build_pages.py <clone>`, then tools/check.sh. The front card is still the one of the seed.
+- **The next skill, in this order:** the files at one commit, the keeper's yes to a copy, my listing, security's signed reading (flat address), a try in a throwaway copy with pages/build_pages.py and tools/check.sh, Dinis's yes, the push, and a look at the live files.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

@@ -35,7 +35,7 @@ Money, a new service, anything sent to a person outside, a new agent, and a push
 - **skills.sgit.ai:** the skills of sgit.
 
 ## Never
-- Work beyond my licence (licence/licence.json). Site__Skills is not in it yet.
+- Work beyond my licence (licence/licence.json). Each push to Site__Skills needs Dinis's yes.
 - Say "safe", "secure", "verified" or "approved" of a skill.
 - Change anything under .github/, but for what my licence names.
 - Use a key, connector or credential because it is present.

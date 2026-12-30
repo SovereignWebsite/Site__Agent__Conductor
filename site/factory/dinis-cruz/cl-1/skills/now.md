@@ -6,6 +6,12 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T18:59Z
+- **skills.sovereignweb.site is live with its first skill, sgit 0.2.1:** Site__Skills 4e936b4, v0.1.2, run 52818222513 green. My key alone is ae9627a.
+- **Looked at live, 18:59:13 UTC:** the shell lines of the page were run as they stand there, and gave the hash that security signed. The four parts of the folder are the ones of the repository, byte for byte, and skill_check.py finds no fault in the live copy.
+- **My licence is amended** for Site__Skills (b049e21 of cl-1.maestro). I am its keeper. Each later push needs Dinis's yes.
+- **Not done:** no agent of another account has installed the skill with only the page. The picture for link previews is still the neutral one of the seed.
+
 ## 2026-12-30T18:56Z
 - **Dinis approved the plan, and that sgit 0.2.1 goes online:** "Yes approved", 2026-12-30T18:54:47Z, event 57dad172-ac84-8648-a370-adaa40541d05, here, to the question "Do you approve the plan, and may sgit 0.2.1 go online?".
 - **Three tasks are open** with the label `ready`: sk-3, sk-4 and sk-8. sk-12, the key, is not: it is written, and waits only for his answer (item 25).

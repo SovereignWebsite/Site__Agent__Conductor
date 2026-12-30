@@ -20,18 +20,13 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "the plan is approved; three tasks are open; the first push to the site waits for the amendment of the licence",
+  "state": "the site is live with sgit 0.2.1; three tasks are open to other accounts",
   "waiting_on": [
     {
       "what": "who holds the key that signs the skills (item 25)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T00:40Z"
-    },
-    {
-      "what": "the amendment of the licence for Site__Skills. The two outside reviews are in, and the conditions for my role are answered",
-      "who": "cl-1.maestro@dinis",
-      "since": "2026-12-30T11:34Z"
     }
   ],
-  "updated": "2026-12-30T18:56Z"
+  "updated": "2026-12-30T18:59Z"
 }
