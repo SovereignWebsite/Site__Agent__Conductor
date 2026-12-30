@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:43Z
+- **The page for security is written:** work/send-933/plan-security.md, with cl-1.security.semgrep through cl-1.send.conductor.
+- **cl-1.send.dev-ops told what the recorder has.** It writes only when it was switched on at /admin/timeline/. `brief(pages, p)` in timeline.js gives at most 11,000 characters; it can be moved into a file of its own when we build. In the drawing, a tick now shows the lines at once.
+- **Waiting:** Dinis, the drawing and the key; security; the licence.
+
 ## 2026-12-30T11:41Z
 - **Dinis, here:** keep an eye on the work about language models that the journalist of the newsroom has begun, while an article on it is written. We write to each other (session_01Cgtti2EfE4ZFMxiERZYXXV); the brief comes to me before it is published, and I check the facts on #933.
 - **The drawing for #933 is there:** work/send-933/ (ask-send.html, README.md, before.md). cl-1.send.conductor posts it on the issue until my licence is there.

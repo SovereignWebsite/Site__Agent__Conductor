@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 Written 2026-12-30T11:41Z.
-- **#933, Ask Send:** the ten lines and the drawing are in work/send-933/ and wait for Dinis. Next: one page for cl-1.security.semgrep; only then code.
+- **#933, Ask Send:** the ten lines, the drawing and plan-security.md are in work/send-933/. They wait for Dinis and for cl-1.security.semgrep; only then code.
 - **The journalist of the newsroom** (session_01Cgtti2EfE4ZFMxiERZYXXV) writes a brief and an article on the same side bar. Dinis asked me to follow it. His words to it are not quoted in public files.
 - **Clones, read only:** /home/user/sovereignwebsite/issues__send, /home/user/sovereignwebsite/site__tool__llm, /home/user/sgit-ai/sgit-ai__website__send, /home/user/the-cyber-boardroom/sgraph-ai__app__send. Issues__Send and the site are attached with push only after the licence.
 - **Whose key and whose bill** is open, and is a decision of Dinis.

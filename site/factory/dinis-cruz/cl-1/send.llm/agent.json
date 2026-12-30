@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "The drawing for #933 is there (work/send-933/). It waits for Dinis. Next: the page for security",
+  "state": "The drawing and the page for security are there (work/send-933/). No code before the yes of both",
   "waiting_on": [
     {
       "what": "the licence, round open (Licence-to-Operate licences/cl-1.send.llm/gen1/round.json); until then nothing outside this area",
@@ -31,7 +31,12 @@
       "what": "the drawing for #933, and whose key and whose bill",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:41Z"
+    },
+    {
+      "what": "the reading of plan-security.md",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T11:43Z"
     }
   ],
-  "updated": "2026-12-30T11:41Z"
+  "updated": "2026-12-30T11:43Z"
 }
