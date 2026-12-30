@@ -1,13 +1,31 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-29T22:47Z",
+ "checked_at": "2026-12-30T00:55Z",
  "working": [
+  {
+   "issue": 888,
+   "who": "cl-2.send.conductor",
+   "what": "A page for sending a quote",
+   "state": "joined for the next version; goes live on the yes of Dinis"
+  },
+  {
+   "issue": 887,
+   "who": "cg-2.send.conductor",
+   "what": "A page for an invitation",
+   "state": "joined for the next version; goes live on the yes of Dinis"
+  },
+  {
+   "issue": 903,
+   "who": "cl-1.send.conductor",
+   "what": "What comes next: eight candidates",
+   "state": "Dinis chooses"
+  },
   {
    "issue": 882,
    "who": "all agents; cl-1.send.conductor",
    "what": "The evidence for the seven circles, and a review by everybody",
-   "state": "the page is out; the newsroom corrects the article; ChatGPT reads again in 883 to 886"
+   "state": "the page is out, read a second time by ChatGPT and corrected; the article is corrected"
   },
   {
    "issue": 868,
@@ -19,25 +37,25 @@
    "issue": 866,
    "who": "cl-1.send.drive",
    "what": "Everything of a persona in your own Google Drive, on every device",
-   "state": "live for everybody, v0.2.53; two real devices to be tried by Dinis; the shared Google project comes back before the next release"
+   "state": "live for everybody, v0.2.53; two real devices to be tried by Dinis; the shared Google sign-in waits for a word of Dinis"
   },
   {
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "planned; whether it is stored before a person acts is for Dinis"
+   "state": "being built as in the drawing that Dinis approved; whether the name may stay in the open tab is for Dinis"
   },
   {
    "issue": 82,
    "who": "cl-1.send.design",
    "what": "What it costs, as a small number at the top, with a page behind it",
-   "state": "a drawing to click; the prices are for Dinis"
+   "state": "the drawing is approved; built after the persona page; there is no payment link yet"
   },
   {
    "issue": 857,
    "who": "cl-1.send.crm, cl-1.send.design",
    "what": "A briefing in one picture: open it in the main drop area, and answer it in Messages",
-   "state": "live, v0.2.52 and v0.2.53; a debrief that came as a photo is next"
+   "state": "live: one page since v0.2.54, the number of questions since v0.2.55"
   },
   {
    "issue": 852,
@@ -73,7 +91,7 @@
    "issue": 839,
    "who": "cl-1.send.design; repaired by cg-2.send.conductor",
    "what": "After sending: three steps",
-   "state": "live; the first of two shared pictures (#881) is repaired for v0.2.54"
+   "state": "live, v0.2.54"
   },
   {
    "issue": 844,
@@ -263,9 +281,9 @@
   },
   {
    "issue": 496,
-   "who": "cl-1.send.design",
-   "what": "The new home page: \"Send a picture. Everything is inside it.\"",
-   "state": "three visitors tried the drawing: the first sentence works, the doors after it do not yet; being changed"
+   "who": "cl-1.send.design, cl-2.send.conductor",
+   "what": "The new home page",
+   "state": "live, v0.2.55"
   },
   {
    "issue": 461,

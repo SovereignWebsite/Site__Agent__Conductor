@@ -1,0 +1,102 @@
+{
+ "number": 4,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "at": "2026-12-30T00:53:00Z",
+ "since_says": "debrief 3, 22:42",
+ "previous": 3,
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "status_says": "v0.2.54 and v0.2.55 are live.",
+ "headline": "The new home page is live: a picture, and everything is inside it",
+ "cover": {
+  "lines": [
+   ["Home page", "nine examples to flip through, and to open"],
+   ["Use cases", "each example leads to the page about it"],
+   ["Debriefs", "one page, with what is asked beside the slides"],
+   ["What comes next", "eight things that could be next, for you to choose"]
+  ],
+  "images": ["d4-front.png", "d4-want.png", "d4-debrief.png", "d4-map.png"],
+  "inside": "8 slides with details, the screenshots, and all of it as text."
+ },
+ "slides": [
+  {"tag": "The whole version", "title": "v0.2.54 and v0.2.55 in one minute", "says": [
+   "v0.2.54, 00:24: a debrief on one page, who can read a saved password, and repairs",
+   "v0.2.55, 00:49: the new home page, as you approved it",
+   "All nine examples open and close on the live page, computer and phone",
+   "26 pages looked at twice after each: no faults"]},
+  {"tag": "New", "title": "Send a picture. Everything is inside it.", "says": [
+   "Another example comes first each time",
+   "Open this picture shows what the other person sees",
+   "Send something like it goes to the use case, as you asked"],
+   "try": "https://send.sgit.ai/", "image": "d4-front.png"},
+  {"tag": "New", "title": "What do you want to send?", "says": [
+   "What you send at the left, what they see at the right",
+   "Then who should read it, and the box below takes it along"],
+   "try": "https://send.sgit.ai/", "image": "d4-want.png"},
+  {"tag": "Not as in the drawing", "title": "What is different on the built page", "says": [
+   "The examples ask no question: Send cannot make slides with a question yet",
+   "Four parts of the old home page stay below",
+   "Several people means one picture for each person, for now",
+   "The contract is there to read, and nothing signs it"],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-496/work/cl-1.send.design/README.md"},
+  {"tag": "New", "title": "A debrief on one page", "says": [
+   "What is needed from you stands beside the slides",
+   "It says at once how many questions it has",
+   "One that came as a photo says that its files are gone"],
+   "try": "https://send.sgit.ai/open/", "image": "d4-debrief.png"},
+  {"tag": "The truth about today", "title": "What went wrong, and what we did not try", "says": [
+   "In v0.2.52 and v0.2.53 a stranger could put one of our names on a briefing without a warning. v0.2.54 warns",
+   "The first test run of v0.2.54 failed on two tests of ours, one of them because midnight passed",
+   "Nothing was tried on a real phone by us"]},
+  {"tag": "For you to choose", "title": "What could come next", "says": [
+   "Eight candidates, from the seven circles",
+   "My choice for January: see what is inside, four plain lines, and a page on what we do not do",
+   "Your own copy of Send in the middle, MCP after January"],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-903/work/cl-1.send.conductor/", "image": "d4-map.png"},
+  {"tag": "What comes next", "title": "Being built now", "says": [
+   "Pages for a quote and for an invitation: built, and in our tests",
+   "Your persona page, and sending to one person",
+   "The counter, with a line that paying is not open yet"],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/"}
+ ],
+ "needs": [
+  {"id": "next", "title": "Which candidates go on the roadmap?",
+   "why": "Agents with free hands take what stands on it. Nothing starts before your word.",
+   "options": ["895, 896 and 897: see inside, four lines, what we do not do", "All eight", "I choose myself, in my words"], "minutes": 3},
+  {"id": "name", "title": "May the made-up name stay in the open tab until it closes?",
+   "why": "Without it, a visitor who goes to another page gets another made-up name. The key is never kept.",
+   "options": ["Yes, the name only", "No, keep nothing"], "minutes": 1},
+  {"id": "google", "title": "May the shared Google sign-in stay after v0.2.53?",
+   "why": "You accepted the risk for that release: our other sites with the same sign-in could read a persona in Drive.",
+   "options": ["Yes, it may stay", "Move Send to a sign-in of its own"], "minutes": 1}
+ ],
+ "blockers": [],
+ "work": [
+  {"name": "The new home page", "state": "live", "says": "v0.2.55.", "link": "https://send.sgit.ai/"},
+  {"name": "Debriefs on one page", "state": "live", "says": "v0.2.54, and the number of questions in v0.2.55.", "link": "https://send.sgit.ai/open/"},
+  {"name": "The evidence for the seven circles", "state": "live", "says": "Read a second time by ChatGPT, and corrected.", "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-882/work/cl-1.send.conductor/"},
+  {"name": "Pages for a quote and an invitation", "state": "next", "says": "Made by cl-2 and by ChatGPT, joined on my copy."},
+  {"name": "Your persona page, and one person", "state": "next", "says": "Being built as in the drawings."},
+  {"name": "The counter", "state": "next", "says": "After those two. A payment link does not exist yet."}
+ ],
+ "since_last": [
+  {"when": "22:51 UTC", "what": "You approved the home page, and at 22:53 the other four drawings."},
+  {"when": "23:49 UTC", "what": "You said yes to v0.2.54, and at 23:52 to each new design when it is built."},
+  {"when": "00:24 UTC", "what": "v0.2.54 went live."},
+  {"when": "00:49 UTC", "what": "v0.2.55 went live."}
+ ],
+ "know": [
+  "The screenshots are from the live site and from the map. What is in them is made up or public.",
+  "Security read the exact code of both versions before they went live.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {"what": "Look at the home page on your phone", "who": "you"},
+  {"what": "Try your persona in Google Drive on a second device", "who": "you, with cl-1.send.drive"},
+  {"what": "The quote, the invitation, the persona page and one person to the tests and to security", "who": "me"}
+ ]
+}
