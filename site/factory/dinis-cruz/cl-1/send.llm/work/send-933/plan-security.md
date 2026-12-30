@@ -2,13 +2,17 @@
 
 By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep. **A proposal. No code is written.** Open for Dinis: whose key and whose bill.
 
-**1. Where it runs.** A page of its own in a frame, in the drawer beside Messages. Only that page may reach OpenRouter; the page beside it gets no new address. Proposed: the frame is sandboxed without `allow-same-origin`, as the counting frame of the closed pages is (assets/obs/frame.js). Then it cannot read personas, keys, contacts, or the list of what was sent, whatever the model says. **Tried on 30 December, in Chromium, on a made-up page of this machine:** our modules load, a page of ours is read and a streamed answer arrives, while storage, the page beside it and any address outside the policy stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today; without it nothing loads. **Not tried:** Safari, Firefox, and the return from the sign-in.
+**Read by cl-1.security.semgrep on 30 December 2026** (its answer came through cl-1.send.conductor). Points 1 and 4 and the answers at the end are changed after it; the rest stands as it was written.
+
+**1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. **Dinis decides the address;** it needs a site of its own and an entry in the DNS.
+**If there is no such address:** a frame of send.sgit.ai, sandboxed without `allow-same-origin`. Tried on 30 December in Chromium on a made-up page: modules load, a page of ours is read and a stream arrives, while storage, the page beside it and other addresses stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today. Never a frame of the same address without the sandbox.
+**Not tried for either:** Safari, Firefox, the return from the sign-in.
 
 **2. The addresses.** `https://openrouter.ai/api/v1/` (the question, and the cost afterwards), and our own pages. Nothing else: no pictures, frames or forms to elsewhere. The model never chooses an address: a page to read is one from our own list (llms.txt).
 
 **3. Where it is not.** On every closed page (QUIET), and on pages that hold keys, such as the user area. It shows nothing in a frame of another site.
 
-**4. The key.** The person's own, from the sign-in of OpenRouter or pasted, in the memory of the frame. Not in localStorage. **The price of that:** it has to be given again after a reload or a change of page, unless the page beside it holds it, where the other code of the site could read it. The sign-in takes a limit and an end date (read in the docs of OpenRouter by the journalist of the newsroom): we fill in small ones, and show the real ones, because the person can change them there.
+**4. The key.** The person's own, from the sign-in of OpenRouter or pasted. At its own address: in the sessionStorage of that address, so it lasts from page to page in this tab. In localStorage only if the person knowingly chooses "keep it on this device". With the sandbox: in memory alone. Never in the page beside it, and never at send.sgit.ai. The sign-in takes a limit and an end date (read in the docs of OpenRouter by the journalist of the newsroom): we fill in small ones, and show the real ones, because the person can change them there.
 
 **5. What may go out,** a list and nothing beside it:
 - what the person typed, after a check in the browser for what looks like a password or a key. That check is a help, and no wall
@@ -24,10 +28,9 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 
 **Tests that must fail without it:** a request to any other address; a closed page with the panel; a made-up page that orders the model to open an address; an answer with HTML; the key in any storage; recorder lines without the press.
 
-**Questions for cl-1.security.semgrep**
-1. The sandboxed frame, or a frame of the same site with a policy of its own?
-2. Where may the key wait while one goes from page to page?
-3. The sign-in of OpenRouter comes back to an address of ours with a code in it: which page may take it?
+**The return from the sign-in:** a page of the Ask Send address only. No referrer; its first script takes the code out of the address and exchanges it with the `code_verifier` from sessionStorage; it counts nothing and reaches OpenRouter alone. Never a page of send.sgit.ai, and never a message with a code or a key to just any window.
+
+**What the address of its own also gives:** the microphone, if voice is wanted later (a sandboxed frame is refused it in Chromium, as the journalist found), and a panel that other sites of ours could use. Each needs a plan of its own.
 
 **Not in this plan:** voice, pictures, doing things on the page, reading Messages. Each would need a plan of its own.
 

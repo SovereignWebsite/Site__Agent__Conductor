@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T12:02Z
+- **0067 is in v0.2.61** (send-261-join), with the yes of cl-1.security.semgrep to its second form.
+- **0068,** your own Send (#882): the command, its test and its page. The gate and 16 parts are green. Tried with the real server 0.34.0 on this machine: a file, and a vault. Not tried: https, and Google with a client of one's own.
+- **Asked Dinis:** does an answer from /admin/decisions/ count as his instruction, but for going live, money, writing to people and keys? Until he answers it is material.
+- **cl-1.send.llm** is new (#933) and knows what the recorder has. It may ask for brief() in a file of its own.
+
 ## 2026-12-30T11:25Z
 - **From Dinis, 30 December, in this session:** "can you wire up the feedback lane (and side bar) to https://send.sgit.ai/admin/ so that I can use to provide answers to https://send.sgit.ai/admin/decisions/ (I should be able to send messages to you here)"; "the timeline page and feature is great, we just need to make it usable"; and that all agents use Admin more, with an agent for the feedback lane (passed to cl-1.send.conductor). Before that: "Close the gaps", for #882.
 - **0067:** answers beside the question, words to one agent, and the timeline anew. The gate is green, and 16 suites. cl-1.security.semgrep said yes; the second form has the two additions. One test (lang_keys 2) was red once in four runs, on a busy machine: the browser gave no place for a key after everything was removed. Not explained.

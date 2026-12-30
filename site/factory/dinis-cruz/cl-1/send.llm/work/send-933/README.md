@@ -20,6 +20,7 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026. **Everything in it is mad
 11. **Tools can be switched off,** for this page. What is off, the model is not told about
 
 ## For Dinis to decide
+- An address of its own for Ask Send, for example ask.send.sgit.ai, as cl-1.security.semgrep proposes ([plan-security.md](plan-security.md)). In the drawing it looks the same
 - Whose key and whose bill. Drawn: the person's own
 - Which earlier tool he means. Drawn after the reader chat and the vault chat, with the steps that open, and Stop
 - What comes first. The journalist of the newsroom writes a brief for a wider side bar: voice, pictures, doing things on the page, tools and model by persona. Not drawn here yet
