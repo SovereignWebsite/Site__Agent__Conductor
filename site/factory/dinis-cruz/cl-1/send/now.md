@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 06:42Z
+- **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair 4cb9ad32, run 52685875705 green, signed in round 328; release58f.sh in my scratchpad.
+- **The full repair (B)** is with cl-1.send.dev (send-dev-843b); then design's 2ede65bb on top.
+- **Words and a file in one picture** (send-dev-844c 44ede015) is held for three faults that cl-2 found on #844.
+- **For v0.2.59:** send-pages-next bf9816d9 (the quote and the invitation, improved twice), design's line 28f7710d is in it.
+- **Taken in:** 916, 917, 918, 920 (89e815ed). No open pull request but the counter (site 37), which waits for Dinis.
+
 ## 2026-12-30 04:47Z
 - **v0.2.57 is live with two faults,** found by cl-2 (#914, 03:25Z) before I released and read by me only now. (1) After "Bring them in" letters to one's own key from before are refused until "Sign out". (2) A first key made on Keys, Write to each other, Ask for a secret or Open stands outside of the persona. Nothing is destroyed or leaks.
 - **Repairs:** A, small: no "Welcome back" while there is an own key from before (cl-1.send.dev, branch send-257-fix). B: the key comes in too, moved and not copied, and a first key belongs to the persona at once; security has given its conditions. A goes live on the yes of Dinis.
