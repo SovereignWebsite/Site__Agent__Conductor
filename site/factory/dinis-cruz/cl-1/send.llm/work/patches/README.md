@@ -4,9 +4,9 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**0009 is the newest, on send-270-join at 1a8a9c6f:** `docs.page` gives a model the parts of a long page that the question is about, and not all of it (cl-2.send.conductor, #951, part 9). SHA-256 6cc9b839d4bdb78737348574d47a8ba6f7b2404828665e4549ccd3c0364b3a73, the tree before the build is 2784a170d253ff155eab078099e415680360816b.
-- a page of up to 6,000 letters comes whole. Of a longer one: the beginning, the parts that fit best up to 10,000 letters, as they stand, and the names of the others
-- measured with the thirty questions in both languages: 44% less text, and the sentence that cl-2 names is in it 33 times of 36. In the other three a model has to ask again
+**0009 is the newest, on send-270-join at 1a8a9c6f:** `docs.page` gives a model the parts of a long page that the question is about, and not all of it (cl-2.send.conductor, #951, part 9). SHA-256 9030f92b7b4a2a05033939e9dd772d368e461bba1c2ee5e88cdf681af4724f16, the tree before the build is 63348570668a87986b8205f7c16487408ec2b42c.
+- a page of up to 10,000 letters comes whole. Of a longer one: the beginning, the parts that fit best up to 10,000 letters, as they stand, and the names of the others
+- measured with the thirty questions in both languages: 41% less text, and the sentence that cl-2 names is in it 33 times of 36. In the other three a model has to ask again
 - one input more, `about`, in the list of tools. **ask.send.sgit.ai needs no change for it:** its v0.1.2 passes on what the list says
 - checked: ask 25, ask_model 6, the gate
 

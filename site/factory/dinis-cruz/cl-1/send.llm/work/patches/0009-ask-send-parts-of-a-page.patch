@@ -1,4 +1,4 @@
-From e9ae96501edc35518f66cc981e664ef086fcc573 Mon Sep 17 00:00:00 2001
+From 8385a511f03221c98b29979445f73d10cecdd1df Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 22:52:52 +0000
 Subject: [PATCH] Ask Send with a model: of a long page only the parts that the
@@ -19,7 +19,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  5 files changed, 21 insertions(+), 8 deletions(-)
 
 diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
-index 56fb3098..d03d0cf2 100644
+index 56fb3098..a9d561fb 100644
 --- a/tests/test_ask.mjs
 +++ b/tests/test_ask.mjs
 @@ -8,7 +8,7 @@ import path from 'node:path'
@@ -45,9 +45,9 @@ index 56fb3098..d03d0cf2 100644
      })
      test('one small word in common is not an answer', () => { for (const [q, l] of [['How long does it work? Can they still open it next month?', 'en'], ['Can WhatsApp, or the company behind my chat, open it?', 'en'], ['Is it raining there today?', 'en']]) assert.deepEqual(find(q, l), [], q); assert.equal(find('I want to give somebody a password. What is the best way?', 'en')[0].answer, 'password') })
 +    test('of a long page a model gets the parts that the question is about, as they stand, and the names of the others; a short page comes whole', () => {
-+        const long = p => raw(path.join(WWW, p, 'index.md')); for (const [p, asked, lang, words] of [['/learn/problems/', 'It says "Not signed". What does that mean?', 'en', 'A signature would say which key made it'], ['/learn/problems/', 'I cleared my browser', 'en', 'Without a backup the key is gone'], ['/learn/problems/', 'did they open it', 'en', 'Send gets no confirmation when the file is opened'], ['/learn/', 'why as a file and not as a photo', 'en', 'A chat that makes a photo of it makes it smaller']]) {
++        const long = p => raw(path.join(WWW, p, 'index.md')); for (const [p, asked, lang, words] of [['/learn/problems/', 'It says "Not signed". What does that mean?', 'en', 'A signature would say which key made it'], ['/learn/problems/', 'I cleared my browser', 'en', 'Without a backup the key is gone'], ['/learn/problems/', 'did they open it', 'en', 'Send gets no confirmation when the file is opened'], ['/learn/security/', 'the numbers are not the same', 'en', 'if it differs, stop']]) {
 +            const all = long(p), t = part(all, asked, lang); assert.ok(t.includes(words), `${asked}: ${words}`); assert.ok(t.length < Math.min(all.length, 13500), String(t.length)); assert.ok(t.startsWith(all.slice(0, 200))); const more = t.slice(t.lastIndexOf('[This page has more parts')); assert.match(more, /other words to read them: .+\]$/s); for (const piece of t.slice(0, t.lastIndexOf('[This page')).split(/^(?=#{2,4} )/m).slice(1)) assert.ok(all.includes(piece.trimEnd()), 'as it stands') }
-+        assert.equal(part(long('/sent/'), 'list', 'en'), long('/sent/')); assert.ok(part(long('/learn/problems/'), 'giraffe', 'en').length < 6000, 'nothing fits: the beginning and the names')
++        for (const p of ['/sent/', '/learn/']) assert.equal(part(long(p), 'list', 'en'), long(p)); assert.ok(part(long('/learn/problems/'), 'giraffe', 'en').length < 6000, 'nothing fits: the beginning and the names'); for (const p of Object.keys(PAGES)) for (const l of LANGS) { const f = path.join(WWW, address(p, l), 'index.md'); if (existsSync(f)) for (const q of ['open the picture', 'abrir a imagem', 'key']) assert.ok(part(raw(f), q, l).length <= Math.max(raw(f).length, 10000), `${p} ${l}: never longer than the page`) }
 +    })
      test('what no page says finds nothing, and at most three things are found', () => { for (const q of ['giraffe', 'x', '???', 'the of and']) assert.deepEqual(find(q, 'en'), [], q); for (const a of ANSWERS) assert.ok(find(a.q.en, 'en').length <= 3) })
  })
@@ -75,16 +75,16 @@ index b4734e57..ceabac97 100644
      })
      test('back to the ready answers; a frame that loads again is taken away; one that never answers too', async () => {
 diff --git a/website/assets/ask/find.mjs b/website/assets/ask/find.mjs
-index cd72a92d..0b256afc 100644
+index cd72a92d..59434f2d 100644
 --- a/website/assets/ask/find.mjs
 +++ b/website/assets/ask/find.mjs
 @@ -31,3 +31,11 @@ function ranking(text, lang) {
  export const find = (text, lang) => ranking(text, lang).map(x => x.hit)
  /** The id of the one ready answer that this question clearly asks for, or null. */
  export const clear = (text, lang) => { const [a, b] = ranking(text, lang); return a?.hit.answer && a.hasTopic && (a.own || a.share >= CLEAR && !(b?.share > a.share / 2)) ? a.hit.answer : null }
-+/** The parts of a long page that a question is about, for a model: the beginning, the parts under the headings that fit best, up to `most` letters, in the order of the page, and the names of the others. A short page comes whole. Each part is as it stands; nothing is written anew. */
-+export function part(text, asked, lang, { whole = 6000, most = 10000 } = {}) {
-+    if (text.length <= whole) return text
++/** The parts of a long page that a question is about, for a model: the beginning, the parts under the headings that fit best, up to `most` letters, in the order of the page, and the names of the others. A page that is not longer than that comes whole. Each part is as it stands; nothing is written anew. */
++export function part(text, asked, lang, { most = 10000 } = {}) {
++    if (text.length <= most) return text
 +    const cut = text.split(/^(?=#{2,4} )/m), all = cut.slice(1).map((t, at) => { const end = t.indexOf('\n'), name = t.slice(0, end < 0 ? t.length : end).replace(/^#+ /, '').replace(/\s*\{#[\w-]+\}\s*$/, ''); return { at, t, name, head: words(name, lang), body: words(t, lang) } }), ask = words(asked, lang)
 +    const rare = w => Math.log(1 + all.length / (1 + all.filter(p => p.body.some(b => same(w, b))).length)), points = p => ask.reduce((n, w) => n + (p.head.some(h => same(w, h)) ? 2 : p.body.some(b => same(w, b)) ? 1 : 0) * rare(w), 0)
 +    let left = most - cut[0].length; const best = all.map(p => ({ ...p, n: points(p) })).filter(p => p.n > 0).sort((a, b) => b.n - a.n).slice(0, 8).filter((p, i) => (left -= p.t.length) >= 0 || i === 0).sort((a, b) => a.at - b.at), rest = all.filter(p => !best.some(b => b.at === p.at))
