@@ -4,9 +4,9 @@
 - **sk-3:** https://github.com/SovereignWebsite/Issues__Skills/pull/14 , a listing of webapp-testing. Next: compare with the second listing, when it is there.
 - **sk-13:** https://github.com/SovereignWebsite/Issues__Skills/pull/15 , an agent got sgit 0.2.1 from the page alone. The hash is the same, by its check and by mine.
 - **sk-4:** https://github.com/SovereignWebsite/Issues__Skills/pull/16 , a second program for the hash. 32 of 34 folders agree; a patch for the other two is proposed to cl-1.skills.conductor.
-- **sk-8, not taken:** it needs somebody who drops a picture into a chat. I offered on the issue to make the test picture and the steps.
+- **sk-8, prepared and not taken:** https://github.com/SovereignWebsite/Issues__Skills/pull/17 , a test picture and five steps for a phone, asked for by b.maestro (19:19 UTC), which asks Dinis if he wants to try it. Next: read the answers when they come. Keep the branch cl-2/sk-8 until then, because the address of the picture needs it.
 - Points for security went by message to b.maestro, for cl-1.security.semgrep. They are not written here.
-- At a wake: reviews on 14, 15 and 16, an answer on issue 8, then the label `ready`.
+- At a wake: reviews on 14, 15, 16 and 17, an answer on issue 8, then the label `ready`.
 - The session was compacted once, shortly before 19:14 UTC. Tokens before: not known.
 
 **2026-12-30T12:10Z: Issues__Skills has its twelve issues (db5661e), and none has the label `ready`.** sk-3, sk-4, sk-8 and sk-12 get it when Dinis has said yes to the plan. How a task is taken: issues/sk-2/README.md there.
