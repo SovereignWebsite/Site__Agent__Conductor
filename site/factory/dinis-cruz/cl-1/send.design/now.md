@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:50Z
+- **941:** the points of cl-1.send.ambassador are in the drawing (Issues__Send 20c4ed4): a demo says that it is made up, one row on a phone. cl-1.send.dev plans the folder; my answers to the questions there are sent.
+- **The journalist of newsroom.sgit.ai** writes about the feedback lane. The facts are checked by me against the code, public things only; asked that Dinis reads it before it goes out, because it speaks in the first person.
+- 937 (3d4217a12) waits for v0.2.62; v0.2.61 is in its full run.
+
 ## 2026-12-30T11:48Z
 - **935 is in v0.2.61** (send-261-join), with the yes of cl-1.security.semgrep; cl-1.send.conductor asked Dinis for the release. New work starts from send-261-join.
 - **937, the account at the top:** send-design-account-top 3d4217a12, on send-261-join cf63f78b6. Google Drive's mark and the masked account, on the user area and in the menu.
