@@ -10,6 +10,7 @@ What it sees are patterns in a text: a lower bound. No fault found means only th
 import datetime, hashlib, json, os, re, stat, sys, unicodedata
 
 METHOD = "skill-hash/1"
+NO_LICENCE, NO_VERSION = "the header names no licence", "the header names no version (metadata: version)"
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PATH = re.compile(r"[A-Za-z0-9._+@=, ()-]+(?:/[A-Za-z0-9._+@=, ()-]+)*")
 
@@ -105,9 +106,9 @@ def check(folder):
         if not isinstance(n, str) or not NAME.fullmatch(n) or len(n) > 64: faults.append("the name is missing, or is not 1 to 64 small letters, numbers and single hyphens")
         elif n != os.path.basename(os.path.abspath(folder)): seen.setdefault("the folder has another name", []).append(f"{os.path.basename(os.path.abspath(folder))}, and the skill is {n}")
         if not isinstance(d, str) or not 1 <= len(d.strip()) or len(d) > 1024: faults.append("the description is missing, or is longer than 1024 characters")
-        if not isinstance(top.get("license"), str) or not top["license"].strip(): faults.append("the header names no licence")
+        if not isinstance(top.get("license"), str) or not top["license"].strip(): faults.append(NO_LICENCE)
         if meta is not None and not (isinstance(meta, dict) and all(isinstance(v, str) for v in meta.values())): faults.append("metadata is not a list of names with a text each")
-        if not isinstance(meta, dict) or not str(meta.get("version") or "").strip(): faults.append("the header names no version (metadata: version)")
+        if not isinstance(meta, dict) or not str(meta.get("version") or "").strip(): faults.append(NO_VERSION)
     note = lambda k, v: seen.setdefault(k, []).append(v) if v not in seen.get(k, []) else None
     for p, t in texts.items():
         for i, line in enumerate(t.split("\n"), 1):
@@ -143,7 +144,7 @@ def listing(path, folder=None):
         for k in keys: x = x.get(k) if isinstance(x, dict) else None
         if not isinstance(x, str) or not x.strip(): say(f"{'.'.join(keys)} is missing")
         return x if isinstance(x, str) else ""
-    for k in (("name",), ("version",), ("in_one_line",), ("made_by",), ("kept_by",), ("licence", "name"), ("licence", "read_at_source"), ("from", "address"), ("from", "commit"), ("get", "address"), ("works_with",)): text(*k)
+    for k in (("name",), ("version",), ("in_one_line",), ("made_by",), ("kept_by",), ("licence", "name"), ("licence", "read_at_source"), ("from", "address"), ("from", "commit"), ("get", "address"), ("works_with",), ("changed_from_source",)): text(*k)
     if d.get("v") != 1: say("v is not 1")
     if d.get("status") not in ("draft", "listed", "off"): say("status is not draft, listed or off")
     h = text("hash", "sha256")
@@ -175,8 +176,11 @@ def listing(path, folder=None):
         r = check(folder)
         if r["hash"] != h: say(f"the files have another hash: {r['hash']}")
         if r["header"] and d.get("name") != r["header"].get("name"): say("the listing and the skill have different names")
-        if d.get("status") == "listed": bad += [f"in the files: {x}" for x in r["faults"]]
-        else: d["_faults"] = r["faults"]
+        # The files of somebody else stay as they are: then the listing gives the licence and the version, and not the header.
+        kept = d.get("changed_from_source") == "nothing" and d.get("made_by") != d.get("kept_by")
+        faults = [x for x in r["faults"] if not (kept and x in (NO_LICENCE, NO_VERSION))]
+        if d.get("status") == "listed": bad += [f"in the files: {x}" for x in faults]
+        else: d["_faults"] = faults
         missing = [x for x in r["seen"].get("hosts", []) if x not in " ".join(map(str, asks.get("hosts") or []))]
         if missing: say("hosts in the files that the listing does not name: " + ", ".join(missing))
     return d, bad

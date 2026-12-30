@@ -15,6 +15,7 @@
   "commit": "164e594",
   "path": "site/v0.2.0/SKILL.md"
  },
+ "changed_from_source": "nothing",
  "get": {
   "address": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md",
   "note": "It has a home of its own, so we link to it, and keep no copy. The address of a version does not change."

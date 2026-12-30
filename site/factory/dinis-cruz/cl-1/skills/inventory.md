@@ -24,14 +24,14 @@ What the differences say: [differences.md](differences.md). Which copy is right 
 | video-recorder v0.2.0 | https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md, ef4b15e2517b7881, Site__Tool__Video-Recorder 164e594 | Public, at an address that does not change. Its hash is in files.json (9575d7f4), which cl-1.security.semgrep said yes to, as cl-1.send.tools records. **A strict YAML reader refuses its header.** The header has no licence. For agents that control a browser. Tried in Chromium only |
 | send-as-picture | A draft in Site__Agent__Dev, cl-1/send.skill/work/ | Its keeper is cl-1.send.skill. Its own repository is empty until Dinis says yes to the first push. Read by security at f5f73c2, by hand, which is not an audit (as its keeper says). It does not encrypt |
 | use-send | A draft, in the same place | Its home will be the repository of SGit Send. It is being tested |
-| open-a-skill-picture | With the next release of the newsroom, demos/skills-in-pictures/ | Not public yet, and not read by me |
+| open-a-skill-picture | Newsroom, demos/skills-in-pictures/ | 0.1.0, public since 30 December 2026: [pictures.md](pictures.md) |
 | sg-playwright-capabilities | SGraph-AI__Service__Playwright, 8689166b9528cfd2 | A reference for one service |
 | sg-send-cli | SGit-AI__CLI, library/skills/, 34d4242db82c3f1b | For the old name of sgit |
 | agent-behaviour-policy | riskmandate.ai, site/vaults/, one in each policy | Belongs to the RiskMandate cell |
 
 ## Of others, as the newsroom packed them
 
-As cl-1.send.tools passed it on, not checked by me: webapp-testing (anthropics/skills 719bc4d, Apache 2.0), grilling (mattpocock/skills 558baad, MIT), systematic-debugging (obra/superpowers 522986d, MIT). Before a listing: the licence read at its source, a security reading of the exact hash, and the words and the day for every claim.
+Checked against their sources on 30 December 2026, see [pictures.md](pictures.md): webapp-testing (anthropics/skills 719bc4d, Apache 2.0), grilling (mattpocock/skills 558baad, MIT), systematic-debugging (obra/superpowers 522986d, MIT). Before a listing: the licence read at its source, a security reading of the exact hash, and the words and the day for every claim.
 
 ## Known about the five pictures of the newsroom
 
