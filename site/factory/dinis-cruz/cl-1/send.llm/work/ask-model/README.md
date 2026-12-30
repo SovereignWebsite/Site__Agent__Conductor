@@ -55,11 +55,11 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 - **Each provider by itself:** the line above the box names who gets the question, and the request allows that one alone (`provider.only`)
 - **35 tests:** 12 of the door, 11 of the talk, 12 in Chromium with a made-up Send and a made-up OpenRouter. In them: a model that obeys every order it reads, with each of the 22 texts; script switched off; a sandboxed frame made by Send; every request but those to OpenRouter refused with a key in the tab. axe finds nothing (one test needs its folder and is skipped in the deploy). 21 faults that I put into the code were each found, one of them after a test was put right
 
-**[0007-ask-send-model-page.patch](../patches/0007-ask-send-model-page.patch), for Send,** on send-268-join at f7d9e205. The tree before the build is then 3db7bc14ba3eb628eb2f7ae257c679f65278b616.
+**[0007-ask-send-model-page.patch](../patches/0007-ask-send-model-page.patch), for Send,** on send-268-join at b6188b4b. The tree before the build is then bf300988edfa6ef16bd65161a3d8a16578abe254.
 - `/model` in the box of Ask Send opens it. There is no button yet, so nobody finds it by chance
-- on the five pages that hold the drawer: Home, Send, What you sent, Open, Vaults. Never on Keys and Settings; there the policy of the page does not allow the frame either
-- the other pages, such as How it works, have no drawer today, so Ask Send is not there at all, with or without a model
-- tests: ask 21, ask_model 5 (new), ask_panel 15, feedback_page 12, policy 70, speed, lang:list, the gate
+- on the 14 open pages of the list of Ask Send, but Keys and Settings: Home, Send, What you sent, Open, Vaults, and the pages to read, such as How it works and Prices. **Corrected at 18:56 UTC:** the first form of this page said that the pages to read have no drawer. They have
+- **for security:** Home, Send, What you sent, Open and Vaults have a policy, and it now names the frame. Keys and Settings have one that does not. The pages to read have no policy at all today, so there the list in tools.mjs alone decides (`mayAsk`)
+- tests: ask 21, ask_model 6 (new), ask_panel 15, feedback_page 12, policy 70, the gate. In its first form, on f7d9e205, also speed and lang:list; both run again now
 
 **Both together** were tried once on this machine, with only OpenRouter made up: a question, three rounds, the real text of our page, an answer with its cost.
 

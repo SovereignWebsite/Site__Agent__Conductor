@@ -1,11 +1,11 @@
-From 94ae5360ed5971482a07d53e1a89d5a2cfaaf814 Mon Sep 17 00:00:00 2001
+From dc1211202deeeb37d13a9b1f0f0a7aa0efba4dba Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Wed, 30 Dec 2026 18:43:29 +0000
+Date: Wed, 30 Dec 2026 18:55:37 +0000
 Subject: [PATCH] Ask Send with a model: what the page tells
  https://ask.send.sgit.ai (Issues__Send #933)
 
-/model in the box of Ask Send opens it, for the first trials: on Home, Send, Sent, Open and
-Vaults, never on Keys and Settings. It gets three tools that read, and the text of our own
+/model in the box of Ask Send opens it, for the first trials: on each open page of the list of
+Ask Send, but never on Keys and Settings. It gets three tools that read, and the text of our own
 pages in the version that the person sees. Nothing of the fields of the page.
 
 Agent: cl-1.send.llm@dinis
@@ -14,23 +14,23 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
 ---
  tests/parts.json             |  1 +
  tests/test_ask.mjs           |  7 ++++++-
- tests/test_ask_model.mjs     | 38 ++++++++++++++++++++++++++++++++++++
+ tests/test_ask_model.mjs     | 39 ++++++++++++++++++++++++++++++++++++
  tests/test_policy.mjs        |  2 +-
  tools/sitekit.py             |  3 ++-
- website/assets/ask/model.mjs | 31 +++++++++++++++++++++++++++++
- website/assets/ask/page.mjs  | 11 +++++++----
+ website/assets/ask/model.mjs | 31 ++++++++++++++++++++++++++++
+ website/assets/ask/page.mjs  | 11 ++++++----
  website/assets/ask/panel.mjs |  4 ++--
  website/assets/ask/tools.mjs | 17 +++++++++++-----
  website/lang/pt/ask.json     |  2 ++
- 10 files changed, 102 insertions(+), 14 deletions(-)
+ 10 files changed, 103 insertions(+), 14 deletions(-)
  create mode 100644 tests/test_ask_model.mjs
  create mode 100644 website/assets/ask/model.mjs
 
 diff --git a/tests/parts.json b/tests/parts.json
-index fc888d56..f001a4d4 100644
+index b7bd4847..7bac1b53 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
-@@ -151,6 +151,7 @@
+@@ -152,6 +152,7 @@
    {"file": "backup_restore", "part": "all", "seconds": 15, "about": "a backup saved in a swap comes back on /keys/ and opens what was sent to that key (Issues__Send #574)"},
    {"file": "feedback_page", "part": "all", "seconds": 7, "about": "feedback on a device: the picture, /feedback/, the button and a made-up lane (Issues__Send #228)"},
    {"file": "ask_panel", "part": "all", "seconds": 12, "about": "Ask Send in the drawer: the sandboxed frame, who gets an answer from the page, the steps, and a phone (Issues__Send #951)"},
@@ -65,10 +65,10 @@ index 8e56b630..c4e843b1 100644
          for (const [name, how] of Object.entries({ 'a policy with an address': { panel: PANEL.replace("style-src 'self'", "style-src 'self'; connect-src https://openrouter.ai") }, 'no policy': { panel: '' }, 'a frame from elsewhere': { page: built.page.replace("'/ask/panel.htm'", "'https://ask.send.sgit.ai/'") }, 'a wider sandbox': { page: built.page.replace("'allow-scripts'", "'allow-scripts allow-same-origin'") }, 'a second frame': { page: built.page + "make('iframe')" }, 'the page asks for it': { page: built.page + "fetch('/x')" }, 'a tool that sends': { tools: [{ leaves: { en: 'your question' } }] } })) assert.ok(reaches({ ...built, ...how }), name)
 diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
 new file mode 100644
-index 00000000..d65a4c1d
+index 00000000..b4734e57
 --- /dev/null
 +++ b/tests/test_ask_model.mjs
-@@ -0,0 +1,38 @@
+@@ -0,0 +1,39 @@
 +/* test_ask_model.mjs: the page's side of Ask Send with a model (Issues__Send #933), in Chromium, with a made-up site in the place of https://ask.send.sgit.ai. No model and no key.
 + *
 + *   SEND_API=<checkout> node --test tests/test_ask_model.mjs */
@@ -93,6 +93,7 @@ index 00000000..d65a4c1d
 +        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL))
 +        const t = await call('docs.page', { page: '/learn/' }); assert.deepEqual(Object.keys(t).sort(), ['kind', 'path', 'text']); assert.equal(t.text, readFileSync(path.join(M.WWW ?? path.resolve(import.meta.dirname, '../www'), 'pt/learn/index.md'), 'utf8')); const f = await call('docs.search', { words: 'quanto custa' }); assert.equal(f.came.answers[0].page, '/use/pricing/'); assert.ok(f.came.answers[0].answer.length > 20); assert.deepEqual(v.faults, []); await v.context.close()
 +    })
++    test('on a page to read, which has no policy of its own, it opens too', async () => { const { v, heard } = await opened('/learn/'); assert.equal((await heard(1))[0].page, '/learn/'); assert.deepEqual(v.faults, []); await v.context.close() })
 +    test('what is typed or chosen on the page never goes there, not even its name', async () => {
 +        const { v, page, frame, call } = await opened(); await page.fill('#start-text', SECRET).catch(() => {}); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
 +        const l = await call('page.look', {}); assert.equal(l.came.did, 'unsent'); await call('docs.search', { words: 'file' }); await call('docs.page', { page: '/send/' }); assert.ok(!JSON.stringify(await frame().evaluate(() => heard)).includes('marmalade')); assert.equal((await call('page.go', { page: '/sent/' }, { pressed: true })).no, 'unsent'); assert.equal(new URL(page.url()).pathname, '/send/'); await v.context.close()
@@ -121,14 +122,14 @@ index eaa11f61..7d52350d 100644
          await page.goto(SITE + '/'); for (const p of ['/index.html', '/designs/2/', '/designs/5/', '/designs/8/']) assert.equal(await frames(p), 'shown', p); for (const p of ['/', '/designs/', '/learn/', '/send/', '/keys/', FAR + '/']) assert.equal(await frames(p), 'refused', p); assert.equal(v.stranger, 0)
          await page.goto(SITE + '/send/'); assert.equal(await frames('/designs/2/'), 'refused')
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index d07b2817..f8f277f6 100644
+index d07b2817..ae99d4e8 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
 @@ -584,6 +584,7 @@ class Site:
                  '<script src="/assets/obs/count-config.js"></script>\n<script src="/assets/obs/sg-obs.js"></script>\n</head><body></body></html>\n')
  
      ASK = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
-+    ASKS = ('/', '/send/', '/sent/', '/open/', '/vaults/')          # where Ask Send with a model may stand: the pages that hold the drawer, but never Keys and Settings (tests/test_ask.mjs)
++    ASKS = ('/', '/send/', '/sent/', '/open/', '/vaults/')          # the pages with a policy of their own where Ask Send with a model may stand; never Keys and Settings (tests/test_ask.mjs). The pages to read, such as How it works, have no policy, so there mayAsk() of assets/ask/tools.mjs alone decides
      def ask_frame(self):
          """The panel of Ask Send (Issues__Send #951): a frame that the page beside it opens in a sandbox without allow-same-origin, so that it can read nothing of the site, and whose policy
          lets it reach nothing at all: its answers are in its own code. .htm, not .html: a frame, and not a page of the site. website/assets/ask/page.mjs makes the frame."""
