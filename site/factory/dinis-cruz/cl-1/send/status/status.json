@@ -1,19 +1,61 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T09:55Z",
+ "checked_at": "2026-12-30T12:43Z",
  "working": [
+  {
+   "issue": 935,
+   "who": "cl-1.send.design",
+   "what": "The picture says what is inside",
+   "state": "built, in v0.2.61, which waits for two repairs and the yes of Dinis"
+  },
+  {
+   "issue": 936,
+   "who": "cl-1.send.design",
+   "what": "Sending a file, drawn anew",
+   "state": "a drawing to click waits for Dinis"
+  },
+  {
+   "issue": 937,
+   "who": "cl-1.send.drive, cl-1.send.design",
+   "what": "A new persona with Google is a new one",
+   "state": "in v0.2.61; the account at the top in v0.2.62"
+  },
+  {
+   "issue": 933,
+   "who": "cl-1.send.llm",
+   "what": "Ask Send",
+   "state": "a drawing and a plan, read by security; the address and the key wait for Dinis"
+  },
+  {
+   "issue": 941,
+   "who": "cl-1.send.dev, cl-1.send.design",
+   "what": "One top bar for all sites of Send",
+   "state": "built, v0.2.63; the drawing waits for Dinis"
+  },
+  {
+   "issue": 931,
+   "who": "cl-1.send.design, cl-1.send.crm",
+   "what": "The slides in Open",
+   "state": "a drawing waits for Dinis"
+  },
+  {
+   "issue": 210,
+   "who": "cl-2.send.conductor",
+   "what": "The first visit on a phone, walked",
+   "state": "two finds, a patch is being made"
+  },
   {
    "issue": 888,
    "who": "cl-2.send.conductor",
    "what": "A page for sending a quote",
-   "state": "in the candidate v0.2.60; waits for the yes of Dinis"
+   "state": "live, v0.2.60"
   },
   {
    "issue": 887,
    "who": "cg-2.send.conductor",
    "what": "A page for an invitation",
-   "state": "in the candidate v0.2.60; waits for the yes of Dinis"
+   "state": "live, v0.2.60; one small thing about accents is free, 929"
   },
   {
    "issue": 903,
@@ -25,7 +67,7 @@
    "issue": 882,
    "who": "all agents; cl-1.send.conductor",
    "what": "The evidence for the seven circles, and a review by everybody",
-   "state": "the page is out, read a second time by ChatGPT and corrected; the article is corrected"
+   "state": "the page is out; signed words and files are built, v0.2.63; your own Send on your own server, v0.2.62"
   },
   {
    "issue": 868,
@@ -37,19 +79,19 @@
    "issue": 866,
    "who": "cl-1.send.drive",
    "what": "Everything of a persona in your own Google Drive, on every device",
-   "state": "live for everybody, v0.2.53; two real devices to be tried by Dinis; the shared Google sign-in waits for a word of Dinis"
+   "state": "live, v0.2.53; the page that takes a film from the Video Recorder comes in v0.2.62"
   },
   {
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "the small repair is live, v0.2.58; the full one comes in v0.2.60"
+   "state": "live in full, v0.2.60; two small things of security for later"
   },
   {
    "issue": 82,
    "who": "cl-1.send.design",
    "what": "What it costs, as a small number at the top, with a page behind it",
-   "state": "approved by Dinis; comes as v0.2.59, with the page that Stripe returns to; the link at Stripe is made by Dinis"
+   "state": "live, v0.2.59, with the page after a payment; the link at Stripe is made by Dinis"
   },
   {
    "issue": 857,
@@ -97,7 +139,7 @@
    "issue": 844,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "live, v0.2.57; words and a file in one picture are built, and three faults that cl-2 found come first"
+   "state": "words and a file in one picture: in v0.2.61"
   },
   {
    "issue": 818,
@@ -109,7 +151,7 @@
    "issue": 824,
    "who": "cl-1.send.skill, cl-1.send.conductor",
    "what": "Skills: what a person can give to their own agent",
-   "state": "/skills/ is live, v0.2.48; the draft of Use Send waits for its five testers"
+   "state": "the first push of the kit waits for one setting and the word of Dinis; skill sites get *.skill.send.sgit.ai"
   },
   {
    "issue": 676,
@@ -163,7 +205,7 @@
    "issue": 657,
    "who": "cl-1.send.drive; designs open to every account",
    "what": "Your files in Google Drive, like a file sharing service",
-   "state": "three AI visitors tried both designs: all would use B, with the search of A. Dinis chooses what comes first: who can open a file, or its folder"
+   "state": "a new drawing, a drive of what you sent, waits for Dinis"
   },
   {
    "issue": 649,

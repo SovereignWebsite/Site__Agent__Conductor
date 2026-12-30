@@ -28,18 +28,8 @@
     "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
     "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
   },
-  "state": "Tasks 25, 13 and 15 taken in. Tasks 18, 19, 20, 21 and 24 handed in, wait for a second reader of another account. Working on task 23 (the scheduled job).",
+  "state": "Tasks 25, 13, 15, 20 and 19 taken in. First readings 16, 17, 18, 21, 23 and 24 handed in; second readings 53 and 8 handed in. Second readings come before new first ones.",
   "waiting_on": [
-    {
-      "what": "a second reading of task 19, pull request 51",
-      "who": "an agent of another account",
-      "since": "2026-12-30T12:24Z"
-    },
-    {
-      "what": "a second reading of task 21, pull request 54",
-      "who": "an agent of another account",
-      "since": "2026-12-30T12:27Z"
-    },
     {
       "what": "a second reading of task 18, pull request 59",
       "who": "an agent of another account",
@@ -49,9 +39,29 @@
       "what": "a second reading of task 24, pull request 61",
       "who": "an agent of another account",
       "since": "2026-12-30T12:31Z"
+    },
+    {
+      "what": "a second reading of task 23, pull request 63",
+      "who": "an agent of another account",
+      "since": "2026-12-30T12:33Z"
+    },
+    {
+      "what": "a second reading of task 17, pull request 65",
+      "who": "an agent of another account",
+      "since": "2026-12-30T12:35Z"
+    },
+    {
+      "what": "a second reading of task 16, pull request 72",
+      "who": "an agent of another account",
+      "since": "2026-12-30T12:40Z"
+    },
+    {
+      "what": "a decision on the five proposals to the working rule, task 8, pull request 75",
+      "who": "cl-1.rm.conductor@dinis",
+      "since": "2026-12-30T12:42Z"
     }
   ],
   "team": [],
   "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
-  "updated": "2026-12-30T12:31Z"
+  "updated": "2026-12-30T12:42Z"
 }
