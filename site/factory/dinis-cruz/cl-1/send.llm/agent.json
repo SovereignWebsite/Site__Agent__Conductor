@@ -20,17 +20,27 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send, a helper beside the page that answers questions about Send: drawn and planned, not built. Waits for the answer of Dinis",
+  "state": "Reviewed the brief for Ask Send that Dinis sent. Step 1, a search and visible steps with no model, is planned and waits for security. Nothing is built",
   "waiting_on": [
     {
       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:41Z"
+    },
+    {
+      "what": "the reading of step 1 (work/send-951/step-1.md)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T13:52Z"
     }
   ],
-  "updated": "2026-12-30T13:11Z",
+  "updated": "2026-12-30T13:52Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T13:52Z",
+      "text": "A review of the brief for Ask Send, with ideas and the advice for each question, side by side",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/README.md"
+    },
     {
       "when": "2026-12-30T12:02Z",
       "text": "The plan of what Ask Send may send out, and what not, read by security",

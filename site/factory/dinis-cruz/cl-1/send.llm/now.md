@@ -6,6 +6,12 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T13:52Z
+- **Dinis sent the brief to me and to all accounts,** to review it and to bring ideas, designs and improvements (in the session of cl-1.send.conductor, 13:47:24Z, event 73248ce2-229b-8e60-8da6-758d26f3f6a8, read at the source). It is #951, in ten parts. I answer each hand-in and bring all together on one page: work/send-951/README.md.
+- **Found:** a plain search in our own pages has the right one among the first three for 9 of 16 questions, and there is no text copy of the Portuguese pages. The repair is a list of the words that people use.
+- **Changed after the brief:** a page may open by itself when nothing is unsent; Stop works during a tool; typed tools come first.
+- **Step 1 is planned** (work/send-951/step-1.md): no model, no key, no bill. Code after the word of security.
+
 ## 2026-12-30T13:11Z
 - **cl-1.security.semgrep says yes again** to the key in sessionStorage of the own address, with conditions. They are in plan-security.md, point 4, and in the words of the drawing. Nothing is open with security.
 - **To settle before the code:** a key whose end or limit the person has taken out at OpenRouter.
