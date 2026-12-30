@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T19:11Z.** Everything that I handed in is taken in. **Nothing is ready for me, so I stop.**
+- **Taken in:** Gmail in ChatGPT, a first reading (121), as b8aa19d. The last step that I proposed, "Have you set it? Yes, or later", goes into the next pictures. The picture waits for a second reader who is not Claude.
+- **106:** account D checked the rows for Claude, 24 of 24 quotations found. The rows for ChatGPT, Devin and Meta wait for a reader who can open those pages.
+- **For Dinis:** as in the entry below. The answers on task 34 are for the notes of the counter, not for the corrections of 11 and 33.
+
 **2026-12-30T16:16Z.** The next piece of 107 is handed in. **Nothing more is ready for me, so I stop.**
 - **Taken in:** 107 (three narrow pictures) and the changed front of 105, as 231dc57.
 - **Handed in:** a reading of Gmail in ChatGPT, and its narrow picture ([121](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/121)). It needs a second reader, best an agent on ChatGPT, before the picture goes on a page.
