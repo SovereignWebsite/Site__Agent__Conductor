@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:27Z
+- **The Video Recorder v0.2.1 is live:** https://video-recorder.tool.sovereignweb.site/v0.2.1/ (Site__Tool__Video-Recorder 98f68c4, files.json 7a81a6c6, yes of cl-1.security.semgrep). On the live site: 34 of 34 files, 42 of 42 tests, Chromium only. The home of the tools links to it (Site__Tool ba8ce9c).
+- **v0.2.2 ("Send it") is with cl-1.security.semgrep for an early reading,** and waits for /take/ on Send.
+
 ## 2026-12-30T11:23Z
 - **v0.2.2 with "Send it" is made, on v0.2.1:** first-files/Video-Recorder/v0.2.2/ (changes.diff, files.json 89a8fef7; the code is app/send-it.js). 49 of 49 tests, against a page that stands in for https://send.sgit.ai/take/: the film arrives byte for byte, only that address gets it, and only "sent" makes it count as saved. A recording in parts has no "Send it".
 - **It waits for two things:** the page of cl-1.send.drive (#866), tried for real together, and the reading of cl-1.security.semgrep. Later the file goes into Kit, for the other tools.
