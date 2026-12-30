@@ -1,0 +1,227 @@
+From 14be1793611d704f405f7b8ec1f572ffe076eab8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:09:00 +0000
+Subject: [PATCH] Ask Send: the second form of the panel, and a search that can
+ say nothing (#951)
+
+Only the difference to what v0.2.65 joined: another page may open by itself, never with
+something unsent; the keyboard as cg-2.send.conductor described it; and the search now says
+that no page says this, instead of offering an answer for one small word in common.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/test_ask.mjs             |  3 ++-
+ tests/test_ask_panel.mjs       | 21 ++++++++++++++-------
+ website/assets/ask/answers.mjs |  2 +-
+ website/assets/ask/find.mjs    |  5 ++++-
+ website/assets/ask/panel.css   |  4 ++++
+ website/assets/ask/panel.mjs   | 16 ++++++++--------
+ website/assets/ask/tools.mjs   |  4 ++--
+ 7 files changed, 35 insertions(+), 20 deletions(-)
+
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index 04fb7943..a8edeb92 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -42,12 +42,13 @@ describe('Ask Send: who may do what', () => {
+         for (const input of [{ place: 'toString' }, { place: '#drop' }, { place: 'two-ways' }, {}, [], { place: 'choose-a-file', and: 'more' }]) assert.equal(ok({ name: 'page.show', input }), 'input', JSON.stringify(input))
+         for (const words of ['', '  ', 'x'.repeat(301), 5]) assert.equal(ok({ name: 'docs.search', input: { words } }), 'input'); assert.equal(ok({ name: 'files.read', input: {} }), 'unknown'); assert.equal(ok(null), 'unknown')
+     })
+-    test('another page opens only when a person pressed', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) })
++    test('another page of the list may open by itself, and a tool of the kind press waits for a person', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), undefined); const t = TOOLS.find(t => t.name === 'page.go'), was = t.kind; try { t.kind = 'press'; assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) } finally { t.kind = was } })
+     test('a typed tool is a call, and a question is not', () => { assert.deepEqual(typed('/docs.search my photo'), { name: 'docs.search', input: { words: 'my photo' } }); assert.deepEqual(typed('/page.look'), { name: 'page.look', input: {} }); assert.equal(ok(typed('/page.look now')), 'input'); assert.equal(typed('Where is /sent/ ?'), null); assert.equal(typed('/sent/'), null) })
+     test('what was done here is said with words of ours alone', () => { for (const x of Object.values(DID)) for (const l of LANGS) assert.ok(x[l]) })
+ })
+ describe('Ask Send: the search', () => {
+     test('a ready question finds its own answer first, in both languages', () => { for (const a of ANSWERS) for (const l of LANGS) assert.equal(find(a.q[l], l)[0]?.answer, a.id, `${a.id} ${l}`) })
+     test('words that our pages do not use find the page all the same', () => { for (const [q, l, id] of [['how much money is it', 'en', 'price'], ['remove the gps location', 'en', 'photo-place'], ['quanto dinheiro', 'pt', 'price'], ['localizacao da fotografia', 'pt', 'photo-place']]) assert.ok(find(q, l).some(h => h.answer === id), q) })
++    test('one small word in common is not an answer', () => { for (const [q, l] of [['It says "Not signed". What does that mean, and should I worry?', 'en'], ['How long does it work? Can they still open it next month?', 'en'], ['My card says "You". How do I put my own name on it?', 'en']]) assert.deepEqual(find(q, l), [], q); assert.equal(find('I want to give somebody a password. What is the best way?', 'en')[0].answer, 'password') })
+     test('what no page says finds nothing, and at most three things are found', () => { for (const q of ['giraffe', 'x', '???', 'the of and']) assert.deepEqual(find(q, 'en'), [], q); for (const a of ANSWERS) assert.ok(find(a.q.en, 'en').length <= 3) })
+ })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 5630e99d..acd7b144 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -28,20 +28,27 @@ describe('Ask Send in the drawer', () => {
+         const { v, page, panel } = await opened(), asked = []; await panel.locator('.act').waitFor(); page.on('request', r => asked.push(r.url())); await type(panel, 'how much money is it'); await settled(panel); await press(panel, 'What does it cost? Do I need an account?'); await settled(panel); assert.deepEqual(asked, [])
+         await page.click('#fb-tab'); assert.ok(await page.isHidden(PANEL)); assert.ok(await page.isVisible('#fb-pane iframe:not(.ask-frame)')); await page.keyboard.press('ArrowRight'); assert.ok(await page.isVisible(PANEL)); assert.match(await panel.locator('.log').innerText(), /free\*, up to 20 MB/, 'what stood there is still there'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+-    test('a typed tool runs, one that is off or needs a press does not, and what no page says is told', async () => {
++    test('a typed tool runs, one that is off does not, and what no page says is told; a typed page opens by itself, with a way to it when something is unsent', async () => {
+         const { v, page, panel } = await opened(); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /Send\. Nothing was made on this page yet\. the box for a file, the box for a secret/)
+-        await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page opens without a press'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor()
+         await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); await page.waitForFunction(() => localStorage.getItem('send.sgit.ai.ask-off')?.includes('page.look')); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /This is switched off/)
+         await type(panel, '/files.read'); await settled(panel); assert.match(await last(panel).innerText(), /no such tool/); await type(panel, 'giraffe'); await settled(panel); assert.match(await last(panel).innerText(), /No page of ours says this/)
+-        await type(panel, '/debug.read'); await settled(panel); assert.match(await last(panel).innerText(), /Timeline is not switched on/); assert.deepEqual(v.faults, []); await v.context.close()
++        await type(panel, '/debug.read'); await settled(panel); assert.match(await last(panel).innerText(), /Timeline is not switched on/); await type(panel, '/page.go /sent/'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('something that is not sent yet: it asks once more before it leaves the page', async () => {
+         const { v, page, panel } = await opened(); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
+-        await press(panel, 'Where do I see what I sent?'); await settled(panel); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
++        await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page is left by itself with something unsent'); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('Portuguese: the same answer in the words of the Portuguese page, and it leads to that page', async () => {
+         const { v, page, panel } = await opened('/pt/send/'); await press(panel, 'Onde vejo o que enviei?'); await settled(panel); assert.match(await last(panel).innerText(), /A lista fica aqui/); await press(panel, 'Abrir O que enviaste'); await page.waitForURL(M.origin + '/pt/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('by keyboard: the focus never moves by itself, one short word says that the answer is there, Tab leads to it, and Escape stops before it closes', async () => {
++        const { v, page, panel } = await opened(), frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), at = () => frame.evaluate(() => document.activeElement.textContent || document.activeElement.tagName)
++        await frame.evaluate(() => { globalThis.said = []; new MutationObserver(() => said.push(document.querySelector('[role=status]').textContent)).observe(document.querySelector('[role=status]'), { childList: true, characterData: true, subtree: true }) })
++        await panel.locator('.first .pick').first().focus(); await page.keyboard.press('Enter'); await settled(panel); assert.equal(await at(), 'Where do I see what I sent?', 'the focus is on the button that was pressed'); assert.deepEqual((await frame.evaluate(() => said)).slice(-1), ['The answer is there. Choose Read answer.']); assert.ok((await frame.evaluate(() => said)).length <= 2)
++        await panel.locator('.act').focus(); await page.keyboard.press('Tab'); assert.equal(await at(), 'Read answer'); assert.ok((await panel.locator('.read').boundingBox()).height >= 40, 'seen when it has the focus'); await page.keyboard.press('Enter'); assert.equal(await frame.evaluate(() => document.activeElement.className), 'asked')
++        await frame.evaluate(() => { MessagePort.prototype.postMessage = new Proxy(MessagePort.prototype.postMessage, { apply: (f, port, [m]) => m.call ? undefined : Reflect.apply(f, port, [m]) }) }); await type(panel, '/page.look'); await panel.locator('.act', { hasText: 'Stop' }).waitFor(); await page.keyboard.press('Escape'); await settled(panel); assert.ok(await page.isVisible('#fb-pane'), 'Escape stops first'); assert.match(await panel.locator('.log').innerText(), /Stopped\. The steps with a tick are done/)
++        await page.keyboard.press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+ })
+ describe('Ask Send: what security asked for', () => {
+     test('the frame is in a sandbox that allows scripts alone: it reads nothing of the page or its storage, and its policy refuses every address', async () => {
+@@ -66,11 +73,11 @@ describe('Ask Send: what security asked for', () => {
+         await page.route('**/ask/panel.htm', r => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>silent</title>' })); await go(page, '/send/'); await page.click('#fb-button', { timeout: WAIT }); await page.click('#ask-tab', { timeout: WAIT }); await page.waitForSelector(PANEL, { state: 'attached', timeout: WAIT }); await page.waitForTimeout(500); await page.evaluate(() => { ports = 0 })
+         await page.evaluate(() => { postMessage('ask-ready', '*'); const f = document.createElement('iframe'); f.setAttribute('sandbox', 'allow-scripts'); f.src = '/ask/panel.htm?other'; document.body.append(f) }); await page.unroute('**/ask/panel.htm'); await page.waitForTimeout(1500); assert.equal(await page.evaluate(() => ports), 0); await v.context.close()
+     })
+-    test('a call that is made up in the frame is refused by the page: another address, another place, no press, a kind that is not there', async () => {
++    test('a call that is made up in the frame is refused by the page: another address, another place, a kind that is not there', async () => {
+         const { v, page } = await opened(); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')), at = page.url()
+         await page.evaluate(() => { globalThis.answers = []; const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { answers.push(m); return was.call(this, m, ...a) } })
+-        await frame.evaluate(() => { const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { if (m.call?.name === 'page.look') for (const [i, c] of [{ name: 'page.go', input: { page: 'https://example.com/' }, pressed: true }, { name: 'page.go', input: { page: '/sent/' } }, { name: 'page.show', input: { place: '#file' } }, { name: 'files.read', input: {} }, null, 'x'].entries()) was.call(this, { id: 900 + i, call: c }); return was.call(this, m, ...a) } })
+-        const panel = page.frameLocator(PANEL); await type(panel, '/page.look'); await settled(panel); const said = (await page.evaluate(() => answers)).filter(a => a.id >= 900); assert.deepEqual(said.map(a => a.no), ['input', 'press', 'input', 'unknown', 'unknown']); assert.ok(said.every(a => !a.came)); await page.waitForTimeout(200); assert.equal(page.url(), at); await v.context.close()
++        await frame.evaluate(() => { const was = MessagePort.prototype.postMessage; MessagePort.prototype.postMessage = function (m, ...a) { if (m.call?.name === 'page.look') for (const [i, c] of [{ name: 'page.go', input: { page: 'https://example.com/' }, pressed: true }, { name: 'page.go', input: { page: '/secret/' } }, { name: 'page.show', input: { place: '#file' } }, { name: 'files.read', input: {} }, null, 'x'].entries()) was.call(this, { id: 900 + i, call: c }); return was.call(this, m, ...a) } })
++        const panel = page.frameLocator(PANEL); await type(panel, '/page.look'); await settled(panel); const said = (await page.evaluate(() => answers)).filter(a => a.id >= 900); assert.deepEqual(said.map(a => a.no), ['input', 'input', 'input', 'unknown', 'unknown']); assert.ok(said.every(a => !a.came)); await page.waitForTimeout(200); assert.equal(page.url(), at); await v.context.close()
+     })
+     test('no panel on a closed page, on Admin, or where feedback is not set up', async () => {
+         const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await go(page, '/send/'); await page.waitForTimeout(400); assert.equal(await page.locator('#fb-button').count(), 0); assert.ok(!(await page.evaluate(() => performance.getEntriesByType('resource').map(r => r.name).join())).includes('/ask/'), 'nothing of it is loaded')
+diff --git a/website/assets/ask/answers.mjs b/website/assets/ask/answers.mjs
+index 9b3108db..1df9f0ec 100644
+--- a/website/assets/ask/answers.mjs
++++ b/website/assets/ask/answers.mjs
+@@ -28,7 +28,7 @@ export const ANSWERS = [
+         says: { en: ['One permission, and no more: the files that were made with this sign-in. Send cannot see the rest of your Drive'], pt: ['Uma só autorização, e mais nada: os ficheiros que foram feitos com esta entrada. O Send não consegue ver o resto do teu Drive'] } },
+     { id: 'photo-place', page: '/tools/photo-data/', on: ['/send/'], q: { en: 'Does my photo still say where it was taken?', pt: 'A minha fotografia ainda diz onde foi tirada?' }, more: { en: 'location place gps hidden data remove', pt: 'localização local gps dados escondidos tirar' },
+         says: { en: ['When you send a photo with Send, this is taken off by itself, before the photo is encrypted. You can still choose to send it as it is.'], pt: ['Quando envias uma fotografia com o Send, tudo isto sai sozinho, antes de a fotografia ser encriptada. Podes na mesma escolher enviá-la como está.'] } },
+-    { id: 'password', page: '/use-cases/send-a-password/', on: ['/', '/send/'], q: { en: 'How do I send a password?', pt: 'Como envio uma palavra-passe?' }, more: { en: 'secret wifi login code pin', pt: 'segredo wifi código pin' },
++    { id: 'password', page: '/use-cases/send-a-password/', on: ['/', '/send/'], q: { en: 'How do I send a password?', pt: 'Como envio uma palavra-passe?' }, more: { en: 'secret wifi login code pin give best way', pt: 'segredo wifi código pin' },
+         says: { en: ['Put it in a picture, and send the picture in a chat that only the right person reads. Whoever has it can read the password.'], pt: ['Põe-na dentro de uma imagem, e envia a imagem num chat que só a pessoa certa lê. Quem a tiver consegue ler a palavra-passe.'] } },
+     { id: 'numbers-differ', page: '/learn/security/', on: ['/learn/security/'], q: { en: 'We compared the numbers, and they are not the same. What now?', pt: 'Comparámos os números, e não são iguais. E agora?' }, more: { en: 'different key contact check compare', pt: 'diferente chave contacto comparar' },
+         says: { en: ['Compare it on a call: if it differs, stop. Somebody may have changed a key on the way, or one of you has made a new key, and then you swap again.'], pt: ['Comparem-no numa chamada: se for diferente, parem. Alguém pode ter mudado uma chave pelo caminho, ou um de vocês fez uma chave nova, e então trocam outra vez.'] } },
+diff --git a/website/assets/ask/find.mjs b/website/assets/ask/find.mjs
+index d0e34193..ce18a38b 100644
+--- a/website/assets/ask/find.mjs
++++ b/website/assets/ask/find.mjs
+@@ -8,12 +8,15 @@ const flat = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+ /** The words of a text without the small ones, cut to six letters, so that "encrypted" and "encrypts" are one word. */
+ export const words = (text, lang) => { const small = new Set(SMALL[lang].split(' ')); return [...new Set((flat(text).match(/[a-z0-9£]+/g) ?? []).filter(w => w.length > 1 && !small.has(w)).map(w => w.slice(0, 6)))] }
+ const same = (a, b) => a === b || a.length > 3 && b.startsWith(a) || b.length > 3 && a.startsWith(b)
++/** How much of a question has to be there, of 1. Below it we say that no page says this: one small word in common ("it says", "my phone") is no answer. Of cl-2.send.conductor's thirty questions, six without an answer of ours fell away with it in English, and none that had the right one first. */
++const FITS = 0.2
+ /** Up to three: { answer } or { page }, the best first. [] when no word fits: then the panel says that no page says this. */
+ export function find(text, lang) {
+     const asked = words(text, lang); if (!asked.length) return []
+     const all = [...ANSWERS.map(a => ({ hit: { answer: a.id }, page: a.page, strong: words(a.q[lang], lang), weak: words(`${a.more[lang]} ${a.says[lang].join(' ')}`, lang) })), ...Object.entries(PAGES).map(([page, p]) => ({ hit: { page }, page, strong: words(p[lang], lang), weak: [] }))]
+     const rare = w => Math.log(1 + all.length / (1 + all.filter(x => [...x.strong, ...x.weak].some(y => same(w, y))).length))
+-    const ranked = all.map(x => ({ ...x, n: asked.reduce((n, w) => n + (x.strong.some(y => same(w, y)) ? 2 : x.weak.some(y => same(w, y)) ? 1 : 0) * rare(w), 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n), out = []
++    const least = FITS * 2 * asked.reduce((n, w) => n + rare(w), 0)
++    const ranked = all.map(x => ({ ...x, n: asked.reduce((n, w) => n + (x.strong.some(y => same(w, y)) ? 2 : x.weak.some(y => same(w, y)) ? 1 : 0) * rare(w), 0) })).filter(x => x.n > 0 && x.n >= least).sort((a, b) => b.n - a.n), out = []
+     for (const x of ranked) if (out.length < 3 && x.n >= ranked[0].n / 3 && !(x.hit.page && out.some(o => o.page === x.page))) out.push(x)
+     return out.map(x => x.hit)
+ }
+diff --git a/website/assets/ask/panel.css b/website/assets/ask/panel.css
+index fb572ac2..fc4b09ac 100644
+--- a/website/assets/ask/panel.css
++++ b/website/assets/ask/panel.css
+@@ -10,6 +10,7 @@ button, input { font: inherit; }
+ .log { display: flex; flex-direction: column; gap: 14px; overflow: auto; overscroll-behavior: contain; padding: 14px 16px; }
+ .log > * { flex: none; }
+ .low { color: var(--sg-text-muted); font-size: .9rem; }
++h2.asked { font-size: 1rem; font-weight: 400; }
+ .asked { align-self: flex-end; background: var(--sg-tint); border-radius: 16px 16px 4px 16px; color: var(--sg-text-heading); max-width: 90%; overflow-wrap: anywhere; padding: 10px 14px; }
+ .box { display: grid; gap: 10px; justify-items: start; overflow-wrap: anywhere; }
+ .ready { display: grid; gap: 8px; width: 100%; }
+@@ -35,3 +36,6 @@ summary { cursor: pointer; min-height: 28px; padding: 3px 0; }
+ .line p { flex: 1; min-width: 0; overflow: hidden; }
+ .vh { clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
+ .tall { padding: 8px 12px; }
++/* beside Search, for the keyboard: it is seen when it has the focus */
++.ask { position: relative; }
++.read:not(:focus) { clip-path: inset(50%); height: 1px; min-height: 0; overflow: hidden; padding: 0; position: absolute; width: 1px; }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index e4340421..e1b4a68a 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -7,11 +7,11 @@ import { PAGES, PLACES, DID, TOOLS, may, listed, typed } from './tools.mjs'
+ import { find } from './find.mjs'
+ const WORDS = {
+     en: { title: 'What do you want to know?', lead: 'Press a question, or search the pages of Send. Nothing leaves your browser.', box: 'Search the pages of Send', search: 'Search', stop: 'Stop', open: p => `Open ${p}`, closed: 'That page is closed: it reaches no server, and so I cannot come along. Read this first.', from: p => `From our page ${p}, word for word.`,
+-        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', whole: 'Whole screen', half: 'Smaller, to see the page', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
++        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, working: 'Looking. Stop is there.', ready: 'The answer is there. Choose Read answer.', read: 'Read answer', answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', whole: 'Whole screen', half: 'Smaller, to see the page', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
+         asked: 'Asked for', came: 'Came back', nothing: 'nothing more', stopped: 'Stopped. The steps with a tick are done, and nothing after them.', late: 'The page did not answer.', anyway: 'Something on this page is not sent yet. If you go, it may be lost.', leave: 'Go all the same', stay: 'Stay here', recorder: ['The Timeline is not switched on, so nothing is written down.', r => `${r.requests} requests, ${r.failed} failed, ${r.faults} errors. The longest took ${(r.longest / 1000).toFixed(1)} s.`],
+         no: { unknown: 'There is no such tool.', off: 'This is switched off.', page: 'This does not work on this page.', input: 'It needs something else. For example: /docs.search photo', press: 'Another page opens only when you press.', hidden: 'That part does not show just now.' } },
+     pt: { title: 'O que queres saber?', lead: 'Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.', box: 'Procurar nas páginas do Send', search: 'Procurar', stop: 'Parar', open: p => `Abrir ${p}`, closed: 'Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.', from: p => `Da nossa página ${p}, palavra por palavra.`,
+-        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
++        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, working: 'A procurar. Podes parar.', ready: 'A resposta está aí. Escolhe Ler resposta.', read: 'Ler resposta', answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
+         asked: 'Pediu', came: 'Veio', nothing: 'mais nada', stopped: 'Parado. Os passos com um visto estão feitos, e nada depois deles.', late: 'A página não respondeu.', anyway: 'Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.', leave: 'Sair mesmo assim', stay: 'Ficar aqui', recorder: ['A Linha do tempo não está ligada, por isso nada fica registado.', r => `${r.requests} pedidos, ${r.failed} falharam, ${r.faults} erros. O mais longo demorou ${(r.longest / 1000).toFixed(1).replace('.', ',')} s.`],
+         no: { unknown: 'Essa ferramenta não existe.', off: 'Isto está desligado.', page: 'Isto não funciona nesta página.', input: 'Precisa de outra coisa. Por exemplo: /docs.search fotografia', press: 'Outra página só abre quando carregas.', hidden: 'Essa parte não se vê agora.' } },
+ }
+@@ -38,8 +38,8 @@ async function step(steps, call, { work, from, me } = {}) {
+     li.replaceChildren(el('details', {}, el('summary', { textContent: tool?.says[lang] ?? call.name }), el('p', {}, `${T.asked}: `, el('code', { textContent: `${call.name} { ${asText(call.input ?? {})} }` }), el('br'), `${T.came}: ${text}`)))
+     return { ...r, found, text }
+ }
+-const begin = q => { const me = ++run; busy = true; draw(); log.querySelector('.first')?.remove(); const asked = el('p', { className: 'asked', textContent: q }), steps = el('ol', { className: 'steps' }), box = el('div', { className: 'box' }, steps); log.append(asked, box); return { me, asked, steps, box } }
+-const done = ({ me, asked, box }, ...more) => { if (me !== run) return; busy = false; box.append(...more); draw(); asked.scrollIntoView({ block: 'start' }); say(more.map(x => x.textContent).join(' ').slice(0, 400)) }
++const begin = q => { const me = ++run; busy = true; draw(); foot.querySelector('.read').hidden = true; say(T.working); const asked = el('h2', { className: 'asked', textContent: q, tabIndex: -1 }), steps = el('ol', { className: 'steps' }), box = el('div', { className: 'box' }, steps); log.append(asked, box); return { me, asked, steps, box } }
++const done = ({ me, asked, box }, ...more) => { if (me !== run) return; busy = false; box.append(...more); draw(); asked.scrollIntoView({ block: 'start' }); const read = foot.querySelector('.read'); read.hidden = false; read.onclick = () => asked.focus(); say(T.ready) }          // one short announcement, and the focus stays where it is (cg-2.send.conductor, #951, part 7)
+ 
+ /** The button that leads to a page. The person presses, each time; when something is not sent yet, it asks once more. */
+ function way(to, from) {
+@@ -61,10 +61,10 @@ async function search(q) { const b = begin(q), r = await step(b.steps, { name: '
+ async function tool(call, q) {
+     if (call.name === 'docs.search' && !may(call, { page, off }).no) return search(call.input.words); if (call.name === 'docs.read' && !may(call, { page, off }).no) return answer(ANSWERS.find(a => a.id === call.input.answer))
+     const b = begin(q ?? T.show(place(call.input.place))), r = await step(b.steps, call, { me: b.me })
+-    if (r.no === 'press' && PAGES[call.input?.page]) return done(b, way(call.input.page)); if (call.name === 'page.show' && r.came) { line = T.shown(place(call.input.place)); undo = true; draw() } done(b, el('p', { textContent: r.text ?? '' }))
++    if (r.no === 'unsent') return done(b, el('p', { textContent: T.anyway }), way(call.input.page)); if (call.name === 'page.show' && r.came) { line = T.shown(place(call.input.place)); undo = true; draw() } done(b, el('p', { textContent: r.text ?? '' }))
+ }
+ const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; const call = typed(q); call ? tool(call, q) : search(q) }
+-const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped); foot.querySelector('input').focus() }
++const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
+ 
+ /** The foot is drawn once, and then changed in place, so that what somebody writes and the cursor stay. */
+ function draw() {
+@@ -73,7 +73,7 @@ function draw() {
+     if (!foot.firstChild) {
+         const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.box); box.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
+         const act = button('go act', T.search, () => busy ? stop() : send(box)), tall = button('pick tall', '', () => port.postMessage({ size: size === 'whole' ? 'half' : 'whole' }))
+-        foot.append(el('div', { className: 'ask' }, box, act, tall), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
++        foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true }), tall), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
+     }
+     foot.querySelector('.act').textContent = busy ? T.stop : T.search; const tall = foot.querySelector('.tall'); tall.hidden = size === 'beside'; tall.textContent = size === 'whole' ? '\u2304' : '\u2303'; tall.setAttribute('aria-label', size === 'whole' ? T.half : T.whole)
+     const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('label', { className: 'tick' }, i, el('span', {}, t.says[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+@@ -89,4 +89,4 @@ function hear({ data: m }) {
+ }
+ const ready = () => { if (port) return; parent.postMessage('ask-ready', '*'); setTimeout(ready, 200) }          // again until the page has heard it: it listens only after the frame has loaded
+ addEventListener('message', e => { if (port || e.source !== parent || e.data !== 'ask-port' || !e.ports[0]) return; port = e.ports[0]; port.onmessage = hear })
+-addEventListener('keydown', e => { if (e.key === 'Escape' && port) port.postMessage({ close: 1 }) }); addEventListener('load', ready)
++addEventListener('keydown', e => { if (e.key === 'Escape' && port) busy ? stop() : port.postMessage({ close: 1 }) }); addEventListener('load', ready)
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index b291ae6b..ff21dec7 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -1,6 +1,6 @@
+ /* tools.mjs: the tools of Ask Send as data (Issues__Send #933, #951, step 1): the panel, the page beside it, the tests, and later a model read this one list.
+  *
+- * kind: read (it runs), undo (it runs, and can be undone), press (the person presses, each time). leaves: what goes out of the browser. In step 1 nothing does.
++ * kind: read (it runs), undo (it runs, and can be undone), press (the person presses, each time: none yet). Another page opens by itself when nothing is unsent (Dinis, 30 December 2026). leaves: what goes out of the browser. In step 1 nothing does.
+  * The page asks may() again before each call: a tool that is off, or that is not for this page, is refused there, and not only hidden in the panel.
+  * What the page answers is always made of this list: an entry of PLACES or DID, never what stands on the page, a file, a name or what somebody typed (cl-1.security.semgrep, 30 December 2026). */
+ import { ANSWERS } from './answers.mjs'
+@@ -28,7 +28,7 @@ export const TOOLS = [
+     { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: { en: 'Read what our page says', pt: 'Leu o que diz a nossa página' } },
+     { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: { en: 'Looked at this page', pt: 'Viu esta página' } },
+     { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: { en: 'Showed where it is', pt: 'Mostrou onde está' } },
+-    { name: 'page.go', kind: 'press', input: { page: Object.keys(PAGES) }, leaves: NONE, says: { en: 'Opened another page', pt: 'Abriu outra página' } },
++    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: { en: 'Opened another page', pt: 'Abriu outra página' } },
+     { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: { en: 'Read what the Timeline wrote down', pt: 'Leu o que a Linha do tempo registou' } },
+ ]
+ const own = (o, k) => typeof k === 'string' && Object.hasOwn(o, k)
+-- 
+2.43.0
+

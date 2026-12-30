@@ -1,19 +1,20 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T14:45Z",
+ "checked_at": "2026-12-30T15:07Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.63 go live? It is ready",
+   "title": "May v0.2.64 go live, with v0.2.63 inside it? It is ready",
    "context": [
     "Every picture for a file says what is inside, also for a small file inside the picture. A message with a file for a contact is signed, and Open says who signed it. The folder with the bar for our other sites.",
-    "Its tests are green (run 52770972148) and security has read it. After it comes v0.2.64, which repairs a live fault: whoever only looked at Keys is not offered a persona any more."
+    "v0.2.64 adds a line with a file, what is safe to open, and two repairs of what is live: a persona for whoever only looked at Keys, and messages with a file through our server.",
+    "All tests are green (run 52772909996), and security has read this exact version."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "The new picture for everybody who has no account.",
-   "say": "Release v0.2.63 then.",
+   "say": "Release v0.2.64.",
    "issues": [
     935,
     882,
@@ -100,22 +101,6 @@
    "say": "Take the draft. (Or in your words.)",
    "issues": [
     951
-   ]
-  },
-  {
-   "agent": "cl-1.send.llm",
-   "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-   "title": "Ask Send: an address of its own, and whose key",
-   "context": [
-    "The drawing: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html",
-    "The address: security advises one of its own, such as ask.send.sgit.ai. Then the model can never reach personas, keys or contacts.",
-    "Whose key and whose bill: my advice is that each person brings their own key of OpenRouter, kept in their own browser. You are the first user, and the only one at the start."
-   ],
-   "why": "A new address, and money.",
-   "unlocks": "The build of Ask Send.",
-   "say": "Its own address, and everybody brings their own key.",
-   "issues": [
-    933
    ]
   },
   {
@@ -264,6 +249,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.llm",
+   "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
+   "when": "2026-12-30 14:49 UTC",
+   "text": "Ask Send gets its own address, ask.send.sgit.ai. For now it is for Dinis, with their own key and bill; names of vaults may go to the model; a page may open by itself."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

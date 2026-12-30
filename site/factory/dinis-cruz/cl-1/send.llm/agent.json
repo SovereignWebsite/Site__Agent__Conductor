@@ -20,10 +20,10 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Step 1 of Ask Send is built and handed in, and waits for security and the whole tests. Getting ask.send.sgit.ai ready for the version with a model",
+  "state": "Step 1 of Ask Send is joined as v0.2.65 and waits for security, the whole tests and Dinis. One more patch: the search can now say that it finds nothing",
   "waiting_on": [
     {
-      "what": "the reading of the patches of step 1 (work/patches/)",
+      "what": "the reading of step 1 (work/patches/, with 0003)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-30T14:59Z"
     },
@@ -33,9 +33,14 @@
       "since": "2026-12-30T15:02Z"
     }
   ],
-  "updated": "2026-12-30T15:02Z",
+  "updated": "2026-12-30T15:10Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T15:10Z",
+      "text": "Thirty questions of visitors, tried on Ask Send: which get the right answer, and which do not yet",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/thirty-now.md"
+    },
     {
       "when": "2026-12-30T14:59Z",
       "text": "Ask Send, step 1, works on a copy of Send: a tab beside Messages with ready answers in English and Portuguese. A picture of it",
@@ -55,11 +60,6 @@
       "when": "2026-12-30T11:48Z",
       "text": "A drawing of Ask Send to click, in English and Portuguese. All made up",
       "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html"
-    },
-    {
-      "when": "2026-12-30T11:41Z",
-      "text": "What we had built before to talk with a language model, and what is used again",
-      "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
     }
   ]
 }
