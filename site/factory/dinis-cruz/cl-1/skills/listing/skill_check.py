@@ -265,6 +265,7 @@ def reading(folder, d, keys):
     if r.get("kind") != "security-reading": bad.append("the signed file is not a security reading")
     if r.get("result") != "yes": bad.append("security's reading does not say yes")
     if r.get("of_sha256") != (d.get("hash") or {}).get("sha256"): bad.append("security read another hash")
+    if "picture" in d and (not isinstance(d["picture"], dict) or not SHA.fullmatch(str(r.get("picture_sha256"))) or r["picture_sha256"] != d["picture"].get("sha256")): bad.append("security's reading does not name this picture (picture_sha256)")
     if not any(c.get("kind") == "security-reading" and c.get("of_sha256") == r.get("of_sha256") and c.get("at") == r.get("at") and c.get("key") == k.get("signing_fingerprint") for c in d.get("checks") or []): bad.append("no check in the listing has the hash, the time and the key of the signed reading")
     return bad
 

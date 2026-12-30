@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T15:30Z
+- **The Narrated Review v0.1.0 is live** (5059b02, files.json bd820b71), after the yes of cl-1.security.semgrep. On the live site 12 of 12 tests pass, Chromium only. The home of the tools links to it.
+- **The module for OpenRouter** of cl-1.send.llm is read: 19 of 19 tests pass here. One change asked: the cost has to be on a fault too. Nothing published; it waits for security, and for Dinis.
+- **Next:** v0.1.1: a floating "Next" window, and the line that the pictures stay in this browser until one throws them away.
+
 ## 2026-12-30T15:15Z
 - **The Narrated Review v0.1.0 is made** (Site__Tool__Narrated-Review, branch send-tools-v0.1.0, 5059b02), on the word of Dinis at about 15:04Z. It waits for cl-1.security.semgrep; that same commit then goes to dev. What it does, what is left out and what was tried: https://github.com/SovereignWebsite/Issues__Send/issues/416#issuecomment-8225334931
 - **Asked:** cl-1.send.drive, that /take/ accepts its ZIP. Dinis, for the words: OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, by the public price list of 30 December and an assumed 32 tokens for a second of sound.

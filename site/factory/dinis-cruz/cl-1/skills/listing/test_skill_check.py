@@ -131,7 +131,12 @@ class T(unittest.TestCase):
         with open(os.path.join(f, "SKILL.md"), "a") as o: o.write("x")
         self.assertIn("another hash", bad()); shutil.copy(os.path.join(self.d, "SKILL.md"), f); self.assertEqual(bad(), "")
         png, d = self.png(); self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("not there", bad())
-        shutil.copy(png, os.path.join(v, "demo.png")); self.assertEqual(bad(), "")
+        shutil.copy(png, os.path.join(v, "demo.png")); self.assertIn("does not name this picture", bad())      # signed for the skill, and not for the picture
+        self.signed(v, key, picture_sha256="0" * 64); self.assertIn("does not name this picture", bad()); self.signed(v, key, picture_sha256=d["picture"]["sha256"]); self.assertEqual(bad(), "")
+        good = (open(png, "rb").read(), d); other_png, e = self.png(extra=[("files/START-HERE.md", b"another front page")]); shutil.copy(other_png, os.path.join(v, "demo.png"))
+        self.one(status="listed", picture=e["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("does not name this picture", bad())      # the same skill in another picture
+        with open(png, "wb") as o: o.write(good[0])
+        self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); shutil.copy(png, os.path.join(v, "demo.png")); self.assertEqual(bad(), "")
         with open(os.path.join(v, "demo.png"), "ab") as o: o.write(b"x")
         self.assertIn("the picture is not the one", bad()); shutil.copy(png, os.path.join(v, "demo.png"))
         with open(os.path.join(v, "extra.zip"), "w") as o: o.write("x")

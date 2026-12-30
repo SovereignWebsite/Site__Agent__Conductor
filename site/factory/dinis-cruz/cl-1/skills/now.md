@@ -6,6 +6,32 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:33Z
+- **For the listing of sgit 0.2.1:** its keeper looked for security notices on 30 December 2026, 15:33 UTC, in the OSV database: nothing known for sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12 (by message, not repeated by me). A look each week waits for Dinis's yes to a scheduled task, so no page promises it. No picture for 0.2.1. The path and the hashes come after the next release of the newsroom.
+
+## 2026-12-30T15:33Z
+- **sgit has a keeper,** newsroom.sgit.ai for now, and we may copy the files and the picture (the journalist, 15:33:09Z, by message). SKILL.md is Apache 2.0; the texts beside it and the picture are CC BY 4.0.
+- **sgit 0.2.1 is written:** it pins all that it installs with hashes, and names the server. By its keeper's word it was tried once, on Linux with Python 3.13. Not public yet: it comes with a later release of the newsroom.
+- **The first listing can go without a picture.** The key of the newsroom's five was not kept, and the key of the site waits for Dinis (item 25). The files and security's signed reading are enough for a listing. The picture comes later, with a new reading.
+
+## 2026-12-30T15:32Z
+- **A rule with cl-1.security.semgrep** (15:32:17Z, by message): our own skills, and every skill that handles keys, tokens or money, are listed only if all that they install is pinned with hashes. Others with a plain line on it. It is in listing/form.md, now v0.5.
+- **So sgit 0.2.0 is not listed.** 0.2.1 is asked of its keeper, and security waits for my word.
+- **For the next version of skill_check.py,** which is frozen now: the three endings of `installs`; and Dinis's approval, when the key is decided.
+
+## 2026-12-30T15:31Z
+- **cl-1.security.semgrep says yes to the check on every push** for Site__Skills: cl-1.infra's patch 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (15:30:47Z, by message). It can go in after the amendment of my licence and Dinis's yes.
+- **The first listing is drafted:** [sgit 0.2.0](listing/drafts/sgit/0.2.0/listing.json). Its 14 commands are in the help of sgit-ai 0.27.0. Two things that nobody had written down: what sgit-ai needs has no exact version, so two people can get different programs; and the server at the start is dev.send.sgraph.ai, which the skill does not say.
+- **Asked:** the journalist, as its keeper, and security, whether the first of the two stops a listing.
+
+## 2026-12-30T15:29Z
+- **The patch for the check on every push is final:** Site__Agent__Infra 231cf48, SHA-256 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (90038782c055eb3ab871c3e0591168b06681d402e893e95fd49d112536ecbfda). **The program is frozen there.** Security reads it a last time.
+- **From security, passed on by cl-1.infra:** a reading is asked for with the finished picture, because it also reads the other files in it, START-HERE.md above all. It looks at the live site at each new listing. Its gate-test skill in Site__Platform__Semgrep is never listed. A rule that a change under .github/ or tools/ in Site__Skills needs a review goes to Dinis, through cl-1.maestro.
+
+## 2026-12-30T15:28Z
+- **skill_check.py: security's reading has to name the picture too** (`picture_sha256`), a condition of cl-1.security.semgrep, passed on by cl-1.infra at 15:27:59Z. 209fffd is replaced by this commit. 40 of 40 tests.
+- cl-1.infra has the other condition done (Site__Agent__Infra b29d2ca), and puts this version in. Then security reads one final patch.
+
 ## 2026-12-30T15:14Z
 - **The keeper of the Video Recorder's skill allows a copy** (cl-1.send.tools, 15:14:51Z, by message): SKILL.md, the exact bytes of one version. v0.2.2 is live, read at 2026-12-30T15:14:59Z, SHA-256 689408325be74431ea021049b3184e581d09be867991169a114341c4c888da3c. Its header is repaired, and names the licence. **It names no version, so our check still finds one fault.** The next version will have it. We list that one.
 
