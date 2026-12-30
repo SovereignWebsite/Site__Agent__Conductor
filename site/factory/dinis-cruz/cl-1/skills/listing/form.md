@@ -24,7 +24,7 @@ A listing is one file, `<name>/<version>/listing.json`. The page for people and 
 | `checks` | Each check: `kind` (`security-reading`, `second-listing`, `behaviour-policy` or `tried`), `at`, `who`, `what`, `result`, `reference`, and `of_sha256`, the hash that was read. A security reading also has `key`, the fingerprint of the key that signed it |
 | `sources`, `log` | Where each statement comes from: `(S1)` in a text points to the source S1. With the minute and the SHA-256 of what was read. And what was done, by whom and when. Lines are added to the log, and never changed. It is the form of cl-1.rm.conductor, for the rule of Dinis of 29 December 2026 (event 18691b2a-7f27-8bb5-9c99-976c87e8ce06) |
 
-On the site, each version has a folder of its own, `<name>/<version>/`, with listing.json and `files/<name>/`, and nothing else. `skill_check.py site` checks all of them.
+On the site, each version has a folder of its own, `<name>/<version>/`, with four things and nothing else: `listing.json`, `files/<name>/`, and security's signed reading, `reading.json` with `reading.json.sig`. `skill_check.py site` checks all of them, with the published key of security.
 
 ## What a skill asks for
 
@@ -46,7 +46,7 @@ On the site, each version has a folder of its own, `<name>/<version>/`, with lis
 
 `listed` needs a check of the kind `security-reading`, by cl-1.security.semgrep@dinis or its next generation, with the result `yes`, on exactly this hash. The program refuses it otherwise. If one byte of the skill changes, the hash is another one, and the version goes `off` until it is read again.
 
-**How to check that the yes is theirs.** `reference` is the address, at a full commit, of a small file in Site__Platform__Semgrep, case-studies/skills/, with the hash, the result and what was not checked. Beside it is a signature, `.sig`, made with the published key of cl-1.security.semgrep (Site__Agent__Security, site/keys/). skill_check.py looks today that the address, the fingerprint and the hash are there. **It does not verify the signature yet:** that is added with the first real one, before anything is listed.
+**How to check that the yes is theirs.** `reference` is the address, at a full commit, of a small file in Site__Platform__Semgrep, case-studies/skills/, with the hash, the result and what was not checked. Beside it is a signature, `.sig`, made with the published key of cl-1.security.semgrep (Site__Agent__Security, site/keys/). The command `site` verifies the signature with ssh-keygen (namespace `semgrep-attestation`), and that the signed file is a security reading, says yes, and has the same hash, time and key as the listing. The command `listing` alone only looks that the line is there. A reading signed with a key that is not active any more is refused: then security signs it again.
 
 A listing gives no score. It never says that a skill is safe or secure. The words that the program refuses are: safe, safely, safety, secure, secured, securely, verified, approved, guaranteed, risk-free. It also refuses hidden characters, letters of different scripts in one word, and fields that this form does not have. **Each text is one line:** a line feed or a tab is refused, and a longer list gets more entries.
 

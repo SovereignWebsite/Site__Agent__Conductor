@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Reads a skill as text and says what it is made of, what is wrong with its files, and what it seems to ask for.
-It never runs, imports or installs anything of the skill, and uses no network. Needs Python 3.9 and PyYAML. Apache 2.0.
+It never runs, imports or installs anything of the skill, and uses no network. Needs Python 3.9 and PyYAML, and for `site` ssh-keygen too. Apache 2.0.
 
   python3 -I skill_check.py hash    <skill folder>                     the list of files, and the one hash
   python3 -I skill_check.py check   <skill folder> [--json]            the faults, and what was seen
   python3 -I skill_check.py listing <listing.json> [<skill folder>]    is the listing complete, and does it fit the files
-  python3 -I skill_check.py site    <folder with the skills of the site>  every skill that the site serves; one fault stops the push
+  python3 -I skill_check.py site    <folder of the skills> <folder of the keys>   every skill that the site serves; one fault stops the push
 
 What it sees are patterns in a text: a lower bound. No fault found means only that no fault was found."""
-import datetime, hashlib, json, os, re, stat, sys, unicodedata
+import hashlib, json, os, re, stat, subprocess, sys, tempfile, unicodedata
 
 METHOD = "skill-hash/1"
 NO_LICENCE, NO_VERSION = "the header names no licence", "the header names no version (metadata: version)"
@@ -242,8 +242,33 @@ def listing(path, folder=None):
     return d, bad
 
 
-def site(root):
-    """root/<name>/<version>/ has listing.json and files/<name>/, and nothing else. Only what is listed may be there."""
+READS, SPACE = "cl-1.security.semgrep@dinis", "semgrep-attestation"
+PARTS = ("listing.json", "files", "reading.json", "reading.json.sig")
+
+
+def reading(folder, d, keys):
+    """Is reading.json signed by the key of cl-1.security.semgrep, and is it a yes to the hash of this listing? Gives the faults."""
+    try:
+        with open(os.path.join(keys, "cl-1.security.semgrep.json"), encoding="utf-8") as f: k = json.load(f, object_pairs_hook=once)
+        with open(os.path.join(folder, "reading.json"), "rb") as f: raw = f.read()
+        r = json.loads(raw.decode("utf-8"), object_pairs_hook=once)
+        if k.get("agent") != READS or k.get("status") != "active" or not re.fullmatch(r"ecdsa-sha2-nistp256 [A-Za-z0-9+/]+={0,2}", str(k.get("ssh"))): return ["the key of security is not the active one"]
+        with tempfile.TemporaryDirectory() as t:
+            allowed = os.path.join(t, "allowed")
+            with open(allowed, "w", encoding="utf-8") as f: f.write(f'{READS} namespaces="{SPACE}" {k["ssh"]}\n')
+            p = subprocess.run(["ssh-keygen", "-Y", "verify", "-f", allowed, "-I", READS, "-n", SPACE, "-s", os.path.join(folder, "reading.json.sig")], input=raw, capture_output=True, timeout=20)
+        if p.returncode != 0: return ["the signature of security's reading does not fit"]
+    except (OSError, ValueError, AttributeError, subprocess.SubprocessError) as e: return [f"security's reading cannot be verified: {e}"]
+    bad = []
+    if r.get("kind") != "security-reading": bad.append("the signed file is not a security reading")
+    if r.get("result") != "yes": bad.append("security's reading does not say yes")
+    if r.get("of_sha256") != (d.get("hash") or {}).get("sha256"): bad.append("security read another hash")
+    if not any(c.get("kind") == "security-reading" and c.get("of_sha256") == r.get("of_sha256") and c.get("at") == r.get("at") and c.get("key") == k.get("signing_fingerprint") for c in d.get("checks") or []): bad.append("no check in the listing has the hash, the time and the key of the signed reading")
+    return bad
+
+
+def site(root, keys):
+    """root/<name>/<version>/ has listing.json, files/<name>/, and security's reading.json with its .sig, and nothing else."""
     bad, seen = [], 0
     if os.path.islink(root) or not os.path.isdir(root): return [f"not a folder: {root}"], 0
     def inside(p, want=None):
@@ -251,29 +276,29 @@ def site(root):
             full = os.path.join(p, n)
             if os.path.islink(full): bad.append(f"a link: {full}")
             elif want is not None and n not in want: bad.append(f"not of a listing: {full}")
-            elif os.path.isdir(full) == (n == "listing.json" and want is not None): bad.append(f"not where it belongs: {full}")
+            elif os.path.isdir(full) == (want is not None and n != "files"): bad.append(f"not where it belongs: {full}")
             else: yield n, full
     for name, a in inside(root):
         for version, b in inside(a):
-            there = dict(inside(b, ("listing.json", "files"))); seen += 1; at = f"{name}/{version}"
-            if set(there) != {"listing.json", "files"}: bad.append(f"{at}: it needs listing.json and files, a listing that is only a link is not served yet"); continue
+            there = dict(inside(b, PARTS)); seen += 1; at = f"{name}/{version}"
+            if set(there) != set(PARTS): bad.append(f"{at}: it needs {', '.join(PARTS)}. A listing that is only a link is not served yet"); continue
             if [n for n, _ in inside(there["files"])] != [name]: bad.append(f"{at}: files has to hold one folder, {name}"); continue
             try: d, faults = listing(there["listing.json"], os.path.join(there["files"], name))
             except (OSError, ValueError, TypeError, AttributeError, KeyError, RecursionError) as e: bad.append(f"{at}: the listing cannot be read: {e}"); continue
             if d.get("status") != "listed": bad.append(f"{at}: its status is {d.get('status')}, so the site does not serve it")
             if (d.get("name"), d.get("version")) != (name, version): bad.append(f"{at}: the folder and the listing have different names")
-            bad += [f"{at}: {x}" for x in faults]
+            bad += [f"{at}: {x}" for x in faults + reading(b, d, keys)]
     return bad, seen
 
 
 def main(a):
-    if len(a) < 2 or a[0] not in ("hash", "check", "listing", "site"): print(__doc__); return 2
+    if len(a) < (3 if a[:1] == ["site"] else 2) or a[0] not in ("hash", "check", "listing", "site"): print(__doc__); return 2
     if a[0] == "hash":
         try: f = files_of(a[1])
         except ValueError as e: print(e, file=sys.stderr); return 1
         sys.stdout.write(manifest(f)); print(f"{METHOD} {skill_hash(f)}"); return 0
     if a[0] == "site":
-        bad, n = site(a[1])
+        bad, n = site(a[1], a[2])
         for x in bad: print("  - " + x)
         print(f"{n} versions, {len(bad)} faults"); return 1 if bad else 0
     if a[0] == "check":
