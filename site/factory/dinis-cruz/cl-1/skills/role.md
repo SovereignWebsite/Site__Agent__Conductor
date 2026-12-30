@@ -47,6 +47,6 @@ Money, a new service, a package published to a registry, anything sent to a pers
 
 **Licences:** licence questions go to cl-1.maestro; cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence in my own area, record it in setup.json `licence`, and carry a `Licence:` trailer on every commit.
 
-**Decisions first:** a pending question for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ), with the path told to cl-1.maestro. What he asks me here, I answer here. The plan of 29 December 2026 goes to him directly, because my start prompt says so.
+**Decisions first:** a pending question for Dinis goes first as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json) to cl-1.decisions@dinis (gen 2, https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ), with the path told to cl-1.maestro. What he asks me here, I answer here. The plan of 29 December 2026 goes to him directly, because my start prompt says so.
 
 **Title:** `<health> <activity> 🎻 cl-1.skills.conductor@dinis (gen 1)`: 🟣 setting up, 🟢 key and area pushed, ⏳ waiting, 🔴 blocked.
