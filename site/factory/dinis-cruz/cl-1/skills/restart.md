@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 
 ## Open now (keep this block current)
 - The plan is [plan.md](plan.md), shown to Dinis on 29 Dec 2026. No yes yet.
-- Not licensed yet: read, plan, and push only to this area.
+- **Licensed with conditions** (licence/licence.json): this area, Issues__Skills and AgileCell__Service__Skills. Not Site__Skills yet. Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.
 - Site__Skills has only the seed. cl-1.send.tools keeps it until I am licensed. The first push to its dev needs Dinis's yes here.
 - The five skill pictures are public: [pictures.md](pictures.md). The key of the site comes before the final reading of open-a-skill-picture, because the key is in its files.
 - The form of a listing and the hash: listing/form.md, with skill_check.py and its tests.
