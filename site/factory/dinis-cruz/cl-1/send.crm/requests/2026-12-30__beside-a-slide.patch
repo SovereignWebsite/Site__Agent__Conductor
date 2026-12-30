@@ -1,8 +1,8 @@
-From 8a3bd425413d31b88ac62d4a0a8de652136fc983 Mon Sep 17 00:00:00 2001
+From 05ff38782e8c119deed3b0dbcddaaedd4513a820 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 15:49:10 +0000
-Subject: [PATCH] #931: notes, links and references for a slide of a debrief:
- the format, and the way of a link
+Subject: [PATCH] Notes, links and references for a slide of a debrief: the
+ format, and the way of a link (Issues__Send #931)
 
 beside.mjs gives what stands beside one slide: slides[].notes, .links [{ title, url }] and .refs [{ title, url } or { title, file }]. All of it is optional, and the format stays
 debrief/1: a page from before leaves it out. An address counts as a link only by links.mjs: https, no name or password before the site, no other port, nothing hidden in it.
@@ -17,16 +17,15 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
 ---
  tests/test_briefing.mjs              |  9 +++++++++
  tests/test_briefing_page.mjs         | 13 +++++++++++++
- website/assets/briefing/beside.mjs   | 25 +++++++++++++++++++++++++
+ website/assets/briefing/beside.mjs   | 29 ++++++++++++++++++++++++----
  website/assets/briefing/frame.css    |  7 +++++++
  website/assets/briefing/in-frame.mjs |  2 ++
- website/assets/briefing/leave.mjs    | 16 ++++++++++++++++
+ website/assets/briefing/leave.mjs    | 16 +++++++++++++++
  website/assets/briefing/links.mjs    | 14 ++++++++++++++
  website/assets/briefing/page.mjs     |  3 ++-
  website/lang/pt/briefing.json        |  5 +++++
  website/lang/pt/open-briefing.json   |  7 ++++++-
- 10 files changed, 99 insertions(+), 2 deletions(-)
- create mode 100644 website/assets/briefing/beside.mjs
+ 10 files changed, 99 insertions(+), 6 deletions(-)
  create mode 100644 website/assets/briefing/leave.mjs
  create mode 100644 website/assets/briefing/links.mjs
 
@@ -55,35 +54,38 @@ index 1a88a711d..a2024cd24 100644
 +    for (const x of ['https://send.sgit.ai/open/#1a2B3c4D5e6F7g8H9i0J1k2L', 'https://example.com/?token=abcdef123', 'https://example.com/x?a=1&api_key=abcdef']) assert.equal(linkOf(x).key, true, x)
 +})
 diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
-index 29206091b..d0ce0f0e4 100644
+index 5a0dd8ae5..c838d891e 100644
 --- a/tests/test_briefing_page.mjs
 +++ b/tests/test_briefing_page.mjs
-@@ -84,6 +84,19 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+@@ -109,6 +109,19 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
          for (const x of [p, f]) assert.ok(await x.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window'); await p.waitForTimeout(400); assert.deepEqual(asked.filter(u => /count/.test(u) && !/\/assets\//.test(u) || !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), [])
          assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); await look(p, `inside-shown${at === '/' ? '-home' : ''}-${width}`); assert.deepEqual(w.faults, []); await w.context.close()
      })
 +    for (const [lang, width] of [['en', 1280], ['pt', 390]]) test(`${lang}, ${width} px: beside its slide stand notes, links, what it rests on and its question; a link asks on the page around, and only there it opens (#931)`, async () => {
 +        const v = await visitor({ viewport: { width, height: 844 }, locale: lang === 'pt' ? 'pt-PT' : 'en-GB' }), { page } = v, p = (await go(page, '/open/'), await slide(page)), d = { ...D, from: 'Quiet Heron', needs: [{ title: 'Shall we?', slide: 's/2.png', options: ['Yes', 'No'] }], slides: [{ file: 's/1.png', title: 'One', notes: 'First line\nSecond <b>line</b>', links: [{ title: 'Ours', url: 'https://send.sgit.ai/login/' }, { title: 'Theirs', url: 'https://example.com/?token=abcdef123' }, { title: 'Bad', url: 'javascript:parent.EVIL=1' }], refs: [{ title: 'The list', file: 'read.md' }, { title: 'Gone', file: 'no.md' }] }, { file: 's/2.png', title: 'Two' }] }
 +        const see = async d => { await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(Buffer.from(await parcel({ 'debrief.json': JSON.stringify(d), 'read.md': '# Hello', 's/1.png': p, 's/2.png': p })))); return inside(page) }
-+        let f = await see(d); await page.waitForTimeout(300); assert.equal(await f.textContent('#b-slides h2 + p'), 'First line\nSecond <b>line</b>'); assert.equal(await f.locator('#b-slides .b-link').count(), 3); assert.equal(await f.locator('#b-view a').count(), 0); assert.match(await f.innerText('#b-slides'), /javascript:parent/); assert.equal(await f.locator('#b-needs').count(), 0); await noFault(page, `briefing-beside-${lang}`); await look(page, `briefing-beside-${lang}`)
-+        await v.context.route('https://send.sgit.ai/login/', r => r.fulfill({ contentType: 'text/html', body: 'there' })); await f.locator('.b-link', { hasText: 'Ours' }).click(); await page.waitForSelector('#briefing-leave[open]', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /Esta liga\u00e7\u00e3o fica no Send/ : /This link stays on Send/); assert.equal(await page.innerText('.briefing-leave-host'), 'send.sgit.ai'); assert.equal(await page.locator('.briefing-leave-key').count(), 0); await noFault(page, `briefing-leave-${lang}`); await look(page, `briefing-leave-${lang}`)
++        let f = await see(d); await page.waitForTimeout(300); assert.equal(await f.textContent('#b-slides h2 + p:visible'), 'First line\nSecond <b>line</b>'); assert.equal(await f.locator('#b-slides .b-link:visible').count(), 3); assert.equal(await f.locator('#b-view a').count(), 0); assert.match(await f.innerText('#b-slides'), /javascript:parent/); assert.equal(await f.locator('#b-needs').count(), 0); await noFault(page, `briefing-beside-${lang}`); await look(page, `briefing-beside-${lang}`)
++        await v.context.route('https://send.sgit.ai/login/', r => r.fulfill({ contentType: 'text/html', body: 'there' })); await f.locator('.b-link:visible', { hasText: 'Ours' }).click(); await page.waitForSelector('#briefing-leave[open]', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /Esta liga\u00e7\u00e3o fica no Send/ : /This link stays on Send/); assert.equal(await page.innerText('.briefing-leave-host'), 'send.sgit.ai'); assert.equal(await page.locator('.briefing-leave-key').count(), 0); await noFault(page, `briefing-leave-${lang}`); await look(page, `briefing-leave-${lang}`)
 +        const [tab] = await Promise.all([v.context.waitForEvent('page', { timeout: WAIT }), page.click('#briefing-leave-go')]); await tab.waitForLoadState(); assert.equal(tab.url(), 'https://send.sgit.ai/login/'); assert.deepEqual(await tab.evaluate(() => [window.opener, document.referrer]), [null, '']); await tab.close(); assert.equal(await page.locator('#briefing-leave').count(), 0); await page.waitForTimeout(600)
-+        await f.locator('.b-link', { hasText: 'Theirs' }).click(); await page.waitForSelector('.briefing-leave-key', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /sai da imagem/ : /leaves the picture/); await page.click('#briefing-leave-stay'); assert.equal(await page.locator('#briefing-leave').count(), 0); assert.equal(v.context.pages().length, 1); await page.waitForTimeout(600)
++        await f.locator('.b-link:visible', { hasText: 'Theirs' }).click(); await page.waitForSelector('.briefing-leave-key', { timeout: WAIT }); await page.waitForTimeout(200); assert.match(await page.innerText('#briefing-leave'), lang === 'pt' ? /sai da imagem/ : /leaves the picture/); await page.click('#briefing-leave-stay'); assert.equal(await page.locator('#briefing-leave').count(), 0); assert.equal(v.context.pages().length, 1); await page.waitForTimeout(600)
 +        // the page around looks at the address again: what a frame with a fault could say opens no question
 +        for (const url of ['javascript:parent.EVIL=1', 'http://example.com/', 'https://send.sgit.ai@example.com/', { href: 'https://example.com/' }]) await f.evaluate(url => parent.postMessage({ what: 'send.sgit.ai/briefing/link', url }, '*'), url); await page.evaluate(() => postMessage({ what: 'send.sgit.ai/briefing/link', url: 'https://example.com/' }, '*')); await page.waitForTimeout(400); assert.equal(await page.locator('#briefing-leave').count(), 0)
-+        await f.locator('.b-link', { hasText: 'The list' }).click(); assert.equal(await f.innerText('#b-files pre'), '# Hello')
-+        await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /seguinte|Next/i : /^Next/ }).first().click(); assert.equal(await f.locator('#b-slides h2 + p').count(), 0); await f.locator('#b-slides .b-choices button').first().click(); await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /anterior|antes|Before/i : /[Bb]efore/ }).first().click(); assert.equal(await f.innerText('#b-slides h2 + p').then(t => t.slice(0, 5)), 'First'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /1\. Shall we\?: Yes/)
-+        f = await see({ ...d, from: 'cl-1.send.crm@dinis' }); await f.waitForSelector('#b-false', { timeout: WAIT }); assert.equal(await f.locator('.b-link', { hasText: /Ours|Theirs/ }).count(), 0); assert.match(await f.innerText('#b-slides'), /https:\/\/send\.sgit\.ai\/login\//); assert.deepEqual(v.faults, []); await v.context.close()
++        await f.locator('.b-link:visible', { hasText: 'The list' }).click(); assert.equal(await f.innerText('#b-files pre'), '# Hello')
++        await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /seguinte|Next/i : /^Next/ }).first().click(); assert.equal(await f.locator('#b-slides h2 + p:visible').count(), 0); await f.locator('#b-slides .b-choices:visible button').first().click(); await f.locator('#b-slides').getByRole('button', { name: lang === 'pt' ? /anterior|antes|Before/i : /[Bb]efore/ }).first().click(); assert.equal(await f.innerText('#b-slides h2 + p:visible').then(t => t.slice(0, 5)), 'First'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /1\. Shall we\?: Yes/)
++        f = await see({ ...d, from: 'cl-1.send.crm@dinis' }); await f.waitForSelector('#b-false', { timeout: WAIT }); assert.equal(await f.locator('.b-link:visible', { hasText: /Ours|Theirs/ }).count(), 0); assert.match(await f.innerText('#b-slides'), /https:\/\/send\.sgit\.ai\/login\//); assert.deepEqual(v.faults, []); await v.context.close()
 +    })
      test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
          const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
      })
 diff --git a/website/assets/briefing/beside.mjs b/website/assets/briefing/beside.mjs
-new file mode 100644
-index 000000000..efac1fc3d
---- /dev/null
+index 0ee4a2508..17a8c216c 100644
+--- a/website/assets/briefing/beside.mjs
 +++ b/website/assets/briefing/beside.mjs
-@@ -0,0 +1,25 @@
+@@ -1,4 +1,25 @@
+-/* beside.mjs: what stands beside one slide (Issues__Send #931): its notes, its links, and what it rests on. view.mjs calls it once for each slide, and puts what it gives on the dark stage.
+- *   beside(slide, { see, has, leave })   -> an element, or null when the slide has nothing beside it
+- * slide: the entry as it stands in debrief.json, so everything in it is checked here. has(name): is that file in the picture? leave(url): hands an address to the page around the frame, or null where no link may be pressed. see(name): opens a file of the same picture under "files inside", and gives false when it cannot be read there. */
+-export const beside = () => null
 +/* beside.mjs: what stands beside one slide of a briefing (Issues__Send #931, the drawing of cl-1.send.design that Dinis chose, 30 December 2026): notes, links, and what the slide rests on.
 + *   slides[]: { file, title, notes: text, links: [{ title, url }], refs: [{ title, url } or { title, file }] }. All of it can be missing, and a page from before leaves it out.
 + * Notes are plain text. A link is a button that hands its address to the page around the frame, which asks (leave.mjs). An address that is no link by links.mjs stays words. */
@@ -103,7 +105,7 @@ index 000000000..efac1fc3d
 +        const name = str(title, 90), at = str(url, 300), l = linkOf(url), f = str(file, 200)
 +        if (l && leave) return h('li', {}, press(name || l.host, () => leave(l.href)), h('small', {}, own(l.href.replace(/^https:\/\//, ''))))
 +        if (!at && f && has(file)) return h('li', {}, press(name || f, () => see(file)), h('small', {}, own(f), ', ', h('span', {}, 'in this picture')))
-+        return (name || at || f) && h('li', {}, own(name), h('small', {}, own(at || f)), !at && f && h('small', {}, 'This file is not in the picture.'))
++        return (name || at || f) && h('li', {}, own(name), name && (at || f) && ': ', h('small', {}, own(at || f)), !at && f && '. ', !at && f && h('small', {}, 'This file is not in the picture.'))
 +    }
 +    const links = list(slide?.links, MOST.links).map(one).filter(Boolean), refs = list(slide?.refs, MOST.refs).map(one).filter(Boolean)
 +    if (!words && !links.length && !refs.length) return null
@@ -207,10 +209,10 @@ index e5fd48640..3ee8448bd 100644
      } catch (e) { if (mine !== round) return; says.classList.add('error'); says.textContent = e instanceof BriefingError ? e.message : 'This picture could not be shown.' }
  }
 diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
-index 4e30b4505..92e4aa5ec 100644
+index e47ad22b6..9c050c1ec 100644
 --- a/website/lang/pt/briefing.json
 +++ b/website/lang/pt/briefing.json
-@@ -19,11 +19,13 @@
+@@ -22,11 +22,13 @@
   "It says that it is from {}.": "Diz que é de {!}.",
   "It uses the name of one of ours, and is not signed with their key.": "Usa o nome de um dos nossos, e não está assinada com a chave desse nome.",
   "Later": "Mais tarde",
@@ -224,7 +226,7 @@ index 4e30b4505..92e4aa5ec 100644
   "Nothing is needed from you": "Não é preciso nada de ti",
   "Now": "Agora",
   "Number {}, version {}.": "Número {!}, versão {!}.",
-@@ -45,6 +47,7 @@
+@@ -48,6 +50,7 @@
   "The reason:": "A razão:",
   "The slides": "Os diapositivos",
   "The slides. The arrow keys go on and back": "Os diapositivos. As teclas das setas andam para a frente e para trás",
@@ -232,7 +234,7 @@ index 4e30b4505..92e4aa5ec 100644
   "This is the beginning. Save it to read the rest.": "Isto é o começo. Guarda-o para ler o resto.",
   "This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque lê a imagem no teu navegador. Liga-o e carrega a página outra vez.",
   "This picture could not be shown.": "Não foi possível mostrar esta imagem.",
-@@ -60,12 +63,14 @@
+@@ -63,12 +66,14 @@
   "What happened since the last time": "O que aconteceu desde a última vez",
   "What is blocked": "O que está parado",
   "What is needed from you": "O que é preciso de ti",

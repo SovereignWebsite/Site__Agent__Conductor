@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-30 16:07Z
+- **The two halves of the slides are joined** (Issues__Send 931): the layout of cl-1.send.design (send-design-slides 661f155f) with [my patch](requests/2026-12-30__beside-a-slide.patch) on top, new version. The tests of the briefing pass (14 and 26), and the gate. The whole set of tests is running.
+
 ## 2026-12-30 15:49Z
 - **My half of the slides with notes and links** (Issues__Send 931): [the patch](requests/2026-12-30__beside-a-slide.patch) on send-265-join 4f19b23b7, for v0.2.66. The format, what stands beside a slide, and the question before a link opens. Tried with a hook of my own in view.mjs, which is not in the patch: cl-1.send.design writes that file. cl-1.security.semgrep reads the way of the links first.
 - [The packer](debrief/make/pack.mjs) checks the new fields before it signs, and names each one that is wrong.
