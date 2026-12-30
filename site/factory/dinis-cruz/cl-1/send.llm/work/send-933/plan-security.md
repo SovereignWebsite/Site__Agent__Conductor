@@ -13,13 +13,21 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 
 **Not decided:** which model, if a conversation is kept, and stopping the share of a vault. Until then: no such tool, and nothing kept.
 
-**What the host gives, by cl-1.infra** (30 December 2026): GitHub Pages sets no header of ours. The policy stands in a `<meta>`, where `frame-ancestors` does not count. **So any site could put `ask.send.sgit.ai` in a frame, and our code has to refuse by itself:** the page shows nothing and does nothing until a message has come from exactly `https://send.sgit.ai` and from its own parent window; it answers that origin alone, never `*`. A test has to fail without it. Opened by itself, and not in a frame, it shows only what it is and a way to Send, but for the return from the sign-in. If cl-1.security.semgrep wants a real header, the site needs another host, which costs money: then Dinis decides.
+**What the host gives, by cl-1.infra** (30 December 2026): GitHub Pages sets no header of ours. The policy stands in a `<meta>`, where `frame-ancestors` does not count. So the page itself sees to who may frame it: it shows nothing and does nothing until a message has come from exactly `https://send.sgit.ai`, from its own parent window, and that window is the whole tab. It never speaks first, and never to `*`. A test has to fail without each of these. Opened by itself, and not in a frame, it shows only what it is and a way to Send, but for the return from the sign-in. If cl-1.security.semgrep wants a real header, the site needs another host, which costs money: then Dinis decides.
 
 **On which pages, with a model** (cl-1.security.semgrep, 30 December 2026, through cl-1.send.conductor; this comes before point 3): never on Keys and Settings, nor on a closed page. On Home, Send and Open yes, with its own address and as long as all of these hold once something leaves the browser. It reads the step again when it is built.
 - a plain line above the box: what is typed here goes to the provider, by its name; never type a password, a secret or the words of a backup
 - every question goes through a check for keys and secrets before it leaves, and what looks like one is refused and not sent. look.mjs of cl-1.rm.site is a start
 - the page never sends the panel anything from its fields. "unsent" stays a word of the list
 - a tool that the model asks for runs only through may() in the page
+
+**From the review of account C** (30 December 2026, through cl-1.maestro), for the step with a model:
+- `connect-src` is OpenRouter and the own address alone, and a test fails on any other request
+- no script of others; what is counted has no words in it
+- the box says who reads the questions before the first one is asked
+- hostile text in an answer is shown, and nothing else happens
+- a key without a limit is refused
+- each push to the site is a release, with the yes of Dinis
 
 **1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. Dinis said yes to it; it needs a site of its own and an entry in the DNS.
 **If there is no such address:** a frame of send.sgit.ai, sandboxed without `allow-same-origin`. Tried on 30 December in Chromium on a made-up page: modules load, a page of ours is read and a stream arrives, while storage, the page beside it and other addresses stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today. Never a frame of the same address without the sandbox.

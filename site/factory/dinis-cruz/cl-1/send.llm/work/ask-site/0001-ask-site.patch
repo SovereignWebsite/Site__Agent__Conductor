@@ -1,4 +1,4 @@
-From f62c94880d9367e173404f53241c1f39988d4c07 Mon Sep 17 00:00:00 2001
+From d92930874bf72ee35c506583242a3137dca9fc02 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 15:12:38 +0000
 Subject: [PATCH] The empty page of Ask Send, with its gate, its tests and its
@@ -11,17 +11,17 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  .github/workflows/deploy-pages.yml |  62 +++++++++
  .gitignore                         |   1 +
  LICENSE                            | 201 +++++++++++++++++++++++++++++
- README.md                          |  12 ++
+ README.md                          |  14 ++
  site/.nojekyll                     |   0
  site/404.html                      |   7 +
  site/ask.css                       |   4 +
- site/ask.mjs                       |  23 ++++
+ site/ask.mjs                       |  25 ++++
  site/index.html                    |   8 ++
  site/robots.txt                    |   2 +
  site/version.json                  |   1 +
- tests/test_ask.mjs                 |  64 +++++++++
+ tests/test_ask.mjs                 |  70 ++++++++++
  tools/check.py                     |  23 ++++
- 13 files changed, 408 insertions(+)
+ 13 files changed, 418 insertions(+)
  create mode 100644 .github/workflows/deploy-pages.yml
  create mode 100644 .gitignore
  create mode 100644 LICENSE
@@ -320,10 +320,10 @@ index 0000000..261eeb9
 +   limitations under the License.
 diff --git a/README.md b/README.md
 new file mode 100644
-index 0000000..298375d
+index 0000000..9cfb1fc
 --- /dev/null
 +++ b/README.md
-@@ -0,0 +1,12 @@
+@@ -0,0 +1,14 @@
 +# ask.send.sgit.ai
 +
 +The address of its own for Ask Send, the panel in [send.sgit.ai](https://send.sgit.ai) where one asks about Send ([Issues__Send #933](https://github.com/SovereignWebsite/Issues__Send/issues/933)). **Today it is an empty page.** There is no model, no key and no request in it.
@@ -333,7 +333,9 @@ index 0000000..298375d
 +- `node --test tests/test_ask.mjs` tries it in Chromium, also with each guard taken out, to see that the test finds it
 +- A push to `dev` publishes, when both pass
 +
-+**A limit:** GitHub Pages sends no header of ours, so another site can still put the page in a frame. It then sees an empty box. That Send itself stands in the frame of another site is noticed where the browser has `location.ancestorOrigins`; without it, Send has to notice.
++**Who may frame it:** Send alone, and only when Send is the whole tab. The code sees to it, because GitHub Pages sends no header of ours: in any other frame the page stays empty, in every browser. Any other site can still show the empty box.
++
++**A push to `dev` is a release.** So each one needs the yes of the owner.
 +
 +By cl-1.send.llm@dinis, an AI agent. Apache 2.0, see LICENSE.
 diff --git a/site/.nojekyll b/site/.nojekyll
@@ -364,10 +366,10 @@ index 0000000..3782bab
 +h1 { font-size: 1.5rem; line-height: 1.2 }
 diff --git a/site/ask.mjs b/site/ask.mjs
 new file mode 100644
-index 0000000..8966b43
+index 0000000..52503ef
 --- /dev/null
 +++ b/site/ask.mjs
-@@ -0,0 +1,23 @@
+@@ -0,0 +1,25 @@
 +/* ask.mjs: the empty page of Ask Send at an address of its own (Issues__Send #933).
 + *
 + * GitHub Pages sets no header of ours, and frame-ancestors does not count in a <meta>. So any site can put this page in a frame, and the page itself has to refuse:
@@ -380,11 +382,13 @@ index 0000000..8966b43
 +const el = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
 +const show = (lang, ...inside) => { document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.replaceChildren(el('main', {}, ...inside)) }
 +
-+/** Where the browser says who is around us (Chromium and Safari), all of them have to be Send: not a Send that itself stands in the frame of another site. */
++/** Send has to be the whole tab, and not itself in the frame of somebody else. That the page around us is the top one, every browser says; that it is Send, its message proves.
++ *  Where the browser also lists who is around us, the whole list has to be Send. What is not proven is refused. */
++const alone = () => parent === top && !others()
 +const others = () => [...location.ancestorOrigins ?? []].some(o => o !== SEND)
 +let port
 +function hear(e) {
-+    if (port || e.origin !== SEND || e.source !== parent || e.data !== 'ask-port' || e.ports.length !== 1 || others()) return
++    if (port || e.origin !== SEND || e.source !== parent || e.data !== 'ask-port' || e.ports.length !== 1 || !alone()) return
 +    port = e.ports[0]; removeEventListener('message', hear)
 +    port.onmessage = ({ data }) => { if (data?.hello === 1) show(data.lang, el('p', { textContent: WORDS[data.lang === 'pt' ? 'pt' : 'en'].empty })) }
 +    port.postMessage('ask-here')
@@ -422,10 +426,10 @@ index 0000000..6ef1933
 +{"version": "v0.0.1"}
 diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
 new file mode 100644
-index 0000000..4f90249
+index 0000000..59e634c
 --- /dev/null
 +++ b/tests/test_ask.mjs
-@@ -0,0 +1,64 @@
+@@ -0,0 +1,70 @@
 +/* node --test tests/test_ask.mjs: the page speaks with Send alone. All addresses are answered here, from site/ or made up: nothing leaves this machine. */
 +import test, { before, after } from 'node:test'
 +import assert from 'node:assert/strict'
@@ -472,14 +476,20 @@ index 0000000..4f90249
 +/* Each of these has to stay shut, and has to open when its guard is taken out of ask.mjs: otherwise the test proves nothing. */
 +const SIBLING = { [`${SEND}/`]: frame(`${ASK}/`) + frame(`${SEND}/beside`), [`${SEND}/beside`]: 'beside' }
 +const shut = [
-+    ['another site around it', "e.origin !== SEND || ", s => s.replace(' || others()', ''), `${OTHER}/`, { [`${OTHER}/`]: frame(`${ASK}/`) }, v => greet(v.page)],
-+    ['a site whose name only begins like Send', "e.origin !== SEND || ", s => s.replace(' || others()', ''), `${SEND}.other.example/`, { [`${SEND}.other.example/`]: frame(`${ASK}/`) }, v => greet(v.page)],
++    ['another site around it', "e.origin !== SEND || ", s => s.replace(' || !alone()', ''), `${OTHER}/`, { [`${OTHER}/`]: frame(`${ASK}/`) }, v => greet(v.page)],
++    ['a site whose name only begins like Send', "e.origin !== SEND || ", s => s.replace(' || !alone()', ''), `${SEND}.other.example/`, { [`${SEND}.other.example/`]: frame(`${ASK}/`) }, v => greet(v.page)],
 +    ['a frame beside it, and not the page around it', "e.source !== parent || ", s => s, `${SEND}/`, SIBLING, v => greet(v.page.frames().find(f => f.url() === `${SEND}/beside`), { find: 'parent.frames[0]' })],
-+    ['Send, in the frame of another site', " || others()", s => s, `${OTHER}/`, { [`${OTHER}/`]: frame(`${SEND}/`), [`${SEND}/`]: frame(`${ASK}/`) }, v => greet(v.page.frames().find(f => f.url() === `${SEND}/`))],
++    ['Send, in the frame of another site', " || !alone()", s => s, `${OTHER}/`, { [`${OTHER}/`]: frame(`${SEND}/`), [`${SEND}/`]: frame(`${ASK}/`) }, v => greet(v.page.frames().find(f => f.url() === `${SEND}/`))],
 +]
 +for (const [name, guard, alone, at, pages, attack] of shut) test(`shut: ${name}`, async () => {
 +    const v = await open(at, pages); assert.deepEqual(await attack(v), []); assert.equal(await seen(v.ask()), ''); await v.end()
 +    const w = await open(at, pages, { change: s => { const t = alone(s).replace(guard, ''); assert.ok(s.includes(guard)); return t } }); assert.deepEqual(await attack(w), ['ask-here'], 'without the guard it has to open'); await w.end()
++})
++test('shut: Send, in the frame of another site, also in a browser that does not say who is around us', async () => {
++    const pages = { [`${OTHER}/`]: frame(`${SEND}/`), [`${SEND}/`]: frame(`${ASK}/`) }, attack = v => greet(v.page.frames().find(f => f.url() === `${SEND}/`)), silent = s => s.replace('[...location.ancestorOrigins ?? []]', '[]')
++    const v = await open(`${OTHER}/`, pages, { change: s => { assert.notEqual(silent(s), s); return silent(s) } }); assert.deepEqual(await attack(v), []); assert.equal(await seen(v.ask()), ''); await v.end()
++    const w = await open(`${OTHER}/`, pages, { change: s => silent(s).replace('parent === top && ', '') }); assert.deepEqual(await attack(w), ['ask-here'], 'without the guard it has to open'); await w.end()
++    const x = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }, { change: silent }); assert.deepEqual(await greet(x.page), ['ask-here'], 'and Send itself, as the whole tab, still opens it there'); await x.end()
 +})
 +test('no script from the page or from elsewhere, no request, no markup from a string', async () => {
 +    const v = await open(`${ASK}/`), n = v.asked.length
