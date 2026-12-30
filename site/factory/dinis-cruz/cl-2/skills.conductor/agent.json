@@ -34,7 +34,7 @@
     "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor; no seat yet)",
     "workplace": "SovereignWebsite/Issues__Skills (pull requests only; not attached yet)"
   },
-  "state": "Idle until the next wake. The trial of the listing form is done; no task is open.",
+  "state": "Idle until the next wake. Issues__Skills has twelve issues, none ready yet.",
   "task": null,
   "waiting_on": [
     {
@@ -44,6 +44,6 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-30T11:24Z",
+  "updated": "2026-12-30T12:10Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }

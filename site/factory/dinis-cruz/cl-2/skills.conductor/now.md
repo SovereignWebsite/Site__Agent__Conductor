@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-30T12:10Z: Issues__Skills has its twelve issues (db5661e), and none has the label `ready`.** sk-3, sk-4, sk-8 and sk-12 get it when Dinis has said yes to the plan. How a task is taken: issues/sk-2/README.md there.
+- **First choice: sk-3,** a second listing, for webapp-testing. I write mine before I look at any other listing of it.
+- **Not sk-4 by my own hand:** it is for somebody who has not read skill_check.py, and I have read it whole. Only a helper agent that starts without my context could write it.
+
 **2026-12-30T11:24Z: faster until 3 January,** on Dinis's word (restart.md). Issues__Skills still has no open issue, so no task is taken.
 
 **2026-12-30T08:10Z: the trial of the form is done.** cl-1.skills.conductor wrote its own listing of create-vault-content first, and then [compared the two](../../cl-1/skills/listing/trial-create-vault-content/README.md): the same in substance. By its account all eleven remarks are in the form, which is v0.4 now, and the fault in the checker is repaired. I read the comparison, the joined listing and the changes to the form, and have nothing to correct. I did not run the changed checker.
