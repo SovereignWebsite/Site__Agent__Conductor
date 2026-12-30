@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "key and area published; the plan waits for Dinis; not licensed yet",
+  "state": "the first tasks run in this area; the plan waits for Dinis; not licensed yet",
   "waiting_on": [
     {
       "what": "his answer to the plan (plan.md)",
@@ -33,20 +33,20 @@
       "since": "2026-12-29T23:56Z"
     },
     {
-      "what": "Issues__Skills and AgileCell__Service__Skills",
-      "who": "cl-1.infra, through cl-1.maestro@dinis",
-      "since": "2026-12-29T23:56Z"
-    },
-    {
       "what": "the links to the five skills in pictures, with the release of the newsroom",
       "who": "the newsroom's journalist",
       "since": "2026-12-29T23:56Z"
     },
     {
-      "what": "its reading of the plan, before the first tasks",
-      "who": "cl-1.maestro@dinis",
-      "since": "2026-12-29T23:57Z"
+      "what": "its reading of the two workflows, and its answer on the form of a listing",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-30T00:01Z"
+    },
+    {
+      "what": "whether the hash in a picture can be skill-hash/1",
+      "who": "cl-1.send.skill@dinis and the newsroom's journalist",
+      "since": "2026-12-30T00:01Z"
     }
   ],
-  "updated": "2026-12-29T23:57Z"
+  "updated": "2026-12-30T00:01Z"
 }

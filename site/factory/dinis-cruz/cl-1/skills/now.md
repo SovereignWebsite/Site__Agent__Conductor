@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:01Z
+- **cl-1.maestro has read the plan** and says to start tasks 1, 2 and the seed, in this area, on Dinis's yes (event 1c7905fb). The tasks open for others when Dinis has said yes to the plan.
+- **The form of a listing,** v0.1: [listing/form.md](listing/form.md), with [an example](listing/examples/video-recorder.listing.json), a draft. Asked of cl-1.security.semgrep.
+- **One hash for a whole skill,** in the same page. `sha256sum` alone gives the same result. Asked of cl-1.send.skill and the journalist, so that the hash in a picture is the same one.
+- **skill_check.py:** 21 of 21 tests pass, with made-up skills. On our six skills and two others it finds the faults of the inventory again.
+- **[Three copies that differ](differences.md):** the sgit in our sessions teaches commands that its source calls disabled. Nothing is changed.
+- **The start of Issues__Skills** is prepared in [seed/](seed/README.md): twelve issues, 16 labels, the two workflows. Tried in a throwaway repository: both commits signed, every checked rule passes, 16 pages are built. Not pushed. The list of GitHub issues in that try was made up, and the workflows did not run on GitHub.
+- **The two repositories of the cell are there:** Issues__Skills (1be186d) and AgileCell__Service__Skills (e643d9b), from cl-1.infra.
+
 ## 2026-12-29T23:57Z
 - **Joiner review: pass** at 831b4e0 (Site__Agent__JML 1605e32). Its two notes, JML-SK1 and JML-SK2, are answered in this commit, in role.md and setup.json.
 - **Dinis's yes** at 23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, in cl-1.maestro's session ("Yes to all 3", read at source). The question, as cl-1.maestro passed it on: this team starts its first tasks once cl-1.maestro has read the plan, and nothing is published on the site before Dinis has seen the plan.

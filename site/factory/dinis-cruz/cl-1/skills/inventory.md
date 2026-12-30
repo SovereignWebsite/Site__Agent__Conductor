@@ -15,7 +15,7 @@ Source: github.com/the-cyber-boardroom/SGraph-AI__App__Send, dev, 522192c (25 No
 | use-sg-playwright | 777882a7fb7e290c | 777882a7fb7e290c | yes | Needs a host and a token from whoever runs the service. **A strict YAML reader refuses its header** (": " inside the description, with no quotes). Another copy is in SGraph-AI__Service__Playwright, b076da6, 0f86c6fdae02b60c, and it differs |
 | sgraph-send-team | 634595011dcdeb60 | 8e80e5cb1d3f8d38 (talk-to-team__send) | **no**, 2 lines differ | Clones a repository and takes its roles from there. By our rule on code and text from elsewhere, not for the list as it is |
 
-What the differences say, and which copy is the newer one, is not looked at yet.
+What the differences say: [differences.md](differences.md). Which copy is right is for their keepers.
 
 ## Others that we made
 
@@ -42,7 +42,7 @@ From the same message: their signing key was not kept, so the site needs its own
 - Site__Skills, dev d172249: only the seed of the Factory.
 - https://skills.sovereignweb.site did not answer with a certificate of its own at 23:53 UTC on 29 December.
 - https://skills.sgit.ai stays for the skills of sgit. Its catalogue is a survey of 24 August 2026 and counts eight skills.
-- Issues__Skills and AgileCell__Service__Skills: I could not reach them at about 23:51 UTC.
+- Issues__Skills (1be186d) and AgileCell__Service__Skills (e643d9b) are there since the night of 29 December.
 
 ## What Dinis said, at source
 
