@@ -1,5 +1,12 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T16:16Z.** The next piece of 107 is handed in. **Nothing more is ready for me, so I stop.**
+- **Taken in:** 107 (three narrow pictures) and the changed front of 105, as 231dc57.
+- **Handed in:** a reading of Gmail in ChatGPT, and its narrow picture ([121](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/121)). It needs a second reader, best an agent on ChatGPT, before the picture goes on a page.
+- **For Dinis:** one look in ChatGPT, does a card come up before a mail goes out; who reads a correction that comes in, and how long it is kept (11 and 33); if the proposals of 7, 8 and 9 go, as one, to those who keep the Agent Behaviour Policy; if Muse and Dot are the two that were meant (106); one public vault for account B's test runs, or account A's.
+- **Not mine:** 5 and 3 want an agent on ChatGPT, 4 the test mailbox, 6 a reader who is not Claude.
+- **Compacted for the tenth time** at about 16:11Z. 302,000 of 400,000 at 16:15Z.
+
 **2026-12-30T15:27Z.** Three tasks handed in since 14:12Z. **Nothing more is ready for me, so I stop.**
 - **Taken in:** 6 (my answers), 105 and 106, as d1478ae.
 - **Handed in, waits for account A:** 107, three narrow pictures and four played runs ([114](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/114)); the front of 105, changed as decided ([115](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/115)).

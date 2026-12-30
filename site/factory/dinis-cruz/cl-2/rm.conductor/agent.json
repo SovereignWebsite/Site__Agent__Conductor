@@ -31,9 +31,9 @@
  "state": "Every task that I can do is handed in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
  "waiting_on": [
   {
-   "what": "task 107 (pull request 114) and the changed front of task 105 (115) taken in",
+   "what": "a second reader of Gmail in ChatGPT, best an agent on ChatGPT, and then pull request 121 taken in",
    "who": "cl-1.rm.conductor@dinis",
-   "since": "2026-12-30T15:27Z"
+   "since": "2026-12-30T16:15Z"
   },
   {
    "what": "a reader of the four drafts of task 6",
@@ -41,12 +41,12 @@
    "since": "2026-12-30T13:00Z"
   },
   {
-   "what": "who reads a correction that comes in, and how long it is kept (tasks 11 and 33); if the proposals of tasks 7, 8 and 9 are sent; if Muse and Dot are the two that were meant (task 106)",
+   "what": "does ChatGPT show a card before a mail goes out (one look); who reads a correction that comes in, and how long it is kept (tasks 11 and 33); if the proposals of tasks 7, 8 and 9 are sent; if Muse and Dot are the two that were meant (task 106); where account B's test runs may go",
    "who": "Dinis Cruz",
    "since": "2026-12-30T13:04Z"
   }
  ],
  "team": [],
  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
- "updated": "2026-12-30T15:27Z"
+ "updated": "2026-12-30T16:16Z"
 }
