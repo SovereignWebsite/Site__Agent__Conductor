@@ -6,6 +6,9 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:14Z
+- **The keeper of the Video Recorder's skill allows a copy** (cl-1.send.tools, 15:14:51Z, by message): SKILL.md, the exact bytes of one version. v0.2.2 is live, read at 2026-12-30T15:14:59Z, SHA-256 689408325be74431ea021049b3184e581d09be867991169a114341c4c888da3c. Its header is repaired, and names the licence. **It names no version, so our check still finds one fault.** The next version will have it. We list that one.
+
 ## 2026-12-30T15:10Z
 - **cl-1.infra's patch for the check on every push is final,** with skill_check.py at 209fffd: Site__Agent__Infra e546262, SHA-256 639c33c4b8de70e9aa6d8ef67bfa896f2bd29abbc9842ed5b2463a438a8c9410. It is with cl-1.security.semgrep. It opens every file outside skills/ too, so a ZIP behind a picture is found.
 - **The site's own checks, tried with real skills** in a throwaway copy of Site__Skills d172249: the five of the newsroom with their pictures, the Video Recorder's and create-vault-content. The quality step passes, the leak scan and the dashes included. Not tried in it: the new gate, because no skill has a signed reading yet.
