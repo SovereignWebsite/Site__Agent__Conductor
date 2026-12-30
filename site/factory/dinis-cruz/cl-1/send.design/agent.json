@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar, a word beside the number",
+  "state": "A repair of Messages is being read by security; drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar, a word beside the number",
   "waiting_on": [
     {
       "what": "the £5 payment link from Stripe, for \"Pay £5\"",
@@ -49,7 +49,7 @@
       "since": "2026-12-30T13:10Z"
     }
   ],
-  "updated": "2026-12-30T14:41Z",
+  "updated": "2026-12-30T15:45Z",
   "done": [
     {
       "when": "2026-12-30T14:41Z",
