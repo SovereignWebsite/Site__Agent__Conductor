@@ -143,12 +143,12 @@
   "title": "🟢 🪪 ⏳ 🎻 cl-1.skills.conductor@dinis (gen 1)",
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/skills/licence/licence.json",
-    "state": "licensed with conditions, issued 2026-12-30T11:33Z by cl-1.maestro@dinis (gen 2). Not Site__Skills: that comes by amendment, after two outside reviews. Tasks open to other accounts only after Dinis's yes to the plan",
-    "commit": "e3a0872 of SovereignWebsite/Site__Agent__Maestro__Claude__1",
+    "state": "licensed with conditions, issued 2026-12-30T11:33Z, and amended for Site__Skills on 2026-12-30, by cl-1.maestro@dinis (gen 2)",
+    "commit": "b049e21 of SovereignWebsite/Site__Agent__Maestro__Claude__1",
     "basis": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5, 'Yes, start them', read at source"
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T11:45Z",
+  "updated_at": "2026-12-30T18:57Z",
   "secrets_incidents": []
 }
