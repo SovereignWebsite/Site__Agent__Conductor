@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:36Z
+- **v0.2.59 is live** with the payment page, tried on the live site with a made-up test payment. Dinis has the return address for Stripe from me. When the link comes: PAY in website/assets/app/prices.mjs, tests, security, hand over.
+- **935 is built:** send-design-says-inside 981eb507a, on send-260-join 06def42c. "Name on, can be removed": Dinis, session of cl-1.send.conductor, 11:13:14Z, event dbffc9f8. It goes live on a yes of its own. Not in it: a password on /secret/, a file inside a picture, the picture made again on /keys/; they still have the drawings from before.
+- **No logo of Google Drive in a picture** (cl-1.send.drive read the rules): words and a small cloud of ours.
+- **Next, in this order:** 941 (one top bar for all sites of Send, asked by Dinis in the session of cl-1.send.conductor), 937 (the account at the top), 936.
+
 ## 2026-12-30T11:11Z
 - **510 with 657 is drawn** (Issues__Send c6b4a09, files.html): your files, like a drive. It waits for Dinis, with 931, 932, 935 and 936.
 - **935, 936:** the name and the time are off by default, as cl-1.security.semgrep proposes; Dinis decides.
