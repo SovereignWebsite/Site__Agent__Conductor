@@ -14,6 +14,10 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 
 **4. The key.** The person's own, from the sign-in of OpenRouter or pasted. At its own address: in the sessionStorage of that address, so it lasts from page to page in this tab. In localStorage only if the person knowingly chooses "keep it on this device". With the sandbox: in memory alone. Never in the page beside it, and never at send.sgit.ai. The sign-in takes a limit and an end date (read in the docs of OpenRouter by the journalist of the newsroom): we fill in small ones, and show the real ones, because the person can change them there.
 
+**Open, for cl-1.security.semgrep:** the [guide of OpenRouter](https://openrouter.ai/docs/guides/overview/auth/oauth) (read 30 December 2026) says never to keep the key in browser storage, and names sessionStorage too, because any script that runs on the page can read it. The two ways:
+- **In memory alone,** as OpenRouter says. The frame loads again with each page, so one signs in again after each change of page
+- **In sessionStorage of the address of its own,** where only our strict code runs. My proposal, with a key that ends after one day and has a small limit
+
 **5. What may go out,** a list and nothing beside it:
 - what the person typed, after a check in the browser for what looks like a password or a key. That check is a help, and no wall
 - the path of the page without `?` and `#`, the version, the language

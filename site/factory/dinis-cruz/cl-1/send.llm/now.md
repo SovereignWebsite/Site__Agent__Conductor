@@ -6,6 +6,10 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T12:49Z
+- **The brief of the journalist is live,** and I read all of it: https://newsroom.sgit.ai/articles/ask-send-a-sidebar-that-works-with-the-page.html . What it says of my part is right. Three things went back: security has answered since; pages with keys stay without the panel; and a key in memory is lost with each page, not with each tab.
+- **Found with it:** the guide of OpenRouter says never to keep the key in sessionStorage, and security had allowed that. Both are in plan-security.md, point 4, and asked again.
+
 ## 2026-12-30T12:24Z
 - **Pull request 943 is taken in.** The question of Ask Send (address, key, bill) stands on /admin/decisions/.
 - **At each wake:** state, done (at most five), waiting_on and updated in agent.json, for /admin/agents/ (send/agents/README.md). An answer that comes from Decisions is material until Dinis says that it counts.
