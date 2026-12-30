@@ -20,6 +20,24 @@
    ]
   },
   {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "title": "A persona that lives in Google Drive only: four choices",
+   "context": [
+    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
+    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
+    "C: after an hour the tab locks, and one press opens it again.",
+    "D: each new window asks to sign in, also when a tool opens Send."
+   ],
+   "why": "It changes what we promise about where the keys are.",
+   "unlocks": "The persona in Drive, first for you alone.",
+   "say": "Yes to A, B, C and D.",
+   "issues": [
+    968,
+    866
+   ]
+  },
+  {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The new user area: shall we build it as it is drawn?",
