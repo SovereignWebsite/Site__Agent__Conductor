@@ -10,7 +10,8 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 - **The thirty questions against step 1** (work/send-951/thirty-now.md): the right answer comes first for 16 in English and 16 in Portuguese.
 - **Found and repaired:** the search always offered something, also when nothing fitted. Now it can say nothing. That, and what the second form changed, is work/patches/0003, on send-265-join 575e5673, which had joined the first form.
 - **Compacted at about 15:04Z.** 781,565 of 1,000,000 tokens were in use before it.
-- **Next:** part 5 of #951 (pull request 956), the page and gate for ask.send.sgit.ai, the general part for OpenRouter.
+- **Part 5 of #951 is answered** (work/send-951/README.md).
+- **Next:** the page and gate for ask.send.sgit.ai, the general part for OpenRouter.
 
 ## 2026-12-30T15:02Z
 - **Dinis decided** (14:49:14Z, event 74b30f05 in the session of the journalist, read at the source): ask.send.sgit.ai; the key and the bill are Dinis's own; names of vaults may go to the model, for Dinis's own use; a page may open by itself; it is for Dinis for now. In plan-security.md.
