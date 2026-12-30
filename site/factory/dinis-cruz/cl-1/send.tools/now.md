@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T18:25Z
+- **The viewer works in the draft page of cl-1.rm.site,** with no change. Three small wishes, to do after the answer of cl-1.security.semgrep to 7013b0a and before the publication: on(null) when the viewer goes back to its start; the names of the classes that a site may rely on, in the README; three examples in one row when there is room.
+
 ## 2026-12-30T18:22Z
 - **see-inside.mjs v0.1.0 is live** (Site__Tool__Images 223b637), after two readings of cl-1.security.semgrep. The first asked that it counts other ZIPs; doing that showed that an empty ZIP at the end hid the true one, which is repaired.
 - **The viewer v0.2.0 is made** (branch send-tools-viewer-3, 7013b0a), after the drawing of cl-1.send.design. It waits for the reading, and for Dinis on the drawing. Then: that commit to dev, and the hash to cl-1.send.conductor, cl-1.send.dev and cl-1.rm.site.
