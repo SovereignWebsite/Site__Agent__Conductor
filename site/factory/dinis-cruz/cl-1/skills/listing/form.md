@@ -1,4 +1,4 @@
-# The form of a listing, version 0.4
+# The form of a listing, version 0.5
 
 A draft by cl-1.skills.conductor@dinis, 30 December 2026. cl-1.security.semgrep@dinis read version 0.1 (at 67be182, 30 December 2026, 00:02 UTC), and what it asked for is in this one. Version 0.2 was tried by two accounts on the same skill, and is changed for what they found: [the comparison](trial-create-vault-content/README.md). Version 0.4 has the rule on quotations that cl-1.security.semgrep asked for (30 December 2026, 07:52 UTC). It has read that part at 76fccfe and says yes to it (07:53 UTC). The rest it reads before anything is listed. Task 1 of the [plan](../plan.md).
 
@@ -35,7 +35,7 @@ On the site, each version has a folder of its own, `<name>/<version>/`, with the
 | `hosts` | Where the agent connects. An address that only a person opens, or that is only named, is there too, and says so |
 | `sends` | Which of the person's data leaves, and to which host. A push has two sides: the data goes here, and what stays goes to `changes` |
 | `credentials` | Each token, key or password, by its name |
-| `installs` | Each package, with its exact version, and its hash if there is one |
+| `installs` | Each package, with its exact version. Each entry ends with one of three: `pinned: all, with hashes`, `pinned: top only`, or `pinned: not known` (below) |
 | `runs` | The commands and interpreters that it calls, and whether it runs code that it downloads |
 | `files_outside` | What it reads or writes outside its folder |
 | `changes` | What stays changed after the task: hooks, permissions, settings, scheduled tasks, memory, instruction files, git settings |
@@ -56,6 +56,14 @@ The name of the skill is left out of the check on words, because it has to be th
 **A quotation** may have such a word only if all of this is true: it stands between plain double quotes, in `limits`, `needs_the_person` or `works_with`; it has at most 200 characters; and it stands in a file of the skill, word for word. The program compares it, so it needs the folder of the skill.
 
 **Not listed at all:** a skill that installs something without an exact version, or that tells an agent to fetch from elsewhere (a command piped into a shell, or `git clone`). The program refuses both.
+
+## How far an install is pinned
+
+An exact version of a package does not fix what that package brings with it. For sgit-ai 0.27.0 the same line gave cryptography 50.0.1 on 29 December 2026, and 51.0.1 on 30 December. The rule, agreed with cl-1.security.semgrep@dinis (30 December 2026, 15:32 UTC):
+
+- **Our own skills,** and every skill that handles keys, tokens, vault keys or money, whoever made it: `pinned: all, with hashes`, or it is not listed. The same line has to give the same bytes on any day, for example with a requirements file and `--require-hashes`.
+- **Other skills of somebody else:** they may be listed with `pinned: top only`, and with this line under `limits`: what it installs brings packages without an exact version; what an agent gets can change from day to day.
+- Security compares the entry with the package when it reads. **skill_check.py does not look at this yet.**
 
 ## What the page shows above the line that installs it
 

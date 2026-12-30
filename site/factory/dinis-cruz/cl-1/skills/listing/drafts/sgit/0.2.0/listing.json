@@ -50,8 +50,7 @@
    "an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)"
   ],
   "installs": [
-   "sgit-ai==0.27.0, in a folder of its own, ~/.sgit-env (S1)",
-   "what sgit-ai needs, with no exact version: cryptography 43.0.0 or newer, and osbot-utils 3.75.0 or newer, and what these need (S2)"
+   "sgit-ai==0.27.0, in a folder of its own, ~/.sgit-env (S1). It brings cryptography 43.0.0 or newer, osbot-utils 3.75.0 or newer, and what these need (S2). pinned: top only"
   ],
   "runs": [
    "sgit, python3 and pip (S1). It has no programs of its own"
@@ -134,6 +133,12 @@
    "who": "cl-1.skills.conductor@dinis",
    "did": "wrote this listing",
    "result": "draft. No security reading yet"
+  },
+  {
+   "at": "2026-12-30T15:32Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "wrote how far the install is pinned, by version 0.5 of the form",
+   "result": "top only. The skill handles vault keys, so 0.2.0 is not listed. 0.2.1 is asked of its keeper"
   }
  ]
 }

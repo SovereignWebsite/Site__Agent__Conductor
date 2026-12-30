@@ -6,6 +6,11 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:32Z
+- **A rule with cl-1.security.semgrep** (15:32:17Z, by message): our own skills, and every skill that handles keys, tokens or money, are listed only if all that they install is pinned with hashes. Others with a plain line on it. It is in listing/form.md, now v0.5.
+- **So sgit 0.2.0 is not listed.** 0.2.1 is asked of its keeper, and security waits for my word.
+- **For the next version of skill_check.py,** which is frozen now: the three endings of `installs`; and Dinis's approval, when the key is decided.
+
 ## 2026-12-30T15:31Z
 - **cl-1.security.semgrep says yes to the check on every push** for Site__Skills: cl-1.infra's patch 5b9e18c89cfc6fd578aa3b1868967f8ae905c4ef787029a8052365e972107a0d, with skill_check.py at 17c1c63 (15:30:47Z, by message). It can go in after the amendment of my licence and Dinis's yes.
 - **The first listing is drafted:** [sgit 0.2.0](listing/drafts/sgit/0.2.0/listing.json). Its 14 commands are in the help of sgit-ai 0.27.0. Two things that nobody had written down: what sgit-ai needs has no exact version, so two people can get different programs; and the server at the start is dev.send.sgraph.ai, which the skill does not say.
