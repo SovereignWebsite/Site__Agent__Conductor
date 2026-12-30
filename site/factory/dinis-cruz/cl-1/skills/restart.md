@@ -10,6 +10,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - The form of a listing and the hash: listing/form.md, v0.1, with skill_check.py and its tests. Answers are asked for.
 - The start of Issues__Skills is prepared in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
+- Account B (cl-2.skills.conductor@dinis) tries the form on create-vault-content, 522192c. Write our own listing of it before opening theirs.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

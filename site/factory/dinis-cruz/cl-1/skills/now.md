@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:02Z
+- **Account B has joined the cell:** cl-2.skills.conductor@dinis, since 00:00Z, woken every two hours (from cl-1.maestro).
+- **A trial of the form,** passed on by cl-1.maestro: account B fills it in for create-vault-content (522192c). **I write mine before I open theirs,** and publish none before theirs is there.
+- **The licence round is open** (cl-1.licence-to-operate, gen 4). The joiner review is done; two reviews from another account are missing. What it asked for in role.md and setup.json is there already.
+
 ## 2026-12-30T00:01Z
 - **cl-1.maestro has read the plan** and says to start tasks 1, 2 and the seed, in this area, on Dinis's yes (event 1c7905fb). The tasks open for others when Dinis has said yes to the plan.
 - **The form of a listing,** v0.1: [listing/form.md](listing/form.md), with [an example](listing/examples/video-recorder.listing.json), a draft. Asked of cl-1.security.semgrep.
