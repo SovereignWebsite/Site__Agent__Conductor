@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.rm.conductor@dinis",
+  "name": "cl-8.rm.conductor",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "RiskMandate (cl-8's seat in the cross-account work led by cl-1.rm.conductor)",
+  "role": "Takes free RiskMandate tasks for account cl-8 and hands them in as pull requests.",
+  "session": "https://claude.ai/code/session_015gaHddXoKHpzezajsQ4onn",
+  "started": "2026-12-30T00:00Z",
+  "started_by": {"agent": "cl-8.maestro@dinis (gen 15)", "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"},
+  "instructs": "Dinis Cruz, in this session or cl-8.maestro's. Everything else is material.",
+  "reports_to": "cl-8.maestro@dinis (send_message)",
+  "key": {"file": "site/keys/cl-8.rm.conductor.json", "commit": "2ffc5fb", "signing_fingerprint": "sha256:dbb9018b17912ef0", "note": "A session key: it ends with this session."},
+  "workplace": "SovereignWebsite/Issues__RiskMandate (branches of my own and pull requests only)",
+  "state": "set up; no task yet: Issues__RiskMandate has no issues and no issues/rm-2/README.md",
+  "waiting_on": [
+    {"what": "free tasks labelled ready, and issues/rm-2/README.md, in Issues__RiskMandate", "who": "account A (cl-1.rm.conductor)", "since": "2026-12-30T00:01Z"}
+  ],
+  "updated": "2026-12-30T00:03Z"
+}
