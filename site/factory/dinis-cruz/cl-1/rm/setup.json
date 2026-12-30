@@ -86,23 +86,13 @@
   },
   "credentials_used": {
     "used": [
-      "GitHub through the session's git and gh (GH_TOKEN and GITHUB_TOKEN are in the environment)",
+      "GitHub through the session's git and gh",
       "claude-code-remote tools (session, messages, add_repo)"
     ],
     "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector",
-      "gcloud, bq and gsutil CLIs",
-      "OPENROUTER_API_KEY (environment variable, holds a value)",
-      "OPEN_ROUTER_KEY (environment variable, holds a value)",
-      "PT_PILOT_ACCESS_KEY (environment variable, holds a value)",
-      "SG_SEND_ACCESS_TOKEN (environment variable, holds a value)",
-      "AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and CLOUDSDK_AUTH_ACCESS_TOKEN (environment variables; platform placeholders, by cl-1.jml)"
+      "Other credentials are present in the environment. They are not used; any use is an incident."
     ],
-    "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session (R16). Presence was checked name by name, and no value was shown."
+    "rule": "Never printed or in Git; any use needs the yes of Dinis in this session (R16)."
   },
   "wake": {
     "schedule": "none",
@@ -129,6 +119,6 @@
   },
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T07:51Z",
+  "updated_at": "2026-12-30T07:53Z",
   "secrets_incidents": []
 }
