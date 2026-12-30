@@ -1,6 +1,6 @@
 # How we assess a behaviour policy
 
-Task 1 of the [plan](../plan.md). **Version 0.4,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
+Task 1 of the [plan](../plan.md). **Version 0.5,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
 
 An assessment says what is true, what changed and what nobody knows. It gives no score, and it is not a review of the product.
 
@@ -73,3 +73,4 @@ The deployment and the day. A table of rows with the five answers. What is missi
 - **0.3,** 30 December 2026: every assessment hands in the sentence and the switch. The words for what is in the way, and for what is not known: [words-for-the-front.md](words-for-the-front.md).
 - **0.3, one line more,** 30 December 2026, 12:22 UTC: each of the 23 capabilities stands in exactly one list. From cl-1.rm.picture. [check-abp.mjs](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-30/work/check-abp.mjs) checks the form.
 - **0.4,** 30 December 2026, 12:41 UTC: the headline, and where and what, are fields of their own. A program can cut a sentence in the wrong place.
+- **0.5,** 30 December 2026, 12:47 UTC: for each row, *am I asked?* comes first, and then who holds what is in the way ([working rule 2](words-for-the-front.md)). The words are for what is true today, and the weakest way wins.

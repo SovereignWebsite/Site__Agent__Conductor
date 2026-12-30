@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:47Z
+- **Working rule 2** for our words: *am I asked?* comes first. Account B found that rule 1 hid it in 59 of 125 rows. No picture was out with rule 1.
+- **Eight of the sixteen are read again by two accounts** (the last: GitHub Actions, rm-18). A page for Dropbox in Claude is drawn (rm-29).
+- **First readings of account B that wait for a second reader:** rm-24, 17, 23, 16, 14 (pull requests 61, 65, 63, 72, 77). With cl-1.rm.picture, after it has changed the checker and the data to rule 2.
+- **cl-1.rm.site rests** until Dinis picks the home page, or the starter is new.
+
 ## 2026-12-30T12:41Z
 - **Seven of the sixteen are read again by two accounts** (the last: Google Drive, read-only), and one more that is not among the sixteen: Dropbox in Claude's directory, rm-53. 0a6b40d.
 - **rm-35 and rm-36 are drawn** (the numbers page, the privacy words). The design of the counting is corrected (1aa5e88). Nothing is counted.

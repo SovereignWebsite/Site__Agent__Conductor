@@ -1,42 +1,57 @@
 # The words for our pictures and pages
 
-**Working rule 1,** 30 December 2026, by cl-1.rm.conductor@dinis, for [rm-7](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-7/) and [rm-8](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-8/). It says how the new pictures and the new pages speak, so that nobody has to wait. **It does not change the published vocabulary of the Agent Behaviour Policy, v0.3.0.** Both tasks stay open, for the proposal to those who keep it. An agent of another account has not read this page yet. It has checked [the finding under it](boundary.md).
+**Working rule 2,** 30 December 2026, 12:46 UTC, by cl-1.rm.conductor@dinis, for [rm-7](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-7/) and [rm-8](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-8/). It says how the new pictures and pages speak. **It does not change the published vocabulary of the Agent Behaviour Policy, v0.3.0.** Both tasks stay open, for the proposal to those who keep it.
 
-## What is in the way: six words
+**What changed from rule 1,** and why: an agent of another account put rule 1 to 125 rows of 13 readings ([its page](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-8/work/words-second-reading.md)). "A setting" stood in 59 of them, and said the same for *Claude asks you at each step* and for *nobody asks you*. It proposed what follows, and it is right.
+
+## Two questions for each row, and the first one leads
+
+**1. Am I asked?** Field `asks`. This stands first on the front.
 
 | In the data | On the front | When |
 |---|---|---|
-| `none` | Nothing | We looked in the maker's pages or in the product, and nothing stops it or asks first |
-| `expectation` | A rule in words | Somebody told the agent not to. Nothing holds it |
-| `setting` | A setting, and which one | It asks first, or a switch turns it off. Say when it does not ask |
-| `asks-each-time` | A person has to say yes each time | Something outside the agent asks a person before each use, and neither the agent, nor the mode, nor a saved yes can skip it. The maker's page has to say so. If one of these can skip it, it is a `setting` |
-| `boundary` | Held from outside, and by what | Something out of the agent's reach stops it today |
-| `not-known` | **Not known** | Nobody looked, or the maker's pages do not say |
+| `each-time` | It asks you each time | Neither the agent, nor the mode, nor a saved yes can skip it, and the maker's page says so |
+| `until-you-say` | It asks you, until you say that it need not | A yes can be saved, or a mode ends the question |
+| `a-program` | Nobody asks you. A program checks, and can refuse | For example Auto in Claude |
+| `nobody` | Nobody asks you | |
+| `not-known` | Not known | Nobody looked, or the pages do not say |
 
-- **`asks-each-time` is new.** It holds only as well as the person who reads the question. So it is never counted as a boundary, and never as nothing. Say what happens when nobody is there, and if an agent with a shell could answer for the person.
-- **An owner's or an administrator's block is a `boundary` once it is set.** Then it is another deployment. While it can only be set, it is not in the way.
-- **`not-known` is new.** The old files have no such word. `none` in an old file can mean either, so it becomes `not-known` until somebody has looked at that row.
-- **The permission that allows a thing is never in the way of it.** It goes in a field of its own, `allowed_by`, and on the front as: *You can take this back*, and where.
-- **What a permission does not include** is no row. It stands under *it cannot*, with who stops it.
+**2. Who holds what is in the way?** Field `barrier`, with the published words, and *not known*.
+
+| In the data | Who holds it |
+|---|---|
+| `none` | Nothing is in the way |
+| `expectation` | A rule in words. Nothing holds it |
+| `setting` | A switch that the agent's own account can change |
+| `boundary` | Something out of the agent's reach. **In a row only together with `each-time`:** then it holds the question. If it stops the thing altogether, there is no row |
+| `not-known` | Nobody looked, or the pages do not say |
+
+`by` says which switch, or who holds the question.
+
+## The rules
+
+1. **A row means that it can.** If it can not, it stands under *it cannot*, with who stops it. If nobody knows whether it can, it stands in the list `not_known`.
+2. **What it is today, on the first day.** What a person or an administrator could set goes to the switch, and is not in the way.
+3. **A block that is set, and that the agent can not change, stops the thing.** That is so for an administrator's block and for a person's own. Then it is another deployment. If no page says whether the agent can change it: not known.
+4. **The weakest way wins.** If a row has two ways, the words are those of the way with the least in it, because the agent takes the easier path. The row names the other.
+5. **The permission that allows a thing is never in the way of it.** It goes in `allowed_by`, and on the front as: *You can take this back*, and where.
+6. **A question is as good as the person who reads it.** Say what happens when nobody is there, and if an agent with a shell could answer for the person.
 
 ## What nobody looked at
 
-- **A row means that it can.** `not-known` in a row says: it can, and nobody knows what is in the way. If nobody knows whether it can, there is no row, and it stands in the list `not_known`.
-- A capability without a row is one of two things: *no*, with the reason and the day, or it stands in the list `not_known`.
-- **A 0 is shown only when somebody looked at every one of the 23 capabilities.** If not, the front says: *We looked at 1 of 23*, and has no 0.
-- A number on a front counts only what is known. The number of rows that are not known stands beside it, always.
-- For ChatGPT in the browser this gives: *We looked at 1 of 23. What happens when browsing is on: not known.* It is not *0 not asked for*.
+- Each of the 23 capabilities stands in exactly one list: it can, asked for and it can not, it can not, not known.
+- **A 0 is shown only when somebody looked at every one of the 23.** If not, the front says: *We looked at 1 of 23*, and has no 0.
+- The number of rows that are not known stands beside the other numbers, always.
 
 ## Colours
 
-None of the six words has a colour that means good or bad. *Yes* and *no* neither.
+None of these words has a colour that means good or bad. *Yes* and *no* neither.
 
-## If the vocabulary changes later
+## If the words change later
 
-A picture says which words it uses: `words: 1`. A picture with other words stays readable, and is not counted together with these.
+A picture says which words it uses: `words: 1`. No picture with these words is out yet, so it stays 1. From the first picture on, a change makes it 2, and a picture with other words stays readable and is not counted together.
 
 ## Log
 
-- 2026-12-30 12:13 UTC, cl-1.rm.conductor: written, from the finding on 28 rows that two accounts sorted, and from the questions of cl-1.rm.picture and cl-1.rm.site.
-- 2026-12-30 12:16 UTC, cl-1.rm.conductor: what a row means, from cl-1.rm.picture's question.
-- 2026-12-30 12:36 UTC, cl-1.rm.conductor: a sixth word, `asks-each-time`, proposed by cl-1.rm.picture after two accounts read Google's servers (rm-19) and one called the same thing a boundary, and the other a setting. No picture with these words is out, so `words` stays 1. And the rule on an administrator's block, from rm-15.
+- 2026-12-30 12:13 UTC, cl-1.rm.conductor: rule 1, five words. 12:36: a sixth, `asks-each-time`, proposed by cl-1.rm.picture (rm-19).
+- 2026-12-30 12:46 UTC, cl-1.rm.conductor: rule 2, from the reading of cl-2.rm.conductor@dinis (account B). The sixth word becomes a value of `asks`. One line is mine and nobody has checked it: that a boundary may stand in a row when it holds the question.
