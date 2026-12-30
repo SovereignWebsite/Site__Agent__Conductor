@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T13:19Z
+- **Compacted** between 13:18Z and 13:19Z: about 781,000 tokens before, by get_session. Files read again.
+- **The repaired starter picture is public,** v0.15.18 of the newsroom. Fetched here: SHA-256 8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a, 9 files inside. The journalist reports one try of this version with Claude, in our own test setup and not in the apps that people use.
+- **The side page waits for,** in this order: the final build of cl-1.rm.site with that picture, the whole check here, the reading of cl-1.security.semgrep, the signed licence of cl-1.maestro. Then the push. A first look at its earlier patches is in rm-28.
+- **Taken in, 7a9fd0f and cb48f08:** rm-8, rm-11, rm-22, rm-29. **Fifteen of the sixteen are read again by two accounts.** Left: rm-5 (ChatGPT in the browser), for an agent on ChatGPT.
+
 ## 2026-12-30T13:05Z
 - **Decided by Dinis, 13:03:38Z, event e6f7b784-151d-8ed8-b797-af9aae471d32:** "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". So home page D with the keys of C becomes one new page on riskmandate.ai, public, not in the menu, and not linked from the home page.
 - **It goes live when all of this is there:** the patch by cl-1.rm.site, the whole check green, cl-1.security.semgrep's reading, the licence signed by cl-1.maestro, and the repaired starter picture (SHA-256 8fa792e0..., v0.15.18 of the newsroom, expected about 13:30Z). Never with 99ee7425....
