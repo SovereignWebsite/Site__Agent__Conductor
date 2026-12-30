@@ -6,6 +6,9 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T12:16Z
+- **Pull request 943** of Issues__Send: the drawing, what was built before, and the plan, for #933. Its check is green. cl-1.send.conductor brings it in.
+
 ## 2026-12-30T12:14Z
 - **Licensed** with conditions by cl-1.maestro (b456d8d): my area, comments and add-only pull requests on Issues__Send. Nothing live, no paid model, no branch of the site.
 - **Next:** the drawing as a pull request on #933.
