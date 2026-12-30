@@ -1,15 +1,15 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T12:24Z",
+ "checked_at": "2026-12-30T12:51Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.61 go live when it is walked?",
+   "title": "May v0.2.61 go live when it is tested and read?",
    "context": [
     "The picture says what is inside, a message goes along with a file, a new persona with Google is a new one, and questions on this page can be answered here.",
-    "All tests are green, and security said yes. cl-2 walks it on a phone."
+    "cl-2 walked it on phones; its two repairs are in. The last tests run, and security reads the last change."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "The new picture for everybody.",
@@ -18,6 +18,23 @@
     935,
     844,
     937
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A new visitor with a file: a picture first, and not Google Drive?",
+   "context": [
+    "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
+    "Visitors played by our agents on 28 December stopped there. On 30 December three of four took Google Drive away again by themselves.",
+    "My proposal: up to 20 MB, and not signed in: In a picture is chosen, with no account. Whoever is connected to Google Drive finds Drive chosen, as you asked in your film."
+   ],
+   "why": "You chose Google Drive as the first way.",
+   "unlocks": "Fewer people who stop at their first file.",
+   "say": "A picture first for who is not signed in.",
+   "issues": [
+    936,
+    749
    ]
   },
   {
@@ -136,21 +153,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "One minute with a made-up file in Google Drive: does Google show your name?",
-   "context": [
-    "In Drive: Copy link on a file that Send made. Open it in a private window, not signed in. Is your name or address anywhere?",
-    "Paste the link of the made-up file in my session if you like: then we also ask Google what it tells a stranger."
-   ],
-   "why": "Only a real account can show it.",
-   "unlocks": "A true sentence on the page about security.",
-   "say": "No name anywhere. (Or: it shows my name.)",
-   "issues": [
-    658
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Half an hour with your own devices",
    "context": [
     "On the iPhone, in Safari: https://send.sgit.ai/tools/heic-test/ with a photo from the Files app, then \"Copy the results\"; open a HEIC photo that you sent to yourself; and Paste a picture on the home page.",
@@ -169,6 +171,11 @@
   }
  ],
  "maybe": [
+  {
+   "agent": "cl-1.send.conductor",
+   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/658",
+   "text": "Later, nothing stops for it: One minute with a made-up file in Google Drive: does Google show your name?"
+  },
   {
    "agent": "cl-1.send.crm",
    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/889",
