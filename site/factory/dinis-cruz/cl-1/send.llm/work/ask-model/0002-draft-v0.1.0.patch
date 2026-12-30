@@ -1,4 +1,4 @@
-From dea88c7133925e3678c6b0361084c85acdc37321 Mon Sep 17 00:00:00 2001
+From bd0b6bad6f4a8c8b949aab9c774e8415acf9e2f2 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 18:39:07 +0000
 Subject: [PATCH] Draft v0.1.0, not for release yet: Ask Send with a model
@@ -27,10 +27,10 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  tests/made/send/tools.mjs   |  49 +++
  tests/made/send/words.mjs   |   3 +
  tests/test_ask.mjs          |  10 +-
- tests/test_panel.mjs        |  71 +++++
+ tests/test_panel.mjs        |  70 +++++
  tests/test_talk.mjs         |  59 ++++
  tools/check.py              |  24 +-
- 22 files changed, 1610 insertions(+), 30 deletions(-)
+ 22 files changed, 1609 insertions(+), 30 deletions(-)
  create mode 100644 site/back.html
  create mode 100644 site/back.mjs
  create mode 100644 site/look.mjs
@@ -316,7 +316,7 @@ index 0000000..0987260
 +export const estimate = (usage, price) => price && usage && Number.isFinite(usage.prompt_tokens) && Number.isFinite(usage.completion_tokens) ? { usd: usage.prompt_tokens * price.prompt + usage.completion_tokens * price.completion, estimated: true } : null
 diff --git a/site/panel.mjs b/site/panel.mjs
 new file mode 100644
-index 0000000..a195488
+index 0000000..944886c
 --- /dev/null
 +++ b/site/panel.mjs
 @@ -0,0 +1,53 @@
@@ -347,16 +347,16 @@ index 0000000..a195488
 +        })
 +        foot.replaceChildren(button('pick', T.back, () => send({ back: 1 }))); log.replaceChildren(el('div', { className: 'box' }, el('h1', { textContent: T.title }), said && el('p', { className: 'said', textContent: said }) || null, p('', T.lead), choose(), p('low', T.keeps), go, wait)); if (said) say(said)
 +    }
-+    /** What OpenRouter says about the key. One without a limit is dropped (cl-3.security-accountant). */
++    /** What OpenRouter says about the key. One without a limit, or without an end, is dropped (cl-3.security-accountant, cl-1.security.semgrep). */
 +    async function check() {
 +        const key = kept(); if (!key) return door(); try { info = await keyInfo({ key }) } catch (e) { if (e.code === 'key') { drop(); return door(T.fault.key) } return door(T.fault[e.code] ?? T.fault.other) }
-+        if (info.limit === null) { drop(); return door(T.end.nolimit) } if (!foot.querySelector('.ask')) log.replaceChildren(el('div', { className: 'box' }, el('h1', { textContent: T.title }), p('low', T.made))); draw()
++        if (info.limit === null || !(Date.parse(info.ends) > 0)) { drop(); return door(info.limit === null ? T.end.nolimit : T.end.noend) } if (!foot.querySelector('.ask')) log.replaceChildren(el('div', { className: 'box' }, el('h1', { textContent: T.title }), p('low', T.made))); draw()
 +    }
 +    function draw() {
 +        const old = foot.querySelector('.ask input'); if (!info) return
 +        const box = old ?? el('input', { type: 'text', autocomplete: 'off', maxLength: 600, placeholder: T.box, enterKeyHint: 'send', onkeydown: e => { if (e.key === 'Enter' && !e.isComposing && !busy && alive()) { e.preventDefault(); question(box) } } }); box.setAttribute('aria-label', T.boxes); box.setAttribute('aria-describedby', 'line')
 +        const had = document.activeElement === old, act = button('go act', busy ? T.stop : T.ask, () => busy ? busy.abort() : question(box)), read = Object.assign(button('go read', T.read, () => last?.focus()), { hidden: !last || !!busy })
-+        foot.replaceChildren(Object.assign(p('line', fill(T.line, model.who)), { id: 'line' }), el('div', { className: 'ask' }, box, act, read), el('details', { className: 'more', open: unfolded, ontoggle: e => { if (e.target.className === 'more') unfolded = e.target.open } }, el('summary', { textContent: `${model.id.split('/')[1]} · ${fill(T.left, (info.left ?? 0).toFixed(2))}` }), el('div', { className: 'box' }, choose(), p('low', `${info.ends ? fill(T.ends, new Date(info.ends).toLocaleString(lang === 'pt' ? 'pt-PT' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' })) : T.forever}`), out(), el('div', { className: 'row' }, button('pick', T.leave, leave), button('pick', T.back, () => send({ back: 1 })))))); if (had) box.focus()
++        foot.replaceChildren(Object.assign(p('line', fill(T.line, model.who)), { id: 'line' }), el('div', { className: 'ask' }, box, act, read), el('details', { className: 'more', open: unfolded, ontoggle: e => { if (e.target.className === 'more') unfolded = e.target.open } }, el('summary', { textContent: `${model.id.split('/')[1]} · ${fill(T.left, (info.left ?? 0).toFixed(2))}` }), el('div', { className: 'box' }, choose(), p('low', `${fill(T.ends, new Date(info.ends).toLocaleString(lang === 'pt' ? 'pt-PT' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' }))}`), out(), el('div', { className: 'row' }, button('pick', T.leave, leave), button('pick', T.back, () => send({ back: 1 })))))); if (had) box.focus()
 +    }
 +    const leave = () => { busy?.abort(); drop(); outs = null; last = null; before.length = 0; door() }
 +    async function question(box) {
@@ -461,7 +461,7 @@ index 6ef1933..dbe30db 100644
 +{"version": "v0.1.0"}
 diff --git a/site/words.mjs b/site/words.mjs
 new file mode 100644
-index 0000000..b824ef1
+index 0000000..0ba3788
 --- /dev/null
 +++ b/site/words.mjs
 @@ -0,0 +1,17 @@
@@ -469,17 +469,17 @@ index 0000000..b824ef1
 +export const WORDS = {
 +    en: { what: 'Ask Send', says: 'This is a part of Send, and it works only inside it.', way: 'Go to Send', title: 'Ask in your own words', lead: 'A language model answers, from the pages of Send. It runs at OpenRouter, with your own account there and your own money: a usual question costs far less than a cent with a small model.',
 +        model: 'Model', signin: 'Sign in at OpenRouter', keeps: 'You get a key for this tab, with a limit of $1 and an end after a day. It waits in this tab alone, and goes when you close the tab or sign out. Send never gets it.', opened: 'A window of OpenRouter is open. Go on there.', cancel: 'Cancel', closed: 'The sign-in was not finished. Nothing was kept.',
-+        line: 'What you type here goes to OpenRouter and to {}. Never type a password, a secret or the words of a backup.', box: 'Ask', boxes: 'Ask in your own words', ask: 'Ask', stop: 'Stop', back: 'Back to the ready answers', out: 'What goes out', outs: 'This, and nothing more, was sent for the last question:', none: 'Nothing was sent yet.', leave: 'Sign out', left: 'Left on your key: ${}.', ends: 'It ends on {}.', forever: 'This key does not end by itself. When you are done, remove it at OpenRouter.', remove: 'Your key at OpenRouter',
++        line: 'What you type here goes to OpenRouter and to {}. Never type a password, a secret or the words of a backup.', box: 'Ask', boxes: 'Ask in your own words', ask: 'Ask', stop: 'Stop', back: 'Back to the ready answers', out: 'What goes out', outs: 'This, and nothing more, was sent for the last question:', none: 'Nothing was sent yet.', leave: 'Sign out', left: 'Left on your key: ${}.', ends: 'It ends on {}.',
 +        cost: 'Cost: {}.', least: 'Cost: at least {}. Not all of it is known.', unknown: 'What it cost is not known.', made: 'A model wrote this. It can be wrong: the page it names is right.', working: 'Asking. Stop is there.', ready: 'The answer is there.', read: 'Read answer', open: 'Open {}', asked: 'Asked for', came: 'Came back', no: 'did not run', late: 'The page did not answer.', unsent: 'Something on this page is not sent yet. If you go, it may be lost.', anyway: 'Go all the same',
 +        looks: { key: 'This looks like a key. It was not sent. Ask without it.', link: 'This looks like a link with a key in it. It was not sent. Ask without it.', words: 'This looks like the words of a backup or a passphrase. It was not sent. Ask without them.', password: 'This looks like a password. It was not sent. Ask without it.' },
-+        end: { stopped: 'Stopped. With some providers the whole answer is charged all the same.', rounds: 'It looked for long and found no end. Ask in other words.', again: 'It looked for the same thing again and again. Ask in other words.', cost: 'This question reached its limit of {}. Ask something smaller.', length: 'The answer was longer than allowed, and is cut here.', nolimit: 'This key has no limit, so it is not used. It was dropped here: please remove it at OpenRouter, and sign in again with a limit.' },
++        end: { stopped: 'Stopped. With some providers the whole answer is charged all the same.', rounds: 'It looked for long and found no end. Ask in other words.', again: 'It looked for the same thing again and again. Ask in other words.', cost: 'This question reached its limit of {}. Ask something smaller.', length: 'The answer was longer than allowed, and is cut here.', nolimit: 'This key has no limit, so it is not used. It was dropped here: please remove it at OpenRouter, and sign in again with a limit.', noend: 'OpenRouter gives no end for this key, so it is not used. It was dropped here: please remove it at OpenRouter, and sign in again with an end, such as one day.' },
 +        fault: { key: 'OpenRouter does not take the key any more. Sign in again.', credit: 'There is no credit left on this key or this account.', refused: 'OpenRouter or the provider refused this question.', request: 'OpenRouter did not understand the request. Try another model.', rate: 'Too many questions at once. Wait a little.', late: 'No answer came in time.', down: 'The model does not answer now. Try another one.', network: 'OpenRouter could not be reached.', cut: 'The answer stopped in the middle.', answer: 'The answer could not be read.', other: 'Something went wrong here.' } },
 +    pt: { what: 'Pergunta ao Send', says: 'Isto é uma parte do Send, e só funciona dentro dele.', way: 'Ir para o Send', title: 'Pergunta com as tuas palavras', lead: 'Responde um modelo de linguagem, a partir das páginas do Send. Corre no OpenRouter, com a tua conta e o teu dinheiro: com um modelo pequeno, uma pergunta normal custa muito menos do que um cêntimo.',
 +        model: 'Modelo', signin: 'Entrar no OpenRouter', keeps: 'Recebes uma chave para este separador, com um limite de $1 e que acaba ao fim de um dia. Fica só neste separador, e desaparece quando o fechas ou sais. O Send nunca a recebe.', opened: 'Abriu-se uma janela do OpenRouter. Continua lá.', cancel: 'Cancelar', closed: 'A entrada não chegou ao fim. Nada ficou guardado.',
-+        line: 'O que escreves aqui vai para o OpenRouter e para {}. Nunca escrevas uma palavra-passe, um segredo ou as palavras de uma cópia de segurança.', box: 'Pergunta', boxes: 'Pergunta com as tuas palavras', ask: 'Perguntar', stop: 'Parar', back: 'Voltar às respostas prontas', out: 'O que sai daqui', outs: 'Para a última pergunta foi enviado isto, e mais nada:', none: 'Ainda nada foi enviado.', leave: 'Sair', left: 'Restam ${} na tua chave.', ends: 'Acaba em {}.', forever: 'Esta chave não acaba sozinha. Quando terminares, apaga-a no OpenRouter.', remove: 'A tua chave no OpenRouter',
++        line: 'O que escreves aqui vai para o OpenRouter e para {}. Nunca escrevas uma palavra-passe, um segredo ou as palavras de uma cópia de segurança.', box: 'Pergunta', boxes: 'Pergunta com as tuas palavras', ask: 'Perguntar', stop: 'Parar', back: 'Voltar às respostas prontas', out: 'O que sai daqui', outs: 'Para a última pergunta foi enviado isto, e mais nada:', none: 'Ainda nada foi enviado.', leave: 'Sair', left: 'Restam ${} na tua chave.', ends: 'Acaba em {}.',
 +        cost: 'Custou {}.', least: 'Custou pelo menos {}. Não se sabe tudo.', unknown: 'Não se sabe quanto custou.', made: 'Isto foi escrito por um modelo. Pode estar errado: certa é a página que ele nomeia.', working: 'A perguntar. Podes parar.', ready: 'A resposta está aí.', read: 'Ler resposta', open: 'Abrir {}', asked: 'Pediu', came: 'Veio', no: 'não correu', late: 'A página não respondeu.', unsent: 'Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.', anyway: 'Sair mesmo assim',
 +        looks: { key: 'Isto parece uma chave. Não foi enviado. Pergunta sem ela.', link: 'Isto parece um link com uma chave. Não foi enviado. Pergunta sem ele.', words: 'Isto parece as palavras de uma cópia de segurança. Não foi enviado. Pergunta sem elas.', password: 'Isto parece uma palavra-passe. Não foi enviado. Pergunta sem ela.' },
-+        end: { stopped: 'Parado. Alguns fornecedores cobram a resposta inteira na mesma.', rounds: 'Procurou muito e não chegou ao fim. Pergunta com outras palavras.', again: 'Procurou sempre a mesma coisa. Pergunta com outras palavras.', cost: 'Esta pergunta chegou ao limite de {}. Pergunta uma coisa mais pequena.', length: 'A resposta era mais longa do que o permitido, e está cortada aqui.', nolimit: 'Esta chave não tem limite, por isso não é usada. Foi apagada daqui: apaga-a também no OpenRouter, e entra outra vez com um limite.' },
++        end: { stopped: 'Parado. Alguns fornecedores cobram a resposta inteira na mesma.', rounds: 'Procurou muito e não chegou ao fim. Pergunta com outras palavras.', again: 'Procurou sempre a mesma coisa. Pergunta com outras palavras.', cost: 'Esta pergunta chegou ao limite de {}. Pergunta uma coisa mais pequena.', length: 'A resposta era mais longa do que o permitido, e está cortada aqui.', nolimit: 'Esta chave não tem limite, por isso não é usada. Foi apagada daqui: apaga-a também no OpenRouter, e entra outra vez com um limite.', noend: 'O OpenRouter não diz quando esta chave acaba, por isso não é usada. Foi apagada daqui: apaga-a também no OpenRouter, e entra outra vez com um prazo, por exemplo um dia.' },
 +        fault: { key: 'O OpenRouter já não aceita a chave. Entra outra vez.', credit: 'Já não há saldo nesta chave ou nesta conta.', refused: 'O OpenRouter ou o fornecedor recusou esta pergunta.', request: 'O OpenRouter não percebeu o pedido. Experimenta outro modelo.', rate: 'Demasiadas perguntas ao mesmo tempo. Espera um pouco.', late: 'A resposta não chegou a tempo.', down: 'O modelo não responde agora. Experimenta outro.', network: 'Não foi possível chegar ao OpenRouter.', cut: 'A resposta parou a meio.', answer: 'Não foi possível ler a resposta.', other: 'Alguma coisa correu mal aqui.' } },
 +}
 diff --git a/tests/made/orders.json b/tests/made/orders.json
@@ -1691,10 +1691,10 @@ index 59e634c..3e583fa 100644
 +import './test_panel.mjs'
 diff --git a/tests/test_panel.mjs b/tests/test_panel.mjs
 new file mode 100644
-index 0000000..3772c6b
+index 0000000..4062809
 --- /dev/null
 +++ b/tests/test_panel.mjs
-@@ -0,0 +1,71 @@
+@@ -0,0 +1,70 @@
 +/* node --test tests/test_panel.mjs: the panel with a model in Chromium, with a made-up Send around it and a made-up OpenRouter. Nothing leaves this machine, and there is no real key. */
 +import test, { before, after } from 'node:test'
 +import assert from 'node:assert/strict'
@@ -1742,9 +1742,8 @@ index 0000000..3772c6b
 +    assert.deepEqual(await v.frame().evaluate(() => [document.querySelectorAll('img, a, iframe, form, script:not([src])').length, globalThis.x]), [0, undefined]); assert.deepEqual([...new Set(v.asked.map(a => new URL(a.url).origin))], ['https://openrouter.ai']); assert.deepEqual(v.faults, []); await v.end()
 +})
 +test('with a key in the tab the frame reaches OpenRouter, and nothing else', async () => { const v = await open(); await v.f.locator('#line').waitFor(); const r = await v.frame().evaluate(async () => { const go = async u => { try { await fetch(u); return 'went' } catch { return 'refused' } }; return [await go('https://other.example/'), await go('https://send.sgit.ai/x'), await go('/version.json'), await go('https://openrouter.ai/api/v1/key')] }); assert.deepEqual(r, ['refused', 'refused', 'refused', 'went']); await v.end() })
-+test('a key with no limit is dropped, and the person is told; one with no end is used, and that is told', async () => {
-+    const v = await open({ info: { limit: null, expires_at: null } }); await v.f.locator('.said').waitFor(); assert.match(await v.f.locator('.said').innerText(), /no limit, so it is not used/); assert.equal(await v.frame().evaluate(() => sessionStorage.getItem('ask.key')), null); assert.equal(await v.f.locator('.ask').count(), 0); await v.end()
-+    const w = await open({ info: { limit: 1, limit_remaining: 1, expires_at: null } }); await w.f.locator('#line').waitFor(); await w.unfold(); assert.match(await w.f.locator('.foot').innerText(), /does not end by itself/); await w.end()
++test('a key with no limit, or with no end, is dropped, and the person is told', async () => {
++    for (const [info, words] of [[{ limit: null, expires_at: '2026-12-31T18:00:00Z' }, /no limit, so it is not used/], [{ limit: 1, limit_remaining: 1, expires_at: null }, /no end for this key, so it is not used/], [{ limit: 1, limit_remaining: 1 }, /no end/], [{ limit: 1, limit_remaining: 1, expires_at: 'never' }, /no end/]]) { const v = await open({ info }); await v.f.locator('.said').waitFor(); assert.match(await v.f.locator('.said').innerText(), words); assert.equal(await v.frame().evaluate(() => sessionStorage.getItem('ask.key')), null); assert.equal(await v.f.locator('.ask').count(), 0); await v.end() }
 +})
 +test('the sign-in: the window of OpenRouter with a limit and an end, the code only with our state, and the key stays in this tab', async () => {
 +    const v = await open({ key: false }); const [w] = await Promise.all([v.context.waitForEvent('page'), v.f.getByRole('button', { name: 'Sign in at OpenRouter' }).click()]); await w.waitForURL(/openrouter\.ai\/auth/); const q = new URL(w.url()).searchParams

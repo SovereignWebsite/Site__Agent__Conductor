@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:12Z
+- **Security says yes to Ask Send with a model,** both patches. One point taken in: a key without an end is dropped too. So 0002 has a new hash and is read once more.
+- **Open:** the address, the yes of Dinis to the release and to the money of the trial.
+
 ## 2026-12-30T18:56Z
 - **I was wrong, and put it right:** Ask Send is on How it works, Prices and the other pages of its list. I had taken "no policy" for "no drawer". What is true: 47 other pages have the drawer without the tab (work/send-951/more-pages.md).
 - **0007 is on send-268-join b6188b4b now,** with a test for a page to read. For security: on those pages the list alone decides, because they have no policy.
