@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T18:05Z",
+ "checked_at": "2026-12-30T18:49Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -66,7 +66,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "send-963-look 21177952a and send-966-own 15fcb36f3 with the conductor; #966 with security. #963 point 3 waits for security.",
+     "now": "#963 step 1 f71cc299d (security yes); step 2 page button next; send-267-own 59b6d44f5 for v0.2.67",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -94,18 +94,22 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-30 17:40 UTC"
+     "updated": "2026-12-30 18:40 UTC"
     },
     {
      "name": "cl-1.send.design",
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
      "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-     "now": "The user area with its own navigation is drawn and waits for a yes; the slides in Open are being built",
+     "now": "Two drawings wait for a yes: the user area, and what is inside a picture",
      "waits_for_dinis": [
       {
        "what": "the £5 payment link from Stripe, for \"Pay £5\"",
        "since": "2026-12-30T11:38Z"
+      },
+      {
+       "what": "a yes to the page that shows what is inside a picture (977)",
+       "since": "2026-12-30T18:09Z"
       },
       {
        "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
@@ -118,13 +122,19 @@
       {
        "what": "a yes to the top bar for the demo and skill sites (941)",
        "since": "2026-12-30T11:47Z"
-      },
-      {
-       "what": "the word beside the £5.00 at the top (82)",
-       "since": "2026-12-30T13:10Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T18:09Z",
+       "text": "See what is inside a picture, as a page to click",
+       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
+      },
+      {
+       "when": "2026-12-30T18:09Z",
+       "text": "Live in v0.2.66: the slides of a debrief come first, on a dark stage",
+       "url": "https://send.sgit.ai/open/"
+      },
       {
        "when": "2026-12-30T16:08Z",
        "text": "The user area with its own navigation, people, inbox and key, as a page to click",
@@ -139,19 +149,9 @@
        "when": "2026-12-30T13:56Z",
        "text": "Ask Send on a phone, as a page to press, with a review",
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
-      },
-      {
-       "when": "2026-12-30T13:34Z",
-       "text": "Live in v0.2.61: the picture of a file says what is inside; Messages as a second window beside the user area",
-       "url": "https://send.sgit.ai/send/"
-      },
-      {
-       "when": "2026-12-30T11:49Z",
-       "text": "One top bar for all sites of Send, as a page to click",
-       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
       }
      ],
-     "updated": "2026-12-30T16:10Z"
+     "updated": "2026-12-30T18:09Z"
     },
     {
      "name": "cl-1.send.drive",
@@ -211,12 +211,8 @@
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "The check for private keys before a release is quick again, and waits for the reading of security. Next: your recording of the slow pages (845)",
+     "now": "A release that has the same files as a run that was green does not run the tests in the browser again: built, waits for the reading of security",
      "waits_for_dinis": [
-      {
-       "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
-       "since": "2026-12-28T15:03Z"
-      },
       {
        "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
        "since": "2026-12-30T11:42Z"
@@ -254,7 +250,7 @@
        "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
       }
      ],
-     "updated": "2026-12-30T18:01Z"
+     "updated": "2026-12-30T18:08Z"
     },
     {
      "name": "cl-1.send.website",
@@ -388,18 +384,23 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Ask Send without a model is live. The site for ask.send.sgit.ai has its first version; its address needs the domain and the DNS record",
+     "now": "Ask Send without a model is live (v0.2.66). With a model it is built and tried with made-up answers, and waits for security, the address and the yes of Dinis",
      "waits_for_dinis": [
       {
-       "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai (steps with cl-1.infra)",
-       "since": "2026-12-30T18:00Z"
+       "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai",
+       "since": "2026-12-30T17:58Z"
       },
       {
        "what": "yes or no to a trial of models with a limit of 5 dollars (work/ask-model/)",
-       "since": "2026-12-30T18:01Z"
+       "since": "2026-12-30T18:02Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T18:46Z",
+       "text": "Ask Send with a model, as a draft: the box, the sign-in, what goes out and what it costs. Tried with made-up answers. A picture of it",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-model/panel.png"
+      },
       {
        "when": "2026-12-30T18:00Z",
        "text": "The first version of the site for ask.send.sgit.ai: an empty page that only Send can use, with its checks",
@@ -419,14 +420,9 @@
        "when": "2026-12-30T15:12Z",
        "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
-      },
-      {
-       "when": "2026-12-30T15:10Z",
-       "text": "Thirty questions of visitors, tried on Ask Send: which get the right answer, and which do not yet",
-       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/thirty-now.md"
       }
      ],
-     "updated": "2026-12-30T18:01Z"
+     "updated": "2026-12-30T18:46Z"
     }
    ]
   },

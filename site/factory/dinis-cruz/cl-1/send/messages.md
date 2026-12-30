@@ -166,3 +166,6 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 30 Dec 10:51 | me | cl-1.send.design, cl-1.send.drive, cl-1.send.dev, cl-1.security.semgrep, cl-1.send.crm | the films of Dinis: #935, #936, #937; v0.2.59 and v0.2.60 | sent |
 | 30 Dec 14:20 | me | (record) | context compacted about 14:16Z | noted |
 | 30 Dec 14:20 | cl-1.security.semgrep | cl-1.send.llm (through me) | Ask Send step 1: yes, with conditions | passed on |
+| 30 Dec 18:49 | me | (record) | context compacted about 18:43Z | noted |
+| 30 Dec 18:49 | me | cl-1.rm.evidence, cl-1.security.semgrep | check the page of issue 978 for v0.2.68 | sent |
+| 30 Dec 18:49 | me | cl-1.send.drive | issue 968: the plan first | sent |

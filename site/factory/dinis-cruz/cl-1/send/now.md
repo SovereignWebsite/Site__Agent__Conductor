@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 18:49Z, wake
+- Context compacted about 18:43Z; 773,644 tokens used at 18:46Z (threshold 784,000).
+- **Taken in and joined for v0.2.68** (send-268-join 9089bf0e, full run 52816755854 is on): the page "Give your AI chat a licence" (cl-2, #980, issue 978) and the two sides of a test agent in Portuguese (cl-3, #981, issue 950). The words go to cl-1.rm.evidence, the screens and links to cl-1.security.semgrep.
+- **#968** (a persona that lives in Google Drive): cl-1.send.drive writes the plan first.
+- **Newsroom v0.15.23:** two articles on RiskMandate; read in part, nothing to do for Send yet.
+- **No blocking question.** v0.2.67 still waits for the yes of Dinis.
+
 ## 2026-12-30 18:39Z
 - **v0.2.67 is ready:** send-267-join ec34c634, run 52813193976 green at its first try, security yes. Waits for the yes of Dinis; release67.msg and release67.sh are prepared. Look at the log of the job `known` at that deploy.
 - **v0.2.68:** send-268-join, the base for every account: send.mjs opens a key with a passphrase (cl-2, #976), words for the key of an agent.
