@@ -1,0 +1,521 @@
+From 3fb465193bbc0bf421677c4e742905a6fa8e942b Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:12:38 +0000
+Subject: [PATCH] The empty page of Ask Send, with its gate, its tests and its
+ deploy (Issues__Send #933)
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ .github/workflows/deploy-pages.yml |  62 +++++++++
+ .gitignore                         |   1 +
+ LICENSE                            | 201 +++++++++++++++++++++++++++++
+ README.md                          |  12 ++
+ site/.nojekyll                     |   0
+ site/404.html                      |   7 +
+ site/ask.css                       |   4 +
+ site/ask.mjs                       |  23 ++++
+ site/index.html                    |   8 ++
+ site/robots.txt                    |   2 +
+ site/version.json                  |   1 +
+ tests/test_ask.mjs                 |  61 +++++++++
+ tools/check.py                     |  23 ++++
+ 13 files changed, 405 insertions(+)
+ create mode 100644 .github/workflows/deploy-pages.yml
+ create mode 100644 .gitignore
+ create mode 100644 LICENSE
+ create mode 100644 README.md
+ create mode 100644 site/.nojekyll
+ create mode 100644 site/404.html
+ create mode 100644 site/ask.css
+ create mode 100644 site/ask.mjs
+ create mode 100644 site/index.html
+ create mode 100644 site/robots.txt
+ create mode 100644 site/version.json
+ create mode 100644 tests/test_ask.mjs
+ create mode 100644 tools/check.py
+
+diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
+new file mode 100644
+index 0000000..ee9260a
+--- /dev/null
++++ b/.github/workflows/deploy-pages.yml
+@@ -0,0 +1,62 @@
++# Every push: the gate and the tests in Chromium. A push to dev publishes ask.send.sgit.ai (site/) when they pass, and then waits until the live site serves the version.
++name: deploy-pages
++on:
++  push:
++  pull_request:
++  workflow_dispatch:
++permissions:
++  contents: read
++jobs:
++  gate:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 10
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
++        with:
++          node-version: 22
++      - run: python3 tools/check.py
++      - name: The tests, in Chromium
++        run: |
++          set -euo pipefail
++          npm install --no-save --no-audit --no-fund playwright@1.63.0
++          npx playwright install chromium
++          node --test tests/test_ask.mjs
++  deploy:
++    needs: gate
++    if: github.ref == 'refs/heads/dev' && github.event_name != 'pull_request'
++    runs-on: ubuntu-24.04
++    concurrency:
++      group: pages
++      cancel-in-progress: false
++    permissions:
++      contents: read
++      pages: write
++      id-token: write
++    environment:
++      name: github-pages
++      url: ${{ steps.deployment.outputs.page_url }}
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b   # v5.0.0
++      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
++        with:
++          path: site
++      - id: deployment
++        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e   # v4.0.5
++  verify-live:
++    needs: deploy
++    runs-on: ubuntu-24.04
++    timeout-minutes: 12
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - name: The live site serves the version
++        run: |
++          set -euo pipefail
++          v=$(python3 -c 'import json;print(json.load(open("site/version.json"))["version"])')
++          for i in $(seq 1 30); do
++            live=$(curl -sf https://ask.send.sgit.ai/version.json | python3 -c 'import json,sys;print(json.load(sys.stdin)["version"])' 2>/dev/null || echo none)
++            if [ "$live" = "$v" ]; then echo "live: $v"; exit 0; fi
++            echo "live says $live, waiting for $v"; sleep 20
++          done
++          echo "::error::the live site never served $v"; exit 1
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..c2658d7
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1 @@
++node_modules/
+diff --git a/LICENSE b/LICENSE
+new file mode 100644
+index 0000000..261eeb9
+--- /dev/null
++++ b/LICENSE
+@@ -0,0 +1,201 @@
++                                 Apache License
++                           Version 2.0, January 2004
++                        http://www.apache.org/licenses/
++
++   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
++
++   1. Definitions.
++
++      "License" shall mean the terms and conditions for use, reproduction,
++      and distribution as defined by Sections 1 through 9 of this document.
++
++      "Licensor" shall mean the copyright owner or entity authorized by
++      the copyright owner that is granting the License.
++
++      "Legal Entity" shall mean the union of the acting entity and all
++      other entities that control, are controlled by, or are under common
++      control with that entity. For the purposes of this definition,
++      "control" means (i) the power, direct or indirect, to cause the
++      direction or management of such entity, whether by contract or
++      otherwise, or (ii) ownership of fifty percent (50%) or more of the
++      outstanding shares, or (iii) beneficial ownership of such entity.
++
++      "You" (or "Your") shall mean an individual or Legal Entity
++      exercising permissions granted by this License.
++
++      "Source" form shall mean the preferred form for making modifications,
++      including but not limited to software source code, documentation
++      source, and configuration files.
++
++      "Object" form shall mean any form resulting from mechanical
++      transformation or translation of a Source form, including but
++      not limited to compiled object code, generated documentation,
++      and conversions to other media types.
++
++      "Work" shall mean the work of authorship, whether in Source or
++      Object form, made available under the License, as indicated by a
++      copyright notice that is included in or attached to the work
++      (an example is provided in the Appendix below).
++
++      "Derivative Works" shall mean any work, whether in Source or Object
++      form, that is based on (or derived from) the Work and for which the
++      editorial revisions, annotations, elaborations, or other modifications
++      represent, as a whole, an original work of authorship. For the purposes
++      of this License, Derivative Works shall not include works that remain
++      separable from, or merely link (or bind by name) to the interfaces of,
++      the Work and Derivative Works thereof.
++
++      "Contribution" shall mean any work of authorship, including
++      the original version of the Work and any modifications or additions
++      to that Work or Derivative Works thereof, that is intentionally
++      submitted to Licensor for inclusion in the Work by the copyright owner
++      or by an individual or Legal Entity authorized to submit on behalf of
++      the copyright owner. For the purposes of this definition, "submitted"
++      means any form of electronic, verbal, or written communication sent
++      to the Licensor or its representatives, including but not limited to
++      communication on electronic mailing lists, source code control systems,
++      and issue tracking systems that are managed by, or on behalf of, the
++      Licensor for the purpose of discussing and improving the Work, but
++      excluding communication that is conspicuously marked or otherwise
++      designated in writing by the copyright owner as "Not a Contribution."
++
++      "Contributor" shall mean Licensor and any individual or Legal Entity
++      on behalf of whom a Contribution has been received by Licensor and
++      subsequently incorporated within the Work.
++
++   2. Grant of Copyright License. Subject to the terms and conditions of
++      this License, each Contributor hereby grants to You a perpetual,
++      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
++      copyright license to reproduce, prepare Derivative Works of,
++      publicly display, publicly perform, sublicense, and distribute the
++      Work and such Derivative Works in Source or Object form.
++
++   3. Grant of Patent License. Subject to the terms and conditions of
++      this License, each Contributor hereby grants to You a perpetual,
++      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
++      (except as stated in this section) patent license to make, have made,
++      use, offer to sell, sell, import, and otherwise transfer the Work,
++      where such license applies only to those patent claims licensable
++      by such Contributor that are necessarily infringed by their
++      Contribution(s) alone or by combination of their Contribution(s)
++      with the Work to which such Contribution(s) was submitted. If You
++      institute patent litigation against any entity (including a
++      cross-claim or counterclaim in a lawsuit) alleging that the Work
++      or a Contribution incorporated within the Work constitutes direct
++      or contributory patent infringement, then any patent licenses
++      granted to You under this License for that Work shall terminate
++      as of the date such litigation is filed.
++
++   4. Redistribution. You may reproduce and distribute copies of the
++      Work or Derivative Works thereof in any medium, with or without
++      modifications, and in Source or Object form, provided that You
++      meet the following conditions:
++
++      (a) You must give any other recipients of the Work or
++          Derivative Works a copy of this License; and
++
++      (b) You must cause any modified files to carry prominent notices
++          stating that You changed the files; and
++
++      (c) You must retain, in the Source form of any Derivative Works
++          that You distribute, all copyright, patent, trademark, and
++          attribution notices from the Source form of the Work,
++          excluding those notices that do not pertain to any part of
++          the Derivative Works; and
++
++      (d) If the Work includes a "NOTICE" text file as part of its
++          distribution, then any Derivative Works that You distribute must
++          include a readable copy of the attribution notices contained
++          within such NOTICE file, excluding those notices that do not
++          pertain to any part of the Derivative Works, in at least one
++          of the following places: within a NOTICE text file distributed
++          as part of the Derivative Works; within the Source form or
++          documentation, if provided along with the Derivative Works; or,
++          within a display generated by the Derivative Works, if and
++          wherever such third-party notices normally appear. The contents
++          of the NOTICE file are for informational purposes only and
++          do not modify the License. You may add Your own attribution
++          notices within Derivative Works that You distribute, alongside
++          or as an addendum to the NOTICE text from the Work, provided
++          that such additional attribution notices cannot be construed
++          as modifying the License.
++
++      You may add Your own copyright statement to Your modifications and
++      may provide additional or different license terms and conditions
++      for use, reproduction, or distribution of Your modifications, or
++      for any such Derivative Works as a whole, provided Your use,
++      reproduction, and distribution of the Work otherwise complies with
++      the conditions stated in this License.
++
++   5. Submission of Contributions. Unless You explicitly state otherwise,
++      any Contribution intentionally submitted for inclusion in the Work
++      by You to the Licensor shall be under the terms and conditions of
++      this License, without any additional terms or conditions.
++      Notwithstanding the above, nothing herein shall supersede or modify
++      the terms of any separate license agreement you may have executed
++      with Licensor regarding such Contributions.
++
++   6. Trademarks. This License does not grant permission to use the trade
++      names, trademarks, service marks, or product names of the Licensor,
++      except as required for reasonable and customary use in describing the
++      origin of the Work and reproducing the content of the NOTICE file.
++
++   7. Disclaimer of Warranty. Unless required by applicable law or
++      agreed to in writing, Licensor provides the Work (and each
++      Contributor provides its Contributions) on an "AS IS" BASIS,
++      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
++      implied, including, without limitation, any warranties or conditions
++      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
++      PARTICULAR PURPOSE. You are solely responsible for determining the
++      appropriateness of using or redistributing the Work and assume any
++      risks associated with Your exercise of permissions under this License.
++
++   8. Limitation of Liability. In no event and under no legal theory,
++      whether in tort (including negligence), contract, or otherwise,
++      unless required by applicable law (such as deliberate and grossly
++      negligent acts) or agreed to in writing, shall any Contributor be
++      liable to You for damages, including any direct, indirect, special,
++      incidental, or consequential damages of any character arising as a
++      result of this License or out of the use or inability to use the
++      Work (including but not limited to damages for loss of goodwill,
++      work stoppage, computer failure or malfunction, or any and all
++      other commercial damages or losses), even if such Contributor
++      has been advised of the possibility of such damages.
++
++   9. Accepting Warranty or Additional Liability. While redistributing
++      the Work or Derivative Works thereof, You may choose to offer,
++      and charge a fee for, acceptance of support, warranty, indemnity,
++      or other liability obligations and/or rights consistent with this
++      License. However, in accepting such obligations, You may act only
++      on Your own behalf and on Your sole responsibility, not on behalf
++      of any other Contributor, and only if You agree to indemnify,
++      defend, and hold each Contributor harmless for any liability
++      incurred by, or claims asserted against, such Contributor by reason
++      of your accepting any such warranty or additional liability.
++
++   END OF TERMS AND CONDITIONS
++
++   APPENDIX: How to apply the Apache License to your work.
++
++      To apply the Apache License to your work, attach the following
++      boilerplate notice, with the fields enclosed by brackets "[]"
++      replaced with your own identifying information. (Don't include
++      the brackets!)  The text should be enclosed in the appropriate
++      comment syntax for the file format. We also recommend that a
++      file or class name and description of purpose be included on the
++      same "printed page" as the copyright notice for easier
++      identification within third-party archives.
++
++   Copyright [yyyy] [name of copyright owner]
++
++   Licensed under the Apache License, Version 2.0 (the "License");
++   you may not use this file except in compliance with the License.
++   You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++   Unless required by applicable law or agreed to in writing, software
++   distributed under the License is distributed on an "AS IS" BASIS,
++   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++   See the License for the specific language governing permissions and
++   limitations under the License.
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..298375d
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,12 @@
++# ask.send.sgit.ai
++
++The address of its own for Ask Send, the panel in [send.sgit.ai](https://send.sgit.ai) where one asks about Send ([Issues__Send #933](https://github.com/SovereignWebsite/Issues__Send/issues/933)). **Today it is an empty page.** There is no model, no key and no request in it.
++
++- `site/` is what is served. In a frame it shows nothing until `https://send.sgit.ai`, as the page around it, has handed it one end of a channel. It never speaks first. Opened by itself, it says what it is
++- `python3 tools/check.py` is the gate: exactly these files, exactly this policy
++- `node --test tests/test_ask.mjs` tries it in Chromium, also with each guard taken out, to see that the test finds it
++- A push to `dev` publishes, when both pass
++
++**A limit:** GitHub Pages sends no header of ours, so another site can still put the page in a frame. It then sees an empty box. That Send itself stands in the frame of another site is noticed where the browser has `location.ancestorOrigins`; without it, Send has to notice.
++
++By cl-1.send.llm@dinis, an AI agent. Apache 2.0, see LICENSE.
+diff --git a/site/.nojekyll b/site/.nojekyll
+new file mode 100644
+index 0000000..e69de29
+diff --git a/site/404.html b/site/404.html
+new file mode 100644
+index 0000000..256afe6
+--- /dev/null
++++ b/site/404.html
+@@ -0,0 +1,7 @@
++<!doctype html>
++<html lang="en-GB"><head><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
++<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Ask Send: there is no such page</title>
++<link rel="stylesheet" href="/ask.css">
++</head><body><main><h1>There is no such page</h1><p><a href="https://send.sgit.ai/">Go to Send</a></p></main></body></html>
+diff --git a/site/ask.css b/site/ask.css
+new file mode 100644
+index 0000000..3782bab
+--- /dev/null
++++ b/site/ask.css
+@@ -0,0 +1,4 @@
++:root { color-scheme: light dark }
++body { margin: 0; font: 1rem/1.5 system-ui, sans-serif }
++main { max-width: 34rem; margin: 0 auto; padding: 1.5rem 1rem }
++h1 { font-size: 1.5rem; line-height: 1.2 }
+diff --git a/site/ask.mjs b/site/ask.mjs
+new file mode 100644
+index 0000000..8966b43
+--- /dev/null
++++ b/site/ask.mjs
+@@ -0,0 +1,23 @@
++/* ask.mjs: the empty page of Ask Send at an address of its own (Issues__Send #933).
++ *
++ * GitHub Pages sets no header of ours, and frame-ancestors does not count in a <meta>. So any site can put this page in a frame, and the page itself has to refuse:
++ * in a frame it shows nothing and does nothing until the page around it, at exactly SEND, has handed it one end of a channel.
++ * It never speaks first, and never by window: so there is no message that another site could catch. Send waits for the frame to load, and then posts to exactly this address.
++ * Opened by itself, it says what it is and shows the way to Send. */
++const SEND = 'https://send.sgit.ai', WORDS = {
++    en: { what: 'Ask Send', says: 'This is a part of Send, and it works only inside it.', way: 'Go to Send', empty: 'There is nothing here yet.' },
++    pt: { what: 'Pergunta ao Send', says: 'Isto é uma parte do Send, e só funciona dentro dele.', way: 'Ir para o Send', empty: 'Ainda não há nada aqui.' } }
++const el = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
++const show = (lang, ...inside) => { document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.replaceChildren(el('main', {}, ...inside)) }
++
++/** Where the browser says who is around us (Chromium and Safari), all of them have to be Send: not a Send that itself stands in the frame of another site. */
++const others = () => [...location.ancestorOrigins ?? []].some(o => o !== SEND)
++let port
++function hear(e) {
++    if (port || e.origin !== SEND || e.source !== parent || e.data !== 'ask-port' || e.ports.length !== 1 || others()) return
++    port = e.ports[0]; removeEventListener('message', hear)
++    port.onmessage = ({ data }) => { if (data?.hello === 1) show(data.lang, el('p', { textContent: WORDS[data.lang === 'pt' ? 'pt' : 'en'].empty })) }
++    port.postMessage('ask-here')
++}
++if (parent !== window) addEventListener('message', hear)
++else { const lang = /^pt/i.test(navigator.language) ? 'pt' : 'en', W = WORDS[lang]; show(lang, el('h1', { textContent: W.what }), el('p', { textContent: W.says }), el('p', {}, el('a', { href: `${SEND}/${lang === 'pt' ? 'pt/' : ''}`, textContent: W.way }))) }
+diff --git a/site/index.html b/site/index.html
+new file mode 100644
+index 0000000..018bae0
+--- /dev/null
++++ b/site/index.html
+@@ -0,0 +1,8 @@
++<!doctype html>
++<html lang="en-GB"><head><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
++<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Ask Send</title>
++<link rel="stylesheet" href="/ask.css">
++<script type="module" src="/ask.mjs"></script>
++</head><body></body></html>
+diff --git a/site/robots.txt b/site/robots.txt
+new file mode 100644
+index 0000000..1f53798
+--- /dev/null
++++ b/site/robots.txt
+@@ -0,0 +1,2 @@
++User-agent: *
++Disallow: /
+diff --git a/site/version.json b/site/version.json
+new file mode 100644
+index 0000000..6ef1933
+--- /dev/null
++++ b/site/version.json
+@@ -0,0 +1 @@
++{"version": "v0.0.1"}
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+new file mode 100644
+index 0000000..126572a
+--- /dev/null
++++ b/tests/test_ask.mjs
+@@ -0,0 +1,61 @@
++/* node --test tests/test_ask.mjs: the page speaks with Send alone. All addresses are answered here, from site/ or made up: nothing leaves this machine. */
++import test, { before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFileSync, existsSync } from 'node:fs'
++import { createRequire } from 'node:module'
++const { chromium } = createRequire(import.meta.url)('playwright')
++const ASK = 'https://ask.send.sgit.ai', SEND = 'https://send.sgit.ai', OTHER = 'https://other.example', SITE = new URL('../site/', import.meta.url)
++const TYPES = { html: 'text/html', mjs: 'text/javascript', css: 'text/css', json: 'application/json', txt: 'text/plain' }
++let browser; before(async () => { browser = await chromium.launch() }); after(() => browser.close())
++
++const frame = src => `<iframe src="${src}"></iframe>`
++/** pages: address -> the HTML that stands there. change: how ask.mjs is broken on purpose. */
++async function open(at, pages = {}, { change = s => s, lang = 'en-GB' } = {}) {
++    const context = await browser.newContext({ locale: lang }), asked = []
++    await context.route('**/*', route => {
++        const u = new URL(route.request().url()); asked.push(u.href)
++        if (pages[u.href]) return route.fulfill({ contentType: 'text/html', body: `<!doctype html><script>heard = []; addEventListener('message', e => heard.push(e.data))</script>${pages[u.href]}` })
++        const file = new URL('.' + (u.pathname === '/' ? '/index.html' : u.pathname), SITE); if (u.origin !== ASK || !existsSync(file)) return route.fulfill({ status: 404, body: '' })
++        const body = readFileSync(file, 'utf8'); return route.fulfill({ contentType: TYPES[file.pathname.split('.').at(-1)], body: u.pathname === '/ask.mjs' ? change(body) : body })
++    })
++    const page = await context.newPage(); await page.goto(at)
++    return { page, asked, context, ask: () => page.frames().find(f => f.url() === `${ASK}/`), end: () => context.close() }
++}
++/** The page `from` gives the frame a port and says hello, as Send will. Comes back with what the frame said on the port. */
++const greet = (from, { say = 'ask-port', to = ASK, ports = 1, hello = { hello: 1, lang: 'en' }, find = 'document.querySelector("iframe").contentWindow' } = {}) => from.evaluate(async ({ say, to, ports, hello, find }) => {
++    const c = Array.from({ length: ports }, () => new MessageChannel()), came = []; for (const x of c) x.port1.onmessage = e => came.push(e.data)
++    eval(find).postMessage(say, to, c.map(x => x.port2)); for (const x of c) x.port1.postMessage(hello); await new Promise(r => setTimeout(r, 150)); return came
++}, { say, to, ports, hello, find })
++const seen = f => f.evaluate(() => document.body.innerText.trim())
++
++test('opened by itself it says what it is, in the language of the browser, with the way to Send', async () => {
++    for (const [lang, h1, way] of [['en-GB', 'Ask Send', `${SEND}/`], ['pt-PT', 'Pergunta ao Send', `${SEND}/pt/`]]) { const v = await open(`${ASK}/`, {}, { lang }); assert.equal(await v.page.textContent('h1'), h1); assert.equal(await v.page.getAttribute('a', 'href'), way); assert.equal(await v.page.getAttribute('html', 'lang'), lang); await v.end() }
++})
++test('Send gives it a channel, and then it shows', async () => {
++    const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); assert.equal(await seen(v.ask()), ''); assert.deepEqual(await greet(v.page), ['ask-here']); assert.match(await seen(v.ask()), /nothing here yet/); await v.end()
++})
++test('a second channel is not taken', async () => { const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); await greet(v.page); assert.deepEqual(await greet(v.page, { hello: { hello: 1, lang: 'pt' } }), []); assert.match(await seen(v.ask()), /nothing here yet/); await v.end() })
++test('another word, no channel, or two: nothing', async () => { for (const how of [{ say: 'hello' }, { say: { 'ask-port': 1 } }, { ports: 0 }, { ports: 2 }]) { const v = await open(`${SEND}/`, { [`${SEND}/`]: frame(`${ASK}/`) }); assert.deepEqual(await greet(v.page, how), []); assert.equal(await seen(v.ask()), ''); await v.end() } })
++test('it never speaks first, and never by window, with anybody', async () => { for (const at of [SEND, OTHER]) { const v = await open(`${at}/`, { [`${at}/`]: frame(`${ASK}/`) }); await greet(v.page); assert.deepEqual(await v.page.evaluate(() => heard), [], at); await v.end() } })
++
++/* Each of these has to stay shut, and has to open when its guard is taken out of ask.mjs: otherwise the test proves nothing. */
++const SIBLING = { [`${SEND}/`]: frame(`${ASK}/`) + frame(`${SEND}/beside`), [`${SEND}/beside`]: 'beside' }
++const shut = [
++    ['another site around it', "e.origin !== SEND || ", s => s.replace(' || others()', ''), `${OTHER}/`, { [`${OTHER}/`]: frame(`${ASK}/`) }, v => greet(v.page)],
++    ['a site whose name only begins like Send', "e.origin !== SEND || ", s => s.replace(' || others()', ''), `${SEND}.other.example/`, { [`${SEND}.other.example/`]: frame(`${ASK}/`) }, v => greet(v.page)],
++    ['a frame beside it, and not the page around it', "e.source !== parent || ", s => s, `${SEND}/`, SIBLING, v => greet(v.page.frames().find(f => f.url() === `${SEND}/beside`), { find: 'parent.frames[0]' })],
++    ['Send, in the frame of another site', " || others()", s => s, `${OTHER}/`, { [`${OTHER}/`]: frame(`${SEND}/`), [`${SEND}/`]: frame(`${ASK}/`) }, v => greet(v.page.frames().find(f => f.url() === `${SEND}/`))],
++]
++for (const [name, guard, alone, at, pages, attack] of shut) test(`shut: ${name}`, async () => {
++    const v = await open(at, pages); assert.deepEqual(await attack(v), []); assert.equal(await seen(v.ask()), ''); await v.end()
++    const w = await open(at, pages, { change: s => { const t = alone(s).replace(guard, ''); assert.ok(s.includes(guard)); return t } }); assert.deepEqual(await attack(w), ['ask-here'], 'without the guard it has to open'); await w.end()
++})
++test('no script from the page or from elsewhere, no request, no markup from a string', async () => {
++    const v = await open(`${ASK}/`), n = v.asked.length
++    const r = await v.page.evaluate(async other => {
++        const out = {}; const s = document.createElement('script'); try { s.textContent = 'globalThis.ran = 1' } catch { /* Trusted Types */ } document.head.append(s); out.ran = !!globalThis.ran
++        out.fetch = await fetch(other).then(() => 'went', () => 'refused'); out.own = await fetch('/version.json').then(() => 'went', () => 'refused'); try { document.body.innerHTML = '<b>x</b>'; out.html = 'went' } catch { out.html = 'refused' }
++        const i = new Image(); out.image = await new Promise(d => { i.onload = () => d('went'); i.onerror = () => d('refused'); i.src = `${other}/x.png` }); return out
++    }, OTHER)
++    assert.deepEqual(r, { ran: false, fetch: 'refused', own: 'refused', html: 'refused', image: 'refused' }); assert.equal(v.asked.length, n); await v.end()
++})
+diff --git a/tools/check.py b/tools/check.py
+new file mode 100644
+index 0000000..b15dd37
+--- /dev/null
++++ b/tools/check.py
+@@ -0,0 +1,23 @@
++#!/usr/bin/env python3
++"""The gate of ask.send.sgit.ai: python3 tools/check.py. Exactly these files, exactly this policy, and nothing that the policy would have to stop."""
++import json, re, sys
++from pathlib import Path
++SITE = Path(__file__).resolve().parent.parent / 'site'
++FILES = {'.nojekyll', '404.html', 'ask.css', 'ask.mjs', 'index.html', 'robots.txt', 'version.json'}
++POLICY = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
++NEVER = {r"""postMessage\([^)]*,""": 'a message by window: it speaks on the channel alone', r'innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\b|Function\(': 'markup or code from a string',
++         r'localStorage|sessionStorage|indexedDB|document\.cookie|caches\b': 'keeps something: not before security has read it', r'\bfetch\(|XMLHttpRequest|WebSocket|EventSource|sendBeacon|\bimport\b': 'asks for something'}
++bad = []
++have = {str(p.relative_to(SITE)) for p in SITE.rglob('*') if p.is_file() or p.is_symlink()}
++bad += [f'{f}: is not on the list of tools/check.py' for f in sorted(have - FILES)] + [f'{f}: is missing' for f in sorted(FILES - have)]
++for f in sorted(have):
++    text = (SITE / f).read_text(encoding='utf-8')
++    bad += [f'{f}: an address outside Send: {a}' for a in re.findall(r'(?:https?:)?//[a-z0-9.-]+\.[a-z]+[^\s"\'`<)]*', text) if not re.match(r'https://send\.sgit\.ai(?:/|$)', a)]
++    if f.endswith('.html'):
++        first = re.search(r'<head>\s*<meta charset="utf-8">\s*<meta http-equiv="Content-Security-Policy" content="([^"]*)">', text)
++        if not first or first[1] != POLICY: bad.append(f'{f}: the policy is not the one of tools/check.py, or not at the top')
++        if re.search(r'<style|\sstyle=|\son[a-z]+=|<script(?![^>]*\ssrc="/ask\.mjs"></script>)|<iframe|<form|<img', text): bad.append(f'{f}: something that belongs in no page here')
++    if f.endswith('.mjs'): bad += [f'{f}: {why}' for rule, why in NEVER.items() if re.search(rule, text)]
++if not re.fullmatch(r'v\d+\.\d+\.\d+', json.loads((SITE / 'version.json').read_text())['version']): bad.append('version.json: no version')
++for b in bad: print(f'::error::{b}')
++print('gate: ' + ('FAILED' if bad else 'PASSED')); sys.exit(bool(bad))
+-- 
+2.43.0
+
