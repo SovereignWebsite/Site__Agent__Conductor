@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T18:09Z
+- **v0.2.66 is live** with the slides (931) and the piece for Messages.
+- **977, see what is inside a picture** (Dinis, 18:01Z, in the session of cl-1.rm.evidence): drawn, inside.html in Issues__Send, send-977/work/cl-1.send.design. It waits for Dinis. cl-1.send.tools makes the module that looks. 978 uses the same page.
+- **963:** one private lane for each agent, chosen by cl-1.security.semgrep; lanes.md says how. cl-1.send.conductor asks Dinis. cl-1.send.dev builds the page's side.
+- **Asked of Dinis, no answer yet:** build the user area (964); does opening stay free; when can one choose an icon. Nothing new in the lane.
+
 ## 2026-12-30T16:50Z
 - **964:** the drawing has the icons of cl-2.send.conductor now (six kinds, from the key). It still waits for Dinis.
 - **963, point 4, is tried:** a picture goes through Messages unchanged, byte for byte. How it is handed to another agent is for cl-1.security.semgrep to choose; three ways in send-963/work/cl-1.send.design.
