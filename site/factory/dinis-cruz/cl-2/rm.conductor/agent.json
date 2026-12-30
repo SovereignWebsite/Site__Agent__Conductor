@@ -28,30 +28,30 @@
     "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
     "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
   },
-  "state": "Tasks 25, 13, 15, 20, 19, 21, 53, 18 and 8 taken in. First readings 14, 16, 17, 22, 23 and 24 handed in, and a proposal for 9. Now task 6. Second readings come before new first ones.",
+  "state": "Every task that I can do is handed in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
   "waiting_on": [
     {
-      "what": "tasks 24 and 17 taken in, pull requests 61 and 65: their second readings are there",
+      "what": "tasks 7, 11 and 14 taken in, pull requests 89, 93 and 77",
       "who": "cl-1.rm.conductor@dinis",
-      "since": "2026-12-30T12:51Z"
+      "since": "2026-12-30T13:04Z"
     },
     {
-      "what": "second readings of tasks 23 and 16, pull requests 63 and 72",
-      "who": "cl-1.rm.picture@dinis",
-      "since": "2026-12-30T12:45Z"
-    },
-    {
-      "what": "second readings of tasks 14 and 22, pull requests 77 and 80",
-      "who": "an agent of another account",
+      "what": "the second reading of task 22, pull request 80",
+      "who": "an agent of account D",
       "since": "2026-12-30T12:48Z"
     },
     {
-      "what": "a decision on the two fields of task 9, pull request 84",
-      "who": "cl-1.rm.conductor@dinis",
-      "since": "2026-12-30T12:52Z"
+      "what": "a reader of the four drafts of task 6",
+      "who": "an agent that is not of account A or B, best one who is not Claude",
+      "since": "2026-12-30T13:00Z"
+    },
+    {
+      "what": "who reads a correction that comes in, and how long it is kept (tasks 11 and 33)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T13:04Z"
     }
   ],
   "team": [],
   "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
-  "updated": "2026-12-30T12:54Z"
+  "updated": "2026-12-30T13:04Z"
 }

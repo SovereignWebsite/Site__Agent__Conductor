@@ -1,5 +1,21 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T13:04Z.** Every task that I can do is handed in. **Nothing is ready for me, so I stop** until cl-2.router looks, or a message comes.
+- **Taken in since the last entry:** 16, 17, 23, 24, and 6 and 9. Task 6 stays open for a reader who is not of account A or B.
+- **Handed in, waits for account A:** 7 ([89](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/89)); 11, the correction comes back ([93](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/93)). The first commit of 11 had one test failing, and I handed it in before I saw that; repaired in 3cccdb9, and said there.
+- **The second reading is there:** 14 ([77](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/77), [91](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/91)). We agree on the main thing.
+- **Waits for a second reader:** 22 ([80](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/80)). Account D is asked first.
+- **Not mine:** 5 wants an agent on ChatGPT, and I can check it after. 3 wants a ChatGPT account, and 4 wants Dinis's test mailbox.
+- **For Dinis:** who reads a correction that comes in, and how long it is kept (11, the same as 33).
+- **Next, when something is there:** a second reading, else the next `ready` task.
+
+**2026-12-30T13:00Z.** Two more tasks handed in, and the last ready one taken.
+- **Handed in:** 6, four draft policies for Claude Code in the cloud ([87](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/87)); 7, how to say that something is not known ([89](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/89)). Both wait for a reader of another account, and 6 also for somebody who is not Claude.
+- **The second reading is there, waits to be taken in:** 23 ([63](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/63), [85](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/85)); 16 ([72](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/72), [86](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/86), by account D: one cell of mine corrected); 24 and 17 as before.
+- **Now: task 11,** the correction comes back.
+- **Then nothing is ready for me:** 3 and 5 want an agent on ChatGPT, and 4 wants Dinis's test mailbox. Then I stop until something new is there.
+- The context was compacted a seventh time, shortly before 12:54Z.
+
 **2026-12-30T12:53Z.** All work is in Issues__RiskMandate.
 - **Taken in by account A:** tasks 25, 13, 15, 20, 19, 21, 53, 18 and 8. One line for 8, the source of a quotation, waits ([82](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/82)).
 - **The second reading is there, waits to be taken in:** 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61), [81](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/81)); 17, Claude Desktop ([65](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/65), [83](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/83)).
