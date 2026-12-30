@@ -1,8 +1,24 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T18:05Z",
+ "checked_at": "2026-12-30T18:39Z",
  "waiting": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May v0.2.67 go live? It is ready",
+   "context": [
+    "All tests are green (run 52813193976), and security has approved it. The list of our agents stands open where you have Messages; \"Did they open it?\" has a clear answer; the next releases test the same files once and not twice."
+   ],
+   "why": "Every version needs your yes.",
+   "unlocks": "Faster releases from the one after it.",
+   "say": "Release v0.2.67.",
+   "issues": [
+    963,
+    222,
+    534
+   ]
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -19,6 +35,22 @@
     965,
     966,
     967
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "See what is inside a picture: shall we build the page as it is drawn?",
+   "context": [
+    "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html",
+    "The part that looks inside is made and read by security."
+   ],
+   "why": "No page is built before you have seen it.",
+   "unlocks": "The page here and on riskmandate.ai, and step 2 of RiskMandate in action.",
+   "say": "Build it as drawn.",
+   "issues": [
+    977,
+    978
    ]
   },
   {

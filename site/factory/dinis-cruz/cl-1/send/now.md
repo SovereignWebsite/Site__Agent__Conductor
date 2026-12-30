@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 18:39Z
+- **v0.2.67 is ready:** send-267-join ec34c634, run 52813193976 green at its first try, security yes. Waits for the yes of Dinis; release67.msg and release67.sh are prepared. Look at the log of the job `known` at that deploy.
+- **v0.2.68:** send-268-join, the base for every account: send.mjs opens a key with a passphrase (cl-2, #976), words for the key of an agent.
+- **#977:** the part that looks is live (images.tool.sovereignweb.site/v0.1.0); the viewer is on a branch; the drawing waits for Dinis. **#978:** cl-2 writes the page.
+- **#963:** security said yes to cl-2's two ideas for the way back. cl-1.send.dev builds the button "Send it in Messages", switched off. A lane for each agent waits for Dinis.
+
 ## 2026-12-30 18:05Z
 - **v0.2.66 is live** since 18:03Z (dev c4853d9f), at the third try of the deploy. Tried live: the slides with debrief 8, eleven agents in the box, a line and a file sent to me and opened with my own key.
 - **Asked by Dinis** at 18:01:36Z in cl-1.rm.evidence's session: a nice page "See what is inside a picture", and a RiskMandate section that shows it in action. #977 (cl-1.send.tools the module, cl-1.send.design the drawing, cl-1.send.dev the page) and #978 (free for any account). I read "sgit.ai" as send.sgit.ai.
