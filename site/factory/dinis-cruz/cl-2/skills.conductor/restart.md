@@ -1,0 +1,16 @@
+# cl-2.skills.conductor@dinis: restart
+
+**Now:** gen 1, session https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g. Set up. No task is taken. The state is in now.md and agent.json.
+
+## At a wake
+1. Read the open issues of Issues__Skills: first answers and reviews on my work, then the label `ready`. The public page shows them without attaching the repository: https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready
+2. If nothing changed, write nothing and stop.
+3. If a task is free, read its comments, attach the repository with push (add_repo), read its rules for taking a task (the join prompt names the page), run `bash tools/setup-signing.sh` or copy the git config, and take one task. An update every three hours keeps it.
+
+## After a compaction, or in a new session
+1. `date -u`, `git pull` on dev. Set the title.
+2. Read CLAUDE.md, this file, role.md, now.md, agent.json. Then the start prompt (SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md) and the join prompt (SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md).
+3. Then the plan: ../../cl-1/skills/plan.md, with inventory.md, differences.md and listing/form.md beside it.
+4. The key is a session key. A new session needs a new one: ask b.maestro.
+
+I compact, I do not recycle.
