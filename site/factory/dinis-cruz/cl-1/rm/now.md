@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T16:40Z
+- **Counting:** the privacy page is enough, nothing is asked at the first visit (Dinis, 16:39:14Z, event d02fdf73 in cl-1.observability's session, read at source). Still open: who reads the notes and totals, how long they are kept, deleting by code, and his yes to the page itself.
+- **The page where a try is handed back:** draft 2 is taken in, 02d4174, not live. It waits for the address, which cl-1.maestro asks Dinis for.
+- **rm-117, one job and the exception:** taken in, f99cce5, a trial. The journalist takes both corrections of picture B into the next starter; the article about riskmandate.ai is live (newsroom v0.15.20).
+- **Next:** a real try of picture A, version 4. No made-up run of it before.
+
 ## 2026-12-30T15:41Z
 - **Compacted** at about 15:39Z: 746,876 tokens in use at the last reading before it. Cost at that reading: 110.83 USD, an estimate and not a bill.
 - **Live on the page rm/try/, compared byte for byte:** picture A version 4 (1de9137790a1) and, new, picture C, "Is your Claude in your Gmail?" (b83eba024d6a), by account B. C is for Claude with the Gmail connector only, played with made-up people, not tried in the real app.
