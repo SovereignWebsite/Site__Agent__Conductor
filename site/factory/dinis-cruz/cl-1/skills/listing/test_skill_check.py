@@ -1,5 +1,5 @@
 """Tests with made-up skills. python3 test_skill_check.py  (needs PyYAML, sha256sum and ssh-keygen)"""
-import json, os, shutil, subprocess, sys, tempfile, unittest
+import hashlib, io, json, os, shutil, struct, subprocess, sys, tempfile, unittest, zipfile, zlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import skill_check as s
 REF = "https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/" + "b" * 40 + "/case-studies/skills/demo-1.0.0.json"
@@ -130,6 +130,10 @@ class T(unittest.TestCase):
         owner(signing_fingerprint="sha256:" + "b" * 16); self.assertIn("the key of the signed", bad()); owner(); self.assertEqual(bad(), "")
         with open(os.path.join(f, "SKILL.md"), "a") as o: o.write("x")
         self.assertIn("another hash", bad()); shutil.copy(os.path.join(self.d, "SKILL.md"), f); self.assertEqual(bad(), "")
+        png, d = self.png(); self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("not there", bad())
+        shutil.copy(png, os.path.join(v, "demo.png")); self.assertEqual(bad(), "")
+        with open(os.path.join(v, "demo.png"), "ab") as o: o.write(b"x")
+        self.assertIn("the picture is not the one", bad()); shutil.copy(png, os.path.join(v, "demo.png"))
         with open(os.path.join(v, "extra.zip"), "w") as o: o.write("x")
         self.assertIn("not of a listing", bad()); os.remove(os.path.join(v, "extra.zip"))
         os.symlink("1.0.0", os.path.join(r, "demo", "latest")); self.assertIn("a link", bad()); os.remove(os.path.join(r, "demo", "latest"))
@@ -139,5 +143,25 @@ class T(unittest.TestCase):
         for n in ("readme.txt", "x.json", "listing.json"):
             with open(os.path.join(r, n), "w") as o: o.write("x")
         self.assertEqual(bad().count("not where it belongs"), 3); self.assertIn("not a folder", s.site(os.path.join(r, "none"), keys)[0][0])
+    def png(self, skill=None, extra=(), tail=b"", name="demo"):
+        chunk = lambda k, x: struct.pack(">I", len(x)) + k + x + struct.pack(">I", zlib.crc32(k + x)); o = io.BytesIO()
+        with zipfile.ZipFile(o, "w", zipfile.ZIP_DEFLATED) as z:
+            z.writestr("README.txt", "x"); z.writestr("parcel/1.json", "{}"); z.writestr("files/card.json", "{}")
+            for p, b in skill if skill is not None else s.files_of(self.d): z.writestr(f"files/skill/{name}/{p}", b)
+            for p, b in extra: z.writestr(p, b)
+        b = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 0, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(b"\0\0")) + chunk(b"IEND", b"") + o.getvalue() + tail
+        f = os.path.join(self.t.name, "p.png")
+        with open(f, "wb") as w: w.write(b)
+        return f, {"name": "demo", "hash": {"sha256": s.check(self.d)["hash"]}, "picture": {"sha256": hashlib.sha256(b).hexdigest()}}
+    def test_picture(self):
+        bad = lambda **k: " | ".join(s.picture(*self.png(**k))); self.assertEqual(bad(), "")
+        self.assertIn("not the one that security read", bad(skill=[("SKILL.md", b"other")])); self.assertIn("not the one that security read", bad(extra=[("files/skill/demo/more.md", b"x")]))
+        self.assertIn("does not belong", bad(extra=[("files/skill/second/SKILL.md", b"x")])); self.assertIn("does not belong", bad(extra=[("run.sh", b"x")])); self.assertIn("unusual name", bad(extra=[("files/skill/demo/../../x", b"x")]))
+        self.assertIn("same name", bad(extra=[("files/skill/demo/skill.md", b"x")])); self.assertNotEqual(bad(tail=b"more"), "")
+        f, d = self.png(); d["picture"]["sha256"] = "0" * 64; self.assertIn("not the one of the listing", s.picture(f, d)[0])
+        for cut in (5, 40, 200):
+            with open(f, "rb") as o: b = o.read()[:cut]
+            with open(f, "wb") as o: o.write(b)
+            d["picture"]["sha256"] = hashlib.sha256(b).hexdigest(); self.assertNotEqual(s.picture(f, d), [])
     def test_log_order(self): self.assertTrue(any("earlier" in x for x in self.one(log=[{"at": t, "who": "x", "did": "x", "result": "x"} for t in ("2026-12-30T00:01Z", "2026-12-30T00:00Z")])))
 if __name__ == "__main__": unittest.main()

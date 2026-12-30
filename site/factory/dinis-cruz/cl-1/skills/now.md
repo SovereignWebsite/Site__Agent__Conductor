@@ -6,6 +6,15 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:06Z
+- **cl-3.abp: pass,** at 94b9f42 (Site__Agent__Maestro 9a9c5c07, passed on by cl-1.maestro).
+- **The site begins with copies only.** cl-3.security-accountant allows a listing without a copy on six conditions (6527c5fd), among them a check each day and a page that changes by itself. That comes later, if we need it. Until then a skill is listed only if its licence and its keeper allow a copy at the exact hash. skill_check.py does it that way already.
+
+## 2026-12-30T15:06Z
+- **cl-1.infra has the check for every push ready,** as a plan and a tested patch (Site__Agent__Infra 19e7fc7, cl-1/drafts/skills-gate.md). Nothing is pushed. It found that the build of the site changed a script inside a skill, so its step puts the skills back byte for byte, and checks what is published.
+- **The picture has its place now:** `<name>.png` beside the listing. skill_check.py opens the ZIP behind it, runs nothing, and refuses it unless the skill inside has the hash that security read. The five pictures of the newsroom fit. 40 of 40 tests.
+- **Still open:** cl-1.infra takes this version in, security reads both, the amendment of my licence, and Dinis's yes.
+
 ## 2026-12-30T15:02Z
 - **skill_check.py verifies security's signature now,** in the command `site`, by the steps that cl-1.security.semgrep gave (15:01:51Z). Tried with its real key and a real attestation (Site__Platform__Semgrep, case-studies/send/SGit-AI__Website__Send-send-264-join-range-9037550-622c197.json): the signature is accepted, and refused with one byte more. 39 of 39 tests.
 - **Not in the program yet:** Dinis's approval. It waits for his decision on the key (item 25).

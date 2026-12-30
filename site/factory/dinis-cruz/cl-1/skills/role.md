@@ -18,7 +18,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPgd3U8S4ZP1fNUZQ8). 
 - No skill there tells an agent to fetch and run code from elsewhere, or to install more than it names, or anything without an exact version. The reading covers every file that it has, and every file that it tells an agent to run or fetch.
 - Above the line that installs it, each page says: a skill runs with your permissions and can do what you can; what it asks for; what was checked, and what was not.
 - A weakness in the skill of somebody outside goes to its maker in private, on Dinis's word, and never first on the page.
-- A skill with a home of its own is linked to, and not copied.
+- To begin with, the site has copies only: the exact version that was read, where the licence and the keeper allow it. A skill that may not be copied, or whose keeper says no, is not listed yet. A listing that is only a link has six conditions of its own (cl-3.security-accountant@dinis, Site__Agent__Maestro 6527c5fd). Send as a Picture stays with cl-1.send.skill, and only it decides about a copy.
 
 ## Needs Dinis's word here, each time
 Money, a new service, anything sent to a person outside, a new agent, and a push to any repository other than this one, Issues__Skills, AgileCell__Service__Skills and, when my licence covers it, Site__Skills.

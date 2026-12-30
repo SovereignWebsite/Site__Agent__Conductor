@@ -8,7 +8,7 @@ It never runs, imports or installs anything of the skill, and uses no network. N
   python3 -I skill_check.py site    <folder of the skills> <folder of the keys>   every skill that the site serves; one fault stops the push
 
 What it sees are patterns in a text: a lower bound. No fault found means only that no fault was found."""
-import hashlib, json, os, re, stat, subprocess, sys, tempfile, unicodedata
+import hashlib, io, json, os, re, stat, struct, subprocess, sys, tempfile, unicodedata, zipfile, zlib
 
 METHOD = "skill-hash/1"
 NO_LICENCE, NO_VERSION = "the header names no licence", "the header names no version (metadata: version)"
@@ -140,7 +140,8 @@ FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgre
 
 WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|verified|approved|guaranteed|risk[ -]?free)(?![a-z])", re.I)
 MAY_QUOTE = ("limits", "needs_the_person", "works_with")      # where the skill may be quoted with one of these words
-FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log",
+FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log picture",
+          "picture": "sha256",
           "licence": "name of read_at_source", "needs_skills": "name sha256 why", "from": "address commit path", "get": "address note", "hash": "method sha256 files", "asks_for": " ".join(ASKS),
           "checks": "kind at who what result reference of_sha256 key", "sources": "id address read_at sha256 title", "log": "at who did result"}
 
@@ -212,6 +213,7 @@ def listing(path, folder=None):
         if a["at"][:16] < last: say(f"log[{i}] is earlier than the line before it")
         last = a["at"][:16]
     if not d.get("log"): say("the log is empty")
+    if "picture" in d and not (isinstance(d["picture"], dict) and SHA.fullmatch(str(d["picture"].get("sha256")))): say("picture needs sha256, the one of the whole file")
     good = []
     for i, c in enumerate(d.get("checks") or []):
         if not all(isinstance(c.get(k), str) and c[k] for k in ("at", "who", "what", "result", "reference", "of_sha256")) or not TIME.fullmatch(str(c.get("at"))): say(f"checks[{i}] needs at, who, what, result, reference and of_sha256"); continue
@@ -267,8 +269,39 @@ def reading(folder, d, keys):
     return bad
 
 
+def picture(path, d):
+    """The picture that people take: a PNG with a ZIP behind it. The skill in it has to be the one of the listing. Its front and its own signature are not looked at."""
+    MOST = 50_000_000
+    try:
+        if os.path.getsize(path) > MOST: return ["the picture is too large"]
+        with open(path, "rb") as f: b = f.read()
+        if hashlib.sha256(b).hexdigest() != (d.get("picture") or {}).get("sha256"): return ["the picture is not the one of the listing"]
+        if b[:8] != b"\x89PNG\r\n\x1a\n": return ["the picture is not a PNG"]
+        p, kind = 8, b""
+        while kind != b"IEND":
+            size, kind = struct.unpack(">I4s", b[p:p + 8]); p += 12 + size
+        z = zipfile.ZipFile(io.BytesIO(b[p:])); all_ = z.infolist(); names = [i.filename for i in all_]
+        at = 0
+        for i in sorted(all_, key=lambda i: i.header_offset):
+            h = b[p + i.header_offset:p + i.header_offset + 30]
+            if i.header_offset != at or h[:4] != b"PK\x03\x04" or h[6] & 8: return ["there is something in the picture's ZIP that is not in its list"]
+            at += 30 + sum(struct.unpack("<HH", h[26:30])) + i.compress_size
+        if at != z.start_dir or z.comment or b[-22:-18] != b"PK\x05\x06": return ["there is something in the picture's ZIP that is not in its list"]
+        if len({n.lower() for n in names}) != len(names): return ["two files in the picture have the same name"]
+        if sum(i.file_size for i in all_) > MOST or any(i.flag_bits & 1 or i.compress_type not in (0, 8) for i in all_): return ["the picture's ZIP is locked, too large, or packed in an unusual way"]
+        root, files = f"files/skill/{d.get('name')}/", []
+        for i in all_:
+            n = i.filename
+            if not PATH.fullmatch(n) or any(x in (".", "..") for x in n.split("/")): return ["the picture has a file with an unusual name"]
+            if n.startswith(root): files.append((n[len(root):], z.read(i)))
+            elif not re.fullmatch(r"README\.txt|parcel/\d+\.(?:json|sig)|files/(?:START-HERE\.md|card\.json|review\.json)", n): return [f"the picture has a file that does not belong there: {n}"]
+        if skill_hash(sorted(files, key=lambda x: x[0].encode())) != (d.get("hash") or {}).get("sha256"): return ["the skill in the picture is not the one that security read"]
+    except (OSError, ValueError, struct.error, zipfile.BadZipFile, zlib.error, NotImplementedError, EOFError, RuntimeError) as e: return [f"the picture cannot be read: {e}"]
+    return []
+
+
 def site(root, keys):
-    """root/<name>/<version>/ has listing.json, files/<name>/, and security's reading.json with its .sig, and nothing else."""
+    """root/<name>/<version>/ has listing.json, files/<name>/, security's reading.json with its .sig, perhaps <name>.png, and nothing else."""
     bad, seen = [], 0
     if os.path.islink(root) or not os.path.isdir(root): return [f"not a folder: {root}"], 0
     def inside(p, want=None):
@@ -280,14 +313,14 @@ def site(root, keys):
             else: yield n, full
     for name, a in inside(root):
         for version, b in inside(a):
-            there = dict(inside(b, PARTS)); seen += 1; at = f"{name}/{version}"
+            there = dict(inside(b, PARTS + (name + ".png",))); png = there.pop(name + ".png", None); seen += 1; at = f"{name}/{version}"
             if set(there) != set(PARTS): bad.append(f"{at}: it needs {', '.join(PARTS)}. A listing that is only a link is not served yet"); continue
             if [n for n, _ in inside(there["files"])] != [name]: bad.append(f"{at}: files has to hold one folder, {name}"); continue
             try: d, faults = listing(there["listing.json"], os.path.join(there["files"], name))
             except (OSError, ValueError, TypeError, AttributeError, KeyError, RecursionError) as e: bad.append(f"{at}: the listing cannot be read: {e}"); continue
             if d.get("status") != "listed": bad.append(f"{at}: its status is {d.get('status')}, so the site does not serve it")
             if (d.get("name"), d.get("version")) != (name, version): bad.append(f"{at}: the folder and the listing have different names")
-            bad += [f"{at}: {x}" for x in faults + reading(b, d, keys)]
+            bad += [f"{at}: {x}" for x in faults + reading(b, d, keys) + (picture(png, d) if png else ["the listing names a picture that is not there"] if "picture" in d else [])]
     return bad, seen
 
 
