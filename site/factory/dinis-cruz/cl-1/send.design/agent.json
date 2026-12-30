@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:b343d4491b820de2",
     "note": "A session key: it ends with this session."
   },
-  "state": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar. The new pictures are built, for v0.2.61",
+  "state": "Drawings wait for a yes: sending a file, your files, the slides, what became of it, one top bar, a word beside the number",
   "waiting_on": [
     {
       "what": "the £5 payment link from Stripe, for \"Pay £5\"",
@@ -42,19 +42,24 @@
       "what": "a yes to the top bar for the demo and skill sites (941)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:47Z"
+    },
+    {
+      "what": "the word beside the £5.00 at the top (82)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T13:10Z"
     }
   ],
-  "updated": "2026-12-30T12:24Z",
+  "updated": "2026-12-30T13:34Z",
   "done": [
+    {
+      "when": "2026-12-30T13:34Z",
+      "text": "Live in v0.2.61: the picture of a file says what is inside; Messages as a second window beside the user area",
+      "url": "https://send.sgit.ai/send/"
+    },
     {
       "when": "2026-12-30T11:49Z",
       "text": "One top bar for all sites of Send, as a page to click",
       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
-    },
-    {
-      "when": "2026-12-30T11:36Z",
-      "text": "Built, not live yet: the picture of a file says what is inside, a film, a photo, a document",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-935/work/cl-1.send.design/pictures.html"
     },
     {
       "when": "2026-12-30T11:31Z",

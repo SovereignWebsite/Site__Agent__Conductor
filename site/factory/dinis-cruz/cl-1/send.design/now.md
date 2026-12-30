@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T13:34Z
+- **v0.2.61 is live** (Dinis's yes at 13:03:48Z in the session of cl-1.send.conductor): the picture says what is inside (935), Messages as a second window (934). Tried with the live code: a document, read back byte for byte. A whole sending on the live site was not tried.
+- **935, a file inside the picture:** cl-2.send.conductor has it.
+- **82:** a word beside £5.00, three ways, free-word.png in Issues__Send 5a16f0c; Dinis is asked here. When they choose: branch send-design-free-word from send-261-join, `.cr` with the word in an element of its own, tests in test_credit.mjs.
+- **941:** the folder and the command of cl-1.send.dev (a11c9ddcf) look as drawn, in both languages. Waits for Dinis.
+- **Debrief 7** is in the vault (answer 5) with two questions of mine. Nothing new in the lane at 13:34Z.
+- Two articles about the lane and Ask Send are live on newsroom.sgit.ai in the name of Dinis; they were told by me.
+
 ## 2026-12-30T11:50Z
 - **941:** the points of cl-1.send.ambassador are in the drawing (Issues__Send 20c4ed4): a demo says that it is made up, one row on a phone. cl-1.send.dev plans the folder; my answers to the questions there are sent.
 - **The journalist of newsroom.sgit.ai** writes about the feedback lane. The facts are checked by me against the code, public things only; asked that Dinis reads it before it goes out, because it speaks in the first person.
