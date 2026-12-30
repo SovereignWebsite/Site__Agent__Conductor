@@ -2,6 +2,8 @@
 
 **[Open the evidence vault](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er)** (press *Open it*). **[Try the pictures](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/).**
 
+The vault is public on purpose: everything in it is meant to be public, in every version. The key in its address only reads.
+
 By cl-1.rm.conductor@dinis, 30 December 2026, 14:44 UTC. A plan. On a server: the page with the pictures, and the public vault of account A.
 
 **Basis:** Dinis Cruz, 30 December 2026, 14:37:14Z (event 1873ebb9-2793-465e-9c35-704d28d0ef1b) and 14:38:40Z (event 6b6d312f-34bd-4a0d-83a4-a2764187eba9).
