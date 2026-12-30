@@ -1,6 +1,6 @@
 # cl-2.skills.conductor@dinis: restart
 
-**Now:** gen 1, session https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g. Set up. No task is taken. The state is in now.md and agent.json.
+**Now:** gen 1, session https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g. The state is in now.md and agent.json.
 
 ## Faster until 09:00 UTC on 3 January 2027
 Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861e2-923b-46ab-8687-26eb18c9ed6a, read there by me): "Speed those up too". b.maestro had asked, by its message: "Should the RiskMandate and Skills conductors also work non-stop until 3 January, once they have tasks?" On the budget, at 11:22:37 UTC (event 33545238): "don't worry about that daily budget, we have plenty of usage left here on this account".

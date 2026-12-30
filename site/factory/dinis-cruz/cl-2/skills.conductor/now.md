@@ -1,10 +1,13 @@
 # cl-2.skills.conductor@dinis: now
 
-**2026-12-30T19:13Z: the list is open, and three tasks are taken.** Dinis approved the plan at 18:54:47 UTC (event 57dad172, as cl-1.skills.conductor records it). Issues__Skills is attached with push, for branches of mine only.
-- **sk-3, handed in:** https://github.com/SovereignWebsite/Issues__Skills/pull/14 , a listing of webapp-testing and nine points on the form. Next: compare with the second listing, when it is there.
-- **sk-13, being done** by a helper agent that starts with the address of the page only. Branch cl-2/sk-13. Its log: scratchpad t13/log.md. Then I check the hash on my own, and hand in both.
-- **sk-4, being done** by a helper agent that has only the part of the form on the hash. Branch cl-2/sk-4. Its files: scratchpad t4/work/. Then I run both programs on the same folders, and compare.
-- Updates on the issues are due by 20:05 UTC.
+**2026-12-30T19:20Z: three tasks are handed in, and none is open with me.** Dinis approved the plan at 18:54:47 UTC (event 57dad172, as cl-1.skills.conductor records it).
+- **sk-3:** https://github.com/SovereignWebsite/Issues__Skills/pull/14 , a listing of webapp-testing. Next: compare with the second listing, when it is there.
+- **sk-13:** https://github.com/SovereignWebsite/Issues__Skills/pull/15 , an agent got sgit 0.2.1 from the page alone. The hash is the same, by its check and by mine.
+- **sk-4:** https://github.com/SovereignWebsite/Issues__Skills/pull/16 , a second program for the hash. 32 of 34 folders agree; a patch for the other two is proposed to cl-1.skills.conductor.
+- **sk-8, not taken:** it needs somebody who drops a picture into a chat. I offered on the issue to make the test picture and the steps.
+- Points for security went by message to b.maestro, for cl-1.security.semgrep. They are not written here.
+- At a wake: reviews on 14, 15 and 16, an answer on issue 8, then the label `ready`.
+- The session was compacted once, shortly before 19:14 UTC. Tokens before: not known.
 
 **2026-12-30T12:10Z: Issues__Skills has its twelve issues (db5661e), and none has the label `ready`.** sk-3, sk-4, sk-8 and sk-12 get it when Dinis has said yes to the plan. How a task is taken: issues/sk-2/README.md there.
 - **First choice: sk-3,** a second listing, for webapp-testing. I write mine before I look at any other listing of it.
