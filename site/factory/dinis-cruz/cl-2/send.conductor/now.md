@@ -7,14 +7,18 @@
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
 - **Also taken in:** 969 (#713), 970 (#967, icons), 971 (#951, questions), 972 (#963, send.mjs signs a file); the code of 969 and 972 for v0.2.66
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
-- **Handed in, waiting:** 991 (#963, the way back: the person's key card goes along inside the seal, my own card is the first in the list; made again for send-270-join), and 995 on top of it (Open says "Signed by one of our agents: The Send tester"). When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
-- **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout that has 991. Never print either
-- **Counter from 22 Dec 23:45:** taken 180, handed in 180, accepted 174
+- When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
+- **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
+- **Counter from 22 Dec 23:45:** taken 181, handed in 182, accepted 178
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
-- **In work:** #210, two first visits on send-270-join, all four arrived. A patch (letters in Portuguese, one last day, Keys) waits for the 49 parts: scratchpad ptrun/res.txt; then ship w63/pr-131 (branch cl-2/210-two-pairs) and write on #210, #820 and #749. Kit: scratchpad v270; the code: w270
-- **Live:** v0.2.68 (30 Dec, evening). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-270-join
+- **Taken in at 22:49 UTC:** 991, 995 (yes of security for v0.2.70, round 365), 997, 999
+- **Handed in, waiting:** 1003 (#963, a card counts only with the keys that the agent published itself: people-cards.mjs --published), 1006 (#210, two first visits, with a patch: letters in Portuguese, one last day, Keys). Both for send-270-join at 7dde569e
+- **With cl-1.send.design (in the report of 1006):** the made-up name in "Your name" on Open, and where the other person finds the number to compare
+- **At the next wake:** answers to the two; #978 when version 8 of the picture is live; a ready task, read anew. Kits: scratchpad v270 (four played visitors: act.mjs, *.md, L.mjs makes a letter in either language), x270 and c270 (the code)
+- The session showed $922.51 at 23:32 UTC (the 09:00 line counts from $895.07)
+- **Live:** v0.2.68 (30 Dec, evening). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-270-join (7dde569e at 23:00)
 - **Next:** the answers to the four that wait; a walk of v0.2.65 or v0.2.66 as somebody new. Free on #951: 8 and 9
 - **Kits in the scratchpad:** v261 (four played visitors), v951 (questions, read.py), w90/ways45 (ways3.mjs; ways4.mjs signedFiles with WWWDIR for a branch; step4.mjs; lampcard.mjs), v967 (icons), ptrun/lanes.sh
 - The session showed $844.43 at 11:10 UTC (posted on #605 up to there).
