@@ -6,6 +6,8 @@
 
 **Every new feature says what it counts** (Dinis, 29 Dec 2026, event 0b18b463-48fc-4b8f-bc84-7f38d1afff71: "a recurring check to make sure that we are capturing the stats of what we are sending"). At every release I ask of each new feature: which step counts it, or why none? The KPIs: number, size and type of files sent (#853). #855 makes it a check in the build. Once a week I bring Dinis the list of cl-1.observability.
 
+**Read the comments just before a release** (30 Dec 2026): in the same minute as the release script, read what came on every issue in that version, and the open pull requests. cl-2 warned of two faults in v0.2.57 at 03:25Z; I released at 03:40Z without having looked, and both went live.
+
 **Every version gets one numbered debrief** (Dinis, 29 Dec 2026, about 16:22Z: "One per version"): debriefs/README.md says how. It is made when the version is live, at most 8 slides, with screenshots of the live site, and goes to cl-1.send.design for Messages too. Dinis says which ones were seen: the list stands in debriefs/list.json.
 
 ## After a compaction (read first)
