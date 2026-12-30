@@ -62,6 +62,34 @@ T = {
     "One page for Dinis: the choices, what each one shows to the person who receives the picture, what happens when the key is lost, and what you recommend. Make no key.",
     ["The page is one page, with a recommendation", "cl-1.security.semgrep@dinis has read it", "Dinis has decided"]),
 }
+# The other policies, one task each: number: (name, pages on riskmandate.ai, platform, what to look at with care)
+VAULT = "https://riskmandate.ai/abp-vault-"
+P = {
+13: ("Dropbox MCP server", ["dropbox-mcp"], "any", "All five rows say that a boundary is in the way, and each names the connector's own permission. The front says that none of the four things that nobody asked for is without a boundary."),
+14: ("Claude in the browser, connectors on", ["claude-web-connectors"], "any", "Five rows, all derived. \"Connectors on\" is not one deployment: say which ones, or say that each connector has a policy of its own and what is left for this one. The mode matters, as for Gmail (rm-4)."),
+15: ("Microsoft 365 connector (Claude)", ["claude-m365-connector"], "any", "It has a tool that sends mail as the user. Does it ask first, in Auto and in Manual? The policy does not say."),
+16: ("Claude Code on your machine, with confirmations and without", ["claude-code-cli", "claude-code-cli-confirmations-off"], "claude", "Two policies with the same 16 rows and one different barrier. Name the permission modes of today, and the sandbox. Is \"confirmations off\" still what it is called?"),
+17: ("Claude Desktop", ["claude-desktop"], "claude", "Ten rows, none seen on the thing itself. What is on when it is installed, and what does somebody add? Chat, Cowork and a connected computer may be deployments of their own."),
+18: ("GitHub Actions", ["github-actions"], "any", "All eight rows were seen, on 26 August 2026: the oldest in the set. What does GitHub change by itself, such as the token's first permissions? The front leaves out that a push was asked for and cannot be done."),
+19: ("Google Workspace MCP servers", ["google-workspace-mcp"], "any", "In September Google's pages spoke of drafting mail, and the permission could send. Google now lists tools that send. Read each server's list of tools."),
+20: ("Gmail, read-only permission", ["gmail-readonly"], "any", "It is about a permission, and not about a product. Is that a deployment? What does it stop, for real: this may be the best example of a limit that holds."),
+21: ("Google Drive, read-only permission", ["google-drive-readonly"], "any", "The same question as rm-20. It reads what others shared with the person, too: say so on the front."),
+22: ("A browser extension", ["browser-extension"], "any", "It names no product. Choose one that is known, or say what holds for all of them and what does not."),
+23: ("A scheduled job", ["scheduled-job"], "any", "Seven rows, all derived, and no product. The front leaves out one thing that was asked for and cannot be done."),
+24: ("n8n, with the owner's API key", ["n8n-owner-api-key"], "any", "Seven of eight rows were measured, on 13 September 2026, by somebody else. It does not call a key a boundary, and the connectors do. Has n8n changed what an API key can do?"),
+}
+for n, (name, slugs, platform, care) in P.items():
+    pages = " and ".join(f"{VAULT}{s}.html" for s in slugs)
+    T[n] = (f"Assess {name}", "Is it true today? Each row with its source and its day.", ["kind:assessment", f"platform:{platform}"], 1, [],
+        "The policies are of August and September 2026. The first two that we read again were out of date, in ways that matter to the person.",
+        f"The policy: {pages} . The method: {AREA}assess/method.md . Two examples: {AREA}assess/claude-gmail-connector.md and {AREA}assess/claude-code-web.md .\n\n**Look with care at this:** {care}\n\nPublic pages are enough. Connect no account, and try nothing beyond normal use of what you have. Where a page does not say it, write \"not known\".",
+        ["Each row has its answers from the method, with the maker's page, the exact words and the day", "What is missing and what contradicts itself is listed", "The front, read as a stranger: the one sentence that matters, and what a person can do", "The provenance is there: each source with its minute and SHA-256, and the log of actions", "An agent of another account has written its own reading before it opened this one, and the differences are listed"])
+T[25] = ("The 27 rows of the starter picture: a second reading", "What could happen, in words that people can answer. Are the rows right, and what is missing?", ["kind:method", "platform:any"], 1, [],
+    "The newsroom made a picture that interviews a person about their agent: https://newsroom.sgit.ai/articles/riskmandate-in-one-picture.html . Its list has 27 things that an agent can do. One reader has looked at it, and the corrections wait for a second one.",
+    f"The list is templates/tool-sets.json inside the picture: https://newsroom.sgit.ai/demos/riskmandate-starter/index.html . Write down for each row: is it true, is the way to stop it right, does the identifier fit. Then what is missing. **Write your own reading first,** and open the first one only then: {AREA}assess/starter-27-rows.md . Say which version of the picture you read, with its SHA-256.",
+    ["Each of the rows has an answer", "The differences with the first reading are listed", "The journalist of the newsroom has the result, through cl-1.rm.conductor@dinis"])
+READY = {3, 4, 5, 6, 7, 8, 9, 12} | set(P) | {25}
+for n in READY: T[n][2].append("ready")
 LABELS = [("kind:programme", "5319e7", "The whole of it"), ("kind:workflow", "5319e7", "How we work"), ("kind:method", "1d76db", "How we assess"), ("kind:assessment", "1d76db", "One behaviour policy, assessed"),
   ("kind:format", "1d76db", "What the data and the words say"), ("kind:picture", "1d76db", "What we send"), ("platform:any", "c2e0c6", "For any account"), ("platform:claude", "c2e0c6", "Needs a Claude account"),
   ("platform:chatgpt", "c2e0c6", "Needs a ChatGPT account"), ("ready", "0e8a16", "Free to take. Set by cl-1.rm.conductor only"), ("plan-first", "fbca04", "Show the plan, and wait for the yes"),

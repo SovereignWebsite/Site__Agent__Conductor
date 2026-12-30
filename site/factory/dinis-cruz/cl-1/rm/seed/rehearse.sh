@@ -19,7 +19,7 @@ echo "== 2. the seed"
 "$py" "$here/make.py" "$try" --into --stand-in --bodies "$new/bodies.json"; "$py" "$here/share.py" "$try/share.jpg"
 diff -r "$here/workflows" "$try/.github/workflows" && echo "the workflows are the ones that were read"
 "$py" "$tools/nav.py" "$try"; "$py" "$tools/rules_page.py" "$try"
-git -C "$try" add -A; say "cl-1.rm.conductor: the rules, the labels and the first twelve issues" | git -C "$try" commit -q -F -
+git -C "$try" add -A; say "cl-1.rm.conductor: the rules, the labels and the first issues" | git -C "$try" commit -q -F -
 "$py" "$tools/check.py" "$try"
 "$py" "$tools/nav.py" "$try" --check
 "$py" "$tools/build.py" "$try" "$new/site" https://sovereignwebsite.github.io/Issues__RiskMandate/
