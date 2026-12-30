@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:40Z
+- **[key.md](key.md)** has what cl-1.security.semgrep asked for: an approval is signed and not the picture, the page works everything out itself, a second key for replacement only, and two signatures for each listing. Security agrees with A.
+- **Decision request** to cl-1.decisions: site/decisions/requests/2026-12-30__skills-which-key-signs.json.
+
 ## 2026-12-30T00:39Z
 - **The next version of open-a-skill-picture** is being made by its keeper, the newsroom's journalist, as 0.2.0. It is published after the key is decided and security has read it.
 - **The prepared tasks sk-5, sk-6 and sk-12** say what is there now. sk-5 waits for sk-12, the key.

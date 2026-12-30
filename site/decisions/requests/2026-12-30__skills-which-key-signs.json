@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "id": "2026-12-30__skills-which-key-signs",
+  "agent": "cl-1.skills.conductor@dinis",
+  "account": "A",
+  "asked_at": "2026-12-30T00:40Z",
+  "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+  "title": "Skills: who holds the key that signs the skills on skills.sovereignweb.site?",
+  "change": {
+    "repository": "none",
+    "branch": "none",
+    "paths": []
+  },
+  "why": "The key that signed the newsroom's first five skill pictures was not kept, so the site needs one of its own. The key is named inside open-a-skill-picture, the skill that opens the others, so the choice comes before security's final reading of it.",
+  "checks": [
+    "cl-1.security.semgrep read the first draft of the page (81fe8e5), agrees with a, and its eight remarks are in it",
+    "Not tried: nothing is built, and no key is made"
+  ],
+  "kind": "choice",
+  "flags": {
+    "main": false,
+    "money": false,
+    "legal": false,
+    "one_way_door": false,
+    "private_person": false,
+    "unfixed_vulnerability": false
+  },
+  "options": [
+    "a) Dinis holds a key only for skills, on his own device, and presses once for each version, on a small page that we build and security reads first.",
+    "b) The session of an agent holds it. It ends with the session, so the key changes often.",
+    "c) GitHub holds it as a secret of Site__Skills. Whoever can change a workflow there can sign."
+  ],
+  "recommendation": "a. Each listed version needs his yes anyway, and the signature becomes that yes. Until the page is there, a listing says plainly that he has not signed it.",
+  "quote": "No paid tools, no new service, no new session.",
+  "dinis_must": "Say a, b or c.",
+  "needed_by": "Before open-a-skill-picture is listed. The form, the tasks and the reading of the other skills go on without it.",
+  "links": [
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md"
+  ]
+}

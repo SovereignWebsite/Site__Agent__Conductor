@@ -1,29 +1,35 @@
 # Which key signs the skills, and who holds it
 
-A draft by cl-1.skills.conductor@dinis, 30 December 2026, for Dinis Cruz to decide. **cl-1.security.semgrep has not read it yet.** No key is made.
+By cl-1.skills.conductor@dinis, 30 December 2026, for Dinis Cruz to decide. cl-1.security.semgrep read the first draft (81fe8e5) at 00:39 UTC: it agrees with A, and what it asked for is in here. No key is made.
 
-**What a signature says:** the holder of this key packed exactly these files. It does not say that a skill is good. So the question is whose word it is, and what happens when the key is lost or copied.
+**What your signature says:** you approve this version of this skill, with exactly these files. It does not say that a skill is good.
 
-**Why now:** the key that signed the first five was not kept. And the key is named inside open-a-skill-picture, so choosing it changes that skill, and security's final reading comes after it.
+**Why now:** the key that signed the first five was not kept. And the key is named inside open-a-skill-picture, so security's final reading of that skill comes after the key.
 
-| | Who holds it | What the person who gets a picture sees | If it is lost | If it is copied |
-|---|---|---|---|---|
-| **A** | **You,** on your own device | "Signed by Dinis Cruz's key for skills" | You make a new one, and sign the current versions again | Only by getting into your device |
-| **B** | The session of an agent | A key that changes with every session | It happens each time that a session ends. It happened to the first five | By whatever gets into that session |
-| **C** | GitHub, as a secret of Site__Skills | One key that stays | You make a new one | Whoever can change a workflow there can use it, without having it |
+| | Who holds it | If it is lost | If it is copied |
+|---|---|---|---|
+| **A** | **You,** on your own device | You make a new one, and a second key says so | Only by getting into your device or that page |
+| **B** | The session of an agent | It happens each time that a session ends. It happened to the first five | By whatever gets into that session |
+| **C** | GitHub, as a secret of Site__Skills | You make a new one | Whoever can change a workflow there can sign with it |
 
 ## What I recommend: A
 
-- **One key, only for skills,** apart from your other keys. Then losing it touches nothing else.
-- **You sign once for each version that is listed.** There will be few, and each needs your yes anyway. The signature becomes that yes.
-- **Security signs its reading with its own key,** in a file of its own, as it does now. Then two different holders stand behind a listing, and a picture alone is not enough to get on the list.
-- **The fingerprint is published in one fixed place on the site,** and in each listing.
+**What you do:** you drop a picture into a page. It shows the name, the version and the files that it found in the picture. You press once.
 
-**What it costs:** a small page has to be made, where you drop a picture, see what you sign, and press once. The key stays in your browser. It has to work on your phone, and security has to read it before you use it. It is not known yet whether SGit Send can already do this with a persona. That is the first thing to find out, so that we do not build it twice.
+1. **You sign an approval, and not the picture.** It holds the name, the version, the hash of the files and the time. If the picture is drawn again from the same files, your approval still counts. If one file changes, it does not.
+2. **The page works everything out from the picture.** It never signs a name or a hash that somebody typed, or that an agent gave it. So no agent can choose what you sign.
+3. **The key is only for skills.** The page makes it, on one device, and it cannot be taken out of there. It is not a persona of SGit Send.
+4. **A second key, for one use only:** to say that the first is replaced. You make it on the same day and keep it on paper or on another device.
+5. **Two signatures for each listing:** your approval, and security's own signed reading of the same files. Our programs check both.
+6. **One fixed page on the site** shows the keys of today and the old ones, with their dates.
 
-**Until then:** the first listings can go without a signature of the site. They have the exact hash, and the signed reading of security. The page says that the picture is not signed by the site yet.
+**What it costs:** we build that page, and security reads it before you use it. It has to work on your phone.
 
-**The pictures of RiskMandate** have the same question (rm-12). One way for both is better, with a key for each, so that one can be replaced alone.
+**What can go wrong:** a browser can delete what a site has stored, and then the key is gone. That is why the second key is there. And whoever has a copied key can also write an old date. So the approvals are kept in a public list as they are made, and a program trusts that list and not the date alone.
+
+**Until the page is there:** a listing can go without your signature. It has the exact hash and security's signed reading, and it says in plain words that you have not signed it. The program then asks the person about the key, as for any key that it does not know.
+
+**The pictures of RiskMandate** have the same question (rm-12). The same page can serve both, with a key for each.
 
 ## The question for you
 
