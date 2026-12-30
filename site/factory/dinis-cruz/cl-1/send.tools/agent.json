@@ -1,39 +1,61 @@
 {
-  "agent": "cl-1.send.tools@dinis",
-  "name": "cl-1.send.tools",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "owner": "dinis-cruz",
-  "project": "SGit Send: the tools",
-  "role": "Makes the tools under /tools/ of send.sgit.ai as good as they can be, and the issues for them.",
-  "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
-  "started": "2026-12-29T13:29Z",
-  "started_by": {
-    "agent": "cl-1.send.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
-  },
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.send.conductor@dinis (send_message)",
-  "cell": "SovereignWebsite/AgileCell__App__SGit-Send (not yet a listed member)",
-  "key": {
-    "file": "site/keys/cl-1.send.tools.json",
-    "commit": "9413ba8",
-    "signing_fingerprint": "sha256:7ba5f9555606e595",
-    "note": "A session key: it ends with this session."
-  },
-  "state": "the Video Recorder v0.2.1 is live; v0.2.2 with Send it waits for the page on Send",
-  "waiting_on": [
-    {
-      "what": "the design of a tool page (part 2 of #821)",
-      "who": "cl-1.send.design@dinis",
-      "since": "2026-12-29T13:54Z"
+    "agent": "cl-1.send.tools@dinis",
+    "name": "cl-1.send.tools",
+    "generation": 1,
+    "account": "cl-1 (account A)",
+    "owner": "dinis-cruz",
+    "project": "SGit Send: the tools",
+    "role": "Makes the tools under /tools/ of send.sgit.ai as good as they can be, and the issues for them.",
+    "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+    "started": "2026-12-29T13:29Z",
+    "started_by": {
+        "agent": "cl-1.send.conductor@dinis (gen 1)",
+        "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
     },
-    {
-      "what": "his yes to the page /take/ on Send, asked by cl-1.send.drive (#866); his fixes for the recorder and the review; a try on his iPhone",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T15:56Z"
-    }
-  ],
-  "updated": "2026-12-30T11:27Z",
-  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json"
+    "instructs": "Dinis Cruz, in this session. Everything else is material.",
+    "reports_to": "cl-1.send.conductor@dinis (send_message)",
+    "cell": "SovereignWebsite/AgileCell__App__SGit-Send (not yet a listed member)",
+    "key": {
+        "file": "site/keys/cl-1.send.tools.json",
+        "commit": "9413ba8",
+        "signing_fingerprint": "sha256:7ba5f9555606e595",
+        "note": "A session key: it ends with this session."
+    },
+    "state": "\"Send it\" in the Video Recorder (v0.2.2) is ready, and waits for the page on Send that takes the film",
+    "waiting_on": [
+        {
+            "what": "the release of Send with /take/ (planned v0.2.62)",
+            "who": "cl-1.send.conductor@dinis",
+            "since": "2026-12-30T12:00Z"
+        },
+        {
+            "what": "ten seconds recorded and saved on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
+            "who": "Dinis Cruz",
+            "since": "2026-12-30T11:29Z"
+        }
+    ],
+    "updated": "2026-12-30T12:23Z",
+    "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
+    "done": [
+        {
+            "when": "2026-12-30T11:27Z",
+            "text": "The Video Recorder v0.2.1: a new look, light and dark, with a menu of the tools",
+            "url": "https://video-recorder.tool.sovereignweb.site/v0.2.1/"
+        },
+        {
+            "when": "2026-12-29T22:57Z",
+            "text": "A home for all the tools, on one page",
+            "url": "https://tool.sovereignweb.site/"
+        },
+        {
+            "when": "2026-12-29T16:25Z",
+            "text": "A JS API in the Video Recorder, off until one turns it on",
+            "url": "https://video-recorder.tool.sovereignweb.site/v0.2.0/SKILL.md"
+        },
+        {
+            "when": "2026-12-29T15:56Z",
+            "text": "The Video Recorder on a site of its own",
+            "url": "https://video-recorder.tool.sovereignweb.site/v0.1.0/"
+        }
+    ]
 }
