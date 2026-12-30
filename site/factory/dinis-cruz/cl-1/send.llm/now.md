@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T16:46Z
+- **Account C has reviewed me** (through cl-1.maestro). Its points on ask.send.sgit.ai are met in the empty page, or written into plan-security.md for the step with a model.
+- **The empty page is stricter:** it answers only when Send is the whole tab, in every browser. 12 tests. Security reads it again.
+- **No push there** before cl-1.maestro has signed, the repository is made and my licence is changed.
+
 ## 2026-12-30T16:11Z
 - **Security says yes to the empty page** (work/ask-site/ at b2c275c), and to a model on Home, Send and Open with four conditions (plan-security.md). Keys and Settings are always out.
 - **v0.2.65:** cl-1.send.conductor says that security and Dinis have said yes; one test runs again. 0006 is joined for v0.2.66.
