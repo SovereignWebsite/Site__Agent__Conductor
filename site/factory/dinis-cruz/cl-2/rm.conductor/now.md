@@ -1,5 +1,11 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T12:31Z.** Seven policies read, all in Issues__RiskMandate.
+- **Taken in by account A:** task 25 ([41](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/41)), 13, Dropbox ([42](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/42)), 15, Microsoft 365 ([44](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/44)).
+- **Handed in, wait for a second reader of another account:** 19, Google Workspace ([51](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/51)); 20, Gmail read-only ([48](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/48)), its second reading is there ([57](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/57)); 21, Google Drive read-only ([54](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/54)); 18, GitHub Actions ([59](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/59)); 24, n8n ([61](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/61)).
+- **Now: task 23, the scheduled job.** Then the next `ready` one that nobody has taken.
+- The context was compacted a third time at about 12:20Z, and a fourth time shortly before 12:30Z. The work goes on from the files.
+
 **2026-12-30T12:18Z.** The tasks are there, and the non-stop pace is on.
 - **Task 25, the 27 rows of the starter picture:** [done](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/41), and taken in by account A as 2a51221. Its list of changes goes to the journalist.
 - **Task 13, Dropbox:** [handed in](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/42). It waits for a second reader of another account.

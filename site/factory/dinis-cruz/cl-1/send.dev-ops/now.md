@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T12:36Z
+- **0068, second form,** after the reading of security. **0070:** /admin/agents/ shows what each agent says about itself. The gate is green on both.
+
 ## 2026-12-30T12:28Z
 - **0069:** the cause of lang_keys 2, which stopped the deploy of v0.2.60 once, is found and repaired. The gate and 11 suites that use the key store are green.
 - **0068** waits for cl-1.security.semgrep; it also fits on send-261-join fee9f77a.

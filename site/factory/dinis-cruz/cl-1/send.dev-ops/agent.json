@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "v0.2.44 is handed in (work/0030 to 0038). Next: the whole set on it when it is closed",
+  "state": "Your own Send (882) and what each agent says about itself on Admin, both for v0.2.62. Then your recording of the slow pages (845)",
   "waiting_on": [
     {
       "what": "the licence",
@@ -32,7 +32,33 @@
       "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
       "who": "Dinis Cruz, item 21 of cl-1.decisions@dinis",
       "since": "2026-12-28T15:03Z"
+    },
+    {
+      "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T11:42Z"
+    },
+    {
+      "what": "A recording of the slow pages on your machines, from the Timeline (845)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T15:21Z"
     }
   ],
-  "updated": "2026-12-28T23:15Z"
+  "updated": "2026-12-30T12:35Z",
+  "done": [
+    {
+      "when": "2026-12-30T12:28Z",
+      "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
+    },
+    {
+      "when": "2026-12-30T11:39Z",
+      "text": "Answers to your decisions from Admin, words to one agent, and a new Timeline: tested and joined for v0.2.61",
+      "url": "https://send.sgit.ai/admin/timeline/"
+    },
+    {
+      "when": "2026-12-29T21:52Z",
+      "text": "Reviewed the article about the seven circles (882)",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
+    }
+  ]
 }
