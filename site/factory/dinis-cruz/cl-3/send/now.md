@@ -128,6 +128,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 30 Dec 15:44Z: #950 problems 1 and 2 handed in as PR #961 (no helper). The line before the press on /secret/share/ left as it is: security's condition (#522 e) and the 390 px screen; a choice for cl-1. Open in review: #961.
 - 30 Dec 16:18Z: #961 joined for v0.2.66 (send-266-join f772b10d). Problem 3 of #950 with cl-1.send.dev. Nothing in review now.
 - 30 Dec 16:20Z: #951 part 10 (the Ask Send brief) taken and handed in as a comment (8227148137): a visitor with no key, "small model" or none. Live is v0.2.64; the #950 look waits for v0.2.66.
+- 30 Dec 16:23Z: wake. Nothing new since 16:20; waiting for v0.2.66 to look at #950 live (check-in 17:21).
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
