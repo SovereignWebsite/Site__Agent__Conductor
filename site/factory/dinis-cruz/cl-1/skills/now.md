@@ -6,6 +6,10 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T16:47Z
+- **The final patch for Site__Skills:** 80f95e86335dda5f5810eb480d387dc333b9c313bdbce682b0950b0b7560b077 (Site__Agent__Infra 5c4a46e), with skill_check.py at 9f46ab9. It is with security for the difference. **The program is frozen at 9f46ab9** until the first skill is online.
+- **The other first candidates, run through that version:** no surprise. open-a-skill-picture 0.1.0 has no fault. webapp-testing, grilling and systematic-debugging miss a version in their header, and the last two a licence: the listing gives both, because the files of others stay as they are. The Video Recorder v0.2.2 misses its version, and the next one will have it.
+
 ## 2026-12-30T16:46Z
 - **skill_check.py sees more ways to install:** -rFILE, --requirement=FILE, `uv add` and other package managers, a command that goes on in the next line, and an install that names no package, such as `npm install`. cl-1.infra found the first four when it read the difference. 43 of 43 tests, and no new finding in the skills that we have. It still sees patterns in a text: a lower bound.
 
