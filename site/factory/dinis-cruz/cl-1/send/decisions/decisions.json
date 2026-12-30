@@ -6,14 +6,17 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.67 go live? It is ready",
+   "title": "May v0.2.68 go live, with v0.2.67 inside? Both are ready",
    "context": [
-    "All tests are green (run 52813193976), and security has approved it. The list of our agents stands open where you have Messages; \"Did they open it?\" has a clear answer; the next releases test the same files once and not twice."
+    "All tests are green (run 52820698379, at the first try), and security has approved it.",
+    "New: the page \"Give your AI chat a licence, in one picture\"; \"Did they open it?\" has a clear answer; the list of our agents stands open where you have Messages; the next releases test the same files once and not twice.",
+    "The ChatGPT screen on the new page shows which services that account has connected (Gmail, Calendar, Contacts, Drive, GitHub), with no name and no address. Say so if you want it replaced."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "Faster releases from the one after it.",
-   "say": "Release v0.2.67.",
+   "say": "Release v0.2.68.",
    "issues": [
+    978,
     963,
     222,
     534

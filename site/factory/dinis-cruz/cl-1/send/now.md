@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 19:22Z
+- **v0.2.68 is ready, with v0.2.67 inside:** send-268-join 9193b7b8, run 52820698379 green at its first try, security yes (round 363 and its word on 9193b7b8). release68.sh and release68.msg are prepared; the yes of Dinis is asked for.
+- **v0.2.69 is open, the base for every account:** send-269-join 839f0c3b, run 52822433438 is on. In it, each behind a switch: #963 (cl-1.send.dev), #866 step 2 (cl-1.send.drive), patch 0007 for /model (cl-1.send.llm). Security said yes to each.
+- **#968:** the plan is written; A to D stand on Decisions; the trial in Safari is on the issue. **#983** is new: Ask Send on more pages.
+- **My faults today:** a new test that was not on the list, the word "account" on a page of ours, and a sed that changed two imports too many. Three red runs.
+
 ## 2026-12-30 18:49Z, wake
 - Context compacted about 18:43Z; 773,644 tokens used at 18:46Z (threshold 784,000).
 - **Taken in and joined for v0.2.68** (send-268-join 9089bf0e, full run 52816755854 is on): the page "Give your AI chat a licence" (cl-2, #980, issue 978) and the two sides of a test agent in Portuguese (cl-3, #981, issue 950). The words go to cl-1.rm.evidence, the screens and links to cl-1.security.semgrep.
