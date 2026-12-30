@@ -12,7 +12,7 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 | `docs.read` | reads | one part of one of our pages |
 | `page.look` | reads | the parts of this page, and what was done here a moment ago, such as "for whoever has it". Both from fixed lists that we write. Never what stands on the page, a file or a name |
 | `page.show` | can be undone | scrolls to a part of that list and marks it |
-| `page.go` | can be undone | offers a page of our list; the person presses. If something is unsent, it says so first |
+| `page.go` | can be undone | opens a page of our list by itself (Dinis, 30 December 2026). With something unsent it does not: it says so, and the person presses |
 | `debug.read` | reads | what the recorder has of this page, shown here. Nothing leaves |
 
 **The list of tools is data:** name, kind, pages, input, what leaves, words in both languages. The panel, the tests and later the model read the same file. A tool that is not on the list for this page is refused by the page, and not only hidden.
@@ -28,7 +28,7 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 
 **Where it is not:** closed pages, and pages that hold keys. Behind the switch of Messages, for Dinis first.
 
-**Tests that fail without it:** a tool that is off, or of another page, called by its name; a message from another window; an address that is not on the list; `page.go` with something unsent, or with no press; what was written in one tab, after a look at the other; Stop during a tool; the panel on a closed page; each step opens and shows what came back; the thirty questions of #951, part 6; the page is as before for who never opens it, and /send/ and /open/ stay under 110 KB.
+**Tests that fail without it:** a tool that is off, or of another page, called by its name; a message from another window; an address that is not on the list; `page.go` by itself with something unsent; what was written in one tab, after a look at the other; Stop during a tool; the panel on a closed page; each step opens and shows what came back; the thirty questions of #951, part 6; the page is as before for who never opens it, and /send/ and /open/ stay under 110 KB.
 
 **Counted:** opened, and which tool ran. Never the words.
 

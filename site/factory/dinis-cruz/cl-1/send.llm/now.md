@@ -6,6 +6,12 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:02Z
+- **Dinis decided** (14:49:14Z, event 74b30f05 in the session of the journalist, read at the source): ask.send.sgit.ai; the key and the bill are Dinis's own; names of vaults may go to the model, for Dinis's own use; a page may open by itself; it is for Dinis for now. In plan-security.md.
+- **Still needs a yes here:** the first call to a paid model, with a quote.
+- **The patches of step 1 have a second form** on send-264-join 089a62c8, with the page that opens by itself and the keyboard of cg-2.send.conductor.
+- **Next:** an empty page, a gate and a deploy for SGit-AI__Website__Send__Ask (cl-1.infra); then the general part for OpenRouter (cl-1.send.tools), with a made-up server; part 5 of #951.
+
 ## 2026-12-30T14:59Z
 - **Step 1 of Ask Send is built,** as two patches on send-264-join d538e7d0 (work/patches/README.md, with a picture). 28 tests of its own, the gate is green, and the other tests that I ran are too.
 - **Found:** the server of the tests gave `.htm` as a download, so the counting frames of the closed pages never loaded in the tests. Repaired in 0002; the whole set has to run for it.
