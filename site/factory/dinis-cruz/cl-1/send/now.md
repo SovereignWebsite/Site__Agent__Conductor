@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 16:57Z, wake
+- **v0.2.66:** Dinis said yes at 16:48:28Z (event 3392b5d8-c1d6-4acf-9405-323f7ed529f0). send-266-join 1452ef9b, run 52796117708. Security: yes for 680077c5 (round 359), reads the rest. release66.sh is prepared. In it: the slides (#931), our agents as contacts and in the box (#963), signed files for agents (#962, #972), #961, #969, #581, seven answers.
+- **Taken in since 14:42Z:** #954 to #962, #969 to #972, by cl-2, cl-3, cg-1, cg-2. No pull request is open. No issue without a folder.
+- **#951:** 8 and 9 are free. Part 10 of cl-3 went to the journalist, who puts it into the brief (v0.15.22).
+- **Newsroom** v0.15.21; "What riskmandate.ai taught us" is new, not read yet.
+- **Dinis is asked:** the user area as drawn (#964); 1p for each page; the repository for ask.send.sgit.ai.
+- cl-1.observability: Dinis said there that a privacy page is enough for the 30-day visitor code, with no question at the first visit ("Page is enough").
+
 ## 2026-12-30 16:29Z
 - **v0.2.65 is live** since 16:28Z (dev 7111e0f2), on the yes of Dinis of 15:54:43Z (event cf3f436d-1525-4867-8623-782ef93b7bf1): Ask Send, the first step. Tried live in both languages.
 - **A film of Dinis** (8:48, on the user area) became #963 to #968. cl-1.send.design drew the user area; Dinis is asked. The film stays private, on this machine.
