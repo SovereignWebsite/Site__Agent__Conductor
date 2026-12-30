@@ -10,97 +10,239 @@
  "class": "public",
  "class_says": "Public",
  "status": "done",
- "status_says": "v0.2.58 is live. v0.2.59 is nearly ready.",
- "headline": "The repair of last night is live, and five things wait for your word",
+ "status_says": "v0.2.58 is live. The counter comes next, v0.2.59.",
+ "headline": "The repair of last night is live, the counter comes next, and five things wait for your word",
  "cover": {
   "lines": [
-   ["Live", "v0.2.58: letters to your key from before open again"],
-   ["Next", "v0.2.59: your old key comes along, and two new pages"],
-   ["The counter", "built, with a file at 5p and a password at 2p"],
-   ["From you", "five answers, about ten minutes in all"]
+   [
+    "Live",
+    "v0.2.58: letters to your key from before open again"
+   ],
+   [
+    "Next",
+    "v0.2.59: the counter, on your yes of this morning"
+   ],
+   [
+    "Then",
+    "v0.2.60: your old key comes along, and two new pages"
+   ],
+   [
+    "From you",
+    "five answers, about twelve minutes in all"
+   ]
   ],
-  "images": ["d6-counter.png", "d6-quote.png", "d6-invite.png", "d6-compare.png"],
+  "images": [
+   "d6-counter.png",
+   "d6-quote.png",
+   "d6-invite.png",
+   "d6-compare.png"
+  ],
   "inside": "8 slides with details, the pictures, and all of it as text."
  },
  "slides": [
-  {"tag": "The whole day", "title": "Since midnight in one minute", "says": [
-   "Five versions went live, v0.2.54 to v0.2.58: the new home page, one person, a key from the first visit, repairs",
-   "Your second account found the faults that mattered most",
-   "v0.2.59 is built and is being repaired where a trial found one gap"]},
-  {"tag": "Live now", "title": "v0.2.58: what was wrong, and is right", "says": [
-   "Bring them in took your contacts and left your own key behind",
-   "Then letters to that key were refused until one signed out",
-   "Now nobody is led there, and a refused letter says where the key is",
-   "Nothing was lost"],
-   "try": "https://send.sgit.ai/versions/"},
-  {"tag": "Not live yet", "title": "v0.2.59: a quote, with its photos", "says": [
-   "The price and the photos in one picture",
-   "Who can open it stands above the box",
-   "It says when a chat alone is enough"],
-   "image": "d6-quote.png"},
-  {"tag": "Not live yet", "title": "v0.2.59: an invitation", "says": [
-   "Your words come first, the looks are folded below",
-   "Also in it: your old key moves into the persona, a new preview for links, and a way to tell people from programs"],
-   "image": "d6-invite.png"},
-  {"tag": "For you to look at", "title": "The counter, as it is built", "says": [
-   "It starts at £5.00, and nothing stops at zero",
-   "A file 5p, a password 2p; cards, letters and tools are free",
-   "Nobody can pay yet: there is no payment link"],
-   "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-82/work/cl-1.send.design/README.md", "image": "d6-counter.png"},
-  {"tag": "A drawing", "title": "Is it really Rui?", "says": [
-   "Three of four visitors compared the number in the same chat",
-   "The drawing asks first how they can check it together",
-   "Only this chat holds nobody up: it leaves it for later"],
-   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-844/work/cl-1.send.design/compare.html", "image": "d6-compare.png"},
-  {"tag": "The truth about today", "title": "What went wrong, and what we do not know", "says": [
-   "I released v0.2.57 without reading a warning of 15 minutes before. Now I read first",
-   "With a persona, the tools show no contacts. v0.2.59 repairs it",
-   "Yesterday 170 views looked like people, and 35 had any sign of one",
-   "Nothing was tried on a real phone or in Safari by us"]},
-  {"tag": "What comes next", "title": "After your answers", "says": [
-   "v0.2.59: the last gap, all tests, security, a second walk",
-   "Words and a file in one picture, for one person",
-   "The counter, and what you choose from the eight candidates"],
-   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-903/work/cl-1.send.conductor/"}
+  {
+   "tag": "The whole day",
+   "title": "Since midnight in one minute",
+   "says": [
+    "Five versions went live, v0.2.54 to v0.2.58: the new home page, one person, a key from the first visit, repairs",
+    "Your second account found the faults that mattered most",
+    "v0.2.59 is the counter; v0.2.60, the persona in full and two pages, is nearly ready"
+   ]
+  },
+  {
+   "tag": "Live now",
+   "title": "v0.2.58: what was wrong, and is right",
+   "says": [
+    "Bring them in took your contacts and left your own key behind",
+    "Then letters to that key were refused until one signed out",
+    "Now nobody is led there, and a refused letter says where the key is",
+    "Nothing was lost"
+   ],
+   "try": "https://send.sgit.ai/versions/"
+  },
+  {
+   "tag": "Not live yet",
+   "title": "v0.2.60: a quote, with its photos",
+   "says": [
+    "The price and the photos in one picture",
+    "Who can open it stands above the box",
+    "It says when a chat alone is enough"
+   ],
+   "image": "d6-quote.png"
+  },
+  {
+   "tag": "Not live yet",
+   "title": "v0.2.60: an invitation",
+   "says": [
+    "Your words come first, the looks are folded below",
+    "Also in it: your old key moves into the persona, a new preview for links, and a way to tell people from programs"
+   ],
+   "image": "d6-invite.png"
+  },
+  {
+   "tag": "On your yes, not live yet",
+   "title": "v0.2.59: the counter",
+   "says": [
+    "It starts at £5.00, and nothing stops at zero",
+    "A file 5p, a password 2p; cards, letters and tools are free",
+    "Paying is not open yet, and the page says so",
+    "It goes live after its tests and the word of security"
+   ],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-82/work/cl-1.send.design/README.md",
+   "image": "d6-counter.png"
+  },
+  {
+   "tag": "A drawing",
+   "title": "Is it really Rui?",
+   "says": [
+    "Three of four visitors compared the number in the same chat",
+    "The drawing asks first how they can check it together",
+    "Only this chat holds nobody up: it leaves it for later"
+   ],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-844/work/cl-1.send.design/compare.html",
+   "image": "d6-compare.png"
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What went wrong, and what we do not know",
+   "says": [
+    "I released v0.2.57 without reading a warning of 15 minutes before. Now I read first",
+    "With a persona, the tools show no contacts. v0.2.60 repairs it",
+    "Yesterday 170 views looked like people, and 35 had any sign of one",
+    "Nothing was tried on a real phone or in Safari by us"
+   ]
+  },
+  {
+   "tag": "What comes next",
+   "title": "In this order",
+   "says": [
+    "v0.2.59: the counter",
+    "v0.2.60: the last gap of the persona, a second walk, and the two pages",
+    "Words and a file in one picture, for one person",
+    "What you choose from the eight candidates"
+   ],
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-903/work/cl-1.send.conductor/"
+  }
  ],
  "needs": [
-  {"id": "next-version", "title": "May v0.2.59 go live when it is tested, read and walked?",
+  {
+   "id": "next-version",
+   "title": "May v0.2.60 go live when it is tested, read and walked?",
    "why": "It repairs the persona in full, and brings the pages for a quote and an invitation.",
-   "options": ["Yes, release it then", "I look first"], "minutes": 2},
-  {"id": "counter", "title": "May the counter go live as it is built?",
-   "why": "Your drawing had 2p for cards and 1p for tools; here they are free. Nobody can pay yet.",
-   "options": ["Yes, as it is", "Change the prices first", "Wait until one can pay"], "minutes": 3},
-  {"id": "google", "title": "May the shared Google sign-in stay?",
+   "options": [
+    "Yes, release it then",
+    "I look first"
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "pay",
+   "title": "When do you make the payment link for £5?",
+   "why": "It is a link of your own at Stripe. Send me its address, and never a key or a password: then Pay £5 stands on the counter.",
+   "options": [
+    "Today",
+    "This week",
+    "Not yet, leave it as it is"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "google",
+   "title": "May the shared Google sign-in stay?",
    "why": "You accepted the risk for v0.2.53 only: our other sites with the same sign-in could read a persona in Drive.",
-   "options": ["Yes, it may stay", "Give Send a sign-in of its own"], "minutes": 1},
-  {"id": "name", "title": "May the made-up name stay in the open tab until it closes?",
+   "options": [
+    "Yes, it may stay",
+    "Give Send a sign-in of its own"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "name",
+   "title": "May the made-up name stay in the open tab until it closes?",
    "why": "Then the first line can say: You are Gentle Otter here. Only the name, never the key.",
-   "options": ["Yes, the name only", "No, keep nothing"], "minutes": 1},
-  {"id": "next", "title": "Which candidates go on the roadmap?",
+   "options": [
+    "Yes, the name only",
+    "No, keep nothing"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "next",
+   "title": "Which candidates go on the roadmap?",
    "why": "My choice for January: see what is inside before you send, four plain lines when it opens, and a page on what we do not do.",
-   "options": ["Those three", "All eight", "I choose myself, in my words"], "minutes": 3}
+   "options": [
+    "Those three",
+    "All eight",
+    "I choose myself, in my words"
+   ],
+   "minutes": 3
+  }
  ],
  "blockers": [],
  "work": [
-  {"name": "The repair, v0.2.58", "state": "live", "says": "On your yes of 09:42 UTC.", "link": "https://send.sgit.ai/versions/"},
-  {"name": "The full repair and two pages, v0.2.59", "state": "next", "says": "One gap is being closed, then all tests."},
-  {"name": "Words and a file for one person", "state": "next", "says": "Built. Three points from a trial come first."},
-  {"name": "The counter", "state": "next", "says": "Built. It waits for you."},
-  {"name": "Comparing the number", "state": "next", "says": "A drawing to click.", "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-844/work/cl-1.send.design/compare.html"}
+  {
+   "name": "The repair, v0.2.58",
+   "state": "live",
+   "says": "On your yes of 09:42 UTC.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "The counter, v0.2.59",
+   "state": "next",
+   "says": "Your yes of 09:49 UTC. Being brought onto what is live."
+  },
+  {
+   "name": "The full repair and two pages, v0.2.60",
+   "state": "next",
+   "says": "One gap is being closed, then all tests."
+  },
+  {
+   "name": "Words and a file for one person",
+   "state": "next",
+   "says": "Built. Three points from a trial come first."
+  },
+  {
+   "name": "Comparing the number",
+   "state": "next",
+   "says": "A drawing to click.",
+   "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-844/work/cl-1.send.design/compare.html"
+  }
  ],
  "since_last": [
-  {"when": "03:25 UTC", "what": "cl-2 warned of two faults; I read it at 04:43."},
-  {"when": "09:42 UTC", "what": "You said yes to the repair."},
-  {"when": "LIVE UTC", "what": "v0.2.58 went live."}
+  {
+   "when": "03:25 UTC",
+   "what": "cl-2 warned of two faults; I read it at 04:43."
+  },
+  {
+   "when": "09:42 UTC",
+   "what": "You said yes to the repair."
+  },
+  {
+   "when": "09:49 UTC",
+   "what": "You said yes to the counter as it is built."
+  },
+  {
+   "when": "LIVE UTC",
+   "what": "v0.2.58 went live."
+  }
  ],
  "know": [
   "This debrief replaces the questions of numbers 4 and 5.",
-  "The pictures of v0.2.59 and of the counter are from builds that are not live. What is in them is made up.",
+  "The pictures of the counter and of the two pages are from builds that are not live. What is in them is made up.",
   "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
  ],
  "next": [
-  {"what": "Answer the five questions", "who": "you"},
-  {"what": "Open the site in a private tab on your iPhone", "who": "you"},
-  {"what": "v0.2.59 through its last tests", "who": "me"}
+  {
+   "what": "Answer the five questions",
+   "who": "you"
+  },
+  {
+   "what": "Open the site in a private tab on your iPhone",
+   "who": "you"
+  },
+  {
+   "what": "The counter through its tests and to security",
+   "who": "cl-1.send.design and me"
+  }
  ]
 }

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 09:50Z
+- **Yes of Dinis to v0.2.58** (09:42:13Z, event 73a2871d-4807-84e9-9bf6-007b98d1d51c): released as f7db0eac, deploying.
+- **Yes of Dinis to the counter** (09:49:00Z, event ca991b3b-4bc8-8604-997f-f99a2a549894): "Yes, release the counter as built": file 5p, Drive 5p, password 2p, the rest free, no payment link yet. It goes out alone on v0.2.58, as **v0.2.59**; cl-1.send.design brings it onto aeb6871d.
+- **The persona in full and the two pages** become **v0.2.60** (send-259-join 3202977f); cl-1.send.dev repairs three findings of cl-2 first. It has no yes yet.
+
 ## 2026-12-30 08:44Z
 - **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair aeb6871d (with cl-2's #924), run 52706778499 green, signed in round 329. release58g.sh in my scratchpad.
 - **v0.2.59 is a candidate:** send-259-join 800abcbb, run 52714148074: the key from before moves into the persona, a first key belongs to it at once, the pages for a quote and an invitation, a new preview for links, the counting client v1.6.4. Security reads it, cl-2 is asked to walk it (#605).
