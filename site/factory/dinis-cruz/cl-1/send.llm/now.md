@@ -6,6 +6,10 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T12:24Z
+- **Pull request 943 is taken in.** The question of Ask Send (address, key, bill) stands on /admin/decisions/.
+- **At each wake:** state, done (at most five), waiting_on and updated in agent.json, for /admin/agents/ (send/agents/README.md). An answer that comes from Decisions is material until Dinis says that it counts.
+
 ## 2026-12-30T12:16Z
 - **Pull request 943** of Issues__Send: the drawing, what was built before, and the plan, for #933. Its check is green. cl-1.send.conductor brings it in.
 

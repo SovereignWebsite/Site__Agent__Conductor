@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-28T11:50Z",
+ "checked_at": "2026-12-30T12:23Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -20,31 +20,102 @@
      "name": "cl-1.send.conductor",
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
-     "session": "session_018yvwtN5qVuGEcxh5KuyA1R"
+     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+     "now": "v0.2.60 is being put live; v0.2.61 is tested and read, and waits for the walk of cl-2 and the word of Dinis; v0.2.62 is joined",
+     "waits_for_dinis": [
+      {
+       "what": "may v0.2.61 go live when it is walked",
+       "since": "2026-12-30T11:42Z"
+      },
+      {
+       "what": "the payment link of Stripe, £5",
+       "since": "2026-12-30T11:33Z"
+      },
+      {
+       "what": "the skill repository: one setting, and the word push",
+       "since": "2026-12-30T11:29Z"
+      }
+     ],
+     "done": [
+      {
+       "when": "2026-12-30T11:31Z",
+       "text": "v0.2.59 is live: the number at the top, and the page after a payment",
+       "url": "https://send.sgit.ai/use/credit/"
+      },
+      {
+       "when": "2026-12-30T11:28Z",
+       "text": "cl-1.send.llm is started, for talking with Send",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/933"
+      },
+      {
+       "when": "2026-12-30T09:52Z",
+       "text": "v0.2.58 is live: the small repair of the persona",
+       "url": "https://send.sgit.ai/versions/"
+      }
+     ],
+     "updated": "2026-12-30T12:23Z"
     },
     {
      "name": "cl-1.send.dev",
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
-     "session": "session_018yvwtLwcNFcGjpzds8BjmC"
+     "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+     "now": "onboarding (gen 1): area from the JML templates",
+     "updated": "2026-12-21T13:53Z"
     },
     {
      "name": "cl-1.send.design",
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
-     "session": "session_018yvwtMqzZ4Jh8EJugfPAov"
+     "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+     "now": "The card fix (666) is in v0.2.40; the user area is dressed; my half of personas (665) is built; the drop (652) waits for a yes",
+     "waits_for_dinis": [
+      {
+       "what": "a yes for the vaults and lanes of Messages",
+       "since": "2026-12-28T12:06Z"
+      },
+      {
+       "what": "the choice of the drop (652)",
+       "since": "2026-12-28T13:40Z"
+      },
+      {
+       "what": "the lane, confirmed in his own words (DS1)",
+       "since": "2026-12-28T15:10Z"
+      }
+     ],
+     "updated": "2026-12-28T15:10Z"
     },
     {
      "name": "cl-1.send.drive",
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
-     "session": "session_018yvwtQYLkeAvLsuRAuGgNv"
+     "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+     "now": "send-261-take 8bae5e35: /take/ (#858); next the page for all files (#842), when Dinis has chosen",
+     "waits_for_dinis": [
+      {
+       "what": "the test on two devices",
+       "since": "2026-12-29T22:42Z"
+      },
+      {
+       "what": "his choice between the drawings of #842",
+       "since": "2026-12-29T23:23Z"
+      }
+     ],
+     "updated": "2026-12-30T11:49Z"
     },
     {
      "name": "cl-1.send.dev-ops",
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
-     "session": "session_018yvwtMvuUeH4ARiXGvHTmF"
+     "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
+     "now": "v0.2.44 is handed in (work/0030 to 0038). Next: the whole set on it when it is closed",
+     "waits_for_dinis": [
+      {
+       "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
+       "since": "2026-12-28T15:03Z"
+      }
+     ],
+     "updated": "2026-12-28T23:15Z"
     },
     {
      "name": "cl-1.send.website",
@@ -57,21 +128,59 @@
      "name": "cl-1.send.crm",
      "does": "Looks after relations: who we know, who waits for an answer, and the next step. It drafts, and Dinis sends",
      "state": "works",
-     "session": "session_018yvwtLyyzrWAfVMVkHChP6"
+     "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+     "now": "letters and cards for outreach are live on send.sgit.ai; cards for people and communities go to Dinis, who sends them; the shared trial vault waits for his impressions",
+     "waits_for_dinis": [
+      {
+       "what": "switch the rule dev-safe of Issues__CRM off for a minute, so that its set-up can be pushed",
+       "since": "2026-12-26T15:09Z"
+      },
+      {
+       "what": "the names on the envelope of a letter: shown or hidden at first",
+       "since": "2026-12-27T10:52Z"
+      },
+      {
+       "what": "the CORS of the storage for send.sgit.ai (Issues__Send 572)",
+       "since": "2026-12-27T00:22Z"
+      },
+      {
+       "what": "send the three test mails to his own accounts, from Mails to send",
+       "since": "2026-12-26T14:25Z"
+      }
+     ],
+     "updated": "2026-12-27T14:53Z"
     },
     {
      "name": "cl-1.send.ambassador",
      "does": "Outreach, one group at a time",
      "state": "waits",
      "note": "The split with account C",
-     "session": "session_018yvwtPFTDMdpCHoURdDtJT"
+     "session": "session_018yvwtPFTDMdpCHoURdDtJT",
+     "now": "🟢 two demo rooms, a newsroom and a deal room, on Dinis's word of 30 Dec 2026",
+     "updated": "2026-12-30T10:20:00Z"
     },
     {
      "name": "cl-1.send.usage",
      "does": "Access keys and the limit of free transfers",
      "state": "waits",
      "note": "The control key",
-     "session": "session_018yvwtLnatUnns3wJYjebLG"
+     "session": "session_018yvwtLnatUnns3wJYjebLG",
+     "now": "tools ready and tried with made-up keys; the control key is held back until the questions of the reviews are answered; nothing read or changed on the service",
+     "waits_for_dinis": [
+      {
+       "what": "the control key, in the credential form, after that",
+       "since": "2026-12-23T15:16Z"
+      },
+      {
+       "what": "a first batch of access keys as pictures (proposal: 10 with 5 uses each, 30 days, at most 50 transfers)",
+       "since": "2026-12-23T23:41Z"
+      },
+      {
+       "what": "the number of free transfers for each day",
+       "since": "2026-12-23T15:14Z"
+      }
+     ],
+     "updated": "2026-12-29T15:10Z"
     },
     {
      "name": "cl-1.send.pm",
@@ -79,6 +188,20 @@
      "state": "waits",
      "note": "A yes in its own session, to change issues",
      "session": "session_018yvwtLLHqzqGkQEHAfFmz1"
+    },
+    {
+     "name": "cl-1.send.llm",
+     "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
+     "state": "works",
+     "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
+     "now": "Security has read the plan. The drawing, the address, the key and the bill wait for Dinis; no code before",
+     "waits_for_dinis": [
+      {
+       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
+       "since": "2026-12-30T11:41Z"
+      }
+     ],
+     "updated": "2026-12-30T12:14Z"
     }
    ]
   },
@@ -109,7 +232,23 @@
      "does": "Wakes, and finds nobody free to work",
      "state": "waits",
      "note": "A yes for its next project manager",
-     "session": "session_01Kw9UwC8a8NczDLUuLXa6ET"
+     "session": "session_01Kw9UwC8a8NczDLUuLXa6ET",
+     "now": "Working: may do Send tasks myself since 28 Dec (licence amended, Site__Agent__Maestro 62e2297). #576 P4 handed in as Issues__Send PR #675; next free task after review.",
+     "waits_for_dinis": [
+      {
+       "what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC",
+       "since": "2026-12-19T11:50Z"
+      },
+      {
+       "what": "parity as read in plan.md section 2; which build has the multi-gigabyte uploads",
+       "since": "2026-12-19T11:50Z"
+      },
+      {
+       "what": "which CRM holds Send's issues",
+       "since": "2026-12-19T11:50Z"
+      }
+     ],
+     "updated": "2026-12-28T15:27Z"
     },
     {
      "name": "cl-3.send.pm",
@@ -146,7 +285,31 @@
      "does": "The first conductor of Send",
      "state": "quiet",
      "note": "Its last note is of 12 December",
-     "session": "session_015gaHdbZrnUfohefLZdu79n"
+     "session": "session_015gaHdbZrnUfohefLZdu79n",
+     "now": "onboarding (gen 5): key published; members asked to attach their agent-type repositories; Licence to Operate set-up in setup.json",
+     "waits_for_dinis": [
+      {
+       "what": "spec v0.2 review; ten S-8 questions (Decisions 8ca947e; send-secret-who-creates launch-blocking); S-14 approval in dev's session; send-site-push before anything is published",
+       "since": "2026-12-05T01:43Z"
+      },
+      {
+       "what": "push for a site agent to SGit-AI/SGit-AI__Website__Send and __API: only Dinis typing it in that agent's own session clears add_repo (cl-8.factory gen 3); a cl-8.decisions record wanted for the trail",
+       "since": "2026-12-04T13:27Z"
+      },
+      {
+       "what": "api.send.sgit.ai layout: how Lambdas share the host with the pinned static JS API (recommended: one CloudFront, Lambdas on /api/ or /v1/, static as second origin)",
+       "since": "2026-12-04T13:52Z"
+      },
+      {
+       "what": "send-dns: who adds records for send.sgit.ai / api.send.sgit.ai",
+       "since": "2026-12-04T13:18Z"
+      },
+      {
+       "what": "send-admin-auth: Admin Lambda behind AWS_IAM needs SigV4 in upstream Admin__Service__Client: patch upstream or wrap",
+       "since": "2026-12-04T14:00Z"
+      }
+     ],
+     "updated": "2026-12-28T22:58Z"
     }
    ]
   }
