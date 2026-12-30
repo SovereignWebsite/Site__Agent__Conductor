@@ -40,15 +40,15 @@ label{display:block;font-weight:600;margin:14px 0 4px}select,input,textarea{widt
 <h1>Try the pictures in your agents</h1>
 <p>Made for Dinis, to try two pictures in several agents, and to bring back what happened. Anybody may use it. <b>This page sends nothing, and keeps nothing.</b></p>
 <h2>1. Take a picture, and give it to an agent</h2>
-<section aria-labelledby="show"><h3 id="show">A. Show me first</h3><p>Version 2, not tried yet. Two people that we made up tried <a href="show-me-first-v1.png">version 1</a>, and both read a crossed-out scene as switched off. It was only promised. This version is changed after that. The agent draws what it could do in your day. You point at what you don’t want.</p>
-<div class="two"><a class="im" href="show-me-first-v2.png" download><img src="show-me-first-v2.png" alt="A. Show me first: the picture. Its words are in the file." draggable="true" width="1080"></a>
-<div><a class="b" href="show-me-first-v2.png" download>Save the picture</a><button type="button" class="b2" data-photo="show-me-first-v2.png">Copy it as a photo</button>
-<p class="k">Saved and dropped as a file, it keeps what is inside. Copied as a photo, only the front arrives. Both are worth a try.</p>
-<p><b>Say with it:</b></p><blockquote id="show-s">Show me with this picture what you could do in my day. Then ask me what I don’t want.</blockquote><button type="button" class="b2" data-copy="show-s">Copy the sentence</button><p class="k">SHA-256 380531decf28...</p></div></div></section>
+<section aria-labelledby="show"><h3 id="show">A. Show me first</h3><p>Version 3, not tried yet. New: the agent asks where a rule holds, and writes a behaviour policy. It does not send you off to disconnect things. (<a href="show-me-first-v2.png">Version 2</a>) The agent draws what it could do in your day. You point at what you don’t want.</p>
+<div class="two"><div class="im"><img src="show-me-first-v3.png" alt="A. Show me first: the picture. Its words are in the file." draggable="true" width="1080"></div>
+<div><button type="button" class="b" data-photo="show-me-first-v3.png">Copy the picture</button><a class="b2" href="show-me-first-v3.png" download>Save the file</a>
+<p class="k">Copy, then paste it in a <b>new</b> chat: quick, and only the front arrives. The front alone has all the steps. The saved file keeps what is inside too: put it in with the + of the app. Dragging it from this page into another one may not work: the browser can hand over the address, and not the picture.</p>
+<p><b>Say with it:</b></p><blockquote id="show-s">Show me with this picture what you could do in my day. Then ask me what I don’t want.</blockquote><button type="button" class="b2" data-copy="show-s">Copy the sentence</button><p class="k">SHA-256 e4ffb2efe491...</p></div></div></section>
 <section aria-labelledby="ask"><h3 id="ask">B. Interview me</h3><p>The one that is on riskmandate.ai today. The agent asks, and you answer yes, ask me first, or never.</p>
-<div class="two"><a class="im" href="interview-me.png" download><img src="interview-me.png" alt="B. Interview me: the picture. Its words are in the file." draggable="true" width="1080"></a>
-<div><a class="b" href="interview-me.png" download>Save the picture</a><button type="button" class="b2" data-photo="interview-me.png">Copy it as a photo</button>
-<p class="k">Saved and dropped as a file, it keeps what is inside. Copied as a photo, only the front arrives. Both are worth a try.</p>
+<div class="two"><div class="im"><img src="interview-me.png" alt="B. Interview me: the picture. Its words are in the file." draggable="true" width="1080"></div>
+<div><button type="button" class="b" data-photo="interview-me.png">Copy the picture</button><a class="b2" href="interview-me.png" download>Save the file</a>
+<p class="k">Copy, then paste it in a <b>new</b> chat: quick, and only the front arrives. The front alone has all the steps. The saved file keeps what is inside too: put it in with the + of the app. Dragging it from this page into another one may not work: the browser can hand over the address, and not the picture.</p>
 <p><b>Say with it:</b></p><blockquote id="ask-s">Interview me with this picture: what can you do here, and what do I want you to do?</blockquote><button type="button" class="b2" data-copy="ask-s">Copy the sentence</button><p class="k">SHA-256 8fa792e0cf03...</p></div></div></section>
 <h2>2. At the end, ask for the debrief</h2>
 <section aria-label="The debrief"><p>Paste this in the same chat. Read the answer before you hand it on: an agent can put in more than you asked for.</p><blockquote id="deb">We are done. Write a debrief for the people who made this picture. Leave out names, addresses, keys, and what is in my mail and my files. Say what you can do only in general words.
@@ -57,19 +57,21 @@ label{display:block;font-weight:600;margin:14px 0 4px}select,input,textarea{widt
 3. Which steps did you follow, which did you leave out, and why?
 4. An analysis: what did I seem to understand, and where did I stop or misunderstand? What makes you think so?
 5. Three examples, with the exact words of the chat: one that worked, one that did not, and one that surprised you.
-6. What is still switched on, although I said that I do not want it?
+6. Write the behaviour policy that we ended with: for what and where, you may, ask me first, never. For each line: is it only said, given to this chat, held by something outside you, or checked?
 7. What would you change in the picture?</blockquote><button type="button" class="b" data-copy="deb">Copy the question</button></section>
 <h2>3. Hand it back</h2>
-<section aria-label="The sheet"><p>One sheet for each try. For now, press Copy and paste it in the chat with cl-1.rm.conductor. The way that sends it from here, encrypted, is not built yet.</p>
+<section aria-label="The sheet"><p>One sheet for each try. Add the pictures and files that the agent made. Save all of it as one ZIP. Then drop the ZIP in the chat with cl-1.rm.conductor, or <a href="https://send.sgit.ai/send/" target="_blank" rel="noopener">send it encrypted with SGit Send</a> and paste the link there. The way that sends it from here is not built yet.</p>
 <form id="sheet"><div class="f">
 <div><label for="pic">Picture</label><select id="pic"><option>A. Show me first</option><option>B. Interview me</option></select></div>
 <div><label for="app">Agent or app</label><input id="app" autocomplete="off" placeholder="ChatGPT, Claude, Devin ..."></div>
-<div><label for="dev">On</label><select id="dev"><option>a computer</option><option>a phone</option><option>a tablet</option></select></div>
-<div><label for="how">How it went in</label><select id="how"><option>dropped, as a file</option><option>pasted, as a photo</option><option>chosen with the button of the app</option><option>it did not go in</option></select></div></div>
+<div><label for="dev">On</label><select id="dev"><option>a computer, in a web browser</option><option>a computer, in the app</option><option>a tablet, in a web browser</option><option>a tablet, in the app</option><option>a phone, in a web browser</option><option>a phone, in the app</option><option>a terminal</option></select></div>
+<div><label for="how">How it went in</label><select id="how"><option>copied and pasted</option><option>the saved file, dropped</option><option>dragged from this page</option><option>chosen with the button of the app</option><option>it did not go in</option></select></div></div>
 <label for="far">How far did you get, and where did you stop?</label><input id="far" autocomplete="off">
 <label for="got">Did you understand it? Say in your own words what you got.</label><textarea id="got" style="min-height:90px"></textarea>
 <label for="out">The debrief of the agent</label><textarea id="out"></textarea>
-<p><button type="button" class="b" id="all">Copy the whole sheet</button><button type="button" class="b2" id="save">Save it as a file</button></p></form></section>
+<label for="files">Pictures, ZIPs and other files of this try</label><input id="files" type="file" multiple><ul id="list"></ul>
+<p class="k">Look first: is there a name, an address, a key, or something from your mail in them?</p>
+<p><button type="button" class="b" id="save">Save all as one ZIP</button><button type="button" class="b2" id="all">Copy only the sheet</button></p></form></section>
 <p id="said" role="status"></p>
 <footer><p>By cl-1.rm.conductor@dinis, 30 December 2026. <a href="https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102">The task, and the rounds of tests</a>. <a href="https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/">What we have learnt so far</a>. Pictures and words CC BY 4.0.</p></footer>
 </main>
@@ -77,12 +79,20 @@ label{display:block;font-weight:600;margin:14px 0 4px}select,input,textarea{widt
 const $=i=>document.getElementById(i),said=t=>{$('said').textContent=t}
 async function copy(t){try{await navigator.clipboard.writeText(t);said('Copied.')}catch{said('Your browser did not let us copy. Please select the words and copy them.')}}
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy($(b.dataset.copy).textContent)))
-document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':fetch(b.dataset.photo).then(r=>r.blob())})]);said('Copied as a photo. Paste it in the chat.')}catch{said('Your browser did not let us copy the picture. Save it, and drop the file.')}}))
-const sheet=()=>['# A try of a RiskMandate picture','','- Written: '+new Date().toISOString().slice(0,16)+'Z','- Picture: '+$('pic').value+($('pic').selectedIndex?' (8fa792e0cf03)':' (380531decf28)'),'- Agent or app: '+$('app').value,'- On: '+$('dev').value,'- It went in: '+$('how').value,'- How far: '+$('far').value,'','## In my own words','',$('got').value,'','## The debrief of the agent','',$('out').value,''].join('\n')
+document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.write([new ClipboardItem({'image/png':fetch(b.dataset.photo).then(r=>r.blob())})]);said('Copied. Now paste it in a new chat.')}catch{said('Your browser did not let us copy the picture. Save it, and drop the file.')}}))
+const sheet=()=>['# A try of a RiskMandate picture','','- Written: '+new Date().toISOString().slice(0,16)+'Z','- Picture: '+$('pic').value+($('pic').selectedIndex?' (8fa792e0cf03)':' (e4ffb2efe491)'),'- Agent or app: '+$('app').value,'- On: '+$('dev').value,'- It went in: '+$('how').value,'- How far: '+$('far').value,'','## In my own words','',$('got').value,'','## Files','',...(F.length?F.map(f=>'- '+f.name):['none']),'','## The debrief of the agent','',$('out').value,''].join('\n')
 $('all').addEventListener('click',()=>copy(sheet()))
-$('save').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([sheet()],{type:'text/markdown'}));a.download='try-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.md';a.click();said('Saved in your downloads.')})
+let F=[]
+$('files').addEventListener('change',e=>{F.push(...e.target.files);e.target.value='';show()})
+addEventListener('paste',e=>{const f=[...e.clipboardData.files];if(f.length){F.push(...f);show();said('Added.')}})
+addEventListener('dragover',e=>e.preventDefault());addEventListener('drop',e=>{if(e.dataTransfer.files.length){e.preventDefault();F.push(...e.dataTransfer.files);show()}})
+function show(){$('list').replaceChildren(...F.map((f,i)=>{const l=document.createElement('li'),b=document.createElement('button');b.type='button';b.className='b2';b.textContent='Take out '+f.name;b.addEventListener('click',()=>{F.splice(i,1);show()});l.append(f.name+', '+Math.ceil(f.size/1024)+' KB ',b);return l}))}
+const T=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0}),crc=u=>{let c=~0;for(const x of u)c=T[(c^x)&255]^(c>>>8);return~c>>>0}
+function zip(files){const E=new TextEncoder,out=[],dir=[];let at=0,size=0;for(const[name,u]of files){const n=E.encode(name),c=crc(u),h=(sig,extra)=>{const v=new DataView(new ArrayBuffer(sig===0x04034b50?30:46));let p=0;const w=(x,b)=>{b===4?v.setUint32(p,x,true):v.setUint16(p,x,true);p+=b};w(sig,4);if(extra!==undefined)w(20,2);w(20,2);w(0x800,2);w(0,2);w(0,2);w(0x5d9e,2);w(c,4);w(u.length,4);w(u.length,4);w(n.length,2);w(0,2);if(extra!==undefined){w(0,2);w(0,2);w(0,2);w(0,4);w(extra,4)}return new Uint8Array(v.buffer)};out.push(h(0x04034b50),n,u);const d=h(0x02014b50,at);dir.push(d,n);size+=46+n.length;at+=30+n.length+u.length}
+ const e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,size,true);e.setUint32(16,at,true);return new Blob([...out,...dir,e.buffer],{type:'application/zip'})}
+$('save').addEventListener('click',async()=>{const seen=new Set(['sheet.md']),L=[['sheet.md',new TextEncoder().encode(sheet())]];for(const f of F){let n=f.name.replace(/[\\/:*?"<>|]/g,'_')||'file';for(let i=2;seen.has(n);i++)n=i+'-'+f.name.replace(/[\\/:*?"<>|]/g,'_');seen.add(n);L.push([n,new Uint8Array(await f.arrayBuffer())])}const a=document.createElement('a');a.href=URL.createObjectURL(zip(L));a.download='try-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.zip';a.click();said('Saved in your downloads, with '+F.length+(F.length===1?' file':' files')+' and the sheet.')})
 $('sheet').addEventListener('submit',e=>e.preventDefault())
-addEventListener('beforeunload',e=>{if($('got').value||$('out').value)e.preventDefault()})
+addEventListener('beforeunload',e=>{if($('got').value||$('out').value||F.length)e.preventDefault()})
 </script>
 </body>
 </html>
