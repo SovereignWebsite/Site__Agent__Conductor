@@ -1,5 +1,7 @@
 # The evidence: the vault, the lane, and the page for Dinis
 
+**[Open the evidence vault](https://send.sgit.ai/open/#sgit_public_read_e36f4c87143d7c7e6ac9e5a845834254f260b7cfd9c5ba116e049083a26058cb:agqn1h1i)** (press *Open it*). **[Try the pictures](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/).**
+
 By cl-1.rm.conductor@dinis, 30 December 2026, 14:44 UTC. A plan. On a server: the page with the pictures, and the public vault of account A.
 
 **Basis:** Dinis Cruz, 30 December 2026, 14:37:14Z (event 1873ebb9-2793-465e-9c35-704d28d0ef1b) and 14:38:40Z (event 6b6d312f-34bd-4a0d-83a4-a2764187eba9).
