@@ -1,0 +1,226 @@
+From 72b6546ccc8d41d239570e3238c6407bf338a44a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 17:54:54 +0000
+Subject: [PATCH] The leak tripwire reads each piece of a text once: 88 commits
+ in 23 seconds and not in 8 minutes
+
+The step "No private key in what these commits add" took 14 and a half minutes for 88 commits
+that each had www/. Every commit gives nearly every page a new content, because the number of
+the build stands in it, so 22,154 files were read whole, with 64,000 different lines in them.
+
+Now a text is cut where no key can be cut (keyscan.pieces), each piece is read as strictly as
+it can be, and once. When a piece is not clean, or the file is no text, the whole file is read
+as before: what is said of a file never comes from a piece. Nothing is left out, www/ neither.
+
+tests/test_keyscan_pieces.mjs puts keys of three kinds, in some thirty ways of writing each,
+at random places in real pages: where the whole text gives an alarm, a piece has to.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json              |  1 +
+ tests/test_keyscan_pieces.mjs | 53 +++++++++++++++++++++++++++++++++++
+ tools/check.py                | 36 ++++++++++++++++++++----
+ tools/keyscan.py              | 24 ++++++++++++----
+ 4 files changed, 103 insertions(+), 11 deletions(-)
+ create mode 100644 tests/test_keyscan_pieces.mjs
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 3aa514090..40b86950d 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -45,6 +45,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
++  {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+   {"file": "versions", "part": "all", "seconds": 25, "about": "one version of the code for each page: its own folder, and a page from v0.2.13 after the release"},
+   {"file": "sealed", "part": "all", "seconds": 2, "about": "the sealed key of an account, in Node (Issues__Send #507, must 5)"},
+diff --git a/tests/test_keyscan_pieces.mjs b/tests/test_keyscan_pieces.mjs
+new file mode 100644
+index 000000000..5ea43c840
+--- /dev/null
++++ b/tests/test_keyscan_pieces.mjs
+@@ -0,0 +1,53 @@
++/* test_keyscan_pieces.mjs: the tripwire cuts a text into pieces, so that a piece that stands in a hundred versions of a page is read once (tools/keyscan.py pieces, tools/check.py clean).
++ * That is only right while no key is cut. So here keys of each kind, written in each way that keyscan.py knows, are put at random places between real pages, and wherever the whole text gives an
++ * alarm, some piece has to give one too. The keys are made here, at run time.
++ *   node --test tests/test_keyscan_pieces.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { generateKeyPairSync } from 'node:crypto'
++import { spawnSync } from 'node:child_process'
++import path from 'node:path'
++
++const root = path.join(import.meta.dirname, '..'), key = (type, more) => { const { privateKey: k } = generateKeyPairSync(type, more); return { pem: k.export({ type: 'pkcs8', format: 'pem' }), jwk: k.export({ format: 'jwk' }) } }
++const KEYS = { rsa: key('rsa', { modulusLength: 2048 }), ec: key('ec', { namedCurve: 'P-256' }), ed: key('ed25519') }
++const PY = String.raw`
++import base64, binascii, gzip, html, json, random, sys
++from pathlib import Path
++ROOT, given = Path(sys.argv[1]), json.load(sys.stdin); sys.path.insert(0, str(ROOT / 'tools'))
++import check, keyscan
++seed = given['seed']; random.seed(seed); gate = check.Gate(); allow = set()
++if given.get('cut'): import re; keyscan.CUT = re.compile(given['cut'].encode())
++def whole(name, data): return {w for l, why, ch in keyscan.layers(data, name) for w in ([why] if l is None else gate.in_layer(l, ch, allow))}
++def lines(t, n): return [t[i:i + n] for i in range(0, len(t), n)]
++def forms(k):
++    pem, jwk = k['pem'], k['jwk']; der = base64.b64decode(''.join(pem.split('\n')[1:-2])); b = base64.b64encode(der).decode(); rows = pem.strip().split('\n'); hexed = der.hex()
++    out = {'pem': pem, 'pem on one line of JSON': json.dumps({'k': pem}), 'pem in quotes': '\n'.join('> ' + r for r in rows), 'pem in a comment': '\n'.join('// ' + r for r in rows), 'pem in a list': '\n'.join('   * ' + r for r in rows), 'pem put together': ' +\n'.join(json.dumps(r + '\n') for r in rows),
++        'quotes in JSON': json.dumps('Look:\n' + '\n'.join('> ' + r for r in rows)), 'base64': b, 'base64 in lines': '\n'.join(lines(b, 64)), 'base64 with prefixes': '\n'.join('# ' + r for r in lines(b, 76)), 'base64url': b.replace('+', '-').replace('/', '_').rstrip('='), 'base64 twice': base64.b64encode(pem.encode()).decode(),
++        'base64 as strings': ', '.join(json.dumps(r) for r in lines(b, 40)), 'escaped': ''.join('\\x%02x' % c for c in der), 'unicode': ''.join('\\u%04x' % ord(c) for c in pem), 'percent': ''.join('%%%02X' % c for c in pem.encode()), 'entities': ''.join('&#%d;' % ord(c) for c in pem), 'named': html.escape(pem).replace('/', '&sol;').replace('+', '&plus;'),
++        'hex': hexed, 'hex with 0x': ', '.join('0x' + h for h in lines(hexed, 2)), 'hex with colons': ':'.join(lines(hexed, 2)), 'hex in lines': '\n'.join(lines(hexed, 32)), 'decimal': '[' + ', '.join(str(c) for c in der) + ']', 'gzip in base64': base64.b64encode(gzip.compress(pem.encode())).decode(),
++        'jwk': json.dumps(jwk), 'jwk over lines': json.dumps(jwk, indent=4), 'jwk in code': '{ ' + ', '.join(f"{a}: '{v}'" for a, v in jwk.items()) + ' }', 'jwk in YAML': '\n'.join(f'{a}: {v}' for a, v in jwk.items()), 'cut': pem[:300], 'd alone': '"d": "' + jwk['d'] + '"'}
++    if 'p' in jwk:
++        n = lambda v: base64.urlsafe_b64decode(v + '=' * (-len(v) % 4)); p, q = n(jwk['p']).rjust(256, b'\0'), n(jwk['q']).rjust(256, b'\0'); body = b'\1' + p + q; body += binascii.crc_hqx(body, 0xffff).to_bytes(2, 'big'); short = base64.urlsafe_b64encode(body).decode().rstrip('=')
++        out |= {'short': 'private.' + short, 'short in lines': 'private.' + '\n'.join(lines(short, 64)), 'short in an address': 'https://x.example/#private.' + short}
++    return out
++things = {f'{n}, {f}': t for n, k in given['keys'].items() for f, t in forms(k).items()} | {'a token': 'ghp_' + 'aB3' * 12, 'a vault': 'sgit_private_read_' + 'a1' * 20 + ':abcd1234', 'a key of a service': 'sk-ant-' + 'aB3-' * 8}
++pages = [(p, (ROOT / p).read_text(encoding='utf-8')) for p in given['pages']]; said = quiet = 0; missed = []; seen = {}
++for name, thing in things.items():
++    for _ in range(given['times']):
++        page, text = random.choice(pages); at = random.randrange(len(text)); around = [text[max(0, at - 700):at], text[at:at + 700]]
++        if random.random() < .5: around[0] = around[0][:around[0].rfind(random.choice('<()[]!?~\n ')) + 1]          # right after a place where it is cut, and right before one
++        if random.random() < .3: around[1] = random.choice('<()[]!?~') + around[1]
++        data = (around[0] + thing + around[1]).encode(); alarm = whole(page, data); fine = gate.clean(data, page, allow)
++        if alarm: said += 1; seen[name] = seen.get(name, 0) + 1; fine and missed.append(name)
++        else: quiet += 1
++none = [n for n in things if n not in seen]; clean = sum(gate.clean(t.encode(), p, allow) for p, t in pages); parts = [b''.join(keyscan.pieces(t.encode())) == t.encode() and len(keyscan.pieces(t.encode())) for p, t in pages]
++print(json.dumps({'said': said, 'quiet': quiet, 'missed': sorted(set(missed)), 'none': none, 'clean': clean, 'parts': parts, 'kinds': len(things)}))
++`
++const PAGES = ['website/pages/send/index.html', 'website/pages/use/rest-api/index.md', 'website/assets/app/send.js', 'website/lang/pt/keys-device.json', 'website/assets/product.css', 'website/pages/keys/index.html'], seed = Number(process.env.SEED) || Math.floor(Math.random() * 1e9)
++const run = more => { const r = spawnSync('python3', ['-B', '-c', PY, root], { input: JSON.stringify({ keys: KEYS, pages: PAGES, seed, times: 6, ...more }), encoding: 'utf8', maxBuffer: 1e7 }); assert.equal(r.status, 0, r.stderr.slice(-1500)); return JSON.parse(r.stdout) }
++
++test('wherever the whole text gives an alarm, a piece gives one too: every kind of key, in every way of writing it, at random places in real pages', () => {
++    const r = run({}); assert.deepEqual(r.missed, [], `SEED=${seed}`); assert.ok(r.said > r.kinds * 5, JSON.stringify(r)); assert.deepEqual(r.none, [], 'the whole text finds each of them, so the comparison means something')
++    assert.equal(r.clean, PAGES.length, 'the pages themselves are clean'); assert.ok(r.parts.every(n => n > 2), `and they are cut, with nothing lost: ${r.parts}`)
++})
++test('this test sees a wrong cut: at a sign that stands inside keys, some are missed', () => assert.ok(run({ cut: '[\\s\\S]{200}[^/+,"\\n]*[/+,"\\n]' }).missed.length > 3))
+diff --git a/tools/check.py b/tools/check.py
+index 3bb3c19e1..05c300abd 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -121,6 +121,9 @@ def tracked():
+     return [ROOT / f for f in out.split('\0') if f and (ROOT / f).is_file()]
+ 
+ 
++CLEAN = {}          # for each list of allowed words: the SHA-256 of every piece of text that this process has read and found clean
++
++
+ class Gate:
+ 
+     def __init__(self):
+@@ -207,15 +210,35 @@ class Gate:
+             if name.replace('\\', '/').endswith(end):
+                 lines = data.split(b'\n'); same = [i for i, l in enumerate(lines) if hashlib.sha256(l).hexdigest() == sha]
+                 if len(same) == 1: data = b'\n'.join(l for i, l in enumerate(lines) if i != same[0])          # that one line once, nothing else
++        if self.clean(data, name, allow): return out
+         for layer, why, changed in keyscan.layers(data, name):
+             if layer is None: out.add(f'{why}. It can carry a private key: put the files in as they are'); continue
+-            if keyscan.PNG.search(layer): out.add('a PNG that is not one of the six of the test agents. A picture can carry a private key: use SVG or JPEG, or look at it and add its SHA-256 to PICTURES')
+-            out |= {f'a private key, {k}' for k in keyscan.private_keys(layer, PUBLISHED, changed)}
+-            for pat, what in TRIPWIRE:
+-                for m in re.finditer(pat.encode(), layer):
+-                    if m.group(0).decode('latin-1') not in allow: out.add(f'looks like {what}: {m.group(0)[:12].decode("latin-1")}…')
++            out |= self.in_layer(layer, changed, allow)
+         return out
+ 
++    def in_layer(self, layer, changed, allow):
++        """What is wrong with one layer of bytes."""
++        out = set()
++        if keyscan.PNG.search(layer): out.add('a PNG that is not one of the six of the test agents. A picture can carry a private key: use SVG or JPEG, or look at it and add its SHA-256 to PICTURES')
++        out |= {f'a private key, {k}' for k in keyscan.private_keys(layer, PUBLISHED, changed)}
++        for pat, what in TRIPWIRE:
++            for m in re.finditer(pat.encode(), layer):
++                if m.group(0).decode('latin-1') not in allow: out.add(f'looks like {what}: {m.group(0)[:12].decode("latin-1")}…')
++        return out
++
++    def clean(self, data, name, allow):
++        """Whether every piece of a text is clean (keyscan.pieces). Each piece is read as strictly as it can be, and once by this process: the versions of a page are nearly the same. One piece that is not
++        clean, or a file that is no text or an archive, and the whole file is read as always, so what is said of a file never comes from here."""
++        parts = keyscan.pieces(data)
++        if parts is None or next(keyscan._archives(data, name), None): return False
++        known = CLEAN.setdefault(frozenset(allow), set())
++        for part in parts:
++            mark = hashlib.sha256(part).digest()
++            if mark in known: continue
++            if any(layer is None or self.in_layer(layer, False, allow) for layer, _, _ in keyscan.layers(part, one=True)): return False
++            known.add(mark)
++        return True
++
+     def scan(self, things):
+         """things: (name, bytes, and where it is when the name does not say it). The same bytes under two names, as in website/ and www/, are read once."""
+         allow = set()
+@@ -226,9 +249,10 @@ class Gate:
+         for name, data, *where in things:
+             mark = hashlib.sha256(data).digest(), Path(name).suffix.lower()
+             marks.append((name + ''.join(where), mark)); once.setdefault(mark, (name, data))
++        once = dict(sorted(once.items(), key=lambda x: re.sub(r'/r/[0-9a-f]{10}/', '/r/', x[1][0])))          # the versions of one file stand together, so that one process reads them (CLEAN)
+         # Each file is looked at alone, so all the processors of the machine share them. One that breaks off ends the gate with an error.
+         with concurrent.futures.ProcessPoolExecutor(len(os.sched_getaffinity(0)) if hasattr(os, 'sched_getaffinity') else os.cpu_count()) as pool:
+-            known = dict(zip(once, pool.map(self.leaks, *zip(*once.values()), itertools.repeat(allow), chunksize=4), strict=True)) if once else {}
++            known = dict(zip(once, pool.map(self.leaks, *zip(*once.values()), itertools.repeat(allow), chunksize=max(4, min(64, len(once) // 256))), strict=True)) if once else {}
+         for name, mark in marks:
+             for what in sorted(known[mark]): self.fail(f'{name}: {what}')
+ 
+diff --git a/tools/keyscan.py b/tools/keyscan.py
+index 5117ba7e6..698bdc301 100644
+--- a/tools/keyscan.py
++++ b/tools/keyscan.py
+@@ -35,6 +35,9 @@ ESCAPE = re.compile(rb'\\+(?:u\{0*([0-9a-fA-F]{1,6})\}|u([0-9a-fA-F]{4})|U0{4}([
+ BESIDE = re.compile(rb'["\'`]\s*[+,.\\]?\s*["\'`](?!\w+["\'`]\s*:)')      # 'one' + 'two', and one string literal under the other
+ PREFIX = re.compile(rb'^[ \t]*(?://+|[#*>;|+-]+)[ \t]?', re.M)            # a comment, a quote or a diff, before three lines or more
+ PREFIXED = re.compile(rb'(?:^[ \t]*(?://|[#*>;|+-])[^\n]*(?:\n|\Z)){3,}', re.M)
++PREFIXED_ONE = re.compile(rb'(?:^[ \t]*(?://|[#*>;|+-])[^\n]*(?:\n|\Z)){1,}', re.M)
++NO_TEXT = re.compile(rb'[\0-\x08\x0b\x0c\x0e-\x1f]')                                       # a byte that a text does not have. RSA, PKCS8 and our short form begin with one
++CUT = re.compile(rb'[\s\S]{200}[^<()\[\]!?~]*[<()\[\]!?~]')                               # up to a character that no pattern in this file can go over, and that no change takes away
+ 
+ PEM = re.compile(rb'-----BEGIN ([A-Z0-9]+ )*PRIVATE KEY(?: BLOCK)?(?:-----[A-Za-z0-9+/=\s]+-----END (?:[A-Z0-9]+ )*PRIVATE KEY-----)?')
+ SHORT = re.compile(rb'\bprivate\.[A-Za-z0-9_-]{40,}')
+@@ -95,9 +98,20 @@ def _inflate(data, bits):
+     return out
+ 
+ 
+-def layers(data, name='', deep=0, seen=None):
++def pieces(data):
++    """A text, cut where no key can be cut, or None for what is no text. Each pattern here, and each change of layers(), stays between two of the characters of CUT: a key in the text is whole in one piece.
++    So a text of which each piece is clean is clean, and a piece that stands in a hundred versions of a page is read once. A new pattern has to keep to that, or CUT has to change:
++    tests/test_keyscan_pieces.mjs puts keys of every kind between real pages, and compares with the whole text."""
++    if NO_TEXT.search(data): return None
++    out, at = [], 0
++    for m in CUT.finditer(data): out.append(data[at:m.end()]); at = m.end()
++    return out + [data[at:]]
++
++
++def layers(data, name='', deep=0, seen=None, one=False):
+     """(bytes, why not, changed) for the data itself and for all that lies under it. Bytes are None where we could not look. changed:
+-    not as they stand in the file, but with escapes taken out or string literals put together."""
++    not as they stand in the file, but with escapes taken out or string literals put together. one: a single line with a prefix is
++    enough to take it off, for a piece, because the other lines can be in the next one."""
+     seen = set() if seen is None else seen
+     mark = hashlib.sha256(data).digest()
+     if mark in seen: return
+@@ -114,7 +128,7 @@ def layers(data, name='', deep=0, seen=None):
+             for change in (lambda t: ESCAPE.sub(_unescape, t), lambda t: html.unescape(t.decode('latin-1')).encode('latin-1', 'replace') if b'&' in t else t, lambda t: BESIDE.sub(b'', t)):
+                 other = change(bare)
+                 if other != bare: changed.append(other)
+-            plain = PREFIXED.sub(lambda m: PREFIX.sub(b'', m[0]), bare)
++            plain = (PREFIXED_ONE if one else PREFIXED).sub(lambda m: PREFIX.sub(b'', m[0]), bare)
+             for text in {bare, plain}:
+                 for m in B64.finditer(text):
+                     for out in _b64(m[0]):
+@@ -126,8 +140,8 @@ def layers(data, name='', deep=0, seen=None):
+                 for m in DECIMAL.finditer(text):
+                     numbers = [int(n) for n in re.findall(rb'\d+', m[0])]
+                     if max(numbers) < 256: under.append(bytes(numbers))
+-    for inside in under: yield from layers(inside, name and '', deep + 1, seen)
+-    for other in changed: yield from layers(other, None, deep + 1, seen)
++    for inside in under: yield from layers(inside, name and '', deep + 1, seen, one)
++    for other in changed: yield from layers(other, None, deep + 1, seen, one)
+ 
+ 
+ def _numbers(value):
+-- 
+2.43.0
+

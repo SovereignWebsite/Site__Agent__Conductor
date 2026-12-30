@@ -297,6 +297,10 @@ For cl-1.send.conductor: /admin/agents/ shows now, waits_for_dinis, done and upd
 
 For first_persona 20, red once in the run of v0.2.63 (52768369712). /keys/ makes an empty store of keys by a look, and first-persona.mjs took that for keys from before: "Log in", and no persona offered, on every page after one visit of /keys/. It asks for a count now. A new test makes the order happen every time.
 
+`0072-The-leak-tripwire-reads-each-piece-of-a-text-once-88.patch`, on dev 7111e0f2 (v0.2.65). sha256 5f242779f1766baa975669293ad62f37d8704a42e89c16ef295bfee288661451
+
+For run 52800167972: the step that looks for private keys in the added commits took 14 and a half minutes. Measured here on the same range (7111e0f2..a3449264, 87 commits, 36,679 objects, four processors): 8 min 19 s before, 23 s after, both with nothing found. No file is left out. ci.yml is not touched.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
