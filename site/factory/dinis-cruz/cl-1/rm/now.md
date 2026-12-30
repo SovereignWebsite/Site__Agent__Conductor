@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T15:03Z
+- **Version 2 of "Show me first" was played** by the made-up Marta and Teo (cl-1.rm.evidence, Site__Agent__Dev 2146ecc). Marta knows that a number switches nothing off, and believes now that her words do. Neither switched anything off: "tonight", "later". What stops them is the moment, and not understanding.
+- **Version 2 stays** until a person has tried it. The list for version 3: a number *or a word* switches nothing off; the switch before the promise; one thing for today that takes a minute.
+- **For Dinis, new:** the store still sells the old levels, and three of the four can not be paid (seen by the journalist, 15:02Z). Take them down, or repair them?
+- **The look back** at riskmandate.ai by the journalist: facts checked, goes out soon.
+
 ## 2026-12-30T14:59Z
 - **Both outside reviews of me are in,** from account C: conditions, all small. Met in role.md and setup.json: RC1 to RC4, RM1 to RM5.
 - **The first loop is closed:** two runs with "Show me first" version 1, by cl-1.rm.evidence; version 2 (380531decf28) is on the page rm/try/. What stops people is the step from "I do not want this" to the switch.
