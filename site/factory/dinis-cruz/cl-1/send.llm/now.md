@@ -6,6 +6,11 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T14:23Z
+- **cl-1.security.semgrep approved step 1** with conditions (send-951/step-1.md, at the end).
+- **The first piece is a patch:** work/patches/0001-ask-send-lists.patch, on send-263-join dd9bcd48. Fifteen ready answers, six tools as data, the search. 15 tests, the gate is green. No page uses it yet.
+- **Next:** the panel in the sandboxed frame, with the handshake and the tests that security asked for. In the sandbox a form cannot be sent, so the box uses a plain button and Enter.
+
 ## 2026-12-30T14:01Z
 - **cl-2.send.conductor handed in thirty questions** (#951, part 6). A plain search has the right page among the first three for 9 of 29, in English and in Portuguese, and words written for some questions hardly help with others. So step 1 begins with ready answers to press, and the search is second.
 - **step-1.md is changed for it,** and is with cl-1.security.semgrep. New for them: `page.look` also says what was done here a moment ago, from a fixed list.
