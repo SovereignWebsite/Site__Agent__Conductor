@@ -105,7 +105,7 @@
    "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
   }
  ],
- "state": "v0.2.60 is being put live; v0.2.61 is tested and read, and waits for the walk of cl-2 and the word of Dinis; v0.2.62 is joined",
+ "state": "v0.2.60 is live. v0.2.61 waits for two repairs of cl-2 and the word of Dinis",
  "waiting_on": [
   {
    "what": "may v0.2.61 go live when it is walked",
@@ -123,7 +123,7 @@
    "since": "2026-12-30T11:29Z"
   }
  ],
- "updated": "2026-12-30T12:23Z",
+ "updated": "2026-12-30T12:29Z",
  "files": {
   "charter": "charter.md",
   "backlog": "backlog.md",
@@ -131,6 +131,11 @@
   "cell_start_prompt": "cell-start-prompt.md"
  },
  "done": [
+  {
+   "when": "2026-12-30T12:28Z",
+   "text": "v0.2.60 is live: your key from before comes along, and pages for a quote and an invitation",
+   "url": "https://send.sgit.ai/use-cases/send-a-quote/"
+  },
   {
    "when": "2026-12-30T11:31Z",
    "text": "v0.2.59 is live: the number at the top, and the page after a payment",

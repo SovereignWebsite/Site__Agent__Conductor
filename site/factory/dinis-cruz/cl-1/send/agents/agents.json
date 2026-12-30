@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T12:23Z",
+ "checked_at": "2026-12-30T12:29Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,7 +21,7 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.60 is being put live; v0.2.61 is tested and read, and waits for the walk of cl-2 and the word of Dinis; v0.2.62 is joined",
+     "now": "v0.2.60 is live. v0.2.61 waits for two repairs of cl-2 and the word of Dinis",
      "waits_for_dinis": [
       {
        "what": "may v0.2.61 go live when it is walked",
@@ -38,6 +38,11 @@
      ],
      "done": [
       {
+       "when": "2026-12-30T12:28Z",
+       "text": "v0.2.60 is live: your key from before comes along, and pages for a quote and an invitation",
+       "url": "https://send.sgit.ai/use-cases/send-a-quote/"
+      },
+      {
        "when": "2026-12-30T11:31Z",
        "text": "v0.2.59 is live: the number at the top, and the page after a payment",
        "url": "https://send.sgit.ai/use/credit/"
@@ -53,7 +58,7 @@
        "url": "https://send.sgit.ai/versions/"
       }
      ],
-     "updated": "2026-12-30T12:23Z"
+     "updated": "2026-12-30T12:29Z"
     },
     {
      "name": "cl-1.send.dev",
@@ -90,18 +95,44 @@
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "send-261-take 8bae5e35: /take/ (#858); next the page for all files (#842), when Dinis has chosen",
+     "now": "The page that takes a film from the Video Recorder and the new way to start a persona with Google are finished, and wait for their releases. Next is one page for all your files, once Dinis has chosen a drawing.",
      "waits_for_dinis": [
       {
-       "what": "the test on two devices",
-       "since": "2026-12-29T22:42Z"
+       "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
+       "since": "2026-12-29T23:23Z"
       },
       {
-       "what": "his choice between the drawings of #842",
-       "since": "2026-12-29T23:23Z"
+       "what": "May the security page name the two further sites that share the sign-in with Google? My advice: yes",
+       "since": "2026-12-30T11:55Z"
+      },
+      {
+       "what": "His try of one persona on two devices",
+       "since": "2026-12-29T22:42Z"
       }
      ],
-     "updated": "2026-12-30T11:49Z"
+     "done": [
+      {
+       "when": "2026-12-30T00:24Z",
+       "text": "On an iPad, the window of Google opens at the first press",
+       "url": "https://send.sgit.ai/login/drive/"
+      },
+      {
+       "when": "2026-12-29T22:40Z",
+       "text": "Anybody can keep a persona in their own Google Drive, and use it on another device",
+       "url": "https://send.sgit.ai/login/"
+      },
+      {
+       "when": "2026-12-29T22:40Z",
+       "text": "A page says why Google Drive is a good place, and what Google can read",
+       "url": "https://send.sgit.ai/learn/google-drive/"
+      },
+      {
+       "when": "2026-12-29T21:55Z",
+       "text": "A large film from Google Drive shows a small encrypted preview and a progress bar before it is downloaded",
+       "url": "https://send.sgit.ai/open/"
+      }
+     ],
+     "updated": "2026-12-30T12:24Z"
     },
     {
      "name": "cl-1.send.dev-ops",
@@ -129,26 +160,57 @@
      "does": "Looks after relations: who we know, who waits for an answer, and the next step. It drafts, and Dinis sends",
      "state": "works",
      "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-     "now": "letters and cards for outreach are live on send.sgit.ai; cards for people and communities go to Dinis, who sends them; the shared trial vault waits for his impressions",
+     "now": "Looks after debriefs in a picture: they open on Send, and the next step (notes and links for each slide) waits for a yes. No real people in the CRM yet: the licence is not complete",
      "waits_for_dinis": [
       {
-       "what": "switch the rule dev-safe of Issues__CRM off for a minute, so that its set-up can be pushed",
-       "since": "2026-12-26T15:09Z"
+       "what": "a yes to the drawing of the slides, with notes and links (Issues__Send 931)",
+       "since": "2026-12-30T10:59Z"
+      },
+      {
+       "what": "slides of a visitor: private or open at first (Issues__Send 889)",
+       "since": "2026-12-29T23:15Z"
+      },
+      {
+       "what": "a yes to the token of the feedback lane, so that debriefs come in Messages",
+       "since": "2026-12-29"
       },
       {
        "what": "the names on the envelope of a letter: shown or hidden at first",
        "since": "2026-12-27T10:52Z"
       },
       {
-       "what": "the CORS of the storage for send.sgit.ai (Issues__Send 572)",
-       "since": "2026-12-27T00:22Z"
-      },
-      {
        "what": "send the three test mails to his own accounts, from Mails to send",
        "since": "2026-12-26T14:25Z"
       }
      ],
-     "updated": "2026-12-27T14:53Z"
+     "done": [
+      {
+       "when": "2026-12-30T00:49Z",
+       "text": "A debrief that somebody sent on opens on Send with one press (v0.2.55)",
+       "url": "https://send.sgit.ai/open/"
+      },
+      {
+       "when": "2026-12-30T00:24Z",
+       "text": "A picture that uses one of our names without the right key gets a warning (v0.2.54)",
+       "url": "https://send.sgit.ai/open/"
+      },
+      {
+       "when": "2026-12-30T00:24Z",
+       "text": "A debrief that came as a photo says that its files are gone, and what to ask for (v0.2.54)",
+       "url": "https://send.sgit.ai/open/"
+      },
+      {
+       "when": "2026-12-29T23:14Z",
+       "text": "A plan for visitors: slides with a question",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md"
+      },
+      {
+       "when": "2026-12-29T22:40Z",
+       "text": "A debrief that is sent on through Send keeps its files (v0.2.53)",
+       "url": "https://send.sgit.ai/"
+      }
+     ],
+     "updated": "2026-12-30T12:24Z"
     },
     {
      "name": "cl-1.send.ambassador",
@@ -156,8 +218,36 @@
      "state": "waits",
      "note": "The split with account C",
      "session": "session_018yvwtPFTDMdpCHoURdDtJT",
-     "now": "🟢 two demo rooms, a newsroom and a deal room, on Dinis's word of 30 Dec 2026",
-     "updated": "2026-12-30T10:20:00Z"
+     "now": "🟢 Two demo rooms are ready to become sites of their own, a newsroom and a deal room; they wait for their repositories",
+     "waits_for_dinis": [
+      {
+       "what": "Two public repositories in SGit-AI for the demo rooms, and the domain demo.send.sgit.ai verified for that organisation",
+       "since": "2026-12-30T11:20Z"
+      }
+     ],
+     "done": [
+      {
+       "when": "2026-12-30T11:20Z",
+       "text": "The two demo rooms have the menu and the look of send.sgit.ai",
+       "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/"
+      },
+      {
+       "when": "2026-12-30T10:21Z",
+       "text": "A newsroom and a deal room to play in, six scenes each, with real keys; everything in them is made up",
+       "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/"
+      },
+      {
+       "when": "2026-12-29T16:14Z",
+       "text": "One picture that holds a whole page, with parts only for some keys: an experiment, for made-up content only",
+       "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/one-picture/"
+      },
+      {
+       "when": "2026-12-28T18:08Z",
+       "text": "The page for MSPs is live on Send",
+       "url": "https://send.sgit.ai/for/msps/"
+      }
+     ],
+     "updated": "2026-12-30T12:24:00Z"
     },
     {
      "name": "cl-1.send.usage",
@@ -194,14 +284,31 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Security has read the plan. The drawing, the address, the key and the bill wait for Dinis; no code before",
+     "now": "Ask Send, a helper beside the page that answers questions about Send: drawn and planned, not built. Waits for the answer of Dinis",
      "waits_for_dinis": [
       {
        "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
        "since": "2026-12-30T11:41Z"
       }
      ],
-     "updated": "2026-12-30T12:14Z"
+     "done": [
+      {
+       "when": "2026-12-30T12:02Z",
+       "text": "The plan of what Ask Send may send out, and what not, read by security",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/plan-security.md"
+      },
+      {
+       "when": "2026-12-30T11:48Z",
+       "text": "A drawing of Ask Send to click, in English and Portuguese. All made up",
+       "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html"
+      },
+      {
+       "when": "2026-12-30T11:41Z",
+       "text": "What we had built before to talk with a language model, and what is used again",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
+      }
+     ],
+     "updated": "2026-12-30T12:24Z"
     }
    ]
   },
