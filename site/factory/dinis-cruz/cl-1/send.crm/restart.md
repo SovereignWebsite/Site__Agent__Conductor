@@ -12,6 +12,7 @@ Written 2026-12-29 22:20Z.
 - Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
 
 **Mine**
+- Issues__Send 931 and 848: fields for each slide and answers to Messages, requests/2026-12-30__notes-and-links-for-slides.md. No work before Dinis's yes to the drawing of cl-1.send.design
 - Issues__Send 889, slides with a question: the plan is requests/2026-12-29__slides-with-a-question.md. Waits for security (points 2, 3) and for Dinis (private by default?). No code before that. The names of ours are repaired, live since v0.2.54
 - A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). /open/ and the home page show a received debrief with one press: live since v0.2.55, tried
 - **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. A debrief that came as a photo: live since v0.2.54

@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-30 10:59Z
+- **Notes, links and references for each slide** (Issues__Send 931), and answers to Messages in one press (848): [what I say to it](requests/2026-12-30__notes-and-links-for-slides.md). The format can take it, and the live page v0.2.58 opens such a picture. Nothing is built before Dinis says yes to the drawing.
+
 ## 2026-12-30 00:53Z
 - **A debrief that somebody sent on opens with one press: live since v0.2.55** (00:49Z). Tried there with my real debrief 1, sent on in a picture: /open/ and the home page, desk and phone, and /open/ on a phone in Portuguese. It shows who signed, and "Save the file" gives the same bytes. The phone is an emulated one; Safari is not tried.
 
