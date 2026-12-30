@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-30T11:49Z
+- **The page /take/ is built** (#858): Dinis here, 30 Dec: "Build the film page". send-261-take 9fa0dd87, on send-260-drive b5348464. Tried with the recorder's own code in Chromium. With security and cl-1.send.conductor.
+- **The shared Google project:** Dinis made the change in the console, 30 Dec; checked from outside at 11:39 UTC. The first condition of security is met. Open: the clients that nobody has seen in the console, and the promises of the keepers.
+- **Waiting for Dinis:** the try on two devices, #842.
+
 ## 2026-12-30T11:30Z
 - **#937 goes into v0.2.61:** send-260-drive b5348464. Security said yes, with the condition that the words beside the press say what follows; they are in. The suite send_program passes too.
 
