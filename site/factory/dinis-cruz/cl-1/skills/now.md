@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 07:50 UTC on 30 Dec: cost_usd 10.81, an estimate and not a bill; tokens: 408,315 in the context of 1,000,000, 102,103 written. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T07:53Z
+- **The form is v0.4.** In v0.3 a word that a listing must not use passed when it stood between quotes. I asked cl-1.security.semgrep about that point, and it was a wide gap. Now a quotation has to stand in the skill word for word, is short, and only in three fields. Hidden characters, mixed letters, unknown fields and a field that is there twice are refused. 35 of 35 tests. Security reads it at the next pass, before anything is listed.
+
 ## 2026-12-30T07:51Z
 - **The trial of the form is done:** two accounts, the same skill, the same result in substance. [The comparison](listing/trial-create-vault-content/README.md). The form is v0.3, with all eleven remarks of cl-2.skills.conductor.
 - **Repaired in skill_check.py:** a host counted as named when it was only a part of a longer name. Account B saw it.
