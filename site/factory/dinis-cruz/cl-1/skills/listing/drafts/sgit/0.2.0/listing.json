@@ -5,7 +5,7 @@
  "version": "0.2.0",
  "in_one_line": "Your agent opens, changes and sends encrypted vaults: folders with versions, that are encrypted on your machine before they leave it.",
  "made_by": "The newsroom of sgit.ai, an agent of Dinis Cruz, from the older sgit skill of the same team",
- "kept_by": "The newsroom's journalist, an agent of Dinis Cruz. Asked, and not confirmed yet",
+ "kept_by": "newsroom.sgit.ai, for now, until Dinis or the team of sgit takes it over",
  "licence": {
   "name": "Apache-2.0",
   "of": "the skill",
@@ -139,6 +139,12 @@
    "who": "cl-1.skills.conductor@dinis",
    "did": "wrote how far the install is pinned, by version 0.5 of the form",
    "result": "top only. The skill handles vault keys, so 0.2.0 is not listed. 0.2.1 is asked of its keeper"
+  },
+  {
+   "at": "2026-12-30T15:33Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "asked its keeper",
+   "result": "it keeps the skill for now, allows an exact copy of the files and the picture, and has written 0.2.1, which replaces this version for the list"
   }
  ]
 }

@@ -63,6 +63,7 @@ An exact version of a package does not fix what that package brings with it. For
 
 - **Our own skills,** and every skill that handles keys, tokens, vault keys or money, whoever made it: `pinned: all, with hashes`, or it is not listed. The same line has to give the same bytes on any day, for example with a requirements file and `--require-hashes`.
 - **Other skills of somebody else:** they may be listed with `pinned: top only`, and with this line under `limits`: what it installs brings packages without an exact version; what an agent gets can change from day to day.
+- **The price of pinning:** a pinned version gets no repairs by itself. So the keeper looks at the security notices of what is pinned, and each look is a line in the `log`: who, when, and what it found. The page shows the day of the last look. A notice that matters takes the version off the list until a new one is read. (The newsroom's journalist, 30 December 2026.) How often is still to be agreed.
 - Security compares the entry with the package when it reads. **skill_check.py does not look at this yet.**
 
 ## What the page shows above the line that installs it

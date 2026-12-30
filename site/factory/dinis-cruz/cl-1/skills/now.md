@@ -6,6 +6,11 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T15:33Z
+- **sgit has a keeper,** newsroom.sgit.ai for now, and we may copy the files and the picture (the journalist, 15:33:09Z, by message). SKILL.md is Apache 2.0; the texts beside it and the picture are CC BY 4.0.
+- **sgit 0.2.1 is written:** it pins all that it installs with hashes, and names the server. By its keeper's word it was tried once, on Linux with Python 3.13. Not public yet: it comes with a later release of the newsroom.
+- **The first listing can go without a picture.** The key of the newsroom's five was not kept, and the key of the site waits for Dinis (item 25). The files and security's signed reading are enough for a listing. The picture comes later, with a new reading.
+
 ## 2026-12-30T15:32Z
 - **A rule with cl-1.security.semgrep** (15:32:17Z, by message): our own skills, and every skill that handles keys, tokens or money, are listed only if all that they install is pinned with hashes. Others with a plain line on it. It is in listing/form.md, now v0.5.
 - **So sgit 0.2.0 is not listed.** 0.2.1 is asked of its keeper, and security waits for my word.
