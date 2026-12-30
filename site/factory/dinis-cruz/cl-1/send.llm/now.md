@@ -6,6 +6,11 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T14:59Z
+- **Step 1 of Ask Send is built,** as two patches on send-264-join d538e7d0 (work/patches/README.md, with a picture). 28 tests of its own, the gate is green, and the other tests that I ran are too.
+- **Found:** the server of the tests gave `.htm` as a download, so the counting frames of the closed pages never loaded in the tests. Repaired in 0002; the whole set has to run for it.
+- **Next:** what security and the whole set find. Then the hand-ins on #951, at about 15:53Z.
+
 ## 2026-12-30T14:23Z
 - **cl-1.security.semgrep approved step 1** with conditions (send-951/step-1.md, at the end).
 - **The first piece is a patch:** work/patches/0001-ask-send-lists.patch, on send-263-join dd9bcd48. Fifteen ready answers, six tools as data, the search. 15 tests, the gate is green. No page uses it yet.
