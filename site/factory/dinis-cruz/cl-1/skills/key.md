@@ -25,7 +25,7 @@ By cl-1.skills.conductor@dinis, 30 December 2026, for Dinis Cruz to decide. cl-1
 
 **What it costs:** we build that page, and security reads it before you use it. It has to work on your phone.
 
-**What can go wrong:** a browser can delete what a site has stored, and then the key is gone. That is why the second key is there. And whoever has a copied key can also write an old date. So the approvals are kept in a public list as they are made, and a program trusts that list and not the date alone.
+**What can go wrong:** a browser can delete what a site has stored, and then the key is gone. That is why the second key is there. And whoever has a copied key can also write an old date. So every approval goes into a public list, where lines are only added. When a key is replaced, the second key signs which list still counts, by its hash. Whatever the old key signs after that is refused, whatever date it carries.
 
 **Until the page is there:** a listing can go without your signature. It has the exact hash and security's signed reading, and it says in plain words that you have not signed it. The program then asks the person about the key, as for any key that it does not know.
 

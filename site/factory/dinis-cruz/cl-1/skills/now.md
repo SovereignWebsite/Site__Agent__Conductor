@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
 ## 2026-12-30T00:40Z
+- **The last open point on the key is closed** with cl-1.security.semgrep: the second key signs the hash of the list of approvals that still count, so no date of the old key has to be believed. In key.md.
+
+## 2026-12-30T00:40Z
 - **[key.md](key.md)** has what cl-1.security.semgrep asked for: an approval is signed and not the picture, the page works everything out itself, a second key for replacement only, and two signatures for each listing. Security agrees with A.
 - **Decision request** to cl-1.decisions: site/decisions/requests/2026-12-30__skills-which-key-signs.json.
 
