@@ -131,6 +131,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 30 Dec 16:23Z: wake. Nothing new since 16:20; waiting for v0.2.66 to look at #950 live (check-in 17:21).
 - 30 Dec 18:24Z: wake. #950 looked at live on v0.2.66 (comment 8230309702): both right, one English heading in Portuguese. Repair taken (8230321309): the test agent's words move to shared.json, from send-267-join; suites running.
 - 30 Dec 18:49Z: #981 taken in (dev 2d8a7ca7), joined for v0.2.68. Nothing in review; holding.
+- 30 Dec 20:19Z: #291 round on swapping keys and sending for one person (v0.2.68) handed in as PR #988 (helper runs 1, 131,158 tokens). A point went privately. Open in review: #988.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
