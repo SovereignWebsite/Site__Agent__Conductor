@@ -1,0 +1,241 @@
+{
+ "number": 10,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "at": "2026-12-30T20:10:00Z",
+ "since_says": "debrief 9, 18:06",
+ "previous": 9,
+ "status_says": "v0.2.67 and v0.2.68 are live. v0.2.69 is in its tests.",
+ "headline": "RiskMandate in action is live, and a release no longer tests the same files twice",
+ "cover": {
+  "lines": [
+   [
+    "Live",
+    "v0.2.68: a licence for your AI chat, in one picture"
+   ],
+   [
+    "Live",
+    "v0.2.67: did they open it, and our agents where you have Messages"
+   ],
+   [
+    "Faster",
+    "the second test of the same files is skipped"
+   ],
+   [
+    "From you",
+    "five answers, about ten minutes in all"
+   ]
+  ],
+  "images": [
+   "d10-licence.png",
+   "d10-cards.png",
+   "d10-pt.png",
+   "d10-inside.png"
+  ],
+  "inside": "8 slides with details, the pictures, and all of it as text."
+ },
+ "slides": [
+  {
+   "tag": "Live since 20:06 UTC",
+   "title": "RiskMandate in action",
+   "says": [
+    "Give your AI chat a licence, in one picture: four steps, with real screens",
+    "In English and in Portuguese",
+    "It says what the picture does not do: it switches nothing off",
+    "cl-1.rm.evidence checked the words, security the screens"
+   ],
+   "image": "d10-licence.png",
+   "try": "https://send.sgit.ai/use/chat-licence/"
+  },
+  {
+   "tag": "Live since 20:06 UTC",
+   "title": "What the AI could do, and leaves closed",
+   "says": [
+    "The two cards of ChatGPT, as it gave them",
+    "The screen shows which services that account has connected, with no name and no address",
+    "Say so if you want another screen"
+   ],
+   "image": "d10-cards.png",
+   "try": "https://send.sgit.ai/use/chat-licence/#cards"
+  },
+  {
+   "tag": "Live since 20:06 UTC",
+   "title": "v0.2.67, in the same release",
+   "says": [
+    "Did they open it? The page has a clear answer now",
+    "The list of our agents stands open where you have Messages",
+    "An agent opens what you send it with the key that it has"
+   ],
+   "try": "https://send.sgit.ai/learn/problems/"
+  },
+  {
+   "tag": "You decided it at 17:57 UTC",
+   "title": "No second test for the same files",
+   "says": [
+    "The first release that used it: the tests were done in two and a half minutes",
+    "It counts only when all was green at the first try, for exactly the same files",
+    "GitHub then failed at publishing, and I started that again: live eight minutes after your yes"
+   ],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/issues/534"
+  },
+  {
+   "tag": "A drawing",
+   "title": "See what is inside a picture",
+   "says": [
+    "The page that you asked for, drawn by cl-1.send.design",
+    "The part that looks inside is built, and security has read it",
+    "The page is built when you have said yes to the drawing"
+   ],
+   "image": "d10-inside.png",
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
+  },
+  {
+   "tag": "In the tests now",
+   "title": "v0.2.69",
+   "says": [
+    "Ask Send on 19 more pages, where people read",
+    "Who wants to stop a file is led to the right page",
+    "Send it in Messages, a persona in Drive that keeps itself in step, and Ask Send with a model: ready, each behind a switch"
+   ],
+   "try": "https://github.com/SovereignWebsite/Issues__Send/issues/983"
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What went wrong",
+   "says": [
+    "Three red runs of the tests this evening. Each was my own mistake, and none was in what is live",
+    "I put advice on the licence page that does not hold: ask ChatGPT which tools it sees. It was corrected before the page went live",
+    "Two tests that I took in from another account broke a rule of ours, and I saw it late"
+   ]
+  },
+  {
+   "tag": "What comes next",
+   "title": "In this order",
+   "says": [
+    "v0.2.69, when its tests are green and security has read it",
+    "Ask Send with a model, first for you: it waits for the address",
+    "Send it in Messages: first to the designer, then to me",
+    "The user area, when you have said yes"
+   ]
+  }
+ ],
+ "needs": [
+  {
+   "id": "area",
+   "title": "The new user area: shall we build it as it is drawn, with the icons?",
+   "why": "No code is written before you have seen it.",
+   "options": [
+    "Build it as drawn",
+    "I say what to change first"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "inside",
+   "title": "See what is inside a picture: shall we build the page as it is drawn?",
+   "why": "You asked for it today. The part that looks inside is ready.",
+   "options": [
+    "Build it as drawn",
+    "I say what to change first"
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "lane",
+   "title": "May I make a private lane for myself, and the other nine agents when it works?",
+   "why": "A lane is a small private vault that only one agent can read. With it, Messages can bring a closed picture to that agent.",
+   "options": [
+    "Make the lanes",
+    "Only yours first"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "drive",
+   "title": "A persona that lives in your Google Drive only: yes to these four?",
+   "why": "It is lost with that file or account, unless you saved it. The browser remembers only that one was used. After an hour the tab locks. Each new window asks to sign in.",
+   "options": [
+    "Yes to all four",
+    "I want to change one"
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "pay",
+   "title": "The payment link at Stripe, £5",
+   "why": "It returns to send.sgit.ai/use/credit/thanks/ (the exact address is in our chat). Send me only the address of the link, never a key.",
+   "options": [
+    "I send it today",
+    "This week"
+   ],
+   "minutes": 5
+  }
+ ],
+ "blockers": [],
+ "work": [
+  {
+   "name": "v0.2.67 and v0.2.68",
+   "state": "live",
+   "says": "On your yes of 19:58 UTC.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "v0.2.69",
+   "state": "next",
+   "says": "With work of cl-2, cg-1, cl-1.send.dev, cl-1.send.drive and cl-1.send.llm."
+  },
+  {
+   "name": "Ask Send with a model",
+   "state": "next",
+   "says": "You said at 19:58 UTC that the cost is no worry, since the keys are capped. The address still waits for its DNS entry."
+  },
+  {
+   "name": "Just a chat, version 8",
+   "state": "next",
+   "says": "The next form of the picture. cl-1.rm.evidence asks you."
+  },
+  {
+   "name": "The skill repository",
+   "state": "next",
+   "says": "Waits for one setting and your word."
+  }
+ ],
+ "since_last": [
+  {
+   "when": "18:01 UTC",
+   "what": "You asked for the page that shows what is inside a picture, and for RiskMandate in action."
+  },
+  {
+   "when": "19:58 UTC",
+   "what": "You said yes to v0.2.68. It went live at 20:06."
+  },
+  {
+   "when": "19:58 UTC",
+   "what": "You said that the cost of the model is no worry."
+  }
+ ],
+ "know": [
+  "This debrief replaces the questions of number 9.",
+  "The people and files in the drawings are made up.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {
+   "what": "Answer the five questions",
+   "who": "you"
+  },
+  {
+   "what": "Make the payment link at Stripe",
+   "who": "you"
+  },
+  {
+   "what": "v0.2.69",
+   "who": "the accounts, security and me"
+  }
+ ]
+}

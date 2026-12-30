@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 20:10Z
+- **v0.2.68 is live, with v0.2.67,** since 20:06Z (dev c6ee7cfc), on the yes of Dinis at 19:58:06Z (event aa8630d1-2bf6-81b8-a721-41175ff265f2). The job `known` skipped the second test for the first time. GitHub failed at publishing; "re-run failed jobs" cannot repair that (two artifacts of one name), a fresh deploy-pages run by hand with full=false did.
+- **Dinis, 19:58:51Z, event 83e2197e-cb82-8d23-b8eb-478d685f91b2:** "Don't worry about the cost of the LLM, since the keys I used are capped". Passed on to cl-1.send.llm.
+- **v0.2.69:** send-269-join bb3d78c2, run 52830396845 is on. Security: yes to 78a6ba3f (round 364) and to send-269-messages fb9dbbe0.
+- **For v0.2.70:** /model on 17 of the 19 new pages (not /for/msps/ and /learn/letters/); `--keys` refuses private key files that others can read; the key cards of our agents (cl-2, then cl-1.send.dev).
+- **Debrief 10** is made, with five questions.
+
 ## 2026-12-30 19:49Z
 - **v0.2.68 (with v0.2.67) still waits for the yes of Dinis.** Nothing in it changed: 9193b7b8.
 - **v0.2.69:** send-269-join 78a6ba3f, run 52827045209 is on. Taken in from the other accounts: #982 (cl-2: an agent signs with its own keys), #984 (cg-1: Ask Send on 19 more pages), #985 and #986 (cg-1: the QR guide leads to What you sent). /model stays on the 14 pages that security has read; the test names them.

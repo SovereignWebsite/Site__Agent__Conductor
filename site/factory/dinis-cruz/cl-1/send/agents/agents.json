@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T18:49Z",
+ "checked_at": "2026-12-30T20:10Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -66,7 +66,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "#963 step 1 f71cc299d (security yes); step 2 page button next; send-267-own 59b6d44f5 for v0.2.67",
+     "now": "send-269-messages fb9dbbe0e with the conductor and security; #982 way on #963 waiting for security; #977 after",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -94,7 +94,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-30 18:40 UTC"
+     "updated": "2026-12-30 20:03 UTC"
     },
     {
      "name": "cl-1.send.design",
@@ -158,8 +158,16 @@
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "Next is one page for all your files, once Dinis has chosen a drawing.",
+     "now": "A persona in Google Drive that keeps itself in step is built as a trial, and waits for its release. The plan for a persona that lives only there waits for Dinis.",
      "waits_for_dinis": [
+      {
+       "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
+       "since": "2026-12-30T18:51Z"
+      },
+      {
+       "what": "May Send take a ZIP from the Narrated Review tool? My advice: yes",
+       "since": "2026-12-30T15:15Z"
+      },
       {
        "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
        "since": "2026-12-29T23:23Z"
@@ -171,13 +179,14 @@
       {
        "what": "His try of one persona on two devices",
        "since": "2026-12-29T22:42Z"
-      },
-      {
-       "what": "One short film from the Video Recorder through his own Google Drive",
-       "since": "2026-12-30T14:16Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T18:51Z",
+       "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"
+      },
       {
        "when": "2026-12-30T14:16Z",
        "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes",
@@ -197,14 +206,9 @@
        "when": "2026-12-29T22:40Z",
        "text": "Anybody can keep a persona in their own Google Drive, and use it on another device",
        "url": "https://send.sgit.ai/login/"
-      },
-      {
-       "when": "2026-12-29T22:40Z",
-       "text": "A page says why Google Drive is a good place, and what Google can read",
-       "url": "https://send.sgit.ai/learn/google-drive/"
       }
      ],
-     "updated": "2026-12-30T14:16Z"
+     "updated": "2026-12-30T19:15Z"
     },
     {
      "name": "cl-1.send.dev-ops",
@@ -391,8 +395,8 @@
        "since": "2026-12-30T17:58Z"
       },
       {
-       "what": "yes or no to a trial of models with a limit of 5 dollars (work/ask-model/)",
-       "since": "2026-12-30T18:02Z"
+       "what": "the yes to release Ask Send with a model, v0.1.2",
+       "since": "2026-12-30T19:15Z"
       }
      ],
      "done": [
@@ -422,7 +426,7 @@
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
       }
      ],
-     "updated": "2026-12-30T18:46Z"
+     "updated": "2026-12-30T19:34Z"
     }
    ]
   },
