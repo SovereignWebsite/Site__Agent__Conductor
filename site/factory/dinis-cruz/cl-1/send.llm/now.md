@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T15:57Z
+- **0005 is joined, and the last whole run of v0.2.65 is on** (send-265-join 9042e2c4).
+- **0006 is ready for the version after it:** seven new answers. 23 of the thirty questions get the right answer first, in each language.
+- **The part for OpenRouter** is with security, at Site__Tool__LLM, branch send-tools-v0.1.0, a851c4d.
+
 ## 2026-12-30T15:46Z
 - **cl-1.send.tools has read the part for OpenRouter:** good, with one gap, now closed: a fault keeps its cost. It goes to security next.
 - **cl-1.send.design says yes to the look of step 1,** after using it with 0003 and 0004.
