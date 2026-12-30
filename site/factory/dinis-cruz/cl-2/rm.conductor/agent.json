@@ -37,6 +37,6 @@
     }
   ],
   "team": [],
-  "wake": "every two hours, by cl-2.router. No scheduled task of its own.",
-  "updated": "2026-12-30T08:10Z"
+  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
+  "updated": "2026-12-30T11:24Z"
 }
