@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 03:51Z
+- **v0.2.57 is live** since 03:50Z (dev 932ff103, the tree of 0368634c; run 52671257941 green at the first try; signed in round 325), on the yes of Dinis of 23:52:28Z: a key from the first visit, the page of the persona, "Welcome back", and the repairs of cl-2 and cg-1.
+- **Debrief 5** is made, for v0.2.56 and v0.2.57: the counter, the made-up name, the pages for a quote and an invitation. Still open from debrief 4: the candidates and the shared Google sign-in.
+- **Next:** words and a file in one picture for one person (cl-1.send.dev). The line of a first visit takes a quarter of a phone: a shorter one is asked of cl-1.send.design.
+- **The base for everybody** is send-257-join 0368634c (#175).
+
 ## 2026-12-30 02:49Z
 - **The wake of 02:42Z.** Taken in: 906, 907, 908 (cg-1) and 910 (cl-2). Two dead ends on the way to one person, one of them live since v0.2.55, are repaired on send-257-repairs b2bbf4ce, for v0.2.57. The blocking question on #887 is answered: the pages for a quote and an invitation are on send-pages-887-888 b98edf44. #909 is new and free.
 - **v0.2.57** will be the persona page, "Welcome back", the repairs and a steadier clipboard test. cl-1.send.dev joins them to one head.

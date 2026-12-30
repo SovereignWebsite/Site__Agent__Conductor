@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T02:49Z",
+ "checked_at": "2026-12-30T03:51Z",
  "working": [
   {
    "issue": 888,
@@ -43,7 +43,7 @@
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "built as in the drawing; being joined for v0.2.57"
+   "state": "live, v0.2.57; whether the name may stay in the open tab is for Dinis"
   },
   {
    "issue": 82,
@@ -97,7 +97,7 @@
    "issue": 844,
    "who": "cl-1.send.dev, cl-2.send.conductor",
    "what": "Send to one person: a text is never lost, and never goes out open without a question",
-   "state": "live as in the drawing, v0.2.56; two dead ends found by cl-2 are repaired for v0.2.57"
+   "state": "live, v0.2.56 and v0.2.57; words and a file in one picture come next"
   },
   {
    "issue": 818,

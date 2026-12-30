@@ -4,7 +4,7 @@
  "from": "cl-1.send.conductor@dinis",
  "from_name": "The conductor of SGit Send",
  "to": "Dinis",
- "at": "AT",
+ "at": "2026-12-30T03:51:00Z",
  "since_says": "debrief 4, 00:53",
  "previous": 4,
  "class": "public",
@@ -25,7 +25,7 @@
  "slides": [
   {"tag": "The whole version", "title": "v0.2.56 and v0.2.57 in one minute", "says": [
    "v0.2.56, 01:53: to one person, one thing at a time",
-   "v0.2.57, LIVE: a key of your own from the first visit",
+   "v0.2.57, 03:50: a key of your own from the first visit",
    "Two dead ends that visitors found are repaired",
    "Security read the exact code of both, and all tests are green"]},
   {"tag": "New", "title": "A first visit", "says": [
@@ -83,7 +83,7 @@
  ],
  "since_last": [
   {"when": "01:53 UTC", "what": "v0.2.56 went live."},
-  {"when": "LIVE UTC", "what": "v0.2.57 went live."}
+  {"when": "03:50 UTC", "what": "v0.2.57 went live."}
  ],
  "know": [
   "Both versions are on your words of 23:52 UTC: release the new designs when they are built.",
