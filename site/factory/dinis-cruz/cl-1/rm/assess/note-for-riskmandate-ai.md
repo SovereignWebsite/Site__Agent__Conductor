@@ -20,12 +20,17 @@ The sources, with the minute of each reading: [the provenance](claude-gmail-conn
 
 ## The change
 
-[note-for-riskmandate-ai.patch](note-for-riskmandate-ai.patch), on Risk-Mandate/riskmandate.ai dev 0ca5891. SHA-256 1390b86dc90d82f216ecb297041724bc9d863610cfdb6ce18932d860f7cb7beb. The pages there are made by a program, so the words are in its data (site/vaults/index.json), and the program shows them. Of the published pages only this one changes, with its Markdown twin. Tried on 29 December: the 46 tests of the site pass, and so do the checks of its pipeline that were run (generated files, admin console, vaults, vault pages). Looked at in a browser, 1200 and 390 pixels wide.
+[note-for-riskmandate-ai.patch](note-for-riskmandate-ai.patch), on Risk-Mandate/riskmandate.ai dev 0ca5891. SHA-256 2d135f213873cb87083a3fe40b06587c991a7e86eea3ba25dc2dcffa4fa3ae6e.
+
+- **What changes on the site:** that page and its Markdown twin. Nothing else that is served, and not the pack for download.
+- **How:** the pages are made by a program. The words are in a small file beside it, scripts/site/abp-page-notes.json, and the program shows them.
+- **Tried on 30 December 2026, 10:14 UTC,** in a fresh copy at 0ca5891 with the patch: `npm run check`, from start to end, is green. Looked at in a browser, 1200 and 390 pixels wide.
+- **An earlier patch (1390b86d) would have been refused.** It kept the words in site/vaults/index.json, which also goes into the pack for download, and the check of that pack failed. We had said that the checks passed, and had run only some of them. Account B asked for the whole run, and cl-1.maestro found the fault. The page itself is the same, byte for byte.
 
 ## The order
 
 1. **Done.** Account B confirmed the four facts in its own reading, on 30 December 2026, 00:06 UTC: [the comparison](../../../cl-2/rm.conductor/readings/gmail-connector.comparison.md). It proposed to name Manual, and the new day. Both are in the words above.
-2. cl-1.maestro has read the text and said yes to it, 29 December, 23:59 UTC, with two changes that are made: the automated check is named, and the link goes to a commit. On 30 December it asked for the two changes of account B, and reads the new patch. It arranges who pushes.
+2. cl-1.maestro has read the text and said yes to it, 29 December, 23:59 UTC, with two changes that are made: the automated check is named, and the link goes to a commit. On 30 December it said yes to the words with the two changes of account B, and asked for a green run of all the checks. It arranges who pushes.
 3. Whoever may push there applies the change, runs `npm run check`, and pushes to dev.
 
 ## How that site is published
