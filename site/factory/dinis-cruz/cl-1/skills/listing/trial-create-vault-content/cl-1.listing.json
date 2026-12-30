@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "create-vault-content",
+ "version": "not given in the skill; commit 522192c",
+ "in_one_line": "An agent writes page layouts (_page.json) and Markdown for an SG/Send encrypted vault, to be read in the browser.",
+ "made_by": "The SGraph-AI__App__Send project of Dinis Cruz",
+ "kept_by": "not known: the file names no keeper",
+ "licence": {
+  "name": "Apache-2.0",
+  "read_at_source": "The LICENSE at the top of the repository (S2). SKILL.md itself names none."
+ },
+ "from": {
+  "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send",
+  "commit": "522192cdb262551bd495452b4503869ce306690c",
+  "path": "library/skills/create-vault-content/SKILL.md"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/create-vault-content/SKILL.md"
+ },
+ "works_with": "An agent that can write files. To send the result, it also needs sgit and a vault. Not tried by us.",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "d5562db3e3511737fe83232ee27eae27f36abef9088ac53399c297521588e5d3",
+  "files": 1
+ },
+ "asks_for": {
+  "tools": [
+   "writing files",
+   "a shell, for the sgit commands in part 3"
+  ],
+  "connectors": [],
+  "hosts": [
+   "send.sgraph.ai, where a person opens the result",
+   "the server that sgit pushes to: the skill does not name it"
+  ],
+  "sends": [
+   "the files of the vault, encrypted by sgit, with sgit push",
+   "with sgit share, a snapshot that anybody with the token can open"
+  ],
+  "credentials": [
+   "the vault key, written on the command line in the example of sgit clone",
+   "an access token for sgit push: the skill does not mention it"
+  ],
+  "installs": [
+   "nothing by itself. It needs sgit, and says to use the sgit skill"
+  ],
+  "runs": [
+   "sgit init, clone, commit, push and share"
+  ],
+  "files_outside": [
+   "the folder of the vault"
+  ],
+  "changes": [
+   "the content of the vault, for everybody who has it, after a push"
+  ],
+  "agents": [],
+  "costs": [],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "a vault, and its key",
+  "the skill does not say that the agent asks before it pushes or shares"
+ ],
+ "limits": [
+  "It ends with sgit share, and sgit-ai 0.27.0 has no such command",
+  "It says to link folder/README.md and not the folder, for Markdown, and its cards link to folders: two rules for two formats",
+  "It names two longer guides that are in the repository, and not in the skill"
+ ],
+ "not_checked": [
+  "We did not use the skill",
+  "Whether the layouts and settings that it describes still work on send.sgraph.ai",
+  "What sgit does, which is another skill and another program"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/create-vault-content/SKILL.md",
+   "read_at": "2026-12-30T07:49:53Z",
+   "sha256": "6e0688854728f7a0e4b033f16a8cd94d4351a91457f36e796a8d544e95a54ce4"
+  },
+  {
+   "id": "S2",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/LICENSE",
+   "read_at": "2026-12-30T07:49:53Z",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T00:02Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "asked sgit-ai 0.27.0 for the help of share",
+   "result": "there is no such command"
+  },
+  {
+   "at": "2026-12-30T07:49Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "read S1 in full, as text, and calculated the hash of S2 only",
+   "result": "this listing"
+  },
+  {
+   "at": "2026-12-30T07:50Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "wrote this listing before opening the one of account B. The three remarks of account B on the form were known, from the message of cl-1.maestro",
+   "result": "draft"
+  }
+ ]
+}
