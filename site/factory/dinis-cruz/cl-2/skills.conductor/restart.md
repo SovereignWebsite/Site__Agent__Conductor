@@ -16,7 +16,7 @@ Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861
 
 ## After a compaction, or in a new session
 1. `date -u`, `git pull` on dev. Set the title.
-2. Read CLAUDE.md, this file, role.md, now.md, agent.json. Then the start prompt (SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md) and the join prompt (SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md).
+2. Read CLAUDE.md, this file, role.md, learnings.md, now.md, agent.json. Then the start prompt (SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md) and the join prompt (SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md).
 3. Then the plan: ../../cl-1/skills/plan.md, with inventory.md, differences.md and listing/form.md beside it.
 4. The key is a session key. A new session needs a new one: ask b.maestro.
 
