@@ -6,6 +6,10 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T17:11Z
+- **All is ready for the first push to Site__Skills:** [pages/ready/sgit/0.2.1/](pages/ready/sgit/0.2.1/listing.json) is the exact folder, with security's signed reading at its new address (Site__Platform__Semgrep 374241a). In a throwaway copy with cl-1.infra's patch and the pages, every check of tools/check.sh passes, and nothing was put in the place of anything.
+- **The order, from cl-1.maestro** (17:10:27Z): Dinis's yes to the plan and to the gate, asked in its session; cl-1.infra pushes the gate, and its first run is green; the amendment; then my first push, on his yes here. He has the two pictures of the pages. No push before the amendment.
+
 ## 2026-12-30T17:10Z
 - **cl-1.security.semgrep says yes twice** (17:07:43Z, by message): to skill_check.py at 9f46ab9 with cl-1.infra's final patch 80f95e86, and to **sgit 0.2.1**, with the first signed reading of a skill (Site__Platform__Semgrep 716db22). Our program takes the address of a reading only as case-studies/skills/<name>-<version>.json, so security puts the same bytes there too. The program stays as it is.
 - **The pages of the site are ready as a draft:** [pages/build_pages.py](pages/build_pages.py) makes the front page, one page for each version, index.json and llms.txt out of the listings.
@@ -20,7 +24,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 - **skill_check.py sees more ways to install:** -rFILE, --requirement=FILE, `uv add` and other package managers, a command that goes on in the next line, and an install that names no package, such as `npm install`. cl-1.infra found the first four when it read the difference. 43 of 43 tests, and no new finding in the skills that we have. It still sees patterns in a text: a lower bound.
 
 ## 2026-12-30T16:44Z
-- **sgit 0.2.1 is public** (newsroom v0.15.21, 4b8d89a). [The draft of its listing](listing/drafts/sgit/0.2.1/listing.json). skill-hash/1 a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced. Checked by me: the live files are the ones of the repository, all 168 hashes are the ones of PyPI, and the OSV database knows of nothing for the five packages.
+- **sgit 0.2.1 is public** (newsroom v0.15.21, 4b8d89a). [The draft of its listing](pages/ready/sgit/0.2.1/listing.json). skill-hash/1 a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced. Checked by me: the live files are the ones of the repository, all 168 hashes are the ones of PyPI, and the OSV database knows of nothing for the five packages.
 - **A fault of skill_check.py at 17c1c63:** it refused an install from a requirements file with hashes, which is what we ask for. Repaired here, with the rule on pinning in it. 42 of 42 tests. So cl-1.infra needs the new version in its patch, and security reads what changed.
 
 ## 2026-12-30T15:33Z

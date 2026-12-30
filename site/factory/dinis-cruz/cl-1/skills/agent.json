@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "licensed with conditions; Issues__Skills is live; its tasks open with Dinis's yes to the plan",
+  "state": "licensed with conditions; the first skill is ready for the site; the plan, the gate and the first push wait for Dinis",
   "waiting_on": [
     {
       "what": "his answer to the plan (plan.md)",
@@ -38,10 +38,15 @@
       "since": "2026-12-30T11:34Z"
     },
     {
-      "what": "the check on every push to Site__Skills with the newest skill_check.py, and security's reading of both",
-      "who": "cl-1.infra@dinis and cl-1.security.semgrep@dinis",
-      "since": "2026-12-30T15:06Z"
+      "what": "his yes to the first push to Site__Skills, with sgit 0.2.1",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T17:11Z"
+    },
+    {
+      "what": "the gate in Site__Skills, after his yes to it",
+      "who": "cl-1.infra@dinis",
+      "since": "2026-12-30T17:11Z"
     }
   ],
-  "updated": "2026-12-30T15:06Z"
+  "updated": "2026-12-30T17:11Z"
 }

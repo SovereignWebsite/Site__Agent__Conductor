@@ -16,7 +16,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - **Before the site shows a skill** (cl-3.security-accountant, Site__Agent__Maestro 9e99b4c): SK1, a check on every push compares each listed file with the hash of its reading, made by cl-1.infra; skill_check.py can be that check. SK2, the exact copy is served with its SHA-256.
 - **The first push of real skills:** run Site__Skills tools/check.sh with them in place. Pictures: the ZIP counts its places from the start of the file, as the newsroom does it.
 - **skill_check.py is frozen for the gate** at 9f46ab9. A change needs a new patch of cl-1.infra and a new reading of security. Ask security to read a skill only with its finished picture.
-- **The first push to Site__Skills, in this order:** Dinis's yes here, the amendment, cl-1.infra's patch, then my key alone, then site/skills/sgit/0.2.1/ (listing.json with status listed, files/sgit/, reading.json, reading.json.sig), then `python3 -I pages/build_pages.py <clone>`, then tools/check.sh. The front card is still the one of the seed.
+- **The first push to Site__Skills, in this order:** Dinis's yes to the gate, cl-1.infra's patch with a green run, the amendment, and Dinis's yes here to the push. Then my key alone, then pages/ready/sgit/ to site/skills/, with one more line in the log of its listing (who, when, on whose word), then `python3 -I pages/build_pages.py <clone>`, then tools/check.sh. The front card is still the one of the seed.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction

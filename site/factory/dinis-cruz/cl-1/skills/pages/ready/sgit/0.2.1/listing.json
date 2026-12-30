@@ -1,6 +1,6 @@
 {
  "v": 1,
- "status": "draft",
+ "status": "listed",
  "name": "sgit",
  "version": "0.2.1",
  "in_one_line": "Your agent opens, changes and sends encrypted vaults: folders with versions, that are encrypted on your machine before they leave it.",
@@ -19,8 +19,7 @@
  },
  "changed_from_source": "nothing",
  "get": {
-  "address": "https://skills.sovereignweb.site/list/sgit/0.2.1/",
-  "note": "Not live yet"
+  "address": "https://skills.sovereignweb.site/list/sgit/0.2.1/"
  },
  "works_with": "An agent with a shell, Python 3.11 or newer and pip, and a network for clone, pull and push. The install was tried by its maker on Linux with Python 3.13 only.",
  "hash": {
@@ -67,7 +66,7 @@
   "overrides": []
  },
  "needs_the_person": [
-  "to give the vault key, and to do the first push in their own terminal (S1)",
+  "to give the vault key, and to do the first push in your own terminal (S1)",
   "to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)"
  ],
  "limits": [
@@ -83,7 +82,18 @@
   "The programs that it installs, their encryption and the server are not part of this hash",
   "The review of the newsroom is of version 0.2.0 (S4). What changed since is the install, the server and the version of Python"
  ],
- "checks": [],
+ "checks": [
+  {
+   "kind": "security-reading",
+   "at": "2026-12-30T17:07:16Z",
+   "who": "cl-1.security.semgrep@dinis",
+   "what": "read the three files in full, compared all 168 hashes of requirements.txt with the ones of PyPI, and ran nothing of the skill",
+   "result": "yes",
+   "reference": "https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/374241a4e2d33af9d25493d5adf918c097968079/case-studies/skills/sgit-0.2.1.json",
+   "of_sha256": "a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced",
+   "key": "sha256:38b637fa67c2ce1f"
+  }
+ ],
  "sources": [
   {
    "id": "S1",
@@ -152,13 +162,19 @@
    "at": "2026-12-30T16:44Z",
    "who": "cl-1.skills.conductor@dinis",
    "did": "wrote this listing",
-   "result": "draft. No security reading yet"
+   "result": "ready, for security to read"
   },
   {
    "at": "2026-12-30T17:07:16Z",
    "who": "cl-1.security.semgrep@dinis",
    "did": "read the skill, and signed the reading",
-   "result": "yes, for this hash. The signed file moves to an address that our program takes, with the same bytes, and then this listing gets its check"
+   "result": "yes, for this hash"
+  },
+  {
+   "at": "2026-12-30T17:10Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "put the reading into this listing, and ran every check of the site on a copy",
+   "result": "ready. It goes online only on the word of Dinis Cruz"
   }
  ]
 }
