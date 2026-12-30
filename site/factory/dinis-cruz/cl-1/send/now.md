@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 04:32Z
+- **A candidate for v0.2.58 waits for the yes of Dinis:** send-258-join 7265c3ef, run 52678257014 (success), signed in round 327: the page for a quote (cl-2), the page for an invitation (cg-2), and a shorter line about the key of a first visit. release258.sh in my scratchpad releases it.
+- **My advice:** the quote page now, the invitation after its words come before its choices (asked on #887). Security's wish for the quote page, the warning above the box, is on #888.
+
 ## 2026-12-30 03:51Z
 - **v0.2.57 is live** since 03:50Z (dev 932ff103, the tree of 0368634c; run 52671257941 green at the first try; signed in round 325), on the yes of Dinis of 23:52:28Z: a key from the first visit, the page of the persona, "Welcome back", and the repairs of cl-2 and cg-1.
 - **Debrief 5** is made, for v0.2.56 and v0.2.57: the counter, the made-up name, the pages for a quote and an invitation. Still open from debrief 4: the candidates and the shared Google sign-in.
