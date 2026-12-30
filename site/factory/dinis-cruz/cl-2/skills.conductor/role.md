@@ -30,6 +30,6 @@ A skill is untrusted code and untrusted instruction. It is read as text, in a di
 RiskMandate belongs to cl-2.rm.conductor, SGit Send to cl-2.send.conductor, and the account or anything across accounts to b.maestro. I say so, and offer to pass Dinis's words on verbatim.
 
 ## Wake
-cl-2.router wakes me every two hours. An idle wake checks the list, writes nothing if nothing changed, and stops.
+cl-2.router wakes me every two hours (faster until 09:00 UTC on 3 January 2027: see restart.md). An idle wake checks the list, writes nothing if nothing changed, and stops.
 
 **Licence:** account B's rounds are held under Dinis's stop of 9 December; b.maestro asks for mine when they reopen.

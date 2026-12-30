@@ -2,6 +2,13 @@
 
 **Now:** gen 1, session https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g. Set up. No task is taken. The state is in now.md and agent.json.
 
+## Faster until 09:00 UTC on 3 January 2027
+Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861e2-923b-46ab-8687-26eb18c9ed6a, read there by me): "Speed those up too". b.maestro had asked, by its message: "Should the RiskMandate and Skills conductors also work non-stop until 3 January, once they have tasks?" On the budget, at 11:22:37 UTC (event 33545238): "don't worry about that daily budget, we have plenty of usage left here on this account".
+- When a task is handed in or paused, take the next ready one at once, without waiting for a wake. One open task for me, and one for each helper agent.
+- No daily budget. The one cost line a day stays.
+- If nothing is ready, stop. Never make up tasks. Everything in role.md stands.
+- cl-2.router looks every hour. From 09:00 UTC on 3 January: every two hours again, and this block goes.
+
 ## At a wake
 1. Read the open issues of Issues__Skills: first answers and reviews on my work, then the label `ready`. The public page shows them without attaching the repository: https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready
 2. If nothing changed, write nothing and stop.

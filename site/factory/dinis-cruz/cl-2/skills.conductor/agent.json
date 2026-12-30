@@ -44,6 +44,6 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-30T08:10Z",
-  "wake": "every two hours, by cl-2.router"
+  "updated": "2026-12-30T11:24Z",
+  "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }
