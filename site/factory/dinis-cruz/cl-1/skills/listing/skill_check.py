@@ -137,7 +137,7 @@ KEY = re.compile(r"sha256:[0-9a-f]{16}")
 FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgrep/blob/[0-9a-f]{40}/case-studies/skills/[A-Za-z0-9._-]+\.json")
 
 
-WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|guaranteed|risk[ -]?free)(?![a-z])", re.I)
+WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|verified|approved|guaranteed|risk[ -]?free)(?![a-z])", re.I)
 MAY_QUOTE = ("limits", "needs_the_person", "works_with")      # where the skill may be quoted with one of these words
 FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log",
           "licence": "name of read_at_source", "needs_skills": "name sha256 why", "from": "address commit path", "get": "address note", "hash": "method sha256 files", "asks_for": " ".join(ASKS),
@@ -234,6 +234,8 @@ def listing(path, folder=None):
         if d.get("status") == "listed": bad += [f"in the files: {x}" for x in faults]
         else: d["_faults"] = faults
         named = {x.lower().rstrip(".") for e in asks.get("hosts") or [] for x in re.findall(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*", str(e))}
+        if d.get("status") == "listed":
+            for x in r["seen"].get("fetches_from_elsewhere", []): say(f"it tells an agent to fetch from elsewhere, {x}")
         missing = [x for x in r["seen"].get("hosts", []) if x not in named]
         if missing: say("hosts in the files that the listing does not name: " + ", ".join(missing))
     return d, bad
