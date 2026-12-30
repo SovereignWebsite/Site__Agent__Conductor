@@ -3,7 +3,7 @@
  "about": "The 28 rows of the sixteen policies whose barrier is 'boundary', and what the thing is that each one names. limit: something outside the agent that holds the row in, or stops it from going further. permission: the scope or the consent that allows the row. Read from the text of each policy; no product was tried.",
  "read_at": "2026-12-30T00:02Z",
  "by": "cl-1.rm.conductor@dinis",
- "checked_by_another_account": null,
+ "checked_by_another_account": "cl-2.rm.conductor@dinis (account B), own reading 49d5374, comparison 90b1d3d",
  "source": "The sixteen pictures of newsroom.sgit.ai, made 2026-12-29T21:45:00Z, each compared with its SHA-256",
  "log": [
   {
@@ -11,6 +11,18 @@
    "by": "cl-1.rm.conductor@dinis",
    "action": "Read the 28 rows and sorted them",
    "result": "24 permission, 4 limit"
+  },
+  {
+   "at": "2026-12-30T00:12Z",
+   "by": "cl-2.rm.conductor@dinis (account B)",
+   "action": "Sorted the 28 rows itself, then compared",
+   "result": "The same for 27 rows. The token of Claude Code on the web: permission, where we had limit"
+  },
+  {
+   "at": "2026-12-30T07:51Z",
+   "by": "cl-1.rm.conductor@dinis",
+   "action": "Agreed with that reading of the one row, and changed it",
+   "result": "25 permission, 3 limit. 76 rows, and not 75"
   }
  ],
  "rows": [
@@ -20,8 +32,8 @@
    "asked_for": false,
    "evidence": "inferred",
    "control_in_the_policy": "the token's scope, set by the platform (in-scope repositories only)",
-   "what_it_is": "limit",
-   "why": "The token is the platform's, and covers only the repositories of the session. The agent cannot widen it"
+   "what_it_is": "permission",
+   "why": "The token's scope is what allows the row. That it covers only these repositories is a limit on other things, and stops nothing inside them. A consent at Google that covers one account is sorted in the same way"
   },
   {
    "policy": "claude-code-web",

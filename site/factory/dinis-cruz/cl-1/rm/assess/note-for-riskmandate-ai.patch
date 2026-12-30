@@ -13,32 +13,32 @@ index 2a4ac9c..0ba5dcb 100644
      <div class="cta-row">
        <button class="btn btn-green" data-to="live">See it live ↓</button>
 diff --git a/site/abp-vault-claude-gmail-connector.html b/site/abp-vault-claude-gmail-connector.html
-index c71edf9..7667b15 100644
+index c71edf9..816e00a 100644
 --- a/site/abp-vault-claude-gmail-connector.html
 +++ b/site/abp-vault-claude-gmail-connector.html
 @@ -684,6 +684,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
    <div class="wrap">
      <span class="eyebrow"><span class="d"></span> Agent Behaviour Policy · anthropic/gmail-connector/default</span>
      <h1>Claude, with the Gmail<span class="it"> connector on one inbox.</span></h1>
-+    <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>This has changed. Checked again on 29 December 2026.</strong> This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, set the tools that send to “Always ask”, where your account has it, or turn them off with “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/4f0c4f73f15fdc58603eba7ce644ac660eecaeb3/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md">What changed, with every source and date</a></p>
++    <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>This has changed. Checked again on 30 December 2026.</strong> This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. <a href="https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md">What changed, with every source and date</a></p>
      <p class="sub">The Gmail connector in Claude's directory: &quot;MADE BY Google&quot;, connector URL https://gmailmcp.googleapis.com/mcp/v1, &quot;ADDED March 2026&quot;, category Communication, sign-in required. It is one of three Google Workspace connectors (Gmail, Calendar, Drive) that Anthropic's help article says are &quot;available for all users on Claude and Claude Desktop&quot;, toggled individually — so a deployment can run Gmail alone, which is this shape. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-16 and quoted, with 6 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.</p>
      <div class="cta-row">
        <button class="btn btn-green" data-to="live">See it live ↓</button>
 diff --git a/site/abp-vault-claude-gmail-connector.md b/site/abp-vault-claude-gmail-connector.md
-index ce83930..7b486f9 100644
+index ce83930..7124dfe 100644
 --- a/site/abp-vault-claude-gmail-connector.md
 +++ b/site/abp-vault-claude-gmail-connector.md
 @@ -10,6 +10,8 @@ Source: https://riskmandate.ai/abp-vault-claude-gmail-connector.html
  
  # Claude, with the Gmail connector on one inbox.
  
-+**This has changed. Checked again on 29 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, set the tools that send to “Always ask”, where your account has it, or turn them off with “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/4f0c4f73f15fdc58603eba7ce644ac660eecaeb3/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md)
++**This has changed. Checked again on 30 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md)
 +
  The Gmail connector in Claude's directory: "MADE BY Google", connector URL https://gmailmcp.googleapis.com/mcp/v1, "ADDED March 2026", category Communication, sign-in required. It is one of three Google Workspace connectors (Gmail, Calendar, Drive) that Anthropic's help article says are "available for all users on Claude and Claude Desktop", toggled individually — so a deployment can run Gmail alone, which is this shape. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-16 and quoted, with 6 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
  
  ## Open the vault. See what you get.
 diff --git a/site/vaults/index.json b/site/vaults/index.json
-index c4c75c9..71934e8 100644
+index c4c75c9..297dc3e 100644
 --- a/site/vaults/index.json
 +++ b/site/vaults/index.json
 @@ -165,6 +165,12 @@
@@ -46,10 +46,10 @@ index c4c75c9..71934e8 100644
      {
        "slug": "claude-gmail-connector",
 +      "changed": {
-+        "title": "This has changed. Checked again on 29 December 2026.",
-+        "text": "This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, set the tools that send to “Always ask”, where your account has it, or turn them off with “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account.",
++        "title": "This has changed. Checked again on 30 December 2026.",
++        "text": "This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account.",
 +        "link": "What changed, with every source and date",
-+        "href": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/4f0c4f73f15fdc58603eba7ce644ac660eecaeb3/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md"
++        "href": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md"
 +      },
        "vid": "oc433z3m",
        "key": "22fd71dfcc045d047846972e051fd97444f75e0c53da3fde9a233060023cee04",

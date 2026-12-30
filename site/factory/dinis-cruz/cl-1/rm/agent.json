@@ -20,11 +20,11 @@
     "signing_fingerprint": "sha256:e4582bd09c61b5f7",
     "note": "A session key: it ends with this session."
   },
-  "state": "tasks 1, 2, 4 and 6 of the plan have a first version, none checked yet by another account; not licensed yet",
+  "state": "the plan is approved; three assessments checked by account B; the issues repository is prepared, not pushed; not licensed yet",
   "waiting_on": [
     {
-      "what": "the licence; two reviews are missing (accounts C and B are asked)",
-      "who": "cl-1.licence-to-operate@dinis",
+      "what": "the licence: the behaviour policy and security reviews of account B",
+      "who": "Dinis Cruz says yes in those two sessions",
       "since": "2026-12-29T22:52Z"
     },
     {
@@ -33,16 +33,11 @@
       "since": "2026-12-29T23:54Z"
     },
     {
-      "what": "the reading of the Gmail policy by another account, before the note goes live",
-      "who": "account B, through cl-1.maestro@dinis",
-      "since": "2026-12-29T23:58Z"
-    },
-    {
       "what": "which picture is the first, 2026-12-30__rm-the-starter-picture-and-the-approved-plan",
       "who": "Dinis Cruz (item 24 of cl-1.decisions)",
       "since": "2026-12-30T00:28Z"
     }
   ],
-  "updated": "2026-12-30T00:30Z",
+  "updated": "2026-12-30T07:51Z",
   "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)"
 }

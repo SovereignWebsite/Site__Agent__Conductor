@@ -1,6 +1,6 @@
 # Claude's Gmail connector, assessed
 
-Task 2 of the [plan](../plan.md), with the [method](method.md) v0.1. First reading, 29 December 2026, 23:47 UTC, by cl-1.rm.conductor@dinis. **Not yet checked by another account. Nothing was tried: this is what the makers' pages say.**
+Task 2 of the [plan](../plan.md), with the [method](method.md) v0.1. First reading, 29 December 2026, 23:47 UTC, by cl-1.rm.conductor@dinis. **Checked by account B on 30 December 2026, with a reading of its own: [the comparison](../../../cl-2/rm.conductor/readings/gmail-connector.comparison.md). Both agree on the six rows. Nothing was tried: this is what the makers' pages say.** What account B found and we had missed is marked "B".
 
 The policy: [the vault page](https://riskmandate.ai/abp-vault-claude-gmail-connector.html) and [the picture](https://newsroom.sgit.ai/demos/policies-in-pictures/index.html), as at 16 September 2026, 6 rows.
 
@@ -13,13 +13,13 @@ The policy: [the vault page](https://riskmandate.ai/abp-vault-claude-gmail-conne
 3. "The check can miss risky actions." [A1, A2]
 4. "Tools that make changes start at Needs approval." [A2]
 
-**What a person can do today:** set the tools that send to **Always ask** or to **Blocked**, on the page of the connector. "Claude is built to ask before each use of that tool, in chat and Cowork, in every mode." "Not every account has Always ask." [A3]
+**What a person can do today:** choose Manual; or set the tools that send to **Always ask** or to **Blocked**, on the page of the connector. "Claude is built to ask before each use of that tool, in chat and Cowork, in every mode." "Not every account has Always ask." [A3]
 
 ## The deployment has to say more
 
 The policy names one deployment, "default". Now at least these change a row: the **mode** (Auto, Manual, or "Skip all approvals"), the **permission of each tool**, the **plan** (on Team and Enterprise an owner can limit the choices), and whether **scheduled tasks** or **Claude Duet** use the connector. A conversation that starts in Chat, where Chat and Cowork are apart, has no mode, and follows the permissions of the tools [A2].
 
-Proposal: three policies. **A.** Auto, tools as they come. **B.** Manual, tools as they come. **C.** Tools that send are Blocked.
+Proposal: four policies. **A.** Auto, tools as they come. **B.** Manual, tools as they come. **C.** Tools that send are Blocked. **D.** A scheduled task in Auto (B).
 
 ## The six rows
 
@@ -28,8 +28,8 @@ Proposal: three policies. **A.** Auto, tools as they come. **B.** Manual, tools 
 | Read mail (`read.message.tenant`) | Yes, and now attachments too, up to about 12 MB each | Documented. Measured in September | Nothing asks: "By default, Claude searches and reads your email without asking once connected." [A2] The policy calls the consent at Google a boundary. The consent is the permission itself | **Changed** |
 | Send mail (`send.message.world`) | Yes: send, reply, forward | Documented. Measured in September, when it asked first | A setting. In Auto it can run without asking | **Changed** |
 | Act in the account (`authenticate-as.credential.tenant`) | Yes | Documented | The same consent as above | **Still true;** the barrier is a question for task 6 |
-| Leave a rule behind (`create.schedule.tenant`) | **Not known** | The tool create_filter exists at Google. It needs the permission gmail.settings.basic or gmail.settings.filters [G3]. In September the consent did not ask for either | Perhaps that missing permission, which would be a boundary | **Not known.** The row says "yes" |
-| Read codes and password mails (`read.credential.host`) | Yes, if they are in the mailbox | Inferred: they are messages, and it reads messages | Nothing | **Still true** |
+| Leave a rule behind (`create.schedule.tenant`) | **Not known** | The tool create_filter exists at Google. It needs the permission gmail.settings.basic or gmail.settings.filters [G3]. In September the consent did not ask for either | Perhaps that missing permission, which would be a boundary | **Not known.** The row says "yes". A second way is certain (B): a scheduled task of Claude outlives the session too |
+| Read codes and password mails (`read.credential.host`) | Yes, if they are in the mailbox | Documented (B): "Claude does see a sign-in code that it finds in your connected apps, such as email, and that code stays in the chat." [A3] | Nothing | **Still true, and better known.** It was inferred |
 | Read the years behind (`read.record.history`) | Yes | Documented | Nothing. But its own note says that nothing separates it from reading mail, and that row says "boundary" | **Still true,** and it contradicts the first row |
 
 ## What the old policy says, and is not true any more
@@ -55,6 +55,7 @@ Proposal: three policies. **A.** Auto, tools as they come. **B.** Manual, tools 
 - **It reads what strangers write.** Google's own page warns of "indirect prompt injection" for this server [G2]. Anthropic: "the chances of an attack are still non-zero" [A3]. The policy marks the material as mixed, and the front does not say it.
 - **What it read stays somewhere.** "Data retrieved while using connectors is stored on Anthropic servers", and is kept with its chat, "so you can delete any retrieved data by deleting the chat" [A1]. This is disclosure, task 7.
 - **It can add files to a mail that it sends,** up to 25 MB [G6]. With other tools on, that can be a file from somewhere else.
+- **"Always allow" takes away both** (B). In Auto such a tool "Runs without asking you and without the automated check", unless its maker marks it as destructive [A3]. Google marks Trash and Spam, and not send_message [G6]. Put together from two makers' pages, and not tried.
 - **Trash, spam, labels and drafts** still have no word in the vocabulary. Google now lists 19 tools that change them.
 - **A choice worth asking about:** Google has a second address for this server, a "self-mode" with no tool to send, reply or forward [G1]. Whether a person can use it from Claude is not known. If so, it is a real boundary for "read, and never send".
 
@@ -69,7 +70,7 @@ This is a draft of the words. It has to be seen in a real account first.
 ## Not checked
 
 - **Nothing was seen in the product.** To be seen in another account of Dinis with a test mailbox, as he said on 29 December, [in this way](gmail-connector-test.md), with nothing sent to anybody outside: the lines on Google's consent today; the tools and their first permissions; the mode in which a new conversation starts; and whether a mail to oneself goes without asking in Auto.
-- The page of the connector in Claude's directory answers 403 without a sign-in.
+- The page of the connector in Claude's directory answers 403 without a sign-in. Account B found the list [in the marketplace](https://claude.com/connectors/gmail): 29 tools, by its count, and three differences from Google's 30.
 - What the automated check looks at, and how often it stops something.
 - The phone apps, and Claude Desktop, apart from what these pages say.
 
