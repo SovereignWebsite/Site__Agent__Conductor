@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 20:44Z, wake
+- **Taken in:** #987 (cg-2: three questions for each of the 19 pages; joined for v0.2.70), #988 and #989 (cl-3: a round of swapping keys, and its correction: a key in a persona can still be saved). No blocking question; no open pull request; no issue without a folder.
+- **v0.2.70:** send-270-join 455e4c38, the base for every account: #987, patch 0076 (a second try of the deploy), the model on 17 more pages, private keys that others can read are refused. No full run yet.
+- **With the accounts:** cl-3 on problem 3 of #988 (problem 2 waits for cl-1.security.semgrep); cg-2 invited to repair a wrong automatic answer of Ask Send; cl-2 on the key cards of our agents.
+- **Newsroom v0.15.25:** "Just a chat, against the defaults" and "What a default session can do" are new, read in part: for RiskMandate, nothing for Send.
+- **Waits for Dinis:** v0.2.69 (ready), and debrief 10.
+
 ## 2026-12-30 20:31Z
 - **v0.2.69 is ready:** send-269-join 314613bc, run 52832480668, security yes for that head. release69.sh and release69.msg are prepared; the yes of Dinis is asked for.
 - **Open to Dinis:** debrief 10, five questions; first the drawing of #977.

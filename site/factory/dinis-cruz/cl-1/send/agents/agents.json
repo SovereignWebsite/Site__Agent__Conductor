@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T20:10Z",
+ "checked_at": "2026-12-30T20:44Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -66,7 +66,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "send-269-messages fb9dbbe0e with the conductor and security; #982 way on #963 waiting for security; #977 after",
+     "now": "waiting: #982 page part for cl-2's cards on a join; #977 for Dinis's yes to the drawing",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -94,7 +94,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-30 20:03 UTC"
+     "updated": "2026-12-30 20:10 UTC"
     },
     {
      "name": "cl-1.send.design",
@@ -151,7 +151,7 @@
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
       }
      ],
-     "updated": "2026-12-30T18:09Z"
+     "updated": "2026-12-30T20:13Z"
     },
     {
      "name": "cl-1.send.drive",
@@ -215,7 +215,7 @@
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "A release that has the same files as a run that was green does not run the tests in the browser again: built, waits for the reading of security",
+     "now": "A second try of a failed publishing works again: handed in. Next: your recording of the slow pages (845)",
      "waits_for_dinis": [
       {
        "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
@@ -232,6 +232,11 @@
      ],
      "done": [
       {
+       "when": "2026-12-30T20:11Z",
+       "text": "The first release that did not run the same tests twice is live: two and a half minutes to the end of its checks",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/534"
+      },
+      {
        "when": "2026-12-30T17:55Z",
        "text": "The check for private keys took 14 minutes and stopped a release. It reads as much as before, in under a minute here"
       },
@@ -247,14 +252,9 @@
        "when": "2026-12-30T11:39Z",
        "text": "Answers to your decisions from Admin, words to one agent, and a new Timeline: tested and joined for v0.2.61",
        "url": "https://send.sgit.ai/admin/timeline/"
-      },
-      {
-       "when": "2026-12-29T21:52Z",
-       "text": "Reviewed the article about the seven circles (882)",
-       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
       }
      ],
-     "updated": "2026-12-30T18:08Z"
+     "updated": "2026-12-30T20:11Z"
     },
     {
      "name": "cl-1.send.website",
