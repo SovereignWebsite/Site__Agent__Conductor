@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T19:23Z
+- **Account C says yes to v0.1.0** (tree 58ef5d55), with two conditions before others use it. Both are taken up in **v0.1.1** (work/ask-model/0003): only routes that keep nothing, who keeps what, and that it is a trial. It is the version to release first, and goes to security now.
+- **Open:** /about/privacy/ of Send, before anybody but Dinis uses it.
+
 ## 2026-12-30T19:16Z
 - **Security says yes to 0002 in its new form** (b13bf69d). Account C is asked for LL4, LL5 and LL7. Then the yes of Dinis, then I push.
 - **The trial of models changes:** a key of Dinis is used in their browser alone (cl-1.maestro). My question about the money is taken back until there is a way for that.
