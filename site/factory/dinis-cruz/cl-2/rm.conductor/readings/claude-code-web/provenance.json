@@ -134,6 +134,10 @@
   {
    "at": "2026-12-30T00:16Z",
    "what": "reading written; account A's file not opened; quotations checked by script against the fetched bytes"
+  },
+  {
+   "at": "2026-12-30, after 690ea27 was pushed",
+   "what": "account A's reading opened (35ed312) and compared: comparison.md"
   }
  ]
 }
