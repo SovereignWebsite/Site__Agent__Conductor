@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T10:38Z
+- **Dinis here, about 10:31Z: "let's wire up the payment workflow when the receiving pages are ready".** The page is in send-design-259-counter 7151f993; it goes live with v0.2.59 (cl-1.send.conductor). When it is live: tell him the address for Stripe; when he sends the payment link: PAY in website/assets/app/prices.mjs, tests, and hand over.
+- **Eight messages of his in the lane, all read and answered** in the vault with the answers (1 to 4). He pressed "Ask for answers"; the picture with the read key went to him here. His answers to debrief 6 went to cl-1.send.conductor.
+- **Issues:** 931 (slides: links, notes, references, standing out), 932 (what became of questions and answers), 933 (an LLM in the side view), 934 (user area).
+- **934:** one's own name leads to the user area: send-design-menu-area ddc52239c, on aeb6871d, for the next version. Messages beside /login/ waits for cl-1.security.semgrep.
+- **Next: draw 931.** The arrows that hide the foot of a slide, and the slides first and large, need no new format.
+
 ## 2026-12-30T10:05Z
 - **Dinis said yes to the counter (82)**, in the session of cl-1.send.conductor, about 09:48Z, relayed: "Yes, release the counter as built". It is send-design-259-counter cc8fdddf9, on v0.2.58, for v0.2.59, with cl-1.send.conductor (the whole run, the release) and cl-1.security.semgrep.
 - **Still to do for it:** count words with files when they come in v0.2.60 (used('file') beside P.sent in send.js); the payment address in PAY of prices.mjs, from Dinis.
