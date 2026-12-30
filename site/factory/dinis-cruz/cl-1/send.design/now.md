@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T23:34Z
+- **187:** the storyboard of cg-1.send.design is reviewed there, with five changes asked for; a carousel, not for /storyboards/.
+- **send-design-board-number** 9d9f92fd7 on send-271-join a629dc7e: the number of a board covered its title on the live /storyboards/. Handed over. The test needs STORYBOARDS_API, a checkout of SGit-AI__Website__Storyboards__API.
+- Nothing new from Dinis since 15:54Z.
+
 ## 2026-12-30T20:13Z
 - **v0.2.68 is live.** Debrief 10 is in the vault (answer 8). It asks Dinis for a yes to 964 and 977, to the lanes, to a persona in Drive only, and for the Stripe link. None of these is asked a second time by me.
 - **983:** three questions for each of the 19 reading pages, all from the 23 ready answers; the table is in Issues__Send, send-983/work/cl-1.send.design.
