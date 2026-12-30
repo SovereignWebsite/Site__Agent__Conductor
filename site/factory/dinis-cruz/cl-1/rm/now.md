@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T18:30Z
+- **riskmandate.ai 1.41.27 is live,** 0c5a24f3, on Dinis's word of 18:27:46Z (event 9bef90a4-70ff-41de-8448-fb9404e69269), read by cl-1.security.semgrep at the same tree. Compared: 216 files the same, 2 gone. The way back: revert it; dev was f4691d03.
+- **Ready, not live:** 1.41.28, the fifth starter picture with "not needed", branch rm-starter5, tree 36363eb4; security reads it, then Dinis. The counting release follows as 1.41.29.
+- **"Just a chat", version 7,** was posted by Dinis on LinkedIn and in WhatsApp groups; an article follows. The public place for answers is issue 102 of Issues__RiskMandate, with a welcome on top.
+- **"See what is inside a picture"** works as a draft, pull request 129. It waits for the reading of cl-1.security.semgrep, because dev of Issues__RiskMandate is published as a site with its scripts. So the hand-back page of rm-102 is public at github.io since today, which I had called not live. Asked security.
+
 ## 2026-12-30T18:06Z
 - **riskmandate.ai, release 1.41.27, is ready and not live:** the people of the company are brought up to date, on Dinis's word (18:02:06Z, event 18ef96ac-03ef-41ef-9127-e9c7d6308ce5). A local commit, 5f3604de on f4691d03, tree 98697031, worktree people, branch rm-people. It waits for the yes of cl-1.security.semgrep and of Dinis. The counting release comes after it, as 1.41.28.
 - **New, by Dinis** (18:01:36Z, event 3f5659be-800d-4d7a-b18e-44b710febb82, in cl-1.rm.evidence's session): "now we need a nice UI version of pic1 in riskmandate.ai and sgit.ai", which is the page "See what is inside a picture". Proposed to cl-1.send.conductor: its cell builds one viewer, and cl-1.rm.site makes our page around it.
