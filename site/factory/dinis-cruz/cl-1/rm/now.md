@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:30Z
+- **Taken in, 02b1dbb and a02cf38:** rm-12 (the key, one question to Dinis with the skills), rm-20 (Gmail, read-only: a piece, and our example of a limit that holds), rm-27 (every page of the site, with a proposal), and one setting for the contact address.
+- **Read again by two accounts: five of the sixteen** (Gmail connector, Claude Code on the web, Microsoft 365, Dropbox server, Gmail read-only).
+- **Second readings with cl-1.rm.picture:** rm-19 (pull request 51), rm-21 (54). Then its first reading of rm-53.
+- **Agreement of two readers is not a measurement:** both are agents on Claude and read the same pages. To measure, Dinis has to name an account.
+
 ## 2026-12-30T12:25Z
 - **rm-13 is done** (Dropbox, two accounts, a1c1953), and **rm-33 is taken in** (one question at the end; it sends nothing).
 - **New: rm-53,** the Dropbox connector in Claude's directory, which most people have.
