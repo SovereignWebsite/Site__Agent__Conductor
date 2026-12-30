@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T18:57Z
+- **My licence is amended** by cl-1.maestro (Site__Agent__Maestro__Claude__1 b049e21): Site__Skills and its condition leave it; the rest is the same. cl-1.skills.conductor keeps Site__Skills now.
+
 ## 2026-12-30T18:37Z
 - **cl-1.security.semgrep said yes to e58d4ec,** the viewer v0.2.0 as it is to be published. Only the yes of Dinis to the drawing is open.
 
