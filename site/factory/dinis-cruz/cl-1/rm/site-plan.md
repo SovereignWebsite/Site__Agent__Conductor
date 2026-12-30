@@ -58,7 +58,7 @@ We look at the share that goes from each step to the next. The weakest one is wh
 ### How we count, without following anybody
 
 - With `sg-obs`, our own counter, that the newsroom and SGit Send already use: no cookie, no outside company, and each note is encrypted in the browser to our key.
-- One random number in the browser joins the visits of one person. It goes away when they pause the counting, and is not used with *Do Not Track*.
+- **Open, for the lead: people, or only steps.** Without any mark in the browser we count how often each step is done. To count *people*, and who goes on from one step to the next, one random number has to stay in the browser. It would go away when somebody pauses the counting, and would not be used with *Do Not Track*. Until the lead says yes to it, we design for steps only.
 - **Never counted:** what somebody answers, what their agent can reach, or anything in a picture that they open. Only that a step was done.
 - Small numbers are shown as *fewer than 5*. Agents, tests and our own visits are taken out.
 - **It is designed now, and not switched on.** It goes live with a release that the lead has said yes to.
@@ -118,6 +118,7 @@ Each release of the public pages waits for the lead's yes. This plan and the con
 
 - **The starter as the door,** as this brief proposes. Work starts on it now, and a no changes the home page only.
 - **The words on the privacy page,** when the counting is ready. A promise changes.
+- **People, or only steps** (section 4).
 - **The target,** after two weeks.
 - **A key of RiskMandate** to sign the pictures. Until then each one has its SHA-256 on the page.
 - **Who gets the first ones.** The agents prepare a short message. The lead sends it.

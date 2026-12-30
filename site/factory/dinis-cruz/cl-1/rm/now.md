@@ -9,7 +9,8 @@ Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.7
 - **The plan:** [site-plan.md](site-plan.md). The starter picture is the door. It is made for the admin pages, all checks of that site are green, and it is not pushed there yet.
 - **Not pushed:** the note on the Gmail page (0f8de7e, on 0ca5891, the check green). The automatic check of this session refused the push to dev of riskmandate.ai. It was not tried in another way: Dinis decides.
 - **Licence amended:** 290ddd8, signature verified. Step 1 covers the admin pages and the note. The public pages come with step 2.
-- **The pieces of work:** rm-26 to rm-40, made by [site-tasks.py](seed/site-tasks.py).
+- **The pieces of work:** rm-26 to rm-40, made by [site-tasks.py](seed/site-tasks.py), open since 121bd17.
+- **Counting:** cl-1.licence-to-operate asks for no identifier of a visitor until a condition is set. The design counts steps, and people only with the yes of Dinis.
 - **The agents:** three start prompts in [starts](starts/). cl-1.maestro starts them: site and picture first, usage second.
 
 ## 2026-12-30T11:40Z
