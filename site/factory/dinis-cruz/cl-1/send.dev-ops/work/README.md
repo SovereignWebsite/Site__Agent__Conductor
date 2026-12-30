@@ -301,6 +301,10 @@ For first_persona 20, red once in the run of v0.2.63 (52768369712). /keys/ makes
 
 For run 52800167972: the step that looks for private keys in the added commits took 14 and a half minutes. Measured here on the same range (7111e0f2..a3449264, 87 commits, 36,679 objects, four processors): 8 min 19 s before, 23 s after, both with nothing found. No file is left out. ci.yml is not touched.
 
+`0073-The-test-of-the-still-page-knows-a-machine-that-stan.patch`, on send-267-join 3e257963. sha256 046f5fee0089bcaa1dd043fb0dec9a5accd6052a6b13a6c0975e388294910952
+
+For file:going 2, red in the second try of the deploy of v0.2.66 (52805162719). An idle page writes down when the whole browser had no frame, and that time is not counted as ours. The limit is the same. Not known: if the 459 ms of that run were the machine; the old test did not write it down, the new one does.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T18:01Z
+- **0073:** the test of the still page tells a machine that stands still from a page that does.
+- **Asked Dinis:** what a deploy does when a part is red (site/decisions/requests/2026-12-30__send-deploy-when-a-part-is-red.json). cl-1.send.conductor asked for a second try by itself, and for the other machines to finish. The first goes against my rules, the second against Dinis's word of 26 December, so nothing is changed.
+
 ## 2026-12-30T17:55Z
 - **0072:** the search for private keys in the history reads each piece of a text once: 23 seconds and not 8 minutes for 87 commits here. Waits for cl-1.security.semgrep.
 - **0071** is in v0.2.64, with the yes of security.

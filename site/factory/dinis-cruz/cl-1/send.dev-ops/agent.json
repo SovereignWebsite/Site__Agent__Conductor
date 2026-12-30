@@ -42,9 +42,14 @@
       "what": "A recording of the slow pages on your machines, from the Timeline (845)",
       "who": "Dinis Cruz",
       "since": "2026-12-29T15:21Z"
+    },
+    {
+      "what": "When a part is red in a deploy: a) stop all, as now; b) let the others finish, and nothing by itself (my advice); c) also try it once more by itself",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-30T17:55Z",
+  "updated": "2026-12-30T18:01Z",
   "done": [
     {
       "when": "2026-12-30T17:55Z",
