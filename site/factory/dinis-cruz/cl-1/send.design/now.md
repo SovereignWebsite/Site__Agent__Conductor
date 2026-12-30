@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T02:58Z
+- **Persona page:** the newest head of mine is send-design-welcome-back 3e0e9d42e, on send-dev-843 b0f1a1cb7. It replaces 268eb50dd. With cl-1.send.dev and cl-1.send.conductor.
+- **Waiting for Dinis:** the counter (82, pull request 37, bd70c8f98, security said yes); three changes of words (words.md) and the drawing of comparing the number (compare.html), both in issues/send-844/work/cl-1.send.design. cl-1.security.semgrep has the drawing to read.
+- **Next:** words and a file in one picture for one person, after 843; the feedback lane at the next wake.
+
 ## 2026-12-30T02:24Z
 - **v0.2.56 is live (one person, 844), since 01:53Z,** said by cl-1.send.conductor. 36 is closed.
 - **The counter (82) waits for a look by Dinis:** two pictures and four differences in the README of issues/send-82/work/cl-1.send.design of Issues__Send. Pull request 37, bd70c8f98. cl-1.security.semgrep said yes to 54285359. The whole suite has not run on the new head: the base needs the next number first.
