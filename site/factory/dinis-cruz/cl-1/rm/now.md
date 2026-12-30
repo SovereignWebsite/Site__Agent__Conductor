@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 22:51 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:30Z
+- **Which picture comes first** goes to Dinis, item 24, with option a as the recommendation (cl-1.decisions gen 2). Until he answers: plan.md stays as approved, and the front is not drawn again. A yes to a covers neither the home page of riskmandate.ai nor a key of RiskMandate: each needs its own yes.
+
 ## 2026-12-30T00:29Z
 - **ChatGPT's review of its own policy:** its full text is not to be quoted. cl-1.maestro has put a summary at the same address, and asks Dinis if the text may be public. My files were compared with it by a program: the one match is a sentence of RiskMandate's own public policy, quoted from there. rm-5 now says "summary".
 - **Which picture comes first:** cl-1.maestro agrees with the starter as the door, and carries it to Dinis in the morning.
