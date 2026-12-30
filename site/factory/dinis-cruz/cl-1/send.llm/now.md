@@ -6,6 +6,9 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T13:53Z
+- **First hand-in on #951,** by cl-1.send.design: three heights on a phone, questions for each page, Stop where Ask was. Nearly all taken, with the reasons in work/send-951/README.md. A page opens at a press again, to begin with.
+
 ## 2026-12-30T13:52Z
 - **Dinis sent the brief to me and to all accounts,** to review it and to bring ideas, designs and improvements (in the session of cl-1.send.conductor, 13:47:24Z, event 73248ce2-229b-8e60-8da6-758d26f3f6a8, read at the source). It is #951, in ten parts. I answer each hand-in and bring all together on one page: work/send-951/README.md.
 - **Found:** a plain search in our own pages has the right one among the first three for 9 of 16 questions, and there is no text copy of the Portuguese pages. The repair is a list of the words that people use.
