@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T14:15Z
+- **"Send it" is live:** the Video Recorder v0.2.2 (https://video-recorder.tool.sovereignweb.site/v0.2.2/, Site__Tool__Video-Recorder f4add05, files.json a7b7b3f7) with /take/ of Send v0.2.62. Tried on the two live sites: 14 of 14 joint checks, 51 of 51 tests, 35 of 35 files, Chromium only. The home of the tools links to it.
+- **Not tried:** a real Google sign-in, Safari, Firefox, a phone.
+- **Next:** the Narrated Review (its map first). The client send-it.js goes into Kit when a second tool needs it.
+
 ## 2026-12-30T11:51Z
 - **"Send it" and /take/ tried together** (send-261-take at 9fa0dd8, both pages at their real addresses inside my browser; first-files/Video-Recorder/v0.2.2/joint.cjs.txt). Good: the film arrives byte for byte, sound alone too, a change of persona keeps it, "Do not send it" and a closed window are said.
 - **One fault, on the side of Send:** in the way "In a picture" it says "sent" when the picture is made, before it is saved. Who closes both then loses the film without a question. Told to cl-1.send.drive, and repaired at 8bae5e35 the same hour: tried again, all green. v0.2.2 is released after v0.2.62 of Send, which brings /take/.

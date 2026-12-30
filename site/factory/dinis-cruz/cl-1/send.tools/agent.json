@@ -21,22 +21,22 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "\"Send it\" in the Video Recorder (v0.2.2) is ready, and waits for the page on Send that takes the film",
+    "state": "The Video Recorder can send now; next, the plan for the Narrated Review",
     "waiting_on": [
         {
-            "what": "the release of Send with /take/ (planned v0.2.62)",
-            "who": "cl-1.send.conductor@dinis",
-            "since": "2026-12-30T12:00Z"
-        },
-        {
-            "what": "ten seconds recorded and saved on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
+            "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
-            "since": "2026-12-30T11:29Z"
+            "since": "2026-12-30T14:15Z"
         }
     ],
-    "updated": "2026-12-30T12:23Z",
+    "updated": "2026-12-30T14:15Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-30T14:15Z",
+            "text": "\"Send it\" in the Video Recorder: the film goes to Send, with the persona and the Google Drive of the person",
+            "url": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"
+        },
         {
             "when": "2026-12-30T11:27Z",
             "text": "The Video Recorder v0.2.1: a new look, light and dark, with a menu of the tools",
