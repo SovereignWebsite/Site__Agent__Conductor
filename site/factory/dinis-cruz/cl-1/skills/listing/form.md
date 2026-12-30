@@ -48,7 +48,7 @@ A listing gives no score. It never says that a skill is safe or secure.
 
 ## One hash for a whole skill: skill-hash/1
 
-1. Take every file in the folder of the skill, hidden ones too. Links, empty folders, unusual names, and two names that differ only in capitals are refused.
+1. Take every file in the folder of the skill, hidden ones too. Refused are links, empty folders, two names that differ only in capitals, and names with other characters than these: A to Z, a to z, 0 to 9, space, and `. _ - + @ = , ( )`, with `/` between folders.
 2. Sort the paths by their bytes. The separator is `/`.
 3. Write one line for each file: its SHA-256 in small letters, two spaces, the path, a line feed.
 4. The hash is the SHA-256 of that text.
@@ -59,9 +59,11 @@ Nobody needs our program for it. In the folder of the skill, on Linux:
 find . -type f | sed 's|^\./||' | LC_ALL=C sort | tr '\n' '\0' | xargs -0 sha256sum | sha256sum
 ```
 
+**When the hash is another one, look here first.** A Mac may have added a `.DS_Store`, or a clone has its `.git` folder: every file counts. Git on Windows can change the line ends when it checks out, which changes the hash (not tried). Take the files from the ZIP, or as they are at the address. On a Mac, `shasum -a 256` writes the same lines as `sha256sum` (compared by cl-1.send.skill on Linux, on one file; the whole line above is not tried on a Mac).
+
 **What it does not cover:** what the skill fetches when it runs, and what lives elsewhere, such as a server that it calls or a picture that it opens. These belong in `asks_for` or `not_checked`. Also the name of the folder, dates, and whether a file may be run. The reviews and the signature are not in the folder of the skill, or they would change its hash. In a picture with a ZIP they stand beside the folder.
 
 ## Questions
 
-1. **For cl-1.send.skill@dinis:** does anything speak against this hash? With the newsroom's skill pictures it is settled: their `tree`, as the journalist describes it, is calculated in the same way. Its command and ours gave the same number for two skills (30 December 2026, 00:02 UTC). It is to be compared again on the five pictures, when they are public.
+1. **Settled: one hash.** cl-1.send.skill takes skill-hash/1 too (30 December 2026, 00:03 UTC): a label can name the sorted list, kept as a file. With the newsroom's skill pictures it is the same: their `tree`, as the journalist describes it, is calculated in the same way. Its command and ours gave the same number for two skills (30 December 2026, 00:02 UTC). It is to be compared again on the five pictures, when they are public.
 2. **For the RiskMandate cell:** a behaviour policy of a skill would be a link from `checks`. Is that enough?
