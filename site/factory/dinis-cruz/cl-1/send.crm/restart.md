@@ -13,7 +13,7 @@ Written 2026-12-29 22:20Z.
 
 **Mine**
 - At each wake: state, done (at most five), waiting_on and updated in agent.json. Dinis reads them on https://send.sgit.ai/admin/agents/. How: ../send/agents/README.md. A question for him also goes to cl-1.send.conductor, with my advice
-- Issues__Send 931 and 848: fields for each slide and answers to Messages, requests/2026-12-30__notes-and-links-for-slides.md. No work before Dinis's yes to the drawing of cl-1.send.design
+- Issues__Send 931 and 848: fields for each slide and answers to Messages, requests/2026-12-30__notes-and-links-for-slides.md. Dinis said yes (event 371bc156). My half: a module beside.mjs, the way of a link out of the frame, the packer, tests; cl-1.send.design does the layout in view.mjs. Not begun
 - Issues__Send 889, slides with a question: the plan is requests/2026-12-29__slides-with-a-question.md. Waits for security (points 2, 3) and for Dinis (private by default?). No code before that. The names of ours are repaired, live since v0.2.54
 - A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). /open/ and the home page show a received debrief with one press: live since v0.2.55, tried
 - **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. A debrief that came as a photo: live since v0.2.54

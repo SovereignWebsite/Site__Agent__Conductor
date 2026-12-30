@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-30 15:41Z
+- **Dinis said yes to the drawing of the slides** (Issues__Send 931), here: "Build the drawing" (event 371bc156-9ebd-4669-bf77-35b5a7f9a398, 15:39:24Z) and "yes I like that slide layout" (event b0415c0d-dc9f-482f-a8c8-05c1572fd98f, 15:39:43Z). Told to cl-1.send.conductor and cl-1.send.design, with a proposal of who does which half. My half is not written yet.
+- **The trial vault was looked at,** as he asked: it is there and in step with the server, with made-up people and his own accounts only: 7 people, 6 organisations, 8 drafts not sent. Nothing changed in it since 26 December.
+
 ## 2026-12-30 10:59Z
 - **Notes, links and references for each slide** (Issues__Send 931), and answers to Messages in one press (848): [what I say to it](requests/2026-12-30__notes-and-links-for-slides.md). The format can take it, and the live page v0.2.58 opens such a picture. Nothing is built before Dinis says yes to the drawing.
 
