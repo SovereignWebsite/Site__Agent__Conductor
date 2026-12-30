@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "send-261-take 2c2c0638: /take/ (#858); next the page for all files (#842), when Dinis has chosen",
+  "state": "send-261-take 8bae5e35: /take/ (#858); next the page for all files (#842), when Dinis has chosen",
   "waiting_on": [
     {
       "what": "the test on two devices",
@@ -34,7 +34,7 @@
       "since": "2026-12-29T23:23Z"
     },
     {
-      "what": "reading send-261-take 2c2c0638",
+      "what": "reading send-261-take 8bae5e35",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-30T11:49Z"
     }
