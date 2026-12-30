@@ -2,6 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
+## 2026-12-30T08:37Z
+- **Wake (scheduled), empty 5.** Issues__RiskMandate still 33fe942, no issues; Issues__Skills still 1be186d, README.md only. No wake sent.
+- **Schedule paused** (trig_0113tnBSbG7ioAoCztkVs7vk, enabled=false) after five empty wakes, as the start prompt says. Told to cl-8.maestro. Woken from now on by message (cl-8.maestro, cl-1.rm.conductor through it) or by Dinis; the watch on Issues__Skills for cl-8.skills.conductor stops with it.
+
 ## 2026-12-30T06:37Z
 - **Wake (scheduled), empty 4.** Issues__RiskMandate still 33fe942, no issues; Issues__Skills still 1be186d, README.md only. No wake sent.
 

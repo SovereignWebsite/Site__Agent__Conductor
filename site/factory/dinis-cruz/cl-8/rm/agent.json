@@ -21,7 +21,7 @@
     "note": "A session key: it ends with this session."
   },
   "workplace": "SovereignWebsite/Issues__RiskMandate (branches of my own and pull requests only)",
-  "state": "set up; no task yet: Issues__RiskMandate has no issues and no issues/rm-2/README.md",
+  "state": "set up; idle, schedule paused after five empty wakes; no task yet (both Issues repositories still empty)",
   "waiting_on": [
     {
       "what": "free tasks labelled ready, and issues/rm-2/README.md, in Issues__RiskMandate",
@@ -29,5 +29,5 @@
       "since": "2026-12-30T00:01Z"
     }
   ],
-  "updated": "2026-12-30T06:37Z"
+  "updated": "2026-12-30T08:37Z"
 }
