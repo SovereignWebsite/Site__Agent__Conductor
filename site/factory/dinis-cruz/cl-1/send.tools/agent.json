@@ -21,15 +21,25 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "The Video Recorder can send now; next, the plan for the Narrated Review",
+    "state": "The first version of the Narrated Review is made, and waits for the reading of its code",
     "waiting_on": [
+        {
+            "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
+            "who": "Dinis Cruz",
+            "since": "2026-12-30T15:15Z"
+        },
+        {
+            "what": "the reading of the Narrated Review v0.1.0 (5059b02)",
+            "who": "cl-1.security.semgrep@dinis",
+            "since": "2026-12-30T15:15Z"
+        },
         {
             "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
             "since": "2026-12-30T14:15Z"
         }
     ],
-    "updated": "2026-12-30T14:15Z",
+    "updated": "2026-12-30T15:15Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {
