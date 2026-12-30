@@ -4,6 +4,23 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T16:40Z
+- **Counting:** the privacy page is enough, nothing is asked at the first visit (Dinis, 16:39:14Z, event d02fdf73 in cl-1.observability's session, read at source). Still open: who reads the notes and totals, how long they are kept, deleting by code, and his yes to the page itself.
+- **The page where a try is handed back:** draft 2 is taken in, 02d4174, not live. It waits for the address, which cl-1.maestro asks Dinis for.
+- **rm-117, one job and the exception:** taken in, f99cce5, a trial. The journalist takes both corrections of picture B into the next starter; the article about riskmandate.ai is live (newsroom v0.15.20).
+- **Next:** a real try of picture A, version 4. No made-up run of it before.
+
+## 2026-12-30T15:41Z
+- **Compacted** at about 15:39Z: 746,876 tokens in use at the last reading before it. Cost at that reading: 110.83 USD, an estimate and not a bill.
+- **Live on the page rm/try/, compared byte for byte:** picture A version 4 (1de9137790a1) and, new, picture C, "Is your Claude in your Gmail?" (b83eba024d6a), by account B. C is for Claude with the Gmail connector only, played with made-up people, not tried in the real app.
+- **Two deploys failed** (a00f27d, cdf1c6c), 638d415 went through. The error of the first was that GitHub did not find the uploaded artifact; the second was not read.
+- **Taken in,** 231dc57: rm-107 (three narrow pictures; decided.md) and the corrected front of rm-105. Pull request 116, the page of the lane, waits for cl-1.security.semgrep.
+
+## 2026-12-30T15:38Z
+- **The first public debrief of a real try** is read by cl-1.rm.evidence (Site__Agent__Dev 1899dcb; Dinis made what he pastes there public, event 3ed1d1d0, 15:31:57Z). What we take from it: start from the job; *not needed for this job* is not *never*; and an exception has a form of its own: this one thing, this one time, the rest stays, then back.
+- **Picture A, version 4, "One job"** (1de9137790a1), is on the page rm/try/. Not tried yet. Debriefs go to cl-1.rm.evidence, and the page says so.
+- **Who takes what:** the behaviour policy as a picture and the licence, cl-1.rm.picture; a page for it, cl-1.rm.site, after the page of the lane; the data, the review and the tests for each release, cl-1.rm.evidence.
+
 ## 2026-12-30T15:28Z
 - **Release 1.41.26 of riskmandate.ai is live,** f4691d03, on Dinis's word of 15:25:49Z (event 52b68288-060a-48d8-8f28-dc4f474efb71: "Put 1.41.26 live"), read by cl-1.security.semgrep at the same tree. The live pages that were changed are the same as the commit, byte for byte. The way back: revert it; dev was e20e442d.
 - **Dinis tries picture B in ChatGPT now.** His debriefs go to cl-1.rm.evidence from here on, to keep the context of this session (he asked, 15:27Z). It sends me what it concludes.

@@ -1,0 +1,583 @@
+From e8490177e40ebead4907f95caa10592c63071410 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 15:34:08 +0000
+Subject: [PATCH] Ask Send: its Portuguese stands with the other translations,
+ and the pages with keys are marked (#951)
+
+What Ask Send quotes from a page is put together by the build out of the words of that page,
+so a changed translation changes the answer too. Its own words are in website/lang/pt/ask.json.
+And security's condition: the pages where a key, a passphrase or backup words can be typed are
+marked, and a test is red when a panel that can reach anything would stand on one.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/lang.mjs                 |   2 +-
+ tests/test_ask.mjs             |  31 +++++++--
+ tests/test_ask_panel.mjs       |   4 +-
+ tests/test_lang.mjs            |   2 +-
+ tools/lang.py                  |  36 ++++++++++-
+ website/assets/ask/answers.mjs |  71 +++++++++++----------
+ website/assets/ask/find.mjs    |   2 +-
+ website/assets/ask/page.mjs    |   3 +-
+ website/assets/ask/panel.mjs   |  26 ++++----
+ website/assets/ask/tools.mjs   |  46 ++++++++------
+ website/lang/pt/ask.json       | 111 +++++++++++++++++++++++++++++++++
+ 11 files changed, 256 insertions(+), 78 deletions(-)
+ create mode 100644 website/lang/pt/ask.json
+
+diff --git a/tests/lang.mjs b/tests/lang.mjs
+index ce6b4e82..48812d78 100644
+--- a/tests/lang.mjs
++++ b/tests/lang.mjs
+@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises'
+ import path from 'node:path'
+ import { ROOT, WAIT } from './browser.mjs'
+ 
+-export const LANG = path.join(ROOT, 'website/lang/pt'), OTHER = ['settings.json', 'card.json', 'terms.json'], FILES = (await readdir(LANG)).filter(f => !OTHER.includes(f)), WORDS = Object.assign({}, ...await Promise.all(FILES.map(async f => JSON.parse(await readFile(path.join(LANG, f), 'utf8')))))
++export const LANG = path.join(ROOT, 'website/lang/pt'), OTHER = ['settings.json', 'card.json', 'terms.json', 'ask.json'], FILES = (await readdir(LANG)).filter(f => !OTHER.includes(f)), WORDS = Object.assign({}, ...await Promise.all(FILES.map(async f => JSON.parse(await readFile(path.join(LANG, f), 'utf8')))))
+ /** What the list has for an English sentence, with these in its places. So no test holds a word of a translation. */
+ export const pt = (en, ...x) => { assert.ok(WORDS[en], en); return WORDS[en].replace(/\{[\d!]?\}/g, () => x.shift()) }
+ /** What may stand there in any language: names, addresses, code, numbers. */
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index 96a6c59b..bbaa8eef 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -5,19 +5,18 @@ import { describe, test } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { readFileSync, readdirSync, existsSync } from 'node:fs'
+ import path from 'node:path'
+-import { ANSWERS, offered, said } from '../website/assets/ask/answers.mjs'
+-import { PAGES, PLACES, DID, TOOLS, may, listed, typed, address } from '../website/assets/ask/tools.mjs'
+-import { find, clear } from '../website/assets/ask/find.mjs'
+ import { KINDS, CLOSED } from './page-kinds.mjs'
+ 
+-const WWW = path.resolve(import.meta.dirname, '../www'), LANGS = ['en', 'pt'], file = (p, lang) => path.join(WWW, address(p, lang), 'index.html'), ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
++const WWW = path.resolve(import.meta.dirname, '../www'), PANEL = readFileSync(path.join(WWW, 'ask/panel.htm'), 'utf8'), AT = path.join(WWW, /src="(\/r\/[0-9a-f]+\/assets\/ask\/)panel\.mjs"/.exec(PANEL)[1])          // as built: the build puts the other languages in (tools/lang.py)
++const { ANSWERS, offered, said } = await import(AT + 'answers.mjs'), { PAGES, PLACES, DID, TOOLS, REACHES, may, listed, typed, address, pageOf } = await import(AT + 'tools.mjs'), { find, clear } = await import(AT + 'find.mjs')
++const LANGS = ['en', 'pt'], file = (p, lang) => path.join(WWW, address(p, lang), 'index.html'), ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+ const raw = f => readFileSync(f, 'utf8'), PT = path.resolve(import.meta.dirname, '../website/lang/pt'), spoken = Object.values(Object.assign({}, ...readdirSync(PT).map(f => JSON.parse(raw(path.join(PT, f)))))).join('\n')          // a page with one address speaks Portuguese by itself, with these sentences
+ /** What a person reads of a page. The two columns of a table and two paragraphs are apart; a link inside a sentence is not. */
+ const read = f => raw(f).replace(/<(script|style|svg|template)\b[^]*?<\/\1>/g, ' ').replace(/<\/?(p|li|h\d|tr|div|section|details|summary|dt|dd|td|th|br|ol|ul|table)\b[^>]*>/g, ' ').replace(/<[^>]+>/g, '').replace(/&(?:#x([\da-f]+)|#(\d+)|(\w+));/gi, (m, h, d, n) => h ? String.fromCodePoint(parseInt(h, 16)) : d ? String.fromCodePoint(+d) : ENT[n] ?? m).replace(/\s+/g, ' ')
+ 
+ describe('Ask Send: the lists', () => {
+     test('every sentence of a ready answer stands on its page, word for word, in English and in Portuguese', () => {
+-        const gone = []; for (const a of ANSWERS) for (const lang of LANGS) { const text = lang === 'pt' && PAGES[a.page].one ? spoken : read(file(a.page, lang)); assert.ok(a.says[lang].length, a.id); for (const s of a.says[lang]) if (!text.includes(s)) gone.push(`${a.id} (${lang}) on ${address(a.page, lang)}: ${s}`) }
++        const gone = []; for (const a of ANSWERS) for (const lang of LANGS) { const text = lang === 'pt' && PAGES[a.page].one ? spoken : read(file(a.page, lang)); assert.ok(a.says.length, a.id); for (const { [lang]: s } of a.says) if (!text.includes(s)) gone.push(`${a.id} (${lang}) on ${address(a.page, lang)}: ${s}`) }
+         assert.deepEqual(gone, [], 'the page has changed: read it, and change the answer to what it says now')
+     })
+     test('each answer has a name of its own, both languages, a page of the list, and pages that offer it', () => {
+@@ -45,6 +44,28 @@ describe('Ask Send: who may do what', () => {
+     test('another page of the list may open by itself, and a tool of the kind press waits for a person', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), undefined); const t = TOOLS.find(t => t.name === 'page.go'), was = t.kind; try { t.kind = 'press'; assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) } finally { t.kind = was } })
+     test('a typed tool is a call, and a question is not', () => { assert.deepEqual(typed('/docs.search my photo'), { name: 'docs.search', input: { words: 'my photo' } }); assert.deepEqual(typed('/page.look'), { name: 'page.look', input: {} }); assert.equal(ok(typed('/page.look now')), 'input'); assert.equal(typed('Where is /sent/ ?'), null); assert.equal(typed('/sent/'), null) })
+     test('what was done here is said with words of ours alone', () => { for (const x of Object.values(DID)) for (const l of LANGS) assert.ok(x[l]) })
++
++    // cl-1.security.semgrep's condition for step 1 (30 December 2026): before anything can leave the browser, the panel goes from every page with a field for a key, a passphrase or the words of a backup.
++    const own = path.resolve(import.meta.dirname, '../website/assets'), FIELD = /type: 'password'|id: '(?:key|[a-z-]*(?:phrase|words|token))'/
++    /** Can a key, a passphrase or backup words be typed on this page? In its HTML, or in any code that it can load, now or after a press. */
++    const asksForOne = p => {
++        const html = raw(file(p, 'en')); if (/<(?:input|textarea)\b[^>]*(?:type="password"|id="[^"]*(?:phrase|token|key)[^"]*")/.test(html)) return true
++        const seen = new Set(), todo = [...html.matchAll(/<script\b[^>]* src="\/r\/[0-9a-f]+\/assets\/([^"]+)"/g)].map(m => m[1])
++        while (todo.length) { const f = todo.pop(), at = path.join(own, f); if (seen.has(f) || !/js$/.test(f) || !existsSync(at)) continue; seen.add(f); const code = raw(at); if (FIELD.test(code)) return true; for (const [, to] of code.matchAll(/(?:from|import)\s*\(?\s*['"]([^'"]+)['"]/g)) if (/^[./]/.test(to)) todo.push(to.startsWith('/assets/') ? to.slice(8) : path.join(path.dirname(f), to)) }
++        return false
++    }
++    /** Everything through which the panel could reach something, from what is built, and not from what somebody says. */
++    const reaches = ({ panel, page, tools }) => {
++        const rules = Object.fromEntries((/http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(panel)?.[1] ?? '').split(';').map(r => r.trim().split(/\s+/)).map(([k, ...v]) => [k, v.join(' ')])), least = { 'default-src': "'none'", 'script-src': "'self'", 'style-src': "'self'", 'base-uri': "'none'", 'form-action': "'none'", 'require-trusted-types-for': "'script'", 'trusted-types': "'none'" }
++        return Object.keys({ ...rules, ...least }).some(k => rules[k] !== least[k]) || !page.includes("const FRAME = '/ask/panel.htm'") || !page.includes("setAttribute('sandbox', 'allow-scripts')") || (page.match(/make\('iframe'/g) ?? []).length !== 1 || /\b(fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon)\b/.test(page) || tools.some(t => t.leaves.en !== 'nothing')
++    }
++    const built = { panel: PANEL, page: raw(path.join(own, 'ask/page.mjs')), tools: TOOLS }, HOLDS = Object.keys(PAGES).filter(p => PAGES[p].holds)
++    test('the pages where a key, a passphrase or backup words can be typed are marked, and no others', () => { assert.deepEqual(HOLDS, Object.keys(PAGES).filter(p => !PAGES[p].closed && asksForOne(p))); for (const p of ['/keys/', '/settings/']) assert.ok(HOLDS.includes(p), p) })
++    test('a panel that can reach anything says so, and then stands on none of those pages', () => {
++        assert.ok(REACHES || !reaches(built), 'something can leave the browser now: set REACHES in tools.mjs, and read what cl-1.security.semgrep asked for')
++        for (const [name, how] of Object.entries({ 'a policy with an address': { panel: PANEL.replace("style-src 'self'", "style-src 'self'; connect-src https://openrouter.ai") }, 'no policy': { panel: '' }, 'a frame from elsewhere': { page: built.page.replace("'/ask/panel.htm'", "'https://ask.send.sgit.ai/'") }, 'a wider sandbox': { page: built.page.replace("'allow-scripts'", "'allow-scripts allow-same-origin'") }, 'a second frame': { page: built.page + "make('iframe')" }, 'the page asks for it': { page: built.page + "fetch('/x')" }, 'a tool that sends': { tools: [{ leaves: { en: 'your question' } }] } })) assert.ok(reaches({ ...built, ...how }), name)
++        for (const p of HOLDS) { for (const l of LANGS) assert.equal(pageOf(address(p, l), true), null, p); assert.equal(may({ name: 'page.look', input: {} }, { page: p, reaches: true }).no, 'page'); assert.deepEqual(listed(p, [], true), []); assert.equal(pageOf(p, false), p) } assert.equal(pageOf('/learn/', true), '/learn/')
++    })
+ })
+ describe('Ask Send: the search', () => {
+     test('a ready question finds its own answer first, in both languages', () => { for (const a of ANSWERS) for (const l of LANGS) assert.equal(find(a.q[l], l)[0]?.answer, a.id, `${a.id} ${l}`) })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 5f847378..49f9f981 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -3,10 +3,12 @@
+  *   SEND_API=<checkout> node --test tests/test_ask_panel.mjs */
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
++import { readFileSync } from 'node:fs'
+ import * as M from './browser.mjs'
+ const { visitor, go, look, WAIT } = M
+ before(M.start); after(M.end)
+ 
++const PT = JSON.parse(readFileSync(new URL('../website/lang/pt/ask.json', import.meta.url), 'utf8'))          // so no test holds a word of a translation
+ const PANEL = '#fb-pane iframe.ask-frame', SECRET = 'marmalade-4821-made-up'
+ /** A browser where feedback is set up, with Ask Send open on a page. */
+ async function opened(path = '/send/', { width = 1280, height = 800, lang } = {}) {
+@@ -39,7 +41,7 @@ describe('Ask Send in the drawer', () => {
+         await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page is left by itself with something unsent'); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('Portuguese: the same answer in the words of the Portuguese page, and it leads to that page', async () => {
+-        const { v, page, panel } = await opened('/pt/send/'); await press(panel, 'Onde vejo o que enviei?'); await settled(panel); assert.match(await last(panel).innerText(), /A lista fica aqui/); await press(panel, 'Abrir O que enviaste'); await page.waitForURL(M.origin + '/pt/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++        const { v, page, panel } = await opened('/pt/send/'); await press(panel, PT['Where do I see what I sent?']); await settled(panel); assert.match(await last(panel).innerText(), /A lista fica aqui/); await press(panel, PT['Open {}'].replace('{}', PT['What you sent'])); await page.waitForURL(M.origin + '/pt/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('a clear question is answered at once, with what else may fit under it, and only the newest question has choices', async () => {
+         const { v, page, panel } = await opened(); await type(panel, 'how do i send a password'); await settled(panel); assert.match(await last(panel).innerText(), /Put it in a picture, and send the picture[^]*word for word/); assert.equal(await panel.locator('.steps li.ok').count(), 2, 'it searched, and it read'); assert.equal(await panel.locator('.first').count(), 0, 'the first questions are gone')
+diff --git a/tests/test_lang.mjs b/tests/test_lang.mjs
+index 1e881f1b..521b0f90 100644
+--- a/tests/test_lang.mjs
++++ b/tests/test_lang.mjs
+@@ -149,7 +149,7 @@ test('the list: no sentence of the pages is without Portuguese, and every Englis
+     assert.deepEqual(JSON.parse(tool('missing', 'pt')), {}, 'new in English: python3 tools/lang.py missing pt > new.json'); assert.deepEqual(JSON.parse(tool('unused', 'pt')), {}, 'changed in English, or gone: python3 tools/lang.py unused pt')
+ })
+ test('no word of a translation stands in code, in a page or in a test, and each page loads only its own words', { skip: skip('list') }, async () => {
+-    const card = JSON.parse(await readFile(path.join(LANG, 'card.json'), 'utf8')), long = [...Object.entries(WORDS).filter(([en, to]) => en !== to).map(([, to]) => to), card.title, card.line, ...Object.values(card.words), ...card.occasions.map(o => o.text), ...Object.values(card.says).flat()].map(x => x.split(/\{[\d!]?\}/).sort((a, b) => b.length - a.length)[0].trim()).filter(x => x.length > 12 && /[ãçõáéêíóúà]| /.test(x))
++    const card = JSON.parse(await readFile(path.join(LANG, 'card.json'), 'utf8')), asks = JSON.parse(await readFile(path.join(LANG, 'ask.json'), 'utf8')), long = [...Object.entries({ ...WORDS, ...asks }).filter(([en, to]) => en !== to).map(([, to]) => to), card.title, card.line, ...Object.values(card.words), ...card.occasions.map(o => o.text), ...Object.values(card.says).flat()].map(x => x.split(/\{[\d!]?\}/).sort((a, b) => b.length - a.length)[0].trim()).filter(x => x.length > 12 && /[ãçõáéêíóúà]| /.test(x))
+     for (const d of ['website/assets', 'website/pages', 'website/parts', 'tools', 'tests']) for (const f of await readdir(path.join(ROOT, d), { recursive: true })) if (/\.(m?js|html|md|py|json)$/.test(f) && !(d === 'tools' && f.startsWith('frame'))) {          // tools/frame/: frame-put.mjs runs in other sites of Send, with no lang/ of ours, so it carries its own few words (#941)
+         const t = await readFile(path.join(ROOT, d, f), 'utf8'); assert.deepEqual(long.filter(x => t.includes(x)), [], `${d}/${f}`) }
+     for (const [at, own, not] of [['/open/', 'open-swap', 'secret-share'], ['/secret/', 'secret-wrong', 'open-swap']]) {
+diff --git a/tools/lang.py b/tools/lang.py
+index ccf2fef3..e2828b04 100644
+--- a/tools/lang.py
++++ b/tools/lang.py
+@@ -7,13 +7,14 @@ No word of a translation stands in code. The build makes from them what a browse
+   python3 tools/lang.py unused pt                 the sentences that no page has any more; with --remove they go
+ 
+ A translator reads website/lang/<language>/terms.json first, and then new.json. Nothing else has to be read. A new language is a folder: settings.json, card.json, and the files that `missing` fills.
++ask.json has the words of Ask Send that stand on no page: its questions, its buttons. What it quotes from a page is found in the words of that page (quote).
+ {} stands for what changes, for example a name or a number; {1} and {2} give them another order; {!} is a name that a sender gave, which stays as it is."""
+ import fnmatch, html, json, re, sys
+ from html.parser import HTMLParser
+ from pathlib import Path
+ ROOT = Path(__file__).resolve().parents[1]
+ MOST = 12 * 1024                                                # of one file, in bytes: a translator never reads more than that for one sentence
+-OTHER = {'settings', 'card', 'terms'}                           # files of a language that are not lists of sentences
++OTHER = {'settings', 'card', 'terms', 'ask'}                           # files of a language that are not lists of sentences
+ 
+ DAYS, MONTHS = 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split(), 'January February March April May June July August September October November December'.split()
+ HOST = re.compile(r'https?://|\b(?:[a-z0-9-]+\.)+(?:ai|app|br|co|com|dev|eu|io|me|net|org|pt|uk)\b', re.I)          # an address, or what looks like one
+@@ -36,6 +37,7 @@ def links(root=ROOT):
+ def write(out, root=ROOT):
+     """assets/lang/<language>/<page>.mjs, and card.mjs for the card creator. A module, because /secret/ may ask no server for anything, not even for its own words."""
+     made, value = '/* Made by tools/lang.py from website/lang/{}/. Do not edit. */\n', lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
++    (out / 'assets/ask/words.mjs').write_text(ask(root), encoding='utf-8')
+     cards, links = [], {'whole': whole(root), 'pages': [u for u in pages(root) if u not in whole(root)]}          # for the links that the code of a page makes: say.mjs does what link() of page_in does
+     for c in languages(root):
+         at, have, settings = out / 'assets' / 'lang' / c, files(c, root), read(folder(root) / c / 'settings.json'); at.mkdir(parents=True, exist_ok=True)
+@@ -46,6 +48,38 @@ def write(out, root=ROOT):
+         if card.exists(): (at / 'card.mjs').write_text(made.format(c) + f'export default {value({**read(card), "english": settings["english"]})}\n', encoding='utf-8'); cards.append([c, settings['name']])
+     (out / 'assets' / 'lang' / 'cards.mjs').write_text(f'/* Made by tools/lang.py: the languages that a card can have, besides English. */\nexport const CARDS = {value(cards)}\n', encoding='utf-8')
+ 
++def quote(words, text):
++    """A few sentences of a page, in the other language, out of the words of that page. An entry of the list can be a part of the text, or the text a few whole sentences of an entry that has as many in both languages. None: it cannot be put together."""
++    have, cut = {}, lambda s: re.split(r'(?<=[.?!])\s+', s)
++    for en, to in words.items():
++        a, b = cut(tidy(en)), cut(tidy(to))
++        if len(a) == len(b) > 1: have.update({' '.join(a[i:j]): ' '.join(b[i:j]) for i in range(len(a)) for j in range(i + 1, len(a) + 1)})
++    have.update({tidy(en): tidy(to) for en, to in words.items()}); known = sorted((en for en in have if en and '{}' not in en), key=len, reverse=True)
++    def rest(at):
++        if at == len(text): return ''
++        for en in known:
++            end = at + len(en)
++            if text.startswith(en, at) and not (end < len(text) and en[-1].isalnum() and text[end].isalnum()) and (more := rest(end)) is not None: return have[en] + more
++        if not text[at].isalnum() and (more := rest(at + 1)) is not None: return text[at] + more          # a space, a full stop or a star between two parts
++    return rest(0)
++
++def ask(root=ROOT):
++    """assets/ask/words.mjs: the words of Ask Send in each language (Issues__Send #951). In its code w('...') is a word of its own, in ask.json, and s('...') is quoted from the page that the answer names."""
++    code = {f.name: f.read_text(encoding='utf-8') for f in sorted((root / 'website/assets/ask').glob('*.mjs'))}; own = list(dict.fromkeys(x for t in code.values() for x in re.findall(r"\bw\('([^']+)'\)", t))); out, wrong = {}, []
++    for c in languages(root):
++        have, mine, said = files(c, root), read(folder(root) / c / 'ask.json'), {}
++        wrong += [f'{c}/ask.json: "{x}" is missing' for x in own if not mine.get(x)] + [f'{c}/ask.json: "{x}" stands nowhere in website/assets/ask/ any more' for x in mine if x not in own]
++        wrong += [f'{c}/ask.json: "{x}" does not have the same places for what changes' for x in own if mine.get(x, x).count('{}') != x.count('{}')]
++        at = None
++        for page, text in re.findall(r"\bpage: '([^']+)'|\bs\('([^']+)'\)", code['answers.mjs']):
++            if page: at = {en: to for f in of(pages(root).get(page, []), have) for en, to in have[f].items()}; where = page; continue
++            said[text] = quote(at, text)
++            if said[text] is None: wrong.append(f'{c}: "{text}" cannot be put together from the words of {where}. Quote whole sentences of that page')
++        out[c] = {**{x: mine.get(x) for x in own}, **said}
++    if wrong: raise SystemExit('Ask Send:\n  ' + '\n  '.join(wrong))
++    return ('/* Made by tools/lang.py from website/lang/. Do not edit. */\n' f'const OTHER = {json.dumps(out, ensure_ascii=False, separators=(",", ":"))}\n'
++            '/** A word of ours, and a sentence of a page: { en, pt }. */\nexport const w = en => ({ en, ...Object.fromEntries(Object.entries(OTHER).map(([lang, words]) => [lang, words[en]])) }), s = w\n')
++
+ def translator(words):
+     """What assets/lang/say.mjs does with a text, for the HTML of a page. None: the list does not have it."""
+     exact = {en: to for en, to in words.items() if '{}' not in en}; forms = [(form(en), to, len(re.findall('[A-Za-z]{2,}', en)) < 2) for en, to in sorted(words.items(), key=lambda w: -len(w[0])) if '{}' in en]
+diff --git a/website/assets/ask/answers.mjs b/website/assets/ask/answers.mjs
+index 1df9f0ec..c405a83d 100644
+--- a/website/assets/ask/answers.mjs
++++ b/website/assets/ask/answers.mjs
+@@ -1,45 +1,44 @@
+ /* answers.mjs: the ready answers of Ask Send (Issues__Send #933, #951): what people ask first, to press and not to type. No model, no key, nothing leaves the browser.
+  *
+- * `says` holds sentences of our own page, WORD FOR WORD, in both languages, and `page` is where they stand. tests/test_ask.mjs reads the built pages and fails when one is gone:
++ * `says` holds sentences of our own page, WORD FOR WORD, and `page` is where they stand. Their Portuguese is the one of that page: the build finds it in website/lang/pt/ (tools/lang.py), and stops when it cannot. So it stands once, and an answer changes with its page. tests/test_ask.mjs reads the built pages and fails when one is gone:
+  * so the panel never says more than the site does. To change an answer, change the page first. The first questions are by cl-2.send.conductor (#951, part 6).
+  * `on`: the pages that offer the question. `more`: words that people use and our page does not, for the search. */
++import { w, s } from './words.mjs'
+ export const ANSWERS = [
+-    { id: 'what-i-sent', page: '/sent/', on: ['/', '/send/', '/open/'], q: { en: 'Where do I see what I sent?', pt: 'Onde vejo o que enviei?' }, more: { en: 'list history find file', pt: 'lista histórico encontrar ficheiro' },
+-        says: { en: ['The files that you sent from this browser. The list stays here. It is on no other device, and we cannot see it.'], pt: ['Os ficheiros que enviaste deste navegador. A lista fica aqui. Não está em mais nenhum aparelho, e nós não a vemos.'] } },
+-    { id: 'you-read', page: '/', on: ['/', '/send/', '/learn/'], q: { en: 'Can you read what I send?', pt: 'Vocês conseguem ler o que envio?' }, more: { en: 'see privacy private spy people of Send', pt: 'ver privacidade privado espiar' },
+-        says: { en: ['No. The key is in the picture that you send, and we never get it. Anybody who has the picture can open the file, and often the chat service can too, so send it to the right person.'],
+-            pt: ['Não. A chave está na imagem que envias, e nunca a recebemos. Quem tiver a imagem consegue abrir o ficheiro, e muitas vezes o serviço de chat também, por isso envia-a à pessoa certa.'] } },
+-    { id: 'safe-to-open', page: '/open/', on: ['/open/'], q: { en: 'Somebody sent me a picture. Is it safe to open?', pt: 'Alguém me enviou uma imagem. É seguro abrir?' }, more: { en: 'virus harm danger trust', pt: 'vírus perigo mal confiar' },
+-        says: { en: ['Nothing in a file can run as a program here: this page allows only its own scripts.', 'If you are not sure, call the person that you think sent it, before you open it.'], pt: ['Nada num ficheiro pode correr aqui como um programa: esta página só permite o seu próprio código.', 'Se tens dúvidas, liga à pessoa que achas que enviou, antes de abrires.'] } },
+-    { id: 'does-not-open', page: '/learn/problems/', on: ['/open/', '/sent/', '/learn/'], q: { en: 'My friend cannot open the picture. What went wrong?', pt: 'A outra pessoa não consegue abrir a imagem. O que correu mal?' }, more: { en: 'does not work broken error link fails', pt: 'não funciona erro estragado link falha' },
+-        says: { en: ['A chat that sends it as a photo makes it smaller, and then the file is lost.', 'ask the sender to send the same picture once more, and to attach it as a File or a Document.'],
+-            pt: ['Um chat que a envia como fotografia torna-a mais pequena, e então o ficheiro perde-se.', 'pede a quem enviou que envie a mesma imagem outra vez, e que a anexe como Ficheiro ou Documento.'] } },
+-    { id: 'take-back', page: '/learn/problems/', on: ['/sent/'], q: { en: 'I sent it to the wrong person. Can I take it back?', pt: 'Enviei à pessoa errada. Posso voltar atrás?' }, more: { en: 'stop sharing delete undo cancel revoke mistake', pt: 'parar partilha apagar cancelar desfazer engano' },
+-        says: { en: ['A file that is whole inside its picture: nobody can stop it. Nothing of it is on a server.', 'whoever downloaded the file before still has it.'], pt: ['Um ficheiro que está inteiro dentro da imagem: ninguém o pode parar. Não há nada dele num servidor.', 'quem já tinha aberto o ficheiro continua com ele.'] } },
+-    { id: 'where-file', page: '/learn/security/', on: ['/learn/'], q: { en: 'Where does my file go? Is it on a server?', pt: 'Para onde vai o meu ficheiro? Está num servidor?' }, more: { en: 'stored kept cloud upload', pt: 'guardado nuvem' },
+-        says: { en: ['The encrypted file is in the picture, up to 20 MB, and no server of ours gets it.', 'SG/Send keeps the encrypted file until it ends, and cannot read it.'], pt: ['O ficheiro encriptado está na imagem, até 20 MB, e nenhum servidor nosso o recebe.', 'o SG/Send guarda o ficheiro encriptado até ele acabar, e não o consegue ler.'] } },
+-    { id: 'price', page: '/use/pricing/', on: ['/', '/use/pricing/'], q: { en: 'What does it cost? Do I need an account?', pt: 'Quanto custa? Preciso de uma conta?' }, more: { en: 'price free pay money sign up register', pt: 'preço grátis pagar dinheiro registar inscrever' },
+-        says: { en: ['Opening is free. You need no account and no access key.', 'Sending a file inside a picture is free*, up to 20 MB: no account, no server.'], pt: ['Abrir é grátis. Não precisas de conta nem de chave de acesso.', 'Enviar um ficheiro dentro de uma imagem é grátis*, até 20 MB: sem conta, sem servidor.'] } },
+-    { id: 'five-pounds', page: '/use/credit/', on: ['/use/pricing/', '/use/credit/'], q: { en: 'It says £5.00 at the top. Do I have to pay?', pt: 'Diz £5.00 lá em cima. Tenho de pagar?' }, more: { en: 'number top owe charged money', pt: 'número topo devo dinheiro' },
+-        says: { en: ['Paying is not open yet. Nothing waits for it: everything works.'], pt: ['Ainda não se pode pagar. Nada fica à espera disso: tudo funciona.'] } },
+-    { id: 'how-large', page: '/', on: ['/send/'], q: { en: 'How large can my file be?', pt: 'Que tamanho pode ter o meu ficheiro?' }, more: { en: 'size limit big MB maximum', pt: 'limite grande MB máximo' },
+-        says: { en: ['Up to 20 MB inside a picture, with no account. Up to 100 MB through your own Google Drive.'], pt: ['Até 20 MB dentro de uma imagem, sem conta. Até 100 MB pelo teu próprio Google Drive.'] } },
+-    { id: 'why-google', page: '/learn/google-drive/', on: ['/send/', '/learn/google-drive/'], q: { en: 'What can Send see in my Google Drive?', pt: 'O que consegue o Send ver no meu Google Drive?' }, more: { en: 'account permission sign in access', pt: 'conta autorização entrar acesso' },
+-        says: { en: ['One permission, and no more: the files that were made with this sign-in. Send cannot see the rest of your Drive'], pt: ['Uma só autorização, e mais nada: os ficheiros que foram feitos com esta entrada. O Send não consegue ver o resto do teu Drive'] } },
+-    { id: 'photo-place', page: '/tools/photo-data/', on: ['/send/'], q: { en: 'Does my photo still say where it was taken?', pt: 'A minha fotografia ainda diz onde foi tirada?' }, more: { en: 'location place gps hidden data remove', pt: 'localização local gps dados escondidos tirar' },
+-        says: { en: ['When you send a photo with Send, this is taken off by itself, before the photo is encrypted. You can still choose to send it as it is.'], pt: ['Quando envias uma fotografia com o Send, tudo isto sai sozinho, antes de a fotografia ser encriptada. Podes na mesma escolher enviá-la como está.'] } },
+-    { id: 'password', page: '/use-cases/send-a-password/', on: ['/', '/send/'], q: { en: 'How do I send a password?', pt: 'Como envio uma palavra-passe?' }, more: { en: 'secret wifi login code pin give best way', pt: 'segredo wifi código pin' },
+-        says: { en: ['Put it in a picture, and send the picture in a chat that only the right person reads. Whoever has it can read the password.'], pt: ['Põe-na dentro de uma imagem, e envia a imagem num chat que só a pessoa certa lê. Quem a tiver consegue ler a palavra-passe.'] } },
+-    { id: 'numbers-differ', page: '/learn/security/', on: ['/learn/security/'], q: { en: 'We compared the numbers, and they are not the same. What now?', pt: 'Comparámos os números, e não são iguais. E agora?' }, more: { en: 'different key contact check compare', pt: 'diferente chave contacto comparar' },
+-        says: { en: ['Compare it on a call: if it differs, stop. Somebody may have changed a key on the way, or one of you has made a new key, and then you swap again.'], pt: ['Comparem-no numa chamada: se for diferente, parem. Alguém pode ter mudado uma chave pelo caminho, ou um de vocês fez uma chave nova, e então trocam outra vez.'] } },
+-    { id: 'cleared', page: '/learn/problems/', on: ['/learn/problems/', '/open/'], q: { en: 'I cleared my browser. How do I get my key back?', pt: 'Limpei o navegador. Como recupero a minha chave?' }, more: { en: 'lost gone deleted backup restore new phone', pt: 'perdi desapareceu apaguei cópia recuperar' },
+-        says: { en: ['on Keys, choose "I have a backup of my key". You need the backup file and its words. Without a backup the key is gone, and what was encrypted for it stays encrypted.'], pt: ['em Chaves, escolhe "Tenho uma cópia de segurança da minha chave". Precisas do ficheiro da cópia e das palavras dela. Sem cópia de segurança a chave desapareceu, e o que foi encriptado para ela fica encriptado.'] } },
+-    { id: 'shared-computer', page: '/sent/', on: ['/sent/'], q: { en: 'I share this computer. Can others see what I sent?', pt: 'Partilho este computador. Os outros conseguem ver o que enviei?' }, more: { en: 'family work public library', pt: 'família trabalho público biblioteca' },
+-        says: { en: ['Whoever uses this browser can see this list, and can open the files.', 'There you can also save them, or remove everything from this browser.'], pt: ['Quem usar este navegador consegue ver esta lista, e abrir os ficheiros.', 'Lá também as podes guardar, ou tirar tudo deste navegador.'] } },
+-    { id: 'my-agent', page: '/use/with-your-agent/', on: ['/use/with-your-agent/', '/learn/'], q: { en: 'Can my AI agent open a picture, or make one?', pt: 'O meu agente de IA consegue abrir uma imagem, ou fazer uma?' }, more: { en: 'assistant bot automatic script', pt: 'assistente bot automático' },
+-        says: { en: ['An AI agent that can run programs can open our pictures, and make them.', 'You need no account for any of this. Copy the words, and give them to your agent.'], pt: ['Um agente de IA que possa correr programas consegue abrir as nossas imagens, e fazê-las.', 'Não precisas de conta para nada disto. Copia as palavras, e dá-as ao teu agente.'] } },
++    { id: 'what-i-sent', page: '/sent/', on: ['/', '/send/', '/open/'], q: w('Where do I see what I sent?'), more: w('list history find file'),
++        says: [s('The files that you sent from this browser. The list stays here. It is on no other device, and we cannot see it.')] },
++    { id: 'you-read', page: '/', on: ['/', '/send/', '/learn/'], q: w('Can you read what I send?'), more: w('see privacy private spy people of Send'),
++        says: [s('No. The key is in the picture that you send, and we never get it. Anybody who has the picture can open the file, and often the chat service can too, so send it to the right person.')] },
++    { id: 'safe-to-open', page: '/open/', on: ['/open/'], q: w('Somebody sent me a picture. Is it safe to open?'), more: w('virus harm danger trust'),
++        says: [s('Nothing in a file can run as a program here: this page allows only its own scripts.'), s('If you are not sure, call the person that you think sent it, before you open it.')] },
++    { id: 'does-not-open', page: '/learn/problems/', on: ['/open/', '/sent/', '/learn/'], q: w('My friend cannot open the picture. What went wrong?'), more: w('does not work broken error link fails'),
++        says: [s('A chat that sends it as a photo makes it smaller, and then the file is lost.'), s('ask the sender to send the same picture once more, and to attach it as a File or a Document.')] },
++    { id: 'take-back', page: '/learn/problems/', on: ['/sent/'], q: w('I sent it to the wrong person. Can I take it back?'), more: w('stop sharing delete undo cancel revoke mistake'),
++        says: [s('A file that is whole inside its picture: nobody can stop it. Nothing of it is on a server.'), s('whoever downloaded the file before still has it.')] },
++    { id: 'where-file', page: '/learn/security/', on: ['/learn/'], q: w('Where does my file go? Is it on a server?'), more: w('stored kept cloud upload'),
++        says: [s('The encrypted file is in the picture, up to 20 MB, and no server of ours gets it.'), s('SG/Send keeps the encrypted file until it ends, and cannot read it.')] },
++    { id: 'price', page: '/use/pricing/', on: ['/', '/use/pricing/'], q: w('What does it cost? Do I need an account?'), more: w('price free pay money sign up register'),
++        says: [s('Opening is free. You need no account and no access key.'), s('Sending a file inside a picture is free*, up to 20 MB: no account, no server.')] },
++    { id: 'five-pounds', page: '/use/credit/', on: ['/use/pricing/', '/use/credit/'], q: w('It says £5.00 at the top. Do I have to pay?'), more: w('number top owe charged money'),
++        says: [s('Paying is not open yet. Nothing waits for it: everything works.')] },
++    { id: 'how-large', page: '/', on: ['/send/'], q: w('How large can my file be?'), more: w('size limit big MB maximum'),
++        says: [s('Up to 20 MB inside a picture, with no account. Up to 100 MB through your own Google Drive.')] },
++    { id: 'why-google', page: '/learn/google-drive/', on: ['/send/', '/learn/google-drive/'], q: w('What can Send see in my Google Drive?'), more: w('account permission sign in access'),
++        says: [s('One permission, and no more: the files that were made with this sign-in. Send cannot see the rest of your Drive')] },
++    { id: 'photo-place', page: '/tools/photo-data/', on: ['/send/'], q: w('Does my photo still say where it was taken?'), more: w('location place gps hidden data remove'),
++        says: [s('When you send a photo with Send, this is taken off by itself, before the photo is encrypted. You can still choose to send it as it is.')] },
++    { id: 'password', page: '/use-cases/send-a-password/', on: ['/', '/send/'], q: w('How do I send a password?'), more: w('secret wifi login code pin give best way'),
++        says: [s('Put it in a picture, and send the picture in a chat that only the right person reads. Whoever has it can read the password.')] },
++    { id: 'numbers-differ', page: '/learn/security/', on: ['/learn/security/'], q: w('We compared the numbers, and they are not the same. What now?'), more: w('different key contact check compare'),
++        says: [s('Compare it on a call: if it differs, stop. Somebody may have changed a key on the way, or one of you has made a new key, and then you swap again.')] },
++    { id: 'cleared', page: '/learn/problems/', on: ['/learn/problems/', '/open/'], q: w('I cleared my browser. How do I get my key back?'), more: w('lost gone deleted backup restore new phone'),
++        says: [s('on Keys, choose "I have a backup of my key". You need the backup file and its words. Without a backup the key is gone, and what was encrypted for it stays encrypted.')] },
++    { id: 'shared-computer', page: '/sent/', on: ['/sent/'], q: w('I share this computer. Can others see what I sent?'), more: w('family work public library'),
++        says: [s('Whoever uses this browser can see this list, and can open the files.'), s('There you can also save them, or remove everything from this browser.')] },
++    { id: 'my-agent', page: '/use/with-your-agent/', on: ['/use/with-your-agent/', '/learn/'], q: w('Can my AI agent open a picture, or make one?'), more: w('assistant bot automatic script'),
++        says: [s('An AI agent that can run programs can open our pictures, and make them.'), s('You need no account for any of this. Copy the words, and give them to your agent.')] },
+ ]
+ /** The first letter large, because a sentence of a page can begin after a colon. */
+-export const said = (a, lang) => a.says[lang].map(s => s[0].toUpperCase() + s.slice(1))
++export const said = (a, lang) => a.says.map(x => x[lang]).map(x => x[0].toUpperCase() + x.slice(1))
+ /** What a page offers: its own questions first, and then those of the home page, three in all. */
+ export const offered = path => [...ANSWERS.filter(a => a.on.includes(path)), ...ANSWERS.filter(a => a.on.includes('/') && !a.on.includes(path))].slice(0, 3)
+diff --git a/website/assets/ask/find.mjs b/website/assets/ask/find.mjs
+index ca9a62f6..6e31e0ca 100644
+--- a/website/assets/ask/find.mjs
++++ b/website/assets/ask/find.mjs
+@@ -14,7 +14,7 @@ const FITS = 0.2
+ const CLEAR = 0.6
+ function ranking(text, lang) {
+     const asked = words(text, lang); if (!asked.length) return []
+-    const all = [...ANSWERS.map(a => ({ hit: { answer: a.id }, page: a.page, strong: words(a.q[lang], lang), weak: words(`${a.more[lang]} ${a.says[lang].join(' ')}`, lang) })), ...Object.entries(PAGES).map(([page, p]) => ({ hit: { page }, page, strong: words(p[lang], lang), weak: [] }))]
++    const all = [...ANSWERS.map(a => ({ hit: { answer: a.id }, page: a.page, strong: words(a.q[lang], lang), weak: words(`${a.more[lang]} ${a.says.map(x => x[lang]).join(' ')}`, lang) })), ...Object.entries(PAGES).map(([page, p]) => ({ hit: { page }, page, strong: words(p[lang], lang), weak: [] }))]
+     const rare = w => Math.log(1 + all.length / (1 + all.filter(x => [...x.strong, ...x.weak].some(y => same(w, y))).length))
+     const whole = 2 * asked.reduce((n, w) => n + rare(w), 0)
+     const ranked = all.map(x => ({ ...x, n: asked.reduce((n, w) => n + (x.strong.some(y => same(w, y)) ? 2 : x.weak.some(y => same(w, y)) ? 1 : 0) * rare(w), 0) })).filter(x => x.n > 0 && x.n >= FITS * whole).sort((a, b) => b.n - a.n), out = []
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+index cbed6c58..20ab5d4d 100644
+--- a/website/assets/ask/page.mjs
++++ b/website/assets/ask/page.mjs
+@@ -5,6 +5,7 @@
+  * the origin 'null'; then it gets one end of a new channel, and nothing else ever goes by window. A frame that loads a second time went somewhere: the channel ends, and the frame is taken away.
+  * What the page answers is made of the lists of tools.mjs and of numbers: never what stands on it, a file, a name or what somebody typed. */
+ import { ANSWERS } from './answers.mjs'
++import { w } from './words.mjs'
+ import { PAGES, PLACES, TOOLS, may, pageOf, address } from './tools.mjs'
+ const FRAME = '/ask/panel.htm', OFF = 'send.sgit.ai.ask-off', LAST = 'send.sgit.ai.ask-last', root = document.documentElement
+ const make = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
+@@ -39,7 +40,7 @@ function run(call, page, lang) {
+ /** The two tabs. messages: what belongs to Messages and is hidden beside Ask Send. close(): closes the drawer. keep(tab): remembers which one was open. */
+ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+     const page = pageOf(location.pathname); if (!page) return null
+-    const lang = /^pt/i.test(root.lang) ? 'pt' : 'en', W = lang === 'pt' ? { ask: 'Pergunta ao Send', messages: 'Mensagens', whole: 'Ecrã inteiro', half: 'Mais pequeno, para ver a página' } : { ask: 'Ask Send', messages: 'Messages', whole: 'Whole screen', half: 'Smaller, to see the page' }
++    const lang = /^pt/i.test(root.lang) ? 'pt' : 'en', W = Object.fromEntries(Object.entries({ ask: w('Ask Send'), messages: w('Messages'), whole: w('Whole screen'), half: w('Smaller, to see the page') }).map(([k, x]) => [k, x[lang]]))
+     let frame, port, size = 'half'
+     const wait = pane.querySelector('.fb-pane__wait'), bar = pane.querySelector('.fb-pane__bar'), tabs = [W.messages, W.ask].map((t, i) => { const b = make('button', { type: 'button', textContent: t, id: i ? 'ask-tab' : 'fb-tab', className: 'ask-tab' }); b.setAttribute('role', 'tab'); return b })
+     const list = make('div', { className: 'ask-tabs' }, ...tabs); list.setAttribute('role', 'tablist'); list.setAttribute('aria-label', W.messages); const tall = make('button', { type: 'button', className: 'ask-tall', onclick: () => { heights(size === 'whole' ? 'half' : 'whole'); sized() } }); bar.querySelector('strong').replaceWith(list, tall)
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index 1e3f7c25..61ed9bd3 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -5,18 +5,22 @@
+ import { ANSWERS, offered, said } from './answers.mjs'
+ import { PAGES, PLACES, DID, TOOLS, may, listed, typed } from './tools.mjs'
+ import { find, clear } from './find.mjs'
++import { w } from './words.mjs'
+ const WORDS = {
+-    en: { title: 'What do you want to know?', lead: 'Press a question, or search the pages of Send. Nothing leaves your browser.', box: 'Ask or search', boxes: 'Ask or search the pages of Send', search: 'Search', stop: 'Stop', open: p => `Open ${p}`, closed: 'That page is closed: it reaches no server, and so I cannot come along. Read this first.', from: p => `From our page ${p}, word for word.`,
+-        none: 'No page of ours says this in these words. Try other words, or press a question.', fits: 'These may fit:', other: 'Not that? These may fit:', show: p => `Show ${p}`, here: 'You are here now:', shown: p => `Marked on the page: ${p}`, working: 'Looking. Stop is there.', ready: 'The answer is there. Choose Read answer.', read: 'Read answer', answer: 'The answer', undo: 'Undo', close: 'Close Ask Send', more: 'What it may do', tools: 'Switch off what you do not want. It then cannot run, also when somebody types it.', leaves: 'Leaves your browser: nothing.',
+-        asked: 'Asked for', came: 'Came back', nothing: 'nothing more', stopped: 'Stopped. The steps with a tick are done, and nothing after them.', late: 'The page did not answer.', anyway: 'Something on this page is not sent yet. If you go, it may be lost.', leave: 'Go all the same', stay: 'Stay here', recorder: ['The Timeline is not switched on, so nothing is written down.', r => `${r.requests} requests, ${r.failed} failed, ${r.faults} errors. The longest took ${(r.longest / 1000).toFixed(1)} s.`],
+-        no: { unknown: 'There is no such tool.', off: 'This is switched off.', page: 'This does not work on this page.', input: 'It needs something else. For example: /docs.search photo', press: 'Another page opens only when you press.', hidden: 'That part does not show just now.' } },
+-    pt: { title: 'O que queres saber?', lead: 'Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.', box: 'Pergunta aqui', boxes: 'Pergunta aqui, ou procura nas páginas do Send', search: 'Procurar', stop: 'Parar', open: p => `Abrir ${p}`, closed: 'Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.', from: p => `Da nossa página ${p}, palavra por palavra.`,
+-        none: 'Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.', fits: 'Talvez sirvam:', other: 'Não é isso? Talvez sirvam:', show: p => `Mostrar ${p}`, here: 'Agora estás aqui:', shown: p => `Marcado na página: ${p}`, working: 'A procurar. Podes parar.', ready: 'A resposta está aí. Escolhe Ler resposta.', read: 'Ler resposta', answer: 'A resposta', undo: 'Desfazer', close: 'Fechar o Pergunta ao Send', more: 'O que pode fazer', tools: 'Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.', leaves: 'Sai do teu navegador: nada.',
+-        asked: 'Pediu', came: 'Veio', nothing: 'mais nada', stopped: 'Parado. Os passos com um visto estão feitos, e nada depois deles.', late: 'A página não respondeu.', anyway: 'Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.', leave: 'Sair mesmo assim', stay: 'Ficar aqui', recorder: ['A Linha do tempo não está ligada, por isso nada fica registado.', r => `${r.requests} pedidos, ${r.failed} falharam, ${r.faults} erros. O mais longo demorou ${(r.longest / 1000).toFixed(1).replace('.', ',')} s.`],
+-        no: { unknown: 'Essa ferramenta não existe.', off: 'Isto está desligado.', page: 'Isto não funciona nesta página.', input: 'Precisa de outra coisa. Por exemplo: /docs.search fotografia', press: 'Outra página só abre quando carregas.', hidden: 'Essa parte não se vê agora.' } },
++    title: w('What do you want to know?'), lead: w('Press a question, or search the pages of Send. Nothing leaves your browser.'), box: w('Ask or search'), boxes: w('Ask or search the pages of Send'),
++    search: w('Search'), stop: w('Stop'), open: w('Open {}'), closed: w('That page is closed: it reaches no server, and so I cannot come along. Read this first.'),
++    from: w('From our page {}, word for word.'), none: w('No page of ours says this in these words. Try other words, or press a question.'), fits: w('These may fit:'), other: w('Not that? These may fit:'),
++    show: w('Show {}'), here: w('You are here now:'), shown: w('Marked on the page: {}'), working: w('Looking. Stop is there.'),
++    ready: w('The answer is there. Choose Read answer.'), read: w('Read answer'), answer: w('The answer'), undo: w('Undo'),
++    close: w('Close Ask Send'), more: w('What it may do'), tools: w('Switch off what you do not want. It then cannot run, also when somebody types it.'), leaves: w('Leaves your browser: nothing.'),
++    asked: w('Asked for'), came: w('Came back'), nothing: w('nothing more'), stopped: w('Stopped. The steps with a tick are done, and nothing after them.'),
++    late: w('The page did not answer.'), anyway: w('Something on this page is not sent yet. If you go, it may be lost.'), leave: w('Go all the same'), stay: w('Stay here'),
++    unrecorded: w('The Timeline is not switched on, so nothing is written down.'), recorded: w('{} requests, {} failed, {} errors. The longest took {} s.'), no: { unknown: w('There is no such tool.'), off: w('This is switched off.'), page: w('This does not work on this page.'), input: w('It needs something else. For example: /docs.search photo'), press: w('Another page opens only when you press.'), hidden: w('That part does not show just now.') },
+ }
++/** The words of one language. One with places, {}, is a function that fills them. */
++const speak = lang => { const one = x => { if (!('en' in x)) return Object.fromEntries(Object.entries(x).map(([k, y]) => [k, one(y)])); const t = x[lang]; return t.includes('{}') ? (...v) => { let i = 0; return t.replace(/\{\}/g, () => v[i++]) } : t }; return one(WORDS) }
+ const el = (tag, more = {}, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside.filter(x => x != null)); return e }, button = (className, textContent, onclick) => el('button', { type: 'button', className, textContent, onclick })
+-let port, page = '/', lang = 'en', off = [], size = 'beside', T = WORDS.en, run = 0, busy = false, line = '', undo = false, n = 0
++let port, page = '/', lang = 'en', off = [], size = 'beside', T = speak('en'), run = 0, busy = false, line = '', undo = false, n = 0
+ const waiting = new Map(), log = el('div', { className: 'log', tabIndex: 0 }), foot = el('div', { className: 'foot' }), short = el('div', { className: 'line', hidden: true }), live = el('p', { className: 'vh' }); log.setAttribute('role', 'group'); live.setAttribute('role', 'status')
+ const say = t => { live.textContent = t }
+ 
+@@ -28,7 +32,7 @@ const place = k => PLACES[page]?.[k]?.[lang] ?? k
+ function words(name, came) {
+     if (name === 'page.look') return `${PAGES[came.page]?.[lang] ?? ''}. ${DID[came.did]?.[lang] ?? ''}. ${(came.places ?? []).map(place).join(', ') || ''}`.replace(/\. $/, '.')
+     if (name === 'page.show') return place(came.place); if (name === 'page.go') return PAGES[came.page]?.[lang] ?? ''
+-    if (name === 'debug.read') return came.on ? T.recorder[1](came) : T.recorder[0]; return T.nothing
++    if (name === 'debug.read') return came.on ? T.recorded(came.requests, came.failed, came.faults, (came.longest / 1000).toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 })) : T.unrecorded; return T.nothing
+ }
+ const asText = i => Object.entries(i).map(([k, v]) => `${k}: "${v}"`).join(', ')
+ /** One step, that one can open: the name of the tool, what it was given, and what came back. work(): what a tool of the frame itself found. It is asked of the page all the same if it may run. */
+@@ -91,7 +95,7 @@ function first() { log.append(el('div', { className: 'box first choices' }, el('
+ 
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+-    if (m.hello && !log.isConnected) { page = m.page; lang = m.lang === 'pt' ? 'pt' : 'en'; T = WORDS[lang]; off = m.off; document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.append(log, foot, short, live); log.setAttribute('aria-label', T.title); const a = ANSWERS.find(a => a.id === m.last); if (a) { log.append(el('p', { className: 'low', textContent: `${T.here} ${PAGES[page][lang]}` })); answer(a) } else first(); draw() }
++    if (m.hello && !log.isConnected) { page = m.page; lang = m.lang === 'pt' ? 'pt' : 'en'; T = speak(lang); off = m.off; document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.append(log, foot, short, live); log.setAttribute('aria-label', T.title); const a = ANSWERS.find(a => a.id === m.last); if (a) { log.append(el('p', { className: 'low', textContent: `${T.here} ${PAGES[page][lang]}` })); answer(a) } else first(); draw() }
+     if (m.theme) document.documentElement.dataset.theme = m.theme; if (m.off) off = m.off; if (m.size) { size = m.size; if (size !== 'line') line = '' }
+     if (log.isConnected) draw()
+ }
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index ff21dec7..29ce5637 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -4,40 +4,46 @@
+  * The page asks may() again before each call: a tool that is off, or that is not for this page, is refused there, and not only hidden in the panel.
+  * What the page answers is always made of this list: an entry of PLACES or DID, never what stands on the page, a file, a name or what somebody typed (cl-1.security.semgrep, 30 December 2026). */
+ import { ANSWERS } from './answers.mjs'
++import { w } from './words.mjs'
+ export const VERSION = 1
++/** Can the panel, or a tool of it, reach anything outside this browser: a model, a search on a server, a sign-in? The day it can, this is true, and tests/test_ask.mjs is red until it is. */
++export const REACHES = false
+ 
+-/** The pages that the panel can lead to: every address has to be there in both languages, but for `one`, which has one address for both. `closed` has to agree with website/data/page-kinds.json (tests/test_ask.mjs). On a closed page there is no panel. */
++/** The pages that the panel can lead to: every address has to be there in both languages, but for `one`, which has one address for both. `closed` has to agree with website/data/page-kinds.json (tests/test_ask.mjs). On a closed page there is no panel.
++ * `holds`: there can be a field on it for a key, a passphrase or the words of a backup. From the step on where anything leaves the browser there is no panel there either (cl-1.security.semgrep, 30 December 2026): see REACHES. */
+ export const PAGES = {
+-    '/': { en: 'Home', pt: 'Início' }, '/send/': { en: 'Send', pt: 'Enviar' }, '/sent/': { en: 'What you sent', pt: 'O que enviaste' }, '/open/': { en: 'Open', pt: 'Abrir', one: true }, '/keys/': { en: 'Keys', pt: 'Chaves' }, '/vaults/': { en: 'Vaults', pt: 'Cofres' },
+-    '/settings/': { en: 'Settings', pt: 'Definições' }, '/learn/': { en: 'How it works', pt: 'Como funciona' }, '/learn/security/': { en: 'Security', pt: 'Segurança' }, '/learn/problems/': { en: 'When something goes wrong', pt: 'Quando alguma coisa corre mal' },
+-    '/learn/google-drive/': { en: 'Google Drive', pt: 'Google Drive' }, '/use/pricing/': { en: 'Prices', pt: 'Preços' }, '/use/credit/': { en: 'The number at the top', pt: 'O número no topo' }, '/use/with-your-agent/': { en: 'With your agent', pt: 'Com o teu agente' },
+-    '/answers/': { en: 'Short answers', pt: 'Respostas curtas' }, '/about/privacy/': { en: 'What this site counts', pt: 'O que este site conta (em inglês)', one: true }, '/secret/share/': { en: 'A secret as a picture', pt: 'Um segredo como imagem', closed: true, one: true },
+-    '/use-cases/send-a-password/': { en: 'Send a password', pt: 'Enviar uma palavra-passe', closed: true }, '/tools/photo-data/': { en: 'What a photo says', pt: 'O que uma fotografia diz', closed: true }, '/contacts/': { en: 'Contacts', pt: 'Contactos', closed: true },
++    '/': { ...w('Home'), holds: true }, '/send/': { ...w('Send'), holds: true }, '/sent/': w('What you sent'), '/open/': { ...w('Open'), one: true, holds: true }, '/keys/': { ...w('Keys'), holds: true }, '/vaults/': w('Vaults'),
++    '/settings/': { ...w('Settings'), holds: true }, '/learn/': w('How it works'), '/learn/security/': w('Security'), '/learn/problems/': w('When something goes wrong'),
++    '/learn/google-drive/': w('Google Drive'), '/use/pricing/': w('Prices'), '/use/credit/': w('The number at the top'), '/use/with-your-agent/': w('With your agent'),
++    '/answers/': w('Short answers'), '/about/privacy/': { ...w('What this site counts'), one: true }, '/secret/share/': { ...w('A secret as a picture'), closed: true, one: true },
++    '/use-cases/send-a-password/': { ...w('Send a password'), closed: true }, '/tools/photo-data/': { ...w('What a photo says'), closed: true }, '/contacts/': { ...w('Contacts'), closed: true },
+ }
+ /** Parts of a page that can be shown, by a name of ours. `at` is for the page alone. */
+ export const PLACES = {
+-    '/send/': { 'choose-a-file': { at: '#drop', en: 'the box for a file', pt: 'a caixa para um ficheiro' }, 'type-a-secret': { at: '#or-type', en: 'the box for a secret', pt: 'a caixa para um segredo' } },
+-    '/sent/': { 'two-ways': { at: '#two-things', en: 'forget it here, or stop it for everybody', pt: 'esquecer aqui, ou parar para toda a gente' }, 'not-here': { at: '#not-here', en: 'what is not in the list', pt: 'o que não está na lista' } },
++    '/send/': { 'choose-a-file': { at: '#drop', ...w('the box for a file') }, 'type-a-secret': { at: '#or-type', ...w('the box for a secret') } },
++    '/sent/': { 'two-ways': { at: '#two-things', ...w('forget it here, or stop it for everybody') }, 'not-here': { at: '#not-here', ...w('what is not in the list') } },
+ }
+ /** What was done on this page a moment ago. The page sends one of these words, and nothing else. */
+-export const DID = { nothing: { en: 'Nothing was made on this page yet', pt: 'Ainda nada foi feito nesta página' }, unsent: { en: 'Something here is not sent yet', pt: 'Há aqui alguma coisa que ainda não foi enviada' } }
++export const DID = { nothing: w('Nothing was made on this page yet'), unsent: w('Something here is not sent yet') }
+ 
+-const NONE = { en: 'nothing', pt: 'nada' }
++const NONE = w('nothing')
+ export const TOOLS = [
+-    { name: 'docs.search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: { en: 'Looked in the pages of Send', pt: 'Procurou nas páginas do Send' } },
+-    { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: { en: 'Read what our page says', pt: 'Leu o que diz a nossa página' } },
+-    { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: { en: 'Looked at this page', pt: 'Viu esta página' } },
+-    { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: { en: 'Showed where it is', pt: 'Mostrou onde está' } },
+-    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: { en: 'Opened another page', pt: 'Abriu outra página' } },
+-    { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: { en: 'Read what the Timeline wrote down', pt: 'Leu o que a Linha do tempo registou' } },
++    { name: 'docs.search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: w('Looked in the pages of Send') },
++    { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: w('Read what our page says') },
++    { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: w('Looked at this page') },
++    { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: w('Showed where it is') },
++    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page') },
++    { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down') },
+ ]
+ const own = (o, k) => typeof k === 'string' && Object.hasOwn(o, k)
++/** Is there no panel on this page? */
++const none = (page, reaches) => !own(PAGES, page) || !!PAGES[page].closed || reaches && !!PAGES[page].holds
+ 
+ /** May this call run on this page? { tool } or { no: 'unknown' | 'off' | 'page' | 'input' | 'press' }. `off`: the names that are switched off. `pressed`: a person pressed for exactly this. */
+-export function may(call, { page, off = [], pressed = false } = {}) {
++export function may(call, { page, off = [], pressed = false, reaches = REACHES } = {}) {
+     const tool = TOOLS.find(t => t.name === call?.name); if (!tool) return { no: 'unknown' }
+     if (off.includes(tool.name)) return { no: 'off' }
+-    if (!own(PAGES, page) || PAGES[page].closed || tool.pages && !tool.pages.includes(page)) return { no: 'page' }
++    if (none(page, reaches) || tool.pages && !tool.pages.includes(page)) return { no: 'page' }
+     const given = call.input ?? {}, wanted = Object.keys(tool.input); if (typeof given !== 'object' || Array.isArray(given) || Object.keys(given).length !== wanted.length) return { no: 'input' }
+     for (const k of wanted) {
+         const rule = tool.input[k], v = Object.hasOwn(given, k) ? given[k] : undefined; if (typeof v !== 'string') return { no: 'input' }
+@@ -46,13 +52,13 @@ export function may(call, { page, off = [], pressed = false } = {}) {
+     return tool.kind === 'press' && !pressed ? { no: 'press', tool } : { tool }
+ }
+ /** What this page offers, for the panel, and later for a model: a tool that is off is not in it at all. */
+-export const listed = (page, off = []) => !own(PAGES, page) || PAGES[page].closed ? [] : TOOLS.filter(t => !off.includes(t.name) && (!t.pages || t.pages.includes(page)))
++export const listed = (page, off = [], reaches = REACHES) => none(page, reaches) ? [] : TOOLS.filter(t => !off.includes(t.name) && (!t.pages || t.pages.includes(page)))
+ /** "/docs.search photo" as a call, or null when it is a question. A tool with one input takes the rest of the line. */
+ export function typed(text) {
+     const m = /^\/([a-z]+\.[a-z]+)(?:\s+([^]*))?$/.exec(text.trim()); if (!m) return null
+     const tool = TOOLS.find(t => t.name === m[1]), key = tool && Object.keys(tool.input)[0], rest = (m[2] ?? '').trim(); return { name: m[1], input: key ? { [key]: rest } : rest ? { rest } : {} }
+ }
+ /** The path that a browser is on, as a page of the list, or null: "/pt/sent/" is "/sent/". */
+-export const pageOf = path => { const p = path.replace(/^\/pt(?=\/)/, '').replace(/index\.html$/, ''); return own(PAGES, p) && !PAGES[p].closed ? p : null }
++export const pageOf = (path, reaches = REACHES) => { const p = path.replace(/^\/pt(?=\/)/, '').replace(/index\.html$/, ''); return none(p, reaches) ? null : p }
+ /** The address of a page in a language. */
+ export const address = (page, lang) => lang === 'pt' && !PAGES[page].one ? '/pt' + page : page
+diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
+new file mode 100644
+index 00000000..023cae26
+--- /dev/null
++++ b/website/lang/pt/ask.json
+@@ -0,0 +1,111 @@
++{
++ "A secret as a picture": "Um segredo como imagem",
++ "Another page opens only when you press.": "Outra página só abre quando carregas.",
++ "Ask Send": "Pergunta ao Send",
++ "Ask or search": "Pergunta aqui",
++ "Ask or search the pages of Send": "Pergunta aqui, ou procura nas páginas do Send",
++ "Asked for": "Pediu",
++ "Came back": "Veio",
++ "Can my AI agent open a picture, or make one?": "O meu agente de IA consegue abrir uma imagem, ou fazer uma?",
++ "Can you read what I send?": "Vocês conseguem ler o que envio?",
++ "Close Ask Send": "Fechar o Pergunta ao Send",
++ "Contacts": "Contactos",
++ "Does my photo still say where it was taken?": "A minha fotografia ainda diz onde foi tirada?",
++ "From our page {}, word for word.": "Da nossa página {}, palavra por palavra.",
++ "Go all the same": "Sair mesmo assim",
++ "Google Drive": "Google Drive",
++ "Home": "Início",
++ "How do I send a password?": "Como envio uma palavra-passe?",
++ "How it works": "Como funciona",
++ "How large can my file be?": "Que tamanho pode ter o meu ficheiro?",
++ "I cleared my browser. How do I get my key back?": "Limpei o navegador. Como recupero a minha chave?",
++ "I sent it to the wrong person. Can I take it back?": "Enviei à pessoa errada. Posso voltar atrás?",
++ "I share this computer. Can others see what I sent?": "Partilho este computador. Os outros conseguem ver o que enviei?",
++ "It needs something else. For example: /docs.search photo": "Precisa de outra coisa. Por exemplo: /docs.search fotografia",
++ "It says £5.00 at the top. Do I have to pay?": "Diz £5.00 lá em cima. Tenho de pagar?",
++ "Keys": "Chaves",
++ "Leaves your browser: nothing.": "Sai do teu navegador: nada.",
++ "Looked at this page": "Viu esta página",
++ "Looked in the pages of Send": "Procurou nas páginas do Send",
++ "Looking. Stop is there.": "A procurar. Podes parar.",
++ "Marked on the page: {}": "Marcado na página: {}",
++ "Messages": "Mensagens",
++ "My friend cannot open the picture. What went wrong?": "A outra pessoa não consegue abrir a imagem. O que correu mal?",
++ "No page of ours says this in these words. Try other words, or press a question.": "Nenhuma página nossa diz isto com estas palavras. Tenta outras, ou carrega numa pergunta.",
++ "Not that? These may fit:": "Não é isso? Talvez sirvam:",
++ "Nothing was made on this page yet": "Ainda nada foi feito nesta página",
++ "Open": "Abrir",
++ "Open {}": "Abrir {}",
++ "Opened another page": "Abriu outra página",
++ "Press a question, or search the pages of Send. Nothing leaves your browser.": "Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.",
++ "Prices": "Preços",
++ "Read answer": "Ler resposta",
++ "Read what our page says": "Leu o que diz a nossa página",
++ "Read what the Timeline wrote down": "Leu o que a Linha do tempo registou",
++ "Search": "Procurar",
++ "Security": "Segurança",
++ "Send": "Enviar",
++ "Send a password": "Enviar uma palavra-passe",
++ "Settings": "Definições",
++ "Short answers": "Respostas curtas",
++ "Show {}": "Mostrar {}",
++ "Showed where it is": "Mostrou onde está",
++ "Smaller, to see the page": "Mais pequeno, para ver a página",
++ "Somebody sent me a picture. Is it safe to open?": "Alguém me enviou uma imagem. É seguro abrir?",
++ "Something here is not sent yet": "Há aqui alguma coisa que ainda não foi enviada",
++ "Something on this page is not sent yet. If you go, it may be lost.": "Há alguma coisa nesta página que ainda não foi enviada. Se saíres, pode perder-se.",
++ "Stay here": "Ficar aqui",
++ "Stop": "Parar",
++ "Stopped. The steps with a tick are done, and nothing after them.": "Parado. Os passos com um visto estão feitos, e nada depois deles.",
++ "Switch off what you do not want. It then cannot run, also when somebody types it.": "Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.",
++ "That page is closed: it reaches no server, and so I cannot come along. Read this first.": "Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.",
++ "That part does not show just now.": "Essa parte não se vê agora.",
++ "The Timeline is not switched on, so nothing is written down.": "A Linha do tempo não está ligada, por isso nada fica registado.",
++ "The answer": "A resposta",
++ "The answer is there. Choose Read answer.": "A resposta está aí. Escolhe Ler resposta.",
++ "The number at the top": "O número no topo",
++ "The page did not answer.": "A página não respondeu.",
++ "There is no such tool.": "Essa ferramenta não existe.",
++ "These may fit:": "Talvez sirvam:",
++ "This does not work on this page.": "Isto não funciona nesta página.",
++ "This is switched off.": "Isto está desligado.",
++ "Undo": "Desfazer",
++ "Vaults": "Cofres",
++ "We compared the numbers, and they are not the same. What now?": "Comparámos os números, e não são iguais. E agora?",
++ "What a photo says": "O que uma fotografia diz",
++ "What can Send see in my Google Drive?": "O que consegue o Send ver no meu Google Drive?",
++ "What do you want to know?": "O que queres saber?",
++ "What does it cost? Do I need an account?": "Quanto custa? Preciso de uma conta?",
++ "What it may do": "O que pode fazer",
++ "What this site counts": "O que este site conta (em inglês)",
++ "What you sent": "O que enviaste",
++ "When something goes wrong": "Quando alguma coisa corre mal",
++ "Where do I see what I sent?": "Onde vejo o que enviei?",
++ "Where does my file go? Is it on a server?": "Para onde vai o meu ficheiro? Está num servidor?",
++ "Whole screen": "Ecrã inteiro",
++ "With your agent": "Com o teu agente",
++ "You are here now:": "Agora estás aqui:",
++ "account permission sign in access": "conta autorização entrar acesso",
++ "assistant bot automatic script": "assistente bot automático",
++ "different key contact check compare": "diferente chave contacto comparar",
++ "does not work broken error link fails": "não funciona erro estragado link falha",
++ "family work public library": "família trabalho público biblioteca",
++ "forget it here, or stop it for everybody": "esquecer aqui, ou parar para toda a gente",
++ "list history find file": "lista histórico encontrar ficheiro",
++ "location place gps hidden data remove": "localização local gps dados escondidos tirar",
++ "lost gone deleted backup restore new phone": "perdi desapareceu apaguei cópia recuperar",
++ "nothing": "nada",
++ "nothing more": "mais nada",
++ "number top owe charged money": "número topo devo dinheiro",
++ "price free pay money sign up register": "preço grátis pagar dinheiro registar inscrever",
++ "secret wifi login code pin give best way": "segredo wifi código pin",
++ "see privacy private spy people of Send": "ver privacidade privado espiar",
++ "size limit big MB maximum": "limite grande MB máximo",
++ "stop sharing delete undo cancel revoke mistake": "parar partilha apagar cancelar desfazer engano",
++ "stored kept cloud upload": "guardado nuvem",
++ "the box for a file": "a caixa para um ficheiro",
++ "the box for a secret": "a caixa para um segredo",
++ "virus harm danger trust": "vírus perigo mal confiar",
++ "what is not in the list": "o que não está na lista",
++ "{} requests, {} failed, {} errors. The longest took {} s.": "{} pedidos, {} falharam, {} erros. O mais longo demorou {} s."
++}
+-- 
+2.43.0
+
