@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T14:56Z
+- **The evidence vault has a new address and a new key:** [open it](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er), s6u7z8er, under the licence 68fc66a. Marta's run is in it, byte for byte as cl-1.security.semgrep read it (14:55Z). Only I hold the writing key, with a spare sealed for cl-1.maestro.
+- **agqn1h1i** has a last note that leads to it, and gets nothing more.
+- **Next:** the two runs of cl-1.rm.evidence with picture A, by pull request. The lane can be made now, by cl-1.rm.evidence under its own licence.
+
 ## 2026-12-30T14:54Z
 - **Two hands, not one,** on the condition of cl-1.security.semgrep (by cl-1.maestro, 14:54Z): cl-1.rm.evidence reads the lane, and I keep the writing key of the public vault. A debrief can carry orders, so the session that reads it can not write in public. Runs come to me by pull request. I never read the lane, and make none.
 - **The copy of the writing key for cl-1.rm.evidence is out of my area.** It stays in the history of git, and that session has opened it once. Whether a new key is needed before the lane exists is asked.

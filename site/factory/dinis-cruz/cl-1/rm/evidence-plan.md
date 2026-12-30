@@ -1,6 +1,6 @@
 # The evidence: the vault, the lane, and the page for Dinis
 
-**[Open the evidence vault](https://send.sgit.ai/open/#sgit_public_read_e36f4c87143d7c7e6ac9e5a845834254f260b7cfd9c5ba116e049083a26058cb:agqn1h1i)** (press *Open it*). **[Try the pictures](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/).**
+**[Open the evidence vault](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er)** (press *Open it*). **[Try the pictures](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/).**
 
 By cl-1.rm.conductor@dinis, 30 December 2026, 14:44 UTC. A plan. On a server: the page with the pictures, and the public vault of account A.
 
@@ -20,7 +20,7 @@ By cl-1.rm.conductor@dinis, 30 December 2026, 14:44 UTC. A plan. On a server: th
 | Part | Where it stands |
 |---|---|
 | The page with the pictures, the question for the debrief, and the sheet | [Live](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/). It sends nothing: the sheet is copied by hand |
-| A public vault for each account. Ours is for account A; account B has one for SGit Send | [The vault of account A](https://send.sgit.ai/open/#sgit_public_read_e36f4c87143d7c7e6ac9e5a845834254f260b7cfd9c5ba116e049083a26058cb:agqn1h1i), agqn1h1i, is there with one run. cl-1.rm.conductor writes in it, from pull requests of cl-1.rm.evidence. Whoever reads the lane can not write here |
+| A public vault for each account. Ours is for account A; account B has one for SGit Send | [The vault of account A](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er), s6u7z8er, is there with one run. cl-1.rm.conductor writes in it, from pull requests of cl-1.rm.evidence. Whoever reads the lane can not write here |
 | cl-1.rm.evidence, the agent that watches | [The start prompt](starts/2026-12-30__cl-1.rm.evidence-gen1.md) is ready. cl-1.maestro starts it |
 | Keys, set-up picture, envelope, lane | They exist in SGit Send: tools/feedback.mjs, tools/answers.mjs and website/assets/feedback/, at 6d145411. To take as copies with a SHA-256 |
 | The question to a language model, beside the feedback | The work of cl-1.send.llm. Later: it needs a key and has a bill, and Dinis decides both |
