@@ -1,0 +1,72 @@
+From f037ef6a5fef0c1f20a4cd80e4a9490fa66b358f Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 12:28:11 +0000
+Subject: [PATCH] After "Remove everything", a late part of the page that asks
+ for the keys is no fault
+
+/keys/ draws the card for swapping keys with code that comes on its own (swap.js). On a busy
+machine it asked for the keys when all was removed already, and got an error that nobody
+waited for. It stood in the console and stopped the deploy of v0.2.60 once. Now it gets no
+answer: the page is over. The new test in test_device.mjs holds swap.js back until all is
+removed, and is red without the change.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_device.mjs          | 7 ++++++-
+ website/assets/app/keystore.js | 8 +++++---
+ 2 files changed, 11 insertions(+), 4 deletions(-)
+
+diff --git a/tests/test_device.mjs b/tests/test_device.mjs
+index f8e7d399c..e8d259b35 100644
+--- a/tests/test_device.mjs
++++ b/tests/test_device.mjs
+@@ -58,7 +58,12 @@ test('on a phone: it asks, "Keep it" keeps all of it, and two presses remove it'
+     await page.tap('#remove-no'); assert.equal(await page.locator('#device-ask > *').count(), 0); assert.ok((await stored(v)).local.includes('send.sgit.ai.keyring.v1')); assert.equal(await page.evaluate(() => document.activeElement.id), 'remove-all')
+     await page.tap('#remove-all'); await page.tap('#remove-yes'); await page.waitForSelector('#removed', { timeout: WAIT }); assert.deepEqual(await stored(v), NOTHING); assert.deepEqual(v.faults, [])
+     // a part of the page that is still busy asks for the keys after that: it gets none, and makes no new place for them
+-    assert.deepEqual(await page.evaluate(async () => { const { myKeys, contacts } = await import('/assets/app/keystore.js'); return Promise.all([myKeys, contacts].map(p => p.list().then(() => 'a list', e => e.code))) }), ['ESTORE', 'ESTORE']); assert.deepEqual(await stored(v), NOTHING)
++    assert.deepEqual(await page.evaluate(async () => { const { myKeys, contacts } = await import('/assets/app/keystore.js'); return Promise.all([myKeys, contacts].map(p => Promise.race([p.list().then(() => 'a list', e => e.code), new Promise(ok => setTimeout(ok, 500, 'nothing'))]))) }), ['nothing', 'nothing']); assert.deepEqual(await stored(v), NOTHING)
++})
++test('a part of the page that comes late asks for the keys when everything is removed already: it gets none, makes no place for them, and is no fault of the page', async () => {
++    const v = await visitor(), { page } = v; let late; const come = new Promise(ok => { late = ok }); await v.context.route('**/app/swap.js', async r => { await come; await r.continue() })
++    await go(page, '/keys/'); await page.click('#make-key'); await page.waitForSelector('#file-offer summary', { timeout: WAIT }); await page.getByRole('button', { name: 'Delete this key' }).click(); await page.waitForTimeout(500); await page.click('#remove-all'); await page.waitForSelector('#remove-yes', { timeout: WAIT }); await page.click('#remove-yes'); await page.waitForSelector('#removed', { timeout: WAIT })
++    const came = page.waitForResponse(/app\/swap\.js/, { timeout: WAIT }); late(); await (await came).finished(); await page.waitForTimeout(1000); assert.deepEqual(v.faults, []); assert.deepEqual(await stored(v), NOTHING); await v.context.close()
+ })
+ test('when the browser does not let go of something, the page says what is left, and does not say that it is done', async () => {
+     const v = await visitor({ token: true }), { page } = v; await v.context.addInitScript(() => { Storage.prototype.clear = () => { throw new DOMException('', 'SecurityError') } }); await go(page, '/keys/'); await page.click('#remove-all'); await page.click('#remove-yes'); await page.waitForSelector('#removed', { timeout: WAIT })
+diff --git a/website/assets/app/keystore.js b/website/assets/app/keystore.js
+index d1f4c74d5..32192850b 100644
+--- a/website/assets/app/keystore.js
++++ b/website/assets/app/keystore.js
+@@ -8,8 +8,10 @@
+ import { accountNow as acct } from './api.js'          // #507
+ const VERSION = 2, STORES = { mine: 'fingerprint', contacts: 'fingerprint' }        // name: the field that finds an entry. A new store needs the next VERSION
+ 
+-/** After "Remove everything" (device.js) this page keeps nothing any more: a part of it that is still busy would make the place again, and empty. */
++/** After "Remove everything" (device.js) this page keeps nothing any more: a part of it that is still busy would make the place again, and empty. The page is over then, so whoever still asks gets
++ *  no answer, and no error that nobody waits for: that stood in the console, and stopped a release (30 December 2026). */
+ let ended = false
++const never = new Promise(() => {})
+ export const keepNoMore = () => { ended = true }
+ /** A tab identity whose database was deleted under this open page (swept, or signed out in a copy of this tab): this page makes no new key in its
+  *  place, which would leave its contacts with a dead card, and /login/ says what happened (security round 243). */
+@@ -36,12 +38,12 @@ export function place(name) {
+         r.onsuccess = () => { if (ended) { r.result.close(); return cannot() } r.result.onversionchange = e => { r.result.close(); db = null; if (e.newVersion === null && acct()?.ends === 'tab') gone() }; ok(r.result) }
+         r.onerror = r.onblocked = cannot
+     })
+-    const work = async (mode, f) => {
++    const run = async (mode, f) => {
+         if (acct() && !acct().keys) { m ??= new Map(); return f({ count: () => m.size, getAll: () => [...m.values()], get: id => m.get(id), put: e => m.set(e[STORES[name]], e), delete: id => m.delete(id) }) }          // a tab account: memory
+         const t = (await open()).transaction(name, mode), done = new Promise((ok, no) => { t.oncomplete = ok; t.onabort = t.onerror = () => no(t.error) })
+         const [value] = await Promise.all([ask(f(t.objectStore(name))), done])
+         return value
+-    }
++    }, work = (mode, f) => run(mode, f).catch(e => { if (ended) return never; throw e })
+     return {
+         count:  () => work('readonly', s => s.count()),
+         list:   async () => (await work('readonly', s => s.getAll())).sort((a, b) => String(b.created).localeCompare(String(a.created))),
+-- 
+2.43.0
+
