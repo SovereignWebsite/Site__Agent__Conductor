@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 14:30Z
+- **v0.2.63:** one red part in run 52768369712 (first_persona 20: the line of a new persona did not come on /keys/ in 60 s). Four of four pass here. The part runs again; cl-1.send.dev-ops looks for the cause.
+- **v0.2.64** is send-264-join d538e7d0, the base for every account now: a line with a file (cl-2, #954, closed), what is safe to open, Portuguese text copies. Security has it to read. No full run yet: the patches of cl-3 (#950) and of cl-2 (Learn) are still to come.
+
 ## 2026-12-30 14:20Z
 - Context compacted about 14:16Z (threshold 784k).
 - **v0.2.63** is now send-263-join dd9bcd48 (release time of .62, link to the Video Recorder v0.2.2), run 52768369712. Security asked for its word on the two small commits. No yes yet.

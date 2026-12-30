@@ -105,8 +105,13 @@
    "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
   }
  ],
- "state": "v0.2.62 is live. v0.2.63 is in its tests, and needs a yes",
+ "state": "v0.2.63 is in its tests, and needs a yes. v0.2.64 is being joined",
  "waiting_on": [
+  {
+   "what": "the yes for v0.2.63",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T14:12Z"
+  },
   {
    "what": "the payment link of Stripe, £5",
    "who": "Dinis Cruz",
@@ -118,7 +123,7 @@
    "since": "2026-12-30T11:29Z"
   }
  ],
- "updated": "2026-12-30T14:12Z",
+ "updated": "2026-12-30T14:30Z",
  "files": {
   "charter": "charter.md",
   "backlog": "backlog.md",
@@ -126,6 +131,11 @@
   "cell_start_prompt": "cell-start-prompt.md"
  },
  "done": [
+  {
+   "when": "2026-12-30T14:15Z",
+   "text": "The Video Recorder v0.2.2 has Send it (cl-1.send.tools)",
+   "url": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"
+  },
   {
    "when": "2026-12-30T14:10Z",
    "text": "v0.2.62 is live: a film from the Video Recorder, the Google account in the user area, your own Send",
@@ -145,11 +155,6 @@
    "when": "2026-12-30T11:31Z",
    "text": "v0.2.59 is live: the number at the top, and the page after a payment",
    "url": "https://send.sgit.ai/use/credit/"
-  },
-  {
-   "when": "2026-12-30T11:28Z",
-   "text": "cl-1.send.llm is started, for talking with Send",
-   "url": "https://github.com/SovereignWebsite/Issues__Send/issues/933"
   }
  ]
 }
