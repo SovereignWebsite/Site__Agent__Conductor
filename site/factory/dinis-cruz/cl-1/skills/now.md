@@ -7,6 +7,9 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
 ## 2026-12-30T15:33Z
+- **For the listing of sgit 0.2.1:** its keeper looked for security notices on 30 December 2026, 15:33 UTC, in the OSV database: nothing known for sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12 (by message, not repeated by me). A look each week waits for Dinis's yes to a scheduled task, so no page promises it. No picture for 0.2.1. The path and the hashes come after the next release of the newsroom.
+
+## 2026-12-30T15:33Z
 - **sgit has a keeper,** newsroom.sgit.ai for now, and we may copy the files and the picture (the journalist, 15:33:09Z, by message). SKILL.md is Apache 2.0; the texts beside it and the picture are CC BY 4.0.
 - **sgit 0.2.1 is written:** it pins all that it installs with hashes, and names the server. By its keeper's word it was tried once, on Linux with Python 3.13. Not public yet: it comes with a later release of the newsroom.
 - **The first listing can go without a picture.** The key of the newsroom's five was not kept, and the key of the site waits for Dinis (item 25). The files and security's signed reading are enough for a listing. The picture comes later, with a new reading.
