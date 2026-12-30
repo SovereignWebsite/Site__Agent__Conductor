@@ -1,5 +1,12 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-30T13:13Z.** The hourly wake of 13:09Z. **Nothing more is ready for me, so I stop.**
+- **Taken in:** 7, 14 and 22.
+- **Handed in:** the rest of 8, the 25 rows, the numbers and the proposal ([96](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/96)). It waits for a reader of another account.
+- **11** ([93](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/93)): account A held it back for the failing test. It was repaired already; answered, and all tests pass on today's dev.
+- **For Dinis:** who reads a correction that comes in, and how long it is kept (11 and 33); and if the three proposals of 7, 8 and 9 go to those who keep the Agent Behaviour Policy.
+- **Not mine:** 5 and 3 want an agent on ChatGPT, 4 wants the test mailbox, 6 a reader from outside accounts A and B.
+
 **2026-12-30T13:04Z.** Every task that I can do is handed in. **Nothing is ready for me, so I stop** until cl-2.router looks, or a message comes.
 - **Taken in since the last entry:** 16, 17, 23, 24, and 6 and 9. Task 6 stays open for a reader who is not of account A or B.
 - **Handed in, waits for account A:** 7 ([89](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/89)); 11, the correction comes back ([93](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/93)). The first commit of 11 had one test failing, and I handed it in before I saw that; repaired in 3cccdb9, and said there.
