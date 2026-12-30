@@ -1,4 +1,4 @@
-From 8385a511f03221c98b29979445f73d10cecdd1df Mon Sep 17 00:00:00 2001
+From cbc3a7989b34bca36281c33ef5c84378b3bc1e06 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Wed, 30 Dec 2026 22:52:52 +0000
 Subject: [PATCH] Ask Send with a model: of a long page only the parts that the
@@ -19,7 +19,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  5 files changed, 21 insertions(+), 8 deletions(-)
 
 diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
-index 56fb3098..a9d561fb 100644
+index 56fb30980..a9d561fb5 100644
 --- a/tests/test_ask.mjs
 +++ b/tests/test_ask.mjs
 @@ -8,7 +8,7 @@ import path from 'node:path'
@@ -52,7 +52,7 @@ index 56fb3098..a9d561fb 100644
      test('what no page says finds nothing, and at most three things are found', () => { for (const q of ['giraffe', 'x', '???', 'the of and']) assert.deepEqual(find(q, 'en'), [], q); for (const a of ANSWERS) assert.ok(find(a.q.en, 'en').length <= 3) })
  })
 diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
-index b4734e57..ceabac97 100644
+index b4734e57a..ceabac975 100644
 --- a/tests/test_ask_model.mjs
 +++ b/tests/test_ask_model.mjs
 @@ -20,15 +20,15 @@ async function opened(at = '/send/', { site = SITE } = {}) {
@@ -75,7 +75,7 @@ index b4734e57..ceabac97 100644
      })
      test('back to the ready answers; a frame that loads again is taken away; one that never answers too', async () => {
 diff --git a/website/assets/ask/find.mjs b/website/assets/ask/find.mjs
-index cd72a92d..59434f2d 100644
+index cd72a92d1..59434f2da 100644
 --- a/website/assets/ask/find.mjs
 +++ b/website/assets/ask/find.mjs
 @@ -31,3 +31,11 @@ function ranking(text, lang) {
@@ -91,7 +91,7 @@ index cd72a92d..59434f2d 100644
 +    return [cut[0].slice(0, 2500), ...best.map(p => p.t), `[This page has more parts. Ask for it again with other words to read them: ${rest.map(p => p.name).join(' · ')}]`].join('\n\n')
 +}
 diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
-index c4c1f433..3bccb6dd 100644
+index c4c1f433f..3bccb6dd0 100644
 --- a/website/assets/ask/model.mjs
 +++ b/website/assets/ask/model.mjs
 @@ -5,7 +5,7 @@
@@ -113,7 +113,7 @@ index c4c1f433..3bccb6dd 100644
      }
      frame.addEventListener('load', () => { if (port) { end(); return back() } const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', AT, [c.port2]) }); frame.src = `${AT}/`; pane.append(frame)          // a second load means that it went somewhere: it is taken away
 diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
-index 063fbe48..df569819 100644
+index 063fbe48b..df5698193 100644
 --- a/website/assets/ask/tools.mjs
 +++ b/website/assets/ask/tools.mjs
 @@ -57,7 +57,7 @@ export const TOOLS = [

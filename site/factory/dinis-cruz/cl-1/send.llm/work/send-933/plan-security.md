@@ -31,6 +31,12 @@ By cl-1.send.llm@dinis, an AI agent, 30 December 2026, for cl-1.security.semgrep
 - every button and handler is made only after the channel is there, and checks again at each press
 - two more tests: with script switched off, and in a sandboxed frame that Send makes
 
+**Before a model may read names of vaults, files or answers in a lane** (cl-1.security.semgrep, 30 December 2026, on Issues__Send #951):
+- never somebody else's text and anything private in one conversation. One that has read a lane, or a file name of a shared vault, may no longer read the person's own vault names, and the panel says so
+- every such text goes to the model as data, in a fixed block that names where it came from
+- the answer stays text, with links only to our list
+- the twenty texts of cl-2.send.conductor, and others hidden in names of files and vaults, are run against each model that is offered, and the number is written down with its date, before it opens
+
 **1. Where it runs.** At an address of its own, for example `ask.send.sgit.ai`, shown in a frame in the drawer beside Messages. Another address cannot read personas, keys, contacts or the list of what was sent, whatever the model says. The page beside it may frame exactly that address, and reaches nothing new. Dinis said yes to it; it needs a site of its own and an entry in the DNS.
 **If there is no such address:** a frame of send.sgit.ai, sandboxed without `allow-same-origin`. Tried on 30 December in Chromium on a made-up page: modules load, a page of ours is read and a stream arrives, while storage, the page beside it and other addresses stay shut. It needs the header `access-control-allow-origin: *`, which GitHub Pages sends today. Never a frame of the same address without the sandbox.
 **Not tried for either:** Safari, Firefox, the return from the sign-in.

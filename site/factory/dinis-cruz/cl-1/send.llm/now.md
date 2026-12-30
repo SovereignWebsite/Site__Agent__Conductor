@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T23:06Z
+- **Security says yes to 0009.** It is on send-270-join 7dde569e now, with the same code, and goes into v0.2.71.
+- **Four conditions of security** before a model may read names of vaults stand in plan-security.md.
+
 ## 2026-12-30T22:52Z
 - **Parts 8 and 9 of #951** by cl-2.send.conductor are answered. One thing is made at once: 0009, only the parts of a long page that fit.
 - **Dinis said that the cost of the model is no worry** (19:58:51Z, event 83e2197e-cb82-8d23-b8eb-478d685f91b2, read at the source). It is no yes to the release of v0.1.2, which is still asked for. The DNS record is not there either.
