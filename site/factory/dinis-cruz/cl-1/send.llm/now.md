@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure at the first reading (2026-12-30T11:31Z); paid tools: none; sessions started: none.
 
 ## 2026-12-30T11:46Z
+- **Voice:** the journalist found that Chromium refuses the microphone in a sandboxed frame. So voice would need a second address of ours: later, and a decision of Dinis.
+- **For the next drawing:** an opened step also shows the name of the tool and what it was given.
+
+## 2026-12-30T11:46Z
 - **The sandboxed frame works in Chromium** (a small trial with a made-up server): in plan-security.md, point 1.
 - **The journalist's draft brief for #933 was read** and answered with facts and three objections. It is not released, so nothing of it stands here.
 
