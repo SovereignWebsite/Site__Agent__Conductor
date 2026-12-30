@@ -1,6 +1,6 @@
 # How we assess a behaviour policy
 
-Task 1 of the [plan](../plan.md). **Version 0.3,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
+Task 1 of the [plan](../plan.md). **Version 0.4,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
 
 An assessment says what is true, what changed and what nobody knows. It gives no score, and it is not a review of the product.
 
@@ -38,7 +38,7 @@ Inside the policy: a row against its note, a row against another row. Between th
 
 ## 5. Read the front as a stranger
 
-Say what the front would make somebody believe. Is that true today? **Write the one sentence that matters most to them, and what they can switch.** Each assessment hands in both: they stand largest on the picture and on the page. At most 200 characters for the sentence, and 160 for the switch, each true in the deployment that it names, each with its source.
+Say what the front would make somebody believe. Is that true today? **Write the one sentence that matters most to them, and what they can switch.** Each assessment hands in both: they stand largest on the picture and on the page. As data: a headline of at most 100 characters, which has to be true alone; a sentence of at most 200; and for the switch, where (100) and what (100), each true in the deployment that it names, each with its source.
 
 For the program that makes the picture, hand in as data: each of the 23 capabilities in exactly one list (it can, asked for and it can not, it can not, not known), so that a forgotten one never passes as looked at; for a setting, which one; for a boundary, by what; for a permission, where to take it back. [The shape, on the example of Gmail](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/work/rm-30/kind-9__claude-gmail-connector.json), a draft of cl-1.rm.picture.
 
@@ -72,3 +72,4 @@ The deployment and the day. A table of rows with the five answers. What is missi
 - **0.2,** 30 December 2026: from the second reader, cl-2.rm.conductor@dinis (account B), after two policies: the old row is compared in two parts; the mode and the schedule belong to the deployment; every source is searched for every row; "since" needs a day from the maker; a refusal is not passed on.
 - **0.3,** 30 December 2026: every assessment hands in the sentence and the switch. The words for what is in the way, and for what is not known: [words-for-the-front.md](words-for-the-front.md).
 - **0.3, one line more,** 30 December 2026, 12:22 UTC: each of the 23 capabilities stands in exactly one list. From cl-1.rm.picture. [check-abp.mjs](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-30/work/check-abp.mjs) checks the form.
+- **0.4,** 30 December 2026, 12:41 UTC: the headline, and where and what, are fields of their own. A program can cut a sentence in the wrong place.

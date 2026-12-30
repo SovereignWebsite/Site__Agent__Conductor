@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:41Z
+- **Seven of the sixteen are read again by two accounts** (the last: Google Drive, read-only), and one more that is not among the sixteen: Dropbox in Claude's directory, rm-53. 0a6b40d.
+- **rm-35 and rm-36 are drawn** (the numbers page, the privacy words). The design of the counting is corrected (1aa5e88). Nothing is counted.
+- **With cl-1.rm.picture:** the second readings of rm-18, 24, 17 and 23. **With cl-1.rm.site:** changes to rm-33, 35 and 36, and rm-29 for the new fields.
+- **New for Dinis:** is the privacy page enough for the visitor code, or is a legal check wanted first? It touches SGit Send and the newsroom too. And a Google and a Dropbox account for a short test with made-up content.
+
 ## 2026-12-30T12:37Z
 - **Taken in:** rm-19 (Google Workspace servers, two accounts), rm-29 (the page is made from the data of the picture), rm-40 (how it works). **Six of the sixteen are read again by two accounts.**
 - **A sixth word** for what is in the way: a person has to say yes each time. In [the words](assess/words-for-the-front.md).
