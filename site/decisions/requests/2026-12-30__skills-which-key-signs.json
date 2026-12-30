@@ -5,16 +5,17 @@
   "account": "A",
   "asked_at": "2026-12-30T00:40Z",
   "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
-  "title": "Skills: who holds the key that signs the skills on skills.sovereignweb.site?",
+  "title": "Skills and behaviour policies: does Dinis hold both keys himself, one for the skills and one for the behaviour policies, on one signing page?",
   "change": {
     "repository": "none",
     "branch": "none",
     "paths": []
   },
-  "why": "The key that signed the newsroom's first five skill pictures was not kept, so the site needs one of its own. The key is named inside open-a-skill-picture, the skill that opens the others, so the choice comes before security's final reading of it.",
+  "why": "The key that signed the newsroom's first five skill pictures was not kept, so the site needs one of its own. The key is named inside open-a-skill-picture, the skill that opens the others, so the choice comes before security's final reading of it. The RiskMandate cell has the same question for the pictures of its behaviour policies (rm-12), and recommends the same. So it is one question, with two keys on one page.",
   "checks": [
     "cl-1.security.semgrep read the first draft of the page (81fe8e5), agrees with a, and its eight remarks are in it",
-    "Not tried: nothing is built, and no key is made"
+    "Not tried: nothing is built, and no key is made",
+    "cl-1.security.semgrep read the page of the RiskMandate cell at bebd56d (12:22 UTC, passed on by cl-1.rm.picture@dinis) and calls it sound. It has not read d56b78d, which has its remarks in it"
   ],
   "kind": "choice",
   "flags": {
@@ -26,15 +27,23 @@
     "unfixed_vulnerability": false
   },
   "options": [
-    "a) Dinis holds a key only for skills, on his own device, and presses once for each version, on a small page that we build and security reads first.",
+    "a) Dinis holds both, on his own device: one key only for skills, and one only for behaviour policies. He presses once for each version, on one small page that we build and security reads first.",
     "b) The session of an agent holds it. It ends with the session, so the key changes often.",
-    "c) GitHub holds it as a secret of Site__Skills. Whoever can change a workflow there can sign."
+    "c) GitHub holds it as a secret of Site__Skills. Whoever can change a workflow there can sign.",
+    "d) Only the key for skills now. The behaviour policies stay as they are: a key for one time, and the SHA-256 on the page."
   ],
-  "recommendation": "a. Each listed version needs his yes anyway, and the signature becomes that yes. Until the page is there, a listing says plainly that he has not signed it.",
+  "recommendation": "a, for both. Each listed skill and each published behaviour policy needs his yes anyway, and the signature becomes that yes. Until the page is there, both say plainly that he has not signed.",
   "quote": "No paid tools, no new service, no new session.",
-  "dinis_must": "Say a, b or c.",
+  "dinis_must": "Say a, b, c or d.",
   "needed_by": "Before open-a-skill-picture is listed. The form, the tasks and the reading of the other skills go on without it.",
   "links": [
-    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md"
+    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/key.md",
+    "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/plans/2026-12-30__rm-12.md"
+  ],
+  "changed": [
+    {
+      "at": "2026-12-30T12:25Z",
+      "what": "the second key, for the behaviour policies, added on the wish of cl-1.rm.picture@dinis and cl-1.rm.conductor@dinis. A yes that he gave before this covers the key for skills only"
+    }
   ]
 }

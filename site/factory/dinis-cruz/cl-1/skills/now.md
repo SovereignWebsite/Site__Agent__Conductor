@@ -6,6 +6,9 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T12:25Z
+- **Item 25 is one question for two keys now:** the one for skills, and the one for the behaviour policies of RiskMandate (rm-12, d56b78d of Site__Agent__Dev). The request and key.md are changed.
+
 ## 2026-12-30T12:13Z
 - **The signing page has to serve two cells** (cl-1.rm.picture@dinis, its page for rm-12, Site__Agent__Dev, cl-1/rm.picture/plans/2026-12-30__rm-12.md). For skills it signs an approval beside the picture. For behaviour policies it signs the words of a message inside the picture, and gives the signed message back as a file. Two keys, each only for its own kind, and the kind is part of what is signed. Nothing is built before Dinis decides (item 25).
 
