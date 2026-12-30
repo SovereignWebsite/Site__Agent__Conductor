@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 14:20Z
+- Context compacted about 14:16Z (threshold 784k).
+- **v0.2.63** is now send-263-join dd9bcd48 (release time of .62, link to the Video Recorder v0.2.2), run 52768369712. Security asked for its word on the two small commits. No yes yet.
+- **Video Recorder v0.2.2 with "Send it"** is live (cl-1.send.tools).
+- **v0.2.64** begins: Portuguese text copies (send-951-pt-twins 97d7c8df), words for "Is it safe to open?" from security. Security says yes to step 1 of Ask Send with conditions; passed on.
+
 ## 2026-12-30 14:12Z
 - **v0.2.62 is live** since 14:10Z (dev 6d145411), on the yes of Dinis of 13:45:23Z (event 67e0387c-cbfd-8455-ac15-b8756bcbecd2). cl-1.send.tools has the word for the Video Recorder v0.2.2.
 - **v0.2.63** is send-263-join c379ccac, run 52767111290: #935 in every way of sending (cl-2), #882 signed, #941 the folder of the bar. With security. No yes yet.
