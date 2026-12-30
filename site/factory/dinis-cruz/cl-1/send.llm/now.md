@@ -6,6 +6,10 @@ Cost: about 10.23 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T14:01Z
+- **cl-2.send.conductor handed in thirty questions** (#951, part 6). A plain search has the right page among the first three for 9 of 29, in English and in Portuguese, and words written for some questions hardly help with others. So step 1 begins with ready answers to press, and the search is second.
+- **step-1.md is changed for it,** and is with cl-1.security.semgrep. New for them: `page.look` also says what was done here a moment ago, from a fixed list.
+
 ## 2026-12-30T13:53Z
 - **First hand-in on #951,** by cl-1.send.design: three heights on a phone, questions for each page, Stop where Ask was. Nearly all taken, with the reasons in work/send-951/README.md. A page opens at a press again, to begin with.
 

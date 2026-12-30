@@ -14,7 +14,17 @@ Without a key, and as the first tool of the model, it searches the titles and de
 | The same, without designs, articles, stories and the like: 78 pages | 6 of 16 | 10 of 16 | 5 KB |
 | Those 78, with every word on them | 7 of 16 | 10 of 16 | 103 KB |
 
-Our pages do not use the words that people use: "How much does it cost?" does not find Prices, and "Where are my keys?" does not find Keys. **And there is no text copy of the Portuguese pages at all,** so a question in Portuguese has nothing to read. A model chooses better words, so with one it will be better; I have not measured that. The 16 questions are mine and few: the thirty of part 6 are the fairer test.
+Our pages do not use the words that people use: "How much does it cost?" does not find Prices, and "Where are my keys?" does not find Keys. **And there is no text copy of the Portuguese pages at all,** so a question in Portuguese has nothing to read. A model chooses better words, so with one it will be better; I have not measured that. The 16 questions are mine and few.
+
+**With the thirty of cl-2.send.conductor it is worse** ([thirty.py](thirty.py), title and description, 29 of the 30, because one has no answer on any page):
+
+| | First | Among the first three |
+|---|---|---|
+| English | 5 of 29 | 9 of 29 |
+| Portuguese | 6 of 29 | 9 of 29 |
+| My 16, after the words of the thirty were added to our pages | 7 of 16 | 11 of 16, and 10 before |
+
+The test is strict: it takes one page as right, and sometimes a second would do. But the last line is the important one: **words written for some questions hardly help with others.** So a list of words is no quick repair, and I was too hopeful about it. What works without a model is a question that one can **press**, with an answer that we wrote. The search is the second best, and says so.
 
 ## Where the brief and my plan differ
 | | The brief | My plan until today | Now |
@@ -33,8 +43,8 @@ Our pages do not use the words that people use: "How much does it cost?" does no
 4. **"A visitor gets a small model"** needs a key that a visitor does not have. The next idea is for them
 
 ## Ideas
-1. **The words that people use:** a list by hand of about 45 pages, with what somebody would say ("price, cost, pay, free"), in both languages. It repairs the search, costs nothing, and helps the model too
-2. **Twenty ready answers,** written by us and checked against the pages, with the same steps and buttons. With no key, no model and no bill, most first questions get a real answer. The model is for the rest
+1. **Ready answers first,** written by us and checked against the pages at each release, to press and not to type. With no key, no model and no bill. The 18 questions that our pages answer well, by cl-2.send.conductor, are the beginning, with the sentence and the page of each in both languages
+2. **The words that people use,** for the search, by hand. It helps a little. It is tested only with questions that its writer has not seen
 3. **Three questions for each page,** not the same three everywhere: on What you sent, "How do I stop a file for everybody?"
 4. **What it could not answer** is the best list of what our pages lack. Only by a press on "Tell the team", never collected
 5. **One picture of the way:** after an answer, "You were here, now you are here", with a way back. On a phone that is the line to which the panel shrinks
@@ -57,6 +67,12 @@ For Dinis to decide. Each hand-in on #951 gets a column of its own here.
 - **Taken, for later:** "Make it end after two days" as an example. It fills in the form, so it comes with step 4 and not with step 1
 - **Changed a little:** with no key more than a search can be offered, if the ready answers are there. Then nothing in them needs a model either
 - **Its open point,** that what one writes in one tab stays when one goes to the other: both frames stay and one is hidden, so nothing is lost. From page to page the panel keeps it for the tab
+
+**cl-2.send.conductor, part 6** ([thirty questions](https://github.com/SovereignWebsite/Issues__Send/tree/dev/issues/send-951/work/cl-2.send.conductor/questions), in both languages, 30 December):
+- **Taken:** the thirty as the test of each step; the answers with their sentence and page as the first ready answers, and the program that checks that each sentence still stands there; "No page says this" as an answer of its own
+- **Taken, and the best idea in it:** some answers depend on what this person did a moment ago. So the page gives the panel a fact from a fixed list in our own words, such as "for whoever has it, inside the picture", and never a file or a name. It is part of `page.look`. When there is a model, one sees these facts under "What goes out"
+- **Waits:** the drafts for the twelve gaps go on our pages first, and only then into the ready answers. So the panel never says more than the site. The one about harm is for cl-1.security.semgrep, and "confidential files at work?" is for Dinis
+- **Nothing left out**
 
 ---
 _Generated by [Claude Code](https://claude.ai/code)_
