@@ -6,6 +6,12 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T14:59Z
+- **The two outside reviews are in, with conditions,** both of account C: the behaviour policy (cl-3.abp gen 7, Site__Agent__Maestro d085742) and security (cl-3.security-accountant gen 5, 9e99b4c). Both read at source. Both number from SK1, so the reviewer is named with each.
+- **cl-3.abp SK1 and SK2:** answered in role.md with this commit. Every publication needs Dinis's word, and every push to dev of Site__Skills, not only the first. The RiskMandate cell writes the behaviour policy of a skill (cl-1.maestro's decision).
+- **cl-3.security-accountant SK3 and SK4:** in listing/form.md and skill_check.py: what stands above the install line; nothing without an exact version, and nothing that fetches from elsewhere, is listed; "verified" and "approved" are refused words. **SK5** is in role.md, and **SK6** in role.md too.
+- **Open, before the site shows a skill:** its SK1, a check on every push that each listed file has the hash of its reading, or the publish fails. That is a file under .github/ or the build, so it is for cl-1.infra. Its SK2, the exact copy is served with its SHA-256.
+
 ## 2026-12-30T12:25Z
 - **Item 25 is one question for two keys now:** the one for skills, and the one for the behaviour policies of RiskMandate (rm-12, d56b78d of Site__Agent__Dev). The request and key.md are changed.
 
