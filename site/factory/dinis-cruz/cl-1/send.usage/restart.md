@@ -10,7 +10,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - After that: first reading (GET /tokens/list-details with every name dropped, then /metrics), then the proposal for Issues__Send 279, then his number.
 - The licence round: Site__Agent__Licence-to-Operate licences/cl-1.send.usage/gen1/round.json. Joiner review: Site__Agent__JML 0042f71.
 
-**Batches to end** (at each start, look at the dates; `usage.mjs end --batch EVENT --yes EVENT` when a date is over): none yet.
+**Batches to end** (at each start and wake: `usage.mjs late`, and `usage.mjs end --batch EVENT --yes EVENT`, with the event of the batch twice, for each one it names): none yet.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
