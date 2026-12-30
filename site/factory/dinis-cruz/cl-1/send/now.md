@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 15:07Z
+- **v0.2.64 is ready** with v0.2.63 inside: send-264-join 089a62c8, run 52772909996 green, security yes. Waits for the yes of Dinis; release64.msg and release64.sh are prepared, straight on dev 6d145411.
+- **v0.2.65:** send-265-join, run 52776976769: the first step of Ask Send (second form), and the follow-ups of #843. With security and design.
+- **Dinis on Ask Send**, 14:49:14Z, event 74b30f05-163e-8309-8924-a52b78983214, session of the journalist, read at the source: ask.send.sgit.ai yes; their own key and bill for now; names of vaults may go to the model; a page may open by itself; for Dinis for now. Not a yes to a release, and not to a first paid call without a quote.
+
 ## 2026-12-30 14:45Z, wake
 - No open pull request, no issue without a folder, no blocking question.
 - Newsroom v0.15.17, read: "A skill is a picture" (version, review and signature in the picture; told cl-1.send.skill), "RiskMandate in one picture", "I talk to my agents from the website" (our Messages, right as described).

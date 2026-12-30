@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T14:44Z",
+ "checked_at": "2026-12-30T15:07Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,10 +21,10 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.63 is ready, and needs a yes. v0.2.64 is in its tests",
+     "now": "v0.2.64 is ready, and needs a yes. v0.2.65 (Ask Send, the first step) is in its tests",
      "waits_for_dinis": [
       {
-       "what": "the yes for v0.2.63",
+       "what": "the yes for v0.2.64, with v0.2.63 inside",
        "since": "2026-12-30T14:12Z"
       },
       {
@@ -63,15 +63,20 @@
        "url": "https://send.sgit.ai/use/credit/"
       }
      ],
-     "updated": "2026-12-30T14:44Z"
+     "updated": "2026-12-30T15:07Z"
     },
     {
      "name": "cl-1.send.dev",
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "#951 send-951-pt-twins 97d7c8df9 with the conductor for v0.2.64.",
+     "now": "#843 follow-ups: send-843-early 020d21f8a with the conductor and security.",
      "done": [
+      {
+       "when": "2026-12-30T14:47:23Z",
+       "text": "A friend kept before your first key goes into your persona only within a day, and the page says who came in (#843)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-843-early"
+      },
       {
        "when": "2026-12-30T14:15:57Z",
        "text": "Every page in Portuguese has its own text copy for agents, listed in /pt/llms.txt (#951)",
@@ -91,14 +96,9 @@
        "when": "2026-12-30T11:05:00Z",
        "text": "Words and files in one picture for one person, counted as one thing sent (#844, v0.2.61)",
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-dev-844c"
-      },
-      {
-       "when": "2026-12-30T10:20:00Z",
-       "text": "A new browser given a friend's card answers inside a persona, with one name; the friend goes in with the key (v0.2.60)",
-       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-259-answer"
       }
      ],
-     "updated": "2026-12-30T14:15:57Z"
+     "updated": "2026-12-30T14:47:23Z"
     },
     {
      "name": "cl-1.send.design",
@@ -388,18 +388,18 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Building step 1 of Ask Send: ready answers and visible steps, with no model and no key. The first of its pieces is handed in, and nothing is live",
+     "now": "Step 1 of Ask Send is built and handed in, and waits for security and the whole tests. Getting ask.send.sgit.ai ready for the version with a model",
      "waits_for_dinis": [
       {
-       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
-       "since": "2026-12-30T11:41Z"
+       "what": "the site for ask.send.sgit.ai, by hand (steps with cl-1.infra); and the word that step 1 goes live, when security and the tests are done",
+       "since": "2026-12-30T15:02Z"
       }
      ],
      "done": [
       {
-       "when": "2026-12-30T14:23Z",
-       "text": "The first piece of Ask Send as a patch: fifteen ready answers in English and Portuguese, each in the words of our own pages, and a test that keeps them true. Nobody sees it yet",
-       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/README.md"
+       "when": "2026-12-30T14:59Z",
+       "text": "Ask Send, step 1, works on a copy of Send: a tab beside Messages with ready answers in English and Portuguese. A picture of it",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/ask-send-step-1.png"
       },
       {
        "when": "2026-12-30T13:52Z",
@@ -422,7 +422,7 @@
        "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
       }
      ],
-     "updated": "2026-12-30T14:23Z"
+     "updated": "2026-12-30T15:02Z"
     }
    ]
   },
