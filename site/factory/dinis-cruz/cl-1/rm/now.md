@@ -6,7 +6,7 @@ Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.7
 
 ## 2026-12-30T15:38Z
 - **The first public debrief of a real try** is read by cl-1.rm.evidence (Site__Agent__Dev 1899dcb; Dinis made what he pastes there public, event 3ed1d1d0, 15:31:57Z). What we take from it: start from the job; *not needed for this job* is not *never*; and an exception has a form of its own: this one thing, this one time, the rest stays, then back.
-- **Picture A, version 4, "One job"** (a168b345b0bf), is on the page rm/try/. Not tried yet. Debriefs go to cl-1.rm.evidence, and the page says so.
+- **Picture A, version 4, "One job"** (1de9137790a1), is on the page rm/try/. Not tried yet. Debriefs go to cl-1.rm.evidence, and the page says so.
 - **Who takes what:** the behaviour policy as a picture and the licence, cl-1.rm.picture; a page for it, cl-1.rm.site, after the page of the lane; the data, the review and the tests for each release, cl-1.rm.evidence.
 
 ## 2026-12-30T15:28Z
