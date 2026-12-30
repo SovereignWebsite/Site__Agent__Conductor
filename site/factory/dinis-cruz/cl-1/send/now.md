@@ -4,6 +4,18 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 11:12Z
+- **Two films from Dinis** (10:39Z and 10:42Z), sent with Send itself, opened and written down on this machine only. From them: #935 the picture says what is inside, #936 sending drawn anew, #937 a new persona with Google; comments on #931, #848, #510. #935 and #936 are drawn by cl-1.send.design and wait for the word of Dinis.
+- **Dinis's answers to debrief 6** (seen in the film, and signed in Messages): v0.2.60 "Yes, release it then", when tested, read and walked; the Stripe link "Today"; the shared Google sign-in may stay; the made-up name may stay in the tab, the name only. Number 5, the candidates, has no answer.
+- **v0.2.59** is 4f0f4016, run 52736857894. Two faults found by our machines were repaired; the second: the timeline recorder could have loaded on the page after a payment.
+- **v0.2.60** is send-260-join 06def42c, run 52737483975; security said yes to 54e8b7df (round 336); cl-2 is asked to walk it (#605).
+- **Asked by Dinis in cl-1.send.dev-ops's session:** agents report their work on /admin/, and an agent of its own for the feedback lane. It is started only on Dinis's yes in my session.
+
+## 2026-12-30 10:31Z
+- **Context compacted** at about 10:29Z (764k tokens used in all before it, threshold 784k).
+- **v0.2.59 (counter and the page after paying)** is d41f7132, full run 52731094632 in progress, security reads this exact head. Dinis's yes covers it.
+- **v0.2.60:** send-259-answer c2029e449 (cl-1.send.dev) answers cl-2's three findings; it is joined with the counter next. No yes yet.
+
 ## 2026-12-30 09:55Z
 - **v0.2.58 is live** since 09:52Z (dev f7db0eac), tried in both languages. **Debrief 6** is sent: five questions (v0.2.60, the Stripe link, the shared Google sign-in, the made-up name, the candidates).
 - **Asked by Dinis at about 09:50Z:** the page that Stripe returns to and that tops up the £5, "Exactly like we are doing on the newsroom.sgit.ai payment workflow". /use/credit/thanks/?session_id=..., in v0.2.59 with the counter, by cl-1.send.design, on security's terms: a test payment adds nothing. Dinis makes the link; it goes into PAY in website/assets/app/prices.mjs.
