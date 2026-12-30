@@ -1,0 +1,323 @@
+From 94ae5360ed5971482a07d53e1a89d5a2cfaaf814 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 18:43:29 +0000
+Subject: [PATCH] Ask Send with a model: what the page tells
+ https://ask.send.sgit.ai (Issues__Send #933)
+
+/model in the box of Ask Send opens it, for the first trials: on Home, Send, Sent, Open and
+Vaults, never on Keys and Settings. It gets three tools that read, and the text of our own
+pages in the version that the person sees. Nothing of the fields of the page.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/parts.json             |  1 +
+ tests/test_ask.mjs           |  7 ++++++-
+ tests/test_ask_model.mjs     | 38 ++++++++++++++++++++++++++++++++++++
+ tests/test_policy.mjs        |  2 +-
+ tools/sitekit.py             |  3 ++-
+ website/assets/ask/model.mjs | 31 +++++++++++++++++++++++++++++
+ website/assets/ask/page.mjs  | 11 +++++++----
+ website/assets/ask/panel.mjs |  4 ++--
+ website/assets/ask/tools.mjs | 17 +++++++++++-----
+ website/lang/pt/ask.json     |  2 ++
+ 10 files changed, 102 insertions(+), 14 deletions(-)
+ create mode 100644 tests/test_ask_model.mjs
+ create mode 100644 website/assets/ask/model.mjs
+
+diff --git a/tests/parts.json b/tests/parts.json
+index fc888d56..f001a4d4 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -151,6 +151,7 @@
+   {"file": "backup_restore", "part": "all", "seconds": 15, "about": "a backup saved in a swap comes back on /keys/ and opens what was sent to that key (Issues__Send #574)"},
+   {"file": "feedback_page", "part": "all", "seconds": 7, "about": "feedback on a device: the picture, /feedback/, the button and a made-up lane (Issues__Send #228)"},
+   {"file": "ask_panel", "part": "all", "seconds": 12, "about": "Ask Send in the drawer: the sandboxed frame, who gets an answer from the page, the steps, and a phone (Issues__Send #951)"},
++  {"file": "ask_model", "part": "all", "seconds": 25, "about": "Ask Send with a model: what the page tells https://ask.send.sgit.ai, and what not (Issues__Send #933)"},
+   {"file": "ask", "part": "all", "seconds": 1, "about": "Ask Send, step 1: the ready answers against our own pages, the list of tools, and the search. No browser and no model (Issues__Send #951)"},
+   {"file": "answers_back", "part": "all", "seconds": 40, "about": "the way back of Messages: a private vault, the read key as a picture for one browser, and what is not believed (Issues__Send #654)"},
+   {"file": "credit", "seconds": 40, "about": "the number at the top: what it keeps, where, and that nothing of it leaves the browser (Issues__Send #82)"},
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index 8e56b630..c4e843b1 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -8,7 +8,7 @@ import path from 'node:path'
+ import { KINDS, CLOSED } from './page-kinds.mjs'
+ 
+ const WWW = path.resolve(import.meta.dirname, '../www'), PANEL = readFileSync(path.join(WWW, 'ask/panel.htm'), 'utf8'), AT = path.join(WWW, /src="(\/r\/[0-9a-f]+\/assets\/ask\/)panel\.mjs"/.exec(PANEL)[1])          // as built: the build puts the other languages in (tools/lang.py)
+-const { ANSWERS, offered, said } = await import(AT + 'answers.mjs'), { PAGES, PLACES, DID, TOOLS, REACHES, may, listed, typed, address, pageOf } = await import(AT + 'tools.mjs'), { find, clear } = await import(AT + 'find.mjs')
++const { ANSWERS, offered, said } = await import(AT + 'answers.mjs'), { PAGES, PLACES, DID, TOOLS, REACHES, MODEL, mayAsk, may, listed, typed, address, pageOf } = await import(AT + 'tools.mjs'), { find, clear } = await import(AT + 'find.mjs')
+ const LANGS = ['en', 'pt'], file = (p, lang) => path.join(WWW, address(p, lang), 'index.html'), ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+ const raw = f => readFileSync(f, 'utf8'), PT = path.resolve(import.meta.dirname, '../website/lang/pt'), spoken = Object.values(Object.assign({}, ...readdirSync(PT).map(f => JSON.parse(raw(path.join(PT, f)))))).join('\n')          // a page with one address speaks Portuguese by itself, with these sentences
+ /** What a person reads of a page. The two columns of a table and two paragraphs are apart; a link inside a sentence is not. */
+@@ -61,6 +61,11 @@ describe('Ask Send: who may do what', () => {
+     }
+     const built = { panel: PANEL, page: raw(path.join(own, 'ask/page.mjs')), tools: TOOLS }, HOLDS = Object.keys(PAGES).filter(p => PAGES[p].holds)
+     test('the pages where a key, a passphrase or backup words can be typed are marked, and no others', () => { assert.deepEqual(HOLDS, Object.keys(PAGES).filter(p => !PAGES[p].closed && asksForOne(p))); for (const p of ['/keys/', '/settings/']) assert.ok(HOLDS.includes(p), p) })
++    test('Ask Send with a model may stand on every open page but Keys and Settings, and only there may a page frame it', () => {
++        const may = Object.keys(PAGES).filter(mayAsk); assert.deepEqual(Object.keys(PAGES).filter(p => !PAGES[p].closed && !may.includes(p)), ['/keys/', '/settings/']); assert.ok(!mayAsk('/nowhere/') && !mayAsk('constructor') && !mayAsk('/contacts/'))
++        const holds = readdirSync(WWW, { recursive: true }).filter(f => f.endsWith('.html') && raw(path.join(WWW, f)).includes('https://ask.send.sgit.ai')).map(f => `/${f.replace(/index\.html$/, '')}`).sort(); const drawer = [...new Set(Object.keys(PAGES).flatMap(p => LANGS.map(l => address(p, l))))].filter(p => raw(path.join(WWW, p, 'index.html')).includes('/ask/panel.htm')); assert.ok(holds.length >= 9); assert.deepEqual(holds, drawer.filter(p => !/\/(keys|settings)\/$/.test(p)).sort())
++    })
++    test('a model may ask for three things that read, and for nothing that acts', () => { assert.deepEqual(MODEL.map(t => [t.name, t.kind]), [['docs.search', 'read'], ['docs.page', 'read'], ['page.look', 'read']]); const at = { page: '/send/', tools: MODEL }; for (const [name, input] of [['page.go', { page: '/sent/' }], ['page.show', { place: 'choose-a-file' }], ['debug.read', {}], ['docs.page', { page: 'https://example.com/' }], ['docs.page', { page: '/secret/' }], ['docs.page', { page: '//example.com/' }]]) assert.ok(may({ name, input }, at).no, name); assert.ok(may({ name: 'docs.page', input: { page: '/learn/' } }, at).tool); assert.equal(may({ name: 'docs.page', input: { page: '/learn/' } }, { page: '/send/' }).no, 'unknown', 'the panel without a model does not have it') })
+     test('a panel that can reach anything says so, and then stands on none of those pages', () => {
+         assert.ok(REACHES || !reaches(built), 'something can leave the browser now: set REACHES in tools.mjs, and read what cl-1.security.semgrep asked for')
+         for (const [name, how] of Object.entries({ 'a policy with an address': { panel: PANEL.replace("style-src 'self'", "style-src 'self'; connect-src https://openrouter.ai") }, 'no policy': { panel: '' }, 'a frame from elsewhere': { page: built.page.replace("'/ask/panel.htm'", "'https://ask.send.sgit.ai/'") }, 'a wider sandbox': { page: built.page.replace("'allow-scripts'", "'allow-scripts allow-same-origin'") }, 'a second frame': { page: built.page + "make('iframe')" }, 'the page asks for it': { page: built.page + "fetch('/x')" }, 'a tool that sends': { tools: [{ leaves: { en: 'your question' } }] } })) assert.ok(reaches({ ...built, ...how }), name)
+diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
+new file mode 100644
+index 00000000..d65a4c1d
+--- /dev/null
++++ b/tests/test_ask_model.mjs
+@@ -0,0 +1,38 @@
++/* test_ask_model.mjs: the page's side of Ask Send with a model (Issues__Send #933), in Chromium, with a made-up site in the place of https://ask.send.sgit.ai. No model and no key.
++ *
++ *   SEND_API=<checkout> node --test tests/test_ask_model.mjs */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++import * as M from './browser.mjs'
++const { visitor, go, WAIT } = M; before(M.start); after(M.end)
++const MODEL = '#fb-pane iframe.ask-model', PANEL = '#fb-pane iframe.ask-frame:not(.ask-model)', SECRET = 'marmalade-4821-made-up'
++/** The made-up site: it keeps all that it hears, and answers "ask-here". */
++const SITE = `<!doctype html><title>made up</title><script>heard = []; ports = 0; addEventListener('message', e => { if (e.data !== 'ask-port') return; from = e.origin; ports++; port = e.ports[0]; port.onmessage = m => heard.push(m.data); port.postMessage('ask-here') })</script><button>here</button>`
++async function opened(at = '/send/', { site = SITE } = {}) {
++    const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await page.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.feedback-on', '1') } catch { /* no storage */ } }); await v.context.route('https://ask.send.sgit.ai/**', r => r.fulfill({ contentType: 'text/html', body: site }))
++    await go(page, at); await page.click('#fb-button', { timeout: WAIT }); await page.click('#ask-tab', { timeout: WAIT }); const panel = page.frameLocator(PANEL); await panel.locator('.act').waitFor({ timeout: WAIT }); await panel.locator('.ask input').fill('/model'); await panel.locator('.ask input').press('Enter')
++    if (await panel.locator('.log', { hasText: 'This does not work' }).count() === 0 && !/keys|settings/.test(at)) await page.waitForSelector(MODEL, { state: 'attached', timeout: WAIT })
++    const frame = () => page.frames().find(f => f.url().startsWith('https://ask.send.sgit.ai/')), heard = async n => { await frame().waitForFunction(n => heard.length >= n, n, { timeout: WAIT }); return frame().evaluate(() => heard) }, ready = async () => { for (let i = 0; i < 100 && !frame(); i++) await page.waitForTimeout(50) }, call = async (name, input, more = {}) => { const n = (await frame().evaluate(() => heard.length)) + 1; await frame().evaluate(m => port.postMessage(m), { id: n, call: { name, input }, ...more }); return (await heard(n)).at(-1) }
++    if (!/keys|settings/.test(at)) await ready(); return { v, page, panel, frame, heard, call }
++}
++describe('Ask Send with a model: what the page tells it', () => {
++    test('/model opens it at its own address; it gets three tools that read, and the text of the page that the person sees', async () => {
++        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL))
++        const t = await call('docs.page', { page: '/learn/' }); assert.deepEqual(Object.keys(t).sort(), ['kind', 'path', 'text']); assert.equal(t.text, readFileSync(path.join(M.WWW ?? path.resolve(import.meta.dirname, '../www'), 'pt/learn/index.md'), 'utf8')); const f = await call('docs.search', { words: 'quanto custa' }); assert.equal(f.came.answers[0].page, '/use/pricing/'); assert.ok(f.came.answers[0].answer.length > 20); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('what is typed or chosen on the page never goes there, not even its name', async () => {
++        const { v, page, frame, call } = await opened(); await page.fill('#start-text', SECRET).catch(() => {}); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
++        const l = await call('page.look', {}); assert.equal(l.came.did, 'unsent'); await call('docs.search', { words: 'file' }); await call('docs.page', { page: '/send/' }); assert.ok(!JSON.stringify(await frame().evaluate(() => heard)).includes('marmalade')); assert.equal((await call('page.go', { page: '/sent/' }, { pressed: true })).no, 'unsent'); assert.equal(new URL(page.url()).pathname, '/send/'); await v.context.close()
++    })
++    test('a call that is not on the list is refused, and another page opens only with a press', async () => {
++        const { v, page, call } = await opened(); for (const [name, input] of [['page.go', { page: '/sent/' }], ['page.show', { place: 'choose-a-file' }], ['docs.page', { page: 'https://example.com/' }], ['docs.page', { page: '/feedback/' }], ['vaults.stop_sharing', {}], ['debug.read', {}]]) assert.ok((await call(name, input)).no, name); assert.ok((await call('page.go', { page: 'https://example.com/' }, { pressed: true })).no)
++        assert.equal(new URL(page.url()).pathname, '/send/'); const { frame } = { frame: page.frames().find(f => f.url().startsWith('https://ask.send')) }; await frame.evaluate(() => port.postMessage({ id: 99, call: { name: 'page.go', input: { page: '/sent/' } }, pressed: true })); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await v.context.close()
++    })
++    test('back to the ready answers; a frame that loads again is taken away; one that never answers too', async () => {
++        const a = await opened(); await a.heard(1); await a.frame().evaluate(() => port.postMessage({ back: 1 })); await a.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); assert.ok(await a.page.isVisible(PANEL)); await a.v.context.close()
++        const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
++    })
++    test('not on Keys and Settings: the box says so, and nothing is asked of that address', async () => { for (const at of ['/keys/', '/settings/']) { const { v, page, panel } = await opened(at); await panel.locator('.log', { hasText: 'This does not work on this page' }).waitFor({ timeout: WAIT }); assert.equal(await page.locator(MODEL).count(), 0); assert.ok(!v.asked?.some?.(u => u.includes('ask.send'))); await v.context.close() } })
++})
+diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
+index eaa11f61..7d52350d 100644
+--- a/tests/test_policy.mjs
++++ b/tests/test_policy.mjs
+@@ -111,7 +111,7 @@ describe('the policy of the app pages, as published', { concurrency: 3 }, () =>
+     const BOXES = ['send-a-film', 'send-pictures', 'send-something-to-read', 'file-for-one-person', 'security-report', 'several-files', 'send-a-quote'].map(x => 'use-cases/' + x)          // the use cases with the box of /send/ in them: by name, so that a new one is looked at
+     test('the pop-up of the designs (issue 339): the home page can show its own designs and no other page, and a page for files, secrets or keys shows none', async () => {
+         const v = await visitor(), { page } = v, frames = p => page.evaluate(async p => { window.violations = []; const f = document.createElement('iframe'); f.src = p; document.body.append(f); await new Promise(ok => { f.onload = ok; setTimeout(ok, 3000) }); await new Promise(ok => setTimeout(ok, 100)); return window.violations.length ? 'refused' : 'shown' }, p)
+-        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const alone = 'https://send.sgit.ai/feedback/', drawer = ADMIN.includes(p) ? alone : alone + ' https://send.sgit.ai/ask/panel.htm', briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749). Beside Messages the drawer holds the panel of Ask Send, but not on Admin (#951)
++        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const alone = 'https://send.sgit.ai/feedback/', drawer = ADMIN.includes(p) ? alone : alone + ' https://send.sgit.ai/ask/panel.htm' + (['', 'send', 'sent', 'open', 'vaults'].includes(p.replace(/^\/|\/$/g, '').replace(/^pt(\/|$)/, '')) ? ' https://ask.send.sgit.ai/' : ''), briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749). Beside Messages the drawer holds the panel of Ask Send, but not on Admin (#951)
+             assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), (/connect-src https:[ ;]/.test(rule) || ADMIN.includes(p)) && !['feedback', 'admin/drive-check'].includes(p), `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
+         await page.goto(SITE + '/'); for (const p of ['/index.html', '/designs/2/', '/designs/5/', '/designs/8/']) assert.equal(await frames(p), 'shown', p); for (const p of ['/', '/designs/', '/learn/', '/send/', '/keys/', FAR + '/']) assert.equal(await frames(p), 'refused', p); assert.equal(v.stranger, 0)
+         await page.goto(SITE + '/send/'); assert.equal(await frames('/designs/2/'), 'refused')
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index d07b2817..f8f277f6 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -584,6 +584,7 @@ class Site:
+                 '<script src="/assets/obs/count-config.js"></script>\n<script src="/assets/obs/sg-obs.js"></script>\n</head><body></body></html>\n')
+ 
+     ASK = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
++    ASKS = ('/', '/send/', '/sent/', '/open/', '/vaults/')          # where Ask Send with a model may stand: the pages that hold the drawer, but never Keys and Settings (tests/test_ask.mjs)
+     def ask_frame(self):
+         """The panel of Ask Send (Issues__Send #951): a frame that the page beside it opens in a sandbox without allow-same-origin, so that it can read nothing of the site, and whose policy
+         lets it reach nothing at all: its answers are in its own code. .htm, not .html: a frame, and not a page of the site. website/assets/ask/page.mjs makes the frame."""
+@@ -645,7 +646,7 @@ class Site:
+             else: rules[at] += ' ' + self.cfg['host'] + '/briefing/'
+         if closed: rules.insert(-4, 'frame-src ' + self.cfg['host'] + '/count/')     # the counting frame only; connect-src stays shut (Issues__Send #206)
+         elif (server or page['url'] in self.DRAWER) and not strict and page['url'] not in {'/feedback/', '/admin/drive-check/'}:          # the drawer of messages (Issues__Send #654): a frame of /feedback/ and nothing else, only where the page may talk to any server already, so that it adds no reach (security round 277), and on the pages of Admin that DRAWER names, where Dinis answers (#228, 30 December 2026). Not on Drive check: it holds a key of Google in memory, which the drawer could read
+-            drawer, at = f"{self.cfg['host']}/feedback/" + (f" {self.cfg['host']}/ask/panel.htm" if server else ''), next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
++            drawer, at = f"{self.cfg['host']}/feedback/" + (f" {self.cfg['host']}/ask/panel.htm" if server else '') + (' https://ask.send.sgit.ai/' if server and page['url'] in self.ASKS else ''), next((i for i, r in enumerate(rules) if r.startswith('frame-src ')), None)
+             if at is None: rules.insert(-4, 'frame-src ' + drawer)
+             else: rules[at] += ' ' + drawer
+         referrer = '<meta name="referrer" content="no-referrer">\n' if strict else ''        # an app page keeps the default: Google checks where a request with our key comes from
+diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
+new file mode 100644
+index 00000000..c4c1f433
+--- /dev/null
++++ b/website/assets/ask/model.mjs
+@@ -0,0 +1,31 @@
++/* model.mjs: the page's side of Ask Send with a model (Issues__Send #933): the frame of https://ask.send.sgit.ai, and what this page tells it. Opened with /model in the box of Ask Send, for the first trials.
++ *
++ * That address is not ours to read, nor this page its: they speak through one channel. This page hands it over once, to exactly that address, when the frame has loaded.
++ * What a model asks for goes through may(), with the short list MODEL. The answer is made of our lists, and of the text of one of our own pages, in the version that the person sees (cl-1.security.semgrep, 30 December 2026).
++ * Nothing of the fields of this page goes there, not even that something is in them: "unsent" is a word of the list. */
++import { ANSWERS } from './answers.mjs'
++import { PAGES, MODEL, mayAsk, may, address } from './tools.mjs'
++import { find } from './find.mjs'
++const AT = 'https://ask.send.sgit.ai', LONG = 200000
++const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox'          // another address, so it reads nothing here; the window is for the sign-in
++
++/** The text of one of our pages, from this site alone. '' when it is not there. */
++async function words(page, lang) { try { const r = await fetch(`${address(page, lang)}index.md`, { credentials: 'omit', redirect: 'error' }), t = r.ok ? await r.text() : ''; return t.length > LONG || /^\s*<!doctype/i.test(t) ? '' : t } catch { return '' } }
++const found = (text, lang) => { const all = find(text, lang).map(h => h.answer ? ANSWERS.find(a => a.id === h.answer) : h.page), name = p => PAGES[p][lang]; return { answers: all.filter(a => a.id).map(a => ({ question: a.q[lang], answer: a.says.map(s => s[lang]).join(' '), page: a.page, name: name(a.page) })), pages: all.filter(p => !p.id).map(p => ({ page: p, name: name(p) })) } }
++
++/** Opens it in the drawer, or answers null on a page where nothing may leave. run: a tool that acts on this page (page.mjs). back(): to the ready answers. */
++export function openModel({ pane, page, lang, theme, title, run, back, close }) {
++    if (!mayAsk(page)) return null
++    const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX)
++    let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, slow = setTimeout(() => { if (!here) { end(); back() } }, 10000)
++    async function told({ data: m }) {
++        if (m === 'ask-here') { here = true; frame.classList.remove('fb-waits'); return say({ hello: 1, page, lang, theme: theme(), tools: MODEL.map(t => ({ name: t.name, about: t.says[lang], input: Object.fromEntries(Object.entries(t.input).map(([k, v]) => [k, Array.isArray(v) ? v : 'text'])), ...t.name === 'docs.page' && { names: Object.fromEntries(Object.keys(PAGES).map(p => [p, PAGES[p][lang]])) } })) }) }
++        if (!here || !m || typeof m !== 'object') return
++        if (m.close) return close(); if (m.back) { end(); return back() } if (!m.call || !Number.isInteger(m.id)) return
++        const go = m.call.name === 'page.go' && m.pressed === true, { no } = go ? may(m.call, { page }) : may(m.call, { page, tools: MODEL }); if (no) return say({ id: m.id, no })
++        if (m.call.name === 'docs.page') { const p = m.call.input.page, text = await words(p, lang); return say({ kind: 'page-text', path: p, text }) }
++        if (m.call.name === 'docs.search') return say({ id: m.id, came: found(m.call.input.words, lang) }); say({ id: m.id, ...run({ name: m.call.name, input: m.call.input, pressed: go, leave: m.leave === true }) })
++    }
++    frame.addEventListener('load', () => { if (port) { end(); return back() } const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', AT, [c.port2]) }); frame.src = `${AT}/`; pane.append(frame)          // a second load means that it went somewhere: it is taken away
++    return { frame, say, end }
++}
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+index 20ab5d4d..a274b953 100644
+--- a/website/assets/ask/page.mjs
++++ b/website/assets/ask/page.mjs
+@@ -6,6 +6,7 @@
+  * What the page answers is made of the lists of tools.mjs and of numbers: never what stands on it, a file, a name or what somebody typed. */
+ import { ANSWERS } from './answers.mjs'
+ import { w } from './words.mjs'
++import { openModel } from './model.mjs'
+ import { PAGES, PLACES, TOOLS, may, pageOf, address } from './tools.mjs'
+ const FRAME = '/ask/panel.htm', OFF = 'send.sgit.ai.ask-off', LAST = 'send.sgit.ai.ask-last', root = document.documentElement
+ const make = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
+@@ -47,11 +48,12 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+     document.head.append(make('link', { rel: 'stylesheet', href: '/assets/ask/beside.css' }))
+     const heights = s => { size = s; tall.hidden = on !== 1; tall.textContent = s === 'whole' ? '\u2304' : '\u2303'; tall.setAttribute('aria-label', s === 'whole' ? W.half : W.whole); for (const x of ['half', 'whole', 'line']) root.classList.toggle(`ask-${x}`, on === 1 && !pane.hidden && s === x) }, say = m => port?.postMessage(m), small = matchMedia('(max-width: 899px)'), sized = () => say({ size: small.matches ? size : 'beside' })
+     const drop = () => { port?.close(); port = null }, gone = () => { drop(); removeEventListener('message', hear); frame?.remove(); frame = null }
+-    let loaded = false
++    let loaded = false, asks = null          // asks: Ask Send with a model, when it is open (model.mjs)
++    const theme = () => root.dataset.theme === 'night' ? 'night' : 'day'
+     const hear = e => {
+         if (!frame || !loaded || port || e.source !== frame.contentWindow || e.origin !== 'null' || e.data !== 'ask-ready') return
+         const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', '*', [c.port2]); const last = kept(tab, LAST); try { sessionStorage.removeItem(LAST) } catch { /* nothing kept */ }
+-        say({ hello: 1, page, lang, theme: root.dataset.theme === 'night' ? 'night' : 'day', off: off(), last: ANSWERS.some(a => a.id === last) ? last : null }); frame.classList.remove('fb-waits'); sized()
++        say({ hello: 1, page, lang, theme: theme(), off: off(), last: ANSWERS.some(a => a.id === last) ? last : null }); frame.classList.remove('fb-waits'); sized()
+     }
+     const told = ({ data: m }) => {
+         if (!m || typeof m !== 'object') return
+@@ -60,6 +62,7 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+         else if (m.size === 'half') { heights('half'); sized() }
+         else if (names.includes(m.tool) && typeof m.on === 'boolean') { keep(local, OFF, names.filter(n => n === m.tool ? !m.on : off().includes(n))); say({ off: off() }) }
+         else if (m.close) close()
++        else if (m.model && !asks) { asks = openModel({ pane, page, lang, theme, title: W.ask, run: call => run(call, page, lang), close, back: () => { asks = null; if (frame) frame.hidden = on !== 1; heights('half'); sized() } }); if (asks) frame.hidden = true }
+     }
+     const open = () => {
+         if (frame) return
+@@ -69,12 +72,12 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+     let on = 0
+     const pick = (i, quiet) => {
+         on = i; tabs.forEach((b, j) => { b.setAttribute('aria-selected', i === j); b.tabIndex = i === j ? 0 : -1 }); for (const x of messages) x.hidden = i === 1; wait.hidden = i === 1; pane.setAttribute('aria-label', i ? W.ask : W.messages)
+-        if (i) open(); if (frame) frame.hidden = !i; if (!i) unring(); heights('half'); sized(); remember(i ? 'ask' : 'messages'); if (!quiet) tabs[i].focus()
++        if (i) open(); if (frame) frame.hidden = !i || !!asks; if (asks) asks.frame.hidden = !i; if (!i) unring(); heights('half'); sized(); remember(i ? 'ask' : 'messages'); if (!quiet) tabs[i].focus()
+     }
+     tabs.forEach((b, i) => { b.onclick = () => pick(i); b.onkeydown = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); pick(1 - i) } } })
+     pick(first === 'ask' ? 1 : 0, true)
+     small.addEventListener('change', sized)
+     new MutationObserver(() => heights(size)).observe(pane, { attributes: true, attributeFilter: ['hidden'] })
+-    new MutationObserver(() => say({ theme: root.dataset.theme === 'night' ? 'night' : 'day' })).observe(root, { attributes: true, attributeFilter: ['data-theme'] })
++    new MutationObserver(() => { say({ theme: theme() }); asks?.say({ theme: theme() }) }).observe(root, { attributes: true, attributeFilter: ['data-theme'] })
+     return { messages: () => pick(0, true), closed: () => { unring(); heights('half') } }
+ }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index 61ed9bd3..d61f64f0 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -3,7 +3,7 @@
+  * It can read nothing of the page beside it, and its policy lets it reach nothing. What acts on the page goes through the channel to page.mjs, which asks may() again and answers with words of our lists.
+  * What is shown is built of nodes, never of HTML. The steps are shown as they are: a tick stands there when the answer came, and nothing waits to look busy. */
+ import { ANSWERS, offered, said } from './answers.mjs'
+-import { PAGES, PLACES, DID, TOOLS, may, listed, typed } from './tools.mjs'
++import { PAGES, PLACES, DID, TOOLS, may, mayAsk, listed, typed } from './tools.mjs'
+ import { find, clear } from './find.mjs'
+ import { w } from './words.mjs'
+ const WORDS = {
+@@ -75,7 +75,7 @@ async function tool(call, q) {
+     const b = begin(q ?? T.show(place(call.input.place))), r = await step(b.steps, call, { me: b.me })
+     if (r.no === 'unsent') return done(b, el('p', { textContent: T.anyway }), way(call.input.page)); if (call.name === 'page.show' && r.came) { line = T.shown(place(call.input.place)); undo = true; draw() } done(b, el('p', { textContent: r.text ?? '' }))
+ }
+-const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; const call = typed(q); call ? tool(call, q) : search(q) }
++const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; if (q === '/model') return mayAsk(page) ? port.postMessage({ model: 1 }) : log.append(el('p', { className: 'low', textContent: T.no.page })); const call = typed(q); call ? tool(call, q) : search(q) }
+ const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
+ 
+ /** The foot is drawn once, and then changed in place, so that what somebody writes and the cursor stay. */
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index d87ab249..d8677575 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -10,10 +10,11 @@ export const VERSION = 1
+ export const REACHES = false
+ 
+ /** The pages that the panel can lead to: every address has to be there in both languages, but for `one`, which has one address for both. `closed` has to agree with website/data/page-kinds.json (tests/test_ask.mjs). On a closed page there is no panel.
+- * `holds`: there can be a field on it for a key, a passphrase or the words of a backup. From the step on where anything leaves the browser there is no panel there either (cl-1.security.semgrep, 30 December 2026): see REACHES. */
++ * `holds`: there can be a field on it for a key, a passphrase or the words of a backup. A panel of this address that reached anything would not stand there: see REACHES.
++ * `never`: nor is there Ask Send with a model, which stands at an address of its own (mayAsk). On the others that hold one it may, because it reads nothing of this page (cl-1.security.semgrep, 30 December 2026). */
+ export const PAGES = {
+-    '/': { ...w('Home'), holds: true }, '/send/': { ...w('Send'), holds: true }, '/sent/': w('What you sent'), '/open/': { ...w('Open'), one: true, holds: true }, '/keys/': { ...w('Keys'), holds: true }, '/vaults/': w('Vaults'),
+-    '/settings/': { ...w('Settings'), holds: true }, '/learn/': w('How it works'), '/learn/security/': w('Security'), '/learn/problems/': w('When something goes wrong'),
++    '/': { ...w('Home'), holds: true }, '/send/': { ...w('Send'), holds: true }, '/sent/': w('What you sent'), '/open/': { ...w('Open'), one: true, holds: true }, '/keys/': { ...w('Keys'), holds: true, never: true }, '/vaults/': w('Vaults'),
++    '/settings/': { ...w('Settings'), holds: true, never: true }, '/learn/': w('How it works'), '/learn/security/': w('Security'), '/learn/problems/': w('When something goes wrong'),
+     '/learn/google-drive/': w('Google Drive'), '/use/pricing/': w('Prices'), '/use/credit/': w('The number at the top'), '/use/with-your-agent/': w('With your agent'),
+     '/answers/': w('Short answers'), '/about/privacy/': { ...w('What this site counts'), one: true }, '/secret/share/': { ...w('A secret as a picture'), closed: true, one: true },
+     '/use-cases/ask-for-a-secret/': { ...w('Ask for a secret'), closed: true }, '/use-cases/send-a-password/': { ...w('Send a password'), closed: true }, '/tools/photo-data/': { ...w('What a photo says'), closed: true }, '/contacts/': { ...w('Contacts'), closed: true },
+@@ -35,13 +36,17 @@ export const TOOLS = [
+     { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page') },
+     { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down') },
+ ]
++/** What a model may ask for, and no more: these three read. It asks for them at ask.send.sgit.ai, and model.mjs answers. */
++export const MODEL = [
++    TOOLS.find(t => t.name === 'docs.search'), { name: 'docs.page', kind: 'read', input: { page: Object.keys(PAGES) }, leaves: w('the text of this page of ours'), says: w('Read one of our pages') }, TOOLS.find(t => t.name === 'page.look'),
++]
+ const own = (o, k) => typeof k === 'string' && Object.hasOwn(o, k)
+ /** Is there no panel on this page? */
+ const none = (page, reaches) => !own(PAGES, page) || !!PAGES[page].closed || reaches && !!PAGES[page].holds
+ 
+ /** May this call run on this page? { tool } or { no: 'unknown' | 'off' | 'page' | 'input' | 'press' }. `off`: the names that are switched off. `pressed`: a person pressed for exactly this. */
+-export function may(call, { page, off = [], pressed = false, reaches = REACHES } = {}) {
+-    const tool = TOOLS.find(t => t.name === call?.name); if (!tool) return { no: 'unknown' }
++export function may(call, { page, off = [], pressed = false, reaches = REACHES, tools = TOOLS } = {}) {
++    const tool = tools.find(t => t.name === call?.name); if (!tool) return { no: 'unknown' }
+     if (off.includes(tool.name)) return { no: 'off' }
+     if (none(page, reaches) || tool.pages && !tool.pages.includes(page)) return { no: 'page' }
+     const given = call.input ?? {}, wanted = Object.keys(tool.input); if (typeof given !== 'object' || Array.isArray(given) || Object.keys(given).length !== wanted.length) return { no: 'input' }
+@@ -51,6 +56,8 @@ export function may(call, { page, off = [], pressed = false, reaches = REACHES }
+     }
+     return tool.kind === 'press' && !pressed ? { no: 'press', tool } : { tool }
+ }
++/** May Ask Send with a model stand on this page? */
++export const mayAsk = page => own(PAGES, page) && !PAGES[page].closed && !PAGES[page].never
+ /** What this page offers, for the panel, and later for a model: a tool that is off is not in it at all. */
+ export const listed = (page, off = [], reaches = REACHES) => none(page, reaches) ? [] : TOOLS.filter(t => !off.includes(t.name) && (!t.pages || t.pages.includes(page)))
+ /** "/docs.search photo" as a call, or null when it is a question. A tool with one input takes the rest of the line. */
+diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
+index ba635b89..9d13204c 100644
+--- a/website/lang/pt/ask.json
++++ b/website/lang/pt/ask.json
+@@ -45,6 +45,7 @@
+  "Press a question, or search the pages of Send. Nothing leaves your browser.": "Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.",
+  "Prices": "Preços",
+  "Read answer": "Ler resposta",
++ "Read one of our pages": "Leu uma das nossas páginas",
+  "Read what our page says": "Leu o que diz a nossa página",
+  "Read what the Timeline wrote down": "Leu o que a Linha do tempo registou",
+  "Search": "Procurar",
+@@ -119,6 +120,7 @@
+  "stored kept cloud upload": "guardado nuvem",
+  "the box for a file": "a caixa para um ficheiro",
+  "the box for a secret": "a caixa para um segredo",
++ "the text of this page of ours": "o texto desta nossa página",
+  "virus harm danger trust": "vírus perigo mal confiar",
+  "what is not in the list": "o que não está na lista",
+  "worry unsigned signature trust really from who sent": "preocupar assinatura confiar mesmo quem enviou",
+-- 
+2.43.0
+

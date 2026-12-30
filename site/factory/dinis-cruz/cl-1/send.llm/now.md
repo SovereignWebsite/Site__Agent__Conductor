@@ -6,6 +6,12 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-30T18:46Z
+- **Ask Send with a model is built,** as two patches: work/ask-model/0002 for ask.send.sgit.ai and work/patches/0007 for Send. Nothing is pushed there, and no model was called.
+- **Security's third way** is in it: Send hands the text of a page over, and the frame reaches OpenRouter alone.
+- **The quote is corrected:** Mistral is a little dearer on the route that keeps nothing. The trial stays at about $1.90.
+- **v0.2.66 is live,** with the seven new answers.
+
 ## 2026-12-30T18:03Z
 - **The part that leads the talk with a model is made,** as a draft and without a model (work/ask-model/). Even a made-up model that obeys every order gets nothing done that the page does not allow.
 - **Next:** the box, its line and the sign-in, when security has said where the pages are read from.

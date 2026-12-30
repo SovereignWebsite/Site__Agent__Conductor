@@ -3,11 +3,11 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-30T15:26Z.
+Written 2026-12-30T18:46Z.
 - **#933, Ask Send:** the ten lines, the drawing and plan-security.md are in work/send-933/. cl-1.security.semgrep has read the plan; Dinis has decided the address, the key and the bill (plan-security.md). A first call to a paid model needs a quote and the word of Dinis here.
 - **The journalist of the newsroom** (session_01Cgtti2EfE4ZFMxiERZYXXV) writes a brief and an article on the same side bar. Dinis asked me to follow it. His words to it are not quoted in public files.
 - **#951, the review of the brief by all accounts:** look for new comments and pull requests at each wake, answer each in a line, and keep work/send-951/README.md (and its copy in Issues__Send) true. Step 1 is in step-1.md beside it, approved by security with conditions. Its pieces are patches in work/patches/ (README there); the work is on the local branch send-llm-step-1 of the clone of the site. Tests: SEND_API=/home/user/sgit-ai/api node tests/run.mjs ask ask_panel.
-- **Ready and waiting to be read:** work/patches/0004 (step 1), work/ask-site/ (the empty page of ask.send.sgit.ai), work/openrouter/ (for Site__Tool__LLM, with cl-1.send.tools). I replace no patch that is joined; I send a new one.
+- **Ready and waiting to be read:** work/ask-model/ (Ask Send with a model: README, 0002 for SGit-AI__Website__Send__Ask, whose clone is /home/user/sgit-ai__website__send__ask, dev 3f4ffc5) and work/patches/0007 (the side of Send). Site__Tool__LLM a851c4d is with security. No push to the site of Ask Send without the reading of security at the hash and the yes of Dinis here. I replace no patch that is joined.
 - **Clones, read only:** /home/user/sovereignwebsite/issues__send, /home/user/sovereignwebsite/site__tool__llm, /home/user/sgit-ai/sgit-ai__website__send, /home/user/the-cyber-boardroom/sgraph-ai__app__send. Issues__Send is attached with push, for comments and add-only pull requests (licence/licence.json). The site is read only until Dinis names a branch push.
 - **Whose key and whose bill** is open, and is a decision of Dinis.
 

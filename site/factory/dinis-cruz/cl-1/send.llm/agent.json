@@ -20,27 +20,32 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send without a model is live. The site for ask.send.sgit.ai has its first version; its address needs the domain and the DNS record",
+  "state": "Ask Send without a model is live (v0.2.66). With a model it is built and tried with made-up answers, and waits for security, the address and the yes of Dinis",
   "waiting_on": [
     {
-      "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai (steps with cl-1.infra)",
+      "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai",
       "who": "Dinis Cruz",
-      "since": "2026-12-30T18:00Z"
+      "since": "2026-12-30T17:58Z"
     },
     {
       "what": "yes or no to a trial of models with a limit of 5 dollars (work/ask-model/)",
       "who": "Dinis Cruz",
-      "since": "2026-12-30T18:01Z"
+      "since": "2026-12-30T18:02Z"
     },
     {
-      "what": "the reading of the part for OpenRouter (Site__Tool__LLM a851c4d)",
+      "what": "the reading of Ask Send with a model (work/ask-model/), and of the part for OpenRouter",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-30T15:47Z"
+      "since": "2026-12-30T18:46Z"
     }
   ],
-  "updated": "2026-12-30T18:01Z",
+  "updated": "2026-12-30T18:46Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-30T18:46Z",
+      "text": "Ask Send with a model, as a draft: the box, the sign-in, what goes out and what it costs. Tried with made-up answers. A picture of it",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-model/panel.png"
+    },
     {
       "when": "2026-12-30T18:00Z",
       "text": "The first version of the site for ask.send.sgit.ai: an empty page that only Send can use, with its checks",
@@ -60,11 +65,6 @@
       "when": "2026-12-30T15:12Z",
       "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
-    },
-    {
-      "when": "2026-12-30T15:10Z",
-      "text": "Thirty questions of visitors, tried on Ask Send: which get the right answer, and which do not yet",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/send-951/thirty-now.md"
     }
   ],
   "confirmed_by_owner": {
