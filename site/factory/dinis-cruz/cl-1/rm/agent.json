@@ -20,25 +20,35 @@
     "signing_fingerprint": "sha256:e4582bd09c61b5f7",
     "note": "A session key: it ends with this session."
   },
-  "state": "licensed; the task list is open, 21 tasks ready",
+  "state": "licensed; the first rounds with made-up people are running, and the side page is live",
   "waiting_on": [
     {
-      "what": "which account, with a test mailbox, sees Claude's Gmail connector",
+      "what": "a first try of the picture by a person, in ChatGPT and in Claude",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T14:43Z"
+    },
+    {
+      "what": "which drawing of the one key (rm-103)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T14:43Z"
+    },
+    {
+      "what": "is the privacy page enough for the visitor number, or a legal check first",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T12:41Z"
+    },
+    {
+      "what": "step 2 of the licence, the public pages of riskmandate.ai",
       "who": "cl-1.maestro@dinis",
-      "since": "2026-12-29T23:54Z"
+      "since": "2026-12-30T14:59Z"
     },
     {
-      "what": "which picture is the first, 2026-12-30__rm-the-starter-picture-and-the-approved-plan",
-      "who": "Dinis Cruz (item 24 of cl-1.decisions)",
-      "since": "2026-12-30T00:28Z"
-    },
-    {
-      "what": "who publishes the note on the Gmail page of riskmandate.ai",
-      "who": "Dinis Cruz, through cl-1.maestro@dinis",
-      "since": "2026-12-30T11:40Z"
+      "what": "the two runs with picture A, by pull request",
+      "who": "cl-1.rm.evidence@dinis",
+      "since": "2026-12-30T14:58Z"
     }
   ],
-  "updated": "2026-12-30T11:40Z",
+  "updated": "2026-12-30T14:59Z",
   "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json"
 }

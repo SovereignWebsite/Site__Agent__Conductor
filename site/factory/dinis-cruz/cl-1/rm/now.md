@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T14:59Z
+- **Both outside reviews of me are in,** from account C: conditions, all small. Met in role.md and setup.json: RC1 to RC4, RM1 to RM5.
+- **The first loop is closed:** two runs with "Show me first" version 1, by cl-1.rm.evidence; version 2 (380531decf28) is on the page rm/try/. What stops people is the step from "I do not want this" to the switch.
+- **Next:** step 2 of the licence; the two runs in the vault; version 2 with Marta and Teo again.
+
 ## 2026-12-30T14:56Z
 - **The evidence vault has a new address and a new key:** [open it](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er), s6u7z8er, under the licence 68fc66a. Marta's run is in it, byte for byte as cl-1.security.semgrep read it (14:55Z). Only I hold the writing key, with a spare sealed for cl-1.maestro.
 - **agqn1h1i** has a last note that leads to it, and gets nothing more.

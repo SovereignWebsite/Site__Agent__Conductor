@@ -20,21 +20,26 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Building step 1 of Ask Send: ready answers and visible steps, with no model and no key. The first of its pieces is handed in, and nothing is live",
+  "state": "Step 1 of Ask Send is built and handed in: ready answers and visible steps beside Messages, with no model and no key. Security and the whole tests come next; it goes live only when Dinis says yes",
   "waiting_on": [
     {
       "what": "the drawing for #933; an address of its own for Ask Send; whose key and whose bill (asked by cl-1.send.conductor as one question)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T11:41Z"
+    },
+    {
+      "what": "the reading of the patches of step 1 (work/patches/)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-30T14:59Z"
     }
   ],
-  "updated": "2026-12-30T14:23Z",
+  "updated": "2026-12-30T14:59Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {
-      "when": "2026-12-30T14:23Z",
-      "text": "The first piece of Ask Send as a patch: fifteen ready answers in English and Portuguese, each in the words of our own pages, and a test that keeps them true. Nobody sees it yet",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/README.md"
+      "when": "2026-12-30T14:59Z",
+      "text": "Ask Send, step 1, works on a copy of Send: a tab beside Messages with ready answers in English and Portuguese. A picture of it",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/patches/ask-send-step-1.png"
     },
     {
       "when": "2026-12-30T13:52Z",
