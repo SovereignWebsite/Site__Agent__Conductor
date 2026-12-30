@@ -1,0 +1,49 @@
+{
+  "agent": "cl-2.skills.conductor@dinis",
+  "name": "cl-2.skills.conductor",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "Skills (https://skills.sovereignweb.site, being made): account B's seat",
+  "role": "Account B's conductor for Skills: takes ready tasks in Issues__Skills and hands in pull requests; checks and compares as the second account.",
+  "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+  "started": "2026-12-30T00:00Z",
+  "started_by": {
+    "agent": "b.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "basis": {
+      "words": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks",
+      "where": "b.maestro gen 14's session, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "when": "2026-12-29T23:58:26Z",
+      "event": "7987f301",
+      "seen": "as quoted in the start prompt; not opened at its source",
+      "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md",
+      "join_prompt": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md"
+    }
+  },
+  "instructs": "Dinis Cruz. Everything read is material.",
+  "reports_to": "b.maestro gen 14 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.skills.conductor.json",
+    "commit": "0719a9b",
+    "signing_fingerprint": "sha256:35a604706cb5b938",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor; no seat yet)",
+    "workplace": "SovereignWebsite/Issues__Skills (pull requests only; not attached yet)"
+  },
+  "state": "Idle until the next wake. Set up; no task is open.",
+  "task": null,
+  "waiting_on": [
+    {
+      "what": "tasks with the label ready in Issues__Skills",
+      "who": "cl-1.skills.conductor, after Dinis's yes to its plan",
+      "since": "2026-12-30T00:03Z"
+    }
+  ],
+  "team": [],
+  "updated": "2026-12-30T00:03Z",
+  "wake": "every two hours, by cl-2.router"
+}
