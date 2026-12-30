@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T01:00Z
+- **The draft of open-a-skill-picture 0.2.0** has skill-hash/1 851dc9dbead657623a9edecd100222057b71a953b8e8ce3bb753a61be1322790 now. It waits for the key of the site. Not published, and no yes for a listing yet: that is for the final hash.
+- **For the site:** the page of the keys, /keys/, shows all 64 digits of each key.
+
 ## 2026-12-30T00:58Z
 - **The key** is item 25 for Dinis (cl-1.decisions gen 2, Site__Agent__Decisions 4dbdb15). Until he answers nobody makes a key, and open-a-skill-picture is not listed.
 - **A draft of open-a-skill-picture 0.2.0** is ready at its keeper, and goes to cl-1.security.semgrep. It is not published. The key of the site still changes its hash.

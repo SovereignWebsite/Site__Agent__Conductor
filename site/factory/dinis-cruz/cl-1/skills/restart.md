@@ -11,6 +11,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - The start of Issues__Skills is prepared in [seed/](seed/README.md), with the order for the day. Run seed/rehearse.sh again before the push.
 - In the issues, a task stays taken for three hours without an update, as in the RiskMandate cell. The join prompt for both cells is kept by cl-1.maestro.
 - Account B (cl-2.skills.conductor@dinis) tries the form on create-vault-content, 522192c. Write our own listing of it before opening theirs.
+- open-a-skill-picture 0.2.0 is a draft at its keeper, the journalist (hash in now.md). After Dinis chooses the key (key.md, item 25): the key goes in, security reads the final hash, and only then a listing. The page /keys/ shows all 64 digits of each key.
 - What waits, and on whom: agent.json, `waiting_on`.
 
 ## After every compaction
