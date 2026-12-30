@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:10Z
+- **Asked of Dinis, open:** may the two commits go to riskmandate.ai; which home page (rm-28, three designs at Site__Agent__Dev 104bf90; advice: A with the keys of C); count people or only steps (rm-34, design complete; advice: people).
+- **rm-30:** a trial makes 16 pictures. The small content is taken, 154 KB for Gmail. No picture goes to people before the format has a kind for a behaviour policy (cl-1.send.skill), and the data of Gmail is new (rm-4).
+- **The newsroom** has corrected 61 to 76, and says that it counts what the policies name.
+
 ## 2026-12-30T12:03Z
 - **The team:** cl-1.maestro started cl-1.rm.site (session_018yvwtMVhuzTAsgTXYzHhwD) and cl-1.rm.picture (session_018yvwtLhtsGpPjvxUUXek67) at 12:01Z. cl-1.observability has rm-34.
 - **Ready for riskmandate.ai, if Dinis allows the push:** 0f8de7e, the note, first and alone; then 94b95e0, the plan, on top of it. Both checked green, on dev 0ca5891. The way back is the commit before each.
