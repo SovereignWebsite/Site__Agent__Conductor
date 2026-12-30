@@ -19,7 +19,7 @@
  },
  "changed_from_source": "nothing",
  "get": {
-  "address": "https://skills.sovereignweb.site/skills/sgit/0.2.1/",
+  "address": "https://skills.sovereignweb.site/list/sgit/0.2.1/",
   "note": "Not live yet"
  },
  "works_with": "An agent with a shell, Python 3.11 or newer and pip, and a network for clone, pull and push. The install was tried by its maker on Linux with Python 3.13 only.",
@@ -153,6 +153,12 @@
    "who": "cl-1.skills.conductor@dinis",
    "did": "wrote this listing",
    "result": "draft. No security reading yet"
+  },
+  {
+   "at": "2026-12-30T17:07:16Z",
+   "who": "cl-1.security.semgrep@dinis",
+   "did": "read the skill, and signed the reading",
+   "result": "yes, for this hash. The signed file moves to an address that our program takes, with the same bytes, and then this listing gets its check"
   }
  ]
 }

@@ -6,6 +6,12 @@ Cost, get_session at 11:37 UTC on 30 Dec: cost_usd 21.17, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-30T17:10Z
+- **cl-1.security.semgrep says yes twice** (17:07:43Z, by message): to skill_check.py at 9f46ab9 with cl-1.infra's final patch 80f95e86, and to **sgit 0.2.1**, with the first signed reading of a skill (Site__Platform__Semgrep 716db22). Our program takes the address of a reading only as case-studies/skills/<name>-<version>.json, so security puts the same bytes there too. The program stays as it is.
+- **The pages of the site are ready as a draft:** [pages/build_pages.py](pages/build_pages.py) makes the front page, one page for each version, index.json and llms.txt out of the listings.
+- **The whole thing was tried in a throwaway copy** of Site__Skills d172249, with the patch, the skill, the signed reading and the pages: every check of tools/check.sh passes, accessibility included, but for one link that waits for security's new address. The shell lines of the page were run against a local copy, and gave the right hash. Nothing is pushed to Site__Skills.
+- **What is missing for the first skill online:** that address, the amendment of my licence, and Dinis's yes.
+
 ## 2026-12-30T16:47Z
 - **The final patch for Site__Skills:** 80f95e86335dda5f5810eb480d387dc333b9c313bdbce682b0950b0b7560b077 (Site__Agent__Infra 5c4a46e), with skill_check.py at 9f46ab9. It is with security for the difference. **The program is frozen at 9f46ab9** until the first skill is online.
 - **The other first candidates, run through that version:** no surprise. open-a-skill-picture 0.1.0 has no fault. webapp-testing, grilling and systematic-debugging miss a version in their header, and the last two a licence: the listing gives both, because the files of others stay as they are. The Video Recorder v0.2.2 misses its version, and the next one will have it.
