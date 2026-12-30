@@ -1,23 +1,23 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T12:51Z",
+ "checked_at": "2026-12-30T13:29Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.61 go live when it is tested and read?",
+   "title": "May v0.2.62 go live when its tests are green?",
    "context": [
-    "The picture says what is inside, a message goes along with a file, a new persona with Google is a new one, and questions on this page can be answered here.",
-    "cl-2 walked it on phones; its two repairs are in. The last tests run, and security reads the last change."
+    "A film goes straight from the Video Recorder into Send. The user area shows your Google account. In Admin each agent says what it does. One command builds Send for somebody's own server.",
+    "Security said yes; one small change for the invitation page is still to be read."
    ],
    "why": "Every version needs your yes.",
-   "unlocks": "The new picture for everybody.",
-   "say": "Release v0.2.61 then.",
+   "unlocks": "The Video Recorder with Send it.",
+   "say": "Release v0.2.62 then.",
    "issues": [
-    935,
-    844,
-    937
+    866,
+    937,
+    882
    ]
   },
   {
@@ -263,6 +263,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-30 13:03 UTC",
+   "text": "v0.2.61 may go live: the picture says what is inside. Live since 13:27 UTC."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

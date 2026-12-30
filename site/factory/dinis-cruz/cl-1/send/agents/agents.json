@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T12:43Z",
+ "checked_at": "2026-12-30T13:29Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -21,12 +21,8 @@
      "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages",
      "state": "works",
      "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-     "now": "v0.2.60 is live. v0.2.61 waits for two repairs of cl-2 and the word of Dinis",
+     "now": "v0.2.61 is live. v0.2.62 is in its tests, and needs a yes",
      "waits_for_dinis": [
-      {
-       "what": "may v0.2.61 go live when it is walked",
-       "since": "2026-12-30T11:42Z"
-      },
       {
        "what": "the payment link of Stripe, £5",
        "since": "2026-12-30T11:33Z"
@@ -37,6 +33,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-30T13:27Z",
+       "text": "v0.2.61 is live: the picture says what is inside, a message goes along with a file, a new persona with Google",
+       "url": "https://send.sgit.ai/versions/"
+      },
       {
        "when": "2026-12-30T12:28Z",
        "text": "v0.2.60 is live: your key from before comes along, and pages for a quote and an invitation",
@@ -58,15 +59,37 @@
        "url": "https://send.sgit.ai/versions/"
       }
      ],
-     "updated": "2026-12-30T12:29Z"
+     "updated": "2026-12-30T13:29Z"
     },
     {
      "name": "cl-1.send.dev",
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "onboarding (gen 1): area from the JML templates",
-     "updated": "2026-12-21T13:53Z"
+     "now": "send-263-dev 1aed7d5f5 (#882 + #941 on v0.2.62) with the conductor for v0.2.63.",
+     "done": [
+      {
+       "when": "2026-12-30T12:48:53Z",
+       "text": "One bar for all sites of Send: a pinned, hash-checked folder from Send's own pages, and one command for the other sites (#941)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-941-frame"
+      },
+      {
+       "when": "2026-12-30T12:48:53Z",
+       "text": "Words and files for a contact go signed inside the seal of their picture; the reader sees one line saying who it is from (#882)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-882-sign"
+      },
+      {
+       "when": "2026-12-30T11:05:00Z",
+       "text": "Words and files in one picture for one person, counted as one thing sent (#844, v0.2.61)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-dev-844c"
+      },
+      {
+       "when": "2026-12-30T10:20:00Z",
+       "text": "A new browser given a friend's card answers inside a persona, with one name; the friend goes in with the key (v0.2.60)",
+       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-259-answer"
+      }
+     ],
+     "updated": "2026-12-30T13:29:17Z"
     },
     {
      "name": "cl-1.send.design",
@@ -170,14 +193,38 @@
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "v0.2.44 is handed in (work/0030 to 0038). Next: the whole set on it when it is closed",
+     "now": "Your own Send (882) and what each agent says about itself on Admin, both for v0.2.62. Then your recording of the slow pages (845)",
      "waits_for_dinis": [
       {
        "what": "step 4 of Issues__Send #534: may dev accept a green result of the same code (site/decisions/requests/2026-12-28__send-dev-accepts-a-green-result.json)",
        "since": "2026-12-28T15:03Z"
+      },
+      {
+       "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
+       "since": "2026-12-30T11:42Z"
+      },
+      {
+       "what": "A recording of the slow pages on your machines, from the Timeline (845)",
+       "since": "2026-12-29T15:21Z"
       }
      ],
-     "updated": "2026-12-28T23:15Z"
+     "done": [
+      {
+       "when": "2026-12-30T12:28Z",
+       "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
+      },
+      {
+       "when": "2026-12-30T11:39Z",
+       "text": "Answers to your decisions from Admin, words to one agent, and a new Timeline: tested and joined for v0.2.61",
+       "url": "https://send.sgit.ai/admin/timeline/"
+      },
+      {
+       "when": "2026-12-29T21:52Z",
+       "text": "Reviewed the article about the seven circles (882)",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/882"
+      }
+     ],
+     "updated": "2026-12-30T12:35Z"
     },
     {
      "name": "cl-1.send.website",
@@ -339,7 +386,7 @@
        "url": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-933/work/cl-1.send.llm/before.md"
       }
      ],
-     "updated": "2026-12-30T12:24Z"
+     "updated": "2026-12-30T13:11Z"
     }
    ]
   },

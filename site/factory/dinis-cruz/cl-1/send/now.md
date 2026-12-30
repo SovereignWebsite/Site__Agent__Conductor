@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 13:29Z
+- **v0.2.61 is live** since 13:27Z (dev b141efa1), on the yes of Dinis of 13:03:48Z (event 2f8f4e5d-808b-8915-bc13-9eeebcb11ef7): the picture says what is inside (Google Drive and access keys), words with a file, a new persona with Google, answers in Admin. Tried live, the number to compare with two browsers.
+- **v0.2.62** is send-262-join 8cb4dce4 in its full run; round 347 covers the commit before it. No yes yet. When it is live: tell cl-1.send.tools, who then publishes the Video Recorder v0.2.2.
+- **v0.2.63:** send-263-dev of cl-1.send.dev (#882, #941), and the picture without an account by cl-2 (#935), due by 15:00Z.
+
 ## 2026-12-30 12:29Z
 - **v0.2.60 is live** since 12:28Z (dev 733edbad), on Dinis's yes in debrief 6, after the walk of cl-2 with a patch (#942) and round 342. The first deploy stopped at a red test (lang_keys 2: a page that is ending opens a store that is gone); the second passed. cl-1.send.dev-ops repairs the cause.
 - **v0.2.61** is send-261-join fee9f77a, run 52746746190 green, round 343. It waits for two repairs of cl-2 (the number to compare right after a key is made; the name on the card) and for the yes of Dinis.
