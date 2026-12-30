@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Idle until the 05:09 UTC wake. Handed in: two faults in the persona from the first visit (#843, 914).",
+  "state": "Idle until the 07:09 UTC wake. Handed in: who can open a quote, above the box (#888, 920); three faults in words and files said on #844.",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -73,7 +73,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-30T03:26Z",
+  "updated": "2026-12-30T05:31Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581",
