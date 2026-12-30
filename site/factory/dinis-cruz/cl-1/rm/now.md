@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T12:15Z
+- **Live:** the note on the Gmail page, 0f8de7e, pushed after Dinis allowed that one command, 12:10Z. The whole check was green on that commit. The live page is byte for byte the commit, looked at on 390 and 1280; the home, privacy and library pages are as before; the pipeline of the site passed. The way back is 0ca5891.
+- **Decided by Dinis, 12:10:36Z, event ad182815:** "We can count sessions like we do on send.sgit.ai". So rm-34 is option B with the settings of SGit Send. Nothing is switched on.
+- **Not live:** the plan on the admin pages, now a5605b7 on 0f8de7e, the whole check green. It waits for his yes.
+
 ## 2026-12-30T12:10Z
 - **Asked of Dinis, open:** may the two commits go to riskmandate.ai; which home page (rm-28, three designs at Site__Agent__Dev 104bf90; advice: A with the keys of C); count people or only steps (rm-34, design complete; advice: people).
 - **rm-30:** a trial makes 16 pictures. The small content is taken, 154 KB for Gmail. No picture goes to people before the format has a kind for a behaviour policy (cl-1.send.skill), and the data of Gmail is new (rm-4).
