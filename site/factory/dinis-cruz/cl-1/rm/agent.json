@@ -20,13 +20,8 @@
     "signing_fingerprint": "sha256:e4582bd09c61b5f7",
     "note": "A session key: it ends with this session."
   },
-  "state": "the plan is approved; three assessments checked by account B; the issues repository is prepared, not pushed; not licensed yet",
+  "state": "licensed; the task list is open, 21 tasks ready",
   "waiting_on": [
-    {
-      "what": "the licence: the behaviour policy and security reviews of account B",
-      "who": "Dinis Cruz says yes in those two sessions",
-      "since": "2026-12-29T22:52Z"
-    },
     {
       "what": "which account, with a test mailbox, sees Claude's Gmail connector",
       "who": "cl-1.maestro@dinis",
@@ -36,8 +31,14 @@
       "what": "which picture is the first, 2026-12-30__rm-the-starter-picture-and-the-approved-plan",
       "who": "Dinis Cruz (item 24 of cl-1.decisions)",
       "since": "2026-12-30T00:28Z"
+    },
+    {
+      "what": "who publishes the note on the Gmail page of riskmandate.ai",
+      "who": "Dinis Cruz, through cl-1.maestro@dinis",
+      "since": "2026-12-30T11:40Z"
     }
   ],
-  "updated": "2026-12-30T10:14Z",
-  "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)"
+  "updated": "2026-12-30T11:40Z",
+  "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)",
+  "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json"
 }

@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T11:41Z
+- **Site__Tool__LLM: the border with cl-1.send.llm (Ask Send, Issues__Send #933).** The general part that talks to OpenRouter goes there as a fixed version; the panel, its tools and its words stay in Send, which pins the version. cl-1.send.llm makes the patch, from sg-llm.js of SGraph-AI__App__Send; cl-1.security.semgrep reads it, and I read and publish it. The content of a message can be a list of parts, so that Transcribe and the Narrated Review can send sound through the same module.
+
 ## 2026-12-30T11:38Z
 - **Dinis said yes to the page on Send** ("Build the film page", in the session of cl-1.send.drive, as it tells me). It is built on branch send-261-take of the site.
 - **One addition to version 1 of the messages:** ready carries `load`, 32 hex digits, new at each load of Send's page. The recorder answers once for each load and listens to the newest port only, so a change of persona does not lose the film. In v0.2.2 now: files.json 2aeb67cc, 9 of 9 tests of send-it. The earlier 89a8fef7 is the past, and cl-1.security.semgrep has to read the change.

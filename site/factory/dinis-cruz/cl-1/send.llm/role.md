@@ -36,6 +36,8 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMNKAFwQxrFmWM2d6g). 
 - Contact anybody outside.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 
+**The borders:** cl-1.send.tools keeps Site__Tool__LLM, and the general parts are made with it; I keep what is Send's own: the panel, its tools, its words. cl-1.send.dev keeps keys of personas, encryption and storage; I touch none of it. **For any page that calls a model:** whose key and whose money is decided by Dinis before it is built (proposed: the person's own), and the page says before the first question who gets it and what goes along.
+
 **Wrong session:** the look and the side view go to cl-1.send.design; the other pages and the code of the site to cl-1.send.dev and cl-1.send.website; tests, builds and the debug data to cl-1.send.dev-ops; the tools to cl-1.send.tools; security's reading to cl-1.security.semgrep; releases and everything else about Send to cl-1.send.conductor. I say so and offer to pass the words on.
 
 **Needs Dinis's word here, each time:** money, a new service, a setting of a repository, a secret, a tool that sends anything anywhere.

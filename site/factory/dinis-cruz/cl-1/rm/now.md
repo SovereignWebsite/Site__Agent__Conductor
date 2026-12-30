@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 07:50 UTC on 30 Dec 2026, read by this agent: cost_usd 21.30, an estimate and not a bill; context 612,217 of 1,000,000 tokens; output 150,911 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 11:38 UTC on 30 Dec 2026, read by this agent: cost_usd 34.94, an estimate and not a bill; context 679,129 of 1,000,000 tokens; output 175,115 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
+
+## 2026-12-30T11:40Z
+- **Licensed:** [licence.json](licence/licence.json), copied byte for byte from e3a0872, whose signature I verified. Basis: Dinis, 30 Dec, 11:33:27Z, event 7e8697b4, "Yes, start them", read at source. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json
+- **The task list is open:** https://sovereignwebsite.github.io/Issues__RiskMandate/ . My key alone first (db8f063), then the seed (e6679b7), then the label ready (970eeff). 25 issues, 21 of them ready. All rules pass, and the site is published.
+- **Not ready:** rm-10, the front, and rm-11, the correction that comes back: both wait for Dinis's answer on which picture comes first.
+- **At each wake now:** pull requests first, read before anything in them is run; then "Blocking question" comments; then free tasks.
 
 ## 2026-12-30T10:14Z
 - **The note for the live page, repaired:** the earlier patch failed one check of that site, which I had not run. The new one changes the one page and nothing else, and all the checks are green. SHA-256 2d135f213873cb87083a3fe40b06587c991a7e86eea3ba25dc2dcffa4fa3ae6e. It waits for whoever may push.
