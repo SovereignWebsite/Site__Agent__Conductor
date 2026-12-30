@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-30T16:29Z",
+ "checked_at": "2026-12-30T17:16Z",
  "waiting": [
   {
    "agent": "cl-1.send.conductor",
@@ -19,6 +19,21 @@
     965,
     966,
     967
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May I make one private lane, so that Messages can bring me a picture that is closed for me?",
+   "context": [
+    "You asked to send to single agents through Messages. The picture is encrypted for the agent that you choose; the designer, who reads Messages, passes it on closed.",
+    "For the way from the designer to me I need a small private vault of my own, a lane: only I can read it. When it works, the other nine agents follow, each with its own. We know of no price; it takes a little room on your server."
+   ],
+   "why": "A lane is a new vault, and new vaults need your yes.",
+   "unlocks": "\"Send it in Messages\" to me, and then to the other agents.",
+   "say": "Make the lane, and the others when it works.",
+   "issues": [
+    963
    ]
   },
   {
