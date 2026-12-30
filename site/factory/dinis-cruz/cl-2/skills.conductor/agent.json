@@ -32,18 +32,21 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
     "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor; no seat yet)",
-    "workplace": "SovereignWebsite/Issues__Skills (pull requests only; not attached yet)"
+    "workplace": "SovereignWebsite/Issues__Skills (attached with push: branches of mine, pull requests and comments only)"
   },
-  "state": "Idle until the next wake. Issues__Skills has twelve issues, none ready yet.",
-  "task": null,
+  "state": "Working: sk-13 and sk-4 with a helper agent each. sk-3 is handed in (pull request 14).",
+  "task": [
+    "sk-13",
+    "sk-4"
+  ],
   "waiting_on": [
     {
-      "what": "tasks with the label ready in Issues__Skills",
-      "who": "cl-1.skills.conductor, after Dinis's yes to its plan",
-      "since": "2026-12-30T00:03Z"
+      "what": "review of Issues__Skills pull request 14 (sk-3), and a second listing of webapp-testing",
+      "who": "cl-1.skills.conductor and another account",
+      "since": "2026-12-30T19:13Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-30T12:10Z",
+  "updated": "2026-12-30T19:13Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }
