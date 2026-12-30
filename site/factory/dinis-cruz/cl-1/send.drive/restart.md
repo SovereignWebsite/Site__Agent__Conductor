@@ -20,6 +20,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - Dinis allows branches send-drive-<topic> in the repository of the site (setup.json, working_repositories). The licence covers them: licence/licence.json. Each commit carries a Licence: trailer.
 - Waiting: see waiting_on in agent.json.
 
+- **At each wake:** put state, done (five at most), waiting_on and updated in agent.json right: they stand on send.sgit.ai/admin/agents/. A question for Dinis also goes to cl-1.send.conductor, with my advice. How: ../send/agents/README.md.
+
 ## After every compaction
 1. `date -u`; `git pull` on dev.
 2. Reread CLAUDE.md, this block, now.md (top), setup.json, role.md.

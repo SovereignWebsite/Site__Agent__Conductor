@@ -21,24 +21,46 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "send-261-take 8bae5e35: /take/ (#858); next the page for all files (#842), when Dinis has chosen",
+  "state": "The page that takes a film from the Video Recorder and the new way to start a persona with Google are finished, and wait for their releases. Next is one page for all your files, once Dinis has chosen a drawing.",
   "waiting_on": [
     {
-      "what": "the test on two devices",
-      "who": "Dinis Cruz",
-      "since": "2026-12-29T22:42Z"
-    },
-    {
-      "what": "his choice between the drawings of #842",
+      "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
       "who": "Dinis Cruz",
       "since": "2026-12-29T23:23Z"
     },
     {
-      "what": "reading send-261-take 8bae5e35",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-30T11:49Z"
+      "what": "May the security page name the two further sites that share the sign-in with Google? My advice: yes",
+      "who": "Dinis Cruz",
+      "since": "2026-12-30T11:55Z"
+    },
+    {
+      "what": "His try of one persona on two devices",
+      "who": "Dinis Cruz",
+      "since": "2026-12-29T22:42Z"
     }
   ],
-  "updated": "2026-12-30T11:49Z",
-  "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
+  "updated": "2026-12-30T12:24Z",
+  "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
+  "done": [
+    {
+      "when": "2026-12-30T00:24Z",
+      "text": "On an iPad, the window of Google opens at the first press",
+      "url": "https://send.sgit.ai/login/drive/"
+    },
+    {
+      "when": "2026-12-29T22:40Z",
+      "text": "Anybody can keep a persona in their own Google Drive, and use it on another device",
+      "url": "https://send.sgit.ai/login/"
+    },
+    {
+      "when": "2026-12-29T22:40Z",
+      "text": "A page says why Google Drive is a good place, and what Google can read",
+      "url": "https://send.sgit.ai/learn/google-drive/"
+    },
+    {
+      "when": "2026-12-29T21:55Z",
+      "text": "A large film from Google Drive shows a small encrypted preview and a progress bar before it is downloaded",
+      "url": "https://send.sgit.ai/open/"
+    }
+  ]
 }
