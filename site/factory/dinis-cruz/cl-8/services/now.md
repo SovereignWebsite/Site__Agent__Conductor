@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-30 19:23Z: examples harvest 30 Dec
+- Examples gen 2, Site__Factory 5e9dea2: level 1, 40 repositories, 2036 commits (none withheld); level 2 subjects only (RiskMandate side page live, release 1.41.27, a synthetic-users film brief; Send site takes films from our tools at /take/); no new catalogue candidates; check.mjs ok (47 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-29 19:23Z: examples harvest 29 Dec
 - Examples gen 2, Site__Factory b3d4eaf: level 1, 44 repositories, 1175 commits (none withheld); work folder deleted after the run. Level 2 subjects only (the Video Recorder released as its own tool, v0.1.0 and v0.2.0, with security's build yes; Send v0.2.44 to v0.2.51; library v0.1.5); no new catalogue candidates; check.mjs ok (46 pages). F-0004 and F-0005 still with Dinis.
 
