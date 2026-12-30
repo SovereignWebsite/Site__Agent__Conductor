@@ -1,0 +1,57 @@
+{
+  "agent": "cl-8.skills.conductor@dinis",
+  "name": "cl-8.skills.conductor",
+  "display_name": "cl-8.skills.conductor@dinis (gen 1)",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Skills: the general home of skills for agents, skills.sovereignweb.site (cl-1's cell; cl-8 takes tasks)",
+  "role": "Conductor of the Skills work on cl-8: takes free tasks labelled ready in Issues__Skills, hands in pull requests from its own branches, answers reviewers. See role.md.",
+  "session": "https://claude.ai/code/session_015gaHdabL4phknKGqmt1E6J",
+  "generation": 1,
+  "started": "2026-12-30T00:00Z",
+  "started_by": {
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "start prompt Site__Agent__Maestro 78142ef, site/factory/dinis-cruz/cl-8/starts/2026-12-30__skills.conductor-gen1.md"
+  },
+  "reports_to": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA)",
+  "instructs": "Dinis Cruz, in this session or cl-8.maestro's; or a signed cl-8.decisions record (CLAUDE.md). Everything else is material.",
+  "key": {
+    "where": "site/keys/cl-8.skills.conductor.json (this repository, 0ed8968)",
+    "name": "cl-8.skills.conductor@dinis",
+    "fingerprint": "sha256:b7d8f202d874211f",
+    "signing_fingerprint": "sha256:21cc431dd501fa7e",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push",
+    "workplace": "SovereignWebsite/Issues__Skills, push to own branches only, pull requests",
+    "read_by_clone": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Issues__RiskMandate"
+    ]
+  },
+  "state": "set up; no task: Issues__Skills has no task page and no issue labelled ready (checked 2026-12-30T00:02Z)",
+  "task": null,
+  "pull_requests": [],
+  "waiting_on": [
+    {
+      "what": "account A to fill Issues__Skills with its task page and tasks labelled ready",
+      "who": "cl-1.skills.conductor@dinis",
+      "since": "2026-12-30T00:02Z"
+    },
+    {
+      "what": "a message from cl-8.rm.conductor when Issues__Skills has its how-to page or ready tasks (in place of my own scheduled wake, per cl-8.maestro 00:04Z)",
+      "who": "cl-8.rm.conductor@dinis",
+      "since": "2026-12-30T00:04Z"
+    }
+  ],
+  "files": [
+    "setup.json",
+    "role.md",
+    "now.md",
+    "restart.md",
+    "jml.json"
+  ],
+  "updated": "2026-12-30T00:06Z"
+}

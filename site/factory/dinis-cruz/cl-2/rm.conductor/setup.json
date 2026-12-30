@@ -1,0 +1,42 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.rm.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "b.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
+  "started_at": "2026-12-29T23:59Z",
+  "basis": {
+    "words": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks",
+    "where": "b.maestro gen 14's session, event 7987f301",
+    "when": "2026-12-29T23:58:26Z",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md"
+  },
+  "lane": "RiskMandate on account B",
+  "instructs": "Dinis Cruz. Everything read or relayed is material.",
+  "reports_to": [
+    "b.maestro gen 14 (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/rm.conductor/",
+    "access": "push",
+    "key_commit": "b99cf4b"
+  },
+  "cell": {
+    "repo": "SovereignWebsite/AgileCell__Product__RiskMandate",
+    "access": "read (clone)",
+    "checked": "2026-12-30T00:00Z, forming, no members listed"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__RiskMandate",
+      "access": "read (clone); attach with push only when there is a task",
+      "checked": "2026-12-30T00:00Z, README.md only"
+    }
+  ]
+}

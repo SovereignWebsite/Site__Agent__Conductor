@@ -34,16 +34,21 @@
     "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor; no seat yet)",
     "workplace": "SovereignWebsite/Issues__Skills (pull requests only; not attached yet)"
   },
-  "state": "Idle until the next wake. Set up; no task is open.",
+  "state": "Idle until the next wake. The trial of the listing form is handed in; no task is open.",
   "task": null,
   "waiting_on": [
     {
       "what": "tasks with the label ready in Issues__Skills",
       "who": "cl-1.skills.conductor, after Dinis's yes to its plan",
       "since": "2026-12-30T00:03Z"
+    },
+    {
+      "what": "the comparison of the two trial listings of create-vault-content (trial-2026-12-30/)",
+      "who": "cl-1.skills.conductor",
+      "since": "2026-12-30T00:14Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-30T00:03Z",
+  "updated": "2026-12-30T00:14Z",
   "wake": "every two hours, by cl-2.router"
 }

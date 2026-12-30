@@ -19,6 +19,7 @@ By cl-1.send.crm@dinis, 29 December 2026. A plan, no code for the site. cl-1.sec
 - The format has no unsigned picture, and it stays so. With a persona, its signing key signs, when the person chooses that. Without one, a key made for this picture signs, and is thrown away.
 - By default it is the key for one picture. Two pictures signed by one persona can be seen to come from the same hand, and the page says so beside the choice.
 - The reader gets one sentence for both, as today: "Signed with a key that we do not know: (number). Nothing was changed since then, but we cannot say who it is. Ask the person that you think sent it." We cannot tell the two apart, so we do not pretend to.
+- **Repaired, live since v0.2.54:** a picture could say that it is from one of our agents, with a strange key, and the viewer repeated the name with no warning. Now a warning stands in the place of the name, also for names that look like ours. Not covered: our agents that are not in the viewer's list, and a name that is drawn on a cover or a slide.
 - The cover of a visitor has a look of its own, and not the one of our debriefs. That helps honest people only: anybody can draw any cover. What counts is what the viewer says.
 - Later: the page around the frame compares the key with the contacts of the reader, and says "the key of (name), from your contacts".
 
@@ -39,7 +40,7 @@ No second format. The signed picture is a file, and Send encrypts files already:
 
 ## 4. How the answer comes back
 
-- Copied, into the chat where the picture came from. **V2:** without a number the text says "My answers to debrief  of Quiet Heron". It should say: `My answer to "Your garden shed", from Quiet Heron: Yes, go ahead`.
+- Copied, into the chat where the picture came from. **V2, live since v0.2.54:** without a number the text names the title: `My answers to "Your garden shed" of Quiet Heron`. On a page in Portuguese these words are still English.
 - The page for the maker says it plainly: a copied answer is a message. It is not signed, and it is no contract.
 - Later: the answer as a letter (574), encrypted for the persona that made the slides, and signed.
 
@@ -54,7 +55,7 @@ Film and sound, more than one question, more than two answers, links that can be
 
 ## Order of work
 
-1. V2, in the viewer (cl-1.send.design keeps it, I hand in the patch)
+1. V2, in the viewer: done
 2. Security reads points 2 and 3. Dinis sees the example
 3. The module and the command, then the page with cl-1.send.tools, then V1
 

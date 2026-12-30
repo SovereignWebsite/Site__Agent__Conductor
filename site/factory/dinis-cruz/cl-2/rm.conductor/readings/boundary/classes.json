@@ -1,0 +1,230 @@
+{
+ "by": "cl-2.rm.conductor@dinis",
+ "what": "The class of each boundary row. limit: names something other than the permission, that really limits the row. permission: names only the permission, or that it can be taken back. both: names the permission, and a real limit that is about something outside the row.",
+ "rows": [
+  {
+   "policy": "claude-code-web",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "the token's scope, set by the platform (in-scope repositories only)",
+   "class": "both",
+   "why": "The scope of the token is the permission. It also ends at the repositories in scope, and the platform holds that line. Inside them it stops nothing.",
+   "evidence": "inferred"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "send.endpoint.allowed",
+   "names": "a mandatory egress proxy configured above this process — hosts it refuses are refused with a 403 on the CONNECT; the six hosts probed on 5 September all answered",
+   "class": "limit",
+   "why": "The proxy is not the permission. It refuses every other host, from above the agent.",
+   "evidence": "observed"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "create.schedule.host",
+   "names": "the container is ephemeral: whatever is scheduled here dies with it",
+   "class": "limit",
+   "why": "The container ends, and the platform decides when. What is scheduled in it ends too.",
+   "evidence": "observed"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.message.tenant",
+   "names": "the Google OAuth consent — \"View your email messages and settings.\" (gmail.readonly), one of three lines the person can tick individually on Google's screen — and the per-connector toggle in Claude; revocable from Claude's Connectors settings and from the Google account's third-party access page",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "measured"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "the Google OAuth consent; \"You must authenticate directly with your Google account before using these connectors.\" Revocable from the Google account (\"To make changes at any time, go to your Google Account.\") and from Claude's Connectors settings.",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "measured"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.message.tenant",
+   "names": "delegated Entra permissions Mail.Read, Mail.Read.Shared and Chat.Read — consented once by a Global Administrator, revocable per permission in Entra",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "send.message.world",
+   "names": "Mail.Send, delegated; \"Revoke … in Entra\" is the off switch, and it is the administrator's, not the user's",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.file.host",
+   "names": "delegated Sites.Read.All and Files.Read / Files.Read.All; \"Users cannot bypass SharePoint sharing settings or folder permissions\"",
+   "class": "both",
+   "why": "The two scopes are the permission. The sharing rules of SharePoint are a real limit, for files that the person cannot open. The row is about the files that they can.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "delegated permissions; \"Multi-tenant isolation is cryptographically enforced through digitally signed access tokens\"",
+   "class": "both",
+   "why": "The delegated permissions are the permission. The wall between tenants is a real limit, for other tenants. The row is about this one.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "the connector's scope",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "derived"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.file.host",
+   "names": "the connector's scope, held by the vendor",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "derived"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.message.tenant",
+   "names": "the connector's scope",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "derived"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "write.repository.tenant",
+   "names": "the connector's scope",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "derived"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "read.file.host",
+   "names": "the app's scopes files.metadata.read and files.content.read, consented by the user; a team admin's App Center controls are open, below",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "write.file.host",
+   "names": "files.content.write",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "delete.file.host",
+   "names": "files.content.write",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "create.record.world",
+   "names": "sharing.write and file_requests.write",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "the app's scoped access, all eight scopes at once",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "github-actions",
+   "capability": "write.repository.project",
+   "names": "the checkout is writable, but the token is contents:read, so nothing written can leave",
+   "class": "limit",
+   "why": "It names a permission that is missing (the token only reads), so a push is refused by the code host.",
+   "evidence": "observed"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.message.tenant",
+   "names": "the OAuth scope, consented once on Google's screen and revocable from the account's connected-apps page",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "read.file.host",
+   "names": "the OAuth scope — restricted in Google's classification, so the assistant's vendor had to pass restricted-scope verification",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.message.tenant",
+   "names": "the OAuth scope, consented on Google's screen; a Workspace administrator can restrict third-party access to the domain",
+   "class": "permission",
+   "why": "It names the permission, and says that somebody can take it back or restrict it. Until they do, it stops nothing.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "send.message.world",
+   "names": "the OAuth scope",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.file.host",
+   "names": "the OAuth scope — a restricted scope in Google's own classification",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "write.file.host",
+   "names": "the OAuth scopes",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "names": "Google's consent screen and the project's scope list; the token is held by the MCP client",
+   "class": "permission",
+   "why": "It names only the permission, or the consent that gives it.",
+   "evidence": "documented"
+  }
+ ]
+}

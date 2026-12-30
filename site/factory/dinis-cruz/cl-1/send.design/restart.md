@@ -35,6 +35,10 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 **2026-12-29T23:22Z:** the home page is pull request 34; 33 is joined for v0.2.54. The newest base is send-254-join.
 
+**2026-12-30T00:04Z:** the head for v0.2.55 is send-design-home 0057cc7cb (34 and 35 together), base send-254-join a8cefd4a8. A tool call that is refused with "Repeat the identical Bash call once now" goes through when it is repeated.
+
+**2026-12-30T00:24Z:** next is 844 from send-255-join. When an element moves on the home page, grep every tests/*.mjs for h1, .h-lead and window positions first: one GitHub run finds one at a time.
+
 ### What he asked for, and where it is
 | Issue | What | State |
 |---|---|---|

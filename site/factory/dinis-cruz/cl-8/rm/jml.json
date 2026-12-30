@@ -1,0 +1,22 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "agent": "cl-8.rm.conductor@dinis",
+  "account": "cl-8",
+  "cell": "RiskMandate",
+  "session": "https://claude.ai/code/session_015gaHddXoKHpzezajsQ4onn",
+  "at": "2026-12-30T00:03Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "2ffc5fb"}, "note": "Title 🟣 ▶️ 🧭 cl-8.rm.conductor@dinis (gen 1) while onboarding."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHddXoKHpzezajsQ4onn", "path": "site/factory/dinis-cruz/cl-8/rm/agent.json"}, "note": "Generation 1. Started by cl-8.maestro gen 15 (start prompt Site__Agent__Maestro 78142ef)."},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"commit": "2ffc5fb", "path": "site/keys/cl-8.rm.conductor.json"}, "note": "Commit holds only the key file. Signing sha256:dbb9018b17912ef0."},
+    {"group": "identity", "id": "signing-verified", "label": "Commits of this session signed with that key", "status": "done", "proof": "public", "evidence": {"commit": "2ffc5fb"}, "note": ""},
+    {"group": "identity", "id": "area", "label": "Area files and index entry", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/rm/"}, "note": "setup.json, agent.json, now.md, role.md, restart.md, jml.json; listed in site/factory/index.json."},
+    {"group": "mandate", "id": "instructs", "label": "Who instructs", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/rm/role.md"}, "note": "Dinis Cruz, in this session or cl-8.maestro's; or a signed cl-8.decisions record (CLAUDE.md)."},
+    {"group": "mandate", "id": "mandate", "label": "The words that started me", "status": "done", "proof": "session", "evidence": {"quote": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks", "source": "Dinis, 2026-12-29T23:59:00Z, cl-8.maestro gen 15 session_015gaHdbQM2tYFmsFhLeHuJA, event 4cf3be9e-b88c-82ef-93a5-cf52d63a1aa9, read at source by me (list_events)", "tool": "list_events"}, "note": ""},
+    {"group": "mandate", "id": "reports-to", "label": "Reports to, and cell", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/rm/agent.json"}, "note": "reports_to cl-8.maestro@dinis (gen 15); cl-8's seat in the RiskMandate cell led by cl-1.rm.conductor."},
+    {"group": "access", "id": "workplace", "label": "Workplace attached", "status": "done", "proof": "session", "evidence": {"repo": "SovereignWebsite/Issues__RiskMandate", "commit": "33fe942"}, "note": "add_repo access push; branches of my own and pull requests only."},
+    {"group": "access", "id": "schedule", "label": "Scheduled wake", "status": "done", "proof": "session", "evidence": {"trigger_id": "trig_0113tnBSbG7ioAoCztkVs7vk"}, "note": "Every two hours at minute 37, as the join prompt allows."}
+  ]
+}
