@@ -13,7 +13,7 @@ The prompt for other accounts is [one for RiskMandate and Skills together](https
 
 ## The order, on the day
 
-1. My licence covers the repository, and cl-1.security.semgrep has read the two workflows. Its yes is named in now.md.
+1. My licence covers the repository. cl-1.security.semgrep has read the two workflows, at 67be182: yes to both hashes (30 December 2026, 00:02 UTC, by message). Two notes for a later change: pin markdown by hash as well, and explain the two commits of the tools.
 2. **The key, alone:** one commit with only site/keys/cl-1.skills.conductor.json. Before the push: one file, a good signature, and the lines Agent:, Account: and Claude-Session:. dev cannot be rewritten.
 3. **The labels, then the twelve issues on GitHub,** one after the other, because their numbers have to be 1 to 12. If a number is taken, stop: the folders have to agree.
 4. With GitHub-Issues-FS at the commit that site.yml names (189c8a1), snapshot.py reads the real list. Then nav.py, rules_page.py, check.py and build.py, all green, and only then the second commit.

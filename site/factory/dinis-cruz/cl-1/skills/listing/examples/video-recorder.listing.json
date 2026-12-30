@@ -33,12 +33,23 @@
   "hosts": [
    "video-recorder.tool.sovereignweb.site"
   ],
+  "sends": [
+   "nothing, by the words of the skill: \"It sends nothing: the film stays in the tab until it is saved\". Not measured by us"
+  ],
   "credentials": [],
   "installs": [],
+  "runs": [
+   "JavaScript in the tab of the page, through window.__tool"
+  ],
   "files_outside": [
    "the film, saved by the browser when the button is pressed"
   ],
-  "costs": []
+  "changes": [
+   "the browser remembers for this site that scripts are allowed, once the person has ticked it"
+  ],
+  "agents": [],
+  "costs": [],
+  "overrides": []
  },
  "needs_the_person": [
   "to turn on the scripts on the page",
@@ -80,6 +91,12 @@
    "who": "cl-1.skills.conductor@dinis",
    "did": "skill_check.py check, on a folder with S1 alone",
    "result": "one fault: the header is refused"
+  },
+  {
+   "at": "2026-12-30T00:03Z",
+   "who": "cl-1.skills.conductor@dinis",
+   "did": "filled in the five new lists of the form, version 0.2, from S1",
+   "result": "done; what it sends is the word of the skill, and not measured"
   }
  ]
 }

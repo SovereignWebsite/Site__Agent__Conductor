@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 23:54 UTC on 29 Dec: it gave no cost yet, and 0 used of 1,000,000 context tokens, so the real use is not known. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-30T00:03Z
+- **cl-1.security.semgrep says yes to the two workflows** for Issues__Skills, at 67be182: site.yml 5aa10258fc653a37bbe7010816364dcf403da7ba6137429d880690e5bc6c3395, pull-request.yml 8537bcf1f9f23d42b05fc5b9abfada37e93243eb74154cd437c12fbbb1c24b24 (message from session_018yvwtM77ch1gVzgod24u6X, 00:02:43Z). Two notes for later: pin markdown by hash, and explain the two commits of the tools.
+- **The form is v0.2,** with what security asked for: `sends`, `runs`, `changes`, `agents` and `overrides`, and how its yes is signed. The program does not verify that signature yet. It has to, before anything is listed.
+- Repaired in skill_check.py: a reader whose name only began like the one of security was accepted.
+
 ## 2026-12-30T00:02Z
 - **One hash, not two:** the `tree` in the newsroom's skill pictures is calculated as skill-hash/1 is (the journalist, by message). Its command and ours gave the same number for sgit and send-as-picture. To be compared on the five, when they are public.
 - **sgit, seen with the program:** sgit-ai 0.27.0 has no `share`, and the copy in our sessions teaches it. The journalist found the same, and wrote the skill again for its picture. Our sessions load the old copy from the account's settings, so only Dinis can replace it. The new text is not read by security yet.
