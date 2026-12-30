@@ -1,0 +1,255 @@
+{
+ "number": 7,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "at": "2026-12-30T12:31:00Z",
+ "since_says": "debrief 6, 09:54",
+ "previous": 6,
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "status_says": "v0.2.59 and v0.2.60 are live. v0.2.61 is nearly ready.",
+ "headline": "The counter and the full repair are live, and the picture will say what is inside",
+ "cover": {
+  "lines": [
+   [
+    "Live",
+    "v0.2.59: the number at the top, and the page after a payment"
+   ],
+   [
+    "Live",
+    "v0.2.60: your key comes along, a quote, an invitation"
+   ],
+   [
+    "Next",
+    "v0.2.61: the picture says what is inside"
+   ],
+   [
+    "From you",
+    "five answers, about fifteen minutes in all"
+   ]
+  ],
+  "images": [
+   "d7-inside.png",
+   "d7-credit.png",
+   "d7-quote.png",
+   "d7-invite.png"
+  ],
+  "inside": "8 slides with details, the pictures, and all of it as text."
+ },
+ "slides": [
+  {
+   "tag": "Live since 11:31 UTC",
+   "title": "v0.2.59: the number at the top",
+   "says": [
+    "Everybody starts at £5.00: a file 5p, a password 2p, the rest free",
+    "The page after a payment adds £5.00 once; a test payment adds nothing",
+    "It is ready for your link from Stripe"
+   ],
+   "image": "d7-credit.png",
+   "try": "https://send.sgit.ai/use/credit/"
+  },
+  {
+   "tag": "Live since 12:28 UTC",
+   "title": "v0.2.60: a quote, with photos",
+   "says": [
+    "The price and the photos in one picture",
+    "Who can open it stands above the box"
+   ],
+   "image": "d7-quote.png",
+   "try": "https://send.sgit.ai/use-cases/send-a-quote/"
+  },
+  {
+   "tag": "Live since 12:28 UTC",
+   "title": "v0.2.60: an invitation, and a persona that holds together",
+   "says": [
+    "Your words come first, the looks are folded below",
+    "The first key makes one persona, with everything in it",
+    "Your key from before comes along with one press"
+   ],
+   "image": "d7-invite.png",
+   "try": "https://send.sgit.ai/use-cases/send-an-invitation/"
+  },
+  {
+   "tag": "Built, not live",
+   "title": "v0.2.61: the picture says what is inside",
+   "says": [
+    "From your two films of this morning",
+    "A film looks like a film: its length, your name, the day, the size",
+    "Each line comes off with one press; stills are your choice",
+    "Also in it: a message along with a file, a new persona with Google, answers in Admin"
+   ],
+   "image": "d7-send.png"
+  },
+  {
+   "tag": "A drawing",
+   "title": "Sending in four steps",
+   "says": [
+    "What, who can open it, where it is kept, what the picture says",
+    "A message goes along, and Google Drive is chosen when it is connected",
+    "And What you sent as a drive: a small picture of each file, view, delete"
+   ],
+   "image": "d7-inside.png",
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html"
+  },
+  {
+   "tag": "New",
+   "title": "A new agent, and more sites that look like one",
+   "says": [
+    "cl-1.send.llm draws Ask Send, a language model beside the page",
+    "One top bar for the skills, the demos and the tools is built, and waits for your eye",
+    "Every agent now says on Admin what it does, and what it needs from you"
+   ],
+   "try": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.llm/work/send-933/ask-send.html"
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What is not right yet",
+   "says": [
+    "Right after a key is made, the number to compare can be wrong until the page loads again. The repair goes into v0.2.61",
+    "A card can go out with the name You",
+    "The question of the skill repository lay in its agent's session since midnight. I should have brought it to you",
+    "No real phone, no Safari and no real payment was tried by us"
+   ]
+  },
+  {
+   "tag": "What comes next",
+   "title": "In this order",
+   "says": [
+    "v0.2.61: the picture, after two repairs",
+    "v0.2.62: a film straight from the Video Recorder, your Google account in the user area, and your own Send on your own server",
+    "v0.2.63: a signed message with a file, and the bar for all sites"
+   ]
+  }
+ ],
+ "needs": [
+  {
+   "id": "v261",
+   "title": "May v0.2.61 go live when its two repairs are in, tested and read?",
+   "why": "It brings the picture that says what is inside, and a message along with a file.",
+   "options": [
+    "Release v0.2.61 then",
+    "I look first"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "skill",
+   "title": "The skill repository: is the setting done, and may the first push go out?",
+   "why": "In its settings: Environments, github-pages, deploy from dev only. The push also publishes the page of the kit.",
+   "options": [
+    "Setting done, push it",
+    "Not yet"
+   ],
+   "minutes": 3
+  },
+  {
+   "id": "pay",
+   "title": "The payment link at Stripe, £5",
+   "why": "It returns to send.sgit.ai/use/credit/thanks/ (the exact address is in our chat). Send me only the address of the link, never a key.",
+   "options": [
+    "I send it today",
+    "This week"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "drawings",
+   "title": "Sending in four steps, and What you sent as a drive: build both?",
+   "why": "Two drawings to click, from your films.",
+   "options": [
+    "Build both",
+    "I say what to change first"
+   ],
+   "minutes": 4
+  },
+  {
+   "id": "ask",
+   "title": "Ask Send: an address of its own, and everybody brings their own key?",
+   "why": "With its own address the model can never reach personas or keys. With their own key there is no bill for you but your own.",
+   "options": [
+    "Yes to both",
+    "I look at the drawing first"
+   ],
+   "minutes": 2
+  }
+ ],
+ "blockers": [],
+ "work": [
+  {
+   "name": "The counter, v0.2.59",
+   "state": "live",
+   "says": "On your yes of 09:49 UTC.",
+   "link": "https://send.sgit.ai/use/credit/"
+  },
+  {
+   "name": "The persona in full, and two pages, v0.2.60",
+   "state": "live",
+   "says": "On your answer to debrief 6, after the walk.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "The picture says what is inside, v0.2.61",
+   "state": "next",
+   "says": "Built, tested and read. Two repairs from a walk on a phone come first."
+  },
+  {
+   "name": "A film from the Video Recorder, v0.2.62",
+   "state": "next",
+   "says": "Joined. The tests come after v0.2.61."
+  },
+  {
+   "name": "One top bar for all sites",
+   "state": "next",
+   "says": "Built, and waits for your word on the drawing.",
+   "link": "https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html"
+  }
+ ],
+ "since_last": [
+  {
+   "when": "10:19 UTC",
+   "what": "You answered four of the five questions of debrief 6."
+  },
+  {
+   "when": "10:39 UTC",
+   "what": "You sent two films with Send itself. They became three tasks."
+  },
+  {
+   "when": "11:13 UTC",
+   "what": "You decided: the name on the picture, and it can be removed."
+  },
+  {
+   "when": "11:27 UTC",
+   "what": "You asked for cl-1.send.llm. It started at 11:28."
+  },
+  {
+   "when": "11:31 UTC",
+   "what": "v0.2.59 went live."
+  },
+  {
+   "when": "12:28 UTC",
+   "what": "v0.2.60 went live, after a second walk found one more fault and repaired it."
+  }
+ ],
+ "know": [
+  "This debrief replaces the questions of number 6.",
+  "The picture that says what is inside is from a build that is not live. The film and the names in it are made up.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {
+   "what": "Answer the five questions",
+   "who": "you"
+  },
+  {
+   "what": "Make the payment link at Stripe",
+   "who": "you"
+  },
+  {
+   "what": "The two repairs into v0.2.61, then its last tests",
+   "who": "cl-2 and me"
+  }
+ ]
+}
