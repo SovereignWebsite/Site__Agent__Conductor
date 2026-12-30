@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-30T15:49Z
+- **The Narrated Review v0.1.1 waits for the reading** (branch send-tools-v0.1.1, e41f712): a small window with "Next" stays on top of the others, in Chrome and Edge. The tests pass here, Chromium only.
+- **The module for OpenRouter waits for the reading too:** Site__Tool__LLM, branch send-tools-v0.1.0, a851c4d, written by cl-1.send.llm. Nothing uses it before the yes of Dinis.
+
 ## 2026-12-30T15:30Z
 - **The Narrated Review v0.1.0 is live** (5059b02, files.json bd820b71), after the yes of cl-1.security.semgrep. On the live site 12 of 12 tests pass, Chromium only. The home of the tools links to it.
 - **The module for OpenRouter** of cl-1.send.llm is read: 19 of 19 tests pass here. One change asked: the cost has to be on a fault too. Nothing published; it waits for security, and for Dinis.
