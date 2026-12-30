@@ -1,19 +1,19 @@
 {
  "v": 1,
  "about": "The hand-kept half of the status page: who works on what, and which ready tasks are not free. build.py adds the rest from Issues__Send, the live site and decisions.json.",
- "checked_at": "2026-12-30T06:42Z",
+ "checked_at": "2026-12-30T08:44Z",
  "working": [
   {
    "issue": 888,
    "who": "cl-2.send.conductor",
    "what": "A page for sending a quote",
-   "state": "ready, and improved again; waits for the yes of Dinis, after the repair of #843"
+   "state": "in the candidate v0.2.59; waits for the yes of Dinis"
   },
   {
    "issue": 887,
    "who": "cg-2.send.conductor",
    "what": "A page for an invitation",
-   "state": "ready, and improved again; waits for the yes of Dinis, after the repair of #843"
+   "state": "in the candidate v0.2.59; waits for the yes of Dinis"
   },
   {
    "issue": 903,
@@ -43,7 +43,7 @@
    "issue": 843,
    "who": "cl-1.send.dev, cl-1.send.design",
    "what": "A persona for everybody from the first visit",
-   "state": "live, v0.2.57, with two faults; a small repair (v0.2.58) waits for the yes of Dinis, the full one is being built"
+   "state": "live, v0.2.57, with two faults; v0.2.58 (small repair) waits for the yes of Dinis; the full repair is in the candidate v0.2.59"
   },
   {
    "issue": 82,

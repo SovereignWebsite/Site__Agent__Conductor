@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 08:44Z
+- **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair aeb6871d (with cl-2's #924), run 52706778499 green, signed in round 329. release58g.sh in my scratchpad.
+- **v0.2.59 is a candidate:** send-259-join 800abcbb, run 52714148074: the key from before moves into the persona, a first key belongs to it at once, the pages for a quote and an invitation, a new preview for links, the counting client v1.6.4. Security reads it, cl-2 is asked to walk it (#605).
+- **Next:** words and a file in one picture, after the three points of cl-2 (#844, cl-1.send.dev); #925 (cg-2) for the version after.
+- **Numbers of 29 December** (cl-1.observability): 170 views marked as people, 35 with any sign of a person.
+
 ## 2026-12-30 06:42Z
 - **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair 4cb9ad32, run 52685875705 green, signed in round 328; release58f.sh in my scratchpad.
 - **The full repair (B)** is with cl-1.send.dev (send-dev-843b); then design's 2ede65bb on top.
