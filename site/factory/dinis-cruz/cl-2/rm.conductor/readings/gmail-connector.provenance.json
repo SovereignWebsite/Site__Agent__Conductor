@@ -1,0 +1,623 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "readings/gmail-connector.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Pages with changing parts give another value at each visit, so the exact words in the reading are what to compare.",
+ "not_used": "No mailbox and no account was connected, opened or tried. Tools for mail that were present in the session were not used, and are not evidence here.",
+ "sources": [
+  {
+   "letter": "the policy, list page",
+   "address": "https://riskmandate.ai/agent-behaviour-policy.html",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "9027c4247078f8a5ae5d5df15691721170ac92d343f7dafd66710aa5b69ef461",
+   "bytes": 279106
+  },
+  {
+   "letter": "A",
+   "address": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": "2026-12-19 (dateModified)",
+   "sha256": "e754c452648a3fa8862dfadce86aa3bc405d5f41d57245758a275feba8b31cc0",
+   "bytes": 273173
+  },
+  {
+   "letter": "B",
+   "address": "https://claude.com/docs/connectors/google/gmail",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "0c87331f5d51ee40001a3acd22f108955632a9e5cce1d753dc65533b42bf0afc",
+   "bytes": 151765
+  },
+  {
+   "letter": "D",
+   "address": "https://claude.com/marketplace/plugins/gmail",
+   "made_by": "Anthropic; the tool is made by Google",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": "Listed March 2026",
+   "sha256": "f1d062f1413eccaff8b1fd76c08404b374b4f43eb9395a6ab5b663603f86ca76",
+   "bytes": 432231
+  },
+  {
+   "letter": "H",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+   "made_by": "Google",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": "2026-12-18",
+   "sha256": "1fa932c87d72d694449a7aa6838828b5a13dbc8e9be2396a6ce4df97259b51ec",
+   "bytes": 201279
+  },
+  {
+   "letter": "I",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp",
+   "made_by": "Google",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "e6eaa5087c76e6369a13a49b9a9ba1bf0b8b882e0de4ba0d3867a559ae73312d",
+   "bytes": 164096
+  },
+  {
+   "letter": "L",
+   "address": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+   "made_by": "Google",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": "2026-09-10",
+   "sha256": "d3a24399d499acad6a8bc06736cadb72b33a5af83d85abb4188681b5daf2a5e6",
+   "bytes": 180471
+  },
+  {
+   "letter": "M",
+   "address": "https://support.google.com/mail/answer/7401",
+   "made_by": "Google",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "8a518069b1507145dbff94c6483b7eaa2a4c3a0195ed16a7f4dc92bffb031181",
+   "bytes": 1672882
+  },
+  {
+   "letter": "the 23 capabilities",
+   "address": "https://abp.sgit.ai/data/capabilities.json",
+   "made_by": "abp.sgit.ai",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "4e2bfbf3c79d96326d9338fda5df0ed326d942304f77ab1747a8960ab42e7ea9",
+   "bytes": 9392
+  },
+  {
+   "letter": "the policy, its page",
+   "address": "https://riskmandate.ai/abp-vault-claude-gmail-connector.html",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "1ff8d58f1f5d34e93782f3243f24ef921fc45a964d5dddaa9dc2fcb6f53eda51",
+   "bytes": 177729
+  },
+  {
+   "letter": "the list of vaults",
+   "address": "https://riskmandate.ai/vaults/index.json",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "e11dc007b52f8a9029b866586c019be5dc21b0e02bb2c430d3e84bac369debef",
+   "bytes": 18382
+  },
+  {
+   "letter": "E",
+   "address": "https://claude.com/docs/connectors/getting-started.md",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "c87972f7062d82d208b8b81021d3e8587d05987ea86b0f8dc7bf43481596482d",
+   "bytes": 10671
+  },
+  {
+   "letter": "F",
+   "address": "https://claude.com/docs/cowork/overview.md",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "10fc4382e4c7d60a485e97a4f2c9ff38ded3ef368cbb40df31fba73fdca82f33",
+   "bytes": 19608
+  },
+  {
+   "letter": "B, as Markdown",
+   "address": "https://claude.com/docs/connectors/google/gmail.md",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "061d13ef9549cddfcf2ca884b595b436debf5316b744b4e1d94ffca3362c3889",
+   "bytes": 6639
+  },
+  {
+   "letter": "N",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/filter_settings",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-09-10",
+   "sha256": "0f189360791bf92275f2e51988947baab87c9dc5176452b18f58cabad71b0301",
+   "bytes": 203760
+  },
+  {
+   "letter": "read, not quoted",
+   "address": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "4aa1e8626a45deb3024a011076a70f3c4105758437d2d46323f570a8c4861ded",
+   "bytes": 280798
+  },
+  {
+   "letter": "G",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8",
+   "bytes": 16031
+  },
+  {
+   "letter": "K",
+   "address": "https://claude.com/docs/cowork/scheduled-tasks.md",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "31e199a2e5d747de4b8d42c3286f42eda1a0f26cf9251a4a59726d857d107277",
+   "bytes": 8439
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/apply_sensitive_message_label",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "dd7a447ee85f4511e5477f7249f5d21c88baeae9ef32dd753e18adbf47a385a1",
+   "bytes": 157803
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/apply_sensitive_thread_label",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "e76f400c50996b5385b3936107624ab1d155e22ce448f73870e48010c5030ad2",
+   "bytes": 163990
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/create_draft",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "dc98d371da5f687b139d0297bae855a0d6390ee9142c61c6c55e34fc27ea9908",
+   "bytes": 182030
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/create_filter",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "67a2f8c258d2cd487a15bc213bb39f89aaf4b7d602600afdedeee2b56c8cbd23",
+   "bytes": 198321
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/create_label",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "8e80ed17dd1c0f516ed1c242a5b867247867a49e2a0a6e27d75906fff0c38602",
+   "bytes": 207709
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/forward",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "7523265aa3a6c1694338d8bca5cab7560c52b681fe5d812481ec5814923ff428",
+   "bytes": 193004
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/get_draft",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-12-02",
+   "sha256": "9abba129c0bbeced105e4c71b2179777d9c556308f25997dcbe0c62031621bb1",
+   "bytes": 176522
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/get_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-12-02",
+   "sha256": "d0bd522a1629562a7fba6e89193c608426c180c27dddf31e1c4d3443f2489606",
+   "bytes": 189378
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/get_thread",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "805e4dd2669a0eac5f9cdb5ad62d9134740b48613c51fa5f75f4c92d4ed0b9a4",
+   "bytes": 194558
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/label_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "a110d7ce56722118bdbd745c99ee7e20a526e9d7958959f4dd2dc43c86c8ad9c",
+   "bytes": 162411
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/label_thread",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "b4cfba4ef2f1bfb79b384a17c7055afe1429ef4b243d21c7cb868588528c71a6",
+   "bytes": 162377
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/list_drafts",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "288bb6b3d1e95abc0112b5f22f1953e549354a7e69d98a653bd5168f3c788aae",
+   "bytes": 196219
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/list_filters",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "26a597cd850b2edcbaf4df7b8050c5665fe2a3309837964a65bb53313c3b38ac",
+   "bytes": 183276
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/list_labels",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "f81bf5d253a593fafa24fdf711a563e6b8310582e664f19ed0010456b44aa51c",
+   "bytes": 189180
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/mark_message_spam",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "5654e313341fa0f4daf3f65a05a2454f5906c3ae6271130c349b2cfbc688de20",
+   "bytes": 160854
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/mark_thread_spam",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "b9b2c9975ff83edea7b68c9eac1b638fb0ce1d161b50287288c50192bbe3c0dd",
+   "bytes": 155347
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/reply",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "13aaeed40839d8bdefa80638bd4e8937155363a134b2048d92f3d80493e67553",
+   "bytes": 193788
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/search_threads",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "f280881f20177c1f935fbf908c81fefd888b5bd3dffa72e8ae1c362bdd31c1ce",
+   "bytes": 221763
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/send_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "4c48f2d415bcee61f54fed324de861c6383d82fa0454e0a6621b908959a1fad1",
+   "bytes": 196901
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/trash_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "ad74f86c033b002b3309e00fe67dce58d024b2c647ca9b510e32a8f654adb21f",
+   "bytes": 161361
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/trash_thread",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "27e9f9035b07d366a586b562634bdafdc2554d9c063de210c6f150d7fd0c4f1a",
+   "bytes": 161191
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/unlabel_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "583888605ff843bca82b81843098f3a92523d7d2b05d317838f3d3c5f4e4f4e3",
+   "bytes": 162174
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/unlabel_thread",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "6228d3114bf91dfe4265d902144aaa3202bf2c7d45dd7d401a66e32d901ad209",
+   "bytes": 156499
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/unmark_message_spam",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "77c555d00953dbb7e05e9863d6810393e660637eb59d1ffa6a9af4a77d7d839f",
+   "bytes": 161080
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/unmark_thread_spam",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "9104740a45b245e8156ce892310c6d9ebac88653007e10638ce9bc303957a7f4",
+   "bytes": 161236
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/untrash_message",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "65ef3675d5fdece7c22ceacc502e917d78b89052ec1071e75bb8b111da56b700",
+   "bytes": 155091
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/untrash_thread",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "f22cd235ab55196894b134c23a3e71fccf2e49f56c3c60c618fca6375f037cba",
+   "bytes": 161192
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/update_draft",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "a5e471de4dc6999ce39139c409c8ab8f301345f861a3a36615ca02c956aaf5eb",
+   "bytes": 182220
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/update_label",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-26",
+   "sha256": "4ad661f4a2fe47dbcdf59aba5fd614c63b0d8086fc37ee49535b5a5adba5931a",
+   "bytes": 206765
+  },
+  {
+   "letter": "J",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/update_message_labels",
+   "made_by": "Google",
+   "read": "2026-12-30T00:02Z",
+   "http": 200,
+   "its_own_date": "2026-11-24",
+   "sha256": "11ecf5d0a82cbe8426e2954eebb4a3ae8d4d294ebcfe797b3d6f301b631fc790",
+   "bytes": 165838
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, data/grant.json",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "a0d50c78ad9902349fe243e815e61217baae75132b682b140dcb67bbed4c1957",
+   "bytes": 20883
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, GRANT.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "8e860c2e49f2553186eb7cd47b40ae9ac140aed85b5bbac8f5b9bc75d1284b95",
+   "bytes": 19227
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, MANDATE.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "df7f30332767fef2fb7331e5581b4f795a244c7dba8d652d0cbaabfa50f94125",
+   "bytes": 4530
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, DELTA.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "9e21d5464ed6f413e4929e87ab4f468ce6bc1b0b3752a8666ac3b009368ce055",
+   "bytes": 4637
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, RESEARCH-NEEDED.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "36e4f9c39ab4c83bd429fc3b7647b3c457e98f4bd2292f85aae46a658c394c77",
+   "bytes": 9856
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, MAP-A-GRANT.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "22d025e3125a61fa107fbd43a16bde99c975cc19fa4e77d0438896d1bf9a26cd",
+   "bytes": 7213
+  },
+  {
+   "letter": "the policy, in its vault",
+   "address": "vault oc433z3m, evidence/README.md",
+   "made_by": "RiskMandate",
+   "read": "2026-12-30T00:02Z",
+   "its_own_date": "2026-09-16",
+   "sha256": "e6e7db4555aabcd3c4fff7414108ac3890b00d749f3c19fd6bd7e3fb18a5ce71",
+   "bytes": 11049
+  },
+  {
+   "letter": "read for the comparison",
+   "address": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:06Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "9bb9ad3e9e07689fae66660112cf0c4f6e6cea6d406aa49aacb582a9864b8f09",
+   "bytes": 317437
+  },
+  {
+   "letter": "read for the comparison",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "made_by": "Anthropic",
+   "read": "2026-12-30T00:06Z",
+   "http": 200,
+   "its_own_date": null,
+   "sha256": "a291cd04cea973655b2f48c12320fb488e5a264bb4cad2459ea10200297bf378",
+   "bytes": 232814
+  }
+ ],
+ "log": [
+  {
+   "when": "2026-12-30T00:01Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The policy page and the first public pages of Anthropic and Google were fetched with curl."
+  },
+  {
+   "when": "2026-12-30T00:02Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The vault of the policy was cloned read-only with its published key. The 30 tool pages of Google and the other pages were fetched."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "written",
+   "result": "The reading was written. The reading of account A and its provenance file had not been opened, and their folder had not been listed."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "checked",
+   "result": "A script compared every quotation in the reading with the fetched files. All were found. Quotation marks and spaces were ignored in the comparison."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "pushed",
+   "result": "The reading was pushed to dev in commit 4d11ce6."
+  },
+  {
+   "when": "2026-12-30T00:05Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "read",
+   "result": "The first reading, by account A, was opened, as of 4f0c4f7, after that push."
+  },
+  {
+   "when": "2026-12-30T00:06Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "checked",
+   "result": "Every quotation in the first reading was compared by a script with the pages fetched by account B. All were found, apart from its own draft words for the front."
+  },
+  {
+   "when": "2026-12-30T00:06Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "did": "compared",
+   "result": "gmail-connector.comparison.md. The four statements of the note for the live page are confirmed as what the makers' pages say; two changes to its words proposed."
+  }
+ ]
+}

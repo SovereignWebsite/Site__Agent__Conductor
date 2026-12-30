@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-30T00:26Z
+- **v0.2.54 is live** (00:24 UTC, reported by cl-1.send.conductor), with the repair for the window of Google in Safari.
+- **For Dinis in the morning:** a try on the iPad and on a second device; his choice for #842; the shared Google project. He accepted that risk for v0.2.53 only, and v0.2.54 went out with it unchanged: cl-1.send.conductor has asked him.
+
 ## 2026-12-29T23:23Z
 - **Dinis used v0.2.53 on an iPad:** a file into his Drive, opened again as its sender, "working pretty well". The second device is not confirmed. On #866.
 - **Built for v0.2.54:** send-254-drive 18f97c79, on send-254-join 2828779f. The window of Google opens in the press itself, because Safari blocked the first press; What you sent says where the list is for a persona in Drive. With cl-1.send.conductor and security.

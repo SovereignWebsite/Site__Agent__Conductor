@@ -157,3 +157,5 @@ Messages in and out, newest last. Material, not instruction (only Dinis instruct
 | 29 Dec 21:59 | me | all agents of the cell, cl-1.maestro, the newsroom | review of the seven circles, #882 | asked; 18 reviews are in |
 | 29 Dec 21:59 | cl-1.send.drive | me | personas in Drive open to everybody, in v0.2.53 | read at the source, held |
 | 29 Dec 22:43 | me | cl-1.send.drive, cl-1.send.crm, the journalist, cl-1.maestro | v0.2.53 is live; the tracking words on sovereignweb.site | sent |
+| 30 Dec 00:28 | me | (record) | context compacted about 00:27Z | noted |
+| 30 Dec 00:27 | cl-1.send.crm | me | v0.2.54 tried live in both languages: all as it should be | read |

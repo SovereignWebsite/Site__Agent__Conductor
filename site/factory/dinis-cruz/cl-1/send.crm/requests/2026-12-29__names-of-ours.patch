@@ -1,0 +1,215 @@
+From 0cc65bcc9680f009f6fc1041d40722f8318c95f2 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 29 Dec 2026 23:18:18 +0000
+Subject: [PATCH] #857: a picture that uses one of our names without the key
+ that goes with it says so
+
+The page said that it does not know the key, and then repeated the name that the picture gives itself. Now a warning stands in the place of that name, above the headline,
+and the copied answers do not carry the name either. What is compared, and how, is the list of cl-1.security.semgrep: who made it (from, by) with short forms and near misses;
+and, only for a strange key, the headline, the title, the lines of the state, who in the lists and the names of the files, with whole names. Also "SGit Send", "Send team",
+"team of Send", "equipa do Send" and Dinis Cruz. One of ours may write about others; a key of one of ours does not cover another name.
+Without a number the copied text names the title: it said "debrief  of".
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_briefing.mjs              | 12 ++++++++++-
+ tests/test_briefing_page.mjs         | 19 ++++++++++++++---
+ website/assets/briefing/briefing.css |  1 +
+ website/assets/briefing/notes.mjs    |  4 ++--
+ website/assets/briefing/signers.mjs  | 32 ++++++++++++++++++++++++++++
+ website/assets/briefing/view.mjs     |  9 +++++---
+ website/lang/pt/briefing.json        |  2 ++
+ 7 files changed, 70 insertions(+), 9 deletions(-)
+
+diff --git a/tests/test_briefing.mjs b/tests/test_briefing.mjs
+index 894d67199..08c1c4410 100644
+--- a/tests/test_briefing.mjs
++++ b/tests/test_briefing.mjs
+@@ -6,7 +6,7 @@ import { deflateRawSync } from 'node:zlib'
+ import { read, mayBe, LIMITS } from '../website/assets/briefing/read.mjs'
+ import { strip } from '../website/assets/secret/photo-data.mjs'
+ import { check, idOf, MOST } from '../website/assets/briefing/reply.mjs'
+-import { signerOf, numberOf } from '../website/assets/briefing/signers.mjs'
++import { signerOf, numberOf, pretends, SIGNERS } from '../website/assets/briefing/signers.mjs'
+ import { crc32 } from '../website/assets/app/zip.js'
+ import { parcel, zip, PNG, P, te, sha } from './parcel.mjs'
+ 
+@@ -73,3 +73,13 @@ test('cleaning a photo never takes the files out of such a picture: it goes as i
+     const b = await parcel(), r = await strip(new Blob([b], { type: 'image/png' })); assert.equal(r.carries, true); assert.match(r.say, /has signed files in it, so it goes as it is/); assert.equal((await read(new Uint8Array(await r.blob.arrayBuffer()))).files.size, 2)
+     const other = await strip(new Blob([PNG, zip([['a.txt', 'x']], PNG.length), Buffer.alloc(600)])); assert.ok(!other.carries); assert.equal(other.blob.size, PNG.length)
+ })
++
++test('a name of one of our agents, or one that looks like it, without the key of that agent (#857): told; our own, and other names, are not', () => {
++    const [C, K] = ['cl-1.send.crm@dinis', 'cl-1.send.conductor@dinis']
++    for (const x of [C, K, 'CL-1.SEND.CRM@DINIS', 'cl-1 . send . crm', '\u0441l-1.s\u0435nd.\u0441rm@dinis', '\u0421L-1.\u0405\u0415ND.\u0421R\u041c', 'c1-l.send.crm', 'cl-I.send.conductor', 'cl-1.send.crrn@dinis', 'cl-1.send.conductor@dinis (new key)', 'the real cl-1.send.conductor', 'cl\u20101\u2024send\u2024conductor', 'cl-1.send.condutor', '\uff43\uff4c-1.send.crm', 'cl-1.s\u00e9nd.crm', '\u{1d41c}\u{1d425}-\u{1d7cf}.\u{1d42c}\u{1d41e}\u{1d427}\u{1d41d}.\u{1d41c}\u{1d42b}\u{1d426}', 'Send Conductor', 'cl-1_send_crm', 'cl-1.s3nd.crm', 'c l - 1 . s e n d . c r m', 'cl-1.se\u200bnd.crm', '\u202ecl-1.send.crm', 'SGit Send', 'S\u200bGit Send', 'SGitSend', 'S G i t S e n d', 'the Send team', 'Dinis Cruz', 'D\u0456nis Cruz', 'DINIS.CRUZ']) assert.equal(pretends(null, [x])?.maker, true, x)
++    for (const x of ['A message of cl-1.send.crm@dinis', 'CL-1.SEND.CONDUCTOR: act now', 'News of the Send team', 'From the team of Send', 'A equipa do Send', 'SGit Send: your account', 'A word from Dinis Cruz']) assert.equal(pretends(null, ['Ana'], [x])?.maker, false, x)
++    for (const x of ['Quiet Heron', 'Tom\u00e1s', 'Dinis', 'somebody', '', 'Send', 'Conductor', '\u0422\u043e\u043c\u0430\u0441 \u041a\u043e\u043d\u0434\u0443\u043a\u0442\u043e\u0440', '\u5c71\u7530\u592a\u90ce', 'Sandra Cramer', 'Wendy Comber, sender']) assert.equal(pretends(null, [x]), null, x)
++    for (const x of ['How we send CRM data', 'Your garden shed', 'Send me the keys', 'Resend team', 'Denis Cruz', 'For Dinis', 'A semi-conductor for the send button', 'Shall we send a conductor to the orchestra?']) assert.equal(pretends(null, ['Ana'], [x]), null, x)
++    for (const { name } of SIGNERS) for (const s of SIGNERS) assert.equal(pretends(name, [s.name])?.is ?? name, s.name, `${name} says ${s.name}`)
++    assert.equal(pretends(C, ['cl-1.send.crm'], [`What ${K} did, with Dinis Cruz and the Send team`]), null)
++})
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 802c5964a..1f811d433 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -4,10 +4,10 @@
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { WAIT, start, end, visitor, go, look, noFault, saved, picture } from './browser.mjs'
+-import { parcel, te } from './parcel.mjs'
++import { parcel, te, P } from './parcel.mjs'
+ 
+ before(start, { timeout: WAIT }); after(end)
+-const D = { format: 'debrief/1', from: 'cl-1.send.crm@dinis', number: 7, version: '1.0', at: '2026-12-29T16:00:00Z', status_says: 'Going well.', headline: 'Seven things <b>stand</b>', needs: [{ title: 'A name', text: 'See https://example.com/x', link: 'https://example.com/y', options: ['I agree', 'I want changes'] }], blockers: [{ what: 'The key', who: 'Mira', says: 'Not here yet.' }], next: [], slides: [{ file: 's/1.png', title: 'One' }, { file: 's/2.png', title: 'Two' }, { file: 's/bad.svg', title: 'Three' }], since_last: [{ when: 'Monday', what: 'It began' }] }
++const D = { format: 'debrief/1', from: 'Quiet Heron', number: 7, version: '1.0', at: '2026-12-29T16:00:00Z', status_says: 'Going well.', headline: 'Seven things <b>stand</b>', needs: [{ title: 'A name', text: 'See https://example.com/x', link: 'https://example.com/y', options: ['I agree', 'I want changes'] }], blockers: [{ what: 'The key', who: 'Mira', says: 'Not here yet.' }], next: [], slides: [{ file: 's/1.png', title: 'One' }, { file: 's/2.png', title: 'Two' }, { file: 's/bad.svg', title: 'Three' }], since_last: [{ when: 'Monday', what: 'It began' }] }
+ const slide = page => page.evaluate(() => { const c = Object.assign(document.createElement('canvas'), { width: 640, height: 360 }), x = c.getContext('2d'); x.fillStyle = '#5CD6C4'; x.fillRect(0, 0, 640, 360); return c.toDataURL('image/png').split(',')[1] }).then(b => Buffer.from(b, 'base64'))
+ const SVG = '<svg xmlns="http://www.w3.org/2000/svg" onload="parent.EVIL=1"><script>parent.EVIL=1</script></svg>', HTML = '<script>parent.EVIL=1;fetch("https://example.com/")</script>'
+ async function made(page, opts) { const p = await slide(page); return Buffer.from(await parcel({ 'debrief.json': JSON.stringify(D), 'read.md': '# Hello', 's/1.png': p, 's/2.png': p, 's/bad.svg': SVG, 'evil.png': SVG, 'page.html': HTML, 'film.mp4': 'xxxx' }, opts)) }
+@@ -20,7 +20,7 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await drop(page, zone, body); page.on('request', r => asked.push(r.url())); const f = await inside(page)
+         assert.equal(await f.innerText('#b-view h1'), 'Seven things <b>stand</b>'); assert.match(await f.innerText('#b-who'), /^Signed with a key that we do not know: ([0-9a-f]{4} ){4}[0-9a-f]{4}\./); assert.equal(await f.locator('#b-view a').count(), 0)
+         assert.ok(await f.isHidden('.sg-header')); for (const p of [page, f]) assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window')
+-        await f.click('text=Choose 2'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /debrief 7 of cl-1\.send\.crm@dinis[^]*1\. A name: I want changes/)
++        await f.click('text=Choose 2'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /debrief 7 of Quiet Heron[^]*1\. A name: I want changes/)
+         await look(page, `briefing-${where}-${width}`); assert.deepEqual(asked.filter(u => !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), []); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('what is inside is text, a picture or a file to save; no HTML, no SVG; the arrows; axe', async () => {
+@@ -61,6 +61,19 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await go(page, '/open/'); await page.setInputFiles('#open-picture', other); await page.waitForFunction(() => document.querySelector('#progress.error'), null, { timeout: WAIT }); assert.doesNotMatch(await page.innerText('#progress'), GONE)
+         await go(page, '/'); await page.waitForLoadState('networkidle'); await page.setInputFiles('#file', ours); await page.waitForFunction(() => /came as a photo, so the files are gone/.test(document.querySelector('#send-form').innerText), null, { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    for (const lang of ['en', 'pt']) test(`${lang}: the name of one of our agents with a strange key gets a warning in the place of the name, above the headline and in no copied text; the same with the key of that agent does not (#857)`, async () => {
++        const v = await visitor({ viewport: { width: 390, height: 844 }, locale: lang === 'pt' ? 'pt-PT' : 'en-GB' }), { page } = v, keys = await crypto.subtle.generateKey(P, true, ['sign', 'verify']), { x, y } = await crypto.subtle.exportKey('jwk', keys.publicKey), us = 'cl-1.send.crm@dinis', FALSE = lang === 'pt' ? /Diz que \u00e9 de um nome parecido com um dos nossos \(cl-1\.send\.crm@dinis\)/ : /from a name like one of ours \(cl-1\.send\.crm@dinis\)\. It is not signed with their key\. Do not rely on it\./, USES = lang === 'pt' ? /Usa o nome de um dos nossos/ : /It uses the name of one of ours, and is not signed with their key\./
++        await v.context.route('**/assets/briefing/signers.mjs*', async r => { const a = await r.fetch(), t = await a.text(); await r.fulfill({ response: a, body: t.replace(/x: '[^']+', y: '[^']+'/, `x: '${x}', y: '${y}'`) }) })
++        const said = async (f, re, about = '') => { for (let i = 0; i < 40 && !re.test(await f.innerText('#b-false')); i++) await page.waitForTimeout(50); assert.match(await f.innerText('#b-false'), re, about) }          // the words of the language come a moment after the page
++        const see = async (d, opts) => { await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(Buffer.from(await parcel({ 'debrief.json': JSON.stringify({ ...D, slides: [], ...d }) }, opts)))); return inside(page) }
++        let f = await see({ from: us }); await said(f, FALSE); assert.ok(await f.evaluate(() => document.querySelector('#b-false').getBoundingClientRect().bottom <= document.querySelector('#b-view h1').getBoundingClientRect().top)); assert.doesNotMatch(await f.innerText('.b-claims'), /cl-1/); await noFault(page, `briefing-false-${lang}`); await look(page, `briefing-false-${lang}`)
++        await f.locator('.b-choices button').first().click(); await f.click('.b-answers summary'); assert.ok(!(await f.innerText('.b-answers pre')).includes(us))
++        const w = { what: 'x', title: 'x', name: 'x', says: 'y', who: us }          // each place where a name can stand, by itself
++        for (const [d, opts, is] of [[{}, { change: s => ({ ...s, by: us }) }, FALSE], [{}, { change: s => ({ ...s, title: us }) }, USES], ...[{ headline: `News of ${us}` }, { status_says: us }, { class_says: us }, { needs: [w] }, { blockers: [w] }, { work: [w] }, { next: [w] }].map(d => [d, undefined, USES])]) { f = await see({ from: 'Ana', ...d }, opts); await said(f, is, JSON.stringify(d)); assert.equal(await f.locator('#b-false').count(), 1) }
++        await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(Buffer.from(await parcel({ 'debrief.json': JSON.stringify({ ...D, slides: [], from: 'Ana' }), [`${us}.txt`]: 'x' })))); f = await inside(page); await said(f, USES)
++        f = await see({ from: us, headline: 'For Dinis Cruz, with cl-1.send.conductor', blockers: [{ what: 'x', who: 'cl-1.send.conductor@dinis' }] }, { keys }); assert.equal(await f.locator('#b-false').count(), 0); assert.ok((await f.innerText('#b-who')).includes(us)); assert.equal(await f.getAttribute('#b-who', 'data-s'), 'live')
++        f = await see({ from: 'Quiet Heron', number: undefined, version: undefined, headline: 'Your garden shed' }); assert.equal(await f.locator('#b-false').count(), 0); assert.match(await f.innerText('.b-claims'), /Quiet Heron/); await f.locator('.b-choices button').first().click(); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /^My answers to "Your garden shed" of Quiet Heron \(/); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('by itself /briefing/ opens nothing, and says where to go; another page of the same site cannot hand it a reply form either', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/briefing/'); const b = [...await made(page)]; await page.evaluate(b => postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer }, '*'), b); await page.waitForTimeout(600); assert.ok(await page.isHidden('#b-view')); assert.equal(await page.locator('input[type=file]').count(), 0); assert.equal(await page.getAttribute('#b-door a.btn', 'href'), '/open/'); await noFault(page, 'briefing-alone'); await v.context.close()
+     })
+diff --git a/website/assets/briefing/briefing.css b/website/assets/briefing/briefing.css
+index 737b8b8bd..36752513c 100644
+--- a/website/assets/briefing/briefing.css
++++ b/website/assets/briefing/briefing.css
+@@ -21,6 +21,7 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
+ .b-check { color: var(--sg-text-muted); font-size: .95rem; }
+ .b-page .b-check { margin: 8px 0 0; }
+ .b-check[data-s=live]::before { color: var(--sg-accent); content: "\2713\00A0"; font-weight: 800; }
++.b-page .b-false { background: var(--sg-danger-subtle); border: 2px solid var(--sg-danger); border-radius: 10px; color: var(--sg-text); font-weight: 700; margin: 0 0 10px; padding: 8px 12px; }
+ .b-page .b-check[data-s=waits] { background: var(--sg-panel); border-left: 5px solid var(--sg-warn); border-radius: 10px; color: var(--sg-text); padding: 8px 12px; }
+ .b-main { align-items: start; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+ .b-coverbox { max-width: 260px; }
+diff --git a/website/assets/briefing/notes.mjs b/website/assets/briefing/notes.mjs
+index 1d4a9ce73..edd743190 100644
+--- a/website/assets/briefing/notes.mjs
++++ b/website/assets/briefing/notes.mjs
+@@ -10,12 +10,12 @@ async function copyFrom(pre, whole, b) {
+     if (done) { getSelection().removeAllRanges(); whole.open = was } flash(b, done ? 'Copied' : 'Select and copy')
+ }
+ /** give: takes a checked reply, or null, and then the button copies the text. */
+-export function notes({ from, number, at, give = null }) {
++export function notes({ from, number, at, title = '', give = null }) {
+     const said = [], pre = h('pre', { tabindex: '0' }), count = h('summary', {}), whole = h('details', {}, count, pre), idle = h('p', { class: 'muted' }, 'This says that you have seen it, and not that you agree.'), go = button(give ? 'I have seen it' : 'Copy my answers', () => { if (!give) return copyFrom(pre, whole, go); const r = reply(); if (r) give(r) }, ''), bar = h('div', { class: 'b-answers', role: 'region', 'aria-label': 'Your answers', hidden: !give }, whole, give && idle, go); let n = 0; whole.hidden = true
+     const write = () => {
+         const has = said.filter(a => a.picks.size || a.text), A = has.filter(a => a.need), M = has.filter(a => !a.need), words = a => [...a.picks, a.text].filter(Boolean).join('. '), many = (k, w) => k && `${k} ${w}${k > 1 ? 's' : ''}`
+         if (give) go.textContent = has.length ? 'Send my answers' : 'I have seen it'; bar.hidden = !has.length && !give; whole.hidden = !has.length; idle.hidden = !!has.length; for (const a of said) a.mark?.(a.picks.size || a.text); count.textContent = [many(A.length, 'answer'), many(M.length, 'note')].filter(Boolean).join(', ')
+-        pre.textContent = [`My answers to debrief ${number} of ${from} (${at}):`, ...A.map(a => `${a.need}. ${a.title}: ${words(a)}`), ...(M.length ? ['Notes:'] : []), ...M.map(a => `- ${a.where}, "${a.title}": ${words(a)}`)].join('\n')
++        pre.textContent = [`My answers to ${number ? `debrief ${number}` : title ? `"${title}"` : 'the picture'} of ${from} (${at}):`, ...A.map(a => `${a.need}. ${a.title}: ${words(a)}`), ...(M.length ? ['Notes:'] : []), ...M.map(a => `- ${a.where}, "${a.title}": ${words(a)}`)].join('\n')
+     }
+     const reply = () => check({ seen: true, picks: said.filter(a => a.need && (a.picks.size || a.text)).slice(0, MOST.picks).map(a => ({ id: a.id, ...(a.picks.size ? { pick: a.choices.indexOf([...a.picks][0]) } : {}), ...(a.text ? { text: a.text } : {}) })),
+         notes: said.filter(a => !a.need && (a.picks.size || a.text)).slice(0, MOST.notes).map(a => ({ on: a.id, asks: ASKS.flatMap((x, i) => a.picks.has(x) ? [i] : []), ...(a.text ? { text: a.text } : {}) })) })
+diff --git a/website/assets/briefing/signers.mjs b/website/assets/briefing/signers.mjs
+index 40defc922..43b815cf7 100644
+--- a/website/assets/briefing/signers.mjs
++++ b/website/assets/briefing/signers.mjs
+@@ -9,3 +9,35 @@ export const SIGNERS = [
+ export const signerOf = ({ x, y }) => SIGNERS.find(s => s.x === x && s.y === y)?.name ?? null
+ /** The number of a key that we do not know, as the maker of the format writes it: five groups of four. */
+ export async function numberOf({ x, y }) { const b = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${x}.${y}`))); return [...b].slice(0, 10).map(n => n.toString(16).padStart(2, '0')).join('').match(/.{4}/g).join(' ') }
++
++/* Does a picture use one of our names without the key that goes with it? What to compare, and how: cl-1.security.semgrep, 29 December 2026. The words are brought to one plain form
++ * first: small letters with no accents and no hidden signs, and each letter that looks like another one as that one. So "l" stands for 1, i and l. */
++const SAME = { l: '1i|!ıіӏιɩ', o: '0оοσө', a: 'аαɑ4@', e: 'еεєҽ3', c: 'сϲς', d: 'ԁժ', n: 'пոη', s: 'ѕ5$', p: 'рρ', r: 'гᴦ', t: 'тτ7', u: 'υսц', m: 'мμ', v: 'νѵ', x: 'хχ', y: 'уγү', k: 'кκ', b: 'ьв8', h: 'һн', g: 'ɡ9', w: 'ωա', j: 'ј' }
++const LOOKS = new Map(Object.entries(SAME).flatMap(([to, all]) => [...all].map(c => [c, to]))), BIG = new Map([['Β', 'b'], ['Η', 'h'], ['Ν', 'n'], ['Υ', 'y']])          // Greek capitals whose small letter looks like another one
++const words = s => [...String(s).normalize('NFKC').replace(/\p{Cf}/gu, '')].map(c => BIG.get(c) ?? c).join('').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\s@]/gu, c => LOOKS.get(c) ?? c).replace(/rn/g, 'm').replace(/vv/g, 'w').split(/[^\p{L}\p{N}]+/u).filter(Boolean)
++const plain = s => words(s).join('')
++/** Names that are ours and no agent's. Whole words: "Send" alone is a word that everybody writes. */
++const OTHERS = ['SGit Send', 'SGitSend', 'Send team', 'team of Send', 'equipa do Send', 'equipa Send', 'Dinis Cruz'].map(name => [name, words(name).join(' ')])
++/** The fewest wrong letters with which `word` stands somewhere in `text`. */
++function wrong(word, text) {
++    let row = new Array(text.length + 1).fill(0)
++    for (let i = 1; i <= word.length; i++) { const next = [i]; for (let j = 1; j <= text.length; j++) next[j] = Math.min(row[j - 1] + (word[i - 1] !== text[j - 1]), row[j] + 1, next[j - 1] + 1); row = next }
++    return Math.min(...row)
++}
++/** The one of ours whose name the text uses, the nearest: two of our names can be near each other. maker: the text says who made it, so short forms and two wrong letters count, and spaces between letters. */
++function used(text, maker) {
++    const all = plain(text), row = ` ${words(text).join(' ')} `; if (!all) return null
++    let best = null, least = Infinity
++    for (const { name } of SIGNERS) {
++        const who = plain(name.replace(/@.*/, '')), role = plain(name.replace(/^[^.]*\.|@.*/g, '')), a = wrong(who, all), b = maker ? wrong(role, all) : Infinity, far = a <= (maker ? 2 : 1) ? a : b <= (role.length > 9 ? 2 : 0) ? b + 1 : Infinity
++        if (far < least) { least = far; best = name }
++    }
++    return best ?? OTHERS.find(([, w]) => row.includes(` ${w} `) || maker && /^(sgltsend|dlnlscruz)$/.test(w.replace(' ', '')) && all.includes(w.replace(' ', '')))?.[0] ?? null
++}
++/** name: of the signer, or null. makers: who it says made it. rest: the other places where a name can stand; one of ours writes about others all the time, so there it counts only for a strange key.
++ *  Gives null, or the name of ours that is used, and whether it is said to be the maker. */
++export function pretends(name, makers, rest = []) {
++    for (const x of makers) { const is = used(x, true); if (is && is !== name) return { is, maker: true } }
++    if (!name) for (const x of rest) { const is = used(x, false); if (is) return { is, maker: false } }
++    return null
++}
+diff --git a/website/assets/briefing/view.mjs b/website/assets/briefing/view.mjs
+index ddca969bd..0a09d0fe9 100644
+--- a/website/assets/briefing/view.mjs
++++ b/website/assets/briefing/view.mjs
+@@ -5,6 +5,7 @@ import { h, saveAs, bytesLabel } from '../app/ui.js'
+ import { sizeOf } from '../secret/picture.mjs'
+ import { notes } from './notes.mjs'
+ import { idOf } from './reply.mjs'
++import { pretends } from './signers.mjs'
+ 
+ const MOST_DOTS = 24e6, SHOW = 200000
+ const str = (x, most = 2000) => (typeof x === 'string' || typeof x === 'number' ? String(x) : '').replace(/[\p{Cc}\p{Cf}]/gu, c => c === '\n' ? '\n' : ' ').slice(0, most).trim()
+@@ -26,11 +27,13 @@ const url = (bytes, type) => { const u = URL.createObjectURL(new Blob([bytes], {
+ export async function show(place, { says, cover, files }, { name, number, give = null }) {
+     for (const u of urls) URL.revokeObjectURL(u); urls = []; keys = null
+     let D = null; try { D = files.has('debrief.json') ? JSON.parse(new TextDecoder().decode(files.get('debrief.json'))) : null } catch { D = null } if (D?.format !== 'debrief/1' || Array.isArray(D)) D = null
+-    const from = str(D?.from ?? says.by, 60), N = D && notes({ from, number: str(D.number, 6), at: str(D.at, 20), give }), when = new Date(D?.at ?? says.at), type = pictureType(cover)
+-    const needs = D && needed(D, N), rows = D && stands(D, N), log = D && since(D, N), stage = D && slides(D, files), title = str(D?.headline, 160) || str(says.title, 90)
++    const from = str(D?.from ?? says.by, 60), title = str(D?.headline, 160) || str(says.title, 90), raw = x => typeof x === 'string' ? x.slice(0, 400) : '',
++        lies = pretends(name, [D?.from, says.by].map(raw), [D?.headline, says.title, D?.status_says, D?.class_says, ...['needs', 'blockers', 'work', 'next'].flatMap(k => list(D?.[k]).map(x => x.who)), ...files.keys()].map(raw)), N = D && notes({ from: lies?.maker ? 'somebody whose key we do not know' : from, number: str(D.number, 6), at: str(D.at, 20), title, give }), when = new Date(D?.at ?? says.at), type = pictureType(cover)
++    const needs = D && needed(D, N), rows = D && stands(D, N), log = D && since(D, N), stage = D && slides(D, files)
+     const left = stage || type && h('div', { class: 'b-coverbox' }, h('img', { class: 'b-cover', src: url(cover, type), alt: 'The picture that you got' })), first = !stage && !needs && !rows
+     place.replaceChildren(h('header', { class: 'b-head' }, h('span', { class: 'b-face', 'aria-hidden': 'true', translate: 'no' }, name ? [...name.split('.').at(-1)][0].toUpperCase() : '?'), h('div', {},
+-        h('p', { class: 'b-claims muted' }, !(name && from === name) && h('span', {}, `It says that it is from ${from || '?'}.`), ' ', str(D?.number, 6) && h('span', {}, str(D.version, 10) ? `Number ${str(D.number, 6)}, version ${str(D.version, 10)}.` : `Number ${str(D.number, 6)}.`), ' ', !Number.isNaN(+when) && h('span', {}, `Made on ${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}.`)),
++        lies && h('p', { class: 'b-false', id: 'b-false' }, lies.maker ? `It says that it is from a name like one of ours (${lies.is}). It is not signed with their key. Do not rely on it.` : 'It uses the name of one of ours, and is not signed with their key.'),
++        h('p', { class: 'b-claims muted' }, !lies?.maker && !(name && from === name) && h('span', {}, `It says that it is from ${from || '?'}.`), ' ', str(D?.number, 6) && h('span', {}, str(D.version, 10) ? `Number ${str(D.number, 6)}, version ${str(D.version, 10)}.` : `Number ${str(D.number, 6)}.`), ' ', !Number.isNaN(+when) && h('span', {}, `Made on ${when.toLocaleString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}.`)),
+         h('h1', { tabindex: '-1' }, title ? own(title) : 'Files in a picture'),
+         h('p', { class: 'b-check', 'data-s': name ? 'live' : 'waits', id: 'b-who' }, name ? `Signed by ${name}: the key is in our own list. Nothing was changed.` : `Signed with a key that we do not know: ${number}. Nothing was changed since then, but we cannot say who it is. Ask the person that you think sent it.`),
+         D && (D.status_says || D.class_says) && h('p', { class: 'muted', translate: 'no' }, [str(D.status_says, 90), str(D.class_says, 90)].filter(Boolean).join(' ')))),
+diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
+index d8e28692c..57b946615 100644
+--- a/website/lang/pt/briefing.json
++++ b/website/lang/pt/briefing.json
+@@ -14,7 +14,9 @@
+  "Give me the link": "Dá-me o link",
+  "I have seen it": "Já vi",
+  "In your words": "Nas tuas palavras",
++ "It says that it is from a name like one of ours ({}). It is not signed with their key. Do not rely on it.": "Diz que é de um nome parecido com um dos nossos ({!}). Não está assinada com a chave desse nome. Não confies nela.",
+  "It says that it is from {}.": "Diz que é de {!}.",
++ "It uses the name of one of ours, and is not signed with their key.": "Usa o nome de um dos nossos, e não está assinada com a chave desse nome.",
+  "Later": "Mais tarde",
+  "Live": "No ar",
+  "Look": "Ver",
+-- 
+2.43.0
+

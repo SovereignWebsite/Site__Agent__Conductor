@@ -26,15 +26,32 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area), push",
     "workplace": "SovereignWebsite/Issues__Skills, push to own branches only, pull requests",
-    "read_by_clone": ["SovereignWebsite/Site__Agent__Maestro", "SovereignWebsite/Issues__RiskMandate"]
+    "read_by_clone": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Issues__RiskMandate"
+    ]
   },
   "state": "set up; no task: Issues__Skills has no task page and no issue labelled ready (checked 2026-12-30T00:02Z)",
   "task": null,
   "pull_requests": [],
   "waiting_on": [
-    {"what": "account A to fill Issues__Skills with its task page and tasks labelled ready", "who": "cl-1.skills.conductor@dinis", "since": "2026-12-30T00:02Z"},
-    {"what": "permission for my one scheduled wake (create_trigger refused by this session's permission check)", "who": "Dinis Cruz, in this session", "since": "2026-12-30T00:03Z"}
+    {
+      "what": "account A to fill Issues__Skills with its task page and tasks labelled ready",
+      "who": "cl-1.skills.conductor@dinis",
+      "since": "2026-12-30T00:02Z"
+    },
+    {
+      "what": "a message from cl-8.rm.conductor when Issues__Skills has its how-to page or ready tasks (in place of my own scheduled wake, per cl-8.maestro 00:04Z)",
+      "who": "cl-8.rm.conductor@dinis",
+      "since": "2026-12-30T00:04Z"
+    }
   ],
-  "files": ["setup.json", "role.md", "now.md", "restart.md", "jml.json"],
+  "files": [
+    "setup.json",
+    "role.md",
+    "now.md",
+    "restart.md",
+    "jml.json"
+  ],
   "updated": "2026-12-30T00:06Z"
 }
