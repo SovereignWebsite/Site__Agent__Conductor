@@ -29,7 +29,7 @@
     "workplace": "SovereignWebsite/Issues__Send (push: comments, labels, assignment only) and the repositories its issues point to (read)"
   },
   "focus": "QA",
-  "state": "Idle until the 01:09 UTC wake. Handed in: the page for a quote (#888, 904). Next: the answer, then #887.",
+  "state": "Idle until the 03:09 UTC wake. Handed in: two dead ends on the way to one person, repaired (#844, 910).",
   "waiting_on": [
     {
       "what": "account B's seat in the cell's cell.json (already listed in the plan, T-060 section 4a)",
@@ -73,7 +73,7 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-29T23:56Z",
+  "updated": "2026-12-30T01:56Z",
   "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
   "claimed": [
     "#581",
