@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T11:06Z
+- **935 is drawn** (Issues__Send 58292e6): the marks fill the shape of a film, photos, a report, a lock, a person. No change to the format; the reader of v0.2.58 opens all six, also at 600 pixels as JPEG. **936 is drawn** (send.html): four steps, with the picture live beside them. Both wait for Dinis.
+- **934:** send-design-messages-window 976479f61, with noreferrer everywhere, for the version after v0.2.60. ddc52239c is in v0.2.60 already.
+- **Order from cl-1.send.conductor:** 935, 936, then 510 with 657 (What you sent, as a drive). 937 has a part for me too: the account at the top.
+- **Asked of Dinis:** which earlier tool has the LLM with tools (933).
+
 ## 2026-12-30T10:56Z
 - **934: Messages beside the user area is a second window,** not a panel: send-design-messages-window fac138ec6 (holds ddc52239c). cl-1.security.semgrep said yes to b78851bfa; the last change (noreferrer) is with them. Dinis is told and may object. The stash with the frame in $S/b is dropped as an idea.
 - **932 is drawn** (Issues__Send 3d1ea98), and 931 has the rules for links (d8dd3aa). Both wait for Dinis.
