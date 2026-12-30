@@ -283,6 +283,10 @@ At Dinis's word of 30 December 2026 (#228, #654, #655, #845). Messages opens as 
 
 For #882, at Dinis's word "Close the gaps". `node tools/own.mjs --site … --server … --to …` builds a copy of the site for somebody's own address and server; /use/your-own/ says how to run both; tests/test_own.mjs sends a file with a copy and opens it in a second browser, with no request to us. And /settings/ keeps an access key that was pasted before its code had come.
 
+`0069-After-Remove-everything-a-late-part-of-the-page-that.patch`, on send-261-join fee9f77a. sha256 64b7f9945b38cfb04bba2b6d814391115668d426e1d2ecd0c713138159c5993e
+
+For lang_keys 2, red now and then, which stopped the deploy of v0.2.60 once. After "Delete this key", swap.js comes on its own and lists the keys; when everything was removed before that, the error had nobody who waited for it. After "Remove everything" the key store gives no answer any more. test_device.mjs makes the moment happen every time.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

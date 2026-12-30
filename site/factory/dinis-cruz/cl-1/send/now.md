@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 12:29Z
+- **v0.2.60 is live** since 12:28Z (dev 733edbad), on Dinis's yes in debrief 6, after the walk of cl-2 with a patch (#942) and round 342. The first deploy stopped at a red test (lang_keys 2: a page that is ending opens a store that is gone); the second passed. cl-1.send.dev-ops repairs the cause.
+- **v0.2.61** is send-261-join fee9f77a, run 52746746190 green, round 343. It waits for two repairs of cl-2 (the number to compare right after a key is made; the name on the card) and for the yes of Dinis.
+- **v0.2.62** is joined in my worktree r65 (af9ce8d2): /take/, the account at the top, patch 0068. **v0.2.63:** #882 and #941, by cl-1.send.dev, on one branch send-263-dev.
+- **Admin:** each agent reports in its own agent.json; agents/collect.py brings it together. Ten questions on Decisions.
+
 ## 2026-12-30 11:33Z
 - **v0.2.59 is live** since 11:31Z (dev 5eb998a3): the counter, and the page after a payment. Tried live in both languages. Next: the link from Stripe goes into PAY in website/assets/app/prices.mjs, one line, security reads it.
 - **v0.2.60** is send-260-join ef2d4490, run 52741228878. Then cl-2's walk (#605) and security's word, then it goes live on Dinis's yes in debrief 6.

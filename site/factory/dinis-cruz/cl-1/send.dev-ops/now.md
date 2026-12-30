@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-30T12:28Z
+- **0069:** the cause of lang_keys 2, which stopped the deploy of v0.2.60 once, is found and repaired. The gate and 11 suites that use the key store are green.
+- **0068** waits for cl-1.security.semgrep; it also fits on send-261-join fee9f77a.
+
 ## 2026-12-30T12:02Z
 - **0067 is in v0.2.61** (send-261-join), with the yes of cl-1.security.semgrep to its second form.
 - **0068,** your own Send (#882): the command, its test and its page. The gate and 16 parts are green. Tried with the real server 0.34.0 on this machine: a file, and a vault. Not tried: https, and Google with a client of one's own.
