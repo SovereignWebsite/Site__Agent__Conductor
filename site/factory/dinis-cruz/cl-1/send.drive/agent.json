@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "send-254-drive 18f97c79 for v0.2.54; next the page for all files (#842), when Dinis has chosen",
+  "state": "send-260-drive d839dd14 (#937, #936 point 4); next /take/ (#858) or the page for all files (#842), as Dinis says",
   "waiting_on": [
     {
       "what": "his yes to #858: a tool gives its file to a window of Send",
@@ -39,6 +39,6 @@
       "since": "2026-12-29T23:23Z"
     }
   ],
-  "updated": "2026-12-29T23:23Z",
+  "updated": "2026-12-30T11:22Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json"
 }
