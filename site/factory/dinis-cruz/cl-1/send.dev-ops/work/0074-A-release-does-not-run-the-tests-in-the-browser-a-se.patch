@@ -1,0 +1,339 @@
+From ff798aa4a0a15cb8ec121a2bac1ca34ba3006dd0 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 18:06:09 +0000
+Subject: [PATCH] A release does not run the tests in the browser a second time
+ for exactly the same files
+
+Dinis Cruz, 30 December 2026: "Skip the second test". A release puts files on dev that had
+every test on their branch some minutes before. Now the deploy asks GitHub for a run of ci.yml
+of this repository that tested the same git tree: green at the first try, every job and step of
+it, at most 24 hours old. If there is one, its number stands in the log and in the tag, and the
+tests in the browser are left out. In any doubt all of them run (tools/green.py).
+
+The gate, the search for private keys, the copy of the API and the look at the live site run
+every time. Two words in the message of the commit (ASKED in green.py), or a start by hand, run everything.
+No token gets more rights.
+
+Issues__Send #534.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/ci.yml           | 40 +++++++++++-
+ .github/workflows/deploy-pages.yml | 11 +++-
+ tests/parts.json                   |  1 +
+ tests/test_green.mjs               | 53 ++++++++++++++++
+ tools/green.py                     | 97 ++++++++++++++++++++++++++++++
+ 5 files changed, 198 insertions(+), 4 deletions(-)
+ create mode 100644 tests/test_green.mjs
+ create mode 100644 tools/green.py
+
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index 7b6d0283d..fee92e575 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -1,6 +1,7 @@
+ # Every commit: the gate (the build is what is committed, links, twins, origins, the API pin, the tripwire, prose, the
+ # version), the tripwire over the history that the commits add, then the app in Chromium against a checkout of the API repository at the ref tests/api.json names and the
+-# SG/Send API in memory, and the home page, the secret as a picture and Google Drive in parts at the same time. A push to dev runs these same checks from deploy-pages.yml, which publishes only if they pass.
++# SG/Send API in memory, and the home page, the secret as a picture and Google Drive in parts at the same time. A push to dev runs these same checks from deploy-pages.yml, which publishes only if they pass
++# (the tests in the browser not a second time for the same files: the job known).
+ name: ci
+ on:
+   push:
+@@ -17,9 +18,39 @@ on:
+       go_on:
+         type: boolean
+         default: false
++      known:
++        description: Ask if exactly these files were tested already, and then leave out the tests in the browser (deploy-pages.yml)
++        type: boolean
++        default: false
++    outputs:
++      tested:
++        description: The number of the run that tested these files before, or nothing when all tests ran here
++        value: ${{ jobs.known.outputs.run }}
+ permissions:
+   contents: read
+ jobs:
++  # A release puts files on dev that had every test on their branch some minutes before. When a run of this file, green at the first try, at most a day old, had exactly the same git tree, the tests in the browser do not run
++  # a second time (Dinis Cruz, 30 Dec 2026: "Skip the second test"; Issues__Send #534). tools/green.py says when a run counts, and in doubt all of them run. The gate, the private keys, the copy of the API and the look at the live
++  # site run every time. Only deploy-pages.yml asks; everywhere else this job says nothing, and everything runs.
++  known:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 5
++    outputs:
++      run: ${{ steps.ask.outputs.run }}
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - id: ask
++        name: Were exactly these files tested already?
++        env:
++          ASK: ${{ inputs.known && github.event_name != 'pull_request' }}
++          GH_TOKEN: ${{ github.token }}
++        run: |
++          set -euo pipefail
++          run=
++          if [ "$ASK" = true ]; then run=$(python3 tools/green.py "$GITHUB_REPOSITORY"); fi
++          [[ "$run" =~ ^[0-9]*$ ]] || run=
++          echo "run=$run" >> "$GITHUB_OUTPUT"
++          if [ -n "$run" ]; then echo "The tests in the browser ran for exactly these files in [run $run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run), and not here." >> "$GITHUB_STEP_SUMMARY"; fi
+   gate:
+     runs-on: ubuntu-24.04   # one that Playwright 1.63.0 supports
+     timeout-minutes: 15
+@@ -64,7 +95,7 @@ jobs:
+           git fetch --quiet origin main
+           python3 tools/release.py --self-test && python3 tools/release.py origin/main
+   app:
+-    needs: gate          # nothing starts a browser before the quick checks are green
++    needs: [known, gate]          # nothing starts a browser before the quick checks are green
+     runs-on: ubuntu-24.04
+     timeout-minutes: 15
+     steps:
+@@ -120,6 +151,7 @@ jobs:
+           ref: ${{ steps.sbpin.outputs.ref }}
+           path: .storyboards-api
+       - name: The app, end to end, in Chromium
++        if: needs.known.outputs.run == ''
+         env:
+           SEND_API: ${{ github.workspace }}/.api
+         run: |
+@@ -130,6 +162,7 @@ jobs:
+           if grep -q '^SKIP' /tmp/app.log; then echo "::error::the app test skipped: $(grep -m1 '^SKIP' /tmp/app.log)"; exit 1; fi
+           if [ "$code" != 0 ]; then exit "$code"; fi
+       - name: The storyboards, validated by the kit and drawn in Chromium
++        if: needs.known.outputs.run == ''
+         env:
+           STORYBOARDS_API: ${{ github.workspace }}/.storyboards-api
+         run: |
+@@ -140,7 +173,8 @@ jobs:
+   parts:
+     # tests/parts.json has every part, tests/run.mjs runs them one after another, each in its own process, and shares them between the machines. One after another, because
+     # reading pictures is heavy work and a busy machine gives time-outs that are no faults. What each machine ran, and how long, is in the summary of the run.
+-    needs: gate
++    needs: [known, gate]
++    if: needs.known.outputs.run == ''
+     name: parts, machine ${{ matrix.machine }}
+     runs-on: ubuntu-24.04
+     timeout-minutes: 20
+diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
+index d06dc628f..2bd20d7a7 100644
+--- a/.github/workflows/deploy-pages.yml
++++ b/.github/workflows/deploy-pages.yml
+@@ -7,6 +7,11 @@ on:
+   push:
+     branches: [dev]
+   workflow_dispatch:
++    inputs:
++      full:
++        description: Run all tests, also when exactly these files were tested already
++        type: boolean
++        default: true
+ permissions:
+   contents: write
+   pages: write
+@@ -17,6 +22,8 @@ concurrency:
+ jobs:
+   gate:
+     uses: ./.github/workflows/ci.yml
++    with:
++      known: ${{ !inputs.full }}          # a push asks. By hand the switch says, and it is on. "[full tests]" in the message of a commit does the same for a push (tools/green.py)
+     permissions:
+       contents: read
+   tag:
+@@ -30,6 +37,8 @@ jobs:
+           fetch-depth: 0
+           fetch-tags: true
+       - name: Tag the version, once
++        env:
++          TESTED: ${{ needs.gate.outputs.tested }}
+         run: |
+           set -euo pipefail
+           v=$(python3 -c 'import json;print(json.load(open("tools/version.json"))["version"])')
+@@ -38,7 +47,7 @@ jobs:
+             echo "$v already tags this commit"
+           else
+             git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+-            git tag -a "$v" -m "send.sgit.ai $v" && git push origin "$v"
++            git tag -a "$v" -m "send.sgit.ai $v" -m "All tests: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/${TESTED:-$GITHUB_RUN_ID}" && git push origin "$v"
+           fi
+   deploy:
+     needs: [gate, tag]
+diff --git a/tests/parts.json b/tests/parts.json
+index 40b86950d..fc888d56c 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -45,6 +45,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
++  {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+   {"file": "versions", "part": "all", "seconds": 25, "about": "one version of the code for each page: its own folder, and a page from v0.2.13 after the release"},
+diff --git a/tests/test_green.mjs b/tests/test_green.mjs
+new file mode 100644
+index 000000000..059bc80a1
+--- /dev/null
++++ b/tests/test_green.mjs
+@@ -0,0 +1,53 @@
++/* test_green.mjs: when a release may leave out the tests in the browser because exactly its files were tested already (tools/green.py, Issues__Send #534). Every answer of GitHub here is made up. One good run is
++ * taken, and then one thing at a time is wrong with it: each time all tests have to run.
++ *   node --test tests/test_green.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { spawnSync } from 'node:child_process'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++
++const root = path.join(import.meta.dirname, '..'), read = f => readFileSync(path.join(root, f), 'utf8'), ci = read('.github/workflows/ci.yml'), deploy = read('.github/workflows/deploy-pages.yml')
++const PY = String.raw`
++import copy, json, sys
++from datetime import datetime, timezone
++sys.path.insert(0, sys.argv[1] + '/tools'); import green
++given = json.load(sys.stdin); REPO, TREE, SHA = 'a/b', 'c' * 40, 'd' * 40; names = green.wanted(given['ci']); now = datetime(2026, 12, 30, 18, 0, tzinfo=timezone.utc)
++RUN = {'id': 7, 'path': green.FILE, 'event': 'push', 'repository': {'full_name': 'A/b', 'id': 1}, 'head_repository': {'id': 1}, 'status': 'completed', 'conclusion': 'success', 'run_attempt': 1, 'created_at': '2026-12-30T17:00:00Z', 'head_sha': SHA, 'head_commit': {'tree_id': TREE}}
++ok = lambda n: {'name': n, 'conclusion': 'success'}
++JOBS = [{'name': n, 'conclusion': 'success', 'run_attempt': 1, 'steps': [ok('one'), ok('two')] + ([{'name': next(iter(green.LEFT_OUT)), 'conclusion': 'skipped'}] if n == 'gate' else [])} for n in sorted(names)]
++asked = []
++def find(run=None, jobs=None, total=None, tree=TREE, more=()):
++    jobs = JOBS if jobs is None else jobs
++    def ask(p): asked.append(p); return {'workflow_runs': [*more, {**RUN, **(run or {})}]} if '/workflows/' in p else {'total_count': len(jobs) if total is None else total, 'jobs': jobs}
++    return green.find(REPO, TREE, names, ask, lambda c: tree, now)
++def job(i, **more): j = copy.deepcopy(JOBS); j[i].update(more); return j
++bad = {
++    'another file': find({'path': '.github/workflows/other.yml'}), 'a pull request': find({'event': 'pull_request'}), 'a schedule': find({'event': 'schedule'}), 'a fork': find({'head_repository': {'id': 2}}), 'another repository': find({'repository': {'full_name': 'x/b', 'id': 1}}),
++    'red': find({'conclusion': 'failure'}), 'cancelled': find({'conclusion': 'cancelled'}), 'not finished': find({'status': 'in_progress', 'conclusion': None}), 'a second try': find({'run_attempt': 2}), 'too old': find({'created_at': '2026-12-29T17:59:59Z'}), 'from tomorrow': find({'created_at': '2026-12-31T00:00:00Z'}),
++    'another tree, by the API': find({'head_commit': {'tree_id': 'e' * 40}}), 'no commit in the answer': find({'head_commit': None}), 'another tree, by git': find(tree='e' * 40), 'a commit that git cannot get': find(tree=None), 'a commit with a strange name': find({'head_sha': '--upload-pack=x'}),
++    'a machine is missing': find(jobs=JOBS[:-1]), 'a job more': find(jobs=JOBS + [{**JOBS[0], 'name': 'other'}]), 'a job twice': find(jobs=JOBS[:-1] + [JOBS[0]]), 'more jobs than were shown': find(total=len(JOBS) + 1), 'no jobs': find(jobs=[]),
++    'a job left out': find(jobs=job(3, conclusion='skipped')), 'a job red': find(jobs=job(3, conclusion='failure')), 'a job at its second try': find(jobs=job(3, run_attempt=2)), 'a job with no steps': find(jobs=job(3, steps=[])),
++    'a step left out': find(jobs=job(3, steps=[ok('one'), {'name': 'The tests, in Chromium', 'conclusion': 'skipped'}])), 'a step red': find(jobs=job(3, steps=[{'name': 'x', 'conclusion': 'failure'}]))}
++def names_of(text):
++    try: return sorted(green.wanted(text))
++    except Exception as e: return type(e).__name__
++print(json.dumps({'good': find(), 'by hand': find({'event': 'workflow_dispatch'}), 'after a bad one': find(more=[{**RUN, 'id': 6, 'conclusion': 'failure'}]), 'bad': {k: v[0] for k, v in bad.items()}, 'why': [v[1][-1] for v in bad.values()], 'names': sorted(names), 'others': [names_of(t) for t in given['others']], 'asked': asked[0]}))
++`
++const run = () => { const r = spawnSync('python3', ['-B', '-c', PY, root], { encoding: 'utf8', input: JSON.stringify({ ci, others: [ci.replace('  app:\n', '  app2:\n'), ci.replace(/machine: \[.*\]/, 'machine: ${{ x }}'), ci + '  more:\n    runs-on: x\n', ''] }) }); assert.equal(r.status, 0, r.stderr); return JSON.parse(r.stdout) }
++
++test('a whole green run of exactly these files counts, and with any one thing wrong it does not', () => {
++    const r = run(); assert.equal(r.good[0], 7); assert.match(r.good[1].at(-1), /^run 7 tested exactly these files/); assert.equal(r['by hand'][0], 7); assert.equal(r['after a bad one'][0], 7)
++    assert.deepEqual(Object.entries(r.bad).filter(([, n]) => n !== null), []); assert.ok(Object.keys(r.bad).length >= 27); assert.ok(r.why.every(w => w.length > 10))
++    assert.equal(r.names.length, 13, 'known, gate, app and ten machines, read from ci.yml'); assert.deepEqual(r.others, ['ValueError', 'ValueError', 'ValueError', 'IndexError'], 'a ci.yml that it does not know is no answer'); assert.match(r.asked, /status=success&per_page=100&created=%3E%3D2026-12-29T18:00:00Z$/)
++})
++test('when it cannot find out, it says nothing, ends well, and gives the reason', () => {
++    const r = spawnSync('python3', ['-B', path.join(root, 'tools/green.py'), 'no-such-owner-made-up/none'], { encoding: 'utf8', env: { ...process.env, GH_TOKEN: '', HTTPS_PROXY: 'http://127.0.0.1:9', https_proxy: 'http://127.0.0.1:9' }, timeout: 60000 }); assert.deepEqual([r.status, r.stdout], [0, '\n'], r.stderr); assert.match(r.stderr, /all tests run\n$/)
++})
++test('the workflows: only the deploy asks, only the tests in the browser can be left out, and no token gets more rights', () => {
++    const job = n => new RegExp(`\\n  ${n}:\\n([^]*?)(?=\\n  [a-z-]+:\\n|$)`).exec(ci.split('\njobs:\n')[1].replace(/^/, '\n'))[1], step = t => new RegExp(`- name: ${t}[^\\n]*\\n( +)([^\\n]*)`).exec(ci)[2]
++    assert.equal(ci.split("needs.known.outputs.run == ''").length - 1, 3); assert.match(job('parts'), /if: needs\.known\.outputs\.run == ''/); for (const t of ['The app, end to end', 'The storyboards, validated']) assert.match(step(t), /^if: needs\.known/)
++    for (const t of ['No private key in what', 'The copy of the API, byte for byte']) assert.doesNotMatch(step(t), /if:/, t); assert.doesNotMatch(job('gate'), /known/); assert.doesNotMatch(job('app').split('steps:')[0], /if:/)
++    assert.match(job('known'), /ASK: \$\{\{ inputs\.known && /); assert.match(ci, /known:\n +description: [^\n]+\n +type: boolean\n +default: false/); assert.equal(ci.split('workflow_dispatch:')[1].split('workflow_call:')[0].includes('known'), false, 'not by hand on ci.yml')
++    assert.match(deploy, /known: \$\{\{ !inputs\.full \}\}/); for (const w of [ci, deploy]) assert.doesNotMatch(w, /actions: (read|write)/)
++})
+diff --git a/tools/green.py b/tools/green.py
+new file mode 100644
+index 000000000..65b468118
+--- /dev/null
++++ b/tools/green.py
+@@ -0,0 +1,97 @@
++#!/usr/bin/env python3
++"""green.py: were exactly these files tested already? (Issues__Send #534; Dinis Cruz, 30 December 2026: "Skip the second test")
++
++  python3 tools/green.py <owner/repository>      prints the number of the run that tested them, or nothing. Why, on stderr. It never fails: when it cannot find out, or anything
++                                                 differs, it prints nothing, and all tests run. deploy-pages.yml asks it; nothing else does.
++
++A run counts only when all of this is true (the terms of cl-1.send.conductor):
++  - its commit has the same git tree as HEAD: every file, byte for byte, the workflow and this program with them. The tree is read from the commit itself, fetched here, and not from what the API says of it
++  - it is a run of .github/workflows/ci.yml in this repository, by a push or by hand: no pull request, no fork. So the workflow that ran is the one in that tree
++  - it was green at the first try, and every job was: gate, app, and each machine that ci.yml names, no more and no fewer; and no step was left out but those of LEFT_OUT
++  - it began at most 24 hours ago
++What a run could hand over, as a file or an output, is never read. "[full tests]" in the message of the commit, or the switch of deploy-pages.yml, and all tests run.
++"""
++import json
++import os
++import re
++import subprocess
++import sys
++import urllib.request
++from datetime import datetime, timedelta, timezone
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++FILE, AGE, ASKED = '.github/workflows/ci.yml', timedelta(hours=24), '[full tests]'
++LEFT_OUT = {'A release raises the middle number, and says what is in it (Issues__Send 59)'}          # only for a pull request to main
++
++
++def wanted(workflow):
++    """The names of the jobs that a whole run has, from ci.yml itself. ValueError when it is written in another way than this knows."""
++    names, machines = re.findall(r'^  ([\w-]+):\s*(?:#.*)?$', workflow.split('\njobs:\n', 1)[1], re.M), re.findall(r'^        machine: \[([\d, ]+)\]', workflow, re.M)
++    if names != ['known', 'gate', 'app', 'parts'] or len(machines) != 1 or 'name: parts, machine ${{ matrix.machine }}' not in workflow: raise ValueError('ci.yml has other jobs than green.py knows')
++    return {'known', 'gate', 'app'} | {f'parts, machine {n.strip()}' for n in machines[0].split(',')}
++
++
++def wrong(run, repository, now):
++    """Why this run does not count, or None. Its commit and its jobs are looked at after that."""
++    began = datetime.fromisoformat(run['created_at'].replace('Z', '+00:00'))
++    for bad, why in ((run['path'] != FILE, f'it is a run of {run["path"]}'), (run['event'] not in ('push', 'workflow_dispatch'), f'it began with {run["event"]}'),
++                     (run['repository']['full_name'].lower() != repository.lower() or run['head_repository']['id'] != run['repository']['id'], 'its commit is of another repository'),
++                     (run['status'] != 'completed' or run['conclusion'] != 'success', f'it is {run["conclusion"] or run["status"]}'), (run['run_attempt'] != 1, f'it was green only at try {run["run_attempt"]}'),
++                     (not timedelta(0) <= now - began <= AGE, f'it began at {run["created_at"]}, and a day is the most')):
++        if bad: return why
++    return None
++
++
++def missing(answer, names):
++    """What is not whole in the jobs of a run, or None."""
++    jobs = answer['jobs']
++    if answer['total_count'] != len(jobs) or sorted(j['name'] for j in jobs) != sorted(names): return f'its jobs are not those of {FILE}'
++    for j in jobs:
++        if j['conclusion'] != 'success': return f'{j["name"]} is {j["conclusion"]}'
++        if j['run_attempt'] != 1: return f'{j["name"]} needed another try'
++        if not j['steps']: return f'{j["name"]} says no steps'
++        for s in j['steps']:
++            if s['conclusion'] != 'success' and not (s['conclusion'] == 'skipped' and s['name'] in LEFT_OUT): return f'{j["name"]}: "{s["name"]}" is {s["conclusion"]}'
++    return None
++
++
++def find(repository, tree, names, ask, tree_of, now):
++    """The number of the run, or None, and what was looked at. ask(path): an answer of the API. tree_of(commit): its tree, from git, or None."""
++    said = []
++    since = (now - AGE).strftime('%Y-%m-%dT%H:%M:%SZ')
++    for run in ask(f'/repos/{repository}/actions/workflows/ci.yml/runs?status=success&per_page=100&created=%3E%3D{since}')['workflow_runs']:
++        if (run.get('head_commit') or {}).get('tree_id') != tree: continue          # only to ask less: what counts is tree_of
++        number = int(run['id']); why = wrong(run, repository, now)
++        if not why and not re.fullmatch(r'[0-9a-f]{40}', run['head_sha']): why = 'its commit has no number'
++        if not why and tree_of(run['head_sha']) != tree: why = 'its commit has other files'
++        if not why: why = missing(ask(f'/repos/{repository}/actions/runs/{number}/jobs?filter=latest&per_page=100'), names)
++        if not why: return number, [*said, f'run {number} tested exactly these files: commit {run["head_sha"][:10]}, tree {tree[:10]}, {run["created_at"]}, {len(names)} jobs green at the first try']
++        said.append(f'run {number} does not count: {why}')
++    return None, said or [f'no green run of the last {AGE // timedelta(hours=1)} hours has the tree {tree[:10]}']
++
++
++def main(repository):
++    git = lambda *a: subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True, check=True, timeout=120).stdout.strip()
++
++    def ask(path):
++        for token in dict.fromkeys((os.environ.get('GH_TOKEN'), None)):          # the runs of a public repository can be read with no token, so this one needs no more rights
++            try:
++                with urllib.request.urlopen(urllib.request.Request('https://api.github.com' + path, headers={'Accept': 'application/vnd.github+json', **({'Authorization': f'Bearer {token}'} if token else {})}), timeout=30) as r: return json.load(r)
++            except OSError as e: last = e
++        raise last
++
++    def tree_of(commit):
++        try: git('fetch', '--quiet', '--depth=1', 'origin', commit); return git('rev-parse', '--verify', commit + '^{tree}')
++        except subprocess.SubprocessError: return None
++
++    if ASKED in git('log', '-1', '--format=%B'): return None, [f'the commit asks for them: {ASKED}']
++    if git('status', '--porcelain', '--untracked-files=no'): return None, ['the files here are not those of the commit']
++    return find(repository, git('rev-parse', 'HEAD^{tree}'), wanted((ROOT / FILE).read_text(encoding='utf-8')), ask, tree_of, datetime.now(timezone.utc))
++
++
++if __name__ == '__main__':
++    try: number, said = main(sys.argv[1])
++    except Exception as e: number, said = None, [f'it could not find out: {type(e).__name__}: {str(e)[:200]}']          # in doubt always the tests
++    print('\n'.join(said), file=sys.stderr); print('all tests run' if number is None else f'the tests in the browser are not run a second time: https://github.com/{sys.argv[1]}/actions/runs/{number}', file=sys.stderr)
++    print('' if number is None else number)
+-- 
+2.43.0
+
