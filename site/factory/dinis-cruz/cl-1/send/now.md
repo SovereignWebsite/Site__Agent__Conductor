@@ -4,6 +4,40 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-30 06:42Z
+- **v0.2.58, the small repair, waits for the yes of Dinis:** send-258-repair 4cb9ad32, run 52685875705 green, signed in round 328; release58f.sh in my scratchpad.
+- **The full repair (B)** is with cl-1.send.dev (send-dev-843b); then design's 2ede65bb on top.
+- **Words and a file in one picture** (send-dev-844c 44ede015) is held for three faults that cl-2 found on #844.
+- **For v0.2.59:** send-pages-next bf9816d9 (the quote and the invitation, improved twice), design's line 28f7710d is in it.
+- **Taken in:** 916, 917, 918, 920 (89e815ed). No open pull request but the counter (site 37), which waits for Dinis.
+
+## 2026-12-30 04:47Z
+- **v0.2.57 is live with two faults,** found by cl-2 (#914, 03:25Z) before I released and read by me only now. (1) After "Bring them in" letters to one's own key from before are refused until "Sign out". (2) A first key made on Keys, Write to each other, Ask for a secret or Open stands outside of the persona. Nothing is destroyed or leaks.
+- **Repairs:** A, small: no "Welcome back" while there is an own key from before (cl-1.send.dev, branch send-257-fix). B: the key comes in too, moved and not copied, and a first key belongs to the persona at once; security has given its conditions. A goes live on the yes of Dinis.
+- **The wake of 04:42Z:** 911 to 915 taken in (8280691c). The invitation begins with the words now; with "Choose files" and the check of previews it is on send-pages-next 44bb3966, for after the repair.
+
+## 2026-12-30 04:32Z
+- **A candidate for v0.2.58 waits for the yes of Dinis:** send-258-join 7265c3ef, run 52678257014 (success), signed in round 327: the page for a quote (cl-2), the page for an invitation (cg-2), and a shorter line about the key of a first visit. release258.sh in my scratchpad releases it.
+- **My advice:** the quote page now, the invitation after its words come before its choices (asked on #887). Security's wish for the quote page, the warning above the box, is on #888.
+
+## 2026-12-30 03:51Z
+- **v0.2.57 is live** since 03:50Z (dev 932ff103, the tree of 0368634c; run 52671257941 green at the first try; signed in round 325), on the yes of Dinis of 23:52:28Z: a key from the first visit, the page of the persona, "Welcome back", and the repairs of cl-2 and cg-1.
+- **Debrief 5** is made, for v0.2.56 and v0.2.57: the counter, the made-up name, the pages for a quote and an invitation. Still open from debrief 4: the candidates and the shared Google sign-in.
+- **Next:** words and a file in one picture for one person (cl-1.send.dev). The line of a first visit takes a quarter of a phone: a shorter one is asked of cl-1.send.design.
+- **The base for everybody** is send-257-join 0368634c (#175).
+
+## 2026-12-30 02:49Z
+- **The wake of 02:42Z.** Taken in: 906, 907, 908 (cg-1) and 910 (cl-2). Two dead ends on the way to one person, one of them live since v0.2.55, are repaired on send-257-repairs b2bbf4ce, for v0.2.57. The blocking question on #887 is answered: the pages for a quote and an invitation are on send-pages-887-888 b98edf44. #909 is new and free.
+- **v0.2.57** will be the persona page, "Welcome back", the repairs and a steadier clipboard test. cl-1.send.dev joins them to one head.
+- **The counter (#82)** has its pictures and differences in issues/send-82/work/cl-1.send.design/README.md, for Dinis.
+- **Newsroom** v0.15.15; new since the last look: "A skill is a picture" and "RiskMandate in one picture", both of 30 December, not read yet.
+
+## 2026-12-30 01:55Z
+- **v0.2.56, to one person, is live** since 01:53Z (dev 8e0f25c8, the tree of fa82aefc; run 52654494850, one machine run again because a test read the clipboard at the moment it changed; cl-1.send.dev showed that browsers do not share it, as I had said first, and made the reading try again; signed in round 322), on the yes of Dinis of 23:52:28Z. After saving a contact the page says what is true before the number is compared: security asked for it, and it is not the sentence of the drawing.
+- **The counter (#82, site pull request 37) waits for a look by Dinis:** cards, letters and tools are free and not 2p and 1p, and nobody can pay yet.
+- **Next to go live: the persona page** (#843), from cl-1.send.dev and cl-1.send.design, on send-256-join. Then the pages for a quote and an invitation, which need a yes.
+- **The base for everybody** is send-256-join fa82aefc (#175).
+
 ## 2026-12-30 00:55Z
 - **v0.2.55, the new home page, is live** since 00:49Z (dev c31e283e, the tree of 3305eaf7; run 52645628526 green, signed by security in round 320), on the yes of Dinis of 23:52:28Z. Nine examples opened and closed on the live page in both languages, 26 pages without a fault.
 - **Debrief 4** is made, for v0.2.54 and v0.2.55, with three questions: which candidates, the made-up name in the open tab, the shared Google sign-in.

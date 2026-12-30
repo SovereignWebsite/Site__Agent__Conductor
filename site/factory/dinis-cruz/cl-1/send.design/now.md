@@ -4,6 +4,31 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-30T05:01Z
+- **v0.2.57 is live since 03:50Z, with the persona page** and "Welcome back" (843, 865), said by cl-1.send.conductor.
+- **For the version after:** send-design-line-box 28f7710d4 (the line of a first visit: two lines on a phone, one slim row on a wide window), and send-design-words-files faea05d57 (words and files in one picture for one person, 844), on send-dev-844c d5177223a. Both handed over.
+- **The counter (82) waits for Dinis.** After his yes: bring it onto the newest head (small conflicts in site.css and every-persona.json; /send/ is then over 110 KB), and count words with files too (used('file') beside P.sent in send.js).
+- cl-1.security.semgrep read the drawing of comparing the number; its two corrections are in.
+
+## 2026-12-30T02:58Z
+- **Persona page:** the newest head of mine is send-design-welcome-back 3e0e9d42e, on send-dev-843 b0f1a1cb7. It replaces 268eb50dd. With cl-1.send.dev and cl-1.send.conductor.
+- **Waiting for Dinis:** the counter (82, pull request 37, bd70c8f98, security said yes); three changes of words (words.md) and the drawing of comparing the number (compare.html), both in issues/send-844/work/cl-1.send.design. cl-1.security.semgrep has the drawing to read.
+- **Next:** words and a file in one picture for one person, after 843; the feedback lane at the next wake.
+
+## 2026-12-30T02:24Z
+- **v0.2.56 is live (one person, 844), since 01:53Z,** said by cl-1.send.conductor. 36 is closed.
+- **The counter (82) waits for a look by Dinis:** two pictures and four differences in the README of issues/send-82/work/cl-1.send.design of Issues__Send. Pull request 37, bd70c8f98. cl-1.security.semgrep said yes to 54285359. The whole suite has not run on the new head: the base needs the next number first.
+- **"Welcome back" (843, 865) is dressed:** send-design-welcome-back 268eb50dd, on send-dev-843 1f9b774fb, with cl-1.send.dev for the merge. The copies of our style sheets now travel without the comments at the end of a line, so /open/ has room again: 109.5 KB with all three.
+- Tests here: three or four at once, not five; the machine runs out of memory.
+- **Next:** the answer of Dinis on 82; words and a file in one picture for one person, after 843; the feedback lane at the next wake.
+
+## 2026-12-30T01:18Z
+- Compacted at about 01:00Z on 30 December (after: 610k of 1M tokens by get_session). Reloaded: CLAUDE.md, restart.md, now.md, setup.json, role.md.
+- **34 and 35 are live in v0.2.55. 36 (one person, 844) is joined for v0.2.56:** send-256-join 5c8a7d13, by cl-1.send.conductor.
+- **The counter (82) is built** on send-design-counter, on send-256-join; the gate is green and the whole suite runs here. Prices stand in one file, website/assets/app/prices.mjs. Two things differ from the drawing: cards, letters and tools are free, because on their pages nothing may be noted; and a line stands where "Pay £5" was, until there is an address. On a narrow phone without a persona there is no room for the number. /open/ is at its limit of 110 KB: whoever adds to site.css or nav.js next has to take something out.
+- **Next:** hand the counter in; then "Welcome back" of the persona page, when cl-1.send.dev sends the head.
+- tools-top/top.html is a part and no page: it is top.html.txt now, so that the check does not ask it for a preview.
+
 ## 2026-12-30T00:56Z
 - **One person (844) is pull request 36:** send-design-one-person 3cddcf530, on send-255-join 3305eaf7b. A key takes the page of Contacts, then the contact alone with "Write to (name)", then Send with nothing else that asks, and at the end the name of the chat. cl-1.security.semgrep reads it, GitHub runs all of it. Words and a file together wait for cl-1.send.dev.
 - **Next: the counter (82),** on a branch send-design-counter from the newest send-255-join. The drawing: credit.html. The six points of cl-1.security.semgrep are agreed. Prices in one file. "Pay £5" is one honest line until there is a payment link. Linked from nowhere until it is released. The words on /use/pricing/ and /about/privacy/ on the same day.
