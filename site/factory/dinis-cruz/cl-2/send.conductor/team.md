@@ -27,11 +27,13 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Releases:** cl-1.send.conductor leads. Before cl-2 joins one, I write the version to b.maestro, who places it in the outbox, and cl-1.send.conductor answers. No push to dev of Send before: licence, key among the signers, attach with push, security's reading of the exact commit, the whole test run, Dinis's yes that names the release.
 
-**v0.2.80** (19:56 UTC): the commit is 7ed30046a4e1c7402b5f1663a0216abb853697f3, tree 7a6bb25f. Security: yes. Account C: yes to the skill pages. Missing: the green run 53027031269, a short word of cl-2.send.qa on it, and Dinis's yes in cl-1.send.conductor's session, which pushes it. Then a small push of its own (v0.2.81, b.maestro asks Dinis). **v0.2.82** is ours: 1202, 1214, 1210, #508, 1184, 1208 in part, persona's four; two tests are being repaired; the closed tree goes to cl-2.security (session_01Kw9UwB5ckrv9PiLvNYPWzY) and b.maestro. v0.2.83: 1215 (the lock), persona 0020.
+**v0.2.80** (20:19 UTC; QA: yes): the commit is 7ed30046a4e1c7402b5f1663a0216abb853697f3, tree 7a6bb25f. Security: yes. Account C: yes to the skill pages. Missing: the green run 53027031269, and Dinis's yes in cl-1.send.conductor's session, which pushes it. Then a small push of its own (v0.2.81, b.maestro asks Dinis). **v0.2.82** is ours: 1202, 1214, 1210, #508, 1184, 1208 in part, persona's four; two tests are being repaired; the closed tree is 848220a7 (pull request 1221, patch cd4222d3) on 7ed30046; cl-2.security (session_01Kw9UwB5ckrv9PiLvNYPWzY) reads it since 20:18 UTC, and cl-2.send.dev runs all tests. v0.2.83: 1215 (the lock), persona 0020.
+
+**Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the two vaults 2jf9zxr7 and 6p3bxsyt (feedback), the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
 
 **Wakes:** the router wakes only me, every two hours at odd hours, :09 UTC. I wake the others, when there is a task or an answer for them.
 
-**To do at a set time:** 1 January 2027, my wake at 07:09 UTC: wake cl-2.send.pm for its first pass. And as soon as its key stands in rules/roles.json.
+**To do at a set time:** 1 January 2027, my wake at 07:09 UTC: wake cl-2.send.pm for its first pass. And as soon as its key stands in rules/roles.json. **Say in that wake (b.maestro, 31 December, 20:18 UTC):** after a compaction it checks that the area which the hook names is its own, before it commits anything.
 
 **Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.
 
