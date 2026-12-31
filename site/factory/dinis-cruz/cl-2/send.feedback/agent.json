@@ -30,12 +30,17 @@
       "since": "2026-12-31T19:58Z"
     },
     {
-      "what": "the keys of the vaults 2jf9zxr7 (the lane) and 6p3bxsyt (the answers): a yes that names both",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T18:05Z"
+      "what": "my licence names the two vaults",
+      "who": "cl-2.licence-to-operate",
+      "since": "2026-12-31T22:33Z"
+    },
+    {
+      "what": "the keys of the vaults 2jf9zxr7 (the lane) and 6p3bxsyt (the answers), sealed for me and for the maestro; Dinis said yes on 31 December, 22:09:33Z, event e0ba932a",
+      "who": "account A",
+      "since": "2026-12-31T22:09Z"
     }
   ],
-  "updated": "2026-12-31T22:02Z",
+  "updated": "2026-12-31T22:33Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",

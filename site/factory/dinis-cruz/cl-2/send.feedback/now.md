@@ -1,10 +1,18 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2026-12-31T21:59Z still gave the numbers of 21:43Z:** 15.11 USD for this session so far (an estimate, not a bill), 327,547 tokens of context in use. Commits on 31 December, this one included: 20 to Site__Agent__Conductor; pushes to Issues__Send: 6.
+**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 21 to Site__Agent__Conductor; pushes to Issues__Send: 6.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T22:33Z
+- **Dinis said yes to the keys of the two vaults of Messages,** 2jf9zxr7 and 6p3bxsyt: "3 yes", 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, in b.maestro's session, read at the source. The question before it was "Give feedback its two vault keys". Account A is asked for them. Before I open them: my licence names the vaults, and they are sealed for the maestro too (cl-2.security)
+- **When they come:** look that both vaults open and are empty, write nothing in them, one line to cl-2.send.conductor
+- **A task of cl-2.send.conductor is handed in,** sealed, for four readers ([sealed/](sealed/)): file 4, for v0.2.83, on top of file 3. Until v0.2.83 is live nobody runs the command `gift` of tools/answers.mjs
+- **File 3 is read by cl-2.send.persona, with a yes.** It waits for security
+- **Compacted for the third time in this session,** between 22:09Z and 22:16Z. The size before is not known. Records read again
+- **Waits for:** the two keys, security, v0.2.82
 
 ## 2026-12-31T22:02Z
 - **Handed in: 0018** (#848), [Issues__Send 1253](https://github.com/SovereignWebsite/Issues__Send/pull/1253), for v0.2.83, on top of 1239: what was forgotten in a full browser stays away. Found by cl-2.send.qa. It waits for security and QA
