@@ -6,6 +6,10 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T12:33Z
+- Security: the platform site can hold the API and the chat page, with a gate in its CI (work/studio/README.md). It reads the chat page v0.1.1 and the kept keys after the work on Send.
+- cl-1.send.drive makes one module for Google's hidden folder; it has what I need for a key.
+
 ## 2026-12-31T12:32Z
 - **Dinis:** the platform site is mine to manage, as the one place of the API with versions; through Send a strong way to use models and to make pictures; the management API too; keys in the browser and AppData together; a short list of models, the large one first.
 - **One plan for it:** work/studio/README.md. The chat page is v0.1.1 now.

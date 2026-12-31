@@ -15,6 +15,14 @@ latest is for trying and for our own demos (cl-1.send.conductor). The model is a
 ## Can the chat page stand on the platform site?
 cl-1.security.semgrep asked for an address of its own, because a page beside it with looser rules could reach the key. The pages there today have no script at all. **Proposed, for security to decide:** no second address, and a gate for the whole site: each page has the strict policy, no script but our own, no service worker, and nothing else is ever published there.
 
+**Security says yes** (cl-1.security.semgrep, 31 December 2026, 12:33Z), when the CI of that repository enforces it and not only our intention:
+- each HTML page has the strict policy, `script-src 'self'` alone, and no 'unsafe-inline'
+- no file registers a service worker, and none is published
+- no script or frame of others; a page that breaks this fails the build
+- the rule stands in the README of the repository and in the licence, so that no later page loosens it unread
+
+It also confirms: a page that touches a key pins a version and never loads latest, and the hash is checked, not only written.
+
 ## What the old tools have, and what is worth taking
 Read in SGraph-AI__Tools at a905a5c (1 September 2026):
 - **Infographics:** seven kinds (overview, architecture, timeline, comparison, process, numbers, mind map), a logo that goes along, whole decks, and an API for agents. Take: the kinds, the logo, the deck

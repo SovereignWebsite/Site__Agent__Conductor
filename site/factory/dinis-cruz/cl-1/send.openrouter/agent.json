@@ -28,7 +28,7 @@
       "since": "2026-12-31T12:32Z"
     },
     {
-      "what": "one address for the API and the chat page; the chat page v0.1.1; the design of keys that are kept",
+      "what": "the chat page v0.1.1; the design of keys that are kept",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T12:32Z"
     },
@@ -38,5 +38,5 @@
       "since": "2026-12-31T12:32Z"
     }
   ],
-  "updated": "2026-12-31T12:32Z"
+  "updated": "2026-12-31T12:33Z"
 }
