@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T18:07Z
+- **v0.2.78 is live** (about 17:58Z) with the home page. Looked at live: home, card, key, back, in both languages.
+- **The lane is not switched by it:** AGENTS in to.mjs is empty, so Messages still writes for my key. I keep the keys and the reader (every ten minutes) until a release switches it. Told to cl-1.send.conductor.
+- **For v0.2.79:** send-design-279-moment 5a06148b.
+- **Tests:** 125 of 126 parts good on f6eae553; photo:heic needs a Python package that is not here. The rest runs on e8743adf.
+- **Open with Dinis, asked here:** may the key of the vault with my answers go, sealed, to cl-1.send.feedback?
+
 ## 2026-12-31T17:38Z
 - **Dinis moves the makers to cl-2:** finish, debrief, pause (17:25:54Z, event 6d0c4972, session of cl-1.maestro, read at the source). **The debrief: handover-cl-2.md.**
 - **Finished:** the home page is joined for v0.2.78 (send-design-278-key f6eae553). One repair has to go with it: send-design-278-speed e8743adf. The count of a card: send-design-278-count 4fc395fd, with the patch of cl-1.send.dev-ops only.
