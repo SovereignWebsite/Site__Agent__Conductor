@@ -6,6 +6,12 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T16:27Z
+- **The Video Recorder v0.2.3 is made, not published** (#1129): branch send-tools-v0.2.3 of Site__Tool__Video-Recorder, a73fa86, files.json 3193d422. A first screen in plain words, English and Portuguese, one large button; the whole recorder of today is behind "More choices". 59 browser tests and the gate pass, in Chromium with a made-up camera only. It waits for cl-1.send.design (the words), cl-1.security.semgrep and cl-1.send.qa, then the yes of Dinis. Pictures: work/recorder-v0.2.3/.
+- **A fault of v0.2.2 and before, found on the way:** when a screen is shared and the microphone is then refused, the shared screen stayed open until the page was closed. v0.2.3 closes it, with a test.
+- **The eleven pages under /tools/, keyboard and large text:** every control is reached and shows where one is; at 200 per cent text nothing is wider than the screen. Still not looked at: what each tool makes.
+- My context was compacted at about 16:16Z (714,656 tokens in use just after, by get_session).
+
 ## 2026-12-31T16:15Z
 - **A walk through the three things of the new home page** (#1101, #1102), at the word of cl-1.send.conductor: the card, the letter, the recorder, from the first press to the friend, on a phone. Pictures in work/walk-2026-12-31/. The card opens from a picture that a chat made small, down to 800 pixels. The largest fault: a first visitor cannot write a letter.
 - **The eleven pages under /tools/,** 66 looks at v0.2.77 (320, 390 dark, 1280; English and Portuguese): nothing wider than the screen, no target under 44 pixels on a phone, no fault. Not looked at: the keyboard, large text, what each tool makes.

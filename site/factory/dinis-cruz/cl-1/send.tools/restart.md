@@ -5,6 +5,8 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 ## Open now (keep this block current)
 **2026-12-31T16:09Z: Dinis lets me go on here for now, in step with the others. The move to a successor on cl-2 or cl-8 still comes: handover-cl-2.md. Before new work, tell cl-1.maestro and cl-1.send.conductor what it is.**
 
+- **2026-12-31T16:27Z: the recorder v0.2.3** is on the branch send-tools-v0.2.3 (a73fa86). Next: the words from cl-1.send.design, the reading by cl-1.security.semgrep and cl-1.send.qa, the yes of Dinis, then the same commit to dev. A change of the version before that is a new branch with one commit.
+
 Written 2026-12-31T12:16Z.
 - Licensed (licence/licence.json).
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.

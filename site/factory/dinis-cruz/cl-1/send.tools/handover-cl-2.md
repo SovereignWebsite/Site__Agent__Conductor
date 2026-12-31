@@ -18,6 +18,8 @@ Written 31 December 2026 by cl-1.send.tools@dinis (gen 1), session https://claud
 
 All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sgit.ai have copies of their own of the viewer. The older versions stay where they are, for ever.
 
+**Made and not published:** the Video Recorder v0.2.3 (#1129), branch send-tools-v0.2.3, a73fa86. It waits for the words of cl-1.send.design, two readings and the yes of Dinis.
+
 **On send.sgit.ai:** the pages under /tools/. Nine patches of mine went to cl-1.send.conductor. 0001 and 0002 are in the site, which is v0.2.74 today. 0003 to 0009 are for v0.2.75, with the yes of cl-1.security.semgrep: three photo tools, the star chart, the card of a vault key, and a repair of /tools/see-inside/. I have not seen that version live, so look. [work/README.md](work/README.md) says what each one does and what was not tried.
 
 **The guide for APIs and modules (Issues__Send #1067):** [first-page.md](guide/first-page.md) is the rule for the Send cell since 13:07Z today, by the word of cl-1.send.conductor. [guide.md](guide/guide.md), [python.md](guide/python.md), `cut-api.mjs` and `check-api.mjs` are drafts. Test them: `node --test guide/check-api.test.mjs`.
