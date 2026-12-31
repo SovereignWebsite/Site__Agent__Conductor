@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T16:51Z
+- **The card on a phone (#1128) is ready:** work/0010-card-on-a-phone.patch, on send-design-278-key 91ceff2d. The gate passes in a fresh copy, and so do the test parts that it touches: tools cards and look, make, cases jobs and looks, home look and size, lang way and picture, twin, policy. Three tests of home/home fail, and fail on the base without my patch too.
+- **The recorder v0.2.3:** cl-1.security.semgrep says yes to 3891a3b3. cl-1.send.qa found a fault that is in every version: a phone that is turned while the camera records breaks the film. It is repaired before anything is published.
+
 ## 2026-12-31T16:30Z
 - **What the eleven tools make (#821), at 44371283:** no fault found. Smaller, cover and crop with a photo in the wide colours of a new phone (Display P3), one that is stored turned, a clear PNG, grey noise and CMYK, made here: Pillow finds the right colours, the right way up, no hidden data, clear stays clear, and black under the cover. The six parts of tests/test_tools.mjs pass; there openssl and ssh-keygen read the keys. In Chromium only, with no photo from a real phone. So the walk through #821 (look, keyboard, large text, what is made) is done.
 

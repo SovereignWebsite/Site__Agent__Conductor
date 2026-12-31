@@ -1,0 +1,1356 @@
+From e3850e838439849a1042121a150066dd174fb8c8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:50:30 +0000
+Subject: [PATCH] The card on a phone: the occasions as pictures, the card and
+ the message on one screen, the rest folded (#1128)
+
+On /tools/cards/ and on the home page. The page for an invitation keeps its own order.
+The message of a card, its drawings and its languages are as they were; three choices have plainer names.
+
+Agent: cl-1.send.tools@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
+---
+ tests/test_cases.mjs                |   4 ++-
+ tests/test_lang.mjs                 |   4 +--
+ tests/test_make.mjs                 |  14 ++++----
+ tests/test_tools.mjs                |  30 +++++++++++------
+ website/assets/app/home-examples.js |   4 +--
+ website/assets/tools/cards.css      |  38 ++++++++++++++++++++--
+ website/assets/tools/cards.mjs      |  48 ++++++++++++++++------------
+ website/assets/tools/occasions.webp | Bin 0 -> 46456 bytes
+ website/lang/pt/tools-cards.json    |   4 +++
+ website/parts/card-creator.html     |  43 +++++++++++++------------
+ 10 files changed, 123 insertions(+), 66 deletions(-)
+ create mode 100644 website/assets/tools/occasions.webp
+
+diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
+index d53486213..c0f147b0d 100644
+--- a/tests/test_cases.mjs
++++ b/tests/test_cases.mjs
+@@ -252,7 +252,9 @@ describe('each job, from its page alone', { concurrency: 3, skip: skip('jobs') }
+             await page.waitForSelector('#try:enabled', { timeout: WAIT })
+             assert.equal(await page.locator('#invitation-options').count(), 0)
+             assert.equal(await page.locator('#paste-first').count(), 0)
+-            assert.equal(await page.locator('#edit-words').count(), 0)
++            assert.ok(await page.isHidden('#edit-words'))
++            assert.ok(await page.isHidden('#languages'), 'folded, as on the invitation (#1128)')
++            await page.click('#card-options summary')
+             assert.ok(await page.isVisible('#languages'))
+             assert.equal(await page.inputValue('#title'), 'Happy New Year!')
+             await page.check('input[name=event][value="1"]')
+diff --git a/tests/test_lang.mjs b/tests/test_lang.mjs
+index 162951160..4fd6ce297 100644
+--- a/tests/test_lang.mjs
++++ b/tests/test_lang.mjs
+@@ -114,7 +114,7 @@ test('who reads Portuguese never sees the English page first, on /open/, /secret
+ })
+ test('a page in English paints the same English words as before, and the card of the card creator keeps the title that a person wrote', { skip: skip('picture') }, async () => {
+     const v = await visitor(), { page } = v; await painted(page); await go(page, '/secret/share/'); await page.fill('#secret', 'Done'); await page.waitForSelector('#card[data-state=ready]', { state: 'attached', timeout: WAIT }); assert.ok((await onIt(page)).includes('Open this picture at send.sgit.ai/open/')); await v.context.close()
+-    const w = await visitor(PT), p = w.page; await painted(p); await go(p, '/pt/tools/cards/'); await p.fill('#title', 'Keys'); await p.waitForFunction(() => painted.has('Keys'), null, { timeout: WAIT }); assert.ok((await onIt(p)).includes('Keys')); await w.context.close()
++    const w = await visitor(PT), p = w.page; await painted(p); await go(p, '/pt/tools/cards/'); await p.evaluate(() => { document.getElementById('card-options').open = true }); await p.fill('#title', 'Keys'); await p.waitForFunction(() => painted.has('Keys'), null, { timeout: WAIT }); assert.ok((await onIt(p)).includes('Keys')); await w.context.close()
+ })
+ test('a text that is made to keep the patterns busy costs nothing, in a secret and anywhere else on the page (security, round 181)', { skip: skip('way') }, async () => {
+     const v = await visitor(PT), { page } = v; await go(page, '/secret/'); await english(page)
+@@ -347,7 +347,7 @@ test('the tools in Portuguese: what they say while one uses them, and the senten
+     await go(page, '/pt/tools/read-a-key/'); await page.fill('#one-text', 'made up', { timeout: WAIT }); await page.waitForSelector('#one-says .t-msg', { timeout: WAIT }); await none('not a key'); assert.deepEqual(v.faults, []); await v.context.close()
+ })
+ test('the card maker and the photo tool in Portuguese: a card is in the language of its page, and what they say later is in the list', { skip: skip('way') }, async () => {
+-    const words = JSON.parse(await readFile(path.join(LANG, 'card.json'), 'utf8')), v = await visitor({ ...PT, locale: 'en-GB' }), { page } = v, none = async what => assert.deepEqual(await english(page, 'Keys.webp', ...words.occasions.map(o => o.name)), [], what); await go(page, '/pt/tools/cards/'); await page.waitForFunction(t => document.querySelector('#title')?.value === t, words.occasions[0].title, { timeout: WAIT })
++    const words = JSON.parse(await readFile(path.join(LANG, 'card.json'), 'utf8')), v = await visitor({ ...PT, locale: 'en-GB' }), { page } = v, none = async what => assert.deepEqual(await english(page, 'Keys.webp', ...words.occasions.map(o => o.name)), [], what); await go(page, '/pt/tools/cards/'); await page.waitForFunction(t => document.querySelector('#title')?.value === t, words.occasions[0].title, { timeout: WAIT }); await page.evaluate(() => { document.getElementById('card-options').open = true })
+     for (const mode of [0, 1, 2]) { await page.locator('#modes input').nth(mode).check(); await page.waitForFunction(() => !document.querySelector('#save').disabled, null, { timeout: WAIT }); await none('a card, ' + mode) } await page.locator('#modes input').first().check(); await page.fill('#text', ''); await none('no message')
+     await go(page, '/pt/tools/photo-data/'); await page.setInputFiles('#photos', { ...await example('alpine'), name: 'Keys.webp' }); await page.waitForSelector('.t-photo', { timeout: WAIT }); await none('a photo'); assert.equal(await page.innerText('.t-photo h2'), 'Keys.webp'); assert.deepEqual(v.faults, []); await v.context.close()
+ })
+diff --git a/tests/test_make.mjs b/tests/test_make.mjs
+index d90c88c90..4294042c4 100644
+--- a/tests/test_make.mjs
++++ b/tests/test_make.mjs
+@@ -20,7 +20,7 @@ test('whoever has a file already: one press opens the choice of a file, on the f
+ test('a card is made on the home page itself: its code comes with the press and not before, the card is ready, "Something else" goes back to the three, and nothing leaves the page', async () => {
+     for (const [at, title, ready] of BOTH) for (const [width, colorScheme] of [[1280, 'light'], [390, 'dark'], [320, 'light']]) {
+         const v = await visitor({ viewport: { width, height: 844 }, colorScheme }), { page } = v, asked = []; page.on('request', r => { if (!r.url().startsWith('blob:') && !r.url().startsWith('data:')) asked.push(`${r.method()} ${new URL(r.url()).pathname}`) }); await go(page, at); await page.waitForLoadState('load')
+-        assert.equal(await page.innerText('h1'), title); assert.equal(await page.locator('h1').count(), 1); assert.ok(!asked.some(a => /tools\/cards\.(mjs|css)/.test(a)), 'not before the press'); await look(page, `make-${at === '/' ? 'en' : 'pt'}-${width}`)
++        assert.equal(await page.innerText('h1'), title); assert.equal(await page.locator('h1').count(), 1); assert.ok(!asked.some(a => /tools\/(cards\.(mjs|css)|occasions\.webp)/.test(a)), 'not before the press'); await look(page, `make-${at === '/' ? 'en' : 'pt'}-${width}`)
+         await page.click('[data-make=card]'); await page.waitForFunction(w => document.getElementById('says').textContent === w, ready, { timeout: WAIT }); assert.ok(await page.isHidden('.m-tiles')); assert.equal(await page.evaluate(() => document.activeElement.id), 'm-card-h'); assert.ok(await page.isVisible('#events')); assert.ok(await page.isHidden('#drawings')); await look(page, `make-card-${at === '/' ? 'en' : 'pt'}-${width}`)
+         await page.fill('#text', 'A made-up greeting'); await page.waitForFunction(w => !document.getElementById('save').disabled && document.getElementById('says').textContent === w, ready, { timeout: WAIT }); const d = await M.saved(page, () => page.click('#save')); assert.match(d.name, /\.png$/)
+         assert.deepEqual(asked.filter(a => !a.startsWith('GET ')), [], 'nothing is sent'); assert.ok(!asked.some(a => a.includes('greeting')))
+@@ -41,19 +41,19 @@ test('the place of the key does not grow when the key comes, and nothing below i
+     }
+ })
+ test('the back button from the card goes back to the three, and not out of the page; the words that were typed are there when the card is opened again (cl-1.send.qa, 31 December 2026)', async () => {
+-    const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, words = 'Made up: tea on Sunday', open = async () => { await page.click('[data-make=card]'); await page.waitForSelector('#m-card #title', { timeout: WAIT }) }
+-    await go(page, '/learn/'); await page.evaluate(() => { location.href = '/' }); await page.waitForSelector('[data-make=card]', { timeout: WAIT }); await page.waitForLoadState('networkidle'); await open(); await page.fill('#m-card #title', words); await page.goBack(); await page.waitForTimeout(500)
+-    assert.equal(await page.evaluate(() => location.pathname), '/', 'still on the home page'); assert.ok(await page.isVisible('.m-tiles')); await open(); assert.equal(await page.inputValue('#m-card #title'), words)
+-    await page.reload(); await page.waitForSelector('#m-card #title', { timeout: WAIT }); assert.ok(await page.isHidden('.m-tiles'), 'after a reload the card is still open'); assert.deepEqual(v.faults, []); await v.context.close()
++    const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, words = 'Made up: tea on Sunday', open = async () => { await page.click('[data-make=card]'); await page.waitForSelector('#m-card #text', { timeout: WAIT }) }
++    await go(page, '/learn/'); await page.evaluate(() => { location.href = '/' }); await page.waitForSelector('[data-make=card]', { timeout: WAIT }); await page.waitForLoadState('networkidle'); await open(); await page.fill('#m-card #text', words); await page.goBack(); await page.waitForTimeout(500)
++    assert.equal(await page.evaluate(() => location.pathname), '/', 'still on the home page'); assert.ok(await page.isVisible('.m-tiles')); await open(); assert.equal(await page.inputValue('#m-card #text'), words)
++    await page.reload(); await page.waitForSelector('#m-card #text', { timeout: WAIT }); assert.ok(await page.isHidden('.m-tiles'), 'after a reload the card is still open'); assert.deepEqual(v.faults, []); await v.context.close()
+ })
+ test('the card on the home page in Portuguese has no sentence in English (cl-1.send.qa, 31 December 2026)', async () => {
+-    const v = await visitor({ locale: 'pt-PT', viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/pt/'); await page.waitForLoadState('networkidle'); await page.click('[data-make=card]'); await page.waitForSelector('#m-card #title', { timeout: WAIT }); await page.waitForTimeout(800)
++    const v = await visitor({ locale: 'pt-PT', viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/pt/'); await page.waitForLoadState('networkidle'); await page.click('[data-make=card]'); await page.waitForSelector('#m-card #text', { timeout: WAIT }); await page.waitForTimeout(800)
+     assert.doesNotMatch(await page.innerText('#m-card'), /\b(the|you|your|before|with|paste)\b/i); await v.context.close()
+ })
+ test('no way on the first screen is a dead end for somebody who has the key of nobody: no letter, and the recording says that it opens another page and leads to the recorder itself (#1127, #1129)', async () => {
+     for (const [at] of BOTH) { const v = await visitor(), { page } = v; await go(page, at); assert.deepEqual(await page.$$eval('.m-tiles a', l => l.map(a => a.getAttribute('href').replace('/pt/', '/'))), ['/tools/cards/', 'https://video-recorder.tool.sovereignweb.site/v0.2.2/']); assert.match(await page.innerText('.m-tiles li:last-child'), /another page|outra página/); assert.doesNotMatch(await page.innerText('.m-top'), /free|grátis/i); await v.context.close() }
+ })
+ test('while a card is open, the question and "I already have something" are out of the way, and come back with the three; the page keeps its one large heading', async () => {
+-    const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/'); await page.click('[data-make=card]'); await page.waitForSelector('#m-card #title', { timeout: WAIT }); assert.ok(await page.isHidden('.m-have')); assert.equal(await page.locator('h1').count(), 1); assert.ok((await page.locator('.m-top h1').boundingBox()).height <= 1)
++    const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/'); await page.click('[data-make=card]'); await page.waitForSelector('#m-card #text', { timeout: WAIT }); assert.ok(await page.isHidden('.m-have')); assert.equal(await page.locator('h1').count(), 1); assert.ok((await page.locator('.m-top h1').boundingBox()).height <= 1)
+     await page.click('#m-back'); await page.waitForSelector('.m-tiles', { timeout: WAIT }); assert.ok(await page.isVisible('.m-have')); assert.ok((await page.locator('.m-top h1').boundingBox()).height > 20); assert.deepEqual(v.faults, []); await v.context.close()
+ })
+diff --git a/tests/test_tools.mjs b/tests/test_tools.mjs
+index 4065a7d55..267a8f1de 100644
+--- a/tests/test_tools.mjs
++++ b/tests/test_tools.mjs
+@@ -207,9 +207,10 @@ describe('keys: a key pair, and reading a key', { skip: skip('keys') }, () => {
+ })
+ 
+ describe('cards: /tools/cards/ (#525)', { skip: skip('cards') }, () => {
++    const unfold = page => page.evaluate(() => { document.getElementById('card-options').open = true })          // the choices that most people never need are folded (#1128)
+     const ready = page => page.waitForFunction(() => document.querySelector('#says').textContent === 'Your card is ready.' && !document.querySelector('#save').disabled, null, { timeout: WAIT })
+     test('each occasion gives a card with its own words and drawing; what a person wrote stays; and the picture opens on /open/ as a message, with the way to send one back', async () => {
+-        const v = await tool('cards'), { page } = v; await ready(page); await offline(v); const drawings = new Set()
++        const v = await tool('cards'), { page } = v; await ready(page); await unfold(page); await offline(v); const drawings = new Set()
+         for (const [i, title] of ['Happy New Year!', 'Happy Birthday!', 'Congratulations!', 'Thank you!', 'Good luck!'].entries()) { await page.check(`input[name=event][value="${i}"]`); assert.equal(await page.inputValue('#title'), title); assert.ok((await page.inputValue('#line')).startsWith(title)); drawings.add(await page.locator('input[name=drawing]:checked').inputValue()) }
+         assert.equal(drawings.size, 5); await page.fill('#text', 'A slice of cake \u{1F382} for you, Maren.'); await page.check('input[name=event][value="1"]'); assert.equal(await page.inputValue('#text'), 'A slice of cake \u{1F382} for you, Maren.')
+         await page.waitForTimeout(500); await ready(page); const file = await saved(page, () => page.click('#save')); assert.equal(file.name, 'a-card-for-you.png'); await quiet(v, 'A slice of cake')
+@@ -217,10 +218,21 @@ describe('cards: /tools/cards/ (#525)', { skip: skip('cards') }, () => {
+         const b = await visitor(); await go(b.page, '/open/'); await b.page.setInputFiles('#open-picture', { name: 'card.png', mimeType: 'image/png', buffer: file.body }); await b.page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await text(b.page, 'read-text'), 'A slice of cake \u{1F382} for you, Maren.')
+         assert.equal(await text(b.page, 'read-label'), 'A message for you'); assert.equal(await b.page.getAttribute('#read-next-link', 'href'), '/tools/cards/'); assert.equal(await b.page.innerText('#read-next-link'), 'Make one back'); assert.ok(await b.page.locator('#read-steps').isHidden(), 'one next step (#606)'); assert.doesNotMatch(await b.page.innerText('#read'), /keep passwords|Plain secret|^Secret$/m); await b.context.close()
+     })
++    test('on a phone the card, its message and the occasions stand on one screen, in that order; the rest is folded; each occasion is a radio button, 44 pixels high, and reached by the arrow keys (#1128)', async () => {
++        for (const [at, locale] of [['/tools/cards/', 'en-GB'], ['/pt/tools/cards/', 'pt-PT']]) for (const [width, height] of [[390, 844], [320, 568]]) {
++            const v = await visitor({ viewport: { width, height }, locale }), { page } = v; await go(page, at); await page.waitForFunction(() => !document.querySelector('#save').disabled, null, { timeout: WAIT })
++            const r = await page.evaluate(() => { const b = s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.top + scrollY, r.bottom + scrollY] }; return { order: ['#events', '#card', '#text', '#save', '#card-options', '#line', '#try'].map(s => b(s)[0]), from: b('#events')[0], line2: b('#text')[0] + 64, bar: document.querySelector('header').getBoundingClientRect().height, low: [...document.querySelectorAll('#events label')].filter(l => l.getBoundingClientRect().height < 44).length, side: document.documentElement.scrollWidth - innerWidth, big: document.querySelector('#card').height / innerHeight } })
++            assert.deepEqual([...r.order].sort((a, b) => a - b), r.order); assert.equal(r.low, 0); assert.ok(r.side <= 0); assert.ok(r.big > .4 && r.big < .47, String(r.big)); if (height > 800) assert.ok(r.line2 - r.from <= height - r.bar, `${r.line2 - r.from} in ${height - r.bar}`)
++            for (const id of ['title', 'drawings', 'moods', 'modes', 'languages']) assert.ok(await page.isHidden('#' + id), id); assert.ok(await page.isVisible('#where'))
++            await page.focus('input[name=event]:checked'); await page.keyboard.press('ArrowRight'); assert.ok(await page.locator('input[name=event][value="1"]').isChecked()); await page.waitForFunction(() => { const l = document.querySelector('#events label:has(:checked)').getBoundingClientRect(); return l.left >= 0 && l.right <= innerWidth }, null, { timeout: WAIT })
++            await page.click('#card-options summary'); assert.ok(await page.isVisible('#title')); await page.locator('input[name=mode][value="1"]').check(); await page.waitForFunction(() => !document.querySelector('#word-box').hidden, null, { timeout: WAIT }); assert.match(await text(page, 'where'), /large words|palavras grandes/); assert.deepEqual(v.faults, []); await v.context.close()
++        }
++        const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await go(page, '/tools/cards/'); await ready(page); await unfold(page); await page.locator('#modes').scrollIntoViewIfNeeded(); await page.waitForTimeout(300); const b = await page.locator('#card').boundingBox(); assert.ok(b.y > 0 && b.y + b.height <= 800, 'on a computer the card stays in sight'); assert.ok(b.x > (await page.locator('#text').boundingBox()).x + 300); await v.context.close()
++    })
+     test('while one types the card stands still: no picture for each letter, never two in one second, and nothing on the page moves (Dinis, 28 December 2026)', async () => {
+         const v = await visitor({ viewport: { width: 1280, height: 900 } }), { page } = v; await page.addInitScript(() => { navigator.canShare = () => true; navigator.share = async () => {} }); await go(page, '/tools/cards/'); await ready(page); await page.click('#text')
+         await page.evaluate(() => {
+-            const pic = document.querySelector('#card'), at = () => ['#says', '#share', '#copy', '#save', '#line'].map(s => Math.round(document.querySelector(s).getBoundingClientRect().top - pic.getBoundingClientRect().top)).join(), first = at(); window.seen = { pictures: [], moved: 0 }
++            const pic = document.querySelector('#card'), at = () => [pic.getBoundingClientRect().height, ...['#text', '#says', '#share', '#copy', '#save', '#line'].map(s => document.querySelector(s).getBoundingClientRect().top + scrollY)].map(Math.round).join(), first = at(); window.seen = { pictures: [], moved: 0 }
+             new MutationObserver(() => { if (pic.src) seen.pictures.push(performance.now()) }).observe(pic, { attributeFilter: ['src'] }); (function each() { if (at() !== first) seen.moved++; requestAnimationFrame(each) })()
+         })
+         const now = () => page.evaluate(() => ({ ...seen, n: seen.pictures.length })), text0 = 'Hello from the harbour'
+@@ -238,13 +250,13 @@ describe('cards: /tools/cards/ (#525)', { skip: skip('cards') }, () => {
+     })
+     for (const at of ['/tools/cards/', '/pt/tools/cards/']) test(`${at}: a title that was typed stays when the occasion changes and comes back; one that was not follows the occasion (#632)`, async () => {
+         const v = await visitor(), { page } = v, mine = { title: 'Harbour 42', text: 'Two boats', line: 'Blue sails' }, press = async i => { await page.focus(`input[name=event][value="${i}"]`); await page.keyboard.press('Space') }, done = () => page.waitForFunction(() => !document.querySelector('#save').disabled, null, { timeout: WAIT })          // in either language
+-        await go(page, at); await done(); const given = await page.inputValue('#title'); await press(1); const next = await page.inputValue('#title'); assert.notEqual(next, given, 'an untouched title follows the occasion'); await press(0); assert.equal(await page.inputValue('#title'), given)
++        await go(page, at); await done(); await unfold(page); const given = await page.inputValue('#title'); await press(1); const next = await page.inputValue('#title'); assert.notEqual(next, given, 'an untouched title follows the occasion'); await press(0); assert.equal(await page.inputValue('#title'), given)
+         for (const [id, value] of Object.entries(mine)) await page.fill('#' + id, value)
+         await press(1); await press(0); for (const [id, value] of Object.entries(mine)) assert.equal(await page.inputValue('#' + id), value, id)
+         await page.waitForTimeout(500); await done(); assert.match(await page.getAttribute('#card', 'alt'), /Harbour 42/, 'and the card has it'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('a card in Portuguese: its occasions, the line and every word on the picture; what a person wrote stays; it opens as every other card, in all seven drawings; and a browser in Portuguese begins with it', async () => {
+-        const PT = JSON.parse(await readFile(path.join(ROOT, 'website/lang/pt/card.json'), 'utf8')), v = await tool('cards'), { page } = v, pt = 'input[name=language][value="1"]', alt = () => page.getAttribute('#card', 'alt'); await ready(page); assert.equal(await page.inputValue('#title'), 'Happy New Year!'); assert.ok(!v.sent.some(s => /lang\/pt/.test(s)), 'it loads only when it is chosen')
++        const PT = JSON.parse(await readFile(path.join(ROOT, 'website/lang/pt/card.json'), 'utf8')), v = await tool('cards'), { page } = v, pt = 'input[name=language][value="1"]', alt = () => page.getAttribute('#card', 'alt'); await ready(page); await unfold(page); assert.equal(await page.inputValue('#title'), 'Happy New Year!'); assert.ok(!v.sent.some(s => /lang\/pt/.test(s)), 'it loads only when it is chosen')
+         await page.check(pt); await page.waitForFunction(() => document.querySelector('#title').value === 'Feliz Ano Novo!', null, { timeout: WAIT }); await page.waitForTimeout(100); await ready(page); assert.match(await page.inputValue('#line'), /^Feliz Ano Novo! Há uma mensagem dentro desta imagem\. .*https:\/\/send\.sgit\.ai\/open\/$/); for (const w of Object.values(PT.words)) assert.ok((await alt()).includes(w), w)
+         assert.deepEqual(Object.keys(PT.says).sort(), DRAWINGS.map(d => d.id).sort(), 'every drawing has its words'); const theirs = [...(await readFile(path.join(ROOT, 'website/assets/tools/cards.mjs'), 'utf8')).matchAll(/^    \['.+?, '(\w+)', (\d), '/gm)].map(m => [m[1], Number(m[2])]); assert.equal(theirs.length, 6); assert.equal(PT.occasions.length, theirs.length, 'the same occasions in the same order')
+         await page.fill('#text', 'Um beijinho, São João \u{1F382}'); await page.fill('#title', 'Bom dia, Maren!'); await page.check('input[name=language][value="0"]'); await page.waitForTimeout(200); assert.equal(await page.inputValue('#title'), 'Bom dia, Maren!'); assert.equal(await page.inputValue('#text'), 'Um beijinho, São João \u{1F382}'); await page.check(pt); await page.waitForTimeout(200)
+@@ -253,20 +265,20 @@ describe('cards: /tools/cards/ (#525)', { skip: skip('cards') }, () => {
+             const b = await visitor(); await go(b.page, '/open/'); await b.page.setInputFiles('#open-picture', { name: 'c.png', mimeType: 'image/png', buffer: file.body }); await b.page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await text(b.page, 'read-text'), 'Um beijinho, São João \u{1F382}'); await b.context.close()
+         }
+         const [friend] = await Promise.all([v.context.waitForEvent('page'), page.click('#try')]); await friend.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await text(friend, 'read-text'), 'Um beijinho, São João \u{1F382}'); assert.deepEqual(v.faults, []); await v.context.close()
+-        const w = await visitor({ locale: 'pt-PT' }); await go(w.page, '/tools/cards/'); await w.page.waitForFunction(() => document.querySelector('#title').value === 'Feliz Ano Novo!', null, { timeout: WAIT }); assert.ok(await w.page.isChecked(pt)); await w.context.close()
++        const w = await visitor({ locale: 'pt-PT' }); await go(w.page, '/tools/cards/'); await w.page.waitForFunction(() => document.querySelector('#title').value === 'Feliz Ano Novo!', null, { timeout: WAIT }); assert.ok(await w.page.locator(pt).isChecked()); await w.context.close()
+     })
+     test('the line at the top can be changed alone: the picture is made again with it', async () => {
+-        const v = await tool('cards'), { page } = v; await ready(page); await page.fill('#title', 'For Maren, from the sea'); await page.waitForTimeout(500); await ready(page); assert.match(await page.getAttribute('#card', 'alt'), /For Maren, from the sea/); await v.context.close()
++        const v = await tool('cards'), { page } = v; await ready(page); await unfold(page); await page.fill('#title', 'For Maren, from the sea'); await page.waitForTimeout(500); await ready(page); assert.match(await page.getAttribute('#card', 'alt'), /For Maren, from the sea/); await v.context.close()
+     })
+     test('a card with words: in a word and any drawing, and in words alone; it opens on /open/ and with Try it; an empty field takes the word of the occasion; too many letters, too fine a word and too long a message are said; and Portuguese has its own', async () => {
+         const v = await tool('cards'), { page } = v, mode = async n => { await page.check(`input[name=mode][value="${n}"]`) }, alt = () => page.getAttribute('#card', 'alt'), again = async () => { await page.waitForTimeout(500); await ready(page) }, year = String(new Date(Date.now() + 183 * 86400000).getFullYear())
+         const opens = async (want, name) => { const file = await saved(page, () => page.click('#save')); if (process.env.SHOTS) await writeFile(path.join(process.env.SHOTS, `words-${name}.png`), file.body); const b = await visitor(); await go(b.page, '/open/'); await b.page.setInputFiles('#open-picture', { name: 'c.png', mimeType: 'image/png', buffer: file.body }); await b.page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await text(b.page, 'read-text'), want, name); await b.context.close() }
+-        await ready(page); assert.ok(await page.isHidden('#word')); assert.ok(!v.sent.some(s => /drawn\/words/.test(s)), 'the maker of words loads only when it is chosen')
++        await ready(page); await unfold(page); assert.ok(await page.isHidden('#word')); assert.ok(!v.sent.some(s => /drawn\/words/.test(s)), 'the maker of words loads only when it is chosen')
+         const said = 'A slice of cake \u{1F382} for you, Maren.'; await page.fill('#text', said); await mode(1); await again(); assert.ok(await page.isVisible('#drawings')); assert.equal(await page.inputValue('#word'), year); assert.match(await alt(), new RegExp(`the words ${year} in large letters, and under them`))
+         await page.fill('#word', 'hi maren'); await again(); assert.match(await alt(), /the words HI MAREN in/)
+         for (let i = 0; i < DRAWINGS.length; i++) { await page.check(`input[name=drawing][value="${i}"]`); await again(); assert.ok((await alt()).includes(DRAWINGS[i].alt)); await opens(said, `under-${i}`) }
+         for (const w of ['Feliz sábado', 'Feliz sábado'.normalize('NFD')]) { await page.fill('#word', w); await again(); assert.match(await alt(), /the words FELIZ SÁBADO in/, 'an accent typed apart is one letter (#929)'); assert.equal(await page.inputValue('#word'), w, 'what was typed stays'); assert.equal(await page.inputValue('#text'), said, 'the message stays') }
+-        await page.fill('#word', 'Thirteen long'); await page.waitForFunction(() => /At most 12 letters in a line/.test(document.querySelector('#says').textContent), null, { timeout: WAIT }); assert.ok(await page.isDisabled('#save')); await page.fill('#word', 'HI'); await page.fill('#text', 'x'.repeat(1390)); await page.waitForFunction(() => /about \d+ letters too long/.test(document.querySelector('#says').textContent), null, { timeout: WAIT })
++        await page.fill('#word', 'Thirteen long'); await page.waitForFunction(() => /up to 12 letters/.test(document.querySelector('#says').textContent), null, { timeout: WAIT }); assert.ok(await page.isDisabled('#save')); await page.fill('#word', 'HI'); await page.fill('#text', 'x'.repeat(1390)); await page.waitForFunction(() => /about \d+ letters too long/.test(document.querySelector('#says').textContent), null, { timeout: WAIT })
+         const over = Number(/about (\d+)/.exec(await text(page, 'says'))[1]); await page.fill('#text', 'x'.repeat(1390 - over)); await again(); await opens('x'.repeat(1390 - over), 'full'); await page.fill('#text', said)
+         await page.fill('#word', ''); await again(); assert.ok((await alt()).includes(year), 'the word of the occasion'); await mode(2); await page.fill('#word', 'happy\nnew\nyear'); await again(); assert.ok(await page.isHidden('#drawings')); assert.match(await alt(), /the words HAPPY NEW YEAR in large letters, made/); await opens(said, 'alone')
+         await page.fill('#word', 'feliz\nsábado'.normalize('NFD')); await again(); assert.match(await alt(), /the words FELIZ SÁBADO in large letters/, 'in words alone too (#929)'); await page.fill('#word', 'happy\nnew\nyear'); await again()
+@@ -283,7 +295,7 @@ describe('cards: /tools/cards/ (#525)', { skip: skip('cards') }, () => {
+     })
+     test('Copy says what it does: when it works, when the browser refuses, and when it never answers; and a browser that cannot copy a picture shows no such button', async () => {
+         for (const [how, want, label] of [['async () => {}', /^Copied\. Paste it/, 'Copied'], ['async () => { throw Error() }', /did not copy it\. Save it/, 'Not copied'], ['() => new Promise(() => {})', /did not copy it\. Save it/, 'Not copied']]) {
+-            const v = await tool('cards'), { page } = v; await ready(page); await page.evaluate(how => { navigator.clipboard.write = { 'async () => {}': async () => {}, 'async () => { throw Error() }': async () => { throw Error() }, '() => new Promise(() => {})': () => new Promise(() => {}) }[how] }, how)
++            const v = await tool('cards'), { page } = v; await ready(page); await unfold(page); await page.evaluate(how => { navigator.clipboard.write = { 'async () => {}': async () => {}, 'async () => { throw Error() }': async () => { throw Error() }, '() => new Promise(() => {})': () => new Promise(() => {}) }[how] }, how)
+             await page.click('#copy'); if (/Promise/.test(how)) await page.waitForFunction(() => document.querySelector('#copy').textContent === 'Copying')
+             await page.waitForFunction(l => document.querySelector('#copy').textContent === l, label, { timeout: WAIT }); await page.waitForTimeout(60); assert.match(await text(page, 'says'), want); await page.waitForFunction(() => document.querySelector('#copy').textContent === 'Copy the picture', null, { timeout: WAIT }); await v.context.close()
+         }
+diff --git a/website/assets/app/home-examples.js b/website/assets/app/home-examples.js
+index bf9d6cfba..85aa42ff8 100644
+--- a/website/assets/app/home-examples.js
++++ b/website/assets/app/home-examples.js
+@@ -29,8 +29,8 @@ function swipe(at, go) {
+ 
+     let maker = null
+     const look = href => new Promise((ok, no) => document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href, onload: ok, onerror: no })))
+-    /** The looks first, so that nothing stands there bare. What the card is for stays in sight, above its words; the other choices are folded, as on the page for an invitation. When a part does not come, the way of the link is still there. */
+-    const load = () => maker ??= Promise.all([look('/assets/tools/tools.css'), look('/assets/tools/cards.css')]).then(() => import('../tools/cards.mjs')).then(() => { $('title').parentElement.before($('events')); place.querySelector('[data-tool]').hidden = false })
++    /** The looks first, so that nothing stands there bare. When a part does not come, the way of the link is still there. */
++    const load = () => maker ??= Promise.all([look('/assets/tools/tools.css'), look('/assets/tools/cards.css')]).then(() => import('../tools/cards.mjs')).then(() => { place.querySelector('[data-tool]').hidden = false })
+     function turn(on) { place.hidden = !on; tiles.hidden = on; $('make').classList.toggle('m-on', on) }
+     card.addEventListener('click', async e => {
+         if (!plain(e)) return; e.preventDefault(); if (history.state?.make !== 'card') history.pushState({ make: 'card' }, ''); turn(true); $('m-card-h').focus({ preventScroll: true }); $('make').scrollIntoView({ block: 'start' }); if (!maker) $('m-says').textContent = 'One moment.'
+diff --git a/website/assets/tools/cards.css b/website/assets/tools/cards.css
+index 8100be9dc..c17c0a0ea 100644
+--- a/website/assets/tools/cards.css
++++ b/website/assets/tools/cards.css
+@@ -1,4 +1,35 @@
+ /* cards.css: the card creator, /tools/cards/, on top of tools.css. */
++/* On a phone, from the top: what it is for, the card, the message, and share it, so that the card and the message stand on one screen (#1128). On a computer the card stands beside all of it. */
++.t .c-make { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
++.t .c-make[hidden] { display: none; }
++.c-make > * { margin: 0; min-width: 0; }
++.c-make > .c-card .c-pic { max-width: min(420px, 45vh * .8); max-width: min(420px, 45svh * .8); }
++.c-make #text { min-height: 0; }
++@media (min-width: 900px) {
++    .t .c-make { column-gap: 40px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: repeat(5, auto) 1fr; }
++    .c-make > * { grid-column: 1; }
++    .c-make > .c-card { grid-column: 2; grid-row: 1 / 7; align-self: start; }
++    .c-make > .c-card .c-pic { max-width: min(420px, (100vh - 130px) * .8); }
++}
++/* The occasions: small pictures of the cards, in one row that a finger moves sideways. The pictures come with this file, and so not before somebody makes a card. */
++.c-make .c-events .c-chips { flex-wrap: nowrap; margin: 0 -4px; overflow-x: auto; padding: 4px; scroll-snap-type: x proximity; scrollbar-width: thin; }
++.c-make .c-events label { border-radius: 14px; flex: 0 0 112px; flex-direction: column; font-size: .8125rem; gap: 4px; justify-content: flex-start; line-height: 1.2; padding: 4px 4px 6px; position: relative; scroll-snap-align: start; text-align: center; }
++.c-make .c-events label::before { aspect-ratio: 5 / 3; background: url(/assets/tools/occasions.webp) calc(var(--n, 0) * 20%) 50% / 600% auto; border-radius: 9px; content: ""; flex: none; width: 100%; }
++.c-make .c-events label:nth-child(2) { --n: 1; }
++.c-make .c-events label:nth-child(3) { --n: 2; }
++.c-make .c-events label:nth-child(4) { --n: 3; }
++.c-make .c-events label:nth-child(5) { --n: 4; }
++.c-make .c-events label:nth-child(6) { --n: 5; }
++.c-make .c-events input { height: 100%; inset: 0; opacity: 0; position: absolute; width: 100%; cursor: pointer; }
++.c-make .c-events label:has(:focus-visible) { outline: 3px solid var(--sg-accent); outline-offset: 1px; }
++@media (min-width: 900px) {          /* with a mouse: all of them in sight, in two rows */
++    .c-make .c-events .c-chips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; }
++    .c-make .c-events label { flex-direction: row; gap: 6px; justify-content: start; padding: 4px; text-align: start; }
++    .c-make .c-events label::before { aspect-ratio: 1; width: 44px; }
++}
++#card-options summary { color: var(--sg-accent); cursor: pointer; font-weight: 600; min-height: 44px; padding: 10px 0; }
++#card-options summary:focus-visible { outline: 2px solid var(--sg-accent); outline-offset: 2px; }
++#card-options > :is(fieldset, div) { margin-top: 16px; }
+ .t .c-two { align-items: start; }
+ @media (min-width: 900px) { .t .c-two { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .c-card { position: sticky; top: 84px; } }
+ .c-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+@@ -6,12 +37,13 @@
+ .c-chips label:has(:checked) { background: var(--sg-tint); border-color: var(--sg-accent); }
+ .c-chips input { accent-color: var(--sg-accent); height: 20px; margin: 0; width: 20px; }
+ .t .c-text { background: var(--sg-bg); border: 2px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text-heading); font: inherit; font-family: inherit; padding: 10px 14px; width: 100%; }
+-.c-card .t-says, .c-card .t-says:empty { min-height: 1.55em; text-align: center; }          /* also between two messages: what stands under it does not move */
++:is(.c-card, .c-do) .t-says, :is(.c-card, .c-do) .t-says:empty { min-height: 1.55em; }
++.c-card .t-says { text-align: center; }          /* also between two messages: what stands under it does not move */
+ .c-pic { margin: 0 auto; max-width: 420px; position: relative; width: 100%; }
+ .c-pic img { aspect-ratio: 4 / 5; display: block; height: auto; width: 100%; }
+ /* A long press on a phone marks words: not those of the choices, when it was meant for the picture. */
+-.c-chips label, .c-pic, .c-card .t-says { -webkit-user-select: none; user-select: none; }
+-.c-card .btn { transition: opacity .25s; }
++.c-chips label, .c-pic, :is(.c-card, .c-do) .t-says { -webkit-user-select: none; user-select: none; }
++:is(.c-card, .c-do, .c-line, .c-try) .btn { transition: opacity .25s; }
+ .c-pic img.c-press { cursor: pointer; }
+ .c-try { border-top: 1px solid var(--sg-border); padding-top: var(--sg-sp-4); }
+ .c-try .t-label { margin: 0 0 var(--sg-sp-2); }
+diff --git a/website/assets/tools/cards.mjs b/website/assets/tools/cards.mjs
+index 4d210b98e..ae30eab90 100644
+--- a/website/assets/tools/cards.mjs
++++ b/website/assets/tools/cards.mjs
+@@ -27,7 +27,9 @@ const PATIENCE = 4000          // some browsers on a phone never answer when a p
+ const canCopy = !!(window.ClipboardItem && navigator.clipboard?.write)
+ const MOST = 1400, NAME = 'a-card-for-you.png', kind = KINDS.find(k => k.shape === 'drawn')
+ /** Where the message is: in the drawing; in a word, with the drawing under it; or in words alone (drawn/words.mjs, which comes with the first of these). */
+-const MODES = ['In the drawing', 'In a word and the drawing', 'In words alone'], YEAR = String(new Date(Date.now() + 183 * 86400000).getFullYear())
++const MODES = ['In the drawing', 'In one large word', 'In large words, with no drawing'], YEAR = String(new Date(Date.now() + 183 * 86400000).getFullYear())
++/** Under the card, because people asked where their words are (#1128). */
++const WHERE = ['Your message is hidden in the drawing. Your friend reads it when they open the picture.', 'Your message is hidden in the large words. Your friend reads it when they open the picture.']
+ const NOTES = ['', 'At most 12 letters: a name, a year, a greeting. Everybody who sees the picture can read it.', 'Up to three short lines, of at most 12 letters each. Everybody who sees the picture can read them.']
+ const NOT = { ELONG: 'At most 12 letters in a line, please.', EFINE: 'This word has too many small details for a card. Take fewer letters, or another drawing.', ESMALL: 'These letters are too small to hold a message. Take fewer of them.', ELOAD: 'The part of this page that draws words did not load. Load the page again.' }
+ const SAYS = { ready: 'Your card is ready.', making: 'Making the card', example: 'Write a message, and the card is made.', long: 'This message is too long for a card. Make it shorter.', error: 'The card could not be made. Load the page again.' }
+@@ -36,15 +38,16 @@ let told = '', file = null, made = null, maker = null, given = { title: '', text
+ 
+ function choices(box, name, rows, on = 0) {
+     $(box).lastElementChild.replaceChildren(...rows.map(([value, text], i) => {
+-        const label = document.createElement('label'), input = Object.assign(document.createElement('input'), { type: 'radio', name, value, checked: i === on, autocomplete: 'off' })
+-        label.append(input, text); return label
++        const label = document.createElement('label'), words = Object.assign(document.createElement('span'), { textContent: text }), input = Object.assign(document.createElement('input'), { type: 'radio', name, value, checked: i === on, autocomplete: 'off' })
++        label.append(input, words); return label
+     }))
+ }
+-const options = $('invitation-options')
+-const editWords = options && Object.assign(document.createElement('button'), {
++/** The choices that most people never need are folded: here, and on the page for an invitation, which has a fold of its own and puts more into it. */
++const invitation = $('invitation-example'), options = invitation ? $('invitation-options') : $('card-options')
++const editWords = Object.assign(document.createElement('button'), {
+     id: 'edit-words', type: 'button', className: 'btn', textContent: 'Edit words', hidden: true
+ })
+-// Only the invitation can hide this field. Leave the choices and focus alone until asked (#887, #919).
++// The fold can hide this field. Leave the choices and focus alone until asked (#887, #919).
+ function notice(state, card) {
+     if (editWords) {
+         const limit = state === 'error' && card?.code === 'ELONG'
+@@ -68,7 +71,7 @@ const live = keepCard({ image: $('card'), limit: MOST, name: NAME, pause: 900, g
+     for (const id of ['copy', 'save', 'share', 'try']) $(id).disabled = !file
+     if (file) $('share').hidden = !navigator.canShare?.({ files: [file] })
+     $('card').classList.toggle('c-press', !!file && !$('share').hidden)
+-    $('copy').classList.toggle('secondary', !$('share').hidden)
++    $('save').classList.toggle('secondary', !$('share').hidden)
+     const now = notice(state, card)
+     if (now !== told || state !== 'making') say($('says'), now); told = now          // once, and not again at each letter
+ } })
+@@ -91,10 +94,11 @@ function make(soon) {
+ }
+ /** The choice of where the message is. The maker of words is loaded once. */
+ async function mode() {
+-    const m = chosen('mode'); $('word-box').hidden = !m; $('drawings').hidden = m === 2; $('word').rows = m === 2 ? 3 : 1; $('word-note').textContent = NOTES[m]
++    const m = chosen('mode'); $('word-box').hidden = !m; $('drawings').hidden = m === 2; $('word').rows = m === 2 ? 3 : 1; $('word-note').textContent = NOTES[m]; where(m)
+     if (m && !maker) try { maker = await import('../secret/drawn/words.mjs') } catch { $('modes').querySelector('input').checked = true; mode(); say($('says'), NOT.ELOAD); return }
+     make(true)
+ }
++const where = m => { if (!invitation) $('where').textContent = WHERE[m && 1] }
+ const moods = (on = 0) => choices('moods', 'mood', DRAWINGS[chosen('drawing')].moods.map((m, i) => [i, m.name]), on)
+ 
+ /** What came from an occasion is replaced by the next one, or by the same one in another language. What the person wrote never is. */
+@@ -126,25 +130,27 @@ async function language(i) {
+ }
+ function begin() {
+     const mine = Math.max(0, 1 + CARDS.findIndex(([code]) => code === (/^(?!en)\w\w/.exec(document.documentElement.lang)?.[0] ?? navigator.language.slice(0, 2))))          // a page in another language makes its cards in that one
+-    given = { title: '', text: '', line: '', word: '' }; words = { EVENTS, TITLE: CARD.title, line }; for (const id of ['title', 'text', 'line', 'word']) $(id).value = ''; choices('modes', 'mode', MODES.map((name, i) => [i, name])); $('word-box').hidden = true; $('drawings').hidden = false
++    given = { title: '', text: '', line: '', word: '' }; words = { EVENTS, TITLE: CARD.title, line }; for (const id of ['title', 'text', 'line', 'word']) $(id).value = ''; choices('modes', 'mode', MODES.map((name, i) => [i, name])); $('word-box').hidden = true; $('drawings').hidden = false; where(0)
+     choices('languages', 'language', LANGUAGES.map(([name], i) => [i, name]), mine)
+     events($('invitation-example') ? EVENTS.findIndex(e => e[0] === 'My own words') : 0)
+     occasion()
+     if (mine) language(mine); else make(true)
+ }
+ 
+-// Only the invitation has this disclosure. Move the existing controls before filling them in.
+-if (options) {
+-    editWords.setAttribute('aria-controls', 'word')
+-    editWords.setAttribute('aria-describedby', 'says')
+-    editWords.addEventListener('click', () => {
+-        options.open = true
+-        $('word').focus()
+-    })
+-    $('save').parentElement.prepend(editWords)
+-    const form = $('languages').parentElement
++editWords.setAttribute('aria-controls', 'word')
++editWords.setAttribute('aria-describedby', 'says')
++editWords.addEventListener('click', () => {
++    options.open = true
++    $('word').focus()
++})
++$('save').parentElement.prepend(editWords)
++// An invitation begins with its words: the form on one side, the card on the other, and the occasions folded too.
++if (invitation) {
++    const all = $('card-options').parentElement, of = name => all.querySelector(`.${name}`), form = document.createElement('div'), card = of('c-card')
+     options.append(...['languages', 'events', 'modes', 'word-box', 'drawings', 'moods'].map(id => $(id)))
+-    form.append(options)
++    $('text').rows = 5; $('text').setAttribute('aria-describedby', 'text-note'); $('where').remove(); $('card-options').before(of('c-title-box')); $('card-options').remove()
++    all.className = 'c-two'; form.className = 't-card'; card.classList.add('t-card'); all.prepend(form)
++    form.append(of('c-title-box'), of('c-text-box'), options); card.append($('says'), $('save').parentElement, ...of('c-line').children, of('c-try')); of('c-do').remove(); of('c-line').remove()
+     if (canCopy) {
+         const hint = Object.assign(document.createElement('p'), {
+             id: 'paste-first', className: 't-note',
+@@ -170,7 +176,7 @@ if ($('invitation-example')) $('title').addEventListener('input', () => {
+     }
+ })
+ $('save').addEventListener('click', async () => { saveAs(new Uint8Array(await file.arrayBuffer()), file.name, 'image/png'); say($('says'), 'Saved. Send it in any chat, with the line below.') })
+-$('copy').hidden = !canCopy; if (!canCopy) $('save').classList.remove('secondary')
++$('copy').hidden = !canCopy
+ $('copy').addEventListener('click', async () => {
+     const button = $('copy'), label = 'Copy the picture', word = (text, then) => { button.textContent = text; if (then) setTimeout(() => { button.textContent = label }, 2500) }; let timer
+     word('Copying'); say($('says'), 'Copying the picture')
+diff --git a/website/assets/tools/occasions.webp b/website/assets/tools/occasions.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..6df09624889c8d4b4bd7e3f8e5b15d425165bae1
+GIT binary patch
+literal 46456
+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
+z^=#l|vTG!I;M^;i%0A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
+z$h%0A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
+
+literal 0
+HcmV?d00001
+
+diff --git a/website/lang/pt/tools-cards.json b/website/lang/pt/tools-cards.json
+index 6fee96941..c91c176ab 100644
+--- a/website/lang/pt/tools-cards.json
++++ b/website/lang/pt/tools-cards.json
+@@ -27,6 +27,8 @@
+  "How your friend reads it": "Como a outra pessoa o lê",
+  "If you copied the picture, paste it into the chat before you copy this line.": "Se copiaste a imagem, cola-a no chat antes de copiares esta frase.",
+  "In a word and the drawing": "Numa palavra e no desenho",
++ "In large words, with no drawing": "Em palavras grandes, sem desenho",
++ "In one large word": "Numa palavra grande",
+  "In the drawing": "No desenho",
+  "In words alone": "Só em palavras",
+  "Ion": "Ião",
+@@ -77,6 +79,8 @@
+  "Your browser did not copy it. Save it, and send it from there.": "O teu navegador não o copiou. Guarda-o, e envia-o a partir daí.",
+  "Your browser keeps no notes for us. Save the card, and open it at send.sgit.ai/open/.": "O teu navegador não nos deixa guardar notas. Guarda o cartão, e abre-o em send.sgit.ai/open/.",
+  "Your card is ready.": "O teu cartão está pronto.",
++ "Your message is hidden in the drawing. Your friend reads it when they open the picture.": "A tua mensagem está escondida no desenho. Quem a receber lê-a quando abrir a imagem.",
++ "Your message is hidden in the large words. Your friend reads it when they open the picture.": "A tua mensagem está escondida nas palavras grandes. Quem a receber lê-a quando abrir a imagem.",
+  "Your message, inside the picture": "A tua mensagem, dentro da imagem",
+  "a card with a drawing, {}. It says, in {}: {}": "um cartão com um desenho, {}. Na imagem está escrito, em {}: {!}",
+  "share a secret": "partilha um segredo",
+diff --git a/website/parts/card-creator.html b/website/parts/card-creator.html
+index ee9f5893c..481b8acd7 100644
+--- a/website/parts/card-creator.html
++++ b/website/parts/card-creator.html
+@@ -1,29 +1,30 @@
+ <noscript><p class="t-msg">This page needs JavaScript, because it makes the card in your browser. Switch it on and load the page again.</p></noscript>
+-<div data-tool="cards" class="c-two" hidden>
+-<div class="t-card">
+-<fieldset id="languages"><legend>The language of the card</legend><div class="c-chips"></div></fieldset>
+-<fieldset id="events"><legend>What is it for?</legend><div class="c-chips"></div></fieldset>
+-<fieldset id="modes"><legend>Where is the message?</legend><div class="c-chips"></div></fieldset>
+-<div id="word-box" hidden><label class="t-label" for="word">The words that carry your message</label>
+-<textarea class="c-text" id="word" rows="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="word-note"></textarea>
+-<p class="t-note" id="word-note"></p></div>
+-<div><label class="t-label" for="title">The line at the top of the card</label>
++<div data-tool="cards" class="c-make" hidden>
++<fieldset id="events" class="c-events"><legend>What is it for?</legend><div class="c-chips"></div></fieldset>
++<div class="c-card">
++<div class="live c-pic"><img id="card" alt="" width="1600" height="2000"></div>
++</div>
++<div class="c-text-box"><label class="t-label" for="text">Your message, inside the picture</label>
++<textarea class="c-text" id="text" rows="3" autocomplete="off" aria-describedby="where text-note"></textarea>
++<p class="t-note" id="where"></p>
++<p class="t-note" id="text-note">Whoever has the picture can open it: the key is in it too. So write a greeting, and not a password. For a password, <a href="/secret/share/">share a secret</a>.</p></div>
++<div class="c-do"><p class="t-says" id="says" role="status"></p>
++<div class="h-btns"><button type="button" class="btn" id="share" hidden>Share the card</button><button type="button" class="btn" id="save">Save the picture</button><button type="button" class="btn secondary" id="copy">Copy the picture</button></div></div>
++<details id="card-options"><summary>Change how it looks</summary>
++<div class="c-title-box"><label class="t-label" for="title">The line at the top of the card</label>
+ <input class="c-text" id="title" type="text" maxlength="36" autocomplete="off" aria-describedby="title-note">
+ <p class="t-note" id="title-note">Everybody who sees the picture can read these words.</p></div>
+-<div><label class="t-label" for="text">Your message, inside the picture</label>
+-<textarea class="c-text" id="text" rows="5" autocomplete="off" aria-describedby="text-note"></textarea>
+-<p class="t-note" id="text-note">Whoever has the picture can open it: the key is in it too. So write a greeting, and not a password. For a password, <a href="/secret/share/">share a secret</a>.</p></div>
+ <fieldset id="drawings"><legend>The drawing</legend><div class="c-chips"></div></fieldset>
+ <fieldset id="moods"><legend>The colours</legend><div class="c-chips"></div></fieldset>
+-</div>
+-<div class="t-card c-card">
+-<div class="live c-pic"><img id="card" alt="" width="1600" height="2000"></div>
+-<p class="t-says" id="says" role="status"></p>
+-<div class="h-btns"><button type="button" class="btn" id="share" hidden>Share the card</button><button type="button" class="btn" id="copy">Copy the picture</button><button type="button" class="btn secondary" id="save">Save the picture</button></div>
+-<div><label class="t-label" for="line">A line to send with it</label>
+-<textarea class="c-text" id="line" rows="3" autocomplete="off"></textarea></div>
+-<div class="h-btns"><button type="button" class="btn secondary" id="copy-line">Copy the line</button></div>
++<fieldset id="modes"><legend>Where is the message?</legend><div class="c-chips"></div></fieldset>
++<div id="word-box" hidden><label class="t-label" for="word">The words that carry your message</label>
++<textarea class="c-text" id="word" rows="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="word-note"></textarea>
++<p class="t-note" id="word-note"></p></div>
++<fieldset id="languages"><legend>The language of the card</legend><div class="c-chips"></div></fieldset>
++</details>
++<div class="c-line"><label class="t-label" for="line">A line to send with it</label>
++<textarea class="c-text" id="line" rows="3" autocomplete="off"></textarea>
++<div class="h-btns"><button type="button" class="btn secondary" id="copy-line">Copy the line</button></div></div>
+ <div class="c-try"><p class="t-label">Try it before you send it</p><div class="h-btns"><button type="button" class="btn secondary" id="try">Open it as your friend will</button></div>
+ <p class="t-note">It opens in a new tab. Your card stays here.</p></div>
+ </div>
+-</div>
+-- 
+2.43.0
+
