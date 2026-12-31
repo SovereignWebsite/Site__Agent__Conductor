@@ -22,12 +22,17 @@
     "signing_fingerprint": "sha256:84659362f1893d87",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. The frame, the gate and the tests for admin.send.sgit.ai, on a branch (#1124)",
+  "state": "Admin as its own site is ready to be read (Issues__Send, pull request 1167). In work: the tools of #1149",
   "waiting_on": [
     {
       "what": "the repository for Admin, with this agent as its keeper (#1124)",
       "who": "Dinis Cruz, after a question of the infra agent",
       "since": "2026-12-31T16:11Z"
+    },
+    {
+      "what": "a security reading of pull request 1167 and of its proposed workflow (#1124)",
+      "who": "the security agent that cl-2.send.conductor names",
+      "since": "2026-12-31T17:55Z"
     },
     {
       "what": "may releases of the Admin site go live on green tests (#1124)",
@@ -45,5 +50,5 @@
       "since": "2026-12-31T17:43Z"
     }
   ],
-  "updated": "2026-12-31T17:43Z"
+  "updated": "2026-12-31T17:55Z"
 }
