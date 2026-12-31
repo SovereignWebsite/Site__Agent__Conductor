@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:04Z
+- **0009 of cl-1.send.persona: good in the life that 0008 would have broken.** Begun on v0.2.75, the older persona with one key too many puts itself in Drive: its history of Messages opens before and after, another browser takes both keys, and the new persona gets a key of its own. 0008 is withdrawn.
+
 ## 2026-12-31T15:02Z
 - **Contacts in two tabs, send-276-contacts c875eeff: yes for v0.2.76.** Two people swap cards and write to each other, and each gives the other a new name in a tab from before the letter (`node browsers/letter.mjs tabs`): names and numbers stay, and the answer is recognised. On the live v0.2.75 the same wipes the number of the letter.
 
