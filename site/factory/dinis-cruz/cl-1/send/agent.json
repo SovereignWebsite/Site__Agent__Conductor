@@ -105,12 +105,12 @@
    "basis": "Dinis, 28 Dec 2026, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb"
   }
  ],
- "state": "v0.2.66 is live. v0.2.67 is being joined",
+ "state": "v0.2.73 is live. v0.2.74 is being finished: two faults in Messages, then the full tests. v0.2.75 is filling up",
  "waiting_on": [
   {
-   "what": "the payment link of Stripe, £5",
+   "what": "Messages after a new persona: to the browser, or to the persona",
    "who": "Dinis Cruz",
-   "since": "2026-12-30T11:33Z"
+   "since": "2026-12-31T12:15Z"
   },
   {
    "what": "the skill repository: one setting, and the word push",
@@ -118,7 +118,7 @@
    "since": "2026-12-30T11:29Z"
   }
  ],
- "updated": "2026-12-30T18:05Z",
+ "updated": "2026-12-31T12:18Z",
  "files": {
   "charter": "charter.md",
   "backlog": "backlog.md",
@@ -126,6 +126,14 @@
   "cell_start_prompt": "cell-start-prompt.md"
  },
  "done": [
+  {
+   "when": "2026-12-31T10:55Z",
+   "text": "v0.2.73 is live, with v0.2.71 and v0.2.72"
+  },
+  {
+   "when": "2026-12-31T12:18Z",
+   "text": "Six new agents since yesterday: Ask Send, QA, the feedback lane, issues, OpenRouter, billing"
+  },
   {
    "when": "2026-12-30T18:03Z",
    "text": "v0.2.66 is live: the slides, and our agents to choose",
