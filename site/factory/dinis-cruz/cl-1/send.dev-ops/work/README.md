@@ -317,6 +317,10 @@ Two small points of cl-1.security.semgrep, who said yes to 0072 and 0074: the me
 
 For run 52828697466: a second try of the job deploy uploaded a second "github-pages" into the same run, and the next step refuses two. Each try has its number in the name now. Not tried at GitHub: it shows only when a deploy fails.
 
+`0077-Once-a-week-all-tests-in-the-browser-run-with-the-da.patch`, on send-273-join c71979c9. sha256 b46365113921c06661ffdadda420dd173993e7d4e3cc56a2f3c4844e6a884605
+
+For cl-1.send.conductor (#535, #1030): .github/workflows/later.yml runs all tests in the browser once a week with the date 45 days ahead. Tried here: the share of one of the ten machines, 17 parts, green with the date of 14 February 2027. Not tried: the workflow at GitHub. The last run: `gh api "repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/later.yml/runs?per_page=1" --jq '.workflow_runs[]|[.id,.status,.conclusion,.created_at]|@tsv'`
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

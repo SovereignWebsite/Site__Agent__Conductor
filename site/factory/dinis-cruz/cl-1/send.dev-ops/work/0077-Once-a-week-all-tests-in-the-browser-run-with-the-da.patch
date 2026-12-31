@@ -1,0 +1,153 @@
+From b7d71ea86f61e0e95b83c27f7b9a250dd720cdb8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 09:02:19 +0000
+Subject: [PATCH] Once a week all tests in the browser run with the date 45
+ days ahead, by themselves
+
+A date that somebody wrote into a test, a page or a stored file shows itself weeks before the
+day on which it would stop a release. It runs on Monday at 03:41 UTC on the files of dev, or
+by hand with another number of days. No release waits for it, and it never counts as the green
+run of one. When it is red, the summary says which parts and what to do.
+
+Issues__Send #535, #1030 (the later date is by cl-2.send.conductor).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/later.yml | 84 +++++++++++++++++++++++++++++++++++++
+ tests/parts.json            |  1 +
+ tests/test_later_run.mjs    | 18 ++++++++
+ 3 files changed, 103 insertions(+)
+ create mode 100644 .github/workflows/later.yml
+ create mode 100644 tests/test_later_run.mjs
+
+diff --git a/.github/workflows/later.yml b/.github/workflows/later.yml
+new file mode 100644
+index 000000000..399557d49
+--- /dev/null
++++ b/.github/workflows/later.yml
+@@ -0,0 +1,84 @@
++# Once a week, all the tests in the browser with the date 45 days ahead (Issues__Send #535, #1030): a date that somebody wrote into a test, a page or a stored file shows itself weeks before the day on which it would stop a release.
++# It holds up nothing: no release and no branch waits for it, and it never counts as the green run of a release (tools/green.py takes runs of ci.yml alone).
++# Red: the summary of the run says which parts, and what to do. No token here can write anything, so nobody gets a message from it but the one whom GitHub tells: cl-1.send.conductor looks at the last run at its wake.
++name: later
++on:
++  schedule:
++    - cron: '41 3 * * 1'          # Monday, 03:41 UTC: no release then, and not on the full hour, when GitHub is late. It runs on the files of dev
++  workflow_dispatch:
++    inputs:
++      days:
++        description: How many days ahead
++        type: number
++        default: 45
++permissions:
++  contents: read
++concurrency:
++  group: later
++  cancel-in-progress: false
++jobs:
++  parts:
++    name: later, machine ${{ matrix.machine }}
++    runs-on: ubuntu-24.04
++    timeout-minutes: 30
++    strategy:
++      fail-fast: false          # it is there to show all of them
++      max-parallel: 5          # a run of a branch or a release does not wait for its machines
++      matrix:
++        machine: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
++    steps:
++      # From here to the next note: the same steps as the job parts of ci.yml, word for word. tests/test_later_run.mjs says when they differ
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
++        with:
++          node-version: 22
++      - id: pin
++        name: Which API checkout the test runs against (tests/api.json)
++        run: |
++          echo "repo=$(python3 -c 'import json;print(json.load(open("tests/api.json"))["repository"])')" >> "$GITHUB_OUTPUT"
++          echo "ref=$(python3 -c 'import json;print(json.load(open("tests/api.json"))["ref"])')" >> "$GITHUB_OUTPUT"
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++        with:
++          repository: ${{ steps.pin.outputs.repo }}
++          ref: ${{ steps.pin.outputs.ref }}
++          path: .api
++      # Without --with-deps. GitHub's ubuntu-24.04 has every library that Chromium asks for, and the packages it added were nine of fonts, none of which draws a letter on our pages. They came from a server of
++      # Ubuntu's that held up v0.2.15 and v0.2.24 (Issues__Send #534). If a library is missing one day, Chromium does not start and the tests are red. If the font changes, the last line is red.
++      # 1.63.0 and not 1.56.1: its Chromium 141 hung now and then when a canvas measured a text (measureText), 38 of 2,479 pictures, and Chromium 153 not once in 711 (Issues__Send #534).
++      - name: Playwright and Chromium
++        run: |
++          set -euo pipefail
++          npm install --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.10.2
++          npx playwright install chromium
++          for f in sans-serif:DejaVuSans.ttf serif:DejaVuSerif.ttf monospace:DejaVuSansMono.ttf; do fc-match "${f%%:*}" | grep -q "^${f#*:}:" || { echo "::error::${f%%:*} is $(fc-match "${f%%:*}") and not ${f#*:}"; exit 1; }; done
++      # The end of the same steps
++      - name: The later date for the Python programs
++        run: |
++          set -euo pipefail
++          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends faketime=0.9.10-2.1 libfaketime=0.9.10-2.1          # the version of Ubuntu 24.04, signed by Ubuntu. When it is gone, this is red and says so
++      - name: The tests, some days from now
++        env:
++          SEND_API: ${{ github.workspace }}/.api
++          AXE: ${{ github.workspace }}/node_modules/axe-core
++          GROUP: ${{ matrix.machine }}/${{ strategy.job-total }}
++          TOOLS: ${{ runner.temp }}/tools
++          DAYS: ${{ inputs.days || 45 }}
++        run: |
++          set -euo pipefail
++          [[ "$DAYS" =~ ^[1-9][0-9]{0,3}$ ]] || { echo "::error::days is a number from 1 to 9999"; exit 1; }
++          node tests/run.mjs --group "$GROUP" --install "$TOOLS"
++          node tests/run.mjs --group "$GROUP" --at-once 2 --go-on --later "$DAYS"
++  word:
++    needs: parts
++    if: failure()
++    runs-on: ubuntu-24.04
++    timeout-minutes: 5
++    steps:
++      - name: What to do now
++        run: |
++          {
++            echo "## Something stops working in some weeks"
++            echo "A part is red with a later date. The red machines above say which one, and the line to run it again."
++            echo "1. Run that part without \`--later\`. Red too: it is a fault of today, and not one of the date."
++            echo "2. Green without it: find the date, in the test, in a stored file or in a page, and repair it before its day."
++          } >> "$GITHUB_STEP_SUMMARY"
+diff --git a/tests/parts.json b/tests/parts.json
+index 0b7d591b4..739eb6aa3 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -47,6 +47,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
++  {"file": "later_run", "part": "all", "seconds": 1, "about": "the weekly run of the tests with a later date: the machines of ci.yml, every part, no right to write, and never the green run of a release (Issues__Send #535)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_later_run.mjs b/tests/test_later_run.mjs
+new file mode 100644
+index 000000000..d0a2b7739
+--- /dev/null
++++ b/tests/test_later_run.mjs
+@@ -0,0 +1,18 @@
++/* test_later_run.mjs: the weekly run of the tests with a later date (.github/workflows/later.yml, Issues__Send #535, #1030). It sets its machines up exactly as ci.yml does, it runs every part, it may write nothing,
++ * and it never stands for the green run of a release.
++ *   node --test tests/test_later_run.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++
++const read = f => readFileSync(path.join(import.meta.dirname, '..', f), 'utf8'), later = read('.github/workflows/later.yml'), ci = read('.github/workflows/ci.yml')
++test('the machines are those of ci.yml, step for step and version for version', () => {
++    const theirs = ci.split('\n  parts:\n')[1].split('    steps:\n')[1].split('      - name: The tests, in Chromium, with the accessibility check')[0], ours = later.split('says when they differ\n')[1].split('      # The end of the same steps')[0]
++    assert.ok(theirs.length > 1500); assert.equal(ours, theirs); assert.equal(/machine: \[[\d, ]+\]/.exec(later)[0], /machine: \[[\d, ]+\]/.exec(ci)[0], 'as many machines, so that every part runs')
++})
++test('every week by itself, all parts to the end, with a date ahead; it reads and writes nothing, and no other workflow waits for it', () => {
++    assert.match(later, /schedule:\n +- cron: '\d+ \d+ \* \* \d'/); assert.match(later, /run\.mjs --group "\$GROUP" --at-once 2 --go-on --later "\$DAYS"/); assert.match(later, /DAYS: \$\{\{ inputs\.days \|\| 45 \}\}/); assert.match(later, /fail-fast: false/)
++    assert.deepEqual([...later.matchAll(/^ *([a-z-]+): (?:read|write)\b/gm)].map(m => m[0].trim()), ['contents: read']); assert.doesNotMatch(later, /secrets\.|\n +\$\{\{|run: .*\$\{\{/); for (const u of later.matchAll(/uses: (\S+)/g)) assert.match(u[1], /@[0-9a-f]{40}$/)
++    for (const f of ['ci.yml', 'deploy-pages.yml', 'release.yml']) assert.doesNotMatch(read('.github/workflows/' + f), /later\.yml/); assert.match(read('tools/green.py'), /^FILE, .* = '\.github\/workflows\/ci\.yml'/m)
++})
+-- 
+2.43.0
+
