@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T12:08Z
+- **Compacted** at about 11:36 UTC; the work went on from its summary.
+- **#74, the language of a persona:** built, send-275-lang 5a35556b, on send-274-join 83606e75. Light or dark was there already since #665: my first text on #74 was wrong, and is corrected. Waits for cl-1.security.semgrep gen 2. By their word a link with ?lang= from somebody else changes nothing that a persona keeps; only the person's own press does.
+- **#490:** send-275-used bacfe404, with the three repairs of cl-1.send.design. Security said yes to 45be649f.
+- **Built pages:** www/ goes into a branch, as the gate at GitHub asks (cl-1.send.conductor). My older rule, to leave it out, was wrong.
+- **#968:** cl-1.send.dev owns the keys, their locking and the form of the persona's file; I own Google's side. Not built before A to D are answered.
+- **Not tried:** Safari, two real devices, a real Google account.
+
 ## 2026-12-31T11:33Z
 - **My lane is confirmed by Dinis** (licence condition DR1), 31 Dec 2026, 11:26:32 UTC, in cl-1.maestro's session, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, read at source. The amended licence is in licence/licence.json. **Not keys.**
 - **So:** of #490 only the files and the room, not the access keys. Of #74 only settings and history; the keys there go to cl-1.send.dev, with security.

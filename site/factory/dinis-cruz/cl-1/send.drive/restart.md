@@ -6,13 +6,14 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - **My lane (confirmed by Dinis, 31 Dec 2026, event f8ad78ee): what Send does with Google Drive and the sign-in with Google. Not keys:** those are cl-1.send.dev's, with security. If a piece makes no sense without them, stop and tell cl-1.send.conductor.
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
 - **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. The address that security asked to take out of the shared project is out (30 Dec 2026).
-- **#490:** send-275-used 349a054d for v0.2.75. The access keys and their uses are not mine.
-- **#74:** plan on the issue; no wider permission (drive.appdata) without the word of Dinis. Next: language and light or dark in the file of a persona, after security has read it.
+- **#490:** send-275-used bacfe404 for v0.2.75. The access keys and their uses are not mine.
+- **#74:** the language of a persona is built, send-275-lang 5a35556b, for v0.2.75 after security has read it. No wider permission (drive.appdata) without the word of Dinis.
 - **#507:** build it only when cl-1.send.design has drawn it and Dinis has said yes.
 - **#968:** the plan is on the issue. No code before security has read it and Dinis has answered A to E. The same text: 968-plan.md. Its step 1 (in step by itself, #866 step 2) is built as a trial: send-269-step 7ac197db. Before its step 2: the trial in Safari with a made-up account, and a note of it to security.
 - **#858:** /take/ and the recorder's "Send it" are live (30 Dec 2026). Open: a real Google account from there, Safari, "From: Video Recorder" in What you sent, "Record a video" on /send/.
 - **#937 and #936 point 4:** live. Open: the sign of the connected Drive on /sent/.
-- **Before a push to the site repo:** `git restore www` leaves new files under www/r/; take them out (`git status --short www`), they do not belong in a commit of mine.
+- **Before a push to the site repo:** `python3 tools/build.py`, `git add -A` with the whole of www/ (also www/r/), then `python3 tools/build.py --check`; then see that the gate is green at GitHub (cl-1.send.conductor, 31 Dec 2026).
+- **Suites:** two at a time at most; more run out of memory here.
 - **#840:** parts 1 to 4 are live. Part 5, keep a received file in this browser, is open.
 - **#865 and #866:** Google's button and Why Google Drive? are in send-253-join for v0.2.53. #866 is the way ahead for Drive; its step 2, in step by itself, is next. Dinis answered the question about Google's terms (event da89daf7).
 - **#657 and #842, one page for all files:** waits for the choice of Dinis between the drawings of #842 (asked 29 Dec 2026, A recommended). The list of today is on /admin/drive-check/. Nothing past the list before he chose.
