@@ -327,6 +327,10 @@ For cl-1.send.conductor (#535, #1030): .github/workflows/later.yml runs all test
 
 **The rehearsal, only on a branch that has this patch** (without it, deploy-pages by hand on a branch is a real deploy of that branch): `gh api -X POST repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/deploy-pages.yml/dispatches -f ref=<branch>`
 
+`0079-A-part-of-our-own-code-that-does-not-load-is-counted.patch`, to be read, on send-274-join 83606e75 without 0078 and 0080. sha256 7facc90eebaa66151f855b7a41a1017b2b8b4d2e07a0d5b0d0d7101acdd41487
+
+#528: one note for a page at most, the step code.missing with one word (current, older or unknown), and /about/privacy/ says it. It is new counting: Dinis hears of it before it is live. The gate is green. Three parts of the tests (lang list, lang looks, home) were stopped for time on a busy machine here and have to run again. Its last form will be on top of 0078.
+
 `0080-A-key-file-of-our-team-counts-only-on-dev-of-its-rep.patch`, on send-274-join 83606e75, with or without 0078. sha256 a942a9e9bc1af59e7333757cbdb1bec866a475d9fd587f52d623b48e0da5482f
 
 tools/people.py: a key file of our team counts only on dev of its repository, as in tools/people-cards.mjs (cl-1.security.semgrep). The test of it is green.

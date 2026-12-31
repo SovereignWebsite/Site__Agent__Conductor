@@ -1,0 +1,253 @@
+From 4b411192bc644062684aeb6fc95f80eb6f39f70c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:41:27 +0000
+Subject: [PATCH] A part of our own code that does not load is counted, once
+ for a page (Issues__Send #528)
+
+On 31 December 2026 pages that were open lost their code after a release, and nobody saw it
+until Dinis Cruz met it. Now such a page sends one note: the step code.missing, with one word,
+"current", "older" or "unknown". Never which part, and no words of the error. /about/privacy/
+and the foot of the pages say it, and the switch there stops it too.
+/version.js is the version as code, because the policy of the main pages lets them load that
+from this site and read nothing else. No policy changes.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json                       |  1 +
+ tests/test_missing.mjs                 | 40 ++++++++++++++++++++++++++
+ tests/test_speed.mjs                   |  4 +--
+ tools/sitekit.py                       |  5 ++--
+ website/assets/boot.js                 |  2 +-
+ website/assets/nav.js                  |  1 +
+ website/assets/obs/count.js            |  2 +-
+ website/assets/obs/missing.js          | 19 ++++++++++++
+ website/data/features.json             |  1 +
+ website/lang/pt/every-persona.json     |  2 +-
+ website/pages/about/privacy/index.html |  7 ++++-
+ 11 files changed, 76 insertions(+), 8 deletions(-)
+ create mode 100644 tests/test_missing.mjs
+ create mode 100644 website/assets/obs/missing.js
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 0b7d591b4..253f3d5ec 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -47,6 +47,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
++  {"file": "missing", "part": "all", "seconds": 10, "about": "a part of our own code that does not load is counted once, with the age of the page and nothing else (Issues__Send #528)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_missing.mjs b/tests/test_missing.mjs
+new file mode 100644
+index 000000000..d169a9bc2
+--- /dev/null
++++ b/tests/test_missing.mjs
+@@ -0,0 +1,40 @@
++/* test_missing.mjs: the step code.missing (website/assets/obs/missing.js, Issues__Send #528): when a part of our own code does not load, one note says so, with the age of the page, and nothing else. The site is played here
++ * from www/ as https://send.sgit.ai, as in test_obs.mjs; nothing leaves this machine.
++ *   node --test tests/test_missing.mjs */
++import { test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFile } from 'node:fs/promises'
++import { existsSync } from 'node:fs'
++import path from 'node:path'
++import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
++
++const WWW = path.resolve(import.meta.dirname, '..', 'www'), SITE = 'https://send.sgit.ai', TYPES = { '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json' }
++if (!existsSync(path.join(WWW, 'version.json'))) stop('www/ is not built; run python3 tools/build.py')
++let browser; before(async () => { browser = await launch() }); after(() => browser?.close())
++/** live: what /version.js says. gone: which files say 404, once it is set. */
++async function visitor(live) {
++    const context = await browser.newContext(), v = { context, gone: null, faults: [] }
++    await context.route('**/*', async r => {
++        const u = new URL(r.request().url()); if (u.host === 'dev.send.sgraph.ai') return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }); if (u.origin !== SITE) return r.abort()
++        if (u.pathname === '/version.js' && live) return live === 'none' ? r.abort() : r.fulfill({ contentType: 'text/javascript', body: `export default ${JSON.stringify(live)}` })
++        const f = path.join(WWW, u.pathname.endsWith('/') ? u.pathname + 'index.html' : u.pathname); return v.gone?.test(u.pathname) || !existsSync(f) ? r.fulfill({ status: 404, body: 'gone' }) : r.fulfill({ contentType: TYPES[path.extname(f)] ?? 'application/octet-stream', body: await readFile(f) })
++    })
++    v.page = await context.newPage(); v.page.on('console', m => { if (/Content Security Policy/.test(m.text())) v.faults.push(m.text()) }); return v
++}
++const code = page => page.evaluate(() => (window.SGObs?.sent() ?? []).map(n => n.note ?? n).filter(n => n.name === 'code.missing')), come = page => page.waitForFunction(() => (window.SGObs?.sent() ?? []).some(n => (n.note ?? n).name === 'code.missing'), null, { timeout: 10000 }), ready = async (page, at) => { await page.goto(SITE + at); await page.waitForLoadState('networkidle'); await page.waitForTimeout(300) }
++const late = page => page.evaluate(() => import(document.querySelector('script[src*="/assets/nav.js"]').src.replace('nav.js', 'app/made-up-late.js')).then(() => 'came', () => 'caught'))
++
++test('a part that a press asks for and that is gone, also when the page catches the fault itself: one note, with "older" for a page from before a release, and no more', async () => {
++    const v = await visitor('v99.0.0'), { page } = v; await ready(page, '/open/'); assert.deepEqual(await code(page), [], 'nothing while all is well'); assert.equal(await late(page), 'caught'); await come(page); await late(page); await page.waitForTimeout(500)
++    const all = await code(page); assert.equal(all.length, 1, 'once for a page'); assert.equal(all[0].value, 'older'); assert.doesNotMatch(JSON.stringify(all), /made-up-late|assets|Failed|fetch/, 'never which part, and no words of the error'); await v.context.close()
++})
++test('"current" when the page is of the live version, "unknown" when it cannot tell, on pages of every policy, and no policy refuses the question', async () => {
++    for (const [live, at, want] of [[null, '/open/', 'current'], ['none', '/open/', 'unknown'], [null, '/learn/', 'current'], ['v99.0.0', '/admin/timeline/', 'older'], ['<b>', '/', 'unknown']]) { const v = await visitor(live), { page } = v; await ready(page, at); await late(page); await come(page); assert.equal((await code(page))[0].value, want, `${at} ${live}`); assert.deepEqual(v.faults, []); await v.context.close() }
++})
++test('what is missing already when the page comes is counted too; a file that is not our code, and a browser that is offline, are not', async () => {
++    const v = await visitor('v99.0.0'), { page } = v; v.gone = /\/secret\/drag\.mjs$/; await ready(page, '/send/'); await come(page); assert.equal((await code(page)).length, 1); await v.context.close()
++    const w = await visitor(); await ready(w.page, '/open/'); await w.page.evaluate(() => fetch('/nothing-here.json').catch(() => {})); await w.page.evaluate(() => new Promise(ok => { const i = new Image(); i.onerror = ok; i.src = '/assets/none.svg' })); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), [])
++    await w.page.evaluate(() => Object.defineProperty(navigator, 'onLine', { get: () => false })); await late(w.page); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), []); await w.context.close()
++})
++test('a closed page loads nothing of it', async () => { const v = await visitor(), { page } = v, asked = []; page.on('request', r => asked.push(r.url())); await ready(page, '/secret/'); assert.ok(!asked.some(u => /obs\/missing/.test(u))); await late(page); assert.equal(await page.evaluate(() => 'SGObs' in window), false); await v.context.close() })
+diff --git a/tests/test_speed.mjs b/tests/test_speed.mjs
+index 88586f267..658683a1b 100644
+--- a/tests/test_speed.mjs
++++ b/tests/test_speed.mjs
+@@ -51,13 +51,13 @@ test('a drawing whose secret was read is not opened either while the QR reader i
+     gone = false; await page.setInputFiles('#file', lake); await page.waitForSelector('#ask:not([hidden])', { timeout: WAIT }); await v.context.close()
+ })
+ const pages = (await readdir(WWW, { recursive: true })).filter(f => f.endsWith('index.html')).sort(), named = async f => [...(await readFile(path.join(WWW, f), 'utf8')).matchAll(/<link rel="modulepreload" href="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)
+-const LATER = /\/jsQR\.js$|\/designs\/(list|popup)\.js$|\/picture-file-look\.js$/                    // after the page works, or after a press; /open/ reads pictures sooner when it is idle. And people-to-add.js where a page begins with one person: our agents come after the contacts, and the box works without them (#963); /contacts/ needs it at once, and names it
++const LATER = /\/jsQR\.js$|\/designs\/(list|popup)\.js$|\/picture-file-look\.js$|\/obs\/missing\.js$/                    // after the page works, or after a press; /open/ reads pictures sooner when it is idle. And people-to-add.js where a page begins with one person: our agents come after the contacts, and the box works without them (#963); /contacts/ needs it at once, and names it. /obs/missing.js comes after the load and brings /obs/count.js, where the page did not ask for that before (#528)
+ test('the head of each page names every module that the page loads by itself, and no other one', async () => {
+     const v = await visit({ html: t => t.replace(/<link rel="modulepreload"[^>]*>\n/g, '') }), { page } = v; let with_modules = 0
+     for (const f of pages) {
+         const text = await readFile(path.join(WWW, f), 'utf8'), list = await named(f); if (!text.includes('type="module"')) { assert.deepEqual(list, [], f); continue }
+         with_modules++; v.asked.length = 0; await page.goto(`${SITE}/${f.replace('index.html', '')}`); if (f !== 'index.html') await page.waitForLoadState('networkidle')      // the home page loads its box a second after the load, on purpose (#385)
+-        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !(u.endsWith('/people-to-add.js') && !list.includes(u)) && !u.includes('/obs/config.js') && !u.includes('/obs/count-config.js') && !u.includes('/obs/sg-obs.js')))
++        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), late = v.asked.findIndex(u => u.endsWith('/obs/missing.js')), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !(u.endsWith('/people-to-add.js') && !list.includes(u)) && !(u.endsWith('/obs/count.js') && late >= 0 && v.asked.indexOf(u) > late) && !u.includes('/obs/config.js') && !u.includes('/obs/count-config.js') && !u.includes('/obs/sg-obs.js')))
+         assert.deepEqual([...asked].sort(), [...list].sort(), f)
+     }
+     assert.ok(with_modules > 25); await v.context.close()
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index 1f0d60998..05940cfc1 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -707,7 +707,7 @@ class Site:
+         styles = '/assets/themes.css', f'/assets/designs/{design}.css' if design else '/assets/site.css'
+         counting = ('<script src="/assets/obs/config.js" defer></script>\n<script src="/assets/obs/sg-obs.js" defer></script>\n' if self.counted(page) else
+                     f'<script src="/assets/obs/frame.js" data-count="/count/{self.closed(page)}.htm" data-host="{self.cfg["host"].split("//")[1]}" defer></script>\n' if self.closed(page) else '')
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         wide = '\n<script src="/assets/wide.js" defer></script>' if re.search(r'<(table|pre)[ >]', body_html) and not page['url'].startswith(('/open/', '/secret/')) else ''          # a table or some code that is wider than the screen, with the keyboard. On those two what they have fits, and tests/test_pages.mjs says when it does not
+@@ -752,7 +752,7 @@ class Site:
+ 
+     def frame(self, page, main, twin):
+         """The top, the main part and the foot of every page that is not a design of its own."""
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         c, v = self.cfg, self.version
+@@ -888,6 +888,7 @@ class Site:
+             if self.closed(page): (out / 'count').mkdir(exist_ok=True); (out / 'count' / f'{self.closed(page)}.htm').write_text(versions.rewrite(self.count_frame(page), rid), encoding='utf-8')
+         (out / 'ask').mkdir(exist_ok=True); (out / 'ask/panel.htm').write_text(versions.rewrite(self.ask_frame(), rid), encoding='utf-8')          # the panel of Ask Send (Issues__Send #951)
+         (out / 'version.json').write_text(json.dumps(self.version) + '\n', encoding='utf-8')
++        (out / 'version.js').write_text(f'export default {json.dumps(self.version["version"])}\n', encoding='utf-8')          # the same as code: the policy of our main pages lets them load that from here, and not read version.json (obs/missing.js)
+         (out / 'llms.txt').write_text(self.llms_txt(), encoding='utf-8')
+         (out / 'llms-full.txt').write_text(self.llms_txt() + '\n\n' + ('\n\n' + '=' * 78 + '\n\n').join(full), encoding='utf-8')
+         (out / 'sitemap.xml').write_text(self.sitemap(), encoding='utf-8')
+diff --git a/website/assets/boot.js b/website/assets/boot.js
+index 56d351c47..5b75816d1 100644
+--- a/website/assets/boot.js
++++ b/website/assets/boot.js
+@@ -27,7 +27,7 @@
+     addEventListener('drop', function (e) { root.classList.remove('dragging'); if (!files(e) || e.defaultPrevented) return; e.preventDefault(); keep(e.dataTransfer.files) })
+     d.addEventListener('change', function (e) { if (!take && e.target.type === 'file') keep(e.target.files) }, true)
+     addEventListener('paste', function (e) { var c = e.clipboardData; if (e.defaultPrevented || !c || !c.files.length || /^(input|textarea)$/i.test(e.target.tagName)) return; e.preventDefault(); keep(c.files) })          // a pasted picture too
+-    addEventListener('error', function (e) { if (e.target === window || /^(script|link)$/i.test(e.target.tagName)) fail() }, true)          // a module that did not arrive, or did not fit the others
++    addEventListener('error', function (e) { var code = /^(script|link)$/i.test(e.target.tagName); if (code) window.codeMissing = 1; if (code || e.target === window) fail() }, true)          // a module that did not arrive, or did not fit the others
+     addEventListener('unhandledrejection', function (e) { var r = e.reason; if (r && (r.name === 'SyntaxError' || BROKEN.test(r.message || ''))) fail() })          // anything else before the page is ready is not a broken page
+     d.addEventListener('click', function (e) {          // a button that leads to another of our pages answers at once: the next page may take a moment to come
+         var a = e.target.closest && e.target.closest('a.h-btn[href^="/"]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+diff --git a/website/assets/nav.js b/website/assets/nav.js
+index 0bf26bf3a..1107ed846 100644
+--- a/website/assets/nav.js
++++ b/website/assets/nav.js
+@@ -96,6 +96,7 @@ try { if (localStorage.getItem('send.sgit.ai.feedback-on')) import('/assets/feed
+ // /admin/timeline/, and never on a closed page, as /secret/ is (security): those count through a frame, with a script[data-count]. The page after a payment counts nothing at all: one knows it by its first script
+ function record() { try { if (!document.querySelector('script[data-count], script[src$="/credit-back.js"]') && localStorage.getItem('send.sgit.ai.recorder')) import('/assets/recorder/record.mjs').catch(function () {}) } catch (e) { /* no storage */ } }
+ record(); addEventListener('storage', record)
++addEventListener('load', function () { if ((window.SG_OBS_CONFIG || {}).enabled) import('/assets/obs/missing.js').catch(function () {}) })
+ /* #605, #665: the bar names the persona of this tab (accounts.mjs), and the press opens the menu (app/persona-switch.mjs). */
+ try {
+     var idTab = JSON.parse(sessionStorage.getItem('send.sgit.ai.acct.tab') || 'null'), idChosen = sessionStorage.getItem('send.sgit.ai.acct.chosen') || (sessionStorage.getItem('send.sgit.ai.acct.out') ? null : localStorage.getItem('send.sgit.ai.acct.here'))
+diff --git a/website/assets/obs/count.js b/website/assets/obs/count.js
+index b19c04af1..6b2ca36db 100644
+--- a/website/assets/obs/count.js
++++ b/website/assets/obs/count.js
+@@ -1,5 +1,5 @@
+ // count.js (#206): a step is a name and at most one coarse band; never a file, a link, a key, an id or a person's words
+-export const STEPS = ['file.sent', 'share.opened', 'secret.made', 'secret.opened', 'secret.read', 'picture.unread', 'next.pressed']          // secret.read: one of our pictures was read; picture.unread: a picture given to be opened, with nothing of ours found (#574); next.pressed: the one next step of /open/ was pressed, and nothing about what was opened (#606)
++export const STEPS = ['file.sent', 'share.opened', 'secret.made', 'secret.opened', 'secret.read', 'picture.unread', 'next.pressed', 'code.missing']          // secret.read: one of our pictures was read; picture.unread: a picture given to be opened, with nothing of ours found (#574); next.pressed: the one next step of /open/ was pressed, and nothing about what was opened (#606); code.missing: a part of our own code did not load, missing.js (#528)
+ 
+ export function sizeBand(bytes) {
+     const mb = 1024 * 1024
+diff --git a/website/assets/obs/missing.js b/website/assets/obs/missing.js
+new file mode 100644
+index 000000000..52c0b1814
+--- /dev/null
++++ b/website/assets/obs/missing.js
+@@ -0,0 +1,19 @@
++/* missing.js: did a part of our own code not load on this page? (Issues__Send #528; cl-1.observability and cl-1.send.dev-ops, 31 December 2026.) After a release a page that was open lost its code, for a day, and nobody saw it until
++ * Dinis Cruz met it. So this is counted: one note for a page at most, the step code.missing, with one word: "current" (the page is of the version that is live), "older", or "unknown" (it cannot tell).
++ * Never which part, no words of the error, and nothing while the browser says that it is offline. nav.js loads it once the page is there, only where the counting is on; /about/privacy/ says it. */
++import { count } from './count.js'
++const CODE = /^\/r\/[0-9a-f]{10}\/assets\/[\w./-]+\.(?:m?js|css)$/, BROKEN = /dynamically imported module|Importing a module script failed/i
++/** An address of the code of this site. */
++const ours = url => { try { const u = new URL(url, location.href); return u.origin === location.origin && CODE.test(u.pathname) } catch { return false } }
++/** /version.js is the version that is live now: as code, because the policy of our main pages lets them load code from this site and ask it for nothing else. */
++async function age() {
++    const here = document.querySelector('[data-version]')?.dataset.version
++    try { const live = (await import(`/version.js?${Date.now()}`)).default; return !here || !/^v\d+\.\d+\.\d+$/.test(live) ? 'unknown' : live === here ? 'current' : 'older' } catch { return 'unknown' }
++}
++let said = false
++async function missing() { if (said || navigator.onLine === false) return; said = true; count('code.missing', await age()) }
++addEventListener('error', e => { const t = e.target; if (/^(?:SCRIPT|LINK)$/.test(t?.tagName) && ours(t.src || t.href)) missing() }, true)
++addEventListener('unhandledrejection', e => { if (BROKEN.test(e.reason?.message ?? '')) missing() })
++if (window.codeMissing) missing()          // before this file was here: boot.js, the first script of our main pages, saw it
++// what a page catches itself, as most of ours do: the browser's own list of what was asked, with the answer. Not every browser gives the answer
++try { new PerformanceObserver(l => { if (l.getEntries().some(e => e.responseStatus >= 400 && ours(e.name))) missing() }).observe({ type: 'resource', buffered: true }) } catch { /* the two above are left */ }
+diff --git a/website/data/features.json b/website/data/features.json
+index 406181000..f1e20d8a3 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -1335,6 +1335,7 @@
+         {"feature": "Ask Send, since v0.2.65: beside Messages, ready answers in the words of our own pages, a search, and steps that one can open. No model, and nothing leaves the browser", "status": "trial", "since": "v0.2.65", "counted": "no: it shows only in a browser that is set up for Messages, and it reaches nothing", "evidence": "`website/assets/ask/`, `tests/test_ask.mjs`, `tests/test_ask_panel.mjs` (Issues__Send #933, #951)"},
+         {"feature": "Admin, since v0.2.61: a question that waits is answered in Messages beside the page, for the agent who asked, and one can write to an agent by name", "status": "trial", "since": "v0.2.61", "counted": "no: it shows only in a browser that is set up for Messages, and there are few of them", "evidence": "`website/assets/app/admin.js`, `website/assets/feedback/page.mjs`, `tests/test_feedback_page.mjs` (Issues__Send #228)"},
+         {"feature": "Your own Send, since v0.2.62: one command builds these pages for an address and a server of your own, and a page says how to run both", "status": "trial", "since": "v0.2.62", "counted": "no: a copy of one's own counts nothing, and we do not hear of it", "evidence": "`tools/own.mjs`, `/use/your-own/`, `tests/test_own.mjs` (Issues__Send #882)"},
++        {"feature": "When a part of our own code does not load, since v0.2.75: one note says so, and if the page was of the live version or an older one", "status": "trial", "since": "v0.2.75", "counted": "code.missing", "evidence": "`website/assets/obs/missing.js`, `/about/privacy/`, `tests/test_missing.mjs` (Issues__Send #528)"},
+         {"feature": "The timeline in Admin, since v0.2.61: every visit on one line, and each press with what came of it, the slow things first", "status": "trial", "since": "v0.2.61", "counted": "no: it is for whoever builds Send, and it promises that nothing leaves the browser", "evidence": "`website/assets/recorder/`, `tests/test_timeline.mjs` (Issues__Send #655)"}
+       ]
+     },
+diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
+index 04b3dc147..8de05e607 100644
+--- a/website/lang/pt/every-persona.json
++++ b/website/lang/pt/every-persona.json
+@@ -59,7 +59,7 @@
+  "They can read it too.": "Também conseguem lê-lo.",
+  "This is my message: move it": "É a minha mensagem: passá-la para lá",
+  "This makes a new persona, kept in your Google Drive. If one is there already, you choose.": "Isto faz uma persona nova, guardada no teu Google Drive. Se já lá está uma, escolhes tu.",
+- "This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos e os ficheiros enviados, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
++ "This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos, os ficheiros enviados e quando o seu próprio código não carrega, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
+  "Violet": "Violeta",
+  "Who are you in this tab?": "Quem és neste separador?",
+  "Why Google Drive?": "Porquê o Google Drive?",
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index 14f47a79f..29119e756 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -1,6 +1,6 @@
+ ---
+ title: What this site counts
+-description: send.sgit.ai counts page views, six steps and four counts of the files sent, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
++description: send.sgit.ai counts page views, six steps, four counts of the files sent, and when its own code does not load, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
+ ---
+ <h1>What this site counts</h1>
+ <p>This site counts how its pages are used, without cookies and without knowing who you are. A random number in this browser joins your visits together. It never counts what you send: not a file, its name, a secret, a link or a key.</p>
+@@ -23,6 +23,11 @@ description: send.sgit.ai counts page views, six steps and four counts of the fi
+ <li data-step="secret.read picture.unread"><strong>One of our pictures was read</strong>, or <strong>a picture could not be read</strong>, when you give a picture to be opened on the home page, the send page or the open page. Only that: not what kind of picture it was, what was in it, or whether you then opened it. A photo that you only send as a file is not counted. The secret pages, which can send nothing, do not count it.</li>
+ <li data-step="next.pressed"><strong>The next step was pressed</strong> on the open page: the button after a file opened, or the line for somebody with nothing to open. Since v0.2.46 also the one button at the top of Prices, of the page for when something goes wrong, of each short answer, and of the page about what a letter proves. Only that it was pressed: not what was opened, how long it was, or who sent it. The same button on the secret page is not counted, because that page can send nothing.</li>
+ </ul>
++<h2 id="missing">When a part of this site does not load</h2>
++<p>If your browser cannot get a part of the code of our page, a button can do nothing, and we would not know. So the page sends one note about it, once at most.</p>
++<ul>
++<li data-step="code.missing"><strong>A part of our own code did not load</strong>, and one word: <code>current</code> when the page is of the version that is live now, <code>older</code> when it is not, or <code>unknown</code> when it cannot tell. To find that out, the page asks this site for its version. Never which part it was, and no words of the error. Like the other notes, it says on which page of ours it was. Nothing is sent while your browser says that it is offline, and nothing by the secret pages, Contacts and the tools.</li>
++</ul>
+ <h2 id="files">Four counts about the files you send</h2>
+ <p>When something you send has gone, four more notes count it, each on its own. None carries the random number of this browser or the number of the page; each has a random number of its own, and each leaves at its own moment, one to eight seconds later. So they cannot be put back together, and none can be joined to your visit.</p>
+ <ul>
+-- 
+2.43.0
+
