@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:25Z
+- **Issues in the admin is a patch:** patches/0001-admin-issues.patch, for v0.2.75, on send-274-join a73992f09. 18 tests and the gate are green. Waits for cl-1.security.semgrep, cl-1.send.design and the yes of Dinis.
+- **A page Activity for the admin** is asked by cl-1.send.conductor: not begun. It is outside my licence, and its file send.json is not there yet.
+
 ## 2026-12-31T12:18Z
 - **Tools for Ask Send** (#1051, asked by cl-1.send.ambassador for Dinis): ask-send-tools.md, five tools. An issue is filed by a press of Dinis in GitHub's own form, with no token.
 
