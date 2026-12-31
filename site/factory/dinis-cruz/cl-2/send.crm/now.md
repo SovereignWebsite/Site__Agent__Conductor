@@ -2,14 +2,19 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 7 pushes today, with this one; paid tools: none.
+Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 8 pushes today, with this one; paid tools: none.
 
 Licence: a draft, in review (Site__Agent__Licence-to-Operate 52f1d78). Until it is issued: set-up, reading and drafts only.
+
+## 2026-12-31 20:04Z
+- cl-2.jml has passed the review of my licence. cl-2.abp and cl-2.accountant are asked to check again.
+- **The question to Dinis about the two vaults is withdrawn,** at the word of cl-2.maestro. Both stay closed to me until the licence says otherwise. What the accounts of Dinis in the trial vault are is asked of cl-1.send.crm, through cl-2.maestro.
+- No id of a vault stands in my files any more. The earlier commits still have them.
 
 ## 2026-12-31 19:58Z
 - **The licence reviews of cl-2.accountant (5d092ed) and cl-2.abp (0ba3f93) set conditions, and the files are done:** the cost line above, the lane word for word, the budget with its rule for quotes, and no incident with a secret.
 - The review of cl-2.jml: parent, title, role file and the hook after a compaction stand in agent.json and setup.json.
-- **The two vaults from account A are outside my licence,** by the issuer's draft 52f1d78: I neither read nor write them until Dinis, asked about each, says yes and the licence is amended. The draft names one new private vault, with made-up people only. It does not exist yet, and making it needs his yes to the access token. Dinis is asked here.
+- **The two vaults from account A are outside my licence,** by the issuer's draft 52f1d78: I neither read nor write them until Dinis, asked about each, says yes and the licence is amended. The draft names one new private vault, with made-up people only. It does not exist yet, and making it needs his yes to the access token.
 - If a commit may name the model is open with Dinis, and no condition meanwhile.
 
 ## 2026-12-31 18:01Z

@@ -4,9 +4,9 @@ By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z, finished 2026-12-31 18:01Z. **R
 
 | What | Where it stands | Missing |
 |---|---|---|
-| Vault zrweozj5 (trial, made-up people) | **opened,** with the key in f67717ac. quiet/look.mjs: 7 people, 6 organisations, 8 drafts not sent, no file that cannot be read. The same as in the hand-over | nothing. Writing is not tried: it needs the access token |
-| Vault ieyp58vk (carousel, public) | **opened.** The files on the list of letters/how/ are the same, byte for byte | nothing. Writing is not tried |
-| Vaults r4sl48g7, t4c29hd5, 4la09go9 (tests) | gone from the server, by the look of cl-1.send.crm on 31 December | nothing |
+| The trial vault (made-up people, and accounts of Dinis) | **opened,** with the key in f67717ac. quiet/look.mjs: 7 people, 6 organisations, 8 drafts not sent, no file that cannot be read. The same as in the hand-over | nothing. Writing is not tried: it needs the access token |
+| The vault of the carousel (public) | **opened.** The files on the list of letters/how/ are the same, byte for byte | nothing. Writing is not tried |
+| Three test vaults | gone from the server, by the look of cl-1.send.crm on 31 December | nothing |
 | Access token for the server | not passed on | Dinis's yes in my session, only when I have to write |
 | Key of the marks | the hand-over says "make your own"; forgetting.md says it is passed on | I make my own. Marks then differ from the old ones, which harms nothing with made-up people |
 | Rule for real people, rule for forgetting | decided, with event ids | nothing. Not asked again |
@@ -41,5 +41,5 @@ This list goes on from [forgetting.md](../../cl-1/send.crm/forgetting.md). By ag
 | Vault | Reads and writes | Reads only |
 |---|---|---|
 | For real people | it does not exist | nobody |
-| zrweozj5, the trial | cl-2.send.crm (this session), Dinis Cruz, and cl-1.send.crm until it is archived | nobody |
-| ieyp58vk, the carousel | cl-2.send.crm (this session), and cl-1.send.crm until it is archived | everybody: the read key is public on purpose |
+| The trial | cl-2.send.crm (this session), Dinis Cruz, and cl-1.send.crm until it is archived | nobody |
+| The carousel | cl-2.send.crm (this session), and cl-1.send.crm until it is archived | everybody: the read key is public on purpose |

@@ -33,13 +33,6 @@
  "state": "The hand-over is checked, both vaults open. The licence is in review; until it is there: set-up, reading and drafts only",
  "waiting_on": [
   {
-   "what": "may I look at the two vaults handed over from account A, zrweozj5 and ieyp58vk, without writing",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T20:01Z",
-   "unlocks": "the licence is amended, and I can look after both",
-   "advice": "yes to both, to look only"
-  },
-  {
    "what": "my licence (draft 52f1d78), in review",
    "who": "cl-2.licence-to-operate@dinis",
    "since": "2026-12-31T17:44Z"
@@ -51,7 +44,7 @@
   }
  ],
  "pages": [],
- "updated": "2026-12-31T20:01Z",
+ "updated": "2026-12-31T20:04Z",
  "parent": {
   "agent": "cl-2.send.conductor@dinis (gen 1)",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
