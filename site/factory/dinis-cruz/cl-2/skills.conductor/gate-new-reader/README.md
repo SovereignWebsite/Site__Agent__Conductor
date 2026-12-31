@@ -35,6 +35,21 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **Release three has to be ready before the session of cl-2.security ends:** its key is a session key. When it is retired, the recipes of the pages that it signed stop, for everybody. The gate does not notice: it looks at its own copy of the key, which still says active. So a new reader has to sign those skills again, and release three names that reader and makes cl-2.security a past one, for the hashes that it read.
 - **For the next change of key** (a note of cl-2.maestro): cl-2.security.json has no generation in its name. When that agent has a new key, the old one stays beside it as a past reader. So the new file gets another name, with the fingerprint in it.
 
+## After release two: webapp-testing
+
+- **Read:** yes by cl-3.security-accountant to the patch ca962651 (Site__Agent__Maestro ec665b5, T-114, signature good).
+- **Its two tests, run by me at 21:33 UTC on 31 December 2026:** test_recipe.py 18 of 18, test_warning.py 5 of 5, both on the tree of release two. The output is sealed to that reader (sealed/webapp-testing-tests.to-cl-3.security-accountant.enc).
+- **The four patches in a row, made again from Site__Skills d19ecd6.** Who pushes a release compares its tree:
+
+| Release | Patch, SHA-256 | Tree after |
+|---|---|---|
+| sk-29, version 9 | 2d9e1baf... | 0191fe60491139d69026e0b1dbf0f0338c95d16c |
+| gate, release one | 63e43e8d... | 62b4c0f10b95a153a1871a57d3275e44bcb2b474 |
+| gate, release two | 60103237... | dac318806a4be30ad1c6ebc0cf8a9b792b6fd379 |
+| webapp-testing | ca962651... | c6978fb6cebb4469c3179e4b51c8962670f58d79 |
+
+Each needs Dinis's yes that names it. My first commit there adds only my public key, site/keys/cl-2.skills.conductor.json. So the real trees differ from these by that one file.
+
 ## What changes in the program
 
 - **[skill_check.py.patch](skill_check.py.patch),** on the program of form 0.7 (ade5f05f...). After it: SHA-256 4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317.
