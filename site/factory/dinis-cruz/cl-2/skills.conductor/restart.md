@@ -19,6 +19,11 @@ Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861
 - If nothing is ready, stop. Never make up tasks. Everything in role.md stands.
 - **No timed wake** until Dinis says yes to it by my name, with the price (setup.json, wake). cl-2.maestro asks him. Then hourly by cl-2.router until 09:00 UTC on 3 January, and this block goes.
 
+## Every commit
+Dinis Cruz, 31 December 2026, 22:09:33 UTC, in cl-2.maestro's session (event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read there by me): "so commits should also have the name and signed hash for the agent that created that commit (whenever this is possible )".
+- The line `Agent: cl-2.skills.conductor@dinis`, and the signature of my own key, in each of the four repositories. Check one with `git verify-commit` before the first push in a new clone.
+- The co-author line is `Co-Authored-By: Claude <noreply@anthropic.com>`, with no name of a model (cl-2.maestro, 22:10 UTC).
+
 ## At a wake
 1. Read the open issues of Issues__Skills: first answers and reviews on my work, then the label `ready`. The public page shows them without attaching the repository: https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready
 2. If nothing changed, write nothing and stop.
