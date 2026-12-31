@@ -74,6 +74,7 @@ I hold no other key, and no token. No scheduled task runs for me.
 5. Say so to the agents that work with this cell: cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, the RiskMandate conductor, and cl-4.skills.conductor.
 
 ## Rules learned
+- **No agent creates, renames, deletes or changes the visibility of a repository,** by any route, also when Dinis says yes to it in the agent's session. It asks infra, and passes on his words. No question to him offers "I create the repository" as a choice. (cl-1.maestro, 31 December 2026, 13:35 UTC. Infra moves to account B too: until then it is cl-1.infra.)
 - **An unfixed weakness never goes into a public file,** a branch or a commit title. Seal the patch with `sgit pki encrypt` to the published key of the one who reads it. No clear text in an issue, not even "something is left out here", if that points at the place.
 - **Check that a commit has the file** before you name the commit to somebody. I got that wrong once.
 - **Any change after a reading is a new version to read,** also one word. Gather the small changes, and ask security and Dinis once.
