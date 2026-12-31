@@ -24,6 +24,15 @@
       "when": "2026-12-31T12:05:37Z",
       "event": "591f1cad-301c-4356-a854-ef89730398e9",
       "note": "The lane. It does not answer the question about attaching Issues__Send with push"
+    },
+    "owner_of_issues_send": {
+      "words": "also you are now one of the main owners of that repo",
+      "who": "Dinis Cruz",
+      "where": "this session",
+      "when": "2026-12-31T12:37:16Z",
+      "event": "b4b41240-36dd-4137-94e0-ec7cb3ef3acb",
+      "about": "SovereignWebsite/Issues__Send",
+      "used": "not before the licence is amended and the key is in rules/roles.json"
     }
   },
   "lane": "Owns the issues UX and workflows (Dinis, 31 December 2026): how we work with issues, what one sees of them, and the tool GitHub-Issues-FS. Workflows means the way of working, not CI files. Not which work comes first or the daily pass (cl-1.send.pm), not joining and releases (cl-1.send.conductor), not the feedback lane (cl-1.send.feedback), not the look of a page (cl-1.send.design).",
@@ -52,11 +61,19 @@
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
-      "access": "read (public clone)",
-      "push_needed": "asked of Dinis, first only to read issues and comments",
+      "access": "attached with push, used for GET only; the clone cannot push",
+      "push_needed": "as one of its main owners, after the amendment and the key in rules/roles.json",
       "branch": "dev",
       "role": "the issues of Send, as folders",
-      "checked": "bf0bc53"
+      "checked": "bf0bc53",
+      "basis": {
+        "words": "Yes, attach to read",
+        "who": "Dinis Cruz",
+        "where": "this session",
+        "when": "2026-12-31T12:37:05Z",
+        "event": "96e5ec48-86b9-4d33-98ac-0dba07f684f6",
+        "question": "May I attach Issues__Send with push, first only to read issues and comments?"
+      }
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
@@ -101,7 +118,10 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "cost_line": "now.md, from get_session"
+    "cost_line": "now.md, from get_session",
+    "quote_rule": "a quote in this session (what, how much, who pays) and the yes of Dinis before anything that costs money, a new service or a new session",
+    "model": "as get_session reports it; not named in pushed files",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first"
   },
   "recycle": {
     "mark": null,
@@ -112,15 +132,16 @@
   "title_pattern": "<health> <activity> 🗂️ cl-1.send.issues@dinis (gen <N>)",
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.issues/gen1/round.json (9220e43). Attaching Issues__Send with push is not in it: Dinis's yes in this session, then an amendment"
+    "file": "licence/licence.json",
+    "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json",
+    "commit": "Site__Agent__Maestro__Claude__1 9040cb3",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send; amended 12:39Z: Issues__Send attached, to read only"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T12:09Z",
-  "title": "🟢 ⏳ 🗂️ cl-1.send.issues@dinis (gen 1)"
+  "updated_at": "2026-12-31T12:43Z",
+  "title": "🟢 ⏳ 🪪 🗂️ cl-1.send.issues@dinis (gen 1)"
 }

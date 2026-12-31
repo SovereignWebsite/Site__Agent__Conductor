@@ -1,0 +1,144 @@
+From 4b4320decea6f734122bf45877bc5b481a402fec Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:23:02 +0000
+Subject: [PATCH] Paying: three plain lines beside the button, said from PAY
+ alone (Issues__Send #82)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+With an address in PAY, /use/credit/ shows "Pay £5" and three lines, in both languages. Without one it says
+that paying is not open yet, as today. That sentence stood as fixed words in the page and in a ready answer of
+Ask Send, so both would have been wrong on the day the address comes. Now only the code says it, from PAY.
+PAY stays empty here. The built pages (www/) are not in this change: python3 tools/build.py.
+
+Agent: cl-1.send.billing@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ tests/test_credit.mjs               | 12 +++++++++++-
+ website/assets/app/credit-page.mjs  |  4 +++-
+ website/assets/ask/answers.mjs      |  2 +-
+ website/assets/credit.css           |  4 +++-
+ website/lang/pt/use-credit.json     |  4 ++++
+ website/pages/use/credit/index.html |  4 ++--
+ 6 files changed, 24 insertions(+), 6 deletions(-)
+
+diff --git a/tests/test_credit.mjs b/tests/test_credit.mjs
+index 838bbbcd0..5920d206d 100644
+--- a/tests/test_credit.mjs
++++ b/tests/test_credit.mjs
+@@ -10,6 +10,8 @@ import { PRICES, PAY } from '../website/assets/app/prices.mjs'
+ 
+ before(start, { timeout: WAIT }); after(end)
+ const KEY = 'send.sgit.ai.credit', kept = page => page.evaluate(k => JSON.parse(localStorage.getItem(k)), KEY), put = (page, x) => page.evaluate(([k, x]) => localStorage.setItem(k, typeof x === 'string' ? x : JSON.stringify(x)), [KEY, x]), top = page => page.innerText('.row > .cr')
++/** What stands beside the button: the words of Dinis Cruz, 31 December 2026. */
++const KNOW = ['Pay £5, once. Nothing renews.', 'The number is kept in this browser. If the browser is cleared, it is gone, and what you paid too.', 'This is not an access key for our server. That is the Starter Pack.']
+ const today = () => new Date().toISOString().slice(0, 10)
+ async function sendText(page, text) { await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT }); await page.click('#start-text'); await page.keyboard.type(text); await page.waitForSelector('#live-card[data-state=ready]', { timeout: WAIT }); await page.click('#go'); await page.waitForSelector('#result:not(.hidden)', { timeout: WAIT }); if (await page.isVisible('#save-picture')) await page.click('#save-picture') }
+ 
+@@ -92,7 +94,15 @@ describe('the number at the top (#82)', { concurrency: 2 }, () => {
+     test('with an address for paying there is one plain link, "Pay £5", in the same tab, with nothing of ours in it and no word of where one comes from', async () => {
+         const v = await visitor(), { page } = v, to = 'https://buy.stripe.com/made_up'; await page.route('**/app/prices.mjs', async r => { const got = await r.fetch(); await r.fulfill({ response: got, body: (await got.text()).replace(/PAY = '[^']*'/, `PAY = '${to}'`) }) })
+         const src = await readFile(path.join(WWW, '../website/assets/app/prices.mjs'), 'utf8'); assert.match(src, /PAY = '(https:\/\/buy\.stripe\.com\/[A-Za-z0-9_]+)?'/, 'an address of Stripe, or none')
+-        await go(page, '/use/credit/'); const a = page.locator('#credit-pay a'); await a.waitFor({ timeout: WAIT }); assert.deepEqual([await a.innerText(), await a.getAttribute('href'), await a.getAttribute('target'), await a.getAttribute('rel')], ['Pay £5', to, null, 'noreferrer']); assert.doesNotMatch(await page.innerText('main'), /not open yet/); assert.equal(await page.locator('script[src*="stripe"]').count(), 0); await v.context.close()
++        await go(page, '/use/credit/'); const a = page.locator('#credit-pay a'); await a.waitFor({ timeout: WAIT }); assert.deepEqual([await a.innerText(), await a.getAttribute('href'), await a.getAttribute('target'), await a.getAttribute('rel')], ['Pay £5', to, null, 'noreferrer']); assert.doesNotMatch(await page.innerText('main'), /not open yet/); assert.deepEqual(await page.locator('#credit-know li').allInnerTexts(), KNOW); assert.equal(await a.getAttribute('aria-describedby'), 'credit-know');
++        for (const p of ['use/credit/index.html', 'pt/use/credit/index.html', 'use/credit/index.md']) assert.doesNotMatch(await readFile(path.join(WWW, p), 'utf8'), /not open yet|Ainda não se pode pagar/, `${p}: whether one can pay is said from PAY alone`); assert.doesNotMatch(await readFile(path.join(WWW, '../website/assets/ask/answers.mjs'), 'utf8'), /not open yet/, 'and by no ready answer')
++        assert.equal(await page.locator('script[src*="stripe"]').count(), 0); await v.context.close()
++    })
++    test('with an address for paying the page holds at 1280, 390 and 320, light and dark, English and Portuguese: no sideways scroll, axe, and the lines are translated', async () => {
++        for (const lang of ['', '/pt']) for (const width of [1280, 390, 320]) for (const colorScheme of ['light', 'dark']) {
++            const v = await visitor({ viewport: { width, height: 800 }, colorScheme }), { page } = v; await page.route('**/app/prices.mjs', async r => { const got = await r.fetch(); await r.fulfill({ response: got, body: (await got.text()).replace(/PAY = '[^']*'/, "PAY = 'https://buy.stripe.com/made_up'") }) })
++            await go(page, `${lang}/use/credit/`); await page.waitForSelector('#credit-know li', { timeout: WAIT }); await look(page, `credit-pay${lang.replace('/', '-')}-${width}-${colorScheme}`); const said = await page.locator('#credit-know li').allInnerTexts(); assert.equal(said.length, 3); if (lang) said.forEach((x, i) => assert.notEqual(x, KNOW[i])); else assert.deepEqual(said, KNOW); await v.context.close()
++        }
+     })
+     describe('after a payment, /use/credit/thanks/', { concurrency: 2 }, () => {
+         const PAGE = '/use/credit/thanks/', LIVE = 'cs_live_a1Made0Up', back = async (page, id, more = '') => { await go(page, `${PAGE}?session_id=${id}${more}`); await page.waitForSelector('body[data-thanks]', { timeout: WAIT }); return [await page.getAttribute('body', 'data-thanks'), await page.innerText('#thanks-left')] }
+diff --git a/website/assets/app/credit-page.mjs b/website/assets/app/credit-page.mjs
+index c53347f93..5aa3a1ecc 100644
+--- a/website/assets/app/credit-page.mjs
++++ b/website/assets/app/credit-page.mjs
+@@ -10,6 +10,8 @@ function draw() {
+         x.off || x.kind === 'paid' ? '' : h('button', { type: 'button', class: 'link', 'aria-label': `Do not count this: ${SAYS[x.kind]}, ${day(x.at)}`, onclick: () => { undo(i); draw(); $('credit-list').children[i]?.setAttribute('tabindex', '-1'); $('credit-list').children[i]?.focus() } }, 'Do not count this'))))
+     $('credit-none').hidden = !!list.length; $('credit-clear').hidden = !list.length
+ }
+-if (PAY) $('credit-pay').replaceChildren(h('a', { class: 'btn', href: PAY, rel: 'noreferrer' }, 'Pay £5'))          // a plain link in the same tab, so that Stripe brings people back to where they were: no code of anybody else on this page, and nothing of ours in the address
++// Paying: said from PAY alone, and nowhere in the page itself, so that no word there is wrong on the day the address comes. A plain link in the same tab, so that Stripe brings people back to where they were: no code of anybody else on this page, and nothing of ours in the address
++$('credit-pay').replaceChildren(...PAY ? [h('a', { class: 'btn', href: PAY, rel: 'noreferrer', 'aria-describedby': 'credit-know' }, 'Pay £5'), h('ul', { id: 'credit-know' }, h('li', {}, 'Pay £5, once. Nothing renews.'), h('li', {}, 'The number is kept in this browser. If the browser is cleared, it is gone, and what you paid too.'), h('li', {}, 'This is not an access key for our server. That is the Starter Pack.'))]
++    : [h('p', {}, 'Paying is not open yet. Nothing waits for it: everything works.')])
+ $('credit-clear').append(button('Clear this list', () => { clear(); draw(); $('credit-none').focus() }, 'secondary'))
+ addEventListener('storage', e => { if (e.key === KEY || e.key === null) draw() }); addEventListener('pageshow', draw); draw()
+diff --git a/website/assets/ask/answers.mjs b/website/assets/ask/answers.mjs
+index 061d19ece..71fa183d5 100644
+--- a/website/assets/ask/answers.mjs
++++ b/website/assets/ask/answers.mjs
+@@ -20,7 +20,7 @@ export const ANSWERS = [
+     { id: 'price', page: '/use/pricing/', on: ['/', '/use/pricing/', '/use/', '/use/chat-licence/', '/use-cases/', '/for/'], q: w('What does it cost? Do I need an account?'), more: w('price free pay money sign up register'),
+         says: [s('Opening is free. You need no account and no access key.'), s('Sending a file inside a picture is free*, up to 20 MB: no account, no server.')] },
+     { id: 'five-pounds', page: '/use/credit/', on: ['/use/pricing/', '/use/credit/'], q: w('It says £5.00 at the top. Do I have to pay?'), more: w('number top owe charged money'),
+-        says: [s('Paying is not open yet. Nothing waits for it: everything works.')] },
++        says: [s('Use it for free. If it is worth something to you, pay for it.')] },
+     { id: 'how-large', page: '/', on: ['/send/', '/answers/can-google-read-my-drive/', '/answers/photos-without-losing-quality/', '/use-cases/'], q: w('How large can my file be?'), more: w('size limit big MB maximum'),
+         says: [s('Up to 20 MB inside a picture, with no account. Up to 100 MB through your own Google Drive.')] },
+     { id: 'why-google', page: '/learn/google-drive/', on: ['/send/', '/learn/google-drive/', '/answers/can-google-read-my-drive/'], q: w('What can Send see in my Google Drive?'), more: w('account permission sign in access'),
+diff --git a/website/assets/credit.css b/website/assets/credit.css
+index 6b0f8bd91..68ab09636 100644
+--- a/website/assets/credit.css
++++ b/website/assets/credit.css
+@@ -6,7 +6,9 @@
+ .credit-top h1 + p { font-size: clamp(1.15rem, 1rem + .8vw, 1.45rem); line-height: 1.4; margin-top: 12px; max-width: 20em; }
+ .credit-top output { color: var(--cr-mint); display: block; font-size: clamp(3rem, 1.6rem + 5vw, 4.6rem); font-variant-numeric: tabular-nums; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
+ .credit-top output.minus { color: var(--cr-low); }
+-#credit-pay { margin-top: 14px; }
++#credit-pay { margin-top: 14px; min-height: 3em; }
++#credit-know { font-size: .95rem; line-height: 1.45; list-style: none; margin-top: 12px; padding: 0; }
++#credit-know li { margin: 0; padding: 2px 0; }
+ .credit-two { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+ .credit-two > section { border: 2px solid var(--sg-border); border-radius: 22px; min-width: 0; padding: clamp(20px, 2.4vw, 26px); }
+ .credit-soft > section { background: var(--sg-bg-secondary); border-color: transparent; }
+diff --git a/website/lang/pt/use-credit.json b/website/lang/pt/use-credit.json
+index daa5fa20f..358bdae94 100644
+--- a/website/lang/pt/use-credit.json
++++ b/website/lang/pt/use-credit.json
+@@ -24,6 +24,7 @@
+  "Open the settings of your browser, and look for \"site data\" or \"cookies and site data\".": "Abre as definições do navegador, e procura \"dados de sites\" ou \"cookies e dados de sites\".",
+  "Opening what somebody sent you. You did not choose this site": "Abrir o que alguém te enviou. Não foste tu que escolheste este site",
+  "Pay £5": "Pagar £5",
++ "Pay £5, once. Nothing renews.": "Pagas £5, uma vez. Nada se renova.",
+  "Paying is not open yet. Nothing waits for it: everything works.": "Ainda não se pode pagar. Nada fica à espera disso: tudo funciona.",
+  "Price": "Preço",
+  "Reading, and your keys and contacts": "Ler, e as tuas chaves e contactos",
+@@ -34,12 +35,15 @@
+  "Thank you!": "Obrigado!",
+  "The number at the top": "O número no topo",
+  "The number at the top, send.sgit.ai": "O número no topo, send.sgit.ai",
++ "The number is kept in this browser. If the browser is cleared, it is gone, and what you paid too.": "O número fica guardado neste navegador. Se limpares o navegador, ele perde-se, e o que pagaste também.",
+  "The number needs JavaScript, because it is kept in your browser. Everything on this site stays free to use without it.": "O número precisa de JavaScript, porque fica guardado no teu navegador. Sem ele, podes continuar a usar tudo de graça.",
+  "This deletes everything that Send keeps here: your personas, your keys and your contacts too. Save them as a file first.": "Isto apaga tudo o que o Send guarda aqui: também as tuas personas, as chaves e os contactos. Guarda-os primeiro num ficheiro.",
++ "This is not an access key for our server. That is the Starter Pack.": "Isto não é uma chave de acesso ao nosso servidor. Isso é o Starter Pack.",
+  "This is where a payment comes back to": "É aqui que um pagamento volta",
+  "This page counts nothing:": "Esta página não conta nada:",
+  "This was a test payment": "Foi um pagamento de teste",
+  "Use Send for free. If it is worth something to you, pay for it. What the number at the top counts, what things cost, and where it is kept: in your browser only.": "Usa o Send de graça. Se valer alguma coisa para ti, paga. O que o número no topo conta, quanto custam as coisas, e onde está guardado: só no teu navegador.",
++ "Use it for free. If it is worth something to you, pay for it.": "Usa de graça. Se valer alguma coisa para ti, paga.",
+  "What is sent": "O que é enviado",
+  "What things cost": "Quanto custam as coisas",
+  "What you used": "O que usaste",
+diff --git a/website/pages/use/credit/index.html b/website/pages/use/credit/index.html
+index 89171fe37..99105d935 100644
+--- a/website/pages/use/credit/index.html
++++ b/website/pages/use/credit/index.html
+@@ -5,8 +5,8 @@ look: product
+ head: <link rel="stylesheet" href="/assets/credit.css">
+ ---
+ <div class="h-wrap credit">
+-<section class="credit-top"><div><h1>Free*</h1><p>*Use it for free. If it is worth something to you, pay for it.</p></div>
+-<div><output id="credit-left">£5.00</output><p id="credit-says">left of the £5.00 that you start with</p><p id="credit-pay">Paying is not open yet. Nothing waits for it: everything works.</p></div></section>
++<section class="credit-top"><div><h1>Free*</h1><p><span>*</span>Use it for free. If it is worth something to you, pay for it.</p></div>
++<div><output id="credit-left">£5.00</output><p id="credit-says">left of the £5.00 that you start with</p><div id="credit-pay"></div></div></section>
+ <noscript><p class="sg-warn">The number needs JavaScript, because it is kept in your browser. Everything on this site stays free to use without it.</p></noscript>
+ <div class="credit-two"><section><h2>What you used</h2><p id="credit-none" tabindex="-1">Nothing yet.</p><ul id="credit-list"></ul><p id="credit-clear" hidden></p><p class="muted">On this browser, for whoever uses it: what was sent, and the day. Never a name, and never to whom.</p></section>
+ <section><h2>What things cost</h2><table><thead class="credit-hide"><tr><th scope="col">What is sent</th><th scope="col">Price</th><th scope="col">For £5</th></tr></thead><tbody id="credit-prices"><!-- prices --></tbody></table>
+-- 
+2.43.0
+

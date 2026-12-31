@@ -1,7 +1,7 @@
-/* letter.mjs: anna and finn swap keys, one writes a letter, the other answers. Said at each step: what stands on the page. W: a folder outside every repository for the pictures of the screen; they show keys and never go into Git. */
+/* letter.mjs: anna and finn swap keys, one writes a letter, the other answers. Said at each step: what stands on the page. */
 import { writeFileSync } from 'node:fs'
-import { meet, go, WAIT } from './people.mjs'
-const W = process.env.W, t0 = Date.now(), A = await meet('anna'), F = await meet('finn'), one = await A.c.newPage(), two = await F.c.newPage(); for (const p of [one, two]) p.setDefaultTimeout(WAIT)
+import { meet, go, WAIT, shots } from './people.mjs'
+const W = shots, t0 = Date.now(), A = await meet('anna'), F = await meet('finn'), one = await A.c.newPage(), two = await F.c.newPage(); for (const p of [one, two]) p.setDefaultTimeout(WAIT)
 const see = async (p, n) => { await p.waitForTimeout(500); await p.screenshot({ path: `${W}/letter-${n}.png` }); console.log(`== ${n} (${Math.round((Date.now() - t0) / 1000)} s) ${new URL(p.url()).pathname}\n${(await p.innerText('main')).replace(/\n+/g, ' / ').slice(0, 800)}`) }
 const pic = (buffer, name) => ({ name, mimeType: 'image/png', buffer }), save = async (p, press) => { const [d] = await Promise.all([p.waitForEvent('download'), press()]); const f = `${W}/${Date.now()}.png`; await d.saveAs(f); return (await import('node:fs')).readFileSync(f) }
 const home = async p => { await go(p, '/'); await p.waitForSelector('#paste-button:not(.waits)', { state: 'attached' }) }

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:22Z
+- **The hand-over of the lane** to cl-1.send.feedback: the word of Dinis (event 65469283), the licence and security's condition read at the source. The step that closes the reading key for its public key was denied by the permission check of this session. Nothing went out. Dinis is asked here; nobody goes round it. I read alone until then.
+- **1052, Admin, Agents:** drawn as lines of time, handed in. **After 2 January, 18:00 UTC: put all drawings side by side on one page.** 1051: four tools of my part handed in.
+- **Messages and "A new persona":** two ways on 848, one question that the conductor asks. My advice: it belongs to the browser.
+- **send-design-303** 2d95372a holds all of mine for v0.2.75, security said yes. It goes onto the new head of send-274-panel; then cl-1.send.feedback gets the commit.
+
 ## 2026-12-31T12:05Z
 - **send-design-275,** on send-274-panel 0210056e8: the page beside the open panel takes its narrow look (848), the answers box as one line and the button on a phone (1046, rows 4 and 8), links to the side panel page, and /admin/review/ (1045). It goes onto the new head of send-274-panel, then security, then the conductor.
 - **The code of Messages is cl-1.send.feedback's** from that head on (Dinis, 31 Dec 11:50:02Z, event 65469283, cl-1.maestro's session; not read at the source by me). Mine: how it looks, review.json, /admin/review/, the side panel page. I read the lane until the hand-over is proved; then I delete my copy of the reading key at once, and write the time down.

@@ -1,0 +1,226 @@
+From 40c6122932424a2da08e978076d36da9e752cde3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:34:04 +0000
+Subject: [PATCH 6/6] A very large picture opens only after a warning and a
+ press (Issues__Send #821)
+
+As cl-1.security.semgrep answered on 31 December 2026: up to 25 million dots a
+picture opens at once; from there to 50 million the page says first that on a
+phone it may close and lose what is not saved, and nothing is decoded before
+the press; above 50 million never. With several photos the very large ones
+wait, and the others can be saved first.
+
+Agent: cl-1.send.tools@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
+---
+ tests/picture-tool/make.py          |  2 +-
+ tests/test_picture_tool.mjs         | 13 ++++++++++---
+ tests/test_pictures_tool.mjs        |  8 +++++---
+ website/assets/tools/picture.mjs    |  9 +++++----
+ website/assets/tools/pictures.mjs   | 22 ++++++++++++++--------
+ website/lang/pt/tools-pictures.json |  5 +++++
+ 6 files changed, 40 insertions(+), 19 deletions(-)
+
+diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
+index 1a329faa05663f287d712c286921b549204163ab..1f97c5af82ba4052b509b3646e7245887561063a 100644
+--- a/tests/picture-tool/make.py
++++ b/tests/picture-tool/make.py
+@@ -24,7 +24,7 @@ clear = Image.new('RGBA', (400, 300), (0, 0, 0, 0)); ImageDraw.Draw(clear).ellip
+ flat = Image.new('P', (1600, 1000)); flat.putpalette([0, 0, 0, 255, 255, 255] + [i % 256 for i in range(762)]); f = ImageDraw.Draw(flat)
+ for i in range(0, 1600, 8): f.line([i, 0, 1599 - i, 999], fill=1)
+ flat.save(to / 'lines.png', optimize=True)                           # two colours: half as wide it has greys, and more bytes
+-Image.effect_noise((600, 450), 40).convert('RGB').resize((6000, 4500)).save(to / 'phone.jpg', quality=80)          # 27 million dots, as a new phone makes
++Image.effect_noise((600, 450), 40).convert('RGB').resize((6400, 4800)).save(to / 'phone.jpg', quality=80)          # 30 million dots, as a new phone makes
+ frames = [Image.new('RGB', (40, 30), c) for c in ('red', 'green', 'blue')]
+ for name in ('moves.gif', 'moves.png', 'moves.webp'): frames[0].save(to / name, save_all=True, append_images=frames[1:], duration=100)
+ frames[0].save(to / 'still.gif')
+diff --git a/tests/test_picture_tool.mjs b/tests/test_picture_tool.mjs
+index aadb8016b2fd0393acec62ba5812a6f696e04bff..1890d535a65f2c2cc1a2a99c3e3b7fa4d43d982d 100644
+--- a/tests/test_picture_tool.mjs
++++ b/tests/test_picture_tool.mjs
+@@ -19,7 +19,7 @@ async function job(name, how, edit = {}, options = {}, part = []) {
+     const got = await v.page.evaluate(async ([b64, how, edit, options]) => {
+         const m = await import('/assets/tools/picture.mjs')
+         try {
+-            const pic = await m.open(new Blob([Uint8Array.from(atob(b64), c => c.charCodeAt(0))])), r = await m[how](pic, edit, options); pic.close()
++            const pic = await m.open(new Blob([Uint8Array.from(atob(b64), c => c.charCodeAt(0))]), undefined, true), r = await m[how](pic, edit, options); pic.close()
+             const u = new Uint8Array(await r.blob.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); return { out: btoa(s), type: r.blob.type }
+         } catch (e) { return { code: e.code ?? String(e) } }
+     }, [b64, how, edit, options])
+@@ -72,7 +72,7 @@ describe('the engine of the picture tools (#821)', () => {
+     })
+     test('a photo with more dots than a canvas may have comes out with as many as fit, in the same shape, and a cover is still at its place', async () => {
+         const r = await job('phone.jpg', 'make'), [w, h] = r.size; assert.ok(w * h <= 16777216 && w * h > 16.7e6, r.size.join()); assert.ok(Math.abs(w / h - 4 / 3) < 0.001)
+-        const c = await job('phone.jpg', 'make', { covers: [{ x: 3000, y: 2250, width: 3000, height: 2250 }] }, { type: 'image/png' }, [Math.ceil(w / 2), Math.ceil(h / 2), Math.floor(w / 2) - 1, Math.floor(h / 2) - 1]); assert.deepEqual(c.part, [[0, 0], [0, 0], [0, 0]])
++        const c = await job('phone.jpg', 'make', { covers: [{ x: 3200, y: 2400, width: 3200, height: 2400 }] }, { type: 'image/png' }, [Math.ceil(w / 2), Math.ceil(h / 2), Math.floor(w / 2) - 1, Math.floor(h / 2) - 1]); assert.deepEqual(c.part, [[0, 0], [0, 0], [0, 0]])
+         assert.deepEqual((await job('phone.jpg', 'make', { crop: { x: 0, y: 0, width: 4000, height: 4000 } })).size, [4000, 4000], 'a part that fits keeps every dot')
+     })
+     test('what does not go on says why with a code, and never gets a canvas: moving pictures, SVG, a cut file, too many dots, numbers that are none', async () => {
+@@ -98,9 +98,16 @@ describe('the engine of the picture tools (#821)', () => {
+     test('a very large picture that the browser does not open: it says that it is large, and not that it is damaged', async () => {
+         const got = await v.page.evaluate(async () => {
+             const m = await import('/assets/tools/picture.mjs'), gif = (w, h) => new File([Uint8Array.from([71, 73, 70, 56, 57, 97, w & 255, w >> 8, h & 255, h >> 8, 0, 0, 0, 44, 0, 0, 0, 0, w & 255, w >> 8, h & 255, h >> 8, 0, 2, 1, 0, 0, 59])], 'a.gif')
+-            const code = (w, h) => m.open(gif(w, h), () => Promise.reject(new Error('no memory'))).then(() => 'opened', e => e.code); return [await code(8000, 6000), await code(4096, 4096), await code(8000, 6300)]
++            const code = (w, h) => m.open(gif(w, h), () => Promise.reject(new Error('no memory')), true).then(() => 'opened', e => e.code); return [await code(8000, 6000), await code(4096, 4096), await code(8000, 6300)]
+         }); assert.deepEqual(got, ['room', 'damaged', 'dots'])
+     })
++    test('up to 25 million dots a picture opens at once; above it the decoder is not even called before the person said yes; above 50 million never', async () => {
++        const got = await v.page.evaluate(async () => {
++            const m = await import('/assets/tools/picture.mjs'), gif = (w, h) => new File([Uint8Array.from([71, 73, 70, 56, 57, 97, w & 255, w >> 8, h & 255, h >> 8, 0, 0, 0, 44, 0, 0, 0, 0, w & 255, w >> 8, h & 255, h >> 8, 0, 2, 1, 0, 0, 59])], 'a.gif'); let called = 0
++            const go = async (w, h, yes) => { called = 0; const code = await m.open(gif(w, h), async () => { called++; return { width: w, height: h, close() {} } }, yes).then(() => 'opened', e => e.code); return `${code} ${called}` }
++            return [await go(5000, 5000), await go(5001, 5000), await go(5001, 5000, true), await go(10000, 5000, true), await go(10001, 5000, true)]
++        }); assert.deepEqual(got, ['opened 1', 'ask 0', 'opened 1', 'opened 1', 'dots 0'])
++    })
+     test('a browser that has no room for the canvas, or cannot write the type, says so and saves nothing', async () => {
+         const got = await v.page.evaluate(async () => {
+             const m = await import('/assets/tools/picture.mjs'), c = document.createElement('canvas'); c.width = c.height = 20; const pic = { kind: 'png', width: 20, height: 20, bytes: 1e6, source: c }, P = CanvasRenderingContext2D.prototype, H = HTMLCanvasElement.prototype, fill = P.fillRect, blob = H.toBlob, code = p => p.then(() => 'made', e => e.code)
+diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
+index 59e2c5843344e15d910c72c9aee21de3c00d37b0..1525f0736bcbf86f63fe58019e45fc1eb305e39f 100644
+--- a/tests/test_pictures_tool.mjs
++++ b/tests/test_pictures_tool.mjs
+@@ -32,11 +32,13 @@ describe('what is saved', { concurrency: 3, skip: skip('save') }, () => {
+         await page.check('input[value="500000"]'); r = await save(page); assert.ok(r.bytes <= 5e5, String(r.bytes)); await page.check('input[value=own]'); await page.fill('#own-size', '60'); r = await save(page); assert.ok(r.bytes <= 6e4, String(r.bytes)); assert.ok(r.size[0] < 1600); assert.match(await page.innerText('#now'), /fewer dots, so it is less sharp/)
+         await page.selectOption('#kind', 'image/webp'); r = await save(page); assert.deepEqual([r.format, r.name], ['WEBP', 'photo-smaller.webp']); quiet(v); await v.context.close()
+     })
+-    test('a picture that is small enough stays as it is, and a phone photo of 27 million dots goes on', async () => {
+-        const v = await tool(SMALL, 'side.jpg'), { page } = v; assert.match(await page.innerText('#now'), /smaller than that already/); assert.ok(await page.isDisabled('#save')); await page.setInputFiles('#file', f('phone.jpg')); await page.waitForFunction(() => document.querySelector('#opened').textContent === 'phone.jpg'); const r = await save(page); assert.ok(r.bytes <= 1e6); quiet(v); await v.context.close()
++    test('a picture that is small enough stays as it is, and a phone photo of 30 million dots goes on after a warning and a press', async () => {
++        const v = await tool(SMALL, 'side.jpg'), { page } = v; assert.match(await page.innerText('#now'), /smaller than that already/); assert.ok(await page.isDisabled('#save')); await page.setInputFiles('#file', f('phone.jpg')); await page.waitForSelector('#ask button', { timeout: WAIT }); assert.match(await page.innerText('#says'), /very large\. On a phone this page may close/); assert.ok(await page.isHidden('#edit'), 'not opened')
++        await page.setInputFiles('#file', f('side.jpg')); await page.waitForSelector('#edit:not([hidden])', { timeout: WAIT }); assert.ok(await page.isHidden('#ask'), 'another picture: the question is gone')
++        await page.setInputFiles('#file', f('phone.jpg')); await page.click('#ask button'); await page.waitForSelector('#edit:not([hidden])', { timeout: WAIT }); assert.equal(await page.textContent('#opened'), 'phone.jpg'); assert.ok(await page.isHidden('#ask')); const r = await save(page); assert.ok(r.bytes <= 1e6); quiet(v); await v.context.close()
+     })
+     test('several photos: each to the size, one ZIP, and a file that is no picture is named', async () => {
+-        const { page, context } = await tool(SMALL, ['photo.jpg', 'phone.jpg', 'side.jpg', 'still.gif', 'cut.jpg', 'drawing.svg']); await page.waitForSelector('#several .btn:not([disabled])', { timeout: WAIT }); assert.match(await page.innerText('#several'), /drawing\.svg\s+This file is none of these/); assert.match(await page.innerText('#several'), /side\.jpg\s+\d+ KB, small already\. Only its hidden data came off\./); assert.match(await page.innerText('#several'), /cut\.jpg\s+It does not read as it should.*It is not in the ZIP\./); const z = await saved(page, () => page.click('#several .btn')); await writeFile(f('all.zip'), z.body)
++        const { page, context } = await tool(SMALL, ['photo.jpg', 'phone.jpg', 'side.jpg', 'still.gif', 'cut.jpg', 'drawing.svg']); await page.waitForSelector('#more:not([hidden])', { timeout: WAIT }); assert.match(await page.innerText('#several'), /phone\.jpg\s+Very large, so it waits\./); assert.match(await page.innerText('#several'), /Save the others first/); assert.ok(await page.isEnabled('#several > .h-btns .btn')); await page.click('#more button'); await page.waitForFunction(() => document.querySelector('#more').hidden && !document.querySelector('#several .btn').disabled, null, { timeout: WAIT }); assert.match(await page.innerText('#several'), /drawing\.svg\s+This file is none of these/); assert.match(await page.innerText('#several'), /side\.jpg\s+\d+ KB, small already\. Only its hidden data came off\./); assert.match(await page.innerText('#several'), /cut\.jpg\s+It does not read as it should.*It is not in the ZIP\./); const z = await saved(page, () => page.click('#several .btn')); await writeFile(f('all.zip'), z.body)
+         const got = JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);assert z.testzip() is None;print(json.dumps({i.filename:i.file_size for i in z.infolist()}))', f('all.zip')]).toString()); assert.ok(JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json,io;from PIL import Image,ExifTags;z=zipfile.ZipFile(sys.argv[1]);print(json.dumps([[k for k in Image.open(io.BytesIO(z.read(n))).getexif() if k!=274] for n in z.namelist()]))', f('all.zip')]).toString()).every(x => !x.length), 'no hidden data but which way is up'); assert.deepEqual(Object.keys(got), ['photo.jpg', 'phone.jpg', 'side.jpg', 'still.png']); assert.ok(Object.values(got).every(n => n <= 1e6)); await context.close()
+     })
+     for (const turn of [0, 1]) test(`cover: what is under it is gone in the file, with the mouse${turn ? ', on a picture that was turned first' : ''}`, async () => {
+diff --git a/website/assets/tools/picture.mjs b/website/assets/tools/picture.mjs
+index fd3d70ef7b977b62c96c346792822e52e291593a..4f1a2f8d66fe82606b2e851ffa050571c9443e04 100644
+--- a/website/assets/tools/picture.mjs
++++ b/website/assets/tools/picture.mjs
+@@ -17,7 +17,7 @@
+ 
+ /** Before reading: bytes, files, all, and source, the most dots of a picture that is opened: phones make 24 and 48 million. Before any canvas: side and dots, which is what an iPhone can
+  * draw. So a larger picture comes out with fewer dots: room() says how many. wait: milliseconds for one decode. */
+-export const LIMITS = { bytes: 50e6, files: 100, all: 500e6, source: 50e6, side: 16384, dots: 16777216, wait: 20000 }
++export const LIMITS = { bytes: 50e6, files: 100, all: 500e6, easy: 25e6, source: 50e6, side: 16384, dots: 16777216, wait: 20000 }
+ /** code: 'kind', 'large', 'dots', 'damaged', 'slow', 'moves', 'edit', 'canvas', 'format', 'not-smaller' or 'most'. Never a word from the file or its name. */
+ export class Trouble extends Error { constructor(code) { super(`The picture does not go on: ${code}.`); this.name = 'Trouble'; this.code = code } }
+ const no = code => { throw new Trouble(code) }
+@@ -66,10 +66,11 @@ export function head(b) {
+ const fits = (w, h, dots = LIMITS.dots) => w <= LIMITS.side && h <= LIMITS.side && w * h <= dots
+ /** The largest size of the same shape that a canvas may have. */
+ export function room(w, h) { const by = Math.sqrt(LIMITS.dots / (w * h)); return by >= 1 ? [w, h] : [Math.max(1, Math.floor(w * by)), Math.max(1, Math.floor(h * by))] }
+-/** decode: a test gives its own. 'room': a very large picture that did not open. A phone with little memory says no to it, so nobody can say that it is damaged. */
+-export async function open(file, decode = b => createImageBitmap(b, { imageOrientation: 'from-image' })) {
++/** Between `easy` and `source` a picture is not opened before the person said so (agreed): it takes up to 200 MB, and a phone can close the page (cl-1.security.semgrep, 31 December 2026).
++ *  decode: a test gives its own. 'room': a very large picture that did not open. A phone with little memory says no to it, so nobody can say that it is damaged. */
++export async function open(file, decode = b => createImageBitmap(b, { imageOrientation: 'from-image' }), agreed = false) {
+     if (file.size > LIMITS.bytes) no('large')
+-    const h = head(new Uint8Array(await file.arrayBuffer())); if (!(h.width > 0 && h.height > 0)) no('damaged'); if (!fits(h.width, h.height, LIMITS.source)) no('dots')
++    const h = head(new Uint8Array(await file.arrayBuffer())); if (!(h.width > 0 && h.height > 0)) no('damaged'); if (!fits(h.width, h.height, LIMITS.source)) no('dots'); if (h.width * h.height > LIMITS.easy && !agreed) no('ask')
+     let clock, late = false; const work = decode(new Blob([file], { type: TYPES[h.kind] ?? 'image/gif' })); work.then(p => { if (late) p.close() }, () => {})
+     const source = await Promise.race([work, new Promise((_, end) => { clock = setTimeout(() => { late = true; end(new Trouble('slow')) }, LIMITS.wait) })]).catch(e => no(e instanceof Trouble ? e.code : h.width * h.height > LIMITS.dots ? 'room' : 'damaged')).finally(() => clearTimeout(clock))
+     const { width, height } = source; if (!(width === h.width && height === h.height || width === h.height && height === h.width)) { source.close(); no('damaged') }
+diff --git a/website/assets/tools/pictures.mjs b/website/assets/tools/pictures.mjs
+index cc26584cfd4f6133f133313a5109d4dd74cc1ddd..ed6a87ff65b47dd341f661cfa78ccf32509339d7 100644
+--- a/website/assets/tools/pictures.mjs
++++ b/website/assets/tools/pictures.mjs
+@@ -15,6 +15,7 @@ const END = { [TYPES.jpeg]: '.jpg', [TYPES.png]: '.png', [TYPES.webp]: '.webp' }
+ const WHY = {
+     kind: 'This file is none of these: JPEG, PNG, WebP or GIF. A HEIC photo of an iPhone can be sent as it is.', large: 'This file is larger than 50 MB.', dots: 'This picture has more than 50 million dots, or a side longer than 16,384.',
+     damaged: 'This picture does not read as it should, so it was not opened.', slow: 'This picture took too long to open in this browser.',
++    ask: 'This picture is very large. On a phone this page may close while it opens, and then what is not saved here is gone.',
+     room: 'This picture is very large, and this browser could not open it. Close other tabs, or choose a smaller copy of it.', moves: 'This picture moves, and only its first image would be left. So it is not changed here.',
+     canvas: 'This browser has no room for a picture of this size. Close other tabs, or cut out a part of it.', format: 'This browser cannot write this kind of file. Choose another kind.',
+     'not-smaller': 'It cannot be made smaller without taking dots away. Choose a size, or JPEG as the kind of file.', most: 'It cannot be made as small as that. Choose a larger size, or JPEG as the kind of file.',
+@@ -131,23 +132,27 @@ const editor = h('div', { class: 't-card t-edit', id: 'edit', hidden: true }, h(
+     h('div', { class: 'h-btns' }, button('Save the new picture', e => working(e.currentTarget, async () => { const r = await result(); if (r) { saveAs(r.blob, newName(), r.blob.type); say($('did'), 'Saved, as a new file. The place, the time and the phone are not in it. Look at it before you share it.') } }), 'btn', { id: 'save' }),
+         button('Send it, encrypted', e => working(e.currentTarget, async () => { const r = await result(); if (!r) return; if (await (await import('../app/photo-in.js')).put(new File([r.blob], newName(), { type: r.blob.type }), true)) location.href = '/'; else say($('did'), 'This browser keeps nothing for the next page. Save the picture, and choose it on Send.') }), 'btn secondary', { id: 'send' })), h('p', { class: 't-says', id: 'did', role: 'status' }),
+     h('details', { id: 'new', class: 't-new', hidden: true }, h('summary', {}, 'Look at the new picture'), h('img', { id: 'new-picture', alt: 'The new picture' })))
+-const list = h('div', { class: 't-card', id: 'several', hidden: true }); $('drop').after(editor, list)
++const list = h('div', { class: 't-card', id: 'several', hidden: true }), ask = h('div', { class: 'h-btns', id: 'ask', hidden: true }); $('drop').after(editor, list); $('says').after(ask)
+ 
+ // ---------------------------------------------------------------- opening one, or several
+-function close() { clearTimeout(clock); round++; pic?.close(); pic = null; made = null; fresh = false; if (url) URL.revokeObjectURL(url); url = null; editor.hidden = list.hidden = true; list.replaceChildren(); screen.width = screen.height = 0; $('new-picture').removeAttribute('src'); say($('did'), ''); say($('part-says'), '') }
+-async function take(files) {
++function close() { clearTimeout(clock); round++; pic?.close(); pic = null; made = null; fresh = false; if (url) URL.revokeObjectURL(url); url = null; editor.hidden = list.hidden = ask.hidden = true; list.replaceChildren(); ask.replaceChildren(); screen.width = screen.height = 0; $('new-picture').removeAttribute('src'); say($('did'), ''); say($('part-says'), '') }
++async function take(files, agreed = false) {
+     const all = [...files]; if (!all.length) return; if (first === 'smaller' && all.length > 1) return several(all); close(); const mine = round; say($('says'), 'Opening the picture, in this browser…')
+     try {
+-        const p = await open(all[0]); if (mine !== round) return p.close(); if (p.moves) { p.close(); throw { code: 'moves' } }
++        const p = await open(all[0], undefined, agreed); if (mine !== round) return p.close(); if (p.moves) { p.close(); throw { code: 'moves' } }
+         pic = p; name = all[0].name || 'picture.png'; edit = { crop: whole(), turn: 0, covers: [] }; goal = 0; chosen = false; type = usual(p); $('opened').textContent = name; editor.hidden = false; say($('says'), all.length > 1 ? 'One at a time here: this is the first of them.' : ''); choose(first); $('opened').focus()
+-    } catch (e) { if (mine === round) say($('says'), why(e)) }
++    } catch (e) {
++        if (mine !== round) return; say($('says'), why(e))
++        if (e.code === 'ask') { ask.replaceChildren(button('Open it all the same', () => { $('choose').focus(); take(all, true) })); ask.hidden = false }
++    }
+ }
+ /** Several photos, only smaller: each to the same size, and one ZIP. */
+ async function several(all) {
+     close(); goal ||= 1000000; const files = all.slice(0, MANY), rows = files.map(f => h('li', {}, h('b', { translate: 'no' }, f.name), h('span', { role: 'status' }, 'Waiting…'))), done = new Map(), zip = button('Save them as a ZIP', () => save(), 'btn', { disabled: true }), told = h('p', { class: 't-says', role: 'status' }); say($('says'), all.length > MANY ? `The first ${MANY} of them. Choose the others after these.` : '')
+     list.replaceChildren(h('h2', { tabindex: '-1' }, `Your ${files.length} photos`), goals(() => run()), h('ul', { class: 't-several' }, rows), h('div', { class: 'h-btns' }, zip), told); list.hidden = false; list.querySelector('h2').focus()
++    let agreed = false; const more = h('div', { class: 'h-btns', id: 'more', hidden: true }, button('Make the very large ones too', () => { agreed = true; list.querySelector('h2').focus(); run() })), warns = h('p', { class: 't-says', role: 'status' }); told.before(warns, more)
+     async function run() {
+-        const mine = ++round; done.clear(); zip.disabled = true; for (const r of rows) r.lastChild.textContent = 'Waiting…'
++        const mine = ++round; let wait = 0; done.clear(); zip.disabled = more.hidden = true; say(warns, ''); for (const r of rows) r.lastChild.textContent = 'Waiting…'
+         for (const [i, f] of files.entries()) {
+             const line = rows[i].lastChild; let p; line.textContent = 'Making it…'
+             if (f.size <= goal && Object.values(TYPES).includes(f.type)) {          // small already: no dot of it changes, and only what it says about the person comes off, by the module that Send uses
+@@ -155,9 +160,10 @@ async function several(all) {
+                 if (c?.blob && !c.unchanged) { done.set(i, c.blob); line.textContent = `${size(f.size)}, small already. Only its hidden data came off.` } else line.textContent = 'It does not read as it should, so its hidden data could not be taken off. It is not in the ZIP.'
+                 continue
+             }
+-            try { p = await open(f); if (mine !== round) return; if (p.moves) throw { code: 'moves' }; const r = f.size <= goal ? await make(p) : await smaller(p, {}, { most: goal }); if (r.blob.size > goal) throw { code: 'most' }; if (mine !== round) return; done.set(i, r.blob); line.textContent = `${size(f.size)} before, ${size(r.blob.size)} now` } catch (e) { if (mine !== round) return; line.textContent = why(e) } finally { p?.close() }
++            try { p = await open(f, undefined, agreed); if (mine !== round) return; if (p.moves) throw { code: 'moves' }; const r = f.size <= goal ? await make(p) : await smaller(p, {}, { most: goal }); if (r.blob.size > goal) throw { code: 'most' }; if (mine !== round) return; done.set(i, r.blob); line.textContent = `${size(f.size)} before, ${size(r.blob.size)} now` } catch (e) { if (mine !== round) return; line.textContent = e.code === 'ask' ? 'Very large, so it waits.' : why(e); wait += e.code === 'ask' } finally { p?.close() }
+         }
+-        zip.disabled = !done.size; say(told, done.size === files.length ? '' : done.size ? `${done.size} of ${files.length} go into the ZIP.` : 'None of them could be made smaller.')
++        if (wait) { say(warns, 'On a phone this page may close while a very large picture opens. Save the others first.'); more.hidden = false }
++        zip.disabled = !done.size; say(told, done.size === files.length ? '' : done.size ? `${done.size} of ${files.length} go into the ZIP.` : wait ? '' : 'None of them could be made smaller.')
+     }
+     async function save() {
+         zip.disabled = true
+diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
+index 20ada0b13708792a313167ede5da3c7744f4286c..080858dbf599d4e551b346e09f6a0909be75552c 100644
+--- a/website/lang/pt/tools-pictures.json
++++ b/website/lang/pt/tools-pictures.json
+@@ -22,13 +22,16 @@
+  "It has fewer dots, so it is less sharp when it is shown large.": "Tem menos pontos, por isso é menos nítida quando se mostra em grande.",
+  "JPEG is the smallest for a photo. PNG keeps the sharp edges of a drawing, and what is see-through.": "Para uma fotografia, JPEG é o mais pequeno. PNG guarda os contornos nítidos de um desenho, e o que é transparente.",
+  "Look at the new picture": "Vê a imagem nova",
++ "Make the very large ones too": "Fazer também as muito grandes",
+  "Making it…": "A preparar…",
+  "Many forms take this": "Muitos formulários aceitam isto",
+  "None of them could be made smaller.": "Nenhuma delas pôde ficar mais pequena.",
+  "Nothing is changed yet.": "Ainda não mudaste nada.",
+  "Nothing is covered yet.": "Ainda não tapaste nada.",
+  "Now: {}, {} dots.": "Agora: {}, {} pontos.",
++ "On a phone this page may close while a very large picture opens. Save the others first.": "Num telemóvel, esta página pode fechar-se enquanto uma imagem muito grande abre. Guarda primeiro as outras.",
+  "One at a time here: this is the first of them.": "Aqui, uma de cada vez: esta é a primeira.",
++ "Open it all the same": "Abrir mesmo assim",
+  "Opening the picture, in this browser…": "A abrir a imagem, neste navegador…",
+  "Pull over the part that has to go. Move a cover, or pull its corner. With the keyboard: the arrows move it, Shift and the arrows change its size, and Delete takes it away.": "Arrasta por cima da parte que tem de desaparecer. Move o que tapaste, ou puxa o canto. Com o teclado: as setas movem, Shift e as setas mudam o tamanho, e Delete tira.",
+  "Pull over the part that stays. Move it, or pull its corner. With the keyboard: the arrows move it, and Shift and the arrows change its size.": "Arrasta por cima da parte que fica. Move-a, ou puxa o canto. Com o teclado: as setas movem, e Shift e as setas mudam o tamanho.",
+@@ -53,6 +56,7 @@
+  "This picture has more than 50 million dots, or a side longer than 16,384.": "Esta imagem tem mais de 50 milhões de pontos, ou um lado com mais de 16 384.",
+  "This picture is smaller than that already. Choose a smaller size.": "Esta imagem já é mais pequena do que isso. Escolhe um tamanho menor.",
+  "This picture is very large, and this browser could not open it. Close other tabs, or choose a smaller copy of it.": "Esta imagem é muito grande, e este navegador não a conseguiu abrir. Fecha outros separadores, ou escolhe uma cópia mais pequena.",
++ "This picture is very large. On a phone this page may close while it opens, and then what is not saved here is gone.": "Esta imagem é muito grande. Num telemóvel, esta página pode fechar-se enquanto ela abre, e então perde-se o que não estiver guardado aqui.",
+  "This picture moves, and only its first image would be left. So it is not changed here.": "Esta imagem mexe-se, e só ficaria a primeira imagem. Por isso não é mudada aqui.",
+  "This picture took too long to open in this browser.": "Esta imagem demorou demasiado a abrir neste navegador.",
+  "Turn left": "Rodar para a esquerda",
+@@ -60,6 +64,7 @@
+  "Under 1 MB": "Menos de 1 MB",
+  "Under 2 MB": "Menos de 2 MB",
+  "Under 500 KB": "Menos de 500 KB",
++ "Very large, so it waits.": "Muito grande, por isso espera.",
+  "Waiting…": "À espera…",
+  "White": "Branco",
+  "Your {} photos": "As tuas {} fotografias",
+-- 
+2.43.0
+

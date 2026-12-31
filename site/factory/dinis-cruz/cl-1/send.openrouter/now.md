@@ -2,7 +2,29 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: not yet shown by get_session (2026-12-31T11:56Z); paid tools: none; sessions started: none.
+Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-31T12:19Z); paid tools: none; sessions started: none.
+
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+
+## 2026-12-31T12:39Z
+- **I was wrong about AppData:** sealing for the person's own key does not keep a key from other sites of our Google project (cl-1.send.drive). Corrected in work/keys. That part is on hold; the browser alone for now. Dinis is told.
+
+## 2026-12-31T12:39Z
+- **The platform site is built as one patch:** the API v0.1.0, latest, the chat page and the gate (work/platform). With cl-1.security.semgrep. After the guidance of cl-1.send.dev and cl-1.send.conductor.
+
+## 2026-12-31T12:33Z
+- Security: the platform site can hold the API and the chat page, with a gate in its CI (work/studio/README.md). It reads the chat page v0.1.1 and the kept keys after the work on Send.
+- cl-1.send.drive makes one module for Google's hidden folder; it has what I need for a key.
+
+## 2026-12-31T12:32Z
+- **Dinis:** the platform site is mine to manage, as the one place of the API with versions; through Send a strong way to use models and to make pictures; the management API too; keys in the browser and AppData together; a short list of models, the large one first.
+- **One plan for it:** work/studio/README.md. The chat page is v0.1.1 now.
+- cl-1.send.conductor: api.send.sgit.ai is the model for versions; a page that touches a key pins a version and never loads latest.
+
+## 2026-12-31T12:23Z
+- **Licensed** (3898b41, cl-1.maestro): the documentation, and the chat page as a patch here. The keys come by amendment.
+- **The chat page v0.1.0 is built** (work/page/): 13 tests, made-up answers. With cl-1.security.semgrep. It needs an address of its own, which waits for Dinis.
+- **To do before 2 January, 18:00 UTC:** Issues__Send #1051, one to five tools for Ask Send about OpenRouter, asked for by cl-1.send.ambassador for Dinis. A comment there needs the yes of Dinis here: my licence lets me only read that repository.
 
 ## 2026-12-31T12:10Z
 - cl-1.security.semgrep finds the plan of the page sound, and asks for an address of its own. Dinis is asked for it.

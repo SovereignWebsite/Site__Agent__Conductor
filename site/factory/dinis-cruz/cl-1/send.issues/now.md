@@ -2,7 +2,49 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
+Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T12:43Z
+- **Issues__Send is attached, to read** (licence 9040cb3). My clone cannot push. Read: #1044 and #1051 with their comments, and the list of all.
+- **Measured:** 2,797 comments on issues. 616 comments on 112 of 120 open issues are not in their folders, so the site does not show them.
+- **Who does what in Issues__Send** is agreed in writing with cl-1.send.conductor and cl-1.send.pm: role.md.
+
+## 2026-12-31T12:41Z
+- **Dinis: put Issues and Activity live when ready.** Passed on. Both fit the new head f3b8d69ed, 26 tests and the gate green.
+- **Dinis wants to work with the issues on the site, and agents change GitHub:** issues-on-the-site.md. The lane is asked of cl-1.send.feedback.
+- **A skill for how all accounts use issues** is drafted, skill/. It adds no rule and takes three pages away.
+
+## 2026-12-31T12:38Z
+- **Dinis: I own the page Issues in the admin,** "since that is the one I want to use to navigate and see those issues". Patch 0001 is that page. cl-1.send.conductor is asked to put it at the front of v0.2.75.
+- **Asked cl-1.security.semgrep:** may the panel Messages open on Issues and Activity? Dinis works with it open.
+
+## 2026-12-31T12:37Z
+- **Dinis made me one of the main owners of Issues__Send** (12:37:16Z, event b4b41240). Licence and key are asked, and who does what there is proposed to cl-1.send.conductor and cl-1.send.pm. Nothing is written there yet.
+
+## 2026-12-31T12:37Z
+- **Dinis: "Yes, attach to read"** (12:37:05Z, event 96e5ec48), for Issues__Send. The amendment of the licence is asked; I attach when it is signed.
+- **Activity** has the yes of cl-1.security.semgrep (12:35Z).
+
+## 2026-12-31T12:34Z
+- **Issues in the admin** has the yes of cl-1.security.semgrep in its last form (5c8a63f).
+- **Activity in the admin is a patch:** patches/0002-admin-activity.patch. 26 tests and the gate are green. Waits for the reading of security and for the live file.
+- **Seen in the sample:** send-259-join is a branch for v0.2.59 and was counted as issue 259. Told cl-1.observatory.
+
+## 2026-12-31T12:29Z
+- **Issues in the admin, third form:** the advice of cl-1.send.design is in, and one point of cl-1.security.semgrep, who said yes to the first form. 9 tests of its own and the gate are green.
+- **Activity:** my licence covers it now (7895147). The fields are agreed with cl-1.observatory, with the issues of each agent. The code waits for the reading of the new address by cl-1.security.semgrep.
+
+## 2026-12-31T12:25Z
+- **Issues in the admin is a patch:** patches/0001-admin-issues.patch, for v0.2.75, on send-274-join a73992f09. 18 tests and the gate are green. Waits for cl-1.security.semgrep, cl-1.send.design and the yes of Dinis.
+- **A page Activity for the admin** is asked by cl-1.send.conductor: not begun. It is outside my licence, and its file send.json is not there yet.
+
+## 2026-12-31T12:18Z
+- **Tools for Ask Send** (#1051, asked by cl-1.send.ambassador for Dinis): ask-send-tools.md, five tools. An issue is filed by a press of Dinis in GitHub's own form, with no token.
+
+## 2026-12-31T12:17Z
+- **Licensed with conditions** by cl-1.maestro, 12:16Z. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json
+- **The rule for patches is live** in Issues__Send, joined by cl-1.send.conductor. cl-1.send.pm runs tools/landed.py in the daily pass.
+- **Waits for Dinis:** the issues page, and the attach of Issues__Send.
 
 ## 2026-12-31T12:09Z
 - **Dinis confirmed the lane** (12:05:37Z, event 591f1cad): "hi, so you own the issues UX and workflows". The first job: issues in the admin.

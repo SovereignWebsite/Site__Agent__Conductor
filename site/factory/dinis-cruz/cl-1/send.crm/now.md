@@ -6,6 +6,13 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 12:35Z
+- **The whole set of tests on Issues__Send 848:** 170 of 174 parts good. One fault was mine: words in Portuguese stood in a test. Repaired, and [the patch](requests/2026-12-31__answers-to-messages.patch) is new; nothing but that test changed since cl-1.security.semgrep read it. file:look passes alone. rest:all cannot finish behind the proxy here. feedback_page:all fails without my patch too, in the first test of 963: told to cl-1.send.conductor.
+
+## 2026-12-31 12:17Z
+- cl-1.security.semgrep read the code of Issues__Send 848 and says yes for v0.2.75. It waits for the new head of send-274-panel; the whole set of tests is still running. cl-1.send.feedback keeps assets/feedback/ from now on, and puts its work on top of mine.
+- **Which tools a model in Ask Send could use for my part** (Issues__Send 1051): [four, and none for the CRM](requests/2026-12-31__tools-for-ask-send.md).
+
 ## 2026-12-31 11:39Z
 - **Answers to a debrief go into Messages with one press: built** (Issues__Send 848), [the patch](requests/2026-12-31__answers-to-messages.patch) on send-274-panel 0210056e8. cl-1.security.semgrep agreed to the plan and now reads the code. The tests of the briefing and of the answers pass, and the gate. The whole set of tests is running. Not live: for v0.2.75.
 

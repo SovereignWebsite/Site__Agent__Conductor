@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 1. `date -u`; `git pull` on dev; read CLAUDE.md, role.md, now.md (top), browsers/README.md, work/README.md.
-2. Do the browsers still live? `cat /home/user/qa-home/keep.log` and the ages in /home/user/qa-home/born.json. If the folder is there and nothing runs: `bash browsers/open.sh anna edda bruno cleo` (finn and gil have a folder of their own, /home/user/qa-home-2, with QA_ENV=/home/user/qa-env-2.sh; this opens them again: a tab that stood open is then a new page, so say so).
+2. Do the browsers still live? `bash browsers/alive.sh`; never the log, which only says that they once opened. The machine can be started again while the session waits, and then every tab is gone (it was, at 12:08 UTC on 31 December 2026). The ages of the profiles are in /home/user/qa-home/born.json. If the folder is there and nothing runs: `bash browsers/open.sh anna edda bruno cleo` (finn and gil have a folder of their own, /home/user/qa-home-2, with QA_ENV=/home/user/qa-env-2.sh; this opens them again: a tab that stood open is then a new page, so say so).
 3. If the folder is gone: clone SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API outside every repository, set NODE_PATH, SITE, SEND_API and HOME_OF in a file named by QA_ENV, then open.sh and first.mjs. The people are new then: say so.
 4. After a release: `node browsers/renewed.mjs`, with the people themselves and `live` in the file version. Before one: twins.sh, then the www/ of the branch in the version file of the twins, then renewed.mjs with TWINS=1.
 5. This machine is small: end the twins before a suite of tests runs. test_feedback_page.mjs whole took 11 GB.

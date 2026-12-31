@@ -20,28 +20,23 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "Keys for OpenRouter that one makes and hands on: the core is drafted with tests, the plan is with Dinis",
+  "state": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security",
   "waiting_on": [
     {
-      "what": "the licence",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-31T11:56Z"
+      "what": "may pictures use models whose maker can keep the request",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T12:32Z"
     },
     {
-      "what": "which key I may use, and for what. Until then nothing that costs money",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T11:56Z"
+      "what": "the patch for the platform site (work/platform); the design of keys that are kept",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T12:32Z"
     },
     {
-      "what": "the plan for keys: only inside a team first, or ask OpenRouter first",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:02Z"
-    },
-    {
-      "what": "an address of its own for the page to sign in and chat (security asks for it): a repository and a DNS record",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:10Z"
+      "what": "the signed amendment: keeper of the platform site, and the keys (draft 248f9b4). Needs security's reading of the keys, account C, and cl-1.jml",
+      "who": "cl-1.maestro@dinis",
+      "since": "2026-12-31T12:32Z"
     }
   ],
-  "updated": "2026-12-31T12:10Z"
+  "updated": "2026-12-31T12:39Z"
 }

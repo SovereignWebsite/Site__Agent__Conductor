@@ -126,10 +126,10 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },
-  "title": "🟢 ⏳ 📈 cl-1.send.usage@dinis (gen 1)",
+  "title": "💤 ⏸️ 📈 cl-1.send.usage@dinis (gen 1)",
   "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
   "title_pattern": "<health> <activity> 📈 cl-1.send.usage@dinis (gen <N>)",
-  "wake": "none yet; by the account's router when a daily number is set, never by an own schedule",
+  "wake": "none",
   "licence": {
     "file": "",
     "commit": "",
@@ -139,7 +139,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T12:15Z",
+  "updated_at": "2026-12-31T12:18Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
@@ -195,5 +195,12 @@
       "keys_open_at_once": 30,
       "basis": "Dinis, event e7104f85-d27a-42d3-b47b-8797b076f679, 2026-12-31T12:14:17Z, cl-1.maestro's session, session_018yvwtQ8JszmVNHVrwRPTPC"
     }
+  },
+  "paused": {
+    "what": "live and trial access keys",
+    "words": "actually, pause that live and trial keys work, since we need to do some work on the admin section of that, and at the moment we don't have demand for that (and I can create those key manually, and in fact already have quite a bit of keys available (and the cost of those is minimal)",
+    "event": "b6868659-888c-4fff-95c4-266cafcbdfe8",
+    "when": "2026-12-31T12:16:42Z",
+    "where": "cl-1.maestro@dinis's session, read at source"
   }
 }

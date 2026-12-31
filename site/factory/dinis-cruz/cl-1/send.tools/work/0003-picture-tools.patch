@@ -1,4 +1,4 @@
-From 176eb2a7ad688a6c8c227879ac60041c9d0e9cce Mon Sep 17 00:00:00 2001
+From cb9269deb4ff21a1092ce44bc44d0f58f5392c77 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:45:26 +0000
 Subject: [PATCH 1/5] Three tools for a picture: smaller, cover a part, crop
@@ -15,11 +15,11 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  tests/parts.json                              |   4 +
  tests/picture-tool/check.py                   |  14 ++
  tests/picture-tool/make.py                    |  35 ++++
- tests/test_picture_tool.mjs                   | 104 +++++++++++
+ tests/test_picture_tool.mjs                   | 110 ++++++++++++
  tests/test_pictures_tool.mjs                  |  83 +++++++++
  tests/test_tools.mjs                          |   4 +-
  website/assets/tools/picture.mjs              | 137 ++++++++++++++
- website/assets/tools/pictures.mjs             | 169 ++++++++++++++++++
+ website/assets/tools/pictures.mjs             | 170 ++++++++++++++++++
  website/assets/tools/tools.css                |  28 +++
  website/data/features.json                    |   8 +
  website/data/page-kinds.json                  |   3 +
@@ -29,13 +29,13 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  website/lang/pt/tools-list.json               |   3 +
  website/lang/pt/tools-photo-says.json         |   1 -
  website/lang/pt/tools-photo.json              |   1 -
- website/lang/pt/tools-pictures.json           |  99 ++++++++++
+ website/lang/pt/tools-pictures.json           | 100 +++++++++++
  .../tools/cover-part-of-a-picture/index.html  |  31 ++++
  website/pages/tools/crop-a-photo/index.html   |  30 ++++
  website/pages/tools/index.html                |   3 +
  website/pages/tools/smaller-photo/index.html  |  31 ++++
  website/site.json                             |  12 ++
- 23 files changed, 808 insertions(+), 5 deletions(-)
+ 23 files changed, 816 insertions(+), 5 deletions(-)
  create mode 100644 tests/picture-tool/check.py
  create mode 100644 tests/picture-tool/make.py
  create mode 100644 tests/test_picture_tool.mjs
@@ -48,7 +48,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  create mode 100644 website/pages/tools/smaller-photo/index.html
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 0b7d591b4..14a2ca684 100644
+index 0b7d591b4c416a8c553d3c3e824cba1bc43e6da1..14a2ca68482f36df1be57a2febeca8fa4aadd8ea 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -107,6 +107,10 @@
@@ -64,7 +64,7 @@ index 0b7d591b4..14a2ca684 100644
    {"file": "drawn", "part": "chat-more", "seconds": 115},
 diff --git a/tests/picture-tool/check.py b/tests/picture-tool/check.py
 new file mode 100644
-index 000000000..ecb32e5fa
+index 0000000000000000000000000000000000000000..ecb32e5fa3d05a964e187b69e76cb3db1287ebb2
 --- /dev/null
 +++ b/tests/picture-tool/check.py
 @@ -0,0 +1,14 @@
@@ -84,7 +84,7 @@ index 000000000..ecb32e5fa
 +print(json.dumps(out))
 diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
 new file mode 100644
-index 000000000..4d091e5e7
+index 0000000000000000000000000000000000000000..4d091e5e7f0c57b7ccf9ab34b148ff0905763ee1
 --- /dev/null
 +++ b/tests/picture-tool/make.py
 @@ -0,0 +1,35 @@
@@ -125,10 +125,10 @@ index 000000000..4d091e5e7
 +(to / 'drawing.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9"><script>1</script></svg>')
 diff --git a/tests/test_picture_tool.mjs b/tests/test_picture_tool.mjs
 new file mode 100644
-index 000000000..3fda14a5f
+index 0000000000000000000000000000000000000000..aadb8016b2fd0393acec62ba5812a6f696e04bff
 --- /dev/null
 +++ b/tests/test_picture_tool.mjs
-@@ -0,0 +1,104 @@
+@@ -0,0 +1,110 @@
 +/* test_picture_tool.mjs: the engine of the picture tools (Issues__Send #821, assets/tools/picture.mjs), in Chromium and with no page. The pictures are made up by
 + * tests/picture-tool/make.py, and what comes out is read again by Pillow (tests/picture-tool/check.py).
 + *   node --test tests/test_picture_tool.mjs   (python3 with Pillow; SEND_API as for the other tests) */
@@ -226,6 +226,12 @@ index 000000000..3fda14a5f
 +            out.push(await code(m.open(file, async () => ({ width: 41, height: 30, close: () => closed++ }))), await code(m.open(file, () => Promise.reject(new Error('a stranger'))))); return [...out, closed]
 +        }, b64); assert.deepEqual(got, ['large', 'slow', 'damaged', 'damaged', 2])
 +    })
++    test('a very large picture that the browser does not open: it says that it is large, and not that it is damaged', async () => {
++        const got = await v.page.evaluate(async () => {
++            const m = await import('/assets/tools/picture.mjs'), gif = (w, h) => new File([Uint8Array.from([71, 73, 70, 56, 57, 97, w & 255, w >> 8, h & 255, h >> 8, 0, 0, 0, 44, 0, 0, 0, 0, w & 255, w >> 8, h & 255, h >> 8, 0, 2, 1, 0, 0, 59])], 'a.gif')
++            const code = (w, h) => m.open(gif(w, h), () => Promise.reject(new Error('no memory'))).then(() => 'opened', e => e.code); return [await code(8000, 6000), await code(4096, 4096), await code(8000, 6300)]
++        }); assert.deepEqual(got, ['room', 'damaged', 'dots'])
++    })
 +    test('a browser that has no room for the canvas, or cannot write the type, says so and saves nothing', async () => {
 +        const got = await v.page.evaluate(async () => {
 +            const m = await import('/assets/tools/picture.mjs'), c = document.createElement('canvas'); c.width = c.height = 20; const pic = { kind: 'png', width: 20, height: 20, bytes: 1e6, source: c }, P = CanvasRenderingContext2D.prototype, H = HTMLCanvasElement.prototype, fill = P.fillRect, blob = H.toBlob, code = p => p.then(() => 'made', e => e.code)
@@ -235,7 +241,7 @@ index 000000000..3fda14a5f
 +})
 diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
 new file mode 100644
-index 000000000..3f384ed42
+index 0000000000000000000000000000000000000000..3f384ed429af0b88247b4ed309854390b07e194e
 --- /dev/null
 +++ b/tests/test_pictures_tool.mjs
 @@ -0,0 +1,83 @@
@@ -323,7 +329,7 @@ index 000000000..3f384ed42
 +    })
 +})
 diff --git a/tests/test_tools.mjs b/tests/test_tools.mjs
-index 00e404329..8749b65c4 100644
+index 00e40432959d9203682c9c96cb95fb36c9ac1f1e..8749b65c4498e2a767ace39a5ba3634299a50e92 100644
 --- a/tests/test_tools.mjs
 +++ b/tests/test_tools.mjs
 @@ -17,7 +17,7 @@ import { v4, v7, shape, make as uuids } from '../website/assets/tools/ids.mjs'
@@ -346,7 +352,7 @@ index 00e404329..8749b65c4 100644
          const { page } = await visitor({ viewport: { width: 1160, height: 800 } }); for (const p of ['/', '/tools/', '/tools/password/']) { await go(page, p); await page.evaluate(() => { document.body.style.fontFamily = '"DejaVu Sans"' }); assert.ok(await page.isHidden('.nav-toggle'), p); assert.ok((await page.locator('.sg-header').boundingBox()).height <= 66, p); assert.equal(await page.locator('nav.site a[href="/tools/"]').count(), 1) }
 diff --git a/website/assets/tools/picture.mjs b/website/assets/tools/picture.mjs
 new file mode 100644
-index 000000000..d402fc914
+index 0000000000000000000000000000000000000000..fd3d70ef7b977b62c96c346792822e52e291593a
 --- /dev/null
 +++ b/website/assets/tools/picture.mjs
 @@ -0,0 +1,137 @@
@@ -418,12 +424,12 @@ index 000000000..d402fc914
 +const fits = (w, h, dots = LIMITS.dots) => w <= LIMITS.side && h <= LIMITS.side && w * h <= dots
 +/** The largest size of the same shape that a canvas may have. */
 +export function room(w, h) { const by = Math.sqrt(LIMITS.dots / (w * h)); return by >= 1 ? [w, h] : [Math.max(1, Math.floor(w * by)), Math.max(1, Math.floor(h * by))] }
-+/** decode: a test gives its own. */
++/** decode: a test gives its own. 'room': a very large picture that did not open. A phone with little memory says no to it, so nobody can say that it is damaged. */
 +export async function open(file, decode = b => createImageBitmap(b, { imageOrientation: 'from-image' })) {
 +    if (file.size > LIMITS.bytes) no('large')
 +    const h = head(new Uint8Array(await file.arrayBuffer())); if (!(h.width > 0 && h.height > 0)) no('damaged'); if (!fits(h.width, h.height, LIMITS.source)) no('dots')
 +    let clock, late = false; const work = decode(new Blob([file], { type: TYPES[h.kind] ?? 'image/gif' })); work.then(p => { if (late) p.close() }, () => {})
-+    const source = await Promise.race([work, new Promise((_, end) => { clock = setTimeout(() => { late = true; end(new Trouble('slow')) }, LIMITS.wait) })]).catch(e => no(e instanceof Trouble ? e.code : 'damaged')).finally(() => clearTimeout(clock))
++    const source = await Promise.race([work, new Promise((_, end) => { clock = setTimeout(() => { late = true; end(new Trouble('slow')) }, LIMITS.wait) })]).catch(e => no(e instanceof Trouble ? e.code : h.width * h.height > LIMITS.dots ? 'room' : 'damaged')).finally(() => clearTimeout(clock))
 +    const { width, height } = source; if (!(width === h.width && height === h.height || width === h.height && height === h.width)) { source.close(); no('damaged') }
 +    return { ...h, width, height, bytes: file.size, source, close: () => source.close() }
 +}
@@ -489,10 +495,10 @@ index 000000000..d402fc914
 +}
 diff --git a/website/assets/tools/pictures.mjs b/website/assets/tools/pictures.mjs
 new file mode 100644
-index 000000000..572698726
+index 0000000000000000000000000000000000000000..5f062e1737cdf376299e89a6be5d97147c2d29fb
 --- /dev/null
 +++ b/website/assets/tools/pictures.mjs
-@@ -0,0 +1,169 @@
+@@ -0,0 +1,170 @@
 +/* pictures.mjs: the picture tool (Issues__Send #821): smaller, cover, crop and turn. One tool, and a page for each job, because each is what somebody looks for: /tools/smaller-photo/,
 + * /tools/cover-part-of-a-picture/ and /tools/crop-a-photo/. data-job says with which one it begins; the picture stays open when somebody goes on to another. The work is done by picture.mjs.
 + * Nothing is sent and nothing is kept: the policy of the page refuses every connection. "Send it" takes the new picture to the box that sends, by ../app/photo-in.js.
@@ -509,7 +515,8 @@ index 000000000..572698726
 +const END = { [TYPES.jpeg]: '.jpg', [TYPES.png]: '.png', [TYPES.webp]: '.webp' }, PART = { smaller: 'smaller', cover: 'covered', crop: 'cropped' }
 +const WHY = {
 +    kind: 'This file is none of these: JPEG, PNG, WebP or GIF. A HEIC photo of an iPhone can be sent as it is.', large: 'This file is larger than 50 MB.', dots: 'This picture has more than 50 million dots, or a side longer than 16,384.',
-+    damaged: 'This picture does not read as it should, so it was not opened.', slow: 'This picture took too long to open in this browser.', moves: 'This picture moves, and only its first image would be left. So it is not changed here.',
++    damaged: 'This picture does not read as it should, so it was not opened.', slow: 'This picture took too long to open in this browser.',
++    room: 'This picture is very large, and this browser could not open it. Close other tabs, or choose a smaller copy of it.', moves: 'This picture moves, and only its first image would be left. So it is not changed here.',
 +    canvas: 'This browser has no room for a picture of this size. Close other tabs, or cut out a part of it.', format: 'This browser cannot write this kind of file. Choose another kind.',
 +    'not-smaller': 'It cannot be made smaller without taking dots away. Choose a size, or JPEG as the kind of file.', most: 'It cannot be made as small as that. Choose a larger size, or JPEG as the kind of file.',
 +}
@@ -663,7 +670,7 @@ index 000000000..572698726
 +document.addEventListener('drop', e => { if (files(e)) { e.preventDefault(); drop.classList.remove('t-over'); take(e.dataTransfer.files) } }); document.addEventListener('paste', e => { if (e.clipboardData?.files.length) { e.preventDefault(); take(e.clipboardData.files) } })
 +leaving(() => { close(); say($('says'), '') }, () => {})
 diff --git a/website/assets/tools/tools.css b/website/assets/tools/tools.css
-index 6a1c31a40..9049d9a0f 100644
+index 6a1c31a402aa0e379be9d1f0cd69db7f5fbd3b0a..9049d9a0fc7142a7d3a521a33045e3a08a23a1b7 100644
 --- a/website/assets/tools/tools.css
 +++ b/website/assets/tools/tools.css
 @@ -118,3 +118,31 @@
@@ -699,7 +706,7 @@ index 6a1c31a40..9049d9a0f 100644
 +.t-several { display: grid; gap: 10px; list-style: none; padding: 0; }
 +.t-several li { border-bottom: 1px solid var(--sg-border); display: flex; flex-wrap: wrap; gap: 2px 16px; justify-content: space-between; overflow-wrap: anywhere; padding-bottom: 8px; }
 diff --git a/website/data/features.json b/website/data/features.json
-index 406181000..61e6c77c1 100644
+index 406181000df76eeb780dca39fa656f662d4bb936..61e6c77c14e44dcc7928d47f1ecd5e6f9fc957b9 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
 @@ -901,6 +901,14 @@
@@ -718,7 +725,7 @@ index 406181000..61e6c77c1 100644
            "id": "tool-photo-data",
            "feature": "See and remove what a photo says (Issues__Send #451, the first slice): the place as numbers and to within how many metres, with no map loaded and no address looked up, the time, the phone, names and numbers of its own, and everything as a table; for JPEG, PNG and WebP, and for HEIC and movies whether a place is in them. One press saves a clean copy, by the same module that Send uses, and several go as one zip. \"Change\" comes next",
 diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
-index 1eeb7d669..90afdc1d8 100644
+index 1eeb7d66963e7710c57848b373aa68a89fd86595..90afdc1d8190ee4842b39bcb90e718d0895c51d3 100644
 --- a/website/data/page-kinds.json
 +++ b/website/data/page-kinds.json
 @@ -36,12 +36,15 @@
@@ -738,7 +745,7 @@ index 1eeb7d669..90afdc1d8 100644
    "use-cases/ask-for-a-secret": {"talks": [], "closed": true},
    "use-cases/between-agents": {"talks": [], "closed": true, "picture": true},
 diff --git a/website/lang/pages.json b/website/lang/pages.json
-index 56d019536..e3d763075 100644
+index 56d019536d1b1e9c845f10445c3031d1ab4375a4..e3d763075e6f90db17e055f575ac657655423cff 100644
 --- a/website/lang/pages.json
 +++ b/website/lang/pages.json
 @@ -46,6 +46,9 @@
@@ -760,7 +767,7 @@ index 56d019536..e3d763075 100644
   "same": ["CC BY 4.0", "RiskMandate", "SGit", "Send", "llms.txt"]
  }
 diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
-index 04b3dc147..355a6d151 100644
+index 04b3dc1479de8a410e225f3fa1831258f8916d13..355a6d151fdc27620999b19cba055cc16213297d 100644
 --- a/website/lang/pt/every-persona.json
 +++ b/website/lang/pt/every-persona.json
 @@ -13,6 +13,8 @@
@@ -781,7 +788,7 @@ index 04b3dc147..355a6d151 100644
   "No persona in this browser yet": "Ainda não há nenhuma persona neste navegador",
   "None with that name.": "Nenhuma com esse nome.",
 diff --git a/website/lang/pt/tools-every.json b/website/lang/pt/tools-every.json
-index faf086f7a..0160ac7ee 100644
+index faf086f7ae9642ee63e3971e19fc4efaa01ce047..0160ac7eeb7a49cac78e5137700ee5163b8ec1b1 100644
 --- a/website/lang/pt/tools-every.json
 +++ b/website/lang/pt/tools-every.json
 @@ -3,6 +3,9 @@
@@ -804,7 +811,7 @@ index faf086f7a..0160ac7ee 100644
   "UUID": "UUID",
   "Your browser did not let us copy. The text is marked: copy it by hand.": "O teu navegador não nos deixou copiar. O texto está marcado: copia-o à mão."
 diff --git a/website/lang/pt/tools-list.json b/website/lang/pt/tools-list.json
-index aa62d19a0..1151f8991 100644
+index aa62d19a043add28065ebb855c4a7586e0a62eb0..1151f899112291dc63eecf207814961378ac31c1 100644
 --- a/website/lang/pt/tools-list.json
 +++ b/website/lang/pt/tools-list.json
 @@ -2,6 +2,7 @@
@@ -832,7 +839,7 @@ index aa62d19a0..1151f8991 100644
   "You do not have to believe that. Check it:": "Não tens de acreditar. Verifica:",
   "Your screen, camera and sound, on a site of its own. Tried in Chromium only": "O teu ecrã, a câmara e o som, num site à parte. Testado só no Chromium"
 diff --git a/website/lang/pt/tools-photo-says.json b/website/lang/pt/tools-photo-says.json
-index f34a8d750..e1a7497e8 100644
+index f34a8d750fca0fa3dcb3edd961327ab3090fef06..e1a7497e85d94937d94eb98fc01c7dd6befb77c8 100644
 --- a/website/lang/pt/tools-photo-says.json
 +++ b/website/lang/pt/tools-photo-says.json
 @@ -41,7 +41,6 @@
@@ -844,7 +851,7 @@ index f34a8d750..e1a7497e8 100644
   "The camera": "A câmara",
   "The copy did not look the same as the photo, so it was not saved.": "A cópia não ficou igual à fotografia, por isso não foi guardada.",
 diff --git a/website/lang/pt/tools-photo.json b/website/lang/pt/tools-photo.json
-index 633bc7d2c..2aaea227d 100644
+index 633bc7d2c8f08523a730fd2c6dc8d28932631f3f..2aaea227d2f0dd8e865d6a3355bf4a10c003866a 100644
 --- a/website/lang/pt/tools-photo.json
 +++ b/website/lang/pt/tools-photo.json
 @@ -1,7 +1,6 @@
@@ -857,10 +864,10 @@ index 633bc7d2c..2aaea227d 100644
   "One kind at a time, or changed.": "Um tipo de cada vez, ou mudado.",
 diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
 new file mode 100644
-index 000000000..245bb4e7c
+index 0000000000000000000000000000000000000000..48382a680143858e6be264b8b3a77c033584595b
 --- /dev/null
 +++ b/website/lang/pt/tools-pictures.json
-@@ -0,0 +1,99 @@
+@@ -0,0 +1,100 @@
 +{
 + "A number, a name, an address, a face: put a cover on it. In the new file, what was under it is gone. The picture stays on your device.": "Um número, um nome, uma morada, uma cara: tapa-os. No ficheiro novo, o que estava por baixo desaparece. A imagem fica no teu dispositivo.",
 + "A picture with a lot of text,": "Uma imagem com muito texto,",
@@ -936,6 +943,7 @@ index 000000000..245bb4e7c
 + "This picture does not read as it should, so it was not opened.": "Esta imagem não se lê como devia, por isso não foi aberta.",
 + "This picture has more than 50 million dots, or a side longer than 16,384.": "Esta imagem tem mais de 50 milhões de pontos, ou um lado com mais de 16 384.",
 + "This picture is smaller than that already. Choose a smaller size.": "Esta imagem já é mais pequena do que isso. Escolhe um tamanho menor.",
++ "This picture is very large, and this browser could not open it. Close other tabs, or choose a smaller copy of it.": "Esta imagem é muito grande, e este navegador não a conseguiu abrir. Fecha outros separadores, ou escolhe uma cópia mais pequena.",
 + "This picture moves, and only its first image would be left. So it is not changed here.": "Esta imagem mexe-se, e só ficaria a primeira imagem. Por isso não é mudada aqui.",
 + "This picture took too long to open in this browser.": "Esta imagem demorou demasiado a abrir neste navegador.",
 + "Turn left": "Rodar para a esquerda",
@@ -962,7 +970,7 @@ index 000000000..245bb4e7c
 +}
 diff --git a/website/pages/tools/cover-part-of-a-picture/index.html b/website/pages/tools/cover-part-of-a-picture/index.html
 new file mode 100644
-index 000000000..2c67d8190
+index 0000000000000000000000000000000000000000..2c67d8190517aa2e1aa4c3421b2e1e221bf2c70e
 --- /dev/null
 +++ b/website/pages/tools/cover-part-of-a-picture/index.html
 @@ -0,0 +1,31 @@
@@ -999,7 +1007,7 @@ index 000000000..2c67d8190
 +<script type="module" src="/assets/tools/start.mjs"></script>
 diff --git a/website/pages/tools/crop-a-photo/index.html b/website/pages/tools/crop-a-photo/index.html
 new file mode 100644
-index 000000000..f921f651b
+index 0000000000000000000000000000000000000000..f921f651b04f972c3a7c67fdae10247a71d1a72a
 --- /dev/null
 +++ b/website/pages/tools/crop-a-photo/index.html
 @@ -0,0 +1,30 @@
@@ -1034,7 +1042,7 @@ index 000000000..f921f651b
 +</div>
 +<script type="module" src="/assets/tools/start.mjs"></script>
 diff --git a/website/pages/tools/index.html b/website/pages/tools/index.html
-index fee9666dd..dcd719d25 100644
+index fee9666dd39e6f99bd117cdd01c0d546511a156f..dcd719d25938cab46de975df1f9092fef0fd626a 100644
 --- a/website/pages/tools/index.html
 +++ b/website/pages/tools/index.html
 @@ -11,6 +11,9 @@ head: <link rel="stylesheet" href="/assets/tools/tools.css">
@@ -1049,7 +1057,7 @@ index fee9666dd..dcd719d25 100644
  <li><a href="/tools/key-pair/"><b>Make a key pair</b> <span>A public key to give away, and a private key to keep</span></a></li>
 diff --git a/website/pages/tools/smaller-photo/index.html b/website/pages/tools/smaller-photo/index.html
 new file mode 100644
-index 000000000..5f61cbee3
+index 0000000000000000000000000000000000000000..5f61cbee36c5e834114805f78642d07875ad8a70
 --- /dev/null
 +++ b/website/pages/tools/smaller-photo/index.html
 @@ -0,0 +1,31 @@
@@ -1085,7 +1093,7 @@ index 000000000..5f61cbee3
 +</div>
 +<script type="module" src="/assets/tools/start.mjs"></script>
 diff --git a/website/site.json b/website/site.json
-index c5fd6a8f2..4e61d00d1 100644
+index c5fd6a8f263db13ea0de64e54003af1a3e73f5bf..4e61d00d1554604f633cb86a4af7f9e07150f10d 100644
 --- a/website/site.json
 +++ b/website/site.json
 @@ -54,6 +54,18 @@

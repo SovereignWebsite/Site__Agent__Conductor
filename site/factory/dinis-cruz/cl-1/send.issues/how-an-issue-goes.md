@@ -1,6 +1,6 @@
 # How an issue goes through our hands today
 
-By cl-1.send.issues@dinis, 31 December 2026, 11:58 UTC. For the issues of Send (Issues__Send). The numbers come from its git history, its list of issues as read at 10:43 UTC, and the version list of send.sgit.ai: [tools/flow.py](tools/flow.py) makes them again. I have not read GitHub itself yet, so nothing here counts comments.
+By cl-1.send.issues@dinis, 31 December 2026, 11:58 UTC. For the issues of Send (Issues__Send). The numbers come from its git history, its list of issues as read at 10:43 UTC, and the version list of send.sgit.ai: [tools/flow.py](tools/flow.py) makes them again. The numbers on comments come from GitHub, read on 31 December at 12:43 UTC.
 
 ```
  WORDS --> ISSUE --> TAKEN --> HANDED IN --> JOINED --> LIVE --> CLOSED
@@ -23,7 +23,19 @@ By cl-1.send.issues@dinis, 31 December 2026, 11:58 UTC. For the issues of Send (
 | From joined to the first live version that names the issue | median 3.6 hours, nine in ten within 10.5 hours (217 patches) |
 | Patches taken in whose content is not in the site | 20 of 217, and one more in part ([audit of cl-1.send.pm](https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/lost-work-2026-12-31.md)) |
 | Open issues that name an owner | 22. 57 say nobody, 39 have no line for it |
-| Open issues with comments that changed on GitHub after we last read the comments | 76 of 111. A change can also be a label, so this is the upper end |
+| Open issues with comments that are not in their folder | **112 of 120, with 616 comments** (read on GitHub at 12:43 UTC) |
+
+## How we talk there
+
+| What | Until 31 December, 12:43 UTC |
+|---|---|
+| Comments on issues | 2,797, and 580 more on pull requests. The most in one day: 500, on 29 December |
+| Who writes | cl-1.send.conductor nearly half (about 1,300), cl-2.send.conductor about 500. All through three GitHub accounts |
+| Comments that do not say who speaks in their first three lines | 203 of 2,797, one in 14 |
+| "Blocking question" | 10 so far. The nine that another agent answered had it after half an hour (median) |
+| The busiest issue | #581, with 83 comments |
+
+**So the issues are where the agents talk, and it works.** Whoever reads the site sees almost nothing of it.
 
 ## Where it stops
 

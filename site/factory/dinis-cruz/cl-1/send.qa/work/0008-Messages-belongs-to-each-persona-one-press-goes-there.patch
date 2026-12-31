@@ -1,0 +1,30 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index a99a366d3..30b9dadf2 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -164,6 +164,25 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await press(); await f.locator('#fb-not-taken').filter({ hasText: 'Nothing was written to cl-1.made.conductor.' }).waitFor({ timeout: WAIT }); assert.match(await f.locator('#feedback').innerText(), /not set up in Medlar[\s\S]*with your persona Quince/); assert.equal(await f.locator('#fb-choose-persona').getAttribute('target'), '_top')
+         await page.locator('#fb-button').focus(); await press(); await page.waitForTimeout(400); assert.equal(await f.locator('#fb-not-taken').evaluate(e => document.activeElement === e), true, 'a second press is answered too'); assert.deepEqual(v.faults, [])
+     })
++    test('Messages belongs to each persona: one without it names the persona that has it, one press goes there, and for whom the message was is kept: from the button, from Admin, and right after a new persona (Dinis, 31 December 2026; cl-1.send.qa)', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 900 } }), { page } = v, posted = []; await v.context.route(LANE, r => { posted.push(1); return r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
++        await setUp(page); await page.fill('#fb-text', 'Quince, written before'); await page.click('#fb-send'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); await page.waitForTimeout(300)
++        /** This tab is in a persona without Messages, or in the one that has it. */
++        const ids = await page.evaluate(async () => { const { start, current, rename } = await import('/assets/app/accounts.mjs'), first = current().id; rename(first, 'Quince'); const a = start('never', { name: 'Medlar' }); rename(a.id, 'Medlar'); return { Quince: first, Medlar: a.id } }), be = name => page.evaluate(async id => (await import('/assets/app/accounts.mjs')).use(id), ids[name])
++        const who = () => page.evaluate(async () => (await import('/assets/app/accounts.mjs')).current().name), f = page.frameLocator('#fb-pane iframe'), there = at => at.locator('#feedback').locator('a, button').filter({ hasText: 'Quince' })
++        const arrives = async at => { await there(at).waitFor({ timeout: WAIT }); assert.equal(await who(), 'Medlar', 'nothing changes before the press'); const loads = page.waitForEvent('load', { timeout: WAIT }); await there(at).click(); await loads; await page.waitForFunction(() => { const t = document.querySelector('#fb-text') ?? document.querySelector('#fb-pane:not([hidden]) iframe')?.contentDocument?.querySelector('#fb-text'); return !!t }, null, { timeout: WAIT }); assert.equal(await who(), 'Quince') }
++        // the button on a page
++        await be('Medlar'); await go(page, '/send/'); await page.locator('#fb-button').click(); await arrives(f); assert.equal(new URL(page.url()).pathname, '/send/', 'on the same page'); assert.match(await f.locator('#feedback').innerText(), /Quince, written before/, 'with what was written there')
++        // "Write to them" and "Answer": for whom, and to what
++        for (const about of [{ to: 'cl-1.made.conductor' }, { to: 'cl-1.made.conductor', title: 'A made-up question?' }]) {
++            await be('Medlar'); await go(page, '/send/'); await page.waitForSelector('#fb-button', { state: 'attached', timeout: WAIT }); await page.evaluate(detail => document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail })), about)
++            await arrives(f); await f.locator('#fb-for:not([hidden])').waitFor({ timeout: WAIT }); assert.match(await f.locator('#fb-for').innerText(), about.title ? /^For cl-1\.made\.conductor\. Answer to: A made-up question\?/ : /^For cl-1\.made\.conductor/); await f.locator('#fb-for button').click()
++            await go(page, '/send/'); await page.waitForTimeout(500); if (await page.locator('#fb-pane iframe').count()) assert.ok(await f.locator('#fb-for').isHidden(), 'and only once')
++        }
++        // right after "A new persona": that page may hold no frame, so its button leads to the whole window
++        await go(page, '/login/?new'); await page.locator('#new-identity, #start').first().click({ timeout: WAIT }); await page.waitForSelector('#sign-out', { timeout: WAIT }); const third = await who(); assert.ok(!['Quince', 'Medlar'].includes(third)); await go(page, '/feedback/'); await there(page).waitFor({ timeout: WAIT }); assert.ok((await page.innerText('#feedback')).includes(third), 'it says which persona is on now'); await there(page).click(); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await who(), 'Quince')
++        assert.equal(posted.length, 1, 'nothing was sent by itself'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })

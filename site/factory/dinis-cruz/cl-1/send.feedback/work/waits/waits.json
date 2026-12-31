@@ -1,0 +1,568 @@
+{
+ "v": 1,
+ "about": "A proposal: everything on Send that waits for Dinis, each thing once. Made by cl-1.send.feedback from decisions.json and agents.json. since: the first day known: day_from 'page', the first commit of decisions.json with that title; 'agent', the day that the agent gives in agents.json, the older of the two.",
+ "made_at": "2026-12-31T12:36Z",
+ "kinds": {
+  "choice": "a yes or a choice",
+  "look": "to look at",
+  "do": "something only Dinis can do",
+  "money": "money",
+  "key": "a key or access",
+  "outside": "something outside, or a repository",
+  "rule": "a rule"
+ },
+ "waiting": [
+  {
+   "title": "The film with a voice, and five carousels",
+   "since": "2026-12-23",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    191
+   ],
+   "kind": "look"
+  },
+  {
+   "title": "Say who agent@riskmandate.ai is",
+   "since": "2026-12-23",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    212
+   ],
+   "kind": "look"
+  },
+  {
+   "title": "No # any more: two questions",
+   "since": "2026-12-23",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    299
+   ],
+   "kind": "look"
+  },
+  {
+   "title": "How many free transfers a day",
+   "since": "2026-12-23",
+   "day_from": "agent",
+   "asks": "cl-1.send.usage",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "A first batch of access keys as pictures: 10 with 5 uses each, 30 days, at most 50 transfers",
+   "since": "2026-12-23",
+   "day_from": "agent",
+   "asks": "cl-1.send.usage",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "key"
+  },
+  {
+   "title": "Send the three test mails to your own accounts",
+   "since": "2026-12-26",
+   "day_from": "agent",
+   "asks": "cl-1.send.crm",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "do"
+  },
+  {
+   "title": "The names on the envelope of a letter: shown or hidden at first",
+   "since": "2026-12-27",
+   "day_from": "agent",
+   "asks": "cl-1.send.crm",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "The picture skill: may the first push go out? And one setting of its repository",
+   "since": "2026-12-28",
+   "day_from": "agent",
+   "asks": "cl-1.send.skill",
+   "also": [
+    "cl-1.send.conductor"
+   ],
+   "unlocks": "The other accounts can test the skill.",
+   "issues": [],
+   "kind": "outside"
+  },
+  {
+   "title": "Two pages of promises, in Portuguese",
+   "since": "2026-12-28",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    581
+   ],
+   "kind": "look"
+  },
+  {
+   "title": "Slides of a visitor: private or open at first",
+   "since": "2026-12-29",
+   "day_from": "agent",
+   "asks": "cl-1.send.crm",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    889
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Try one persona on two devices",
+   "since": "2026-12-29",
+   "day_from": "agent",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "do"
+  },
+  {
+   "title": "The page of all your files: files first, or projects and people first",
+   "since": "2026-12-29",
+   "day_from": "agent",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "A recording of the slow pages on your machines, from the Timeline",
+   "since": "2026-12-29",
+   "day_from": "agent",
+   "asks": "cl-1.send.dev-ops",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    845
+   ],
+   "kind": "do"
+  },
+  {
+   "title": "The payment link at Stripe, £5",
+   "since": "2026-12-30",
+   "day_from": "page",
+   "asks": "cl-1.send.billing",
+   "also": [
+    "cl-1.send.design"
+   ],
+   "unlocks": "Paying for Send, with one line of code.",
+   "issues": [
+    82
+   ],
+   "kind": "money"
+  },
+  {
+   "title": "Two drawings to click: sending a file, and What you sent as a drive",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.conductor",
+   "also": [
+    "cl-1.send.design"
+   ],
+   "unlocks": "The build of both pages.",
+   "issues": [
+    936,
+    510,
+    842
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Which candidates go on the roadmap?",
+   "since": "2026-12-30",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "The next tasks for the other accounts.",
+   "issues": [
+    895,
+    896,
+    897
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.ambassador",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "outside"
+  },
+  {
+   "title": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.dev-ops",
+   "also": [
+    "cl-1.send.feedback"
+   ],
+   "unlocks": "Answers on the page, in place of a visit to each session.",
+   "issues": [
+    963
+   ],
+   "kind": "rule"
+  },
+  {
+   "title": "May the security page name the two further sites that share the sign-in with Google?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "A new visitor with a file: a picture first, and not Google Drive?",
+   "since": "2026-12-30",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "Fewer people who stop at their first file.",
+   "issues": [
+    936,
+    749
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "\"Is this for confidential files at work?\" What does Send say?",
+   "since": "2026-12-30",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "An honest answer on the page.",
+   "issues": [
+    951
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "One short film through your own Google Drive, and \"powered by\" or \"from the makers of\"",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.tools",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "do"
+  },
+  {
+   "title": "May Send take a ZIP from the Narrated Review tool?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "The words of the Narrated Review: may it use OpenRouter with the key of the person?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.tools",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "money"
+  },
+  {
+   "title": "The new user area: shall we build it as it is drawn?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.conductor",
+   "also": [
+    "cl-1.send.design"
+   ],
+   "unlocks": "The user area, Contacts, Keys and messages in the new look.",
+   "issues": [
+    605,
+    965,
+    844,
+    967
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Does opening a page, or what somebody sent you, cost 1p?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.billing",
+   "also": [
+    "cl-1.send.design"
+   ],
+   "unlocks": null,
+   "issues": [
+    82
+   ],
+   "kind": "money"
+  },
+  {
+   "title": "When a part is red in a deploy: stop all, or let the others finish?",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.dev-ops",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "The page that shows what is inside a picture, on Send",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.design",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    977
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "A persona that lives in Google Drive only: four choices",
+   "since": "2026-12-30",
+   "day_from": "agent",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": "The persona in Drive, first for you alone.",
+   "issues": [
+    605,
+    866,
+    968
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "A few words beside £5.00 at the top?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.billing",
+   "also": [],
+   "unlocks": "A first minute with one doubt less.",
+   "issues": [
+    82,
+    210
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "The backup file of a persona: encrypted with eight words by default?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "The programs that read it are written already, by cl-3.",
+   "issues": [
+    291
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "May your key go along when you write to a person, so that they can answer?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "An answer with one press.",
+   "issues": [
+    844
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Messages: a second view, one line for each thing you asked?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.design",
+   "also": [],
+   "unlocks": "You see in the panel what became of each question and answer.",
+   "issues": [
+    848
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "A real Google account for tests of Send's storage?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.conductor",
+   "also": [],
+   "unlocks": "The Drive parts of the user area, tried on the real thing.",
+   "issues": [
+    511,
+    605
+   ],
+   "kind": "key"
+  },
+  {
+   "title": "The page Review, as drawn",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.design",
+   "also": [],
+   "unlocks": null,
+   "issues": [
+    1045
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "Which key may cl-1.send.openrouter use, and for what; and the plan for keys",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.openrouter",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "key"
+  },
+  {
+   "title": "May cl-1.send.issues attach Issues__Send with push, first only to read?",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.issues",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "key"
+  },
+  {
+   "title": "The issues page (view/): yes, or what to change",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.issues",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "choice"
+  },
+  {
+   "title": "An address of its own for the page to sign in and chat with OpenRouter",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.openrouter",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "outside"
+  },
+  {
+   "title": "Pass the package to the SG/Send team, who own the service",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.usage",
+   "also": [],
+   "unlocks": null,
+   "issues": [],
+   "kind": "outside"
+  },
+  {
+   "title": "Messages after a new persona: with the browser, or with the persona?",
+   "since": "2026-12-31",
+   "day_from": "agent",
+   "asks": "cl-1.send.conductor",
+   "also": [
+    "cl-1.send.design",
+    "cl-1.send.feedback"
+   ],
+   "unlocks": null,
+   "issues": [
+    848
+   ],
+   "kind": "choice"
+  },
+  {
+   "title": "The key of the feedback lane to cl-1.send.feedback",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.design",
+   "also": [
+    "cl-1.send.feedback"
+   ],
+   "unlocks": "Messages with \"To: the conductor\".",
+   "issues": [
+    963
+   ],
+   "kind": "key"
+  },
+  {
+   "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
+   "since": "2026-12-31",
+   "day_from": "page",
+   "asks": "cl-1.send.drive",
+   "also": [],
+   "unlocks": "One place for keys, settings, history and the bill, on every device.",
+   "issues": [
+    74,
+    605
+   ],
+   "kind": "choice"
+  }
+ ],
+ "to_be_confirmed": [
+  {
+   "asks": "cl-8.send.conductor",
+   "since": "2026-12-04",
+   "what": "who adds the DNS records for send.sgit.ai and api.send.sgit.ai"
+  },
+  {
+   "asks": "cl-8.send.conductor",
+   "since": "2026-12-04",
+   "what": "push for a site agent to the site and the API"
+  },
+  {
+   "asks": "cl-8.send.conductor",
+   "since": "2026-12-04",
+   "what": "the layout of api.send.sgit.ai"
+  },
+  {
+   "asks": "cl-8.send.conductor",
+   "since": "2026-12-04",
+   "what": "signing in to the Admin service"
+  },
+  {
+   "asks": "cl-8.send.conductor",
+   "since": "2026-12-05",
+   "what": "the review of spec v0.2, ten S-8 questions, S-14, and the push"
+  },
+  {
+   "asks": "cl-3.send.conductor",
+   "since": "2026-12-19",
+   "what": "the way to change send.sgit.ai"
+  },
+  {
+   "asks": "cl-3.send.conductor",
+   "since": "2026-12-19",
+   "what": "parity as read in plan.md, and the build with the multi-gigabyte uploads"
+  },
+  {
+   "asks": "cl-3.send.conductor",
+   "since": "2026-12-19",
+   "what": "which CRM holds the issues of Send"
+  }
+ ]
+}

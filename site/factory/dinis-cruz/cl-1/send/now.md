@@ -4,6 +4,20 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:33Z
+- **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). And at 12:33:37Z (event 73f686fa-09e9-422b-9b2e-a3386b76668e): "we can also store encrypted data on the local storage (for performance reasons and to prevent too much traffic going to google servers ... let's keep an eye on that". So the page reads an encrypted copy in the browser first; the key of that copy is the point for security; cl-1.gcp looks at what Google allows and what we use. To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
+
+## 2026-12-31 12:31Z
+- **Dinis: Messages belongs "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089; the question was: to your browser, or to each persona). So B of #848: a new persona says where Messages is, and one press opens it there. cl-1.send.feedback builds it, 0001 of its work/to-275 first.
+- **v0.2.74:** security says yes to a73992f0 (round 369) and to 0015; f68dea5a is the head. Left: the last commit of cl-1.send.dev (cl-1.send.qa's 0007), its reading, QA's round, feedback_page five times at cl-1.send.dev-ops, the full run.
+
+## 2026-12-31 12:20Z
+- **v0.2.74:** send-274-join a73992f0 is read and tried, nothing lost. The panel (send-274-panel-2) goes back twice: the .before fault (mine), a draft of v0.2.73 loses its words, an old tab's message stands as "Not sent" (cl-1.send.qa). Also words in Ask Send ("Nothing leaves your browser"), with cl-1.send.llm. In work/r77 the panel 32fa17b4 is applied, staged, not committed.
+- **Dinis paused** the work on trial access keys (cl-1.maestro's session, about 12:17Z).
+- **New wishes of Dinis:** #1051 tools for Ask Send, #1052 the page Agents, both for every account until 2 January 18:00Z; the Observatory's activity on Send's admin (cl-1.send.issues).
+- Nine pull requests open in Issues__Send (1039 to 1053): after v0.2.74.
+- The licence of cl-1.send.conductor is amended for one commit, done: 4c0948e8. cl-1.send.qa, feedback, openrouter, issues are licensed (3898b41). The key of the lane goes to cl-1.send.feedback, closed, made by cl-1.send.design.
+
 ## 2026-12-31 12:10Z
 - **Dinis: "Yes to both"** (12:03:08Z, event 77037f91-5e30-47be-9853-202cdd978c5d): push 0078 and rehearse the deploy; Ask Send 0008, 0011, 0012 into v0.2.74.
 - **The rehearsal is green** (run 52961303583): the live build is in, nine builds added, nothing published.

@@ -4,6 +4,42 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:37Z
+- The part with Google Drive is on hold, until it is settled whether our sites share the hidden folder (#74). drive-needs.md now keeps a number for the person apart from money that counts.
+
+## 2026-12-31T12:33Z
+- Dinis, in cl-1.send.conductor's session (event 8cbb5f68): Google's appdata is a great place for secrets and support files. What usage needs there: drive-needs.md, sent to cl-1.send.drive.
+
+## 2026-12-31T12:27Z
+- **The page to click is made:** usage/, with made-up entries: the log, the number, what fits itself, and prices that Dinis can change. Tried in Chromium at 1280, 390 and 320, light and dark, with axe. Not Safari, and English only.
+- The plan has what the site promises today, sentence by sentence, and what somebody else at the same screen sees (asked by cl-1.send.conductor).
+- /usage/ waits for Dinis. After his yes: cl-1.send.dev after v0.2.74, and cl-1.send.design for the menu. The old addresses go on working.
+
+## 2026-12-31T12:24Z
+- **Dinis in this session** (12:23:36Z, event efd42f68-3d9d-470e-87e3-171b55863a27): I own /use/credit/; pay per usage; history and customisation are why somebody pays; write it down as principles. Done: principles.md. The plan has the customisation now. /use is not the right place: where-the-pages-go.md proposes /usage/.
+- My lane is confirmed in the licence round (652c93a). It waits for the accountant.
+
+## 2026-12-31T12:23Z
+- **Dinis in this session** (12:20:04Z, event ad1d42dc): everything somebody does on the site costs something and is logged in the browser, and the billing is also an activity viewer. The plan: billable-units.md. This is my main work from now on.
+- **The patch for paying is ready** (Dinis, "Prepare the change", 12:18:41Z, event d31df8d8): work/. It waits for security, the link, and the word to release.
+- Trial access keys: paused by Dinis. Nothing here waits for them.
+
+## 2026-12-31T12:18Z
+- **Dinis confirmed this agent and its lane** in this session: "Confirm send.billing", 12:18:14Z, event 10f8d8bf-0058-4a95-bd75-aea69a6fb69b. In setup.json, `basis`, with the question that it answers.
+- This is no yes to a price, to words on the site, or to one of the three proposals.
+
+## 2026-12-31T12:17Z
+- Licence: the round is open (c31f551). Open in it: Dinis names this agent with its lane, in this session or in cl-1.maestro's. Asked here. Then the event id and the time go into setup.json, `basis`.
+- Two reading tools proposed for Ask Send (#1051): ask-send-tools.md.
+
+## 2026-12-31T12:17Z
+- Joiner review: pass at 484559d, no conditions (Site__Agent__JML a61693a). The licence is still open.
+- The meter of the newsroom has no known owner (today.md). I change nothing in the newsroom's repository without Dinis's yes and a word to its journalist.
+
+## 2026-12-31T12:16Z
+- The border with cl-1.send.usage is agreed (role.md).
+- Asked by cl-1.send.conductor for v0.2.75, both waiting for Dinis's word: 2p on "A secret as a picture" or a line in the table that says it is not counted; and "Nothing renews", which goes in together with the button to pay, as there is nothing to renew before.
+
 ## 2026-12-31T12:14Z
 - Key (f62cbcd48) pushed, area written. My basis is read at the source.
 - **Our billing today:** today.md. **Three proposals for Dinis:** proposals.md. Nothing is built, and nothing on the site is changed.

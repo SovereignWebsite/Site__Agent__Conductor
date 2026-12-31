@@ -1,4 +1,4 @@
-From f1eb78c2436e12be03ab274a438b8abe51ff2f1a Mon Sep 17 00:00:00 2001
+From cc90556d34ae5d6f18e4eab215ff6402ac865155 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:48:15 +0000
 Subject: [PATCH 2/5] A UUID as a star chart, and another one beside it
@@ -23,7 +23,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  create mode 100644 website/assets/tools/stars.mjs
 
 diff --git a/tests/test_tools.mjs b/tests/test_tools.mjs
-index 8749b65c4..64c5a2d67 100644
+index 8749b65c4498e2a767ace39a5ba3634299a50e92..64c5a2d67848b4a41ae6015c6a7109b5eeae7de9 100644
 --- a/tests/test_tools.mjs
 +++ b/tests/test_tools.mjs
 @@ -311,6 +311,14 @@ describe('uuid: /tools/uuid/ (#415)', { skip: skip('uuid') }, () => {
@@ -51,7 +51,7 @@ index 8749b65c4..64c5a2d67 100644
                  for (const [size, letters] of [['200%', ''], ['', '"DejaVu Sans"'], ['200%', '"DejaVu Sans"'], ['', '']]) { const wide = await page.evaluate(async ([s, l]) => { document.documentElement.style.fontSize = s; document.body.style.fontFamily = l; await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok))); return document.documentElement.scrollWidth }, [size, letters]); if (wide > width) bad.push(`${name}${state} ${width} ${size} ${letters}: ${wide}`) }
 diff --git a/website/assets/tools/stars.mjs b/website/assets/tools/stars.mjs
 new file mode 100644
-index 000000000..d6d7c8572
+index 0000000000000000000000000000000000000000..d6d7c85728656b207dd9f6fbe03a836802a1a360
 --- /dev/null
 +++ b/website/assets/tools/stars.mjs
 @@ -0,0 +1,45 @@
@@ -101,7 +101,7 @@ index 000000000..d6d7c8572
 +    return { show(b) { bytes = b; name(mine, b); compare() }, focus() { place.querySelector('h2').focus() }, clear() { bytes = null; input.value = ''; mine.width = theirs.width = 0 } }
 +}
 diff --git a/website/assets/tools/tools.css b/website/assets/tools/tools.css
-index 9049d9a0f..3e9c3bbe6 100644
+index 9049d9a0fc7142a7d3a521a33045e3a08a23a1b7..3e9c3bbe61e090c37103bd8b44b0ca5d91c9c550 100644
 --- a/website/assets/tools/tools.css
 +++ b/website/assets/tools/tools.css
 @@ -146,3 +146,8 @@
@@ -114,7 +114,7 @@ index 9049d9a0f..3e9c3bbe6 100644
 +.t-sky { border-radius: 16px; display: block; height: auto; justify-self: center; max-width: 26rem; width: 100%; }
 +#other-uuid { background: var(--sg-bg); border: 2px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text-heading); font-size: 1rem; min-height: 48px; padding: 6px 12px; width: 100%; }
 diff --git a/website/assets/tools/uuid.mjs b/website/assets/tools/uuid.mjs
-index 210c57e23..a2b1735de 100644
+index 210c57e23c2ee0bf41fb8041ac58068703964c44..a2b1735debbc6566219de9727bb3533c14695089 100644
 --- a/website/assets/tools/uuid.mjs
 +++ b/website/assets/tools/uuid.mjs
 @@ -3,19 +3,24 @@ import { $, copy, say, saveAs, leaving, stepper } from './common.mjs'
@@ -146,7 +146,7 @@ index 210c57e23..a2b1735de 100644
  leaving(clear, draw)
  draw()
 diff --git a/website/data/features.json b/website/data/features.json
-index 61e6c77c1..955c2a65c 100644
+index 61e6c77c14e44dcc7928d47f1ecd5e6f9fc957b9..955c2a65c8a8ffec0afd0bc4a749f65857a34ec8 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
 @@ -901,6 +901,14 @@
@@ -165,7 +165,7 @@ index 61e6c77c1..955c2a65c 100644
            "id": "tool-pictures",
            "feature": "The picture tool (Issues__Send #821), with a page for each job: a photo smaller than a size that one chooses, one or up to 50 at once as a ZIP; a part covered with one solid colour that is written over the dots; and crop and turn. The new file is written from the dots alone, so no Exif, no place and no small preview come along, and the page says what was lost, in bytes and in dots. With the mouse, a finger or the keyboard. JPEG, PNG and WebP, and a GIF that does not move, up to 50 MB and 50 million dots; a result has at most 16.7 million",
 diff --git a/website/lang/pt/tools-uuid.json b/website/lang/pt/tools-uuid.json
-index 600982850..84b6aa1e2 100644
+index 6009828509c90533431bfeb07b256b5b7b4eb40f..84b6aa1e22d8c9f54d546f5a8dcea5f2c5352deb 100644
 --- a/website/lang/pt/tools-uuid.json
 +++ b/website/lang/pt/tools-uuid.json
 @@ -4,6 +4,7 @@
@@ -205,7 +205,7 @@ index 600982850..84b6aa1e2 100644
   "as Windows writes a GUID": "como o Windows escreve um GUID"
  }
 diff --git a/website/pages/tools/uuid/index.html b/website/pages/tools/uuid/index.html
-index 971cac741..552146b4d 100644
+index 971cac741c038159e650843b90b374927c5d212b..552146b4db991f873e47c06794467fee40a8f167 100644
 --- a/website/pages/tools/uuid/index.html
 +++ b/website/pages/tools/uuid/index.html
 @@ -15,8 +15,10 @@ head: <link rel="stylesheet" href="/assets/tools/tools.css">

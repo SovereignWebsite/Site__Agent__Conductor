@@ -1,4 +1,4 @@
-From 5ad68bfb5dabb41866123c519ad1fb2a3d54ce2b Mon Sep 17 00:00:00 2001
+From 1fea8f23806ff3f05a043106fe8bf3ff1893b820 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:00:43 +0000
 Subject: [PATCH 4/5] The picture tool: no photo in the ZIP keeps its hidden
@@ -19,7 +19,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  4 files changed, 14 insertions(+), 10 deletions(-)
 
 diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
-index 4d091e5e7..1a329faa0 100644
+index 4d091e5e7f0c57b7ccf9ab34b148ff0905763ee1..1a329faa05663f287d712c286921b549204163ab 100644
 --- a/tests/picture-tool/make.py
 +++ b/tests/picture-tool/make.py
 @@ -17,7 +17,7 @@ tiff = b'II*\0' + struct.pack('<I', 8) + ifd([(0x0112, 3, 1, 1)], 26) + ifd([(0x
@@ -32,7 +32,7 @@ index 4d091e5e7..1a329faa0 100644
  photo.crop((0, 0, 400, 300)).save(to / 'photo.webp', lossless=True)
  clear = Image.new('RGBA', (400, 300), (0, 0, 0, 0)); ImageDraw.Draw(clear).ellipse([100, 50, 300, 250], fill=(0, 128, 0, 255)); clear.save(to / 'clear.png')
 diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
-index 3f384ed42..59e2c5843 100644
+index 3f384ed429af0b88247b4ed309854390b07e194e..59e2c5843344e15d910c72c9aee21de3c00d37b0 100644
 --- a/tests/test_pictures_tool.mjs
 +++ b/tests/test_pictures_tool.mjs
 @@ -36,8 +36,8 @@ describe('what is saved', { concurrency: 3, skip: skip('save') }, () => {
@@ -47,10 +47,10 @@ index 3f384ed42..59e2c5843 100644
      for (const turn of [0, 1]) test(`cover: what is under it is gone in the file, with the mouse${turn ? ', on a picture that was turned first' : ''}`, async () => {
          const v = await tool(COVER, 'photo.jpg'), { page } = v; assert.match(await page.innerText('#now'), /Nothing is covered yet/); assert.ok(await page.isDisabled('#save'))
 diff --git a/website/assets/tools/pictures.mjs b/website/assets/tools/pictures.mjs
-index 572698726..30457a868 100644
+index 5f062e1737cdf376299e89a6be5d97147c2d29fb..cc26584cfd4f6133f133313a5109d4dd74cc1ddd 100644
 --- a/website/assets/tools/pictures.mjs
 +++ b/website/assets/tools/pictures.mjs
-@@ -148,15 +148,19 @@ async function several(all) {
+@@ -149,15 +149,19 @@ async function several(all) {
      async function run() {
          const mine = ++round; done.clear(); zip.disabled = true; for (const r of rows) r.lastChild.textContent = 'Waiting…'
          for (const [i, f] of files.entries()) {
@@ -75,7 +75,7 @@ index 572698726..30457a868 100644
      run()
  }
 diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
-index 6dcd94b45..9c2018b74 100644
+index 05db47ee68632201d17311ad34710baa37674627..20ada0b13708792a313167ede5da3c7744f4286c 100644
 --- a/website/lang/pt/tools-pictures.json
 +++ b/website/lang/pt/tools-pictures.json
 @@ -17,9 +17,9 @@
@@ -98,7 +98,7 @@ index 6dcd94b45..9c2018b74 100644
   "Send it, encrypted": "Enviar, encriptada",
   "Take the last one away": "Tirar a última",
   "The colour of the cover": "A cor que tapa",
-@@ -65,5 +65,5 @@
+@@ -66,5 +66,5 @@
   "{} before, {} now": "{} antes, {} agora",
   "{} dots, {} from the left and {} from the top.": "{} pontos, {} a contar da esquerda e {} a contar de cima.",
   "{} of {} go into the ZIP.": "{} de {} vão para o ZIP.",

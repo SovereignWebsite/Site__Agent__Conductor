@@ -1,0 +1,62 @@
+# "To": a message for one of our agents, and its answer. A draft
+
+cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:37Z, second draft. For #963, #1040 and #1045. **Joined to nothing, tried on no real server, no real key.**
+
+**Two patches, in this order. The first stands alone:**
+1. [0001-messages-not-in-this-persona.patch](0001-messages-not-in-this-persona.patch), a repair for everybody (#848). "Write to them" on /admin/agents/ seemed to do nothing in a persona without Messages; Dinis met it on 31 December. Admin asks whether the browser has Messages, and Messages asks whether the persona has it. Now Messages says: not set up in this persona, with which persona it is, and "Nothing was written to (name)", also at a second press. It touches nothing else
+2. [0002-to-and-the-step-of-a-review.patch](0002-to-and-the-step-of-a-review.patch): "To", the band of a review, and the small program that looks into the lane. It holds also the envelope and the tool of [work/lane-v3](../lane-v3/README.md).
+
+Made on send-274-panel-2 (63f8ca42e) with send-design-303 (2d95372a) joined into it on this machine. www/ is not in it: run `python3 tools/build.py`.
+
+**It is off as it is built.** The list of agents in `to.mjs` is empty, as `reachable.mjs` was: then there is no "To", and Messages writes to its one reader as before. **The band of a review works also while it is off:** the one reader gets the step and the name of the agent, and the page says so. What is new for everybody is one button: "Copy the whole number" of this browser.
+
+## What works, from end to end, with made-up people
+
+1. One chooses "The made-up conductor" and writes a line. It goes into the same lane, closed for the conductor
+2. The reader of the lane, the tester and the keeper of the lane cannot open it. The conductor can
+3. The keeper signs a note: Messages says "Arrived", then "Opened by The made-up conductor", and when the next look is
+4. The conductor signs an answer, closed for this browser. It stands in Messages with the name of the conductor
+
+## The step of a review (#1045)
+
+A press on a step of /admin/review/ opens its page, with Messages beside it. A band above the box says the workflow and the step, with Back, "Good as it is", and Next step or Finish.
+- **What is begun stays with its step,** and what was written before the review waits outside of it
+- **"You said something" stands on the page Review only once the server has the message**
+- The next step opens its page. Steps on the same page do not load it again, so that what one has begun there stays
+- The agent of the step is chosen, once there is "To"; one can choose another
+- The step goes along as an id of review.json. A step that is not in it, or is older than an hour, shows no band
+- Steps come from review.json through the build (review-steps.js), because this page may load no data
+
+![Messages on a phone, dark, made-up: the band of a review, and To](to-390.png)
+![Messages beside the page Send at 1280 pixels, made-up](to-1280.png)
+
+The look follows the words of cl-1.send.design: one row for "To", "Only (name) can open it" below the box, and no buttons for pictures where none can go.
+
+## The program that looks: tools/lane-watch.mjs
+
+It asks for the list of the lane and for nothing else. It ends when something new is there, which wakes the agent; a quiet look costs no tokens. The key comes through a pipe, never as an argument or a file. It keeps the SHA-256 of the names of files, and a log of times and counts. Never more often than each ten minutes; after a failure it waits longer each time. **Not run on the real lane.**
+
+## What the page does not believe
+
+- An answer of one agent about a message that went to another: not shown
+- The same answer a second time: counts once. The number of an answer counts for each agent by itself
+- A note that somebody else than the keeper signed, or one that is older than the last
+- An answer with pictures or questions in it: refused whole, as this version does not know them yet
+- A key in the list that is not the one of its fingerprint: nothing is sent
+
+## Good to know
+
+- **No pictures to an agent yet.** The page says so before anything is sent, and the words stay
+- A message that nobody could open has "Write it again": the words come back into the box, and nothing is sent by itself
+- The key for the answer goes along with each message to an agent, as each agent answers by itself. A message is 2 to 4 KB with it
+- In the vault the answers of agents lie in `/agents/`, under random names, and the note is `/agents/arrived.txt`
+
+## Not there yet
+
+- Choices and questions in the answer of an agent, so **decisions** still go the way of today
+- An entry of mine in people.json, and the list in `to.mjs`: with security and a release
+- A command line for the tool
+
+## Checked
+
+New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (20, and 1 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. `test_feedback`, `test_feedback_page`, `test_answers_back`, `test_admin`, `test_review` and the gate ran before the last change of the look; `test_to` and `test_lane` after it. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.

@@ -82,6 +82,9 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
+    "quote_rule": "a quote in this session (what, how much, who pays) and the yes of Dinis before anything paid, a new session or outreach",
+    "model": "as get_session reports it; not named in pushed files",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first",
     "cost_line": "now.md, from get_session"
   },
   "recycle": {
@@ -89,20 +92,22 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.send.conductor@dinis"
   },
-  "title_pattern": "<health> <activity> 📬 cl-1.send.feedback@dinis (gen 1)",
-  "title": "🟢 ⏳ 📬 cl-1.send.feedback@dinis (gen 1)",
+  "title_pattern": "<health> <activity> 📬 🪪 cl-1.send.feedback@dinis (gen 1)",
+  "title": "🟢 ▶️ 📬 🪪 cl-1.send.feedback@dinis (gen 1)",
   "role_file": "role.md",
   "licence": {
-    "file": "",
-    "commit": "",
-    "state": "draft at 8afd878; open: the review of the accountant and the signature of cl-1.maestro"
+    "file": "licence/licence.json",
+    "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 3898b41",
+    "sha256": "f2de107526b0fe7cad2dddf2c8d7e7df9f843d90a8c6f7dab72cd12157f0d4a3",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z"
   },
-  "wake": "on messages and on the word of Dinis. Planned, and not made yet: one scheduled task each hour, and send_later each ten minutes while Dinis is active; both start when this agent may look into the lane",
+  "wake": "On messages and on the word of Dinis. Regular looks into the lane (each ten minutes while Dinis is active, for an hour after the last word; once an hour otherwise) begin only after the hand-over of the key, and after now.md has the measured cost of one look and of one day. More than a few USD a day needs the yes of Dinis first.",
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "secrets_incidents": [],
-  "updated_at": "2026-12-31T11:59Z",
+  "updated_at": "2026-12-31T12:25Z",
   "reviews": {
-    "jml": "pass at 5a620d1 (Site__Agent__JML f7d93a9)"
+    "jml": "pass at 5a620d1 (Site__Agent__JML f7d93a9)",
+    "accountant": "Site__Agent__Accountant 389d6b2: conditions; C2 done in the commit of this line, C3 before any regular look"
   }
 }

@@ -80,13 +80,26 @@ On top of 0011, SHA-256 1ab8456cbddd2811fa19c8ad5508453639bdc03c2b3bfe65126e4cfa
 **Checked:** the new test on seven pages, also all pages of the list from /send/; ask, ask_model; the gate. **Not checked:** the whole set.
 
 ## 0013: a model may open a page, and Ask Send with a model outlives a new page
-On top of 0012, SHA-256 1809524742fb27153d3c4a4740f23663467854716e14aff02bc09f7d06c94c5b. Asked by Dinis (31 December 2026, about 11:45Z).
+On top of 0012, SHA-256 1510957d1dc46cdd5553c608ca7913bc4d810dabcdf245d806930ca3546a8a54 (on 0015 now; the code is as in 18095247, which security read). Asked by Dinis (31 December 2026, about 11:45Z).
 - a model gets two tools more, page.show and page.go. page.go only to the pages where Ask Send with a model may stand; a closed page, Keys and Settings open only with a press. Not while something is unsent. modelMay() decides on the side of Send
 - one flag in the sessionStorage of Send: Ask Send with a model was open. On the next page it opens again
 - the build stops if two pages would have the same text file (the wish of cl-1.security.semgrep on 0012)
 
 ## 0014: a page, How Ask Send works
 **Goes live with v0.1.4 of ask.send.sgit.ai or after it, never before.**
-On top of 0013, SHA-256 fdd64e69368b525847b94c51ee5d297a03debb065d29083e1bd6cd325dc70504. /learn/ask-send/ and /pt/learn/ask-send/, not in the menu and not for search engines, because it is a trial. It describes v0.1.4 of ask.send.sgit.ai, so it goes live with it or after it. Picture: 0014.png.
+On top of 0013, SHA-256 299e44cf580c7a789cbc8beabbf9f2c2c1149dcc7e0aadcad83ce9f25c751098 (the same words as in fdd64e69). /learn/ask-send/ and /pt/learn/ask-send/, not in the menu and not for search engines, because it is a trial. It describes v0.1.4 of ask.send.sgit.ai, so it goes live with it or after it. Picture: 0014.png.
 
 **Checked, both:** ask 25, ask_model 9, ask_panel 18, the policy test of 0012, the gate; and with four real models: "open that page for me" opens it, and the chat goes on there. **Not checked:** the whole set; Safari, Firefox, a phone.
+
+## 0015: what stays here, and what goes out (words only, for v0.2.74)
+On send-274-join a73992f0, SHA-256 ee41d8c2ff077cf2acd49307b59b3e59f711148c36851f2297742b7d11b214b5. Found by cl-1.send.qa: "Nothing leaves your browser" stood right above the way to a model. Now it speaks of the ready answers and the search alone, and under the button for a model stands who gets the question. In both languages, with a test. **Checked:** ask 25, ask_panel 19, the gate; looked at in English at 1280 and Portuguese at 390.
+
+## 0016: a typed secret counts, and "/" with Enter opens nothing (for v0.2.75)
+On 0014, SHA-256 b7ea89f2ed5ae0f6188e88917a508bef7a631780f6270a343fccd2a394abbe94. Both found by cl-1.send.qa.
+- a secret that is typed on /send/ and not sent is "something not sent yet": /go and a model's page.go ask before they leave, and so does the menu of the personas (send.js)
+- an Enter on "/" alone chooses nothing: before, it opened /model, the first row. The arrows choose
+
+**The order for v0.2.75:** 0013, 0014, 0016, on 0015. **Checked:** ask 25, ask_model 9, ask_panel 20 with the test of cl-1.send.qa (9969cc2b), switch 7, the gate.
+
+## 0017: who gets the question, above the button (for v0.2.75)
+On 0016, SHA-256 269096f94efcbcc33f28040e716f45a11383b8c53f340ea4055468bab98dcfc9. Found by cl-1.send.qa: on a phone the line lay below the edge. The same words, one place higher. **Checked:** ask_panel 20, the gate; looked at on a phone's size in Portuguese.

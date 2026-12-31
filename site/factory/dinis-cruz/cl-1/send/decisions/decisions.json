@@ -4,6 +4,21 @@
  "checked_at": "2026-12-31T11:40Z",
  "waiting": [
   {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "title": "Hand the key of the feedback lane to cl-1.send.feedback?",
+   "context": [
+    "You named cl-1.send.feedback as the owner, its licence is signed, and security has agreed.",
+    "The key is encrypted for that agent alone. The permission check of the session stopped this step, so it needs your word there."
+   ],
+   "why": "The check asks for your word, in that session.",
+   "unlocks": "Messages with \"To: the conductor\": it works already with made-up people.",
+   "say": "Yes, make the closed copy for cl-1.send.feedback.",
+   "issues": [
+    963
+   ]
+  },
+  {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "A persona that lives in Google Drive only: four choices",
@@ -71,21 +86,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The counter: does opening a page cost 1p too?",
-   "context": [
-    "In your film: \"This counter should go down every time I open a page. Maybe one P for everything.\"",
-    "Today the page Prices says that reading, and opening what somebody sent you, is free. My advice: only what one does costs, so that nobody is afraid to look around."
-   ],
-   "why": "It changes what the page Prices promises.",
-   "unlocks": "The counter as you want it.",
-   "say": "Only what one does.",
-   "issues": [
-    82
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "A new visitor with a file: a picture first, and not Google Drive?",
    "context": [
     "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
@@ -116,8 +116,8 @@
    "issues": []
   },
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "title": "The payment link at Stripe, £5",
    "context": [
     "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
@@ -183,8 +183,8 @@
    ]
   },
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "title": "A few words beside £5.00 at the top?",
    "context": [
     "Three of four AI visitors asked if they have to pay.",
@@ -232,14 +232,14 @@
   {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "title": "Your persona's file in Google Drive: does it stay a file that you can see?",
+   "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
    "context": [
-    "On 24 December you chose Google's hidden folder for it. What is live today is a file that you see in your Drive.",
-    "Google deletes the hidden folder when somebody removes the app from their Drive, and the persona would go with its keys. It also needs one more permission."
+    "You said today that Google's hidden folder is a great place for secrets and support files. cl-1.send.drive writes one plan for all that would live there.",
+    "Google deletes that folder when somebody removes the app. So for a persona, whose keys cannot be made again, we would keep the visible file beside it, as the copy that survives."
    ],
-   "why": "It would change your choice of 24 December.",
-   "unlocks": "The rest of 74: language, and light or dark, as part of a persona.",
-   "say": "It stays a file that I can see.",
+   "why": "It decides what somebody can lose, and what they see in their Drive.",
+   "unlocks": "One place for keys, settings, history and the bill, on every device.",
+   "say": "Hidden folder, with the visible copy for a persona.",
    "issues": [
     74,
     605
@@ -324,6 +324,18 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.feedback",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-31 12:31 UTC",
+   "text": "Messages belongs to each persona, as today. A new persona says in which persona Messages is, and one press goes there (848)."
+  },
+  {
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+   "when": "2026-12-31 12:20 UTC",
+   "text": "Everything that somebody does on the site costs something, and is kept in their own browser, so that the bill is also a view of what one did (82). A plan first, then a page to click."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

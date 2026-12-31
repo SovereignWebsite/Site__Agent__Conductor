@@ -1,0 +1,568 @@
+From 31c0e770d8151d2fcf09ebf9c8b63dbd559f3f1a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:23:27 +0000
+Subject: [PATCH] v0.1.1: sign in at OpenRouter, choose one of our models, ask
+
+Agent: cl-1.send.openrouter@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
+---
+ README.md           | 15 +++++++
+ site/.nojekyll      |  0
+ site/404.html       |  7 ++++
+ site/back.html      |  8 ++++
+ site/back.mjs       |  5 +++
+ site/index.html     |  9 +++++
+ site/list.mjs       | 22 ++++++++++
+ site/look.mjs       | 12 ++++++
+ site/openrouter.mjs | 99 +++++++++++++++++++++++++++++++++++++++++++++
+ site/page.css       | 12 ++++++
+ site/page.mjs       | 93 ++++++++++++++++++++++++++++++++++++++++++
+ site/robots.txt     |  2 +
+ site/signin.mjs     | 25 ++++++++++++
+ site/version.json   |  1 +
+ tests/page.test.mjs | 90 +++++++++++++++++++++++++++++++++++++++++
+ tools/check.py      | 29 +++++++++++++
+ 16 files changed, 429 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 site/.nojekyll
+ create mode 100644 site/404.html
+ create mode 100644 site/back.html
+ create mode 100644 site/back.mjs
+ create mode 100644 site/index.html
+ create mode 100644 site/list.mjs
+ create mode 100644 site/look.mjs
+ create mode 100644 site/openrouter.mjs
+ create mode 100644 site/page.css
+ create mode 100644 site/page.mjs
+ create mode 100644 site/robots.txt
+ create mode 100644 site/signin.mjs
+ create mode 100644 site/version.json
+ create mode 100644 tests/page.test.mjs
+ create mode 100644 tools/check.py
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..a370423
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,15 @@
++# Chat on your own OpenRouter account
++
++A page that asks a language model at [OpenRouter](https://openrouter.ai) straight from the browser, with a key of the person's own. Unofficial: not made or endorsed by OpenRouter. No server, no storage, no script of others, nothing counted.
++
++- `site/page.mjs` what one sees. The key is in one variable, and goes with Disconnect or with the page
++- `site/signin.mjs`, `site/back.html` the sign-in (OAuth with PKCE, S256), with 1 dollar and one day asked for
++- `site/list.mjs` the few models that we chose, each with a reason, offered only while the public list of OpenRouter says that its provider keeps nothing
++- `site/openrouter.mjs` (Site__Tool__LLM a851c4d) and `site/look.mjs` (Ask Send v0.1.3) are byte for byte those of cl-1.send.llm, and the sign-in comes from there
++
++```
++python3 tools/check.py              # the gate: these files, this policy
++node --test tests/page.test.mjs     # in Chromium (Playwright), with a made-up OpenRouter
++```
++
++It needs an address of its own, with nothing else on it: another page there could reach the key.
+diff --git a/site/.nojekyll b/site/.nojekyll
+new file mode 100644
+index 0000000..e69de29
+diff --git a/site/404.html b/site/404.html
+new file mode 100644
+index 0000000..cb893e9
+--- /dev/null
++++ b/site/404.html
+@@ -0,0 +1,7 @@
++<!doctype html>
++<html lang="en-GB"><head><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
++<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>No such page</title>
++<link rel="stylesheet" href="/page.css">
++</head><body><main><h1>No such page</h1><p><a href="/">To the chat</a></p></main></body></html>
+diff --git a/site/back.html b/site/back.html
+new file mode 100644
+index 0000000..072fd9d
+--- /dev/null
++++ b/site/back.html
+@@ -0,0 +1,8 @@
++<!doctype html>
++<html lang="en-GB"><head><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
++<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Back from OpenRouter</title>
++<link rel="stylesheet" href="/page.css">
++<script type="module" src="/back.mjs"></script>
++</head><body></body></html>
+diff --git a/site/back.mjs b/site/back.mjs
+new file mode 100644
+index 0000000..8b7dc1c
+--- /dev/null
++++ b/site/back.mjs
+@@ -0,0 +1,5 @@
++/* back.mjs: where the sign-in of OpenRouter comes back to. It takes the code out of the address first, hands it over inside this address, and closes. It asks nothing of anybody. After Ask Send v0.1.3, by cl-1.send.llm. */
++const got = new URLSearchParams(location.search); history.replaceState(null, '', '/back.html')
++const code = got.get('code'), state = got.get('state'), way = new BroadcastChannel('chat-back')
++if (code && state) way.postMessage({ code, state })
++way.close(); document.body.append(Object.assign(document.createElement('p'), { textContent: code ? 'Signed in. You can close this window.' : 'Not signed in. You can close this window.' })); setTimeout(() => close(), 300)
+diff --git a/site/index.html b/site/index.html
+new file mode 100644
+index 0000000..df1d8a8
+--- /dev/null
++++ b/site/index.html
+@@ -0,0 +1,9 @@
++<!doctype html>
++<html lang="en-GB"><head><meta charset="utf-8">
++<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://openrouter.ai; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
++<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Chat with a model, on your own OpenRouter account</title>
++<meta name="description" content="Sign in at OpenRouter with a small limit, choose a model, see its price, and ask. No server of ours. An unofficial page.">
++<link rel="stylesheet" href="/page.css">
++<script type="module" src="/page.mjs"></script>
++</head><body><noscript><p>This page needs JavaScript: it asks OpenRouter straight from your browser.</p></noscript></body></html>
+diff --git a/site/list.mjs b/site/list.mjs
+new file mode 100644
+index 0000000..70e11df
+--- /dev/null
++++ b/site/list.mjs
+@@ -0,0 +1,22 @@
++/* list.mjs: the models that we offer. We chose them (Dinis Cruz, 31 December 2026: "we will do the curation for the user"), and one public list of OpenRouter says, with no key, if each may be offered now
++ * and what it costs: https://openrouter.ai/api/v1/endpoints/zdr.
++ *
++ * A model is offered when each route of its provider keeps nothing. A route with `safety_retention` may keep a question to look for abuse, and OpenRouter chooses among the routes of a provider: so one of
++ * them, or one that does not say, is enough to leave it out. The rule is that of routes.mjs of Ask Send, by cl-1.send.llm, and so are these four, which it tried on 31 December 2026 with five questions each.
++ * at: the provider for the request. who: the company that gets the question. why: one plain reason, from that trial or from the price list. The first one is chosen when the page opens (Dinis Cruz, 31 December 2026: "can you default to sonnet"). */
++import { HOST, Fault } from './openrouter.mjs'
++export const OURS = [
++    { id: 'anthropic/claude-sonnet-5.6', at: 'amazon-bedrock', name: 'Claude Sonnet 5.6', maker: 'Anthropic', who: 'Amazon', why: 'The large one. It costs many times what the small ones do.' },
++    { id: 'anthropic/claude-haiku-5.5', at: 'amazon-bedrock', name: 'Claude Haiku 5.5', maker: 'Anthropic', who: 'Amazon', why: 'Small, and the quickest in our trial.' },
++    { id: 'mistralai/mistral-5-flash', at: 'mistral', name: 'Mistral 5 Flash', maker: 'Mistral', who: 'Mistral', why: 'Small, with the lowest price for long answers.' },
++    { id: 'openai/gpt-6-luna', at: 'azure', name: 'GPT-6 Luna', maker: 'OpenAI', who: 'Microsoft', why: 'Small and cheap, for a second opinion.' },
++]
++/** Those of `ours` that may be offered now, each with price: { prompt, completion }, in dollars for one token, of the dearest of its routes. Throws a Fault when the list cannot be read: then nothing is offered. */
++export async function offers({ ours = OURS, fetch = globalThis.fetch } = {}) {
++    let list; try { const r = await fetch(`${HOST}/endpoints/zdr`, { credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer' }); if (r.ok) list = (await r.json()).data } catch { /* below */ }
++    if (!Array.isArray(list)) throw new Fault('network', 'The list of models could not be read')
++    return ours.flatMap(m => {
++        const mine = list.filter(e => e?.model_id === m.id && typeof e.tag === 'string' && e.tag.split('/')[0] === m.at), cost = k => { const all = mine.map(e => Number(e.pricing?.[k] ?? NaN)); return all.every(n => n > 0) ? Math.max(...all) : NaN }, price = { prompt: cost('prompt'), completion: cost('completion') }
++        return mine.length && mine.every(e => e.safety_retention === false) && price.prompt > 0 && price.completion > 0 ? [{ ...m, price }] : []
++    })
++}
+diff --git a/site/look.mjs b/site/look.mjs
+new file mode 100644
+index 0000000..a8efe79
+--- /dev/null
++++ b/site/look.mjs
+@@ -0,0 +1,12 @@
++/* look.mjs: does a text look like a key, a password or a secret? Before a question leaves the browser (cl-1.security.semgrep, 30 December 2026).
++ * It is a help and no wall: a password that is an ordinary word is not seen. So the line above the box says it too. */
++const KINDS = [
++    ['key', /-----BEGIN [A-Z ]+-----/], ['key', /\b(?:sk|pk|rk|sess)[-_][\w-]{12,}/], ['key', /\b(?:gh[pousr]_|github_pat_|glpat-|xox[abeprs]-|AKIA|ASIA|AIza|ya29\.|hf_|npm_|pypi-)[\w-]{10,}/], ['key', /\beyJ[\w-]{8,}\.[\w-]{8,}/], ['key', /\bBearer\s+[\w.~+/-]{12,}/i],
++    ['link', /https?:\/\/\S*#\S{8,}/], ['link', /https?:\/\/[^\s/]*:[^\s/]*@/], ['link', /[?&](?:token|key|secret|password|sig|code)=[^\s&]{6,}/i],
++    ['words', /\b[a-z]{3,}(?:-[a-z]{3,})+-\d{3,}\b/], ['words', /\b[a-z]{3,}(?:-[a-z]{3,}){3,}\b/],
++    ['password', /\b(?:password|passphrase|passwort|palavra-passe|senha|pin|code|c[oó]digo|secret|segredo|token|key|chave)\b[^\S\n]*(?:is|[ée]|:|=)[^\S\n]*["'“]?(?=\S*(?:\d|[^\p{L}\p{N}\s'’-]\S*[\p{L}\p{N}]))(?!["'“”]?\s)\S{4,}/iu],
++]
++/** One long run of signs with letters and digits mixed, as keys are: not a word, not an address of ours, not a number. */
++const random = t => t.split(/[\s"'“”()<>,;]+/).some(w => { w = w.replace(/[.:!?]+$/, ''); if (/^https?:\/\/[\w./-]+$/.test(w) && !/[A-Za-z0-9]{24,}/.test(w)) return false; return /[A-Za-z0-9+/_=-]{20,}/.test(w) && /\d/.test(w) && /[A-Za-z]/.test(w) || /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\w\s])\S{8,}$/.test(w) })
++/** 'key', 'link', 'words', 'password', or null. */
++export const look = text => { const t = String(text).normalize('NFKC').replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF\u00AD]/g, ''); return KINDS.find(([, r]) => r.test(t))?.[0] ?? (random(t) ? 'key' : null) }
+diff --git a/site/openrouter.mjs b/site/openrouter.mjs
+new file mode 100644
+index 0000000..0987260
+--- /dev/null
++++ b/site/openrouter.mjs
+@@ -0,0 +1,99 @@
++/* openrouter.mjs: asks a language model at OpenRouter, with a key that the caller hands in for each call. One file, no page, no other code.
++ *
++ * It does not touch the document, storage or a window, writes no log, and sends no event. The key is used for the one header of the one request: it is not kept,
++ * not in a result, and not in a fault, also when the server or the browser repeats it. The only address is HOST.
++ * There is no model chosen here. What a model or a tool says is passed on as text: to show it, to believe it or to act on it is the work of the caller. */
++export const HOST = 'https://openrouter.ai/api/v1'
++const MOST = 16 * 1024 * 1024          // bytes of one answer; no text of a model is near it
++
++/** What went wrong. code: 'key' (missing, wrong, ended), 'credit', 'refused', 'request' (we asked wrongly, or no such model), 'rate', 'late', 'down', 'network', 'cut' (the answer stopped in the middle), 'answer' (it cannot be read).
++ *  status: the number of the server, if there was one. wait: the seconds after which the server says one may try again.
++ *  cost, id: as in the answer of chat, when OpenRouter had said them before the fault; null when not known, which is not the same as nothing. */
++export class Fault extends Error { constructor(code, message, { status = null, wait = null } = {}) { super(message); this.name = 'Fault'; this.code = code; this.status = status; this.wait = wait; this.cost = null; this.id = null } }
++const CODES = { 401: 'key', 402: 'credit', 403: 'refused', 408: 'late', 429: 'rate', 504: 'late' }
++const isObject = x => !!x && typeof x === 'object' && !Array.isArray(x)
++/** A fault of the server in our form: its words are cut short, and the key is taken out of them. */
++function told(key, error, status, wait) {
++    const n = Number(isObject(error) ? error.code : NaN) || status || null, words = isObject(error) ? error.message : error
++    return new Fault(CODES[n] ?? (n >= 500 || n === null ? 'down' : 'request'), clean(key, typeof words === 'string' && words ? words : 'OpenRouter gave no reason'), { status: n, wait })
++}
++const clean = (key, text) => (key ? text.split(key).join('[key]') : text).slice(0, 300)
++
++/** One request. It answers with the Response, or throws a Fault; when `signal` is what ended it, with null. */
++async function ask(path, { key, body, signal, fetch: get = globalThis.fetch }) {
++    // The browser puts a header that it cannot send, whole, into its error: so a key that is no key never gets that far.
++    if (key !== undefined && (typeof key !== 'string' || !/^[\x21-\x7e]+$/.test(key))) throw new Fault('key', 'There is no key, or it has a sign in it that no key has')
++    if (signal?.aborted) return null
++    let r; try {
++        r = await get(HOST + path, { method: body ? 'POST' : 'GET', headers: { ...key && { Authorization: `Bearer ${key}` }, ...body && { 'Content-Type': 'application/json' } }, ...body && { body: JSON.stringify(body) }, signal,
++            credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer' })
++    } catch { if (signal?.aborted) return null; throw new Fault('network', 'OpenRouter could not be reached') }
++    if (r.ok) return r
++    let error; try { error = JSON.parse(await r.text()).error } catch { /* the number says enough */ }
++    const wait = Number(r.headers.get('retry-after')); throw told(key, error, r.status, wait > 0 ? wait : null)
++}
++async function json(r, signal) { try { return await r.json() } catch { if (signal?.aborted) return null; throw new Fault('answer', 'The answer cannot be read') } }
++
++/** Asks a model, and answers when the whole answer is there.
++ *
++ *  key, model, messages: needed. messages as OpenRouter wants them; `content` is a text, or a list of parts: { type: 'text', text }, { type: 'image_url', image_url: { url } }, { type: 'input_audio', input_audio: { data, format } }.
++ *  tools: the list of tools, or none. maxTokens, temperature: or none. more: other fields of the request, such as { provider: { data_collection: 'deny' } }.
++ *  onText(piece, all): each new piece of the answer. signal: an AbortSignal that stops. quiet: after so many milliseconds without a sign from the server it is a fault 'late'. fetch: another one, for tests.
++ *
++ *  Answers with { text, calls, finish, usage, cost, id, model, stopped, fault }:
++ *  calls: [{ id, name, input, raw }], the tools that the model asks for. Only of an answer that ended well, so that half a call never runs. input is null when what the model wrote is no JSON object: then answer it with a fault, and run nothing.
++ *  cost: { usd, estimated: false } as OpenRouter reports it, or null. stopped: `signal` ended it; text is what had come. fault: a Fault in the middle, when some text had come already. With no text it is thrown. */
++export async function chat({ key, model, messages, tools, maxTokens, temperature, more, onText, signal, quiet = 60000, fetch } = {}) {
++    if (key === undefined) key = null; if (typeof model !== 'string' || !model) throw new Fault('request', 'No model was chosen'); if (!Array.isArray(messages) || !messages.length) throw new Fault('request', 'There are no messages')
++    const out = { text: '', calls: [], finish: null, usage: null, cost: null, id: null, model, stopped: false, fault: null }, calls = new Map(), ours = new AbortController(), stop = () => ours.abort()
++    let timer, late = false, ended = false, whole = false, reader; const heard = () => { clearTimeout(timer); timer = setTimeout(() => { late = true; stop() }, quiet) }
++    const aborted = new Promise(ok => ours.signal.addEventListener('abort', () => ok(null), { once: true })), or = p => { p.catch(() => {}); return Promise.race([p, aborted]) }          // so it ends at once, also when what we wait for does not
++    const take = j => {
++        if (!isObject(j)) throw new Fault('answer', 'The answer cannot be read');
++        if (typeof j.id === 'string') out.id = j.id; if (typeof j.model === 'string') out.model = j.model
++        if (isObject(j.usage)) { out.usage = j.usage; if (typeof j.usage.cost === 'number') out.cost = { usd: j.usage.cost, estimated: false } }
++        if (j.error) throw told(key, j.error, null, null)          // after the cost: what came before it may have cost something
++        const c = j.choices?.[0]; if (!isObject(c)) return; const part = c.delta ?? c.message ?? {}
++        if (typeof part.content === 'string' && part.content) { out.text += part.content; onText?.(part.content, out.text) }
++        if (Array.isArray(part.tool_calls)) part.tool_calls.forEach((t, i) => { const at = t?.index ?? i, call = calls.get(at) ?? { id: '', name: '', raw: '' }; if (typeof t?.id === 'string' && t.id) call.id = t.id; call.name += t?.function?.name ?? ''; call.raw += t?.function?.arguments ?? ''; calls.set(at, call) })
++        if (typeof c.finish_reason === 'string') { out.finish = c.finish_reason; ended = true; if (c.finish_reason === 'error') throw new Fault('down', 'The model stopped with a fault') }
++    }
++    const line = l => { l = l.trim(); if (!l.startsWith('data:')) return; l = l.slice(5).trim(); if (l === '[DONE]') { whole = true; return } let j; try { j = JSON.parse(l) } catch { throw new Fault('answer', 'A part of the answer cannot be read') } take(j) }          // a line that starts with ':' only says that somebody is still there
++    if (signal?.aborted) stop(); else signal?.addEventListener('abort', stop, { once: true })
++    try {
++        heard(); const r = await or(ask('/chat/completions', { key, signal: ours.signal, fetch, body: { ...more, model, messages, stream: true, ...tools?.length && { tools }, ...maxTokens && { max_tokens: maxTokens }, ...temperature != null && { temperature } } }))
++        if (r && !/text\/event-stream/i.test(r.headers.get('content-type') ?? '')) { const j = await or(json(r, ours.signal)); if (j) { take(j); whole = true } }
++        else if (r) {
++            reader = r.body.getReader(); const letters = new TextDecoder(); let rest = '', size = 0
++            while (!whole) {
++                const got = await or(reader.read().catch(() => { throw new Fault('cut', 'The connection broke in the middle of the answer') })); if (!got) break
++                heard(); if (!got.done && (size += got.value.length) > MOST) throw new Fault('answer', 'The answer is too large'); rest += got.done ? letters.decode() : letters.decode(got.value, { stream: true })
++                const lines = rest.split('\n'); rest = lines.pop(); for (const l of lines) { if (ours.signal.aborted) break; line(l) }          // after a stop nothing more comes, also when it is here already
++                if (got.done) { if (rest.trim()) try { line(rest) } catch (e) { if (e.code !== 'answer') throw e } break }          // the last line may come without its end; half a line is a cut, below
++            }
++            if (!ours.signal.aborted && !whole && !ended) throw new Fault('cut', 'The answer stopped in the middle')
++        }
++        if (late) throw new Fault('late', 'OpenRouter did not answer in time')
++    } catch (e) { if (!(e instanceof Fault)) throw e; e.cost = out.cost; e.id = out.id; if (!out.text) throw e; out.fault = e } finally { clearTimeout(timer); signal?.removeEventListener('abort', stop); reader?.cancel().catch(() => {}); stop() }
++    out.stopped = !late && !out.fault && !!signal?.aborted && !whole
++    if (!out.stopped && !out.fault && (out.finish === 'tool_calls' || out.finish === 'stop')) out.calls = [...calls].sort(([a], [b]) => a - b).map(([, c], i) => { let input = null; try { input = JSON.parse(c.raw || '{}') } catch { /* null says it */ } return { id: c.id || `call_${i}`, name: c.name, input: isObject(input) ? input : null, raw: c.raw } }).filter(c => c.name)
++    return out
++}
++
++/** The two messages that go on after a tool: what the model had asked for, and what each tool brought, in the order of the calls. */
++export const after = (answer, brought) => [{ role: 'assistant', content: answer.text, tool_calls: answer.calls.map(c => ({ id: c.id, type: 'function', function: { name: c.name, arguments: c.raw || '{}' } })) }, ...answer.calls.map((c, i) => ({ role: 'tool', tool_call_id: c.id, content: typeof brought[i] === 'string' ? brought[i] : JSON.stringify(brought[i] ?? null) }))]
++
++/** What OpenRouter says about the key itself: { limit, left, resets, ends, used }, in dollars; limit and left are null when the key has no limit, and ends is null when it never ends (or when nothing is said about it). It costs nothing. null when `signal` stopped it. */
++export async function keyInfo({ key, signal, fetch } = {}) {
++    const r = await ask('/key', { key: key ?? null, signal, fetch }), d = r && (await json(r, signal))?.data; if (!r || signal?.aborted) return null; if (!isObject(d)) throw new Fault('answer', 'The answer cannot be read')
++    const number = x => typeof x === 'number' ? x : null, text = x => typeof x === 'string' ? x : null; return { limit: number(d.limit), left: number(d.limit_remaining), resets: text(d.limit_reset), ends: text(d.expires_at), used: number(d.usage) }
++}
++
++/** The models, without a key: [{ id, name, price: { prompt, completion } }], the price in dollars for one token, or null when it is not fixed. null when `signal` stopped it. */
++export async function models({ signal, fetch } = {}) {
++    const r = await ask('/models', { signal, fetch }), d = r && (await json(r, signal))?.data; if (!r || signal?.aborted) return null; if (!Array.isArray(d)) throw new Fault('answer', 'The answer cannot be read')
++    const price = p => { const [prompt, completion] = [p?.prompt, p?.completion].map(x => x === undefined || x === '' ? NaN : Number(x)); return prompt >= 0 && completion >= 0 ? { prompt, completion } : null }
++    return d.filter(m => typeof m?.id === 'string').map(m => ({ id: m.id, name: typeof m.name === 'string' ? m.name : m.id, price: price(m.pricing) }))
++}
++/** Our own reckoning, before OpenRouter has said what it cost: { usd, estimated: true }, or null. Never to be shown as a bill. Pictures, sound and what a provider keeps are not in it. */
++export const estimate = (usage, price) => price && usage && Number.isFinite(usage.prompt_tokens) && Number.isFinite(usage.completion_tokens) ? { usd: usage.prompt_tokens * price.prompt + usage.completion_tokens * price.completion, estimated: true } : null
+diff --git a/site/page.css b/site/page.css
+new file mode 100644
+index 0000000..483a413
+--- /dev/null
++++ b/site/page.css
+@@ -0,0 +1,12 @@
++:root{color-scheme:light dark;--bg:#fbfaf8;--card:#fff;--fg:#1c1b19;--low:#5b5954;--line:#d9d6cf;--act:#0b5cad;--on:#fff}
++@media (prefers-color-scheme:dark){:root{--bg:#151514;--card:#1e1e1c;--fg:#eeece7;--low:#aeaba4;--line:#3a3935;--act:#7ab8ff;--on:#10151b}}
++*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.06rem/1.55 system-ui,sans-serif}main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem}
++h1,label,button,article{overflow-wrap:anywhere}button{max-width:100%}h1{font-size:min(1.7rem,11vw);line-height:1.2;margin:.2rem 0 1rem}p{margin:.5rem 0;overflow-wrap:anywhere}.small{color:var(--low);font-size:.9rem}a{color:var(--act)}
++section{margin:1rem 0}#door,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem}.box{margin-bottom:.8rem}
++label{display:block;font-weight:600;margin:.4rem 0 .2rem}input,select,textarea{width:100%;min-height:44px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--low);border-radius:8px;padding:.5rem .6rem}textarea{resize:vertical}
++.row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.5rem 0}.row>p{margin:0;flex:1 1 14rem}
++button{min-height:44px;font:inherit;font-weight:600;border-radius:8px;padding:.4rem 1rem;border:1px solid var(--act);background:transparent;color:var(--act);cursor:pointer}button.main{background:var(--act);color:var(--on)}button:disabled{opacity:.6;cursor:default}
++:focus-visible{outline:3px solid var(--act);outline-offset:2px}article{border-top:1px solid var(--line);padding:.6rem 0}.asked{font-weight:600}.asked,.text{white-space:pre-wrap}.note:empty{display:none}.note{border-left:4px solid var(--act);padding-left:.7rem}footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:.6rem}
++fieldset{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0;padding:.4rem 1rem 1rem;min-width:0}legend{font-weight:600;padding:0 .3rem}
++.model{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;margin:0;padding:.6rem 0;border-bottom:1px solid var(--line);cursor:pointer}.model input{width:1.3rem;min-height:1.3rem;flex:none;margin:.15rem 0 0}.model span,.model small{display:block}.model small{color:var(--low);font-size:.9rem}#pick .box{margin:0}
++#line{margin-bottom:1rem}@media (max-width:30rem){.row:has(>.plain:last-child){flex-wrap:nowrap}.row>p+.plain{flex:none;overflow-wrap:normal;border:0;padding:.4rem 0;text-decoration:underline}.row>p{flex-basis:auto}}
+diff --git a/site/page.mjs b/site/page.mjs
+new file mode 100644
+index 0000000..626b48d
+--- /dev/null
++++ b/site/page.mjs
+@@ -0,0 +1,93 @@
++/* page.mjs: sign in at OpenRouter, choose a model, ask. No server of ours, no storage, no script of others.
++ *
++ * The key is in `key` below and nowhere else: not in an element, an address, a storage or a log. It goes with Disconnect, and with the page.
++ * What a model writes, and the names in the lists, are shown with textContent alone. */
++import { chat, keyInfo } from './openrouter.mjs'
++import { signIn, manageAt, stop as noSignIn } from './signin.mjs'
++import { offers } from './list.mjs'
++import { look } from './look.mjs'
++const LIMIT = '1', ENDS = '1-day', LONG = 4000, OLD = 10 * 60e3          // dollars; how long the key lives; the most tokens of an answer; after so long the list is read again
++const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = '') => el('button', { type: 'button', textContent: text, onclick, className })
++const away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' }), money = usd => `$${usd >= 0.1 ? usd.toFixed(2) : usd.toFixed(4)}`, million = usd => `$${(Math.round(usd * 1e9) / 1e3).toFixed(3).replace(/0$/, '')}`
++/** In words that say something: a hundredth of a cent does not. */
++const cents = usd => usd < 0.01 ? 'less than 1 cent' : usd < 1 ? `about ${Math.ceil(usd * 100)} cents` : `about ${money(usd)}`
++const SAYS = { key: 'OpenRouter does not accept the key any more. It may have ended. Sign in again.', credit: 'The limit of this key is used, or there is no credit left in your account.', refused: 'OpenRouter refused this question.', request: 'OpenRouter could not take this question for this model. Try another model.', rate: 'Too many questions just now. Wait a little, and ask again.', late: 'No answer came in time.', down: 'The model did not work just now. Try again, or another model.', network: 'OpenRouter could not be reached.', cut: 'The answer broke off in the middle.', answer: 'The answer could not be read.' }
++const says = e => SAYS[e?.code] ?? 'Something went wrong in this page. Nothing more is sent.'
++const HIDES = { key: 'a key', link: 'a link with a secret in it', words: 'the words of a backup', password: 'a password' }
++
++let key = null, info = null, manage = null, spent = 0, unsure = false, list = [], read = 0, model = null, turns = [], busy = null
++
++const top = el('header', {}, p('An unofficial page. Not made or endorsed by OpenRouter.', 'small'), el('h1', { textContent: 'Chat on your own OpenRouter account' }))
++const door = el('section', { id: 'door' }), pick = el('section', { id: 'pick' }), log = el('section', { id: 'log', ariaLabel: 'The chat' }), foot = el('section', { id: 'foot' }), note = p('', 'note'); note.setAttribute('role', 'status')
++const tell = text => { note.textContent = text }
++
++// --- the key ---------------------------------------------------------------------
++function forget() { noSignIn(); busy?.abort(); key = info = null; spent = 0; unsure = false }
++function drawDoor(after = []) {
++    if (key) {
++        const left = info.left === null ? null : Math.max(0, info.left - spent)
++        return door.replaceChildren(el('div', { className: 'row' }, el('p', {}, el('strong', { textContent: 'Signed in. ' }), `Left on this key: ${unsure ? 'at most ' : ''}${money(left ?? info.limit)} of ${money(info.limit)}. It ends ${new Date(info.ends).toLocaleString('en-GB', { dateStyle: 'long', timeStyle: 'short' })}.`), button('Disconnect', () => { const at = manage; forget(); drawDoor([gone(at)]); drawFoot(); door.querySelector('button').focus() }, 'plain')))
++    }
++    door.replaceChildren(...after, p('You pay, from your own credit at OpenRouter. Nothing is paid to us.'),
++        p(`OpenRouter makes a key for this page. We ask for a limit of $${LIMIT} and an end after one day. You can change both in their window. A key with no limit or no end is not taken here.`),
++        el('div', { className: 'row' }, button('Sign in with OpenRouter', enter, 'main')), p('The key stays in the memory of this page. When you close or reload the page it is gone, and you sign in again.', 'small'))
++}
++const gone = at => { const b = el('div', { className: 'box' }, p('This page has forgotten the key. It still exists at OpenRouter until it ends.')); if (at) b.append(el('p', {}, away('End it now at OpenRouter', at))); return b }
++async function enter(e) {
++    const b = e.currentTarget; b.disabled = true; tell('Waiting for the window of OpenRouter…')
++    try {
++        const got = await signIn({ limit: LIMIT, ends: ENDS, label: 'Chat page' }); if (!got) return tell('Not signed in. The window was closed.')
++        manage = await manageAt(got); let i; try { i = await keyInfo({ key: got }) } catch (x) { drawDoor([el('div', { className: 'box' }, p('OpenRouter made a key, but did not say what limit it has. So this page did not take it.'), el('p', {}, away('Look at the key at OpenRouter', manage)))]); return tell(says(x)) }
++        const ends = Date.parse(i?.ends)
++        if (!(i?.limit > 0) || !(ends > Date.now())) { drawDoor([el('div', { className: 'box' }, p(`This key has no ${!(i?.limit > 0) ? 'limit' : 'end that lies ahead'}, so this page did not take it. Sign in again, and leave the limit and the end as they are.`), el('p', {}, away('End that key at OpenRouter', manage)))]); return tell('') }
++        key = got; info = { ...i, ends }; spent = 0; unsure = false; tell(''); drawDoor(); drawFoot(); foot.querySelector('textarea')?.focus()
++    } catch (x) { tell(x?.message === 'The browser did not open the window' ? 'The browser did not open the window. Allow windows for this page, and press again.' : says(x)) } finally { b.disabled = false }
++}
++
++// --- the models ------------------------------------------------------------------
++const same = (a, b) => a.id === b.id && a.at === b.at, prices = o => `${million(o.price.prompt)} in, ${million(o.price.completion)} out`
++async function load() { list = await offers(); read = Date.now() }
++/** One line with the model that is chosen, or with `change` all that we offer. */
++function drawPick(change = false) {
++    if (!list.length) return pick.replaceChildren(p('None of our models has a provider that keeps nothing just now, by the list of OpenRouter. So no question can be asked.'), button('Read the list again', start))
++    if (model && !change) return pick.replaceChildren(el('div', { className: 'box row' }, el('p', { id: 'chosen' }, el('strong', { textContent: model.name }), `, run by ${model.who}. ${prices(model)}, for a million tokens.`), button('Change', () => { if (busy) return; drawPick(true); pick.querySelector('input:checked, input').focus() }, 'plain')))
++    const take = () => { model = list[Number(pick.querySelector('input:checked')?.value ?? 0)]; drawPick(); drawFoot(); (foot.querySelector('textarea') ?? pick.querySelector('button')).focus() }
++    pick.replaceChildren(el('fieldset', {}, el('legend', { textContent: 'Which model?' }), ...list.map((o, n) => el('label', { className: 'model' }, el('input', { type: 'radio', name: 'model', value: String(n), checked: !!model && same(o, model) }), el('span', {}, el('strong', { textContent: o.name }), el('span', { textContent: o.why }), el('small', { textContent: `Made by ${o.maker}, run by ${o.who} · ${prices(o)}` })))),
++        p('We chose these. Each is run by a company that keeps nothing of what you ask, by the public list of OpenRouter. Prices are for a million tokens.', 'small'), button('Use this one', take, 'main')))
++}
++async function start() { pick.replaceChildren(p('Reading prices from OpenRouter…')); try { await load(); model = list.find(o => model && same(o, model)) ?? list[0] ?? null; drawPick(); drawFoot() } catch (e) { pick.replaceChildren(p(says(e)), button('Read the list again', start)) } }
++
++// --- the chat --------------------------------------------------------------------
++const history = () => turns.flatMap(t => [{ role: 'user', content: t.asked }, { role: 'assistant', content: t.text }])
++/** A guess before it is asked: three signs for a token, and an answer as long as it may be. */
++const most = text => { const signs = history().reduce((n, m) => n + m.content.length, text.length); return (signs / 3 + 50) * model.price.prompt + LONG * model.price.completion }
++function drawFoot() {
++    const before = foot.querySelector('textarea')?.value ?? ''; if (!key || !model) return foot.replaceChildren(p(key ? 'Without a model no question can be asked.' : 'Sign in, and then you can ask.', 'small'))
++    const box = el('textarea', { id: 'ask', rows: 3, value: before, oninput: () => cost(), onkeydown: e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!busy) send() } } }), go = button('Ask', () => busy ? busy.abort() : send(), 'main'), about = p('', 'small'); about.id = 'most'; go.id = 'go'; if (busy) go.textContent = 'Stop'
++    const cost = () => { about.textContent = `At the most this question costs ${cents(most(box.value))}.${turns.length ? ' The chat above goes along again.' : ''}` }; cost()
++    const line = p(`What you write goes to OpenRouter and to ${model.who}, which runs this model. Never write a password, a key or somebody's private details.`); line.id = 'line'; box.setAttribute('aria-describedby', 'line most')
++    foot.replaceChildren(line, el('label', { htmlFor: 'ask', textContent: 'Your question' }), box, el('div', { className: 'row' }, go, ...turns.length ? [button('New chat', () => { if (busy) return; turns = []; log.replaceChildren(); drawFoot(); foot.querySelector('textarea').focus() }, 'plain')] : [], about))
++}
++async function send() {
++    const box = foot.querySelector('textarea'), asked = box.value.trim(), with_ = model; if (!asked || busy || !key) return
++    const kind = look(asked); if (kind) return tell(`This looks like ${HIDES[kind] ?? 'a secret'}. It was not sent. Take it out, and ask again.`)
++    busy = new AbortController(); const mine = busy, answer = p('', 'text'), low = p('', 'small'), turn = el('article', {}, p(asked, 'asked'), answer, low); tell('')
++    let sent = false; try {
++        if (Date.now() - read > OLD) { await load(); if (!list.some(o => same(o, with_))) { model = list[0] ?? null; drawPick(); return tell(`${with_.who} is not on the list any more as one that keeps nothing. The question was not sent.`) } } if (mine.signal.aborted || !key) return
++        log.append(turn); box.value = ''; foot.querySelector('#go').textContent = 'Stop'; low.textContent = 'Waiting for the answer…'; turn.scrollIntoView({ block: 'nearest' }); sent = true
++        const a = await chat({ key, model: with_.id, messages: [...history(), { role: 'user', content: asked }], maxTokens: LONG, signal: mine.signal, more: { provider: { only: [with_.at], data_collection: 'deny', zdr: true } }, onText: (_, all) => { answer.textContent = all; low.textContent = '' } })
++        if (key) { spent += a.cost?.usd ?? 0; unsure ||= !a.cost } const paid = a.cost ? `Cost: ${money(a.cost.usd)}.` : 'What it cost is not known.'
++        low.textContent = `${with_.name}, ${with_.who}. ${paid}${a.stopped ? ' You stopped it. Some providers go on, and charge for the whole answer.' : a.fault ? ` ${says(a.fault)}` : a.finish === 'length' ? ' It was cut here, because it is long.' : !a.text ? ' No words came.' : ''}`
++        if (a.text) turns.push({ asked, text: a.text })
++    } catch (e) {
++        if (key) { spent += e?.cost?.usd ?? 0; if (sent && !e?.cost && ['late', 'cut', 'answer', 'down'].includes(e?.code)) unsure = true } if (sent) { low.textContent = says(e); answer.remove(); box.value ||= asked } else tell(says(e)); if (e?.code === 'key' && key) { const at = manage; forget(); drawDoor([gone(at)]) }
++    } finally { if (busy === mine) busy = null; if (key) drawDoor(); drawFoot(); if (key && sent) foot.querySelector('textarea')?.focus({ preventScroll: true }) }
++}
++
++// --- begin -----------------------------------------------------------------------
++if (window.top !== window) document.body.replaceChildren(el('main', {}, p('This page works only in a tab of its own.'), el('p', {}, away('Open it in a tab', `${location.origin}/`))))
++else {
++    addEventListener('pagehide', forget); addEventListener('pageshow', e => { if (e.persisted) { drawDoor(); drawFoot() } })
++    document.body.replaceChildren(el('main', {}, top, door, pick, log, note, foot, el('footer', {}, p('No server of ours stands between you and OpenRouter: your browser asks it directly. We count nothing and keep nothing.', 'small'), el('p', { className: 'small' }, away('What OpenRouter keeps', 'https://openrouter.ai/docs/guides/privacy/data-collection'), ' · ', away('Your keys at OpenRouter', 'https://openrouter.ai/keys')))))
++    drawDoor(); drawFoot(); start()
++}
+diff --git a/site/robots.txt b/site/robots.txt
+new file mode 100644
+index 0000000..c2a49f4
+--- /dev/null
++++ b/site/robots.txt
+@@ -0,0 +1,2 @@
++User-agent: *
++Allow: /
+diff --git a/site/signin.mjs b/site/signin.mjs
+new file mode 100644
+index 0000000..68c052c
+--- /dev/null
++++ b/site/signin.mjs
+@@ -0,0 +1,25 @@
++/* signin.mjs: a key of the person, from the sign-in of OpenRouter: https://openrouter.ai/docs/guides/overview/auth/oauth. After Ask Send v0.1.3, by cl-1.send.llm; what is different: the key is given back and kept nowhere.
++ *
++ * The verifier never leaves the memory of this file. The window of the sign-in comes back to /back.html, which hands the code over inside this address (BroadcastChannel);
++ * it is taken only with the state of the sign-in that is open, once, and changed for a key with the verifier. */
++import { HOST, Fault } from './openrouter.mjs'
++const b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), fresh = () => b64(crypto.getRandomValues(new Uint8Array(32)))
++let open = null
++export const stop = () => { open?.end(); open = null }
++
++/** Opens the window of OpenRouter, at a press. It answers with the key, with null when the person closed the window, and throws a Fault. limit in dollars; the person can change it and the end there. */
++export async function signIn({ limit, ends, label }) {
++    stop(); const win = window.open('', '_blank', 'popup,width=520,height=760'); if (!win) throw new Fault('network', 'The browser did not open the window')          // at once, or the browser thinks that nobody pressed
++    const verifier = fresh(), state = fresh(), way = new BroadcastChannel('chat-back'); let look, mine
++    try {
++        const code = await new Promise((ok, no) => {
++            mine = open = { end: () => ok(null) }; way.onmessage = ({ data: m }) => { if (m && typeof m === 'object' && m.state === state && typeof m.code === 'string' && /^[\w.~-]{4,512}$/.test(m.code)) ok(m.code) }
++            look = setInterval(() => { if (win.closed) setTimeout(() => ok(null), 1500) }, 500)
++            crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)).then(h => { win.location.replace(`https://openrouter.ai/auth?${new URLSearchParams({ callback_url: `${location.origin}/back.html`, code_challenge: b64(h), code_challenge_method: 'S256', key_label: label, limit, expiration: ends, state })}`) }).catch(no)
++        }); if (!code) return null
++        let r; try { r = await fetch(`${HOST}/auth/keys`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, code_verifier: verifier, code_challenge_method: 'S256' }), credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer' }) } catch { throw new Fault('network', 'OpenRouter could not be reached') }
++        let key; try { key = (await r.json()).key } catch { /* below */ } if (!r.ok || typeof key !== 'string' || !/^[\x21-\x7e]{8,512}$/.test(key)) throw new Fault('key', 'OpenRouter gave no key', { status: r.status }); return key
++    } finally { clearInterval(look); way.close(); if (open === mine) open = null }
++}
++/** The page at OpenRouter where the owner changes or ends this key. It has a hash of the key and not the key, and opens only for the owner. */
++export async function manageAt(key) { const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key)); return `https://openrouter.ai/keys/${[...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('')}` }
+diff --git a/site/version.json b/site/version.json
+new file mode 100644
+index 0000000..bcdef7d
+--- /dev/null
++++ b/site/version.json
+@@ -0,0 +1 @@
++{"version": "v0.1.1"}
+diff --git a/tests/page.test.mjs b/tests/page.test.mjs
+new file mode 100644
+index 0000000..d784148
+--- /dev/null
++++ b/tests/page.test.mjs
+@@ -0,0 +1,90 @@
++// node --test tests/page.test.mjs: the page in Chromium with a made-up OpenRouter. Nothing leaves this machine, and there is no real key and no real model.
++import test, { before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { createHash } from 'node:crypto'
++import { readFileSync, existsSync } from 'node:fs'
++import { createRequire } from 'node:module'
++import { offers, OURS } from '../site/list.mjs'
++const { chromium } = createRequire(import.meta.url)('playwright')
++const HERE = 'https://chat.example', SITE = new URL('../site/', import.meta.url), KEY = 'sk-or-' + 'made-up-for-a-test-0001', TYPES = { html: 'text/html', mjs: 'text/javascript', css: 'text/css', json: 'application/json' }, HASH = createHash('sha256').update(KEY).digest('hex')
++let browser; before(async () => { browser = await chromium.launch() }); after(() => browser.close())
++const sse = (...list) => list.map(o => `data: ${JSON.stringify(o)}\n\n`).join('') + 'data: [DONE]\n\n', words = (content, cost = 0.0012, finish_reason = 'stop') => sse({ choices: [{ delta: { content } }] }, { choices: [{ delta: {}, finish_reason }], usage: { cost } })
++// The tests know the models of the page only by their place in OURS, so that the choice can change without them.
++const [ONE, TWO] = OURS, route = (m, tail = '', more = {}) => ({ model_id: m.id, tag: m.at + tail, provider_name: m.who, pricing: { prompt: '0.000001', completion: '0.000004' }, safety_retention: false, ...more }), ROUTES = [route(ONE), route(ONE, '/fast', { pricing: { prompt: '0.000003', completion: '0.000002' } }), ...OURS.slice(1).map(m => route(m))]
++const day = () => new Date(Date.now() + 864e5).toISOString()
++
++async function open({ info = { limit: 1, limit_remaining: 1, expires_at: day() }, answers = [words('Hello.')], routes = ROUTES, framed = false, width = 1000, scheme = 'light', auth = 'yes', keys = 200 } = {}) {
++    const context = await browser.newContext({ viewport: { width, height: 800 }, colorScheme: scheme }), asked = [], faults = [], state = { routes, info }
++    await context.route('**/*', async r => {
++        const q = r.request(), u = new URL(q.url()), cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'authorization, content-type' }; if (q.method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors })
++        if (u.origin === HERE) { const f = new URL('.' + (u.pathname === '/' ? '/index.html' : u.pathname), SITE); return existsSync(f) ? r.fulfill({ contentType: TYPES[f.pathname.split('.').at(-1)] ?? 'text/plain', body: readFileSync(f) }) : r.fulfill({ status: 404, body: '' }) }
++        if (u.origin === 'https://other.example') return r.fulfill({ contentType: 'text/html', body: `<iframe src="${HERE}/" width=800 height=600></iframe>` })
++        asked.push({ url: u.href, headers: q.headers(), body: q.postDataJSON?.() ?? null })
++        if (u.pathname === '/auth') return r.fulfill({ contentType: 'text/html', body: auth === 'yes' ? `<script>location.replace('${u.searchParams.get('callback_url')}?code=abcd1234&state=${encodeURIComponent(u.searchParams.get('state'))}')</script>` : auth === 'forged' ? `<script>location.replace('${HERE}/back.html?code=abcd1234&state=other')</script>` : '<title>made-up sign-in</title>' })
++        if (u.pathname === '/api/v1/endpoints/zdr') return state.routes ? r.fulfill({ headers: cors, json: { data: state.routes } }) : r.fulfill({ status: 500, headers: cors, body: '' })
++        if (u.pathname === '/api/v1/auth/keys') return r.fulfill({ status: keys, headers: cors, json: { key: KEY } }); if (u.pathname === '/api/v1/key') return state.info ? r.fulfill({ headers: cors, json: { data: state.info } }) : r.fulfill({ status: 500, headers: cors, json: {} })
++        if (u.pathname === '/api/v1/chat/completions') { const n = asked.filter(a => a.url.endsWith('completions')).length, x = answers[Math.min(n, answers.length) - 1]; if (x === 'wait') return; if (typeof x === 'number') return r.fulfill({ status: x, headers: cors, json: { error: { code: x, message: `no ${KEY}` } } }); return r.fulfill({ headers: { ...cors, 'content-type': 'text/event-stream' }, body: x }) }
++        return r.abort()
++    })
++    const page = await context.newPage(); page.on('pageerror', e => faults.push(String(e))); page.on('console', m => { if (m.type() === 'error' && !/status of [45]/.test(m.text())) faults.push(m.text()) }); await page.goto(framed ? 'https://other.example/' : `${HERE}/`)
++    const chats = () => asked.filter(a => a.url.endsWith('completions')), enter = async () => { await page.getByRole('button', { name: 'Sign in with OpenRouter' }).click(); await page.getByText('Signed in.').waitFor() }, choose = async m => { await page.getByRole('button', { name: 'Change' }).click(); await page.getByRole('radio', { name: m.name }).check(); await page.getByRole('button', { name: 'Use this one' }).click() }, ask = async t => { await page.locator('#ask').fill(t); await page.locator('#ask').press('Enter') }
++    return { context, page, asked, chats, faults, state, enter, choose, ask, ready: enter, text: () => page.locator('body').innerText(), done: n => page.waitForFunction(n => document.querySelectorAll('article').length === n && document.querySelector('#go')?.textContent === 'Ask', n), end: () => context.close() }
++}
++const everywhere = page => page.evaluate(() => document.documentElement.outerHTML + JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie, location.href, [...document.querySelectorAll('input,textarea')].map(x => x.value)]))
++
++test('our list: each has what a person reads, and is offered only when each route of its provider keeps nothing, at the dearest price', async () => {
++    for (const m of OURS) for (const k of ['id', 'at', 'name', 'maker', 'who', 'why']) assert.ok(typeof m[k] === 'string' && m[k], `${m.id} ${k}`); assert.equal(new Set(OURS.map(m => m.id)).size, OURS.length)
++    const get = data => async () => Response.json({ data }), ids = async r => (await offers({ fetch: get(r) })).map(o => o.id); assert.deepEqual(await ids(ROUTES), OURS.map(m => m.id))
++    for (const r of [ROUTES, [...ROUTES].reverse()]) assert.deepEqual((await offers({ fetch: get(r) }))[0].price, { prompt: 0.000003, completion: 0.000004 })
++    for (const bad of [{ safety_retention: true }, { safety_retention: undefined }, { pricing: {} }, { pricing: { prompt: '-1', completion: '1' } }, { pricing: { prompt: '0', completion: '0' } }]) assert.deepEqual(await ids([route(ONE), route(ONE, '/x', bad), route(TWO)]), [TWO.id], JSON.stringify(bad))
++    assert.deepEqual(await ids([{ ...route(ONE), tag: 'other' }, { ...route(TWO), model_id: 'x/y' }, null]), []); for (const f of [get(null), async () => { throw new Error('x') }, async () => new Response('no', { status: 500 })]) await assert.rejects(offers({ fetch: f }), { code: 'network' })
++})
++test('before anything: unofficial, who pays, the limit and the end; and no question can be asked', async () => {
++    const v = await open(); await v.page.locator('#chosen').waitFor(); const t = await v.text(); assert.match(t, /unofficial page[^]*You pay, from your own credit[^]*limit of \$1 and an end after one day/); assert.equal(await v.page.locator('textarea').count(), 0)
++     assert.match(await v.text(), new RegExp(`${ONE.name}, run by ${ONE.who}`)); assert.match(await v.text(), /\$3\.00 in, \$4\.00 out, for a million tokens/); assert.ok(v.asked.every(a => !a.headers.authorization)); assert.deepEqual(v.faults, []); await v.end()
++})
++test('sign in, ask, and ask again: what goes out, to whom, and what it cost', async () => {
++    const v = await open({ answers: [words('Hello.', 0.25), words('Again.', 0.5)] }); await v.ready(); const q = new URL(v.asked.find(a => a.url.includes('/auth?')).url).searchParams
++    assert.deepEqual([q.get('limit'), q.get('expiration'), q.get('callback_url'), q.get('code_challenge_method')], ['1', '1-day', `${HERE}/back.html`, 'S256']); const x = v.asked.find(a => a.url.endsWith('/auth/keys')).body; assert.equal(createHash('sha256').update(x.code_verifier).digest('base64url'), q.get('code_challenge'))
++    assert.match(await v.page.locator('#line').innerText(), new RegExp(`goes to OpenRouter and to ${ONE.who}, which runs this model\\. Never write a password`)); assert.match(await v.page.locator('#most').innerText(), /^At the most this question costs about 2 cents\./); assert.equal(v.chats().length, 0)
++    await v.ask('first?'); await v.done(1); assert.match(await v.text(), new RegExp(`first\\?\\s+Hello\\.\\s+${ONE.name}, ${ONE.who}\\. Cost: \\$0\\.25\\.`)); assert.match(await v.page.locator('#door').innerText(), /\$0\.75 of \$1\.00/); await v.ask('second?'); await v.done(2)
++    const [a, b] = v.chats().map(c => c.body); assert.deepEqual(a.provider, { only: [ONE.at], data_collection: 'deny', zdr: true }); assert.equal(a.model, ONE.id); assert.equal(a.max_tokens, 4000); assert.deepEqual(a.messages, [{ role: 'user', content: 'first?' }]); assert.deepEqual(b.messages.map(m => m.content), ['first?', 'Hello.', 'second?'])
++    assert.match(await v.page.locator('#door').innerText(), /\$0\.25 of/); assert.deepEqual([...new Set(v.asked.map(a => new URL(a.url).origin))], ['https://openrouter.ai']); await v.page.getByRole('button', { name: 'New chat' }).click(); await v.ask('third?'); await v.done(1); assert.equal(v.chats()[2].body.messages.length, 1); assert.deepEqual(v.faults, []); await v.end()
++})
++test('the key is in no element, address or storage; Disconnect forgets it and shows where to end it', async () => {
++    const v = await open(); await v.ready(); await v.ask('hi?'); await v.done(1); assert.ok(!(await everywhere(v.page)).includes(KEY)); await v.page.getByRole('button', { name: 'Disconnect' }).click()
++    assert.equal(await v.page.getByRole('link', { name: 'End it now at OpenRouter' }).getAttribute('href'), `https://openrouter.ai/keys/${HASH}`); assert.equal(await v.page.locator('textarea').count(), 0); const n = v.asked.length; await v.page.waitForTimeout(200); assert.equal(v.asked.length, n)
++    await v.enter(); await v.page.reload(); await v.page.getByRole('button', { name: 'Sign in with OpenRouter' }).waitFor(); assert.ok(!(await everywhere(v.page)).includes(KEY)); await v.end()
++})
++test('a key with no limit or no end is not taken', async () => {
++    for (const [info, why] of [[{ limit: null, expires_at: day() }, /no limit/], [{ limit: 1, limit_remaining: 1, expires_at: null }, /no end/], [{ limit: 1, expires_at: '2020-01-01T00:00:00Z' }, /no end/], [null, /did not say what limit/]]) { const v = await open({ info }); v.state.info = info;  await v.page.getByRole('button', { name: 'Sign in with OpenRouter' }).click(); await v.page.locator('#door .box').waitFor(); assert.match(await v.text(), why); assert.equal(await v.page.locator(`#door a[href="https://openrouter.ai/keys/${HASH}"]`).count(), 1); assert.equal(await v.page.locator('textarea').count(), 0); assert.ok(!(await everywhere(v.page)).includes(KEY)); await v.end() }
++})
++test('a code of another sign-in is not taken, nor a refused one, nor a closed window', async () => {
++    const f = await open({ auth: 'forged' }); await f.page.getByRole('button', { name: 'Sign in with OpenRouter' }).click(); await f.page.getByText('Not signed in. The window was closed.').waitFor(); assert.ok(!f.asked.some(a => a.url.endsWith('/auth/keys'))); await f.end()
++    const r = await open({ keys: 403 }); await r.page.getByRole('button', { name: 'Sign in with OpenRouter' }).click(); await r.page.locator('.note:not(:empty)', { hasText: 'Sign in again' }).waitFor(); await r.end()
++})
++test('something like a secret does not leave', async () => { const v = await open(); await v.ready(); await v.ask('is ' + 'sk-or-' + 'v1-0123456789abcdef0123 fine'); await v.page.getByText('looks like a key. It was not sent').waitFor(); assert.equal(v.chats().length, 0); await v.end() })
++test('what a model writes is text', async () => {
++    const bad = '<img src=https://other.example/x.png onerror=alert(1)> [press](https://other.example/) <script>x=1</script>', v = await open({ answers: [words(bad)] }); await v.enter();  await v.ask('what?'); await v.done(1); assert.ok((await v.page.locator('.text').innerText()).includes('<img src='))
++    assert.deepEqual(await v.page.evaluate(() => [document.querySelectorAll('img, iframe, form, article a, #pick a, #door img').length, globalThis.x]), [0, undefined]); assert.deepEqual(v.faults, []); await v.end()
++})
++test('Stop, faults, a cut answer and a key that ended are said, and a question that failed is not lost', async () => {
++    const s = await open({ answers: ['wait'] }); await s.ready(); await s.ask('long?'); await s.page.getByRole('button', { name: 'Stop' }).click(); await s.done(1); assert.match(await s.text(), /What it cost is not known\. You stopped it/); assert.match(await s.page.locator('#door').innerText(), /at most/); await s.end()
++    const c = await open({ answers: [words('half', 0.01, 'length'), 429, 402, 401] }); await c.ready(); await c.ask('a?'); await c.done(1); assert.match(await c.text(), /It was cut here/)
++    await c.ask('b?'); await c.done(2); assert.match(await c.text(), /Too many questions/); assert.equal(await c.page.locator('#ask').inputValue(), 'b?'); await c.ask('c?'); await c.done(3); assert.match(await c.text(), /limit of this key is used/); assert.deepEqual(c.chats()[2].body.messages.map(m => m.content), ['a?', 'half', 'c?'])
++    await c.ask('d?'); await c.page.getByText('This page has forgotten the key').waitFor(); assert.ok(!(await everywhere(c.page)).includes(KEY)); assert.deepEqual(c.faults, []); await c.end()
++})
++test('an old list is read again before a question, and a provider that is gone gets none', async () => {
++    const v = await open(); await v.page.clock.install(); await v.page.reload(); await v.ready(); v.state.routes = [route(ONE, '', { safety_retention: true }), route(TWO)]; await v.page.clock.fastForward(11 * 60e3); await v.ask('still?'); await v.page.getByText('not on the list any more').waitFor(); assert.equal(v.chats().length, 0); assert.match(await v.page.locator('#chosen').innerText(), new RegExp(`^${TWO.name}`)); assert.equal(await v.page.locator('#ask').inputValue(), 'still?'); await v.end()
++})
++test('no list: nothing is offered, and it can be read again', async () => { const v = await open({ routes: null }); await v.page.getByText('could not be reached').waitFor(); assert.equal(await v.page.locator('#chosen').count(), 0); v.state.routes = ROUTES; await v.page.getByRole('button', { name: 'Read the list again' }).click(); await v.page.locator('#chosen').waitFor(); await v.end() })
++test('in the frame of another site: a link, and nothing else', async () => { const v = await open({ framed: true }), f = v.page.frameLocator('iframe'); await f.getByRole('link', { name: 'Open it in a tab' }).waitFor(); assert.equal(await f.locator('button, input, select, textarea').count(), 0); assert.equal(v.asked.length, 0); await v.end() })
++test('a phone, light and dark, and large text: no sideways scroll', async () => {
++    for (const scheme of ['light', 'dark']) for (const width of [320, 390]) { const v = await open({ width, scheme, answers: [words('w'.repeat(300))] }); await v.ready(); await v.ask('x?'); await v.done(1); for (const size of ['', '200%']) { await v.page.evaluate(s => { document.documentElement.style.setProperty('font-size', s) }, size); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${scheme} ${width} ${size}`); if (!size) assert.ok(await v.page.evaluate(() => [...document.querySelectorAll('button')].every(b => b.getBoundingClientRect().height < 50)), 'no button breaks its word') } await v.end() }
++})
++test('another model: who gets the question changes with it, and nothing changes before the press', async () => {
++    const v = await open(); await v.enter(); await v.page.locator('#ask').fill('kept?'); await v.page.getByRole('button', { name: 'Change' }).click(); assert.equal(await v.page.getByRole('radio').count(), OURS.length); assert.ok(await v.page.getByRole('radio', { name: ONE.name }).isChecked()); const t = await v.page.locator('#pick').innerText(); for (const m of OURS) assert.ok(t.includes(m.name) && t.includes(m.why) && t.includes(`run by ${m.who}`))
++    await v.page.getByRole('radio', { name: TWO.name }).check(); assert.match(await v.page.locator('#line').innerText(), new RegExp(`to ${ONE.who},`)); await v.page.getByRole('button', { name: 'Use this one' }).click(); assert.match(await v.page.locator('#line').innerText(), new RegExp(`to ${TWO.who},`)); assert.equal(await v.page.locator('#ask').inputValue(), 'kept?')
++    await v.page.locator('#ask').press('Enter'); await v.done(1); assert.deepEqual([v.chats()[0].body.model, v.chats()[0].body.provider.only], [TWO.id, [TWO.at]]); assert.deepEqual(v.faults, []); await v.end()
++})
++test('none of ours may be offered: it is said, and nothing can be asked', async () => { const v = await open({ routes: [] }); await v.enter(); assert.match(await v.text(), /None of our models[^]*Without a model/); assert.equal(await v.page.locator('textarea').count(), 0); await v.end() })
+diff --git a/tools/check.py b/tools/check.py
+new file mode 100644
+index 0000000..9c78fa4
+--- /dev/null
++++ b/tools/check.py
+@@ -0,0 +1,29 @@
++#!/usr/bin/env python3
++"""The gate: python3 tools/check.py. Exactly these files, exactly these policies, and nothing that the policy would have to stop. After the gate of Ask Send, by cl-1.send.llm."""
++import hashlib, json, re, sys
++from pathlib import Path
++SITE = Path(__file__).resolve().parent.parent / 'site'
++FILES = {'.nojekyll', '404.html', 'back.html', 'back.mjs', 'index.html', 'list.mjs', 'look.mjs', 'openrouter.mjs', 'page.css', 'page.mjs', 'robots.txt', 'signin.mjs', 'version.json'}
++POLICY = "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'"
++ASKS = POLICY.replace("style-src 'self'", "style-src 'self'; connect-src https://openrouter.ai")
++SCRIPT = {'index.html': 'page.mjs', 'back.html': 'back.mjs', '404.html': None}
++SAME = {'openrouter.mjs': '4efef6f74734e8d7c8248568475cfcb74b443236b25287107498cb94c6f2366d',          # v0.1.0, Site__Tool__LLM a851c4d
++        'look.mjs': 'dffbf0fafdda5f07eb7a9f4b229551a0dfc967fda912ea70ca9c768002f8b1b1'}          # Ask Send v0.1.3
++NEVER = {r'innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\b|Function\(|createPolicy': ((), 'markup or code from a string'), r'localStorage|sessionStorage|indexedDB|document\.cookie|\bcaches\b|serviceWorker|console\.': ((), 'keeps or tells something'),
++         r'(?<!way\.)postMessage\(': ((), 'speaks with another window'), r'\bfetch\(|XMLHttpRequest|WebSocket|EventSource|sendBeacon|\bimport\(': (('signin.mjs', 'list.mjs'), 'asks for something'), r'window\.open|location\.(?:assign|replace|href)': (('signin.mjs',), 'opens another page'), r'BroadcastChannel': (('signin.mjs', 'back.mjs'), 'speaks with another window')}
++bad = []; have = {str(p.relative_to(SITE)) for p in SITE.rglob('*') if p.is_file() or p.is_symlink()}
++bad += [f'{f}: is not on the list' for f in sorted(have - FILES)] + [f'{f}: is missing' for f in sorted(FILES - have)]
++for f in sorted(have & FILES):
++    text = (SITE / f).read_text(encoding='utf-8')
++    bad += [f'{f}: another address: {a}' for a in re.findall(r'(?:https?:)?//[a-z0-9.-]+\.[a-z]+[^\s"\'`<)]*', text) if not re.match(r'https://openrouter\.ai(?:[/;:]|$)', a)]
++    if f.endswith('.html'):
++        first = re.search(r'<head>\s*<meta charset="utf-8">\s*<meta http-equiv="Content-Security-Policy" content="([^"]*)">', text)
++        if not first or first[1] != (ASKS if f == 'index.html' else POLICY): bad.append(f'{f}: the policy is not the one of tools/check.py, or not at the top')
++        if re.search(r'<style|\sstyle=|\son[a-z]+=|<iframe|<form|<img', text): bad.append(f'{f}: something that belongs in no page here')
++        if re.findall(r'<script[^>]*>', text) != ([f'<script type="module" src="/{SCRIPT[f]}">'] if SCRIPT[f] else []): bad.append(f'{f}: another script')
++    if f in SAME:
++        if hashlib.sha256((SITE / f).read_bytes()).hexdigest() != SAME[f]: bad.append(f'{f}: is not the released file')
++    elif f.endswith('.mjs'): bad += [f'{f}: {why}' for rule, (free, why) in NEVER.items() if f not in free and re.search(rule, text)]
++if not re.fullmatch(r'v\d+\.\d+\.\d+', json.loads((SITE / 'version.json').read_text())['version']): bad.append('version.json: no version')
++for b in bad: print(f'::error::{b}')
++print('gate: ' + ('FAILED' if bad else 'PASSED')); sys.exit(bool(bad))
+-- 
+2.43.0
+

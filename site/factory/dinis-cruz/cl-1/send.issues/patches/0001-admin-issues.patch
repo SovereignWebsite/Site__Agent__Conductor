@@ -1,0 +1,281 @@
+diff --git a/tests/parts.json b/tests/parts.json
+index 8f995d22f..7c5973238 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -129,6 +129,7 @@
+   {"file": "board", "seconds": 41},
+   {"file": "next", "seconds": 30},
+   {"file": "admin", "seconds": 40, "about": "/admin/: the frame, what waits, and the pages that show data (Issues__Send #521)"},
++  {"file": "issues", "seconds": 40, "about": "/admin/issues/: every issue of Send, to search and to follow (Issues__Send #515)"},
+   {"file": "badges", "part": "earn", "seconds": 28},
+   {"file": "badges", "part": "keep", "seconds": 45},
+   {"file": "badges", "part": "looks", "seconds": 16},
+diff --git a/tests/test_issues.mjs b/tests/test_issues.mjs
+new file mode 100644
+index 000000000..a1d430525
+--- /dev/null
++++ b/tests/test_issues.mjs
+@@ -0,0 +1,70 @@
++/* test_issues.mjs: /admin/issues/, every issue of Send, to search and to follow (Issues__Send #515).
++ * Every file here is made up. Nothing is asked of sovereignwebsite.github.io: this machine answers for it. The page is as it is published, with its own policy.
++ *
++ *   node --test tests/test_issues.mjs
++ *
++ * The settings are those of browser.mjs: SEND_API, AXE, SHOTS. */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { WAIT, start, end, visitor, look, go } from './browser.mjs'
++
++const AT = 'https://sovereignwebsite.github.io/Issues__Send/', HUB = 'https://github.com/SovereignWebsite/Issues__Send/issues/'
++const issue = (number, title, more = {}) => ({ number, title, status: 'open', waiting_for: null, labels: [], source: 'folder', ...more })
++const files = () => ({
++    'issues.json': { v: 1, issues: [issue(1, 'The made-up top'), issue(2, 'A made-up middle', { status: 'closed' }), issue(3, 'A made-up leaf', { labels: ['ready', 'next'] }), issue(4, 'Asks for a word', { status: 'waiting', waiting_for: 'Dinis, by voice', labels: ['dinis:voice'] }), issue(5, 'Only on GitHub', { source: 'github' }), issue(30, 'Another leaf', { labels: ['security'] })] },
++    'graph.json': { v: 1, nodes: [], edges: [{ from: 'send-2', verb: 'part-of', to: 'send-1' }, { from: 'send-3', verb: 'part-of', to: 'send-2' }, { from: 'send-30', verb: 'part-of', to: 'send-1' }, { from: 'send-4', verb: 'blocks', to: 'send-3' }, { from: 'send-4', verb: 'part-of', to: 'send-99' }, { from: 'stranger', verb: 'blocks', to: 'send-1' }] },
++    'issues/send-3/issue.json': { description: 'What the leaf is about.' }
++})
++async function open(at = '/admin/issues/', { answer = {}, from = new Date(), ...options } = {}) {
++    const v = await visitor({ server: false, lost: true, ...options }), all = { ...files(), ...answer }; v.read = []
++    await v.context.route('https://sovereignwebsite.github.io/**', r => { const f = r.request().url().replace(AT, ''), x = all[f]; v.read.push(`${r.request().method()} ${f}`); return typeof x === 'object' ? r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*', 'last-modified': from.toUTCString() }, body: JSON.stringify(x) }) : r.fulfill({ status: x ?? 404, headers: { 'access-control-allow-origin': '*' }, body: '' }) })
++    await go(v.page, at); return v
++}
++const seen = page => page.$$eval('.a-row', a => a.map(x => Number(new URL(x.href).searchParams.get('issue')))), press = (page, name) => page.getByRole('button', { name, exact: true }).click()
++
++describe('Issues in Admin', { concurrency: 3 }, () => {
++    before(() => start({ asIs: true }), { timeout: WAIT }); after(end)
++
++    test('the open ones first, the newest at the top; each button has its number and shows those; it reads two files and says from when they are', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); assert.deepEqual(await seen(page), [30, 5, 4, 3, 1]); assert.deepEqual(v.read.sort(), ['GET graph.json', 'GET issues.json'])
++        assert.match(await page.innerText('.a-from'), /^From sovereignwebsite\.github\.io, not signed yet\. Comments and later changes are on GitHub\.$/); assert.match(await page.innerText('#i-line'), /^5 open, 1 marked for you\. As of \d+ \w+ at \d\d:\d\d UTC$/); assert.equal(await page.locator('.a-old').count(), 0)
++        for (const [name, want] of [['Marked for you 1', [4]], ['Ready 1', [3]], ['Next 1', [3]], ['Closed 1', [2]], ['All 6', [30, 5, 4, 3, 2, 1]], ['Open 5', [30, 5, 4, 3, 1]]]) { await press(page, name); assert.deepEqual(await seen(page), want, name); assert.equal(await page.getByRole('button', { name, exact: true }).getAttribute('aria-pressed'), 'true') }
++        assert.equal(await page.locator('.a-choice').first().locator('[aria-pressed=true]').count(), 1); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a search takes every word, a number finds a closed one too, and nothing found says what to do', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); const find = async (x, want, count) => { await page.fill('#i-find', x); assert.deepEqual(await seen(page), want, x); assert.equal(await page.innerText('#i-count'), count) }
++        await find('LEAF made', [3], '1 issue'); await find('#3', [30, 3], '2 issues'); await find('2', [2], '1 issue'); await find('nothing like it', [], '0 issues'); assert.match(await page.innerText('#i-rows'), /None fits\. Take away a word, or press All\./); assert.equal(v.read.length, 2, 'what one types goes nowhere'); await v.context.close()
++    })
++    test('by what it belongs to: a hit stands under those above it, also a closed one; and a ring of issues is not lost', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); await page.selectOption('#i-how', 'map'); await page.fill('#i-find', 'leaf made')
++        assert.deepEqual(await page.$$eval('.a-rows > li > .a-row, .a-rows > li > ul > li > .a-row, .a-rows > li > ul > li > ul > li > .a-row', a => a.map(x => x.getAttribute('href'))), ['?issue=1', '?issue=2', '?issue=3']); assert.equal(await page.innerText('#i-count'), '1 issue'); await v.context.close()
++        const ring = files()['graph.json']; ring.edges.push({ from: 'send-1', verb: 'part-of', to: 'send-3' }); const w = await open('/admin/issues/', { answer: { 'graph.json': ring } }); await w.page.waitForSelector('.a-row'); await w.page.selectOption('#i-how', 'map'); assert.deepEqual((await seen(w.page)).sort((a, b) => a - b), [1, 2, 3, 4, 5, 30]); assert.deepEqual(w.faults, []); await w.context.close()
++    })
++    test('one issue: its words, what it belongs to and waits for, and the two ways on; the way back; an address that leads to it', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); await page.locator('.a-row[href="?issue=3"]').click(); await page.waitForFunction(() => /What the leaf is about/.test(document.querySelector('#i-one').textContent)); assert.equal(await page.evaluate(() => document.activeElement.id), 'i-one')
++        assert.match(await page.innerText('#i-one'), /Issue 3\s+A made-up leaf\s+Ready\s*Next\s+What the leaf is about\.\s+Read all of it\s*Comment on GitHub\s+Part of\s+2: A made-up middle \(closed\)\s+Waits for\s+4: Asks for a word/); assert.deepEqual(await page.$$eval('.i-go a', a => a.map(x => x.href)), [AT + 'issues/send-3/', HUB + 3]); assert.equal(await page.locator('.i-go a[rel=noreferrer]').count(), 2); assert.equal(v.read.at(-1), 'GET issues/send-3/issue.json')
++        assert.match(page.url(), /\/admin\/issues\/\?issue=3$/); await page.getByRole('link', { name: /^4: / }).click(); await page.waitForFunction(() => /Issue 4/.test(document.querySelector('#i-one').textContent)); await page.goBack(); await page.waitForFunction(() => /Issue 3/.test(document.querySelector('#i-one').textContent))
++        assert.ok(await page.getByRole('button', { name: 'Back to the list' }).isHidden(), 'beside the list there is no way back to it'); await page.setViewportSize({ width: 390, height: 844 }); assert.ok(await page.isHidden('#i-rows')); await press(page, 'Back to the list'); await page.waitForSelector('#i-one', { state: 'hidden' }); assert.match(page.url(), /\/admin\/issues\/$/); assert.equal(await page.evaluate(() => document.activeElement.id), 'i-find'); await v.context.close()
++        const w = await open('/admin/issues/?issue=1'); await w.page.waitForSelector('#i-one h2'); assert.match(await w.page.innerText('#i-one'), /Issue 1\s[^]*short text did not load[^]*Its open parts: 1\s+30: Another leaf\s+Its closed parts: 1/); assert.deepEqual(w.faults, []); await w.context.close()
++        const x = await open('/admin/issues/?issue=5'); await x.page.waitForSelector('#i-one h2'); assert.match(await x.page.innerText('#i-one'), /no folder yet, so its text is on GitHub only/); assert.equal(x.read.length, 2); await x.context.close()
++    })
++    test('what comes from the files is text, and an address in them is never used', async () => {
++        const title = '<img src=x onerror=alert(1)>', all = files()['issues.json']; Object.assign(all.issues[2], { title, page: 'https://stranger.example/', discuss: 'javascript:alert(1)' }); const v = await open('/admin/issues/?issue=3', { answer: { 'issues.json': all, 'issues/send-3/issue.json': { description: '<b>x</b> https://stranger.example/' } } }), { page } = v; await page.waitForFunction(() => /<b>x/.test(document.querySelector('#i-one')?.textContent))
++        assert.equal(await page.innerText('#i-one h2'), title); assert.equal(await page.locator('#issues img, #issues a[href*="stranger"], #issues a[href^="javascript"]').count(), 0); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a file that does not come, or has another form, is refused whole and said, and "Try again" reads it again', async () => {
++        const of = more => ({ 'issues.json': { issues: [{ ...issue(1, 'x'), ...more }] } }), bad = { gone: { 'graph.json': 500 }, number: of({ number: '1' }), title: of({ title: 5 }), turned: of({ title: 'a \u202e b' }), labels: of({ labels: 'ready' }), edges: { 'graph.json': { edges: [{ from: 1, verb: 'x', to: 'y' }] } }, large: { 'graph.json': { edges: [], more: 'x'.repeat(2000001) } } }
++        for (const [name, answer] of Object.entries(bad)) { const v = await open('/admin/issues/', { answer }); await v.page.waitForSelector('[role=alert]'); assert.match(await v.page.innerText('[role=alert]'), /This did not load\. Last try: \d+ \w+ at \d\d:\d\d UTC/, name); assert.equal(await v.page.locator('.a-row').count(), 0, name); assert.deepEqual(v.faults, [], name); await v.context.close() }
++        const answer = { 'graph.json': 404 }, v = await open('/admin/issues/', { answer }); await v.page.waitForSelector('[role=alert]'); await v.context.route(AT + 'graph.json', r => r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(files()['graph.json']) })); await press(v.page, 'Try again'); await v.page.waitForSelector('.a-row'); assert.equal(await v.page.locator('[role=alert]').count(), 0); await v.context.close()
++    })
++    test('data older than a day is said at the top, in the colour of a warning; and on a phone the first issue is seen without scrolling', async () => {
++        const v = await open('/admin/issues/', { from: new Date(Date.now() - 2 * 86400000), viewport: { width: 390, height: 844 } }), { page } = v; await page.waitForSelector('.a-row'); assert.match(await page.innerText('#i-line .a-old'), /^It can be old: as of /)
++        const y = await page.locator('.a-row').first().evaluate(e => e.getBoundingClientRect().top); assert.ok(y < 560, `the first issue begins at ${y}`); await v.context.close()
++    })
++    for (const colorScheme of ['light', 'dark']) test(`how it looks, ${colorScheme}: phone and computer, and nothing wider than the screen with double text`, async () => {
++        for (const width of [320, 390, 1280]) for (const at of ['', '?issue=3']) {
++            const v = await open('/admin/issues/' + at, { colorScheme, viewport: { width, height: 844 } }), { page } = v; await page.waitForSelector(at ? '#i-one h2' : '.a-row'); await look(page, `issues${at ? '-one' : ''}-${colorScheme}-${width}`)
++            for (const size of ['100%', '200%']) { await page.evaluate(s => { document.documentElement.style.fontSize = s }, size); const wide = await page.evaluate(() => document.documentElement.scrollWidth); assert.ok(wide <= width, `${width} ${size}: ${wide}`) } await v.context.close()
++        }
++    })
++})
+diff --git a/tools/check.py b/tools/check.py
+index 02d311ec5..3301f299e 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -344,6 +344,7 @@ class Gate:
+             notes = rule.get('connect-src') == ['https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'] and 'src="/assets/obs/sg-obs.js"' in text   # a counted page may reach the note address, and nothing else (Issues__Send #206)
+             notes = notes or (rel.as_posix() == 'feedback/index.html' and set(rule.get('connect-src', [])) <= {'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp', 'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'})          # /feedback/ writes to its lane, and to nothing else (Issues__Send #228), and reads the one vault with the answers (#654)
+             notes = notes or (rel.as_posix() in ADMIN_READS and rule.get('connect-src') == ['https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # five pages of Admin read the files of one folder, and reach nothing else (Issues__Send #521)
++            notes = notes or (rel.as_posix() == 'admin/issues/index.html' and rule.get('connect-src') == ['https://sovereignwebsite.github.io/Issues__Send/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # /admin/issues/ reads the published files of our issues, and reaches nothing else (Issues__Send #515)
+             if rule['default-src'] != ["'none'"] or (rule.get('connect-src', only) != only and not notes) or 'require-trusted-types-for' not in rule: self.fail(f'{rel}: the policy is wider than it should be')
+             if not notes and ('connect-src' in rule) != ('assets/policy.js' in ours): self.fail(f'{rel}: a page that talks to a server needs assets/policy.js, and only such a page')
+             if re.search(r'localhost|127\.0\.0\.1', policy + ''.join(re.findall(r'data-connect="[^"]*"', text))): self.fail(f'{rel}: the live policy allows this machine')
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index efd1c9a56..d2706ffb2 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -564,6 +564,7 @@ class Site:
+              'vault-files':   'https://*.amazonaws.com',          # a Send server hands out addresses there for the large files of a vault
+              'notes':         'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp',
+              'admin-data':    'https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/',   # the files of what waits, who works and the numbers, to read, on five pages of Admin only (Issues__Send #521)
++             'admin-issues':  'https://sovereignwebsite.github.io/Issues__Send/',   # the published files of our issues, to read, on /admin/issues/ alone (Issues__Send #515)
+              'feedback':      'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6',   # the feedback lane, exactly: only /feedback/ may write to it (Issues__Send #228)
+              'answers':       'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'}   # the vault with the answers, to read, on /feedback/ alone (Issues__Send #654)   # the write-only box of the counting, exactly (no slash at the end), on counted pages only: not the host, so that nothing else can be sent there (Issues__Send #206)
+     QUIET = ('/secret/', '/briefing/', '/contacts/', '/tools/', '/use-cases/ask-for-a-secret/', '/use-cases/between-agents/', '/use-cases/for-one-person/', '/use-cases/send-a-password/', '/use-cases/wifi-for-a-guest/', '/use-cases/write-to-each-other/', '/use-cases/brief-a-board/', '/use-cases/send-an-invitation/', '/use/credit/thanks/')   # closed pages: their policy stays shut (Issues__Send #206, group B)
+diff --git a/website/assets/admin.css b/website/assets/admin.css
+index 7135f2e52..909d57b7d 100644
+--- a/website/assets/admin.css
++++ b/website/assets/admin.css
+@@ -23,3 +23,18 @@
+ .a-page summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650}
+ @media(max-width:899px){.a-nav.a-shut #a-list{display:none}.a-nav #a-list{padding-top:10px}.a-frame .h-admin{padding-top:24px}}
+ @media(min-width:900px){.a-frame{display:grid;grid-template-columns:236px minmax(0,1fr)}.a-menu{display:none}.a-nav{padding:26px 16px}.a-nav #a-list{position:sticky;top:90px}}
++/* Parts for the pages of Admin that show a list and one of it: Issues (Issues__Send #515), and Agents and Activity after it (#1052). The form is by cl-1.send.design */
++.a-in .a-head{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}.a-head p{margin:4px 0 0}.a-find input{width:100%;min-height:46px;padding:8px 12px;font:inherit;color:var(--sg-text);background:var(--sg-panel);border:1px solid var(--sg-control-border);border-radius:10px}.a-find[hidden]{display:none}
++.a-choice{display:flex;gap:6px;overflow-x:auto;padding:3px}.a-choice button,.a-back{flex:none;min-height:46px;padding:6px 14px;font:inherit;color:var(--sg-text);background:var(--sg-panel);border:1px solid var(--sg-control-border);border-radius:10px;cursor:pointer}.a-choice button[aria-pressed=true]{background:var(--sg-tint);border-color:var(--sg-accent);color:var(--sg-text-heading);font-weight:650}
++.a-bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}.a-bar select{max-width:100%;min-height:46px;padding:6px 10px;font:inherit;color:var(--sg-text);background:var(--sg-panel);border:1px solid var(--sg-control-border);border-radius:10px}
++.a-two{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-items:start}.a-two ul{list-style:none;margin:0;padding:0}.a-two li{margin:0}
++.a-rows{background:var(--sg-panel);border:1px solid var(--sg-border);border-radius:15px;overflow:hidden}.a-rows>li+li{border-top:1px solid var(--sg-border)}.a-rows ul{margin-left:14px;border-left:2px solid var(--sg-border)}
++.a-row{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 8px;padding:10px 14px;color:var(--sg-text);text-decoration:none;overflow-wrap:anywhere}.a-row:hover,.a-row[aria-current]{background:var(--sg-tint)}.a-row[aria-current]{box-shadow:inset 4px 0 var(--sg-accent)}
++.a-row b{color:var(--sg-text-heading);font-weight:600}.a-row small{grid-column:2}.a-row>span{color:var(--sg-text-muted)}.a-over b{color:var(--sg-text-muted);font-weight:400}
++.a-tag{display:inline-block;margin:2px 6px 0 0;padding:0 8px;border:1px solid var(--sg-control-border);border-radius:7px;font-size:.88rem;color:var(--sg-text)}.a-tag-you{border-color:var(--sg-warn);color:var(--sg-warn);font-weight:650}.a-tag-ready{background:var(--sg-tint);border-color:var(--sg-accent)}
++@media(max-width:899px){.a-both #i-rows{display:none}}
++@media(min-width:900px){.a-in .a-head{grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end}.a-choice{flex-wrap:wrap}.a-both{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.a-both #i-one{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}.a-back{display:none}}
++/* /admin/issues/ alone */
++#issues{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}#issues p{margin:0}
++#i-one{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);background:var(--sg-panel);border:1px solid var(--sg-border);border-radius:15px;padding:18px;overflow-wrap:anywhere;scroll-margin-top:80px}#i-one[hidden]{display:none}#i-one:focus{outline:none}#i-one h2,#i-one h3{margin:0}#i-one h2{display:block;font-size:1.3rem}#i-one h3{font-size:1.02rem}
++#i-one li a{display:inline-block;padding:4px 0}.i-go{display:flex;flex-wrap:wrap;gap:6px 18px}.a-back{justify-self:start}
+diff --git a/website/assets/app/issues.js b/website/assets/app/issues.js
+new file mode 100644
+index 000000000..ca2383335
+--- /dev/null
++++ b/website/assets/app/issues.js
+@@ -0,0 +1,95 @@
++/* issues.js: /admin/issues/, every issue of Send, to search and to follow (Issues__Send #515, #521; Dinis, 31 December 2026).
++ *
++ * It reads three kinds of files that Issues__Send publishes at each push: issues.json, graph.json, and issue.json of the one that is open. No token, and nothing goes to GitHub's API.
++ * Whoever can write to that place can change them, and they are not signed. So, as in admin.js: what comes from there is text and never markup, each file has the form that FORMS says or is refused whole,
++ * and an address is made here from the number and never taken from a file. Nothing is kept, and what one searches for stays on the page. */
++const AT = 'https://sovereignwebsite.github.io/Issues__Send/', HUB = 'https://github.com/SovereignWebsite/Issues__Send/issues/'
++const $ = s => document.querySelector(s), box = $('#issues')
++const el = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (v !== undefined && v !== false) k in n ? n[k] = v : n.setAttribute(k, v); n.append(...kids.flat().filter(Boolean)); return n }
++
++const words = most => x => typeof x === 'string' && x.length <= most && !/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/.test(x), SHORT = words(400), number = x => Number.isInteger(x) && x > 0 && x < 1000000
++const list = (f, most) => x => Array.isArray(x) && x.length <= most && x.every(f), has = form => x => x !== null && typeof x === 'object' && !Array.isArray(x) && Object.entries(form).every(([k, f]) => f(Object.hasOwn(x, k) ? x[k] : undefined))
++const FORMS = {
++    issues: has({ issues: list(has({ number, title: SHORT, status: SHORT, waiting_for: x => x === null || SHORT(x), labels: list(SHORT, 60), source: SHORT }), 20000) }),
++    graph: has({ edges: list(has({ from: SHORT, verb: SHORT, to: SHORT }), 100000) }),
++    one: has({ description: x => x === undefined || words(5000)(x) })
++}
++/** A file, no more than `most` bytes of it, before anything reads what it says. */
++async function read(path, form, most) {
++    const stop = new AbortController(), late = setTimeout(() => stop.abort(), 20000)
++    try {
++        const r = await fetch(AT + path, { cache: 'no-cache', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error', signal: stop.signal }); if (!r.ok) throw new Error('status ' + r.status)
++        const parts = [], from = r.body.getReader(); let size = 0
++        for (let p; !(p = await from.read()).done;) { size += p.value.length; if (size > most) { stop.abort(); throw new Error('too large') } parts.push(p.value) }
++        const bytes = new Uint8Array(size); let at = 0; for (const p of parts) { bytes.set(p, at); at += p.length }
++        const data = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes)); if (!FORMS[form](data)) throw new Error('another form of the file')
++        return { data, at: r.headers.get('last-modified') }
++    } finally { clearTimeout(late) }
++}
++
++const WHICH = [['you', 'Marked for you', i => i.open && i.you], ['open', 'Open', i => i.open], ['ready', 'Ready', i => i.open && i.ready], ['next', 'Next', i => i.open && i.next], ['shut', 'Closed', i => !i.open], ['all', 'All', () => true]]
++const HOW = [['list', 'Newest first'], ['map', 'By what it belongs to']], ALL = new Map(); let which = 'open', how = 'list', shown = 0
++const AHEAD = { blocks: 'Has to come before', affects: 'Affects', 'found-in': 'Found in', 'worked-around-by': 'Worked around by', 'closed-following': 'Closed following' }
++const BACK = { blocks: 'Waits for', affects: 'Affected by', 'found-in': 'Found here', 'worked-around-by': 'Works around', 'closed-following': 'Closed after this' }
++
++function take(issues, edges) {
++    ALL.clear(); const num = id => Number(/^send-(\d{1,6})$/.exec(id)?.[1]) || 0
++    for (const i of issues) ALL.set(i.number, { number: i.number, title: i.title, open: i.status !== 'closed', waits: i.waiting_for || '', you: !!i.waiting_for || i.labels.some(l => l.startsWith('dinis:')), ready: i.labels.includes('ready'), next: i.labels.includes('next'), security: i.labels.includes('security'), folder: i.source === 'folder', text: `${i.number} ${i.title} ${i.labels.join(' ')}`.toLowerCase(), parent: 0, kids: [], ahead: [], back: [] })
++    for (const e of edges) {
++        const f = ALL.get(num(e.from)), t = ALL.get(num(e.to)); if (!f || !t) continue
++        if (e.verb === 'part-of') { if (!f.parent) f.parent = t.number; t.kids.push(f.number) } else { f.ahead.push([e.verb, t.number]); t.back.push([e.verb, f.number]) }
++    }
++}
++const tag = (text, kind) => el('span', { className: 'a-tag' + (kind ? ' a-tag-' + kind : '') }, text)
++const tags = i => [i.open && i.you && tag(i.waits ? `Waits for ${i.waits}` : 'Marked for you', 'you'), i.open && i.ready && tag('Ready', 'ready'), i.open && i.next && tag('Next'), i.security && tag('Security'), !i.open && tag('Closed')].filter(Boolean)
++const row = i => el('a', { className: i.open ? 'a-row' : 'a-row a-over', href: '?issue=' + i.number, 'aria-current': i.number === shown && 'true' }, el('span', {}, String(i.number)), el('b', {}, i.title), tags(i).length ? el('small', {}, tags(i)) : null)
++const link = n => { const i = ALL.get(n); return el('a', { href: '?issue=' + n }, `${n}: ${i.title}${i.open ? '' : ' (closed)'}`) }
++
++function rows() {
++    const typed = $('#i-find').value.trim().toLowerCase().replace(/^\D(?=\d+$)/, '').split(/\s+/).filter(Boolean), keep = WHICH.find(w => w[0] === which)[2], one = typed.length === 1 && /^\d+$/.test(typed[0])
++    // A number finds its issue in every list, also a closed one
++    const hits = [...ALL.values()].filter(i => one ? String(i.number).startsWith(typed[0]) || i.title.includes(typed[0]) : keep(i) && typed.every(w => i.text.includes(w))).sort((a, b) => b.number - a.number), out = $('#i-rows')
++    $('#i-count').textContent = hits.length === 1 ? '1 issue' : `${hits.length} issues`
++    if (!hits.length) return out.replaceChildren(el('p', {}, 'None fits. Take away a word, or press All.'))
++    if (how === 'list') return out.replaceChildren(el('ul', { className: 'a-rows' }, hits.map(i => el('li', {}, row(i)))))
++    const want = new Set(), seen = new Set(); for (const h of hits) for (let i = h; i && !want.has(i.number); i = ALL.get(i.parent)) want.add(i.number)          // those above a hit are shown too, so that the way to it is seen
++    const branch = n => { if (seen.has(n)) return null; seen.add(n); const i = ALL.get(n), kids = i.kids.filter(k => want.has(k)).map(branch).filter(Boolean); return el('li', {}, row(i), kids.length ? el('ul', {}, kids) : null) }
++    const tops = [...want].filter(n => !ALL.has(ALL.get(n).parent)).sort((a, b) => ALL.get(b).kids.length - ALL.get(a).kids.length || b - a)
++    out.replaceChildren(el('ul', { className: 'a-rows' }, tops.map(branch), [...want].map(branch)))          // the last part: a ring of issues that are part of each other has no top, and is not lost
++}
++async function one(n, moved) {
++    const i = ALL.get(n), at = $('#i-one'); shown = i ? n : 0; at.hidden = !i; $('.a-two').classList.toggle('a-both', !!i); rows(); if (!i) return moved && $('#i-find').focus()
++    const about = el('p', {}, 'Reading what it is about.'), part = (title, ns) => ns.length ? [el('h3', {}, title), el('ul', {}, ns.map(m => el('li', {}, link(m))))] : [], open = i.kids.filter(k => ALL.get(k).open), shut = i.kids.filter(k => !ALL.get(k).open)
++    const joins = [[AHEAD, i.ahead], [BACK, i.back]].flatMap(([names, of]) => Object.entries(names).flatMap(([verb, title]) => part(title, of.filter(e => e[0] === verb).map(e => e[1]))))
++    at.replaceChildren(...[el('button', { type: 'button', className: 'a-back', onclick: () => to(0) }, 'Back to the list'), el('small', {}, `Issue ${n}`), el('h2', {}, i.title), tags(i).length ? el('p', {}, tags(i)) : null, about,
++        el('p', { className: 'i-go' }, el('a', { href: `${AT}issues/send-${n}/`, rel: 'noreferrer' }, 'Read all of it'), el('a', { href: HUB + n, rel: 'noreferrer' }, 'Comment on GitHub')), part('Part of', ALL.has(i.parent) ? [i.parent] : []), part(`Its open parts: ${open.length}`, open), joins,
++        shut.length ? el('details', {}, el('summary', {}, `Its closed parts: ${shut.length}`), el('ul', {}, shut.map(m => el('li', {}, link(m))))) : null].flat().filter(Boolean))
++    if (moved) { at.focus({ preventScroll: true }); if (matchMedia('(max-width:899px)').matches) at.scrollIntoView() }
++    if (!i.folder) return about.replaceChildren('It has no folder yet, so its text is on GitHub only.')
++    try { about.replaceChildren((await read(`issues/send-${n}/issue.json`, 'one', 200000)).data.description || 'Its folder has no short text.') } catch { about.replaceChildren('Its short text did not load. "Read all of it" has the page.') }
++}
++const choice = (label, of, now, press) => el('div', { className: 'a-choice', role: 'group', 'aria-label': label }, of.map(([k, title, f]) => el('button', { type: 'button', 'aria-pressed': String(k === now), onclick: e => { press(k); for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); rows() } }, f ? `${title} ${[...ALL.values()].filter(f).length}` : title)))
++const clock = d => d.toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }) + ' UTC'
++
++const asked = () => Number(new URLSearchParams(location.search).get('issue')) || 0
++const to = n => { history.pushState(null, '', n ? '?issue=' + n : location.pathname); one(n, true) }
++
++async function show() {
++    try {
++        const [a, g] = await Promise.all([read('issues.json', 'issues', 5000000), read('graph.json', 'graph', 2000000)]), at = new Date(a.at ?? NaN), known = !isNaN(at), old = known && Date.now() - at > 86400000; take(a.data.issues, g.data.edges)
++        const many = k => [...ALL.values()].filter(WHICH.find(w => w[0] === k)[2]).length, order = el('select', { id: 'i-how', onchange: e => { how = e.target.value; rows() } }, HOW.map(([k, title]) => el('option', { value: k, selected: k === how }, title)))
++        $('#i-line').replaceChildren(`${many('open')} open, ${many('you')} marked for you. `, el('span', { className: old || !known ? 'a-old' : '' }, !known ? 'It does not say from when it is' : `${old ? 'It can be old: as' : 'As'} of ${clock(at)}`))
++        box.replaceChildren(choice('Which issues', WHICH, which, k => { which = k }), el('div', { className: 'a-bar' }, el('span', { id: 'i-count', role: 'status' }), el('label', {}, el('span', { className: 'g-vh' }, 'The order'), order)),
++            el('div', { className: 'a-two' }, el('section', { id: 'i-rows', 'aria-label': 'The list' }), el('section', { id: 'i-one', 'aria-label': 'One issue', tabIndex: -1, hidden: true })),
++            el('p', { className: 'a-from' }, el('small', {}, 'From sovereignwebsite.github.io, not signed yet. Comments and later changes are on GitHub.')))
++        $('#i-box').hidden = false
++        one(asked())
++    } catch {
++        ALL.clear(); $('#i-box').hidden = true; $('#i-line').textContent = ''; box.replaceChildren(el('div', { className: 'a-lost', role: 'alert' }, el('p', { className: 'a-bad' }, `This did not load. Last try: ${clock(new Date())}`), el('p', {}, el('button', { type: 'button', className: 'btn', onclick: show }, 'Try again'), ' ', el('a', { href: AT }, 'The same issues as plain pages'))))
++    }
++}
++// The address says which issue is open, as ?issue=485, so that it can be sent to somebody, and Back works. Another tab or window stays the browser's own
++$('#i-find').addEventListener('input', () => { if (ALL.size) rows() })
++addEventListener('popstate', () => { if (ALL.size) one(asked(), true) })
++box.addEventListener('click', e => { const a = e.target.closest('a[href^="?issue="]'); if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); to(Number(a.getAttribute('href').slice(7))) })
++show()
+diff --git a/website/data/admin.json b/website/data/admin.json
+index f622c9dbe..c67a49b9f 100644
+--- a/website/data/admin.json
++++ b/website/data/admin.json
+@@ -14,7 +14,7 @@
+     {
+       "title": "The work",
+       "links": [
+-        { "title": "Issues", "href": "https://github.com/SovereignWebsite/Issues__Send/issues" },
++        { "title": "Issues", "href": "/admin/issues/" },
+         { "title": "Requests", "href": "/admin/requests/" },
+         { "title": "Debriefs", "href": "/admin/debriefs/" },
+         { "title": "Another account", "href": "/admin/join/" },
+diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
+index 1eeb7d669..13e2c580d 100644
+--- a/website/data/page-kinds.json
++++ b/website/data/page-kinds.json
+@@ -6,6 +6,7 @@
+   "admin/agents": {"talks": ["admin-data"], "why": "reads the public files of what waits, who works and the numbers"},
+   "admin/decisions": {"talks": ["admin-data"], "why": "reads the public files of what waits, who works and the numbers"},
+   "admin/drive-check": {"talks": ["server", "drive"], "why": "lists the files in somebody's own Google Drive. It asks no Send server: a candidate for less"},
++  "admin/issues": {"talks": ["admin-issues"], "why": "reads the published files of our issues, which are public"},
+   "admin/join": {"talks": []},
+   "admin/links": {"talks": []},
+   "admin/media": {"talks": ["server", "vault-files"], "why": "its large files are in a public vault", "picture": true, "media": true},
+diff --git a/website/pages/admin/issues/index.html b/website/pages/admin/issues/index.html
+new file mode 100644
+index 000000000..c98b05ff7
+--- /dev/null
++++ b/website/pages/admin/issues/index.html
+@@ -0,0 +1,14 @@
++---
++title: Issues
++description: Every issue of Send, to search, with what it belongs to and what it waits for.
++look: product
++index: no
++policy: [admin-issues]
++---
++<div class="h-wrap h-admin a-page">
++<div class="h-admin__top a-head"><div><h1>Issues</h1><p id="i-line" role="status">Reading the issues.</p></div>
++<label class="a-find" id="i-box" hidden><span class="g-vh">Find an issue: words, or a number</span><input id="i-find" type="search" autocomplete="off" placeholder="Find an issue: words, or a number"></label></div>
++<div id="issues"></div>
++<noscript><p>This page reads its data with JavaScript. <a href="https://sovereignwebsite.github.io/Issues__Send/">The same issues as plain pages</a></p></noscript>
++</div>
++<script type="module" src="/assets/app/issues.js"></script>

@@ -1,4 +1,4 @@
-From e0c7d2722ae83e1ee20e87dc88bede55b2d3ac6a Mon Sep 17 00:00:00 2001
+From d8ce124ae8db6ceb182c061be79dce32d17e6f25 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:58:38 +0000
 Subject: [PATCH] A page that explains how Ask Send works, in English and
@@ -74,10 +74,10 @@ index 56d019536..306c1cbf2 100644
   "same": ["CC BY 4.0", "RiskMandate", "SGit", "Send", "llms.txt"]
  }
 diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
-index 3b9113114..774654bf0 100644
+index da7e7f269..47baf01d9 100644
 --- a/website/lang/pt/ask.json
 +++ b/website/lang/pt/ask.json
-@@ -24,6 +24,7 @@
+@@ -25,6 +25,7 @@
   "Google Drive": "Google Drive",
   "Handing over logins": "Entregar dados de acesso",
   "Home": "Início",

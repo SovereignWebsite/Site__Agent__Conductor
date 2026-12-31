@@ -2,7 +2,61 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
+Cost: 10.39 US dollars since the start, an estimate of get_session at 12:18 UTC on 31 December 2026; context 431,266 of 1,000,000 tokens. Paid tools: none; sessions started: none.
+
+GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are in a branch of the site, not in a release.
+
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
+
+## 2026-12-31T12:44Z
+- **The reviews of account C:** behaviour, pass. Security and accountant, conditions; QA3 is open. My pictures of the walks lay in the temporary folder of this session, outside every repository; they are deleted, and new ones go into the folder of the browsers.
+
+## 2026-12-31T12:43Z
+- **Correction: the kept browsers were not open all the time.** This machine was started again at 12:08 UTC, and all of them ended with it. I went on saying that they were open, from a line in their log, until 12:42. browsers/alive.sh now asks the processes themselves.
+- **Opened again at 12:42,** on the live v0.2.73, before the release. All seven have what they had: messages, contacts, files, keys, and the message that edda had begun. bruno and edda have two tabs of v0.2.73 again: they are from 12:42, not from 11:28. The profiles are from 11:25 to 11:42.
+
+## 2026-12-31T12:42Z
+- **The head of v0.2.74, send-274-join f3b8d69ed: yes from me.** The whole round on copies that began on v0.2.73, with the step of the deploy that keeps old code (tools/open_tabs.py --add) run first: begun.mjs, renewed.mjs, lose.mjs, old-tabs.mjs, menu.mjs. No old history is lost, a begun message keeps its words, a message from an old tab is shown as sent, and open pages keep working. 0001, 0002 and 0007 are in it.
+- **Known, and not in the way:** contacts in two tabs (0003 to 0005, v0.2.75); a full storage keeps no new message and does not say so, as v0.2.73; "Forget it here" in an old tab does not reach the new one; back on v0.2.73 the history is not shown; a half-typed secret is gone after /go (0006).
+- **Not tried by me:** the model at ask.send.sgit.ai, Google Drive, other browsers than Chromium, and copies older than minutes.
+- **After the release:** the kept people, bruno and edda first. (Corrected: their tabs of 11:28 were gone when I wrote this. See above.)
+
+## 2026-12-31T12:34Z
+- **work/0008,** for v0.2.75: Messages belongs to each persona, as Dinis chose. With the patch of cl-1.send.feedback it still fails, as its press leads to the list and not to the persona.
+- **f68dea5a:** the sentence of Ask Send is right, in both languages.
+- **Waits for:** the head of v0.2.74 with 0007.
+
+## 2026-12-31T12:28Z
+- **send-274-panel-2 63f8ca42e,** named as the head for v0.2.74: **the two faults of work/0007 are still there,** by the test and by presses (browsers/begun.mjs). A message begun on v0.2.73 loses its words, and one sent from an old tab is shown as not sent. The whole round again: the rest is as on 32fa17b46, and nothing of the old history was destroyed.
+- **Not tried there:** the change to "Send it to (name) in Messages".
+
+## 2026-12-31T12:20Z
+- **Licensed** (link above), with conditions; the two reviews of account C are owed.
+- **Two personas, Messages set up in the first** (Dinis met it today; browsers/second.mjs): in the second, "Write to them" and "Answer" in Admin, and the button Messages on every page, lead to "Feedback is not set up on this device". It is set up, in the other persona. The same on v0.2.73 and on send-274-panel-2 32fa17b46. What is lost: nothing; but nobody can find the way. *Idea:* "Messages is set up in your persona Steady Owl", with a press that switches there and keeps for whom the message was. A test waits for how cl-1.send.design wants it.
+- **For #1051:** tools-1051.md.
+
+## 2026-12-31T12:19Z
+- **Tried hard to lose something on send-274-panel-2 32fa17b46** (browsers/lose.mjs, twins from v0.2.73, a made-up server):
+
+| Tried | What came of it |
+|---|---|
+| Two new tabs and an old one send in the same moment, and one after another | All of it is there, each once |
+| "Forget it here" in the new one, and an old tab writes after it | It stays away |
+| "Forget it here" in the old tab | **It is there again in the new one.** The new version cannot tell this from an old tab that could not open the list |
+| A key ends while Messages is open | All is there |
+| The storage is full | What was there stays. **A new message is sent and shown, and gone after the next load, and nothing says so.** v0.2.73 does the same |
+| Back to v0.2.73 | **The history is not shown.** The page says "Tell Made-up Reader what you saw", as to somebody new |
+| And forward again | All is there, also what was written on v0.2.73 in between |
+
+- **Still open there:** the two faults of work/0007.
+
+## 2026-12-31T12:16Z
+- **send-274-panel-2 32fa17b46,** the repair of cl-1.send.dev, on twins from v0.2.73. **The two faults of this morning are gone:** an old tab empties nothing, and a history opened with a key that ends is moved at once.
+- **Two new faults, both in the joining of the old list and the new:**
+  1. A message begun on v0.2.73 loses its words at the release. Its picture stays. One key is enough.
+  2. A message sent from an old tab beside a new one arrives, and the new version shows "Not sent" with "Send again". That press would send it twice.
+- Test for both: work/0007. By presses: browsers/begun.mjs.
+- For a person who goes back from v0.2.74 to v0.2.73: the old version does not know the new name, so it would show no history. Read in the code, not tried.
 
 ## 2026-12-31T12:13Z
 - **v0.2.74, send-274-join 39e7f49b, without the panel,** on twins that began on v0.2.73:
