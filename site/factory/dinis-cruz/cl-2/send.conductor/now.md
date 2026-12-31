@@ -15,7 +15,7 @@
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
 - **1047 (#845, lighter pages) is in, for v0.2.75. v0.2.74 is live since about 13:09 UTC; the branch to start from is `send-275-join`.** 1048 (#963) closed by me: account A had made the same repair
 - **Handed in, 31 December, waiting, in this order on `send-275-join`:** 1071 (#848, a new persona with Google gets its own key; the fault is live in v0.2.74), 1078 (#844, "your key goes with it" for any contact; security reads it), 1079 (#848, a browser that lives on for 402 days, and a full browser)
-- **Handed in at 13:45 UTC:** 1080 (#1063, a drawing: "This is your key. Give it away."), and a comment with three tools on #1051
+- **Handed in at 13:37 UTC:** 1080 (#1063, a drawing: "This is your key. Give it away."), and a comment with three tools on #1051
 - **Next:** #1064 and #1065 (the first visit, and who comes back), parts 9 and 14 of #1046; "off or on for a person" (#844) is for Dinis, on the page of decisions
 - **The worker of this session was restarted at about 13:20 UTC;** nothing was lost
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
