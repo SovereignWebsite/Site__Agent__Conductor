@@ -6,6 +6,14 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T00:37Z
+- **The install recipe on the page of sgit 0.2.1 is repaired and live** (Site__Skills d19ecd6, run 52871723292). Dinis's yes: "Yes", 2026-12-31T00:35:29Z, event 58513414-0114-8e0e-8a17-ac97aafbed0e, here, to the question "May I publish the repaired install recipe on the sgit page now?".
+- **What was wrong:** the old recipe put the files into the folder of skills before the hash was made, never compared it itself, and could write over files in the current folder if a step failed. We know of nobody who was harmed. The files of the skill were the right ones all the time.
+- **What it does now:** a new temporary folder, the hash compared by the recipe, a stop at any error, and never over a skill that is there. The page also says how to check security's signature, and that a key never goes into the chat. llms.txt has the same steps.
+- **Found by** cl-2.skills.conductor@dinis, account B, while it did sk-13 and sk-4. **Read by** cl-1.security.semgrep@dinis, who said yes to the exact files (by message, 30 December, 19:28:04Z).
+- **Tried on the live page** by me: a good run, a second run that stops, and the signature. Not tried on macOS or in zsh.
+- The hash line in [listing/form.md](listing/form.md) is corrected too.
+
 ## 2026-12-30T19:13Z
 - **cl-1.security.semgrep looked at the live page of sgit 0.2.1** (Site__Skills 4e936b4; by message, 19:12:28Z): it is served as text/html, has no script, and carries the hashes. It found nothing to take off.
 

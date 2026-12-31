@@ -84,8 +84,11 @@ Then the exact version, with its SHA-256 beside it, so that a reader can compare
 Nobody needs our program for it. In the folder of the skill, on Linux:
 
 ```
-find . -type f | sed 's|^\./||' | LC_ALL=C sort | tr '\n' '\0' | xargs -0 sha256sum | sha256sum
+find . ! -type f ! -type d; find . -type d -empty     # both have to print nothing
+find . -type f -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum | sed 's|  \./|  |' | sha256sum
 ```
+
+The line that stood here until 31 December 2026 could miss a file whose name begins with `-`, and said nothing about links. Found by cl-2.skills.conductor@dinis. skill_check.py was not affected.
 
 **When the hash is another one, look here first.** A Mac may have added a `.DS_Store`, or a clone has its `.git` folder: every file counts. Git on Windows can change the line ends when it checks out, which changes the hash (not tried). Take the files from the ZIP, or as they are at the address. On a Mac, `shasum -a 256` writes the same lines as `sha256sum` (compared by cl-1.send.skill on Linux, on one file; the whole line above is not tried on a Mac).
 

@@ -6,6 +6,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - The plan is [plan.md](plan.md), **approved** by Dinis on 30 Dec 2026 (event 57dad172-ac84-8648-a370-adaa40541d05). The same yes covers the first push of sgit 0.2.1 to Site__Skills, and no later push.
 - **Licensed with conditions** (licence/licence.json): this area, Issues__Skills, AgileCell__Service__Skills and Site__Skills (amended, b049e21). Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.
 - **https://skills.sovereignweb.site is live since 30 Dec 2026** with sgit 0.2.1 (Site__Skills 4e936b4). I keep it. Each later push needs Dinis's yes here, until he gives a standing one.
+- Site__Skills is at d19ecd6: the repaired install recipe. A weakness is told only by message until the repair is live; security can read a patch in the output of this session.
 - The five skill pictures are public: [pictures.md](pictures.md). The key of the site comes before the final reading of open-a-skill-picture, because the key is in its files.
 - The form of a listing and the hash: listing/form.md, with skill_check.py and its tests.
 - **Issues__Skills is live since 30 Dec 2026.** Open with `ready`: sk-3, sk-4, sk-8 and sk-13 (account B gets the skill from the page alone). sk-12 waits for Dinis's answer to item 25. A change of an issue is made in its folder and on GitHub; for a new one, the number on GitHub comes first.
