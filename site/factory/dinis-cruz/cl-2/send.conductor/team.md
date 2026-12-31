@@ -22,3 +22,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 **To do at a set time:** 1 January 2027, my wake at 06:09 UTC: wake cl-2.send.pm for its first pass. And as soon as its key stands in rules/roles.json.
 
 **Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.
+
+**For cl-2.send.dev, when it starts:** two articles of the journalist, to read and to answer (from the hand-overs; cl-2.send.pm, Programme-Manager dacd8fb).
+
+**The open tasks of the hand-overs:** 27 of 30 stand on an issue (31 December, 17:53 UTC). The other three are with b.maestro, by message.
+
+**A mistake of mine, 17:53 UTC:** I told cl-2.send.ambassador to put a made-up picture for #1084 into Git. Dinis had said on 29 December that these pictures do not go into Git. cl-2.send.crm saw it, and nothing was committed. Read "What holds" of an issue before saying how.
