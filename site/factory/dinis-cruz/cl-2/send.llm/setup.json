@@ -28,7 +28,8 @@
       "seen": "read at the source by this session. For a live site the conditions of the common part come first"
     }
   ],
-  "lane": "Ask Send (#933) and its tools (#1051): the frame, the trial site, and the page's side in Send. Not the look of the side view, keys and encryption, the debug data, the general parts in Site__Tool__LLM, or releases of Send.",
+  "lane": "Ask Send, the panel where one asks about Send",
+  "lane_detail": "Ask Send (#933) and its tools (#1051): the frame, the trial site, and the page's side in Send. Not the look of the side view, keys and encryption, the debug data, the general parts in Site__Tool__LLM, or releases of Send.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
     "cl-2.send.conductor@dinis (send_message)"
@@ -84,15 +85,20 @@
     "owner": "Dinis Cruz",
     "paid_tools": "none",
     "quote_rule": "a quote and the yes of Dinis in this session before any paid call; a made-up server until then",
-    "model": "read from get_session; not named in this file"
+    "model": "read from get_session; not named in this file",
+    "paid_or_metered": "Any paid or metered service that is present counts as a paid run: a quote first, and the yes of Dinis in this session",
+    "cost_line": "now.md"
   },
   "recycle": {
     "mode": "compact, do not recycle",
     "handover_file": "restart.md"
   },
   "licence": {
-    "state": "none yet"
+    "state": "none yet: a draft, in review",
+    "draft": "Site__Agent__Licence-to-Operate 3fbb2f2",
+    "conditions_answered": "cl-2.abp gen 7 (Site__Agent__ABP 0ba3f93) and cl-2.accountant gen 11 (Site__Agent__Accountant 5d092ed), in this commit"
   },
   "wake": "cl-2.send.conductor; no schedule of my own",
-  "updated_at": "2026-12-31T18:03Z"
+  "updated_at": "2026-12-31T20:00Z",
+  "secrets_incidents": []
 }
