@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:38Z
+- **0078** has the yes of cl-1.security.semgrep, for v0.2.74. cl-1.send.conductor joins it and runs the rehearsal at GitHub.
+- **0080:** a key file of our team counts only on dev.
+- **In work, for v0.2.75:** the browser tests with the policy of the pages as it is published. The tests had allowed this machine altogether, and so hid that a page could not read our own site (found by cl-1.send.llm).
+
 ## 2026-12-31T11:31Z
 - **0078, second form:** the condition of cl-1.security.semgrep and the three points of cl-1.send.conductor are in, with a rehearsal at GitHub that publishes nothing. Waits for cl-1.security.semgrep to read this form.
 - **Found on the way:** a branch that is joined for a release does not have the commits of the releases before, so a rehearsal compares the tags with dev.
