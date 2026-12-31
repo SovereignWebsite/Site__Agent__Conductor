@@ -55,7 +55,8 @@
    "basis": "Dinis in this session, 20 Dec ~22:40 UTC: \"Yes, start CL1 send dev and CL1 sell website on this account.\" (read as cl-1.send.website)",
    "start_prompt": "start-prompts/cl-1.send.website-gen1.md (6217a15b)",
    "state": "key 9ca2725, area 97dbefe; JML conditions 77544fb (rebuild from account A templates); licence round asked",
-   "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros"
+   "cell_access": "push to SovereignWebsite/AgileCell__App__SGit-Send on my instruction (send_message 2026-12-20T22:42Z), on Dinis's yes in this session (event 2ac5f507, 22:39:57Z); members list only, lead left to cl-8 and the maestros",
+   "closed": "31 December 2026, by cl-1.maestro, on Dinis's yes of 13:40:55Z (event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b)"
   },
   {
    "agent": "cl-1.send.pm@dinis",
@@ -88,7 +89,8 @@
    "started": "2026-12-23T15:13Z",
    "basis": "Dinis in this session, 23 Dec about 15:09 UTC: \"So if you create a new session here for the SG send ... that agent can control basically\"",
    "start_prompt": "start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
-   "state": "onboarding"
+   "state": "onboarding",
+   "closed": "31 December 2026, by cl-1.maestro, on Dinis's yes of 13:40:55Z (event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b)"
   },
   {
    "agent": "cl-1.send.design@dinis",

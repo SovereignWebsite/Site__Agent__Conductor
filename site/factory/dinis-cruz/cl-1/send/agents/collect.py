@@ -5,7 +5,7 @@ import json, re, subprocess, urllib.request
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; OWNER = HERE.parents[2]
 def short(text, n): text = re.sub(r'\s+', ' ', str(text or '')).strip(); return text if len(text) <= n else text[:n - 1].rsplit(' ', 1)[0] + ' ...'
-ELSEWHERE = {'cl-1.send.dev': ('Site__Agent__Dev', 'send.dev'), 'cl-1.send.skill': ('Site__Agent__Dev', 'send.skill'), 'cl-1.send.website': ('Site__Agent__Dev', 'send.website'), 'cl-1.send.ambassador': ('Site__Agent__Outreach', 'send-ambassador')}          # whose home is another public repository
+ELSEWHERE = {'cl-1.send.dev': ('Site__Agent__Dev', 'send.dev'), 'cl-1.send.skill': ('Site__Agent__Dev', 'send.skill'), 'cl-1.send.ambassador': ('Site__Agent__Outreach', 'send-ambassador')}          # whose home is another public repository
 def there(name):
     repo, role = ELSEWHERE[name]
     try:

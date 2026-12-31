@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 13:43Z
+- **Dinis: "Move five, close two"** (13:40:55Z, event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b, cl-1.maestro's session, passed on by it): cl-1.send.skill, ambassador, pm, crm and tools go to cl-2; website and usage are closed. The five get nothing new, finish what is in hand, and move open points to Issues__Send. The key of cl-2.send.pm goes into rules/roles.json in place of cl-1's when it is published. I stay the conductor of the cell; cl-2's agents hand in by pull request. The limit of twenty tasks for cl-2 has no yes yet.
+- **v0.2.75, last head 8b672556,** full run 52974801154; security yes by reading, its scan runs; cl-1.send.qa yes to 20ef4016, looks at the button of Review.
+- My licence is amended (d28ee7a8): no repository is created, renamed, deleted or changed by me; cl-1.infra does it.
+
 ## 2026-12-31 13:36Z
 - **v0.2.75 is closed:** send-275-join 20ef4016 (work/r78), full run 52973935242. Waits for: that run, security (0017, 0018, issues 0005 and the seams), cl-1.send.qa. Then the release, on the yes of 12:56:45Z.
 - **For v0.2.76, ready:** feedback 0006, cl-1.send.persona 0003 (test only), 1039, 1043, QA 0011 and 0003 to 0005, the line on the page for Review, #1063, the first visit behind a switch (cl-1.send.persona), the warning of slow parts (dev-ops).
