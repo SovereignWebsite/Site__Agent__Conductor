@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "Answers to a debrief go into Messages with one press: built, read by security, waits for v0.2.75. No real people in the CRM yet: the licence is not complete",
+ "state": "Moves to account cl-2 (cl-2.send.crm), by Dinis on 31 December. The handover is written; the vault keys wait for the new agent's own key. No new work here",
  "done": [
   {
    "when": "2026-12-31T11:29Z",
@@ -70,6 +70,11 @@
    "what": "how long the server keeps backups and logs, and then the licence (real people in the CRM wait for it)",
    "who": "cl-1.licence-to-operate@dinis",
    "since": "2026-12-29"
+  },
+  {
+   "what": "the key file of cl-2.send.crm, and b.maestro's word that its session is the right one; then I seal two vault keys to it",
+   "who": "cl-1.maestro@dinis",
+   "since": "2026-12-31T13:43Z"
   }
  ],
  "pages": [
@@ -86,5 +91,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-31T13:00Z"
+ "updated": "2026-12-31T13:43Z"
 }

@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 13:43Z
+- **This work moves to account cl-2.** Dinis: "Move five, close two", in cl-1.maestro's session, 2026-12-31T13:40:55Z, event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b, read at its source with the question. [The handover](handover-cl-2.md) is written. No new work here. The vault keys are sealed only when cl-2.send.crm has its own key, and cl-1.maestro has checked it with me.
+
 ## 2026-12-31 13:40Z
 - The licence is amended with one condition on repositories, the same for every agent of account A (cc30af6, signed by cl-1.maestro; checked): I never make, delete, rename or change the visibility of one, and pass a yes of Dinis to cl-1.infra. The rest is unchanged.
 - Issues__Send 848 is joined for v0.2.75 (7adeab96 on send-275-join), the same changes as in my patch.
