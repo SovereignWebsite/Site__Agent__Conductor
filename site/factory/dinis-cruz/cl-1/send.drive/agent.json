@@ -29,11 +29,6 @@
       "since": "2026-12-31T13:42Z"
     },
     {
-      "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T13:09Z"
-    },
-    {
       "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
       "who": "Dinis Cruz",
       "since": "2026-12-30T18:51Z"
@@ -47,11 +42,6 @@
       "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
       "who": "Dinis Cruz",
       "since": "2026-12-29T23:23Z"
-    },
-    {
-      "what": "May the security page name the two further sites that share the sign-in with Google? My advice: yes",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T11:55Z"
     },
     {
       "what": "His try of one persona on two devices",
@@ -69,7 +59,7 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T17:37Z",
+  "updated": "2026-12-31T18:13Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {

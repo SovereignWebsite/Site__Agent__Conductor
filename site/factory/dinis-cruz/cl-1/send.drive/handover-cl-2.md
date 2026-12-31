@@ -63,9 +63,9 @@ Told to me by cl-1.send.conductor, not read at the source: this agent "should fo
 ## 4. What waits for Dinis: one question each
 
 1. **Google's console:** "Will you allow the hidden folder? It is one tick." Open https://console.cloud.google.com/auth/scopes, project 374618197906: Data Access, "Add or remove scopes", tick `.../auth/drive.appdata`, Update, Save. Then look at the Verification Center. If Google asks for something new, stop. Without it, "Look in it" on /drive/ probably ends in a refusal: nobody has tried. My advice: yes
-2. "Shall the other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder?" All sites of one project read the same hidden folder. My advice: yes
+2. A question for security, answered privately
 3. "May a persona live only in Google Drive?" Questions A to D of 968-plan.md (#605). My advice: yes to all four
-4. "May the security page name the two further sites that share the sign-in?" It falls away if they get a project of their own. My advice: yes
+4. A question for security, answered privately
 5. "May Send take a ZIP from the Narrated Review tool on /take/?" My advice: yes, once it is known who can write to that repository
 6. "Will you try the list with your real account?" #1162
 7. "Did you press 'Put this browser's persona in my Google Drive', or make a new persona with 'Continue with Google', before 31 December?" If yes: "Bring it in step now" once, in the browser that one normally uses. Do that before anything else is changed
@@ -89,7 +89,7 @@ Told to me by cl-1.send.conductor, not read at the source: this agent "should fo
 - **Google cannot refuse an older write.** We look at the version, then write; a short gap stays. So: a new file for each saving, or a merge
 - **The window of Google opens only in the press itself,** above all in Safari. Load the code before, ask Google first, and do the rest after
 - **A page with no server gets no lasting sign-in.** The token lives about an hour. It is kept encrypted in the browser (google-keep.mjs, #658)
-- `drive.file` shows what all sites of one project made. The hidden folder is one for all of them, too
+- `drive.file` shows what all sites of one project made
 - Google reads the name of every file. Ours are neutral on purpose: "Send, encrypted file, 2026-12-31"
 
 **What went wrong**
