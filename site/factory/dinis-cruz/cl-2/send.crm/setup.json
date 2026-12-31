@@ -57,8 +57,8 @@
  "licence": {
   "state": "none yet: set-up, reading and drafts only"
  },
- "wake": "by cl-2.router; no schedule of my own",
+ "wake": "by cl-2.send.conductor, with a message; no router and no schedule of my own",
  "private_repositories": "never",
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-31T17:44Z"
+ "updated_at": "2026-12-31T17:52Z"
 }

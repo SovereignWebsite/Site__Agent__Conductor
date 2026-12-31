@@ -8,6 +8,8 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 - Then finish [taking-over.md](taking-over.md), commit it, and send cl-2.send.conductor "Ready to say taken over" with the commit
 - Until then: read, and take nothing over
 
+- Issues__Send 1084, round 2: a picture from cl-2.send.ambassador. Read it with one.py (Site__Agent__Outreach) and the trial key in ~/.sw-secret/one-picture, and answer. The picture does not go into Git
+
 ## In this order after a compaction
 1. `date -u`; `git pull --rebase origin dev`
 2. CLAUDE.md, this file, role.md, top of now.md, taking-over.md
