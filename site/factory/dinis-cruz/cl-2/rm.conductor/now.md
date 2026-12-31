@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T20:00Z.** The next two releases of riskmandate.ai are made by cl-2.rm.site (Site__Agent__Dev 3101626), read by me, `npm run check` green on both: 1.41.37, the words on the old forms, tree 55355f13; 1.41.38, old sentences in articles and policies, tree b612d1a1. **Next:** a security reader (asked cl-2.maestro), then Dinis's yes to each. If somebody turns out to hold the key of the old forms' vault, 1.41.37 waits. Compaction of my session at about 18:45 UTC; cost before it 118.18 USD, an estimate, read at 17:35 UTC.
+
 **2026-12-31T19:42Z.** **Four releases are live on riskmandate.ai.** Dinis Cruz, 19:35:28 UTC, in my session, event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d: "Yes please put them live". The question before it named each number, each tree, and cl-1.security.semgrep as the reader.
 
 | Release | Commit | Tree | Live, UTC | Changed files, the same as the commit | The way back |
