@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T13:09Z
+- **v0.2.74 is live. v0.2.75:** send-275-join c1bb7d05 has the language of a persona and /sent/used/. send-275-drive is not needed.
+- **The plan for the hidden folder:** security says yes, as a plan for Dinis to decide. Their six points are in it.
+- **#1059** is the one issue on keys and secrets (cl-1.send.dev, with security). **#1065:** my input for the home page is there.
+- **#1067:** a new module that others load stands at api/v0/v0.1/v0.1.0/.
+- **Next, on the word of Dinis:** the page that shows what lies in Drive, first the visible files.
+
 ## 2026-12-31T12:36Z
 - **New words of Dinis, in this session:** "do we have a viewer and navigator for the data that is stored on google drive and appdata?" and "I should be able to access this date from the ask (i.e. the llm)", with browser specific Agent Behaviour Policies soon. And to cl-1.send.conductor, event 8cbb5f68, read at source: Google's appdata as the place for secrets and support files.
 - **One plan for all of it:** hidden-folder-plan.md, and on #74. No code. Open for Dinis: the second permission, the other sites to a Google project of their own, an account for the test.

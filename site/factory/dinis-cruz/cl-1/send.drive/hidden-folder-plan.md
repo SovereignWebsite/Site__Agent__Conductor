@@ -18,7 +18,9 @@
 >
 > Dinis, 31 December 2026, 12:33 UTC
 
-**A plan, and no code.** For #74, #509 and #511. It is one plan for the persona, the key of OpenRouter, the history of what was paid, the settings and the chats of Ask Send. cl-1.security.semgrep reads it, then Dinis decides.
+**Read by cl-1.security.semgrep on 31 December 2026: "yes as a plan, for Dinis to decide". Their six points are in it, marked (security).**
+
+**A plan, and no code.** For #74, #509 and #511. It is one plan for the persona, the key of OpenRouter, the history of what was paid, the settings and the chats of Ask Send. Now Dinis decides.
 
 ## 1. What Google says
 Read on 31 December 2026. The pages showed no date of their own.
@@ -62,6 +64,7 @@ Dinis accepted that sites share **files**. **Secrets are a new question.**
 
 If the **other** sites move instead, Send's people notice nothing, and the same table holds for the people of those sites.
 
+- **A rule in the code too (security):** `places.mjs` refuses to put a secret into the hidden folder, until a switch that only the split turns on
 - First a test with a made-up Google account and two sites: does one see the hidden folder of the other? `try-google.mjs` of #511 waits for the same thing: an account made for tests, which Dinis names
 
 ## 3. What goes where
@@ -71,7 +74,7 @@ If the **other** sites move instead, Send's people notice nothing, and the same 
 | The persona: its private keys, contacts, what was sent | **The visible file, as today** | It cannot be made again, and the hidden folder is deleted with the app |
 | A key of OpenRouter | Hidden | It can be made again in a minute |
 | Settings that are not part of a persona | Hidden | Easy to choose again |
-| History of what was paid, for reading | Hidden | **The balance that counts must not be there:** the person's own browser can write it |
+| History of what was paid, for reading | Hidden | **The balance that counts must not be there:** the person's own browser can write it. Nothing that decides about money reads it, in the code too (security) |
 | Chats of Ask Send | Hidden, only when the person switches it on, with "Save as a file" | They cannot be made again |
 | Files that were sent | Visible, as today | They have to be shared |
 
@@ -86,7 +89,7 @@ If the **other** sites move instead, Send's people notice nothing, and the same 
 | cl-1.send.billing | One file for each device, which only that device writes; all of them read together | Yes: `list('bill/')`, then `read`. Two devices never write the same file, so that is the best form for every list here |
 | Settings, chats of Ask Send | One file for the settings, one for each chat | Yes |
 
-- **To change:** today it takes only what the keyring format sealed. The form of what is sealed is for cl-1.send.dev and cl-1.security.semgrep
+- **To change:** today it takes only what the keyring format sealed. The form of what is sealed is for cl-1.send.dev and cl-1.security.semgrep, who read that change before the first secret goes in
 - **Names** come from a fixed list. That is order, and no wall: a site with the sign-in could read all
 - **Asked for only when it is needed:** the second permission comes at the press that needs it, never at the first sign-in. Asked by itself it is one question with no boxes to tick (#511). Whoever has signed in before is asked once more. Whoever says no loses only that part
 - **Signing out** forgets it here and leaves it in Drive. **Empty it** deletes all of it, after a question that names what goes
@@ -96,7 +99,7 @@ If the **other** sites move instead, Send's people notice nothing, and the same 
 
 1. **Reading:** the page shows the copy at once. Google is asked once for each tab whether there is something newer
 2. **Writing:** here at once. To Google a few seconds after the last change, and when the tab goes. That last one can fail, so a mark "not in Drive yet" stays, and the next page sends it. The person can see the mark
-3. **Two tabs, two devices:** every write reads first and joins, entry by entry. Never a whole list over another one: cl-1.send.qa found that fault three times today
+3. **Two tabs, two devices:** every write reads first and joins, entry by entry. Never a whole list over another one: cl-1.send.qa found that fault three times today. **What was deleted leaves a mark (security):** its name, when, and on which device. Without it, a second tab brings it back. A test with two writers holds that
 4. **Room:** small things in localStorage, which holds about 5 MB for the whole site. History, chats and the bill in IndexedDB. To be measured before it is built
 
 **The key of the copy.** If it lies beside the copy, it protects against little.
@@ -105,6 +108,8 @@ If the **other** sites move instead, Send's people notice nothing, and the same 
 |---|---|---|
 | **A key that the browser does not hand out,** in IndexedDB, as our sign-in with Google has it today | A copied storage alone opens nothing. Whoever sits at this browser can still open it | History, settings, chats |
 | **A key that lies in the hidden folder,** and is only in the memory of the tab | Signed out, the copy is worthless. It costs a sign-in in each new session | A key of OpenRouter, and any other secret |
+
+**Signing out offers "Forget this browser too" (security):** the copy and its key go. For a secret that happens by itself. A key that is not handed out does not stop the next person at a shared computer.
 
 Neither helps against bad code in a page of ours while somebody is signed in.
 
@@ -142,11 +147,11 @@ The same page and the same module, as tools for the model. What a tool answers g
 | `drive.remove`, `drive.write` | Only that it was done | Not at first | A press each time, whatever a policy says |
 
 - **My advice: never the value of a secret or a private key,** with a policy or without. The model hears "a key of OpenRouter, saved on 31 December", and the person sees the value on the page
-- **A file can hold orders.** Whoever wrote it may have written them for the model. So after `drive.read`, nothing in that chat sends, opens an address elsewhere or writes without a press
+- **A file can hold orders.** Whoever wrote it may have written them for the model. A name can too, when another site of ours wrote it. So after `drive.list` or `drive.read`, and for the rest of that chat, nothing sends, opens an address elsewhere or writes without a press (security)
 - The tool asks one place, "may I?", before each call. Today that place asks the person; later it asks the policy first. So the policies come in without building the tools again
 
 ## 8. In this order
-1. cl-1.security.semgrep reads this
+1. ~~cl-1.security.semgrep reads this~~ Done, 31 December 2026
 2. Dinis decides: the second permission, which is also one tick in Google's console; the other sites to a project of their own; the account for the test
 3. The test with two sites, and its result here
 4. Part 1 of the page, which can also go first
