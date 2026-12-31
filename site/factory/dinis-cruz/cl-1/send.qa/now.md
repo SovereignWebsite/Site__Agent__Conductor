@@ -8,6 +8,10 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:06Z
+- **Corrected: work/0014 was wrong as first pushed (8cfd7414).** It held 12 MB of built pages beside the test. No secret was in it: what the leak scan named is the site's own public browser key and a line of its code. Now it is the test alone, with a new SHA-256 in work/README.md, tried again from a clean checkout. The large file stays in the history of the repository.
+- From now on tools/check.sh is read before the push, and not after it.
+
 ## 2026-12-31T14:04Z
 - **/drive/ on 45d30a8a: all of work/0013 is repaired,** and my tests are in it as I wrote them; 18 of 18. Tried again: 1,500 files, the keyboard at 320 pixels, a preview that cannot be stopped (now it says so, and it can be stopped by itself). Two small points went to cl-1.send.drive by message; with them in, it has my yes.
 - **"Send again" in two tabs (0006 to 0008 of cl-1.send.feedback, on 8b672556): the lock holds.** Three tabs that press at the same instant send once; a tab that is closed on the way gives the lock back. One way through: a message that went half, and a tab that has not heard of it, sends the words again. That is work/0014, with a small one beside it.
