@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T23:20Z
+- **#535 is handed in** for v0.2.83, as a pull request of Issues__Send: runs here end as at GitHub, every red line at the end, a short set of 10 minutes 26 seconds. All 219 parts are good here. The short set is weak for new faults, and the page of the patch says so with numbers
+- **Next:** the look at v0.2.80 when it is live
+
 ## 2026-12-31T22:42Z
 - **#535, how Send is tested:** a run here now has the letters, zone and language of GitHub, reaches no other site, and lists every red line at its end. Two red tests of today that our machines did not show come here too. All 219 parts run with it now: 151 done, none red. The patch comes after that
 - **The scan of v0.2.83:** the scanner reads the test of the lane now, pull request 1264 of Issues__Send. cl-2.send.drive has it in the set. Security has to scan once more
