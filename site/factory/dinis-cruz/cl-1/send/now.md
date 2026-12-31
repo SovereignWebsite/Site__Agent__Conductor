@@ -4,7 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
-## 2026-12-31 15:03Z
+## 2026-12-31 15:24Z
+- **New direction from Dinis (about 15:16Z): Send starts with making something, and sending is the last step.** Article and prototype by the journalist, live since 15:15Z: https://newsroom.sgit.ai/articles/make-something-and-send-it.html. Thirteen issues in Issues__Send: 1101 (the whole), 1102 home page, 1103 make one back, 1104 song, 1105 chat, 1106 which model, 1107 limits, 1108 the counts, 1109 one page for each platform, 1110 Pollinations, 1111 Hugging Face, 1112 Dropbox, 1113 SoundCloud and Spotify. With cl-1.send.design, openrouter, drive, dev-ops and llm; the standing note on #175 asks every account to draw 1102 and 1103.
+- **Open for Dinis:** who builds Dropbox. The licence of cl-1.send.drive covers Google Drive only, so it does the study and no code. cl-1.infra is asked what it needs for repositories of the new platforms. #1105 has an answer, pull request #1114.
+- **v0.2.76 closed at d5b7696b,** full run 52989179281. Yes of cl-1.send.qa on d5b7696b; the last word of security is to come. $S/release76.sh is ready; the yes of Dinis for the release is still missing (asked since 14:32Z).
+- v0.2.77 also gets: send-276-agent-keys, QA's 0012, persona 0006 and 0007.
+
+## 2026-12-31 15:01Z
 - **Context compacted** about 14:54Z.
 - **v0.2.76: send-276-join 21ffa15c,** second trial run started. In since 01497710: cl-1.send.drive's repair (a persona with no key cannot write over the one in Drive), feedback 0011 and 0013 (the red test looked too early; the page is right), cl-1.send.dev's contacts in two tabs (c875eeff). To come: the text for people (cl-1.send.persona), QA's 0018 when security says yes.
 - For v0.2.77 also: send-276-agent-keys 01ea63ab (#1052).
