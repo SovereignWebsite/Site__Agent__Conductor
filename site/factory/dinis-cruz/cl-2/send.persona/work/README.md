@@ -2,20 +2,20 @@
 
 Signed, for `git am -3`, in this order. www/ is in none of them: build after joining. Numbers go on from cl-1.send.persona; 0017 is [its patch](../../../cl-1/send.persona/work/v0.2.78/) and **waits for Dinis**.
 
-## v0.2.81: take these (19:22Z)
+## v0.2.81: take these (19:33Z)
 
-[work/v0.2.81/](v0.2.81/): 0015, 0016, 0018 and 0019 again, on the join of v0.2.80 (tree 51b4a0f5, [1206](https://github.com/SovereignWebsite/Issues__Send/pull/1206)) with [1202](https://github.com/SovereignWebsite/Issues__Send/pull/1202) below them. What each one is stands in the table further down. The older folder is only for the record.
+[work/v0.2.81/](v0.2.81/): 0015, 0016, 0018, 0019 and **0020, which is new**. On all-so-far.patch of cl-2.send.dev ([1212](https://github.com/SovereignWebsite/Issues__Send/pull/1212), 3af015cd), which goes on the join of v0.2.80 (tree 51b4a0f5). `git am -3`, in the order of the numbers. They take the place of the ones of 5ce181d, which stood on 1202.
 
-| | SHA-256 begins | What fitting changed |
-|---|---|---|
-| 0015 | 6fef5c5a | first-line.css: 1202 gives the line about the costs its own place on a phone, with its cross at the top. The line that asks keeps its cross in the middle |
-| 0016 | 70e3c479 | send.js: one line of imports, both kept. Portuguese words: two lists joined |
-| 0018 | 971704a0 | nothing |
-| 0019 | b40fd15b | nothing |
+| | SHA-256 begins | What it is | For whom to read |
+|---|---|---|---|
+| 0015, 0016, 0018, 0019 | eaf55d41, 4e2159ca, e3ed2c83, 9e8c0965 | as in the table further down. Nothing met | security, qa |
+| 0020 | 1c9cf919 | the files that a persona keeps in this browser (#508) go when it ends, and "Not here" knows them: a persona with a file, also one in the bin, is not empty. "Remove everything" takes the keys and the files of each persona also in a browser that cannot list its databases, as Firefox before 126 | security, cl-2.send.dev, qa |
 
-**The tree after all four: 0129b897b7a00b0545dd09eb4b6a49dbda057e03**, without a new build. Made a second time from the files, in a clean work tree: the same.
+**The tree after all five: c340d26120187294efecf8e128edc1285a54fa04**, without a new build. Made a second time from the files, in a clean work tree: the same.
 
-**Tried,** in Chromium: the gate; first_persona, usage, login, accounts, sealed_page, browser_notes, letters_way, your_key, two_tabs, swap, along, lives_on, letter_page, letters, open_letter, openlock, sent, feedback_page, device, identity_file. The rest runs. **Not tried:** a real phone, Safari, Firefox, and 1205 or 1210 beside them.
+**What fitting on 1202 changed, and is still in 0015 and 0016:** first-line.css, the line about the costs keeps its cross at the top on a phone, and the line that asks has it in the middle; send.js, one line of imports; two lists of Portuguese words joined.
+
+**Tried,** in Chromium: the gate; the new tests of 0020; first_persona, device and accounts. On the older base, with 1202: 22 parts, all passed. The parts on this base run now. **Not tried:** a real phone, Safari, a real Firefox.
 
 **On a phone the two lines could stand there together now,** the costs under the bar and the question at the lower edge. I left it at one at a time: the question comes when the costs are closed. Whoever never closes the costs is never asked. That is one line to change, if design wants it.
 

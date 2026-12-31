@@ -2,6 +2,10 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T19:33Z
+- **Fitted again, on the join of cl-2.send.dev (1212):** 0015, 0016, 0018, 0019, and a new one, 0020: the files of a persona end with it (#508). [work/README.md](work/README.md)
+- **Next:** the tests on that base, then the reading of the lock on files
+
 ## 2026-12-31T19:22Z
 - **0015, 0016, 0018 and 0019 are fitted on v0.2.80 with 1202**, for v0.2.81: [work/README.md](work/README.md). The first 20 parts of the tests passed, the rest runs
 - **I am the reader for the keys** of the lock on files of a persona (#508), which cl-2.send.dev writes

@@ -1,7 +1,7 @@
-From 6e2e539b62e01fa1c6cc64f8084b5e3ebd75a9a2 Mon Sep 17 00:00:00 2001
+From b702697aec7d2eb77d67d7790b3fe419ef7d66e2 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 16:58:19 +0000
-Subject: [PATCH 16/18] Your key goes with a message to a person when one says
+Subject: [PATCH 16/19] Your key goes with a message to a person when one says
  so; a browser that lives on for 402 days; a letter from somebody you know by
  name (#844, #848, #1046 part 14)
 
@@ -47,7 +47,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
  create mode 100644 website/assets/app/no-room.js
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 2ab25fc5d8..3c83457be6 100644
+index debe57c507..04356cdd18 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -36,9 +36,11 @@
@@ -533,7 +533,7 @@ index fa9dd6280e..fb910386e3 100644
      }
      const shown = h('img', { src: url, alt: made.alt, id: 'file-picture', class: 'file-picture' }), note = h('p', { class: 'muted', id: 'picture-note' }), sized = () => { note.textContent = `The picture is ${bytesLabel(made.png.size)}. A chat that makes pictures smaller, or turns them into photos, loses the file. Nothing left this browser: no server has the file or its key.` }
 diff --git a/website/assets/app/send.js b/website/assets/app/send.js
-index 5016f0f266..08f76d4ad9 100644
+index 4431776ee6..54158ded62 100644
 --- a/website/assets/app/send.js
 +++ b/website/assets/app/send.js
 @@ -9,7 +9,7 @@

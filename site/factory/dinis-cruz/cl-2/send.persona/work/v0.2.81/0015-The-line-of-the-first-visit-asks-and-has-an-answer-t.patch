@@ -1,7 +1,7 @@
-From d97a740d5281f0e6b2d33b12cda304501df38361 Mon Sep 17 00:00:00 2001
+From e33602b84e6502e83871c27b62e0e1f6b6199521 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 16:58:19 +0000
-Subject: [PATCH 15/18] The line of the first visit asks, and has an answer
+Subject: [PATCH 15/19] The line of the first visit asks, and has an answer
  that deletes: "Keep my key", "Not here" (#1064)
 
 Until now the line said that the key is kept at the first use, and the code read a no (send.sgit.ai.first.no) that no page ever wrote. Words and look by cl-1.send.design. "Not here" deletes the persona of this page and remembers the no; with a question first when somebody may have the key; with anything else in it, the user area says what goes. "Make a new one" is the way back. Nothing is stored before one of the two answers, or a first act as before. The home page uses the same code.

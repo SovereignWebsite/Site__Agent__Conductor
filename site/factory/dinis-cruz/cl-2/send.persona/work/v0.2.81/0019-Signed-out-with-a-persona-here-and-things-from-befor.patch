@@ -1,7 +1,7 @@
-From 09797d5f2ea09c48d5b1e9f9c39777b8fde5cc68 Mon Sep 17 00:00:00 2001
+From c19bd0519b616c23bc1346b2e47b3c2a3f732b87 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 18:14:46 +0000
-Subject: [PATCH 18/18] Signed out, with a persona here and things from before:
+Subject: [PATCH 18/19] Signed out, with a persona here and things from before:
  the persona stands first, and not behind "Another way" (#1171)
 
 User area said "Welcome back" to them, and its large button made one more persona. Now they see their personas, as somebody does who has nothing from before. What is from before is offered inside of the persona, as it was, and after "Start". Whoever has no persona here still reads "Welcome back".

@@ -13,7 +13,7 @@
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
-  "state": "0015, 0016, 0018 and 0019 are fitted on v0.2.80 with 1202, for v0.2.81 (work/v0.2.81/). The rest of the tests runs",
+  "state": "0015, 0016, 0018, 0019 and the new 0020 are fitted on the join of v0.2.81 (Issues__Send 1212). The tests on it run",
   "waiting_on": [
     { "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already", "who": "Dinis Cruz", "since": "2026-12-31T13:29Z" },
     { "what": "the reading of 0015, 0016, 0018 and 0019 (work/README.md)", "who": "security and qa, by cl-2.send.conductor", "since": "2026-12-31T18:18Z" },
@@ -21,5 +21,5 @@
     { "what": "point 5.7 of the hand-over, by message", "who": "security, by cl-2.send.conductor", "since": "2026-12-31T18:47Z" },
     { "what": "my licence", "who": "the licence agent of account B", "since": "2026-12-31T17:58Z" }
   ],
-  "updated": "2026-12-31T19:22Z"
+  "updated": "2026-12-31T19:33Z"
 }

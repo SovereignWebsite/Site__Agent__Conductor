@@ -1,0 +1,197 @@
+From ee27291cee0163ce9b0ddcc064841c5a85dcf68d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 19:32:41 +0000
+Subject: [PATCH 19/19] The files that a persona keeps in this browser go when
+ it ends, and "Not here" knows them (#508, #1064)
+
+A persona with a file, also one in the bin, is not empty: "Not here" leads to the user area and deletes nothing. The database of the files has one name, filesDb(id), and goes with the keys: at the end of a persona, of a tab's persona, and after 14 days. "Remove everything" takes it also in a browser that cannot say which databases it has. No page keeps files yet.
+
+Agent: cl-2.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb
+---
+ tests/test_accounts.mjs               |  2 +-
+ tests/test_device.mjs                 |  6 ++++++
+ tests/test_first_persona.mjs          | 11 +++++++++++
+ website/assets/app/accounts.mjs       |  9 ++++++---
+ website/assets/app/device.js          |  6 ++++--
+ website/assets/app/first-persona.mjs  |  2 +-
+ website/assets/app/identity-store.mjs | 11 ++++++++++-
+ website/assets/app/place-browser.mjs  |  2 +-
+ 8 files changed, 40 insertions(+), 9 deletions(-)
+
+diff --git a/tests/test_accounts.mjs b/tests/test_accounts.mjs
+index 976d09c8d9..5dd0cd3a8d 100644
+--- a/tests/test_accounts.mjs
++++ b/tests/test_accounts.mjs
+@@ -11,7 +11,7 @@ const A = await import(path.join(import.meta.dirname, '../website/assets/app/acc
+ class Store { constructor(o = {}) { this.m = new Map(Object.entries(o)) } get length() { return this.m.size } key(i) { return [...this.m.keys()][i] ?? null } getItem(k) { return this.m.has(k) ? this.m.get(k) : null } setItem(k, v) { this.m.set(k, String(v)) } removeItem(k) { this.m.delete(k) } }
+ const idb = () => ({ deleted: [], deleteDatabase(n) { this.deleted.push(n) } })
+ /** The two databases of a persona: its keys, and the key of its sign-in with Google (#658). */
+-const both = id => ['send.sgit.ai.keys.' + id, 'send.sgit.ai.google.' + id]
++const both = id => ['send.sgit.ai.keys.' + id, 'send.sgit.ai.files.' + id, 'send.sgit.ai.google.' + id]
+ const BEFORE = { 'send.sgit.ai.keyring.v1': '{"version":1,"entries":[{"id":"old","label":"from before"}]}', 'sgit.send.ui.theme': 'night' }
+ const T0 = Date.parse('2026-12-26T13:00:00Z')
+ 
+diff --git a/tests/test_device.mjs b/tests/test_device.mjs
+index ef325ca146..1aa0f986c9 100644
+--- a/tests/test_device.mjs
++++ b/tests/test_device.mjs
+@@ -53,6 +53,12 @@ test('after it nothing is left, of all that a browser that was used has kept, an
+     await go(page, '/'); assert.equal(new URL(page.url()).pathname, '/', 'the usual home page again')
+     await go(page, '/keys/'); await page.waitForSelector('#make-key', { timeout: WAIT }); assert.match(await page.innerText('#kept'), /keeps no keys for you yet/); assert.deepEqual(v.faults.filter(f => !/status of 404/.test(f)), [])      // a new vault looks for parts that are not there yet
+ })
++test('a browser that cannot say which databases it has, as Firefox before 126: the keys and the files of each persona go too', async () => {
++    const v = await visitor(), { page } = v; await go(page, '/login/?new'); await page.waitForSelector('#start', { timeout: WAIT }); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT })
++    await page.evaluate(async () => { const [A, { browserPlace }] = await Promise.all([import('/assets/app/accounts.mjs'), import('/assets/app/place-browser.mjs')]); await browserPlace({ db: A.filesDb(A.current().id), sealed: () => true }).write(new Blob(['made up'])) }); await go(page, '/404.html')
++    const got = await page.evaluate(async () => { const all = indexedDB.databases.bind(indexedDB), was = (await all()).map(d => d.name); IDBFactory.prototype.databases = undefined; await (await import('/assets/app/device.js')).removeAll(); return { was, now: (await all()).map(d => d.name) } })
++    assert.ok(got.was.some(n => /\.files\./.test(n)) && got.was.some(n => /\.keys\./.test(n)), String(got.was)); assert.deepEqual(got.now, []); await v.context.close()
++})
+ test('on a phone: it asks, "Keep it" keeps all of it, and two presses remove it', async () => {
+     const v = await person({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, colorScheme: 'dark' }), { page } = v; await go(page, '/keys/'); await page.tap('#remove-all'); await page.waitForSelector('#remove-no', { timeout: WAIT }); await look(page, 'device-phone')
+     await page.tap('#remove-no'); assert.equal(await page.locator('#device-ask > *').count(), 0); assert.ok((await stored(v)).local.includes('send.sgit.ai.keyring.v1')); assert.equal(await page.evaluate(() => document.activeElement.id), 'remove-all')
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index f766936915..5c70412e56 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -66,6 +66,17 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         }
+     })
+ 
++    test('a file that the persona keeps in this browser (#508) counts as something in it: "Not here" deletes nothing, and asking makes no database; when a persona ends, its files go too, also with a page open that reads them, and those of another persona stay', async () => {
++        const v = await visitor(); await asTest(v); const { page } = v, dbs = () => page.evaluate(async () => (await indexedDB.databases()).map(d => d.name).sort()), id = () => page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.current()?.id ?? null))
++        const file = (p, bin) => p.evaluate(async bin => { const [A, { browserPlace }] = await Promise.all([import('/assets/app/accounts.mjs'), import('/assets/app/place-browser.mjs')]); window.place = browserPlace({ db: A.filesDb(A.current().id), sealed: () => true }); const e = await place.write(new Blob(['made up'])); if (bin) await place.bin(e.id); return e.id }, bin)
++        await go(page, '/use-cases/'); await offered(page); await page.click('#first-keep'); await page.waitForSelector('#first-line[data-says=kept]', { timeout: WAIT }); const one = await id()
++        assert.equal(await page.evaluate(id => import('/assets/app/identity-store.mjs').then(S => S.hasFiles(id)), one), false); assert.ok(!(await dbs()).some(n => /files/.test(n)), 'asking makes none')
++        await file(page, true); await page.click('#first-no'); await page.waitForURL('**/login/', { timeout: WAIT }); assert.equal(await id(), one, 'a file in the bin is something too: nothing is deleted'); assert.ok((await dbs()).includes('send.sgit.ai.files.' + one)); assert.equal(v.asked, '')
++        await go(page, '/login/?new'); await page.waitForSelector('#start', { timeout: WAIT }); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }); const two = await id(); assert.notEqual(two, one); await file(page)
++        const other = await v.context.newPage(); await go(other, '/use-cases/'); await file(other); await page.evaluate(id => import('/assets/app/accounts.mjs').then(A => A.end(id)), two)
++        await page.waitForFunction(async n => !(await indexedDB.databases()).some(d => d.name === n), 'send.sgit.ai.files.' + two, { timeout: 10000 }); await page.waitForTimeout(1000); assert.ok(!(await dbs()).includes('send.sgit.ai.files.' + two), 'the page that was open made no new one'); await other.close()
++        assert.equal(await page.evaluate(id => import('/assets/app/identity-store.mjs').then(S => S.hasFiles(id)), one), true, 'the other persona keeps its files'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('sending is the first act: the persona that was shown is kept, with its key and card, and the bar names it', async () => {
+         const v = await visitor(); await asTest(v); const { page } = v
+         await go(page, '/send/'); await offered(page); const name = await page.evaluate(() => globalThis.sendFirst.name())
+diff --git a/website/assets/app/accounts.mjs b/website/assets/app/accounts.mjs
+index beec3aef02..f32814782e 100644
+--- a/website/assets/app/accounts.mjs
++++ b/website/assets/app/accounts.mjs
+@@ -33,13 +33,16 @@ function hold(id, local) {
+ /** Deletes what a closed tab left, only when no tab holds its lock; without Web Locks, by the age alone. Its entry goes when the database has gone. */
+ function drop(id, local, idb, locks) {
+     const gone = () => { const t = read(local, TABS, {}); delete t[id]; local.setItem(TABS, JSON.stringify(t)) }
+-    const go = () => { unsign(id, idb); let r; try { r = idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { return } if (r && typeof r === 'object') r.onsuccess = gone; else gone() }
++    const go = () => { unsign(id, idb); noFiles(id, idb); let r; try { r = idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { return } if (r && typeof r === 'object') r.onsuccess = gone; else gone() }
+     if (locks) locks.request(LOCK(id), { ifAvailable: true }, lock => { if (lock) go() }).catch(() => {}); else go()
+ }
+ /** #605: the identity of this tab (CHOSEN), and a tab that signed out and takes none (OUT), in sessionStorage. HERE is the one used last: a new tab begins with it. */
+ export const CHOSEN = 'send.sgit.ai.acct.chosen', OUT = 'send.sgit.ai.acct.out'
+ /** The sign-in with Google that an identity keeps (google-keep.mjs, #658): a record in its storage, and a database with the key of it. Both go when it ends, and when it signs out. */
+ export const SIGNED = 'send.sgit.ai.google.signed', signedDb = id => 'send.sgit.ai.google' + (id ? '.' + id : '')
++/** The databases of a persona: its keys and contacts, and the files that it keeps in this browser (place-browser.mjs, #508). They go together, and there is one place that says which. */
++export const filesDb = id => 'send.sgit.ai.files.' + id
++const noFiles = (id, idb) => { try { idb?.deleteDatabase(filesDb(id)) } catch { /* nothing kept there */ } }
+ const unsign = (id, idb) => { try { idb?.deleteDatabase(signedDb(id)) } catch { /* nothing kept there */ } }
+ /** Who takes an identity leaves nothing of a sign-in from before it: no button inside the identity would reach that one (security, round 279). */
+ const before = (local, idb) => { local.removeItem(SIGNED); unsign('', idb) }
+@@ -56,7 +59,7 @@ function finish(id, local, idb) {
+     const list = read(local, ACCOUNTS, []), a = list.find(x => x.id === id)
+     if (a && !a.ending) { a.ending = true; local.setItem(ACCOUNTS, JSON.stringify(list)) }
+     for (const k of names(local, id)) local.removeItem(k)
+-    try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } unsign(id, idb)
++    try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } noFiles(id, idb); unsign(id, idb)
+     if (local.getItem(HERE) === id) local.removeItem(HERE)
+     local.setItem(ACCOUNTS, JSON.stringify(read(local, ACCOUNTS, []).filter(x => x.id !== id)))
+     told?.postMessage({ ended: id })          // other tabs drop what they hold of it, and let go of its database
+@@ -173,7 +176,7 @@ export function rename(id, name, { local = globalThis.localStorage, session = gl
+ }
+ 
+ export function end(id, { local = globalThis.localStorage, session = globalThis.sessionStorage, idb = globalThis.indexedDB } = {}) {
+-    if (read(session, TAB, null)?.id === id) { for (const k of names(session, id)) session.removeItem(k); session.removeItem(TAB); try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } unsign(id, idb); const tabs = read(local, TABS, {}); delete tabs[id]; local.setItem(TABS, JSON.stringify(tabs)); return }
++    if (read(session, TAB, null)?.id === id) { for (const k of names(session, id)) session.removeItem(k); session.removeItem(TAB); try { idb?.deleteDatabase('send.sgit.ai.keys.' + id) } catch { /* nothing kept there */ } noFiles(id, idb); unsign(id, idb); const tabs = read(local, TABS, {}); delete tabs[id]; local.setItem(TABS, JSON.stringify(tabs)); return }
+     if (session.getItem(CHOSEN) === id) session.removeItem(CHOSEN)
+     finish(id, local, idb)
+ }
+diff --git a/website/assets/app/device.js b/website/assets/app/device.js
+index 12fd9da44a..538cf2f63e 100644
+--- a/website/assets/app/device.js
++++ b/website/assets/app/device.js
+@@ -23,16 +23,18 @@ export async function left() {
+ }
+ /** Firefox before 126 cannot say which databases there are, so the ones of keystore.js and google-keep.mjs are named. */
+ const databases = async () => new Set(['send.sgit.ai.keys', 'send.sgit.ai.google', ...(await quiet(() => indexedDB.databases())?.catch(() => []) ?? []).map(d => d.name)])
++/** The ones of each persona by their ids, for that browser: read before the list of the personas goes. */
++const ofPersonas = () => { const ids = [...(quiet(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts'))) ?? []).map(a => a.id), ...Object.keys(quiet(() => JSON.parse(localStorage.getItem('send.sgit.ai.acct.tabs'))) ?? {})]; return ids.flatMap(id => ['keys', 'files', 'google'].map(x => `send.sgit.ai.${x}.${id}`)) }
+ /** Another tab that uses it lets go when it is asked, see keystore.js. One that does not is told to the person, and not waited for. */
+ const drop = name => new Promise(ok => { const r = quiet(() => indexedDB.deleteDatabase(name)); if (!r) return ok(); r.onsuccess = r.onerror = ok; r.onblocked = () => setTimeout(ok, 1500) })
+ 
+ /** Takes everything out, and gives what is left: an empty list when all went well. */
+ export async function removeAll() {
+-    keepNoMore()
++    keepNoMore(); const theirs = ofPersonas()
+     try { globalThis.SGObs?.forget?.() } catch { /* no counting on this page */ }          // sg-obs v1.6.1 and later: this page sends no visitor number any more, and writes none again
+     quiet(() => localStorage.setItem('send.sgit.ai.removed', 'now'))        // so that there is something to clear: the other tabs hear a clear, see theme.js
+     for (const place of [() => localStorage, () => sessionStorage]) quiet(() => place().clear())
+-    for (const name of await databases()) await drop(name)
++    for (const name of new Set([...await databases(), ...theirs])) await drop(name)
+     for (const c of await quiet(() => caches.keys())?.catch(() => []) ?? []) await caches.delete(c).catch(() => {})
+     for (const c of document.cookie.split('; ').filter(Boolean)) document.cookie = `${c.split('=')[0]}=; path=/; max-age=0`
+     // A busy browser needs a moment until a database is really gone, and another tab until it has let go. So it looks again before it says that something is left.
+diff --git a/website/assets/app/first-persona.mjs b/website/assets/app/first-persona.mjs
+index 5ebdb4dba6..dc6f45fad4 100644
+--- a/website/assets/app/first-persona.mjs
++++ b/website/assets/app/first-persona.mjs
+@@ -85,7 +85,7 @@ async function another(name) {
+ export async function leave() {
+     const A = await import('./accounts.mjs'), a = A.current()
+     if (a) {
+-        const S = await import('./identity-store.mjs'), more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await S.contactsIn(a.keys)).length || (await S.keysIn(a.keys)).length > 1
++        const S = await import('./identity-store.mjs'), more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await S.contactsIn(a.keys)).length || (await S.keysIn(a.keys)).length > 1 || await S.hasFiles(a.id)
+         if (more) { location.assign((pt() ? '/pt' : '') + '/login/'); return false }
+         if (!untouched(a.id) && !(await import('./ui.js')).sure('Delete this key from this browser? If you gave it to somebody, what they send you with it opens nowhere any more.')) return false
+         A.end(a.id); globalThis.sendBar?.(null)
+diff --git a/website/assets/app/identity-store.mjs b/website/assets/app/identity-store.mjs
+index 773531feb4..38bbd7a964 100644
+--- a/website/assets/app/identity-store.mjs
++++ b/website/assets/app/identity-store.mjs
+@@ -2,7 +2,7 @@
+  * it would make a database by a look), for /login/ and /login/drive/. Taking an identity in, from a file (piece F) or from Google Drive (piece E), is here
+  * once: always a new identity, never merged, all or nothing, read back before it is said to be done. What passes between the two pages goes by these
+  * stores of this browser, never by an address. */
+-import { list, current, start as startAccount, end, setDrive, RING, REMOVED } from './accounts.mjs'
++import { list, current, start as startAccount, end, setDrive, filesDb, RING, REMOVED } from './accounts.mjs'
+ 
+ /** The heading of the way to Google Drive on the first page of an identity. /login/drive/ sends people to it by these words, so they stand here once. */
+ export const TO_DRIVE = 'Keep it in my Google Drive'
+@@ -18,6 +18,15 @@ export async function contactsIn(name) { const d = name && await db(name); if (!
+ /** How many keys of its own a store holds, without reading them: a count, so that no private part comes into the page for it (security, 30 Dec). */
+ export async function keysCount(name) { const d = name && await db(name); if (!d) return 0; try { return d.objectStoreNames.contains('mine') ? await ask(d.transaction('mine').objectStore('mine').count()) : 0 } finally { d.close() } }
+ 
++/** Does this persona keep files in this browser, also in the bin? Counted, and not read; and no empty database is made by asking. What cannot be asked counts as yes, because the answer decides if a press deletes. */
++export async function hasFiles(id) {
++    const name = filesDb(id); if (!(await indexedDB.databases?.().then(l => l.some(d => d.name === name), () => true) ?? true)) return false
++    return new Promise(ok => {
++        let none = false; const r = indexedDB.open(name); r.onupgradeneeded = () => { none = true; r.transaction.abort() }; r.onblocked = () => ok(true); r.onerror = () => ok(!none)
++        r.onsuccess = async () => { const d = r.result; d.onversionchange = () => d.close(); try { ok(d.objectStoreNames.contains('entries') && await ask(d.transaction('entries').objectStore('entries').count()) > 0) } catch { ok(true) } finally { d.close() } }
++    })
++}
++
+ /** Whether a store holds the private key of this fingerprint: counted too, and not read. */
+ export async function holdsKey(name, print) { const d = name && await db(name); if (!d) return false; try { return d.objectStoreNames.contains('mine') && await ask(d.transaction('mine').objectStore('mine').count(print)) > 0 } finally { d.close() } }
+ 
+diff --git a/website/assets/app/place-browser.mjs b/website/assets/app/place-browser.mjs
+index d8ddc7e56b..46b78bc955 100644
+--- a/website/assets/app/place-browser.mjs
++++ b/website/assets/app/place-browser.mjs
+@@ -12,7 +12,7 @@
+  *   place.bin(id) -> { undo }, place.remove(id)     the bin keeps a file for 30 days; remove leaves nothing here
+  *
+  * It takes no name, no folder and no word about a file, like every place: they live in the persona's encrypted list (files.mjs). Whoever looks into this browser sees how many files there are, how large and from when.
+- * Before a page uses it: the database has to go when its persona ends (accounts.mjs), like the one of its keys. */
++ * The database is filesDb(id) of accounts.mjs. It goes when its persona ends, like the one of its keys. */
+ import { PlaceFault, no, faultOf } from './place-fault.mjs'
+ 
+ const MB = 1024 * 1024, DAY = 86400e3, ID = /^[A-Za-z0-9_-]{22}$/
+-- 
+2.43.0
+

@@ -1,7 +1,7 @@
-From b9730132b7bd0d575a1b838ae681f1ecdf3b95e7 Mon Sep 17 00:00:00 2001
+From be6e3576cb7f9113fcab00572bebe6e03444c32c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 18:09:07 +0000
-Subject: [PATCH 17/18] Two tests: the line that asks comes after the line
+Subject: [PATCH 17/19] Two tests: the line that asks comes after the line
  about the costs, and another key is told by its card
 
 A driven browser gets no line about the costs, so no test saw both lines as a person does. And two made-up names can be the same by chance (cl-1.send.qa, #1063), so "Make my key" is told by the card (#1064).
