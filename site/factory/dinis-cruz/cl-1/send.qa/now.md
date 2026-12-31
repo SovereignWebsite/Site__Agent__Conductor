@@ -8,6 +8,26 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:26Z
+- **send-275-accounts 19cb4d9f3 of cl-1.send.dev,** my two walks walked again by presses (browsers/again.mjs), on copies:
+
+| Point | Now |
+|---|---|
+| PT or EN with a half-typed secret, or a chosen file | Asks first; with No, the words stay. With nothing begun it just goes |
+| What you sent remembers the last check | Yes: "Worked today at 13:25" |
+| It says at the top what is not in the list | Yes |
+| Contacts begins with the people that one has | Yes |
+| One vault stands once, and says what one can do | Yes |
+| The history of a vault begins with the date | Yes |
+| The user area shows the last check | **Not yet:** still "Not checked", beside a list that says "Worked today" |
+| The user area names the vaults | **Not yet** |
+| "Open in Vaults" on a vault that is not kept | **Not yet:** "No vaults on this device yet" |
+
+- **Admin on send-275-join bfc5b0d1:**
+  - Issues, with the real public list (530 issues): lists, finds a number, opens one. When GitHub does not answer for the comments, it says so and gives the link.
+  - **Review: "Start" seems to do nothing.** 6 of its 11 steps are on pages that may hold no panel, and two of the three reviews begin on one: "Send a password" and "Make your persona". One lands on the page, and nothing says that a review has begun, which step it is, or how to go on. Only a press on Messages opens a window with the step. Where the panel fits ("Send a file") it is good: the step, Back, Good as it is, Next.
+- **Not tried:** Activity with real data; the reply opened from the question.
+
 ## 2026-12-31T13:22Z
 - **v0.2.75, send-275-join bfc5b0d1:** a blocked window is told rightly now. **A window that comes late,** after 5 seconds, opens as the wrong persona, and for whom the message was is gone. Test: work/0010. work/0009 (two tabs) is not repaired there yet.
 

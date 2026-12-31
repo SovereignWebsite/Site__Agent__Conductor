@@ -51,6 +51,7 @@ async function route(r, who) {
         if (u.pathname.startsWith('/api/vault/append/write/')) return r.fulfill({ headers: cors, contentType: 'application/json', body: '{"ok":true}' })          // the counting: answered here, and sent nowhere
         // Admin reads what waits for an answer from another site of ours: here it is made up
         if (u.host === 'conductor.agents.sovereignweb.site' && MADE[path.basename(u.pathname)]) return r.fulfill({ headers: cors, contentType: 'application/json', body: JSON.stringify(MADE[path.basename(u.pathname)]) })
+        const real = at(`real/${u.host}${u.pathname}`); if (q.method() === 'GET' && !real.includes('..') && existsSync(real)) return r.fulfill({ headers: cors, contentType: 'application/json', body: readFileSync(real) })          // a copy of public data, put there before
         note({ who, refused: `${q.method()} ${u.host}${u.pathname.slice(0, 80)}` }); return r.abort()
     } catch (e) { note({ who, fault: String(e.message).split('\n')[0], url: u.pathname }); return r.abort().catch(() => {}) }
 }
