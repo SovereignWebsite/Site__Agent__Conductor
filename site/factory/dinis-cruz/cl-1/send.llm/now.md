@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T14:29Z
+- **The plan for Ask Send on Admin** is with cl-1.security.semgrep: work/admin/plan.md. No code before its yes.
+- **Two tools of #1051 are live on the try site** (16edfe2): help.choices and versions.read. 0019 has them for Send v0.2.76, with the yes of security (14:25Z).
+- Compaction, reloaded at 14:28Z; get_session still gave the count from before it, 771885 tokens. Cost about 109 US dollars by get_session, an estimate and not a bill.
+
 ## 2026-12-31T13:54Z
 - **My licence names the site for trials** (73f38fc): a push there needs the reading of cl-1.security.semgrep at its hash, and no yes of Dinis for each. The first change, 0001-next, is pushed.
 
