@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:22Z
+- **v0.2.75, send-275-join bfc5b0d1:** a blocked window is told rightly now. **A window that comes late,** after 5 seconds, opens as the wrong persona, and for whom the message was is gone. Test: work/0010. work/0009 (two tabs) is not repaired there yet.
+
 ## 2026-12-31T13:18Z
 - **v0.2.74 is live, and nothing is lost.** Looked at from 13:09 with all seven kept people, bruno and edda first, whose tabs of v0.2.73 went on working. cleo's history cannot be opened, as before the release.
 - **Found on the way, and live since long:** Messages open in two tabs. A message that arrived becomes "Not sent" with "Send again", in both. Test: work/0009. For v0.2.75.
