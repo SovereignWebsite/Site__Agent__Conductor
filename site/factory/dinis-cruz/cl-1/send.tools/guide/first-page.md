@@ -32,7 +32,7 @@ api/latest/                                        made by a program: the newest
 
 The three folders of a version have to fit each other: `v0`, then `v0.1`, then `v0.1.x`.
 
-(For the small form Dinis wrote `api/v0/v0/1/v0.1.0`. We read `v0/1` as `v0.1`, as it is in all of the older code. The two programs know the form with many parts from the afternoon of 31 December on.)
+(For the small form Dinis wrote `api/v0/v0/1/v0.1.0`. We read `v0/1` as `v0.1`, as it is in all of the older code.)
 
 > "you need to allow each component to have its own version, right? And then everything that's merged into the latest. But it's very important that you have the ability for the components to version independently."
 >
@@ -77,7 +77,7 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 ## 6. Before it goes out
 
 - [ ] The folders fit: `v0/v0.1/v0.1.0`
-- [ ] `manifest.json` has the SHA-256 of each file, made by a program: `node cut-api.mjs site/api v0.1.0`
+- [ ] `manifest.json` has the SHA-256 of each file, made by a program: `node cut-api.mjs site/api v0.1.0`, or for one part `node cut-api.mjs site/api core/zip v0.1.0`
 - [ ] `node check-api.mjs .` says no fault
 - [ ] The tests pass on this version alone
 - [ ] No version that is out has changed: compare with the history of git

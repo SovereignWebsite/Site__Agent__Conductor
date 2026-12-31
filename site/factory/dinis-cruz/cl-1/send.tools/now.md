@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:27Z
+- **guide.md, cut-api.mjs and check-api.mjs have the layout for many parts** (#1067): who may load whom, no circles, the dependencies in the manifest written by the program, latest made of the newest of each. 19 tests. The checker found two modules in core of SGraph-AI__Tools that load a component.
+- **Open:** cl-1.security.semgrep has the two programs in another form now, to read.
+
 ## 2026-12-31T13:24Z
 - **The layout for many parts is another one** (guide/first-page.md): area, name, then versions of its own, as in SGraph-AI__Tools. Dinis said no to api/v0/v0.1/<component>/v0.1.0/: 31 December, 13:19:34Z, event a20a2798, and 13:20:15Z, event 3da74679, in the session of cl-1.send.conductor, read at the source. Next: guide.md and the two programs.
 

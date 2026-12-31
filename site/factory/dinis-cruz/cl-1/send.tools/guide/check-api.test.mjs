@@ -23,9 +23,34 @@ const GOOD = at(V, { 'a.mjs': "import { b } from './b.mjs'\nexport const a = b",
 test('the whole version in one folder, latest and the list of releases: nothing is said', t => {
     const dir = repo(t, [AFTER, { ...GOOD, 'site/api/latest/a.mjs': "export * from '/api/v0/v0.1/v0.1.0/a.mjs'", 'site/api/releases.json': '{"current":"v0.1.0"}', 'site/api/index.html': 'x' }]); assert.deepEqual(check(dir).said, [])
 })
-test('components with versions of their own: nothing is said', t => { assert.deepEqual(check(repo(t, [AFTER, { ...at('site/api/v0/v0.1/reader/v0.1.0', { 'r.mjs': 'export const r = 1' }), ...at('site/api/v0/v0.1/reader/v0.1.1', { 'r.mjs': 'export const r = 2' }), ...at('site/api/v0/v0.1/writer/v0.1.0', { 'w.mjs': 'export const w = 1' }) }])).said, []) })
+/** An API with parts, which cut-api closes: core/zip in two versions, a component that loads the second, and a tool that loads both. */
+function many(t, change = f => f, stop = false) {
+    const dir = repo(t, [AFTER, { x: '1' }]), api = path.join(dir, 'site/api'), files = change({ 'core/zip/v0/v0.1/v0.1.0/zip.mjs': 'export const zip = 1', 'core/zip/v0/v0.1/v0.1.1/zip.mjs': 'export const zip = 2', 'components/image/viewer/v0/v0.1/v0.1.0/viewer.mjs': "import { zip } from '../../../../../../core/zip/v0/v0.1/v0.1.1/zip.mjs'\nexport const viewer = zip", 'tools/look/v0/v0.1/v0.1.0/look.mjs': "import { viewer } from '/api/components/image/viewer/v0/v0.1/v0.1.0/viewer.mjs'\nimport { zip } from '/api/core/zip/v0/v0.1/v0.1.1/zip.mjs'\nexport const look = [viewer, zip]" })
+    put(api, files); for (const f of Object.keys(files)) if (/\.mjs$/.test(f)) put(api, { [f.replace(/[^/]+$/, 'README.md')]: 'x' }); if (!stop) for (const [p, v] of [['core/zip', 'v0.1.0'], ['core/zip', 'v0.1.1'], ['components/image/viewer', 'v0.1.0'], ['tools/look', 'v0.1.0']]) cut(api, v, { part: p }); return { dir, api }
+}
+const M = 'site/api', again = (dir, folder) => { const p = path.join(dir, folder, 'manifest.json'), m = JSON.parse(readFileSync(p)); for (const f of Object.keys(m.entries)) m.entries[f].sha256 = sha(readFileSync(path.join(dir, folder, f))); writeFileSync(p, JSON.stringify(m)) }
+test('many parts, closed by cut-api: nothing is said; latest hands on the newest of each, and each names what it loads', t => {
+    const { dir, api } = many(t); assert.deepEqual(check(dir).said, []); assert.match(readFileSync(path.join(api, 'latest/core/zip/zip.mjs'), 'utf8'), /from '\/api\/core\/zip\/v0\/v0\.1\/v0\.1\.1\/zip\.mjs'/); assert.deepEqual(JSON.parse(readFileSync(path.join(api, 'tools/look/v0/v0.1/v0.1.0/manifest.json'))).dependencies, { 'components/image/viewer': 'v0.1.0', 'core/zip': 'v0.1.1' })
+    assert.equal(JSON.parse(readFileSync(path.join(api, 'releases.json'))).parts['core/zip'].current, 'v0.1.1'); put(api, { 'v0/v0.1/v0.1.0/all.mjs': 'export const all = 1', 'v0/v0.1/v0.1.0/README.md': 'x' }); cut(api, 'v0.1.0'); assert.deepEqual(check(dir).said, [], 'a whole version beside the parts')
+})
+test('many parts: core that loads a component, a version that loads an older one of itself, a circle, a file that is not there, and what the manifest does not name', t => {
+    const a = many(t); put(a.api, { 'core/zip/v0/v0.1/v0.1.1/zip.mjs': "import '/api/components/image/viewer/v0/v0.1/v0.1.0/viewer.mjs'\nexport const zip = 2" }); again(a.dir, `${M}/core/zip/v0/v0.1/v0.1.1`); const f = faults(a.dir).join('\n'); assert.match(f, /core may not load components/); assert.match(f, /a circle: .*core\/zip v0\.1\.1/); assert.match(f, /the code loads components\/image\/viewer v0\.1\.0, and it is not under "dependencies"/)
+    const b = many(t); put(b.api, { 'core/zip/v0/v0.1/v0.1.1/zip.mjs': "export * from '../v0.1.0/zip.mjs'" }); again(b.dir, `${M}/core/zip/v0/v0.1/v0.1.1`); one(b.dir, /it loads v0\.1\.0 of itself/)
+    const c = many(t); put(c.api, { 'components/image/viewer/v0/v0.1/v0.1.0/viewer.mjs': "import '/api/core/zip/v0/v0.1/v0.1.1/gone.mjs'\nexport const viewer = 1" }); again(c.dir, `${M}/components/image/viewer/v0/v0.1/v0.1.0`); one(c.dir, /there is no such file/)
+})
+test('many parts: an older version of another part is said; latest with an older one, a list with an older one, and a file in no version are faults', t => {
+    const a = many(t, f => ({ ...f, 'tools/look/v0/v0.1/v0.1.0/look.mjs': "import { zip } from '/api/core/zip/v0/v0.1/v0.1.0/zip.mjs'\nexport const look = zip" })), s = check(a.dir).said; assert.equal(s.length, 1); assert.equal(s[0].kind, 'LOOK'); assert.match(s[0].what, /core\/zip v0\.1\.0, and the newest is v0\.1\.1/)
+    const b = many(t); put(b.api, { 'latest/core/zip/zip.mjs': "export * from '/api/core/zip/v0/v0.1/v0.1.0/zip.mjs'" }); one(b.dir, /does not hand on core\/zip v0\.1\.1/); const c = many(t); put(c.api, { 'core/zip/help.mjs': '1' }); one(c.dir, /in no version/); const d = many(t), r = path.join(d.api, 'releases.json'); writeFileSync(r, readFileSync(r, 'utf8').replace('"current": "v0.1.1"', '"current": "v0.1.0"')); one(d.dir, /core\/zip: it says v0\.1\.0/)
+})
+test('cut-api with parts: what a part loads has to be closed before it, and be a fixed version', t => {
+    const { api } = many(t, f => f, true); assert.throws(() => cut(api, 'v0.1.0', { part: 'components/image/viewer' }), /not closed. Close that one first/); assert.ok(!existsSync(path.join(api, 'latest'))); cut(api, 'v0.1.0', { part: 'core/zip' }); assert.match(readFileSync(path.join(api, 'latest/core/zip/zip.mjs'), 'utf8'), /v0\.1\.0/, 'v0.1.1 is there and not closed')
+    put(api, { 'tools/look/v0/v0.1/v0.1.0/look.mjs': "import '/api/latest/core/zip/zip.mjs'" }); assert.throws(() => cut(api, 'v0.1.0', { part: 'tools/look' }), /no fixed version/); assert.throws(() => cut(api, 'v0.1.0', { part: '../x' }), /there is no/)
+})
+test('the layouts that Dinis did not want, and those with no area: a fault when they are new, and not when they are old', t => {
+    for (const [p, r] of [['site/api/v0/v0.1/reader/v0.1.0', /inside the numbers/], ['site/reader/v0/v0.1/v0.1.0', /no area/], ['site/tools/v0/v0.1/v0.1.0', /one row of versions for all of tools/]]) { one(repo(t, [AFTER, at(p, { 'r.mjs': '1' })]), r); assert.deepEqual(faults(repo(t, [BEFORE, at(p, { 'r.mjs': '1' })])), []) }
+})
 test('the layouts, by the path alone', () => {
-    for (const [p, k] of [['v0/v0.1/v0.1.0', 'whole'], ['site/api/v0/v0.2/v0.2.7', 'whole'], ['api/v0/v0.1/x/v0.1.0', 'component'], ['components/x/v0/v0.1/v0.1.0', 'named'], ['releases/v0.1.3', 'older'], ['site/v0.1.0', 'older'], ['api/v0/v0.1/v0.2.0', 'broken'], ['api/v0/v0.1.0', 'broken'], ['api/v1/v0.1/v0.1.0', 'broken']]) assert.equal(layout(p).kind, k, p)
+    for (const [p, k] of [['v0/v0.1/v0.1.0', 'whole'], ['site/api/v0/v0.2/v0.2.7', 'whole'], ['api/v0/v0.1/x/v0.1.0', 'middle'], ['components/x/v0/v0.1/v0.1.0', 'part'], ['site/api/components/f/x/v0/v0.1/v0.1.0', 'part'], ['tools/v0/v0.1/v0.1.0', 'chain'], ['x/v0/v0.1/v0.1.0', 'named'], ['releases/v0.1.3', 'older'], ['site/v0.1.0', 'older'], ['api/v0/v0.1/v0.2.0', 'broken'], ['api/v0/v0.1.0', 'broken'], ['api/v1/v0.1/v0.1.0', 'broken']]) assert.equal(layout(p).kind, k, p)
 })
 test('folders that do not fit each other', t => one(repo(t, [AFTER, at('site/api/v0/v0.1/v0.2.0', { 'a.mjs': '1' })]), /do not fit/))
 test('an old API at an older layout may stay and have more versions; a new one there is a fault', t => {
@@ -54,7 +79,7 @@ test('latest: a copy, or the version before; releases.json with another version;
 })
 test('what cannot be checked is said, and is not good: no git, a history that is cut, no version at all', t => {
     const dir = mkdtempSync(path.join(tmpdir(), 'api-')); t.after(() => rmSync(dir, { recursive: true, force: true })); put(dir, GOOD); assert.deepEqual(check(dir).said.map(s => s.kind), ['NOT KNOWN'])
-    const full = repo(t, [AFTER, GOOD], [AFTER, { x: '1' }]), cut = path.join(dir, 'cut'); execFileSync('git', ['clone', '-q', '--depth', '1', `file://${full}`, cut], { stdio: 'ignore' }); assert.match(check(cut).said[0].what, /cut short/); assert.match(check(repo(t, [AFTER, { x: '1' }])).said[0].what, /nothing was checked/)
+    const full = repo(t, [AFTER, GOOD], [AFTER, { x: '1' }]), cut = path.join(dir, 'cut'); execFileSync('git', ['clone', '-q', '--depth', '1', `file://${full}`, cut], { stdio: 'ignore' }); assert.match(check(cut).said[0].what, /cut short/); const chain = repo(t, [BEFORE, { 'tools/v0/v0.1/v0.1.0/a.mjs': '1' }], [AFTER, { x: '1' }]), short = path.join(dir, 'short'); execFileSync('git', ['clone', '-q', '--depth', '1', `file://${chain}`, short], { stdio: 'ignore' }); assert.deepEqual(faults(short), [], 'nobody knows if it is new, so it is no fault'); assert.match(check(repo(t, [AFTER, { x: '1' }])).said[0].what, /nothing was checked/)
 })
 test('the live address: another file, no file, no access from other sites; only the newest version is asked for', async t => {
     const dir = repo(t, [AFTER, { ...GOOD, ...at('site/api/v0/v0.1/v0.1.1', { 'a.mjs': '1', 'b.mjs': '2', 'c.mjs': '3' }) }]), asked = [], answer = (text, status = 200, open = '*') => new Response(text, { status, headers: open ? { 'access-control-allow-origin': open } : {} })

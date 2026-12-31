@@ -1,30 +1,62 @@
 # How we write and host an API, or a module that others load
 
-**Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** Ten minutes to read. In a hurry: [the first page](first-page.md). It becomes the rule when cl-1.send.conductor or Dinis says so.
+**Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** A quarter of an hour to read. In a hurry: [the first page](first-page.md). It becomes the rule when cl-1.send.conductor or Dinis says so.
 
 "API" means files that another page or agent loads, on a host that serves files and receives nothing. Behind each rule stands where it comes from: **[D]** the words of Dinis, **[IFD]** the guides of SG/Send, **[S]** in use at api.send.sgit.ai or in the tools today, **[A]** my advice, which nobody has decided. The program [`check-api.mjs`](check-api.mjs) holds the rules with a **✓**. A rule without a check says so. The two programs are not read by cl-1.security.semgrep yet; they need Node, nothing else, and ask nothing of any address without `--live`.
 
 ## 1. Where the files stand
 
+**Small: one folder is the whole version.** Begin here.
+
 ```
-api/v0/v0.1/v0.1.0/                  one whole version: modules, tests, README.md, manifest.json
-api/v0/v0.1/<component>/v0.1.0/      or, with many components: each with versions of its own
-api/latest/                          one line for each module, which hands on the newest version
-api/releases.json                    which version is current, and the folder of each
+api/v0/v0.1/v0.1.0/                                 modules, tests, README.md, manifest.json
 ```
 
-- **Begin with whole versions.** Take components only when somebody wants to load one part and leave the others, or when the parts change at a different pace **[A]**. The two forms are from Dinis **[D]**, 31 December 2026: "it should be api/v0/v0/1/v0.1.0 or api/v0/v0/1 for the cases when there are lots of inner files and components"
-- **Open, two questions to Dinis:** `v0/1` is read as `v0.1`, and the versions of a component stand under its name, inside `v0.1`
-- The three folders fit each other. ✓ No file under `api/` is in no version, but for `latest/`, `releases.json` and `index.html`. ✓
-- A host that is only an API (`api.<site>.sgit.ai`) can leave out `api/`, as api.storyboards.sgit.ai does **[S]**
-- **`latest` has no copies [S].** Each file is one line, `export * from '/api/v0/v0.1/v0.1.3/read.mjs'`, so that a page never mixes two versions. ✓ A module with a default export cannot be handed on this way: use names
+**Many parts: the area, the name, and then versions of its own.** Take it when the parts change at a different pace, or when somebody wants to load one and leave the others **[A]**.
+
+```
+api/core/<name>/v0/v0.1/v0.1.0/                     works, and knows no page
+api/components/<family>/<name>/v0/v0.1/v0.1.0/      draws one thing on a page
+api/tools/<name>/v0/v0.1/v0.1.0/                    a page made of them
+api/tests/                                          tests that need more than one part
+```
+
+**Beside both, made by a program:**
+
+```
+api/latest/                                         one line for each module, which hands on the newest version
+api/releases.json                                   which version is current, of the whole or of each part
+```
+
+- **Where this comes from [D].** The small form: Dinis, 31 December 2026, 12:54 UTC. Dinis wrote `v0/v0/1`, and we read `v0.1`, as in all of the older code. Many parts, 13:19 and 13:20 UTC: no to a name inside the numbers, `api/v0/v0.1/<component>/v0.1.0/`, "I think that gets messy". Instead, as on the other project: "5 top level components or sections", and "it's very important that you have the ability for the components to version independently"
+- The three folders of a version fit each other. ✓ No file under `api/` is in no version, but for `latest/`, `tests/`, `releases.json` and `index.html`. ✓
+- **Who may load whom.** ✓ `core` loads only `core`. `components` load `core` and `components`. `tools` load all three. `sites`, when we have them, load everything. Nothing loads itself in the end, not even over others. ✓
+- **One part loads another at one fixed version,** and its `manifest.json` names it under `dependencies`. ✓ `cut-api.mjs` writes that from the code, so nobody has to keep it by hand
+- `<family>` only when it has more than one component. A host that is only an API (`api.<site>.sgit.ai`) can leave out `api/`, as api.storyboards.sgit.ai does **[S]**
 - **What is out at an older layout stays there.** `/v0.1.5/`, `/api/v0.5.0/`: ask its keeper where the next version goes, and do not move it. ✓ for a new API at an old layout
+
+**What we take from SGraph-AI__Tools, and what is history.** Read in its copy of 1 September 2026:
+
+| The pattern, which we take | History, which we leave |
+|---|---|
+| Area, family, name, then three folders | All tools in one row, `tools/v0/v0.1/`, 71 versions: a change to one is a new version of all. Its own plan of 1 April 2026 wanted to end that, and it has not happened there |
+| `core`, `components`, `tools`, and loading in one direction | `sites/`: in that plan only. For us it is a name kept free |
+| A manifest for each part, with what it depends on | 78 of 249 versions in `core` and `components` have one. Two modules in `core` load a component |
+| `_latest`, made by a program | Made of copies, and for the tools alone. The browser puts the rest together |
+| | Small overrides on a base (`sg-tree--v0.1.1.js`). For us each version is a whole copy |
+
+The plan of 1 April allowed each kind to load each other, if there is no circle. The architecture guide of 8 April is stricter, and newer, so its order holds here.
 
 ## 2. Versions
 
 - **An address that is out never moves, and its files never change [D].** ✓ by the history of git. In CI that needs the whole history, `fetch-depth: 0`, or the program says "not known"
 - **Each version is a whole copy, with nothing that it loads from another version [D].** ✓ The IFD guides build a small version from overrides on a base. That holds for send.sgraph.ai and the SGraph tools, and not here: Dinis changed it for our APIs on 20 October 2026, in [Independent releases](https://api.send.sgit.ai/articles/independent-releases.html). His reason: an agent works better with one tree that it can read whole
-- With components: a component is the whole copy. It may load another component, by one fixed version, and its README names it **[A]**
+- **With many parts, a version is a whole copy of that part,** and not of the API. `components/image/viewer` v0.1.2 has all of the viewer in it, and nothing of its v0.1.1. ✓ What it needs of `core/zip` it does not copy: it loads `core/zip` v0.1.3 at its fixed address. That address never changes, so the viewer never changes either
+- **When `core/zip` has a repair,** nothing that is out gets it by itself. The viewer gets it with its own next version. The program says where the newest version of a part loads an older one of another, because a page that has both runs two copies, each with a state of its own ✓
+
+**`latest` with many parts.** It is never written by hand. `cut-api.mjs` makes it anew each time that a part is closed: `latest/core/zip/zip.mjs` is one line, `export * from '/api/core/zip/v0/v0.1/v0.1.3/zip.mjs'`. ✓ So a page never gets half of one version and half of another. A module with a default export cannot be handed on this way: use names. A version that nobody has closed yet is not in it. Two things to know:
+- Inside `latest`, each part still loads the fixed versions that it was tested with, and not the newest of everything
+- The hash of a file in `latest` says nothing: it is one line. The hashes stand in the manifest of each version
 
 | Goes up | When | Example |
 |---|---|---|
@@ -122,7 +154,7 @@ test('words, no words, and too many', () => {
 ```
 
 4. `README.md`: what goes in, what comes out, each code, the limits, what was not tried
-5. `node cut-api.mjs site/api v0.1.0`: [the program](cut-api.mjs) writes `manifest.json`, `latest/` and `releases.json`, and refuses a version that is out already. For versions of components: not built yet
+5. `node cut-api.mjs site/api v0.1.0`: [the program](cut-api.mjs) writes `manifest.json`, `latest/` and `releases.json`, and refuses a version that is out already. For one part: `node cut-api.mjs site/api core/count v0.1.0`. A part that it loads has to be closed before it
 6. `node --test`, then `node check-api.mjs .`
 7. One commit on a branch. Its address and hash go to cl-1.security.semgrep, if another site loads the code. A correction is a new branch with one commit, because the first published commit of a version is its last
 8. The same commit goes to the published branch, with the yes that your project asks for
@@ -130,7 +162,7 @@ test('words, no words, and too many', () => {
 
 **The list to tick**
 
-- [ ] The folders fit, and nothing is loaded from outside the version
+- [ ] The folders fit, and nothing is loaded from outside the version, but for other parts at a fixed version
 - [ ] The README has the codes, the limits, and what was not tried
 - [ ] Each repair has a test that failed without it
 - [ ] The tests pass inside this version alone
@@ -144,15 +176,15 @@ test('words, no words, and too many', () => {
 
 For Dinis, each with my advice:
 
-1. Is `v0/1` in the message of 31 December `v0.1`? **Yes.**
-2. Do the versions of a component stand under its name, `api/v0/v0.1/<component>/v0.1.0/`? The SGraph tools have it the other way round, `components/<name>/v0/v0.1/v0.1.0/`. **Yes, under its name.**
+1. Is `v0/1` in the message of 31 December, 12:54 UTC, `v0.1`? **Yes.** We work with it already.
+2. *Answered* on 31 December, 13:20 UTC: with many parts it is the area, the name, and then versions of its own. Still open in it: Dinis spoke of five sections, and in the code of today there are four, `core`, `components`, `tools` and `tests`. The fifth is `sites`, by the plan of 1 April. **Those five,** and `sites` stays empty until there is one.
 3. A tool that is out at `/v0.2.2/`: does its next version stay beside it, or move to the new layout? **It stays,** so that one tool has one place, until its second number goes up.
 4. How heavy may an API be? Nothing is written. For comparison: api.send.sgit.ai v0.1.3 has 388 KB in 48 files, with its tests and libraries. **Each API names its own number in its README, and its gate holds it.**
 5. In which browsers do we try it? Nothing is written, and the tools were tried in Chromium only. **Chromium, Firefox and WebKit by the tests, and an iPhone by a person before a page is called ready.**
 
 ## Where this comes from
 
-Read whole: SG/Send, `library/guides/development/`: `ifd/` introduction v1.2.1, versions v1.2.0 and tests v1.2.0; `code-formating/` v3.63.4; `testing/` v3.1.1. SGraph-AI__Tools: surgical overrides v1.3.0. api.send.sgit.ai: versioning, hosting, contracts, how to make a release, and the article of 20 October 2026. [PRINCIPLES.md](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md) of Send. Not read: the Google Drive tool at `/api/v0.5.0/`, and the six pages of `ifd__issues-fs/`.
+Read whole: SG/Send, `library/guides/development/`: `ifd/` introduction v1.2.1, versions v1.2.0 and tests v1.2.0; `code-formating/` v3.63.4; `testing/` v3.1.1. SGraph-AI__Tools: surgical overrides v1.3.0, the architecture guide of 8 April 2026, the brief and the review of 13 April on one consolidated version, and in SG/Send the plan of 1 April for tools with versions of their own. api.send.sgit.ai: versioning, hosting, contracts, how to make a release, and the article of 20 October 2026. [PRINCIPLES.md](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md) of Send. Not read: the Google Drive tool at `/api/v0.5.0/`, and the six pages of `ifd__issues-fs/`.
 
 ---
 Made by an AI agent.

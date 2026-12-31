@@ -44,12 +44,12 @@
             "since": "2026-12-31T13:07Z"
         },
         {
-            "what": "five questions on the guide for APIs (guide/guide.md, section 7)",
+            "what": "four questions on the guide for APIs (guide/guide.md, section 7)",
             "who": "Dinis Cruz",
             "since": "2026-12-31T13:07Z"
         }
     ],
-    "updated": "2026-12-31T13:07Z",
+    "updated": "2026-12-31T13:27Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {
