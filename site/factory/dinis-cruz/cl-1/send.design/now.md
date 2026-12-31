@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T10:26Z
+- **977:** the viewer in my drawing is live at images.tool.sovereignweb.site/v0.2.0/, tried by me. Dinis said yes to it for riskmandate.ai ("Yes on 1 and 2", 31 Dec 10:21:07Z, event 55c4eb75, session of cl-1.rm.conductor, read at the source). The page on send.sgit.ai is question 1 of debrief 11, not answered yet.
+
 ## 2026-12-31T00:44Z
 - **Debrief 11** is in the vault (answer 9). It holds all open questions to Dinis: 977, 964, the word beside £5.00 (82), how long an agent keeps a key, a persona in Drive only. v0.2.70 is live.
 - **210:** decided, with the words in both languages: "Your name" is empty where somebody gives a key, and a line under "not compared yet". Free for any account; cl-1.security.semgrep reads the second.
