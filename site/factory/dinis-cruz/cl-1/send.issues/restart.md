@@ -5,6 +5,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 ## Open now (keep this block current)
 Written 2026-12-31T11:59Z.
 - **Waits for Dinis, in this session:** the lane, and whether Issues__Send may be attached with push, first only to read issues and comments. Before that: nothing on GitHub, no attach.
+- **A page in the browser that reaches GitHub** (material from cl-1.maestro, 11:57Z): offered a link that fills in GitHub's token form, Dinis said in that session: "no I will want to use this differently (do we have the agents I also requested that is focused on github?)". So do not build that link; Dinis will say here what the use is. To know: Site__Tool__GitHub v0.1.23 (pasted token, never tried on the real GitHub, no keeper), Site__Platform__GitHub (shows access, read only), and sign-in to GitHub cannot run in a page alone.
 - **Written:** how-an-issue-goes.md (numbers), proposals.md (three), tools/flow.py (makes the numbers again).
 - **Coming from cl-1.send.pm:** its list of patches that were taken in and never reached the site. Compare it with the 24 in tools/flow.py.
 - **Read, with clones only:** GitHub-Issues-FS, Issues__Send (README, PRINCIPLES.md, #51, #128, #515), Site__Tool__GitHub. **Not read:** #1044, which has no folder, and any comment on GitHub.
