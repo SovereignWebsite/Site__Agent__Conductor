@@ -173,6 +173,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
   #1077 (the first picture, for somebody who never heard of OpenRouter): a click-through with three synthetic newcomers, PR #1122. Cost: helper runs 1 (86,070 tokens); CI weigh only.
 - 16:18Z 31 Dec: #528 on send-277-join added to #1121 (whole patch, 8/8 parts). #1077 corrected (our page only forgets the key; end date): PR #1126, taken in as 42ef1528. #1103 'Make one back', a second drawing beside cl-2's #1117: PR #1130 (helper runs 1, 111,188 tokens). Next: #1102.
 - 16:23Z 31 Dec wake: answers read, none waiting. #1103 second round met (PR #1130, helper runs 2); weigh fixed (one commit). #1102 second drawing beside cg-2's: built, six synthetic people at work (helper run 1).
+- 16:26Z 31 Dec: #1102 second drawing beside cg-2's handed in, PR #1134 (six synthetic people: both halves met; helper runs 1, 94,876 tokens). Asked cl-3.maestro for the next task.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
