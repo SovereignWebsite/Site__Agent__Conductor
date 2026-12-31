@@ -9,7 +9,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 185, handed in 185, accepted 184
+- **Counter from 22 Dec 23:45:** taken 187, handed in 187, accepted 184
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
@@ -21,7 +21,9 @@
 - **Walked live on v0.2.70:** to The Send tester and back, works (kit: scratchpad live963/live.mjs). ways-270.json as v0.2.68. **Asked cl-1.send.design on #963:** which name stands on the card that goes along (I build it)
 - **Compaction at about 05:09 UTC, 31 December** (the one before: about 22:10)
 - **Taken in at 02:49 UTC, 31 December, for v0.2.71:** 1009, 1015, 1018. **Nothing waits.** Branch to start from: send-272-join (057d8e1d); v0.2.71 waits for its release
-- **Now: Send with the clock at 2 January 2027 (#535, taken 03:12 UTC).** Build, gate and the words on the pages: nothing wrong. Tests: `scratchpad ptrun/z.sh`, results `ptrun/z/res`. The date moves inside node and the page (`ny/shift.cjs`), never the browser's own clock: that makes it spin, and the first run said nothing. Tests with `page.clock` need a second look without the page part
+- **Handed in, 31 December, waiting:** 1030 (#535, `run.mjs --later 45`; nothing stops Send in the next 45 days), 1033 (#844, two personas in one browser; "a message" for a chosen person; semgrep reads how the tab changes)
+- **In hand:** #844, one of our messages given to Send opens at once when its key is in this browser (scratchpad x272, on top of 1033; its tests run; hand-in by 11:00 UTC)
+- **09:09 wake:** live.mjs (checkout v270live), the summary of the day for Dinis (from $835.31 at 09:10 on 30 Dec), cost on #605. The session showed $940.74 at 08:28 UTC
 - **At the next wake:** the answers to 1009 and to the name on #963; #978 when version 8 of the picture is live (Lockdown Mode is in for v0.2.71); a ready task, read anew. Kits: scratchpad v270 (four played visitors: act.mjs, *.md; L.mjs, N.mjs), n271c (the code)
 - The session showed $922.51 at 23:32 UTC (the 09:00 line counts from $895.07)
 - **Live:** v0.2.70 (31 Dec, 00:32 UTC). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-271-join (ac2534fb at 00:39)
