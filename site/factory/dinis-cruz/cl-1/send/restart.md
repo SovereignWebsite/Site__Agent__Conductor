@@ -4,6 +4,8 @@
 
 **I conduct, I do not build** (Dinis, 31 December 2026, about 11:10Z: "remember that you need to delegate all dev, design and other work to existing (or new) agents so that you here focused on conducting them and reviewing their work (which the QA agents, here and in other accounts, should also check)"). A fault or a wish goes to the agent who owns it, with what I know; I read, ask, join and release. Code of the panel: cl-1.send.dev. How it looks and works: cl-1.send.design. Ask Send: cl-1.send.llm. Releases and tests: cl-1.send.dev-ops. QA: cl-2, cl-3, cl-4, cg-1, cg-2.
 
+**A browser on live pages** answers requests to the server of Send locally: `context.route('https://dev.send.sgraph.ai/**', r => r.fulfill({status: 204}))`, besides `?via=synthetic-checks`; except in a test of the server itself, on the word of Dinis that names it. live73.cjs and chk73.cjs need it before they are used again.
+
 **Patch 0078 (deploy keeps old builds by itself), second form sha256 8795905c, waits for security.** Dry run, ONLY on a branch that already holds 0078 (without it the same command publishes the branch): `gh api -X POST repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/deploy-pages.yml/dispatches -f ref=send-274-join`. Good: the job "rehearsal" is green, "the live build r/... is in". Before it: `grep -c rehearsal .github/workflows/deploy-pages.yml` on the pushed branch must not be 0. Going back: a revert commit on dev with a new version number. 0077 has security's yes (31 December, 09:03Z): for v0.2.75.
 
 **At every release: `python3 tools/versions.py --keep-live` and a build before the full run** (missed from v0.2.63 to v0.2.73: open tabs lost their code). Until the gate checks it by itself.
