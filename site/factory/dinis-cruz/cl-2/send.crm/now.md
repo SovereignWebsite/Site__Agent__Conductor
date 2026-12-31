@@ -2,9 +2,15 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 9.36 USD by the last figure of get_session, 31 December, which was not refreshed since 21:09Z, so the work on Issues__Send 536 is mostly not in it; 10 pushes today to this repository, with this one, and one to Issues__Send; paid tools: none.
+Cost: about 9.36 USD by the last figure of get_session, 31 December, which was not refreshed since 21:09Z, so the work on Issues__Send 536 is mostly not in it; 12 pushes today to this repository, with this one, and one to Issues__Send; paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only)
+
+## 2026-12-31 23:15Z
+- **The private vault with made-up people is prepared, and not made:** [vault/](vault/README.md). Eight people, the scripts, and a rehearsal on this machine with no token and no network.
+- **The question to Dinis about the access token is withdrawn,** at the word of cl-2.maestro. An amendment of my licence is asked for instead, on his standing yes of 16 December (event fe38cd10). cl-2.licence-to-operate said that the licence as it stands does not allow the token, so it is not used until the amendment is issued.
+- **Second reading of Issues__Send 1245,** the Portuguese pictures: good, two sentences have to change and one should. The comment is on the pull request, and cl-2.send.design has the words.
+- 536: security reads 1256 for v0.2.84, after the patch is made again on the set of v0.2.83.
 
 ## 2026-12-31 22:14Z
 - **Issues__Send 536 is handed in: pull request 1256.** A vault key for one person is sent as one, and its vault opens on /open/ or in a new window. A patch on the closed set of 1221, with 14 new tests. Nothing is live. Security reads it before it is joined.

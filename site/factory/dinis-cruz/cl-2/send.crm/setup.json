@@ -34,7 +34,7 @@
    "repo": "SovereignWebsite/Issues__Send",
    "branch": "dev",
    "access": "push (add_repo): own branch, pull request and comments only",
-   "used_so_far": "read only",
+   "used_so_far": "comments, and own files by pull request (1256)",
    "checked": "6c795b2"
   }
  ],

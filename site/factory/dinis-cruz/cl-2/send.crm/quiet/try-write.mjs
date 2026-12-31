@@ -1,0 +1,30 @@
+// Writes made-up people with a word that must never come out, and looks at everything that is printed. Usage: node try-write.mjs <clone of Site__Tool__CRM>
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, chmodSync, rmSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join, resolve, dirname } from 'node:path';
+import { pathToFileURL } from 'node:url';
+const tool = resolve(process.argv[2]), m = await import(pathToFileURL(join(tool, 'crm/model/crm.mjs'))), here = dirname(new URL(import.meta.url).pathname), W = 'Zanzibar', T = mkdtempSync(join(tmpdir(), 'quiet-')), V = join(T, 'v'), K = join(T, 'k'); let bad = 0, heard = '';
+const ok = (n, v) => { if (!v) bad++; console.log(v ? 'ok   ' : 'WRONG', n); };
+const node = (f, a, env = {}) => { const r = spawnSync(process.execPath, [join(here, f), ...a], { encoding: 'utf8', env: { ...process.env, ...env } }); const t = r.stdout + r.stderr; heard += t; return { t, code: r.status }; };
+const all = () => { const o = {}; const w = (d) => { for (const e of readdirSync(join(V, d), { withFileTypes: true })) { const p = d ? `${d}/${e.name}` : e.name; if (e.isDirectory()) w(p); else o[p] = readFileSync(join(V, p), 'utf8'); } }; w(''); return o; };
+const job = (o) => { const f = join(T, `job-${W}.json`); writeFileSync(f, typeof o === 'string' ? o : JSON.stringify(o)); return node('write.mjs', [V, K, tool, f]); }, look = () => node('look.mjs', [V, K]);
+const refuse = (n, o) => { const a = JSON.stringify(all()), r = job(o); ok(n + ': refused, nothing changed', r.code === 1 && JSON.stringify(all()) === a); };
+for (const f of m.newVaultFiles({ owner: 'cl-2.send.crm@dinis', at: '2026-12-29T09:00:00Z', name: 'made up' })) { mkdirSync(dirname(join(V, f.path)), { recursive: true }); writeFileSync(join(V, f.path), f.text); }
+look();
+const person = { do: 'add', name: `Ana ${W}`, email: `ana@${W}.example.com`, came_from: `${W} answered a post`, type: 'synthetic' };
+const a = job(person), who = /^written: (r-[0-9a-f]{10})\n$/.exec(a.t)?.[1]; ok('add gives a mark', a.code === 0 && who);
+ok('no name in a file name', !Object.keys(all()).some((f) => /zanzibar|ana/i.test(f)));
+const P = () => m.readVault(all()), h = P().people[0]?.held; ok('the reason, the source and the day are on the record', h?.basis === 'legitimate interests' && h.from.includes(W) && /^\d{4}-/.test(h.since) && h.told === null);
+ok('it happened', job({ do: 'happened', who, kind: 'email', direction: 'in', day: '2026-12-29', summary: `${W} asks for a card` }).code === 0 && P().actions.length === 1);
+ok('next, with a day', job({ do: 'next', who, stage: 'contacted', next_step: `answer ${W}`, due: '2026-12-28' }).code === 0 && P().leads[0].next_step_due === '2026-12-28');
+ok('what is not given stays', job({ do: 'next', who, due: '2027-01-02' }).code === 0 && P().leads[0].next_step === `answer ${W}` && P().leads[0].stage === 'contacted');
+ok('the CRM tool accepts the vault', m.checkCrm(P()).length === 0); ok('look sees one person, not told yet', /people: 1\n/.test(look().t) && heard.includes('not told yet'));
+refuse('a real person', { ...person, type: '' }); refuse('a made-up person on a real address', { ...person, name: W, email: `x@${W}.com` }); refuse('the same address twice', { ...person, name: 'B ' + W }); refuse('no word on how it began', { ...person, name: 'C ' + W, email: '', came_from: ' ' });
+refuse('a mark of nobody', { do: 'next', who: 'r-0000000000' }); refuse('a stage that is not there', { do: 'next', who, stage: W }); refuse('a field not known', { ...person, health: W }); refuse('a damaged job', `{"name": "${W}`); refuse('another verb', { do: W }); refuse('a day that is none', { do: 'happened', who, kind: 'email', direction: 'in', day: W, summary: W });
+const fake = join(T, 'sgit'), log = join(T, 'log'); writeFileSync(fake, `#!/bin/sh\necho "$@" >> ${log}\necho "people/${W}.json"; echo "error ${W}" >&2\nif [ "$1" = clone ]; then cat > ${log}.key; mkdir -p "$5/.sg_vault"; fi\nif [ -f ${T}/fail ]; then exit 1; fi\n`); chmodSync(fake, 0o700);
+const S = (...x) => node('sync.mjs', x, { SGIT: fake }), VK = join(T, 'vk'), N = join(T, 'n'); writeFileSync(VK, `${W}pass:abcd1234\n`);
+ok('clone', S('clone', N, VK, 'https://dev.send.sgraph.ai').t === 'cloned\n'); ok('the vault key goes through the pipe, and not in the command', !readFileSync(log, 'utf8').includes('pass:') && readFileSync(log + '.key', 'utf8').includes('pass:'));
+ok('pull and save', S('pull', N).t === 'pulled\n' && S('save', N).t === 'saved\n'); writeFileSync(join(T, 'fail'), ''); ok('a failure says so', S('pull', N).code === 1 && S('save', N).code === 1);
+ok('the word came out nowhere, in all that was printed', heard.length > 500 && !/zanzibar/i.test(heard));
+rmSync(T, { recursive: true }); console.log(bad ? `${bad} wrong` : 'all right'); process.exit(bad ? 1 : 0);
