@@ -8,6 +8,11 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:43Z
+- **The last head of v0.2.75, send-275-join 8b672556: yes.** On top of 20ef4016 only the version notes and the button of Messages. Review walked as somebody who presses Start for the first time (browsers/review.mjs), all three, on the computer and on a phone: the button says "Review, step 1: open Messages", follows each step, and is "Messages" again at once when the review is ended. Then old tabs, drafts, two tabs and all 214 pages once more: as on 20ef4016.
+- Small, for later: on the computer each Next step in the window of Messages opens the page in a new tab, and the tabs of the steps before stay.
+- The licence is amended: the repositories condition.
+
 ## 2026-12-31T13:40Z
 - **The head of v0.2.75, send-275-join 20ef4016: yes from me.** The whole round on copies that began on v0.2.74, with tools/open_tabs.py --add run first. www/ as it is in the branch.
 

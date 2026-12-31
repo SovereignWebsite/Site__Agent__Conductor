@@ -25,6 +25,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **sweep.mjs** opens every page of a build once and lists what has an error. **two-tabs.mjs** has Messages in two tabs of one version. Both for twins.
 - **again.mjs** walks the points of the two walks again. For a twin of anna. Its words are English: begin with a new twin.
 - **pictures.mjs** has the three picture tools. For twins.
+- **review.mjs** presses Start in Review, on each of the reviews. For twins.
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 

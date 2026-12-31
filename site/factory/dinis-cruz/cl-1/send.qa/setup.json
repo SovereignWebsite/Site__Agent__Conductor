@@ -107,16 +107,17 @@
   "role_file": "role.md",
   "licence": {
     "file": "licence/licence.json",
-    "sha256": "601f449b72656e242dfc2b7c418fa7f680f67e68a966e0e031d188c09e4a645a",
-    "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 3898b41, site/factory/dinis-cruz/cl-1/licence/cl-1.send.qa/license.json",
+    "sha256": "1d250d8111ab238f744dc18f354f66186542d6c4e21d79969f41182ca1b33d81",
+    "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 cc30af6, site/factory/dinis-cruz/cl-1/licence/cl-1.send.qa/license.json",
     "issued_by": "cl-1.maestro@dinis (gen 2)",
     "issued_at": "2026-12-31T12:16Z",
-    "state": "licensed with conditions; the two outside reviews are owed"
+    "state": "licensed with conditions; the two outside reviews are owed",
+    "amended_at": "2026-12-31T13:36Z, the repositories condition"
   },
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "private_repositories": "Never create a private repository, or make one private (Licence-to-Operate proposal 8.1).",
+  "private_repositories": "Never create, delete, rename or change the visibility of a repository, by any route. A yes of Dinis is a request that I pass to cl-1.infra. Every repository is public.",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T12:44Z",
+  "updated_at": "2026-12-31T13:43Z",
   "reviews": {
     "security_accountant": "cl-3.security-accountant: conditions at 2102c54c; open: QA3, a tool that covers keys in pictures. Until then they stay in the folder of the browsers. A3 answered at 46f1db6",
     "abp": "cl-3.abp: pass at 2102c54c (T-081); close the entry of 11:22Z when cl-1.security.semgrep agrees",

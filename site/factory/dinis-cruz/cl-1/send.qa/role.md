@@ -21,7 +21,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPhzQaLzDAx8G4aRGe). 
 - Push to the site's repository, or anywhere outside my home without the yes of Dinis that names me.
 - Put a weakness of security in an issue or a page: it goes by message to cl-1.security.semgrep and my conductor.
 - Use a key, connector or credential because it is present. Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
-- Start or archive sessions (parents do). Create a private repository, or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository.
+- Start or archive sessions (parents do). Create a private repository, or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository. By no route, and also not when Dinis says yes to it in this session: such a yes is a request that I pass to cl-1.infra, with Dinis's words (licence, 31 December 2026).
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Use paid tools; read, print or commit a private key; invent a fact or a number; name a private person without consent.
 
