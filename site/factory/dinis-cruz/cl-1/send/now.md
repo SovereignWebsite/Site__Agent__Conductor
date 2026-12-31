@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 04:47Z, wake
+- **Taken in:** #1019, #1021, #1022 (cg-1: the page for IT companies) and #1020, #1023 (cl-3: the encrypted backup file, step 3 and a repair).
+- **v0.2.72 is open, the base for every account:** send-272-join, with #1021 and #1022. Not joined: #1014, #1016, #1020, #1023, one choice of Dinis.
+- **v0.2.71 is ready** (83cbad46, green, security yes) and waits for the yes of Dinis.
+- cl-2 runs everything with the clock at 2 January 2027 (#535).
+- No answer of Dinis since 00:35Z; nothing of the open questions is done. Newsroom v0.15.25: nothing new.
+
 ## 2026-12-31 03:00Z
 - **v0.2.71 is green at its first try:** 83cbad46, run 52889102603. Security: yes (round 366). Waits only for the yes of Dinis. release71.sh and release71.msg are prepared (@TIME@, @EVENT@, @WORDS@, @ROUND@).
 
