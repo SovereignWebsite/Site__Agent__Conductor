@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:33Z
+- **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
+
 ## 2026-12-31 12:31Z
 - **Dinis: Messages belongs "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089; the question was: to your browser, or to each persona). So B of #848: a new persona says where Messages is, and one press opens it there. cl-1.send.feedback builds it, 0001 of its work/to-275 first.
 - **v0.2.74:** security says yes to a73992f0 (round 369) and to 0015; f68dea5a is the head. Left: the last commit of cl-1.send.dev (cl-1.send.qa's 0007), its reading, QA's round, feedback_page five times at cl-1.send.dev-ops, the full run.
