@@ -28,6 +28,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0017-one-way-to-repair-it.patch | the same | 92a92a24b1eaff4a57c13bbb4b9ed27725436f05a7cd5a5581a014d5c3d18f00 | Only a suggestion for cl-1.send.persona. Its new sentence is not in Portuguese yet |
 | 0018-A-persona-put-into-Drive-right-after-Start-keeps-one-card.patch | send-276-nokey b4de6b47 | 61f7d38e2b7a349dffecfec42cedce353d94b6f71b935e74487f8466ffa97ba8 | A persona that goes into Drive before a card was given out: the browser that takes it gives out the same card, with the same number to compare |
 | 0018-one-way-to-repair-it.patch | the same | dadd2dcbf15f2ceaa97a425e13327b99cf8b2b189ccedeb68c6ec62ae62ae0d9 | Only a suggestion: wholeKeys() of persona-save.mjs before the first time in Drive |
+| 0019-The-bill-the-number-and-another-tab-say-the-same.patch | send-277-join 9627c8c9 with 0003 and 0004 of cl-1.send.billing | 21bfd4b691224b8cf89c2dccf4db0eac1312f363771db52f3467339dbdf855c2 | The trial list of what one uses: half a press takes half off the number too; after "Stop" the large number is the one at the top; a send in another tab is followed with no error |
+| 0019-one-way-to-repair-it.patch | the same | 8ffae0765e1186102cdb70a6a22af16f455be4d9d16892b988476d9413faaea2 | Only a suggestion for cl-1.send.billing |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -80,3 +82,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0017, tried here:** without the repair it fails; with it all of test_lives_drive passes, 7 of 7.
 
 **0018, tried here:** without the repair two numbers for one persona; with it one, and all of test_lives_drive passes.
+
+**0019, tried here:** both tests fail without the repair and pass with it; test_usage 11 of 11, test_credit 18 of 18.

@@ -8,6 +8,20 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:48Z
+- **Two patches of cl-1.send.billing for v0.2.77, on 9627c8c9.** 0004, what stands beside the button to pay: yes. 0003, the list of what one uses: not yet, for small faults that only somebody meets who switched it on.
+
+| Asked | What came of it |
+|---|---|
+| Switched off | No code of it is asked for, nothing is kept, counted or shown |
+| Credit from v0.2.75 | The number stays; it goes on with sends in new and old tabs, and back on v0.2.75 |
+| Two tabs, switched off | A send in one is seen in the other |
+| Switched on: half a price for a press | The bill says 21.1p, the number loses 41p. work/0019 |
+| Switched on: after "Stop", and a send in another tab | The large number and the one at the top differ; the second gives an error too. work/0019 |
+| Switched on: six tabs that open in the same moment, as when a browser brings its tabs back | Some lines are lost (4 of 6 written). No test: a lock could lose a press just before a page goes |
+| Full storage while old days become totals | Nothing lost |
+| 0004, no address for paying yet | "Paying is not open yet" stands there, in Portuguese too |
+
 ## 2026-12-31T15:37Z
 - **v0.2.76 is live and looked at, 15:36 to 15:37Z,** with all seven kept people, bruno and edda first, over their tabs of v0.2.73, v0.2.74 and v0.2.75. Nothing is lost.
 - **The fault seen live with v0.2.75 is gone:** bruno types in the same tab of v0.2.74, and the message that arrived stays "On the server".

@@ -1,0 +1,43 @@
+diff --git a/website/assets/app/credit-page.mjs b/website/assets/app/credit-page.mjs
+index a2c7b74ea8..f37789bd70 100644
+--- a/website/assets/app/credit-page.mjs
++++ b/website/assets/app/credit-page.mjs
+@@ -6,6 +6,7 @@ const $ = id => document.getElementById(id), SAYS = { file: 'A file, sent in a p
+ const day = at => new Date(`${at}T12:00:00Z`).toLocaleDateString(document.documentElement.lang.startsWith('pt') ? 'pt-PT' : 'en-GB', { day: 'numeric', month: 'long' })
+ function draw() {
+     const { left, list, seen } = read(); $('credit-left').textContent = money(left); $('credit-left').classList.toggle('minus', left < 0); $('credit-says').textContent = left < 0 ? 'below zero. Nothing stops: everything works as before.' : seen.length ? 'left, with what you paid. Thank you.' : 'left of the £5.00 that you start with'
++    if (!$('credit-list')) return dispatchEvent(new Event('send-used'))          // the list of usage/page.mjs stands in its place, and says the number too
+     $('credit-list').replaceChildren(...list.map(x => h('li', x.off ? { class: 'off' } : {}, h('span', {}, SAYS[x.kind], ' ', h('small', {}, day(x.at))), h('b', {}, x.kind === 'paid' ? `+${money(x.pence)}` : money(-x.pence)))))
+     $('credit-none').hidden = !!list.length; $('credit-clear').hidden = !list.length
+ }
+diff --git a/website/assets/usage/log.mjs b/website/assets/usage/log.mjs
+index 56162b8de8..8bd3364fa0 100644
+--- a/website/assets/usage/log.mjs
++++ b/website/assets/usage/log.mjs
+@@ -31,11 +31,11 @@ export const WORTHS = [0, .5, 1, 2], item = x => x.u === 'press' ? 'press' : `${
+ export const worths = () => Object.fromEntries(Object.entries(get(WORTH) ?? {}).filter(([k, v]) => WORTHS.includes(v) && (k === 'press' || KINDS.includes(k.split(' ')[0]) && knows(k.slice(k.indexOf(' ') + 1)))))
+ export function setWorth(k, v) { const w = worths(); if (v === 1) delete w[k]; else if (WORTHS.includes(v)) w[k] = v; put(WORTH, w); show() }
+ /** What a line costs with what the person changed, and what of it the number at the top has to lose here. */
+-export const cost = (x, w) => Math.round(x.c * (w[item(x)] ?? 1)), off = (x, w) => cost(x, w) - (COUNTED.includes(x.u) ? x.c : 0)
++export const cost = (x, w) => x.c * (w[item(x)] ?? 1), off = (x, w) => cost(x, w) - (COUNTED.includes(x.u) ? x.c : 0)
+ /** All that is to be taken off the number, in tenths of a penny. */
+ export function spent() { const w = worths(), o = older(); return o.before + days().reduce((a, d) => a + lines(d).reduce((b, x) => b + off(x, w), 0), 0) }
+ /** One day becomes a total: the money goes into before, and how many of what stays for a while. */
+-function fold(day, o, w) { const sum = {}; for (const x of lines(day)) { const s = sum[x.u] ??= [0, 0]; s[0]++; s[1] += cost(x, w); o.before += off(x, w) } o.days[day] = sum; store().removeItem(KEPT + day) }
++function fold(day, o, w) { const sum = {}; for (const x of lines(day)) { const s = sum[x.u] ??= [0, 0]; s[0]++; s[1] += cost(x, w); o.before += off(x, w) } o.before = Math.round(o.before); for (const s of Object.values(sum)) s[1] = Math.round(s[1]); o.days[day] = sum; store().removeItem(KEPT + day) }
+ /** Days older than KEEP become totals, totals older than LAST go, and the oldest days go first when all of it is too large. */
+ export function tidy() {
+     const w = worths(), o = older(), was = JSON.stringify(o), list = days(), edge = back(KEEP), last = back(LAST); let room = list.reduce((n, d) => n + (store().getItem(KEPT + d)?.length ?? 0), 0)
+diff --git a/website/assets/usage/page.mjs b/website/assets/usage/page.mjs
+index 6c78f3db1f..f2a9d380c0 100644
+--- a/website/assets/usage/page.mjs
++++ b/website/assets/usage/page.mjs
+@@ -33,7 +33,7 @@ function bill(w) {
+ let box
+ function draw() {
+     const on = isOn(), w = worths(), some = days().length > 0, tab = (id, text) => h('button', { type: 'button', class: 'used-tab', 'aria-pressed': String(view === id), onclick: () => { view = id; draw(); box.querySelector('[aria-pressed=true]')?.focus() } }, text)
+-    const left = read().left - spent() / 10, big = document.getElementById('credit-left'); if (on && big) { big.textContent = money(left); big.classList.toggle('minus', left < 0) }
++    const left = read().left - (on ? spent() : 0) / 10, big = document.getElementById('credit-left'); if (big) { big.textContent = money(left); big.classList.toggle('minus', left < 0) }
+     box.replaceChildren(h('h2', {}, 'What you used'), h('p', { class: 'sg-warn' }, `On trial. Each page that you open costs ${pence(PRICE.page)}, also when you open it again, and each press ${pence(PRICE.press)}. Nothing stops below zero, and nobody has to pay.`),
+         ...on || some ? [h('div', { class: 'used-tabs' }, tab('did', 'What I did'), tab('bill', 'The bill')), h('div', { id: 'used-list' }, ...view === 'did' ? did(w) : bill(w))] : [],
+         h('p', { class: 'muted' }, 'This browser writes down the page, the hour and the price. Never what you type, a name or a key, and we never see it. Whoever uses this browser can see it. After 30 days only totals are left.'),

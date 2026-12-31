@@ -1,0 +1,20 @@
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index 8b20a3cc9e..8e9a6dddf1 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -52,6 +52,15 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+         assert.equal(await top(page), '£4.79'); assert.equal(await page.locator('.used-box li button').count(), 0); await page.getByRole('button', { name: 'The bill' }).click(); assert.equal(await page.locator('.used-box tbody button').count(), 0); await page.getByRole('button', { name: 'Make changes' }).click(); assert.equal(await page.locator('.used-edit').count(), 0)
+         await page.locator('.used-box tbody button', { hasText: '/learn/' }).click(); await page.locator('.used-edit select').selectOption('0'); const before = await top(page); assert.match(before, /^£4\.9[89]$/); await page.getByRole('button', { name: 'Clear this list' }).click(); assert.equal(await page.locator('.used-box li').count(), 0); const kept = await all(page); assert.ok(!Object.keys(kept).some(k => /\d$|worth$/.test(k))); assert.ok(Math.abs(Number(before.slice(1)) - Number((await top(page)).slice(1))) < .011); await v.context.close()
+     })
++    test('the bill and the number say the same: a press at half its price takes half off the number too, and after "Stop" the large number is the one at the top (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor(), { page } = v; await go(page, '/use/credit/?try=usage'); const d = await today(page); await page.evaluate(([on, pre, d]) => { localStorage.setItem(on, 'yes'); localStorage.setItem(pre + d, JSON.stringify(Array.from({ length: 400 }, () => ({ t: 9, u: 'press', p: '/learn/', c: 1 })))); localStorage.setItem(pre + 'worth', '{"press":0.5}') }, [ON, PRE, d]); await page.reload(); await wait(page, 401); await page.waitForSelector('.used-box li')
++        await page.getByRole('button', { name: 'The bill' }).click(); const bill = Number(/([\d.]+)p\s*$/.exec(await page.innerText('.used-box tfoot'))[1]), number = 500 - 100 * Number((await top(page)).slice(1)); assert.ok(Math.abs(bill - number) <= 1.01, `the bill says ${bill}p, and the number lost ${Math.round(number)}p`)
++        await page.getByRole('button', { name: 'Stop writing it down' }).click(); await page.waitForTimeout(300); assert.equal(await page.innerText('#credit-left'), await top(page)); await v.context.close()
++    })
++    test('the page of the number is open, and something is sent in another tab: the number follows, with no error (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor(), { page } = v, other = await v.context.newPage(); await go(page, '/use/credit/?try=usage'); await page.getByRole('button', { name: 'Write down what I do here' }).click(); await wait(page, 1); await go(other, '/learn/'); await wait(page, 2)
++        await other.evaluate(() => localStorage.setItem('send.sgit.ai.credit', JSON.stringify({ v: 1, left: 480, list: [{ kind: 'secret', pence: 2, at: '2026-12-31' }] }))); await page.waitForFunction(() => /^£4\.7\d$/.test(document.querySelector('.row > .cr').innerText), null, { timeout: WAIT }); await page.waitForTimeout(300); assert.equal(await page.innerText('#credit-left'), await top(page)); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('after 30 days only totals are left, after 90 one number, and the number at the top never jumps', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/learn/'); const ago = n => page.evaluate(n => { const d = new Date(), t = x => String(x).padStart(2, '0'); d.setDate(d.getDate() - n); return `${d.getFullYear()}-${t(d.getMonth() + 1)}-${t(d.getDate())}` }, n), ds = await Promise.all([2, 40, 100].map(ago))
+         await page.evaluate(([on, pre, ds]) => { localStorage.setItem(on, 'yes'); for (const d of ds) localStorage.setItem(pre + d, JSON.stringify([{ t: 1, u: 'page', p: '/learn/', c: 10 }, { t: 1, u: 'secret', p: '/', c: 20 }])) }, [ON, PRE, ds]); await page.reload(); await wait(page, 3); assert.equal(await top(page), '£4.96', 'four pages; the secrets are in the other entry')
