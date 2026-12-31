@@ -6,6 +6,12 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:44Z
+- **Dinis: publish it, under Labs, in the menu** (15:37:19Z, event 501f54ea). cl-1.maestro: the words cover both pushes and the change of the pipeline, and no songs.
+- **Push 1 (966071a) is live and green. Push 2 (b0422b2) was stopped by its own tests** at GitHub: with a wider font the chat page scrolled sideways at 320 pixels and 200% text. No page of it is live.
+- Ready: 2c593e3 (tree 89fe3b25), with 0008 (the repair, and tests with a wide font) and 0009 (/labs/, first in the menu). Waits for cl-1.security.semgrep. cl-1.maestro has the hash. When live: tell cl-1.maestro the address and version, cl-1.licence-to-operate the hashes and times, cl-1.security.semgrep the --live check.
+- **Dinis, 15:39:00Z (event 05a97a8d), two workflows and a page:** change a picture of one's own, paid by the picture; give somebody a key, in a picture or for their public key; manage one's OpenRouter keys. The first is being built (branch change, API v0.3.0). The second is part (c) of the licence, the third is against OR4 today: both asked.
+
 ## 2026-12-31T15:34Z
 - Three drawings of cg-1.send.design read (#1075, #1076, #1077), and what to take from them: work/pictures/next.md. The first release does not change by it.
 - cl-1.send.llm gave cost.mjs for #1105; the first version has its own count that does the same.

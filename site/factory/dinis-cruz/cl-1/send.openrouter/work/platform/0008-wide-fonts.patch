@@ -1,0 +1,55 @@
+From 60a8ab3871d5a5f7fb140a40a9f4c031f4083387 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:42:47 +0000
+Subject: [PATCH] Chat: with large text and a wide font nothing sticks out, and
+ the tests try such a font
+
+Agent: cl-1.send.openrouter@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
+---
+ site/chat/chat.css      | 2 +-
+ tests/chat.test.mjs     | 2 +-
+ tests/pictures.test.mjs | 2 +-
+ 3 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/site/chat/chat.css b/site/chat/chat.css
+index fa43b7d..c5332b5 100644
+--- a/site/chat/chat.css
++++ b/site/chat/chat.css
+@@ -9,6 +9,6 @@ button{min-height:44px;font:inherit;font-weight:600;border-radius:8px;padding:.4
+ :focus-visible{outline:3px solid var(--act);outline-offset:2px}article{border-top:1px solid var(--line);padding:.6rem 0}.asked{font-weight:600}.asked,.text{white-space:pre-wrap}.note:empty{display:none}.note{border-left:4px solid var(--act);padding-left:.7rem}main footer,body>footer{border-top:1px solid var(--line);padding-top:.6rem}
+ fieldset{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0;padding:.4rem 1rem 1rem;min-width:0}legend{font-weight:600;padding:0 .3rem}
+ .model{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;margin:0;padding:.6rem 0;border-bottom:1px solid var(--line);cursor:pointer}.model input{width:1.3rem;min-height:1.3rem;flex:none;margin:.15rem 0 0}.model span,.model small{display:block}.model small{color:var(--low);font-size:.9rem}#pick .box{margin:0}
+-#line{margin-bottom:1rem}@media (max-width:30rem){.row:has(>.plain:last-child){flex-wrap:nowrap}.row>p+.plain{flex:none;overflow-wrap:normal;border:0;padding:.4rem 0;text-decoration:underline}.row>p{flex-basis:auto}}
++#line{margin-bottom:1rem}@media (max-width:30rem){.row>p+.plain{flex:none;border:0;padding:.4rem 0;text-decoration:underline}.row>p{flex-basis:8rem}}
+ h2{font-size:1.15rem;margin:1.4rem 0 .4rem}code{overflow-wrap:anywhere;font-size:.92em}
+ article .fault{border-left:4px solid var(--act);padding-left:.7rem}article .fault::before{content:"! ";font-weight:700}
+diff --git a/tests/chat.test.mjs b/tests/chat.test.mjs
+index 905e845..b913ab9 100644
+--- a/tests/chat.test.mjs
++++ b/tests/chat.test.mjs
+@@ -82,7 +82,7 @@ test('an old list is read again before a question, and a provider that is gone g
+ test('no list: nothing is offered, and it can be read again', async () => { const v = await open({ routes: null }); await v.page.getByText('could not be reached').waitFor(); assert.equal(await v.page.locator('#chosen').count(), 0); v.state.routes = ROUTES; await v.page.getByRole('button', { name: 'Read the list again' }).click(); await v.page.locator('#chosen').waitFor(); await v.end() })
+ test('in the frame of another site: a link, and nothing else', async () => { const v = await open({ framed: true }), f = v.page.frameLocator('iframe'); await f.getByRole('link', { name: 'Open it in a tab' }).waitFor(); assert.equal(await f.locator('button, input, select, textarea').count(), 0); assert.equal(v.asked.length, 0); await v.end() })
+ test('a phone, light and dark, and large text: no sideways scroll', async () => {
+-    for (const scheme of ['light', 'dark']) for (const width of [320, 390]) { const v = await open({ width, scheme, answers: [words('w'.repeat(300))] }); await v.ready(); await v.ask('x?'); await v.done(1); for (const size of ['', '200%']) { await v.page.evaluate(s => { document.documentElement.style.setProperty('font-size', s) }, size); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${scheme} ${width} ${size}`); if (!size) assert.ok(await v.page.evaluate(() => [...document.querySelectorAll('button')].every(b => b.getBoundingClientRect().height < 50)), 'no button breaks its word') } await v.end() }
++    for (const scheme of ['light', 'dark']) for (const width of [320, 390]) { const v = await open({ width, scheme, answers: [words('w'.repeat(300))] }); await v.ready(); await v.ask('x?'); await v.done(1); for (const font of ['', '"DejaVu Sans", Verdana, monospace']) for (const size of ['', '200%']) { await v.page.evaluate(([s, f]) => { document.documentElement.style.setProperty('font-size', s); document.body.style.fontFamily = f }, [size, font]); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${scheme} ${width} ${size} ${font}`); if (!size) assert.ok(await v.page.evaluate(() => [...document.querySelectorAll('button')].every(b => b.getBoundingClientRect().height < 50)), 'no button breaks its word') } await v.end() }
+ })
+ test('another model: who gets the question changes with it, and nothing changes before the press', async () => {
+     const v = await open(); await v.enter(); await v.page.locator('#ask').fill('kept?'); await v.page.getByRole('button', { name: 'Change' }).click(); assert.equal(await v.page.getByRole('radio').count(), OURS.length); assert.ok(await v.page.getByRole('radio', { name: ONE.name }).isChecked()); const t = await v.page.locator('#pick').innerText(); for (const m of OURS) assert.ok(t.includes(m.name) && t.includes(m.why) && t.includes(`run by ${m.who}`)); assert.match(t, /100 short questions cost about 15 cents\./)
+diff --git a/tests/pictures.test.mjs b/tests/pictures.test.mjs
+index 5d506ed..ac4e7ed 100644
+--- a/tests/pictures.test.mjs
++++ b/tests/pictures.test.mjs
+@@ -69,5 +69,5 @@ test('what we would count is a word of a list, and never what somebody wrote; to
+     const { note, connect, WHAT } = await import('../site/pictures/note.mjs'), got = []; const job = { text: 'secret words', kind: KINDS[1], model: CHEAP, shape: SHAPES[0] }; note('made', job); connect(x => got.push(x)); note('made', job); note('opened'); note('something else', job); assert.deepEqual(got, [{ what: 'made', kind: 'summary', model: CHEAP.id }, { what: 'opened' }]); assert.ok(WHAT.length === 8)
+ })
+ test('the page and the guide on a phone, light and dark, with large text: no sideways scroll', async () => {
+-    for (const [scheme, width] of [['light', 320], ['dark', 390]]) { const v = await open({ width, scheme }); await v.write('w'.repeat(300)); await v.go.click(); await v.cards(1); for (const at of ['/pictures/', '/guide/']) { if (at === '/guide/') await v.page.goto(HERE + at); for (const size of ['', '200%']) { await v.page.evaluate(s => { document.documentElement.style.setProperty('font-size', s) }, size); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${at} ${width} ${size}`) } } await v.end() }
++    for (const [scheme, width] of [['light', 320], ['dark', 390]]) { const v = await open({ width, scheme }); await v.write('w'.repeat(300)); await v.go.click(); await v.cards(1); for (const at of ['/pictures/', '/guide/']) { if (at === '/guide/') await v.page.goto(HERE + at); for (const font of ['', '"DejaVu Sans", Verdana, monospace']) for (const size of ['', '200%']) { await v.page.evaluate(([s, f]) => { document.documentElement.style.setProperty('font-size', s); document.body.style.fontFamily = f }, [size, font]); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${at} ${width} ${size} ${font}`) } } await v.end() }
+ })
+-- 
+2.43.0
+

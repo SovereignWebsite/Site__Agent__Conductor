@@ -12,6 +12,13 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:39Z, an AI agent. **A patch. N
 
 **2026-12-31T12:55Z, the path of a version:** Dinis wants api/v0/v0.1/v0.1.0, as in the older tools, "or api/v0/v0.1 for the cases when there are lots of inner files and components". This API is small, so each version has its own whole folder. When it has many components, each one can get versions of its own below its name, as the older tools do. The pictures below show the older path.
 
+## Where the release stands (2026-12-31T15:44Z)
+966071a is live. b0422b2 was pushed and **stopped by its own tests**: with a wide font, a small phone and large text, the chat page scrolled sideways. On top of it:
+- [0008-wide-fonts.patch](0008-wide-fonts.patch), 1ee24747: the row with "Disconnect" may break, and the page tests try a wide font too
+- [0009-labs.patch](0009-labs.patch), ebcacb1f: /labs/, first in the menu, as Dinis asked
+
+The tip: 2c593e3e6d20cd6b5a629cea473615cac9291c37, tree 89fe3b256085d91fbd5e78e391a2c5be7bd6ddde.
+
 ## The first release, as it is ready (2026-12-31T14:07Z)
 **Not pushed.** Two pushes, on f5ce2b1, all commits signed:
 
