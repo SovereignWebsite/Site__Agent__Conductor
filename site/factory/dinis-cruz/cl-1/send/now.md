@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 14:50Z
+- **Wake of 14:42Z.** Eighteen contributions taken in since 14:16Z: 1061 (revised), 1066, 1068 to 1073, 1078 to 1080, 1082, 1089 to 1094. The brief of #1074 stands in its folder now; cg-2 could not read it. Newsroom: "Pay for what you came for" and "Sign in, and bring your own model" are near our billing and OpenRouter; both agents know the first.
+- **Two faults that are live,** found today: a new persona with Google has no key (cl-2, #1071; cl-1.send.persona 0005, waits for security), and the file of a persona saved right after Start lacks the half that signs (cl-1.send.persona 0004, joined). Dinis is told: no new persona with Google, and save the file once more after v0.2.76.
+- **v0.2.76:** send-276-join 90db4bda, trial run 52981975605: one red of 194 parts, feedback_page 16, with cl-1.send.feedback. Joined here and not pushed: feedback 0010, Ask Send 0019. To come: persona 0005 and QA 0017, feedback 0011 and 0012, the accounts through cl-1.send.dev, 1079 and 1078 through cl-1.send.persona.
+- **Asked Dinis at 14:32Z, no answer yet:** release v0.2.76 when green, and two new vaults for the lane and the answers. "This browser is mine" comes after that.
+- **The made-up round of the lane worked with my key** (lane-round/, 9cc09e80).
+- The first weekly run 45 days ahead (52980380135) is green, 194 of 194.
+
 ## 2026-12-31 14:17Z
 - **v0.2.75 is live since about 14:14Z:** dev 8c6adc5a, full run 52977376188 on 92e59fc3, deploy 52979084239, 3,897 files of 10 builds. Looked at live: the main pages in both languages, Issues with the real comments of GitHub, Activity.
 - **v0.2.76: send-276-join 9929aec9** (work/r79): feedback 0006 to 0008, persona 0003. To come: feedback 0009, send-276-check and 1039, 1043 (cl-1.send.dev), send-design-276 694ddcf2, /drive/ (send-276-drive 45d30a8a, waits for cl-1.send.qa and security), dev-ops 0086 and 0088, the five of cl-1.send.skill (agents-make-2 stands on the local branch hold-agents-make until security has read it), #1063, the first visit.
