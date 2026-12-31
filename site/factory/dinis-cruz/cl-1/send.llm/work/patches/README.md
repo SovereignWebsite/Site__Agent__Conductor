@@ -100,3 +100,6 @@ On 0014, SHA-256 b7ea89f2ed5ae0f6188e88917a508bef7a631780f6270a343fccd2a394abbe9
 - an Enter on "/" alone chooses nothing: before, it opened /model, the first row. The arrows choose
 
 **The order for v0.2.75:** 0013, 0014, 0016, on 0015. **Checked:** ask 25, ask_model 9, ask_panel 20 with the test of cl-1.send.qa (9969cc2b), switch 7, the gate.
+
+## 0017: who gets the question, above the button (for v0.2.75)
+On 0016, SHA-256 269096f94efcbcc33f28040e716f45a11383b8c53f340ea4055468bab98dcfc9. Found by cl-1.send.qa: on a phone the line lay below the edge. The same words, one place higher. **Checked:** ask_panel 20, the gate; looked at on a phone's size in Portuguese.

@@ -1,0 +1,45 @@
+From 8196fb51fee7133012f3d9d2fd69cf7037e2f35e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:30:15 +0000
+Subject: [PATCH] Ask Send: who gets a question to a model stands above the
+ button, so that one reads it before the press (#951)
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/test_ask_panel.mjs     | 4 ++--
+ website/assets/ask/panel.mjs | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 0231c4984..1200b5e07 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -55,8 +55,8 @@ describe('Ask Send in the drawer', () => {
+         await box.fill('/'); await row.filter({ hasText: '/show' }).click(); assert.equal(await row.count(), 2); await row.nth(1).click(); await page.waitForSelector('.ask-ring', { timeout: WAIT }); assert.equal(await page.evaluate(() => document.querySelector('.ask-ring').id), 'or-type'); assert.deepEqual(v.faults, []); await v.context.close()
+         const k = await opened('/keys/'); await k.panel.locator('.ask input').fill('/'); assert.ok(!(await k.panel.locator('.menu').innerText()).includes('/model'), 'no model on Keys'); await k.v.context.close()
+     })
+-    test('the first view says what stays here and what goes out: the ready answers send nothing, and beside the way to a model stands who gets the question', async () => {
+-        for (const [path, says] of [['/send/', s => s], ['/pt/send/', s => PT[s]]]) { const { v, panel } = await opened(path), first = await panel.locator('.first').innerText(), at = s => { const i = first.indexOf(says(s)); assert.ok(i >= 0, s); return i }; assert.ok(at('Press a question, or search the pages of Send. For these, nothing leaves your browser.') < at('Ask a language model (LLM)')); assert.ok(at('Ask a language model (LLM)') < at('At OpenRouter, your question goes to OpenRouter and to the provider of the model that you choose. Nothing goes out before you sign in there and ask something.')); await v.context.close() }
++    test('the first view says what stays here and what goes out: the ready answers send nothing, and above the way to a model stands who gets the question', async () => {
++        for (const [path, says] of [['/send/', s => s], ['/pt/send/', s => PT[s]]]) { const { v, panel } = await opened(path), first = await panel.locator('.first').innerText(), at = s => { const i = first.indexOf(says(s)); assert.ok(i >= 0, s); return i }; assert.ok(at('Press a question, or search the pages of Send. For these, nothing leaves your browser.') < at('Ask a language model (LLM)')); assert.ok(at('At OpenRouter, your question goes to OpenRouter and to the provider of the model that you choose. Nothing goes out before you sign in there and ask something.') < at('Ask a language model (LLM)'), 'read before the press'); await v.context.close() }
+         const { v, panel } = await opened('/keys/'); await panel.locator('.first').waitFor(); assert.equal(await panel.locator('.goes').count(), 0, 'no model on Keys, so no line about one'); await v.context.close()
+     })
+     test('something that is not sent yet: it asks once more before it leaves the page', async () => {
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index 51bf06590..80af4af61 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -110,7 +110,7 @@ function draw() {
+     const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('div', { className: 'tool' }, el('label', { className: 'tick' }, i, el('span', {}, t.does[lang], ' ', el('code', { className: 'low', textContent: '/' + t.cmd }))), trial(t)) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+ }
+ const back = () => { undo = false; port.postMessage({ undo: 1 }) }
+-function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question), ...mayAsk(page) ? [button('pick', T.model, model), el('p', { className: 'low goes', textContent: T.goes })] : [])) }
++function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question), ...mayAsk(page) ? [el('p', { className: 'low goes', textContent: T.goes }), button('pick', T.model, model)] : [])) }
+ 
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+-- 
+2.43.0
+
