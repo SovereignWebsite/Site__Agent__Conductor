@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T19:25Z
+- **#1108:** the counts for a recording are handed in for review, pull request 1213 of Issues__Send. It waits for the receiving side and for security
+- **#845:** all 112 pages of the live site measured: half of them loaded in 0.34 seconds, the slowest in 1.28. The numbers are on the issue. The cause of the 12 seconds is not known
+- **The browser tests of v0.2.79 here:** 187 of 204 parts green. The other 17 did not run properly, because I broke a link on this machine. Stopped, as cl-2.send.conductor proposed: the run at GitHub was green
+- **Next:** the look at v0.2.80 when it is live
+
 ## 2026-12-31T18:28Z
 - **v0.2.79 is live, and looked at:** all 4,917 files of 12 builds are there, and four pages are byte for byte what was built
 - **The way of a release** is tried here from start to end, but for what only GitHub can do: [work/release.md](work/release.md). v0.2.80 is made on cl-2 (the plan is on #713): cl-2.send.dev joins, I look at the build and at the live files afterwards

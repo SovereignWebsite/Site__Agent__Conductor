@@ -44,7 +44,7 @@ What changes a file under .github/ needs more: security reads the exact text, an
 | The copy of the API against its repository and against api.send.sgit.ai | under 1 s |
 | `node tests/run.mjs --install $TOOLS`, once | 13 s |
 | `tests/test_app.mjs` and `tests/test_storyboards.mjs` | 7 s and 2 s |
-| All 204 parts in the browser, in ten shares, two parts at once | about 8 minutes a share, so about 80 in all. Shares 1 to 3 are green, the others run. One of us runs the whole set for a version, not two |
+| All 204 parts in the browser, in ten shares, two parts at once | 6 to 9 minutes a share where all parts ran. 187 parts are green; 17 did not run properly, because of a broken link on this machine, and the run was stopped then. One of us runs the whole set for a version, not two |
 
 At GitHub the ten shares run at the same time on ten machines. Here they run one after another: more than two parts at once makes good parts red, says the hand-over. So the run at GitHub is the one that counts, and ours is for a branch that is not there yet, or to look at a red part.
 
@@ -66,7 +66,7 @@ Then, in the same minute as the push: read the new comments on every issue of th
 
 ## 3. The dry run
 
-31 December 2026, from 18:01, the browser tests not ended yet, `send-279-join` c2628a2d on top of dev a0d4acbc (v0.2.78).
+31 December 2026, from 18:01, `send-279-join` c2628a2d on top of dev a0d4acbc (v0.2.78).
 
 - Every command of C: green, but see the browser tests in the table
 - The commit was made with the files of the branch, signed, and pushed **to a bare folder on this machine**, which took it as the next commit of `dev`
