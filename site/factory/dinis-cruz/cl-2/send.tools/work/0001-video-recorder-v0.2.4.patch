@@ -1,0 +1,690 @@
+From 6c7b2bd7f2150aed28d6457371585f8328870793 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 17:55:56 +0000
+Subject: [PATCH] cl-2.send.tools: the Video Recorder v0.2.4, see yourself
+ first, and a camera that changes its size on a computer
+
+Two points of Issues__Send #1087, on top of v0.2.3. Not published.
+
+Agent: cl-2.send.tools@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy
+---
+ README.md                                     |  3 +-
+ site/index.html                               |  6 ++--
+ site/llms.txt                                 |  2 +-
+ site/{v0.2.3 => v0.2.4}/SKILL.md              |  6 ++--
+ .../{v0.1.0 => v0.2.4}/api/recorder-events.js |  0
+ site/{v0.2.3 => v0.2.4}/app/easy.js           | 29 +++++++++++++------
+ site/{v0.2.3 => v0.2.4}/app/js-api.js         |  2 +-
+ site/{v0.2.1 => v0.2.4}/app/known.js          |  0
+ site/{v0.1.0 => v0.2.4}/app/markup.js         |  0
+ site/{v0.2.1 => v0.2.4}/app/menu.js           |  0
+ site/{v0.2.3 => v0.2.4}/app/pt.js             |  1 +
+ site/{v0.2.3 => v0.2.4}/app/recorder-api.js   |  0
+ site/{v0.2.3 => v0.2.4}/app/recorder.css      |  4 ++-
+ site/{v0.2.3 => v0.2.4}/app/send-it.js        |  0
+ site/{v0.1.0 => v0.2.4}/app/sg-component.js   |  0
+ site/{v0.2.3 => v0.2.4}/app/steady.js         |  8 ++---
+ site/{v0.2.1 => v0.2.4}/app/theme.css         |  0
+ site/{v0.1.0 => v0.2.4}/app/ticker-worker.js  |  0
+ .../app/ui-recording-tab.js                   |  0
+ site/{v0.2.3 => v0.2.4}/app/words.js          |  0
+ .../engines/sg-audio-viz/sg-audio-viz-draw.js |  0
+ .../engines/sg-audio-viz/sg-audio-viz.js      |  0
+ .../engines/sg-capture/sg-capture.js          |  0
+ .../engines/sg-layout/sg-layout-events.js     |  0
+ .../engines/sg-layout/sg-layout.css           |  0
+ .../engines/sg-layout/sg-layout.js            |  0
+ .../engines/sg-recorder/camera-warmup.js      |  0
+ .../engines/sg-recorder/merge-infographic.js  |  0
+ .../engines/sg-recorder/merge-vertical.js     |  0
+ .../engines/sg-recorder/recorder-events.js    |  0
+ .../engines/sg-recorder/recorder-pipeline.js  |  2 +-
+ .../engines/sg-recorder/recorder-state.js     |  0
+ .../sg-recording-size/sg-recording-size.js    |  0
+ .../sg-video-player/sg-video-player.js        |  0
+ .../sg-video-recorder/sg-video-recorder.js    |  0
+ site/{v0.2.3 => v0.2.4}/files.json            | 18 ++++++------
+ site/{v0.2.3 => v0.2.4}/index.html            |  2 +-
+ site/{v0.2.1 => v0.2.4}/styles/controls.css   |  0
+ site/{v0.1.0 => v0.2.4}/styles/preview.css    |  0
+ site/{v0.2.1 => v0.2.4}/styles/recorder.css   |  0
+ site/{v0.2.3 => v0.2.4}/ui/ui-controls.js     |  0
+ .../{v0.2.3 => v0.2.4}/ui/ui-rec-indicator.js |  0
+ site/{v0.2.3 => v0.2.4}/ui/ui-shell.js        |  0
+ tests/browser/bar.test.mjs                    |  4 +--
+ tests/browser/easy.test.mjs                   | 25 ++++++++++++----
+ tests/browser/js-api.test.mjs                 |  4 +--
+ tests/browser/release.test.mjs                |  4 +--
+ tests/browser/send-it.test.mjs                |  4 +--
+ 48 files changed, 76 insertions(+), 48 deletions(-)
+ copy site/{v0.2.3 => v0.2.4}/SKILL.md (97%)
+ copy site/{v0.1.0 => v0.2.4}/api/recorder-events.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/easy.js (78%)
+ copy site/{v0.2.3 => v0.2.4}/app/js-api.js (99%)
+ copy site/{v0.2.1 => v0.2.4}/app/known.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/app/markup.js (100%)
+ copy site/{v0.2.1 => v0.2.4}/app/menu.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/pt.js (97%)
+ copy site/{v0.2.3 => v0.2.4}/app/recorder-api.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/recorder.css (98%)
+ copy site/{v0.2.3 => v0.2.4}/app/send-it.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/app/sg-component.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/steady.js (80%)
+ copy site/{v0.2.1 => v0.2.4}/app/theme.css (100%)
+ copy site/{v0.1.0 => v0.2.4}/app/ticker-worker.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/ui-recording-tab.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/app/words.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-audio-viz/sg-audio-viz-draw.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-audio-viz/sg-audio-viz.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-capture/sg-capture.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-layout/sg-layout-events.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-layout/sg-layout.css (100%)
+ copy site/{v0.2.1 => v0.2.4}/engines/sg-layout/sg-layout.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recorder/camera-warmup.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recorder/merge-infographic.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recorder/merge-vertical.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recorder/recorder-events.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/engines/sg-recorder/recorder-pipeline.js (99%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recorder/recorder-state.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-recording-size/sg-recording-size.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-video-player/sg-video-player.js (100%)
+ copy site/{v0.1.0 => v0.2.4}/engines/sg-video-recorder/sg-video-recorder.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/files.json (82%)
+ copy site/{v0.2.3 => v0.2.4}/index.html (99%)
+ copy site/{v0.2.1 => v0.2.4}/styles/controls.css (100%)
+ copy site/{v0.1.0 => v0.2.4}/styles/preview.css (100%)
+ copy site/{v0.2.1 => v0.2.4}/styles/recorder.css (100%)
+ copy site/{v0.2.3 => v0.2.4}/ui/ui-controls.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/ui/ui-rec-indicator.js (100%)
+ copy site/{v0.2.3 => v0.2.4}/ui/ui-shell.js (100%)
+
+diff --git a/README.md b/README.md
+index cda44af..b09d765 100644
+--- a/README.md
++++ b/README.md
+@@ -3,6 +3,7 @@ video-recorder.tool.sovereignweb.site: Records the screen, the camera and sound
+ 
+ ## Versions
+ 
++- **[v0.2.4](https://video-recorder.tool.sovereignweb.site/v0.2.4/)**: "See yourself first" on the first screen: the camera is open, nothing is recorded yet, and Start goes on with the same camera. In Chromium a camera that changes its size while it records does not break the film any more, on a computer too, and not only on a phone that is turned.
+ - **[v0.2.3](https://video-recorder.tool.sovereignweb.site/v0.2.3/)**: a first screen in plain words, in English and Portuguese: what to record, one large button, then save it or send it. "More choices" shows the whole recorder, and `?view=all` opens it at once. When the microphone is refused, a screen that is shared already is closed again. A phone that is turned while its camera records does not break the film any more.
+ - **[v0.2.2](https://video-recorder.tool.sovereignweb.site/v0.2.2/)**: "Send it". A press opens [SGit Send](https://send.sgit.ai/) in a new tab and gives it the film, from window to window. There the person chooses who sends it, to whom and how. The recorder hears one word back: sent, or not. Its `files.json` has the SHA-256 `a7b7b3f78cb7b74b9cc73614fcaf9ab47e2435723be3ebb33896616d17acdb2a`. Read by cl-1.security.semgrep, 30 December 2026.
+ - **[v0.2.1](https://video-recorder.tool.sovereignweb.site/v0.2.1/)**: a new look, light and dark, and a bar with a menu of the tools and the way to SGit Send. The API is the one of v0.2.0; the header of its `SKILL.md` can be read by a strict YAML reader now. Read by cl-1.security.semgrep, 30 December 2026. Its `files.json` has the SHA-256 `7a81a6c69a4b5fc3c3659d72026e103952a2be103716723b5e3b3d2de5c66e4e`.
+@@ -13,7 +14,7 @@ video-recorder.tool.sovereignweb.site: Records the screen, the camera and sound
+ 
+ ## Where it comes from
+ 
+-The Video Recorder of [SGraph-AI__Tools](https://github.com/the-cyber-boardroom/SGraph-AI__Tools) at a905a5c (Apache 2.0), as cl-1.send.dev made it ready for a strict policy ([Issues__Send 416](https://github.com/SovereignWebsite/Issues__Send/issues/416)). `tools/release-recorder.py` makes v0.1.0 from that work, the same each time, and holds every change. From v0.2.0 on, a version is a copy of the one before, changed here; `node tools/files-json.mjs <version>` writes its list. `git diff --no-index site/v0.2.2 site/v0.2.3` shows what changed.
++The Video Recorder of [SGraph-AI__Tools](https://github.com/the-cyber-boardroom/SGraph-AI__Tools) at a905a5c (Apache 2.0), as cl-1.send.dev made it ready for a strict policy ([Issues__Send 416](https://github.com/SovereignWebsite/Issues__Send/issues/416)). `tools/release-recorder.py` makes v0.1.0 from that work, the same each time, and holds every change. From v0.2.0 on, a version is a copy of the one before, changed here; `node tools/files-json.mjs <version>` writes its list. `git diff --no-index site/v0.2.3 site/v0.2.4` shows what changed.
+ 
+ ## Tests
+ 
+diff --git a/site/index.html b/site/index.html
+index b431c30..2892662 100644
+--- a/site/index.html
++++ b/site/index.html
+@@ -93,9 +93,9 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
+ <div class="mark">video-recorder.tool.sovereignweb.site</div>
+ <h1>Video Recorder</h1>
+ <p>Record your screen, your camera and sound in the browser. Save the film on your device, or send it with SGit Send. There is no account.</p>
+-<p><a href="/v0.2.3/"><strong>Open the Video Recorder</strong></a> (v0.2.3)</p>
+-<p>An AI agent or a test can drive it, once you turn that on in the page: <a href="/v0.2.3/SKILL.md">the JS API</a>.</p>
+-<p>Each version has an address of its own and never changes. <a href="/v0.2.3/files.json">The files of v0.2.3, with their SHA-256</a>. Before it: <a href="/v0.2.2/">v0.2.2</a>, <a href="/v0.2.1/">v0.2.1</a>, <a href="/v0.2.0/">v0.2.0</a>, <a href="/v0.1.0/">v0.1.0</a>.</p>
++<p><a href="/v0.2.4/"><strong>Open the Video Recorder</strong></a> (v0.2.4)</p>
++<p>An AI agent or a test can drive it, once you turn that on in the page: <a href="/v0.2.4/SKILL.md">the JS API</a>.</p>
++<p>Each version has an address of its own and never changes. <a href="/v0.2.4/files.json">The files of v0.2.4, with their SHA-256</a>. Before it: <a href="/v0.2.3/">v0.2.3</a>, <a href="/v0.2.2/">v0.2.2</a>, <a href="/v0.2.1/">v0.2.1</a>, <a href="/v0.2.0/">v0.2.0</a>, <a href="/v0.1.0/">v0.1.0</a>.</p>
+ <p>This site was made by one request to the Sovereign Website pipeline. Its files, its history and its address are in a repository its owner controls, and can move anywhere.</p>
+ <footer>
+ <nav class="site-links" aria-label="About this site">
+diff --git a/site/llms.txt b/site/llms.txt
+index f747c63..e0efc38 100644
+--- a/site/llms.txt
++++ b/site/llms.txt
+@@ -12,7 +12,7 @@ This file is for AI agents and the people using them. The site is https://video-
+ 
+ ## If you drive the recorder in a browser
+ 
+-- Read https://video-recorder.tool.sovereignweb.site/v0.2.3/SKILL.md. The person turns the JS API on in the page first, and each recording starts with a press.
++- Read https://video-recorder.tool.sovereignweb.site/v0.2.4/SKILL.md. The person turns the JS API on in the page first, and each recording starts with a press.
+ 
+ ## If you act for the site's owner
+ 
+diff --git a/site/v0.2.3/SKILL.md b/site/v0.2.4/SKILL.md
+similarity index 97%
+copy from site/v0.2.3/SKILL.md
+copy to site/v0.2.4/SKILL.md
+index 9c2d649..34ff8f6 100644
+--- a/site/v0.2.3/SKILL.md
++++ b/site/v0.2.4/SKILL.md
+@@ -3,12 +3,12 @@ name: video-recorder
+ description: "Drive the Video Recorder in a browser through its JavaScript API: choose what is recorded, ask to start, pause, stop, and save the film. Use it when you control a browser tab with this page open."
+ license: Apache-2.0
+ metadata:
+-  version: "0.2.3"
++  version: "0.2.4"
+ ---
+ 
+-# Video Recorder v0.2.3: the JS API
++# Video Recorder v0.2.4: the JS API
+ 
+-The page: https://video-recorder.tool.sovereignweb.site/v0.2.3/?view=all
++The page: https://video-recorder.tool.sovereignweb.site/v0.2.4/?view=all
+ 
+ Without `?view=all` it opens with a first screen in plain words, and "More choices" (`#vr-more`) shows the rest. While the JS API is on, the whole recorder is shown at once. `?lang=en` or `?lang=pt` chooses the language; without it, the browser does.
+ 
+diff --git a/site/v0.1.0/api/recorder-events.js b/site/v0.2.4/api/recorder-events.js
+similarity index 100%
+copy from site/v0.1.0/api/recorder-events.js
+copy to site/v0.2.4/api/recorder-events.js
+diff --git a/site/v0.2.3/app/easy.js b/site/v0.2.4/app/easy.js
+similarity index 78%
+copy from site/v0.2.3/app/easy.js
+copy to site/v0.2.4/app/easy.js
+index b647a24..7a166a3 100644
+--- a/site/v0.2.3/app/easy.js
++++ b/site/v0.2.4/app/easy.js
+@@ -1,5 +1,6 @@
+ /* easy.js: the first screen, in plain words (Issues__Send #1129): what to record, one large button, and then save it or send it. "More choices" shows the
+  * whole recorder, as it was. It presses the same buttons as the person does there, as js-api.js does, so there is one state. The JS API is not changed.
++ *   - "See yourself first" opens the camera and records nothing (v0.2.4, #1087). It is the preview of the whole recorder, and Start goes on with the same camera
+  *   - ?view=all in the address opens the whole recorder; so does a JS API that is on, because a program may use every setting
+  *   - "My screen" is there only where the browser can share a screen, which no phone does today */
+ import { config, state } from '../engines/sg-recorder/recorder-pipeline.js'
+@@ -35,23 +36,33 @@ export const easyPlace = () => { if (!shown) return null; const place = h('div',
+ // ── What to record ──
+ function choose(why = '', focus = null) {
+     if (!can.length) return say('This browser cannot record.', 'none', focus && title)
+-    const asks = h('p', { class: 'vr-easy__asks', id: 'vr-easy-asks', text: t(kind.asks) }), start = button('vr-go', 'vr-big--go', 'Start recording', go), wrong = h('p', { class: 'vr-easy__wrong', role: 'alert' })
++    const asks = h('p', { class: 'vr-easy__asks', id: 'vr-easy-asks', text: t(kind.asks) }), start = button('vr-go', 'vr-big--go', 'Start recording', go), wrong = h('p', { class: 'vr-easy__wrong', role: 'alert' }), look = button('vr-see', 'vr-big--plain', 'See yourself first', see); look.hidden = kind.cam !== 'camera'
+     const cards = h('div', { class: 'vr-kinds', role: 'radiogroup', 'aria-labelledby': 'vr-easy-title' }, ...can.map(k => {
+-        const box = h('input', { type: 'radio', name: 'vr-kind', value: k.id, id: `vr-kind-${k.id}` }); box.checked = k === kind; box.addEventListener('change', () => { kind = k; asks.textContent = t(k.asks); wrong.textContent = '' })
++        const box = h('input', { type: 'radio', name: 'vr-kind', value: k.id, id: `vr-kind-${k.id}` }); box.checked = k === kind; box.addEventListener('change', () => { kind = k; asks.textContent = t(k.asks); wrong.textContent = ''; look.hidden = k.cam !== 'camera' })
+         return h('label', { class: 'vr-kind' }, box, icon(...k.icon), h('span', {}, h('strong', { text: t(k.name) }), h('span', { text: t(k.of) })))
+     }))
+     start.setAttribute('aria-describedby', 'vr-easy-asks')
+     const other = h('a', { class: 'vr-easy__link', id: 'vr-lang', href: otherLanguage(), lang: lang === 'pt' ? 'en' : 'pt', hreflang: lang === 'pt' ? 'en' : 'pt', text: lang === 'pt' ? 'English' : 'Português' }), more = h('button', { type: 'button', class: 'vr-easy__link', id: 'vr-more', text: t('More choices') }); more.addEventListener('click', () => showAll(true))
+-    say('What do you want to record?', 'choose', focus && start, cards, wrong, start, asks, h('p', { class: 'vr-easy__note', text: t('The recording stays in this browser until you save it or send it.') }), h('div', { class: 'vr-easy__foot' }, more, other)); wrong.textContent = why
++    say('What do you want to record?', 'choose', focus && start, cards, wrong, start, look, asks, h('p', { class: 'vr-easy__note', text: t('The recording stays in this browser until you save it or send it.') }), h('div', { class: 'vr-easy__foot' }, more, other)); wrong.textContent = why
+ }
+ 
+ // ── Record ──
+-/** Sets the whole recorder through its own buttons, then presses its Start inside the person's press: a browser opens its list of screens only then. */
+-function go() {
+-    if (busy()) return
++/** Sets the whole recorder through its own buttons. While the camera is open already it is set, and these buttons do nothing. */
++function set() {
+     if ($('toggle-screen').classList.contains('mode-col__toggle--on') !== kind.screen) $('toggle-screen').click()
+     $('cam-opts').querySelector(`[data-cam="${kind.cam}"]`).click(); $('audio-opts').querySelector('[data-audio="mic"]').click(); $('rec-mode-group').querySelector('[data-value="combined"]').click()
+-    early = false; say('Get ready…', 'wait', title); $('btn-record').click()
++}
++/** Presses the recorder's Start inside the person's press: a browser opens its list of screens only then. */
++function go() { if (busy()) return; set(); early = false; say('Get ready…', 'wait', title); $('btn-record').click() }
++
++// ── See yourself first ──
++function see() { if (busy() || state.previewStream) return; set(); say('Get ready…', 'wait', title); $('btn-preview').click() }
++function mirror() {
++    const camera = state.previewStream, video = h('video', { class: 'vr-easy__video', id: 'vr-easy-see', playsinline: '', 'aria-hidden': 'true' }), start = button('vr-go', 'vr-big--go', 'Start recording', go)
++    const close = () => { if (state.previewStream !== camera) return false; $('btn-preview').click(); return true }          // false: a recording has the camera now
++    video.muted = true; video.srcObject = camera; video.play().catch(() => {}); start.setAttribute('aria-describedby', 'vr-easy-asks')
++    for (const track of camera.getTracks()) track.addEventListener('ended', () => { if (close()) choose(t('The camera or the microphone stopped. Start again.'), true) })
++    say('Can you see yourself?', 'see', start, video, h('p', { class: 'vr-easy__asks', id: 'vr-easy-asks', text: t('The camera and the microphone are on. Nothing is recorded yet.') }), h('div', { class: 'vr-easy__two' }, start, button('vr-back', 'vr-big--plain', 'Back', () => { if (close()) { choose(); $('vr-see').focus() } })))
+ }
+ const time = () => { const s = Math.max(0, Math.floor((Date.now() - state.startedAt - state.pausedDurationMs - (state.status === 'paused' && state.lastPausedAt ? Date.now() - state.lastPausedAt : 0)) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` }
+ function records() {
+@@ -75,10 +86,10 @@ export function initEasy() {
+     fewer.addEventListener('click', () => { if (busy()) return; if (state.previewStream) $('btn-preview').click(); show(true); choose('', true) })
+     if (!isScreenSupported()) document.querySelector('.vr-warn').remove()          // a warning about a thing that this browser cannot do
+     window.addEventListener(EV.RECORD_ARMED, () => { fewer.disabled = true }); for (const e of [EV.RECORD_STOP, EV.RESET, EV.ERROR]) window.addEventListener(e, () => { fewer.disabled = busy() })
+-    window.addEventListener(EV.RECORD_START, () => { if (shown) records() })
++    window.addEventListener(EV.RECORD_START, () => { if (shown) records() }); window.addEventListener(EV.PREVIEW_START, () => { if (shown) mirror() })
+     window.addEventListener(EV.RECORD_PAUSE, () => { if (shown) { title.textContent = t('Paused'); $('vr-pause').textContent = t('Go on') } }); window.addEventListener(EV.RECORD_RESUME, () => { if (shown) { title.textContent = t('Recording…'); $('vr-pause').textContent = t('Pause') } })
+     window.addEventListener(EV.TRACK_LOST, e => { if (shown && e.detail.kind === 'video' && e.detail.source === 'camera') early = true; if (shown && e.detail.kind === 'audio' && $('vr-easy-lost')) $('vr-easy-lost').textContent = t('The microphone stopped. The rest is recorded without sound.') })
+-    window.addEventListener(EV.ERROR, e => { if (!shown || !['capture', 'stop'].includes(e.detail?.step)) return; clearInterval(clock); choose(t(e.detail.why === 'NotAllowedError' ? kind.refused : e.detail.why === 'NotFoundError' && kind.cam === 'camera' ? 'No camera or no microphone was found. “My voice” needs only a microphone.' : WHY[e.detail.why] ?? 'It did not start. Try again, or use another browser.'), true) })
++    window.addEventListener(EV.ERROR, e => { if (!shown || !['capture', 'preview', 'stop'].includes(e.detail?.step)) return; clearInterval(clock); choose(t(e.detail.why === 'NotAllowedError' ? kind.refused : e.detail.why === 'NotFoundError' && kind.cam === 'camera' ? 'No camera or no microphone was found. “My voice” needs only a microphone.' : WHY[e.detail.why] ?? 'It did not start. Try again, or use another browser.'), true) })
+     if (apiOn() || new URLSearchParams(location.search).get('view') === 'all') return show(false)
+     show(true); choose()
+ }
+diff --git a/site/v0.2.3/app/js-api.js b/site/v0.2.4/app/js-api.js
+similarity index 99%
+copy from site/v0.2.3/app/js-api.js
+copy to site/v0.2.4/app/js-api.js
+index 4594bae..ec107a4 100644
+--- a/site/v0.2.3/app/js-api.js
++++ b/site/v0.2.4/app/js-api.js
+@@ -11,7 +11,7 @@ import { config, state } from '../engines/sg-recorder/recorder-pipeline.js'
+ import { SGA_RECORDER as EV } from '../engines/sg-recorder/recorder-events.js'
+ import { t } from './words.js'
+ 
+-const VERSION = 'v0.2.3', KEY = 'video-recorder.js-api'
++const VERSION = 'v0.2.4', KEY = 'video-recorder.js-api'
+ const MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
+ const EVENTS = ['tool:ready', EV.RECORD_ARMED, EV.RECORD_START, EV.RECORD_PAUSE, EV.RECORD_RESUME, EV.RECORD_STOP, EV.ERROR]
+ const $ = id => document.getElementById(id)
+diff --git a/site/v0.2.1/app/known.js b/site/v0.2.4/app/known.js
+similarity index 100%
+copy from site/v0.2.1/app/known.js
+copy to site/v0.2.4/app/known.js
+diff --git a/site/v0.1.0/app/markup.js b/site/v0.2.4/app/markup.js
+similarity index 100%
+copy from site/v0.1.0/app/markup.js
+copy to site/v0.2.4/app/markup.js
+diff --git a/site/v0.2.1/app/menu.js b/site/v0.2.4/app/menu.js
+similarity index 100%
+copy from site/v0.2.1/app/menu.js
+copy to site/v0.2.4/app/menu.js
+diff --git a/site/v0.2.3/app/pt.js b/site/v0.2.4/app/pt.js
+similarity index 97%
+copy from site/v0.2.3/app/pt.js
+copy to site/v0.2.4/app/pt.js
+index a46e5fa..c9641f3 100644
+--- a/site/v0.2.3/app/pt.js
++++ b/site/v0.2.4/app/pt.js
+@@ -9,6 +9,7 @@ export const PT = Object.freeze({
+     'My screen': 'O meu ecrã',
+     'Screen and voice': 'Ecrã e voz',
+     'Start recording': 'Começar a gravar',
++    'See yourself first': 'Ver-me primeiro', 'Can you see yourself?': 'Consegues ver-te?', 'The camera and the microphone are on. Nothing is recorded yet.': 'A câmara e o microfone estão ligados. Ainda nada é gravado.', 'Back': 'Voltar', 'The camera or the microphone stopped. Start again.': 'A câmara ou o microfone parou. Começa outra vez.',
+     'Your browser will ask for the camera and the microphone. Allow them.': 'O navegador vai pedir a câmara e o microfone. Autoriza.',
+     'Your browser will ask for the microphone. Allow it.': 'O navegador vai pedir o microfone. Autoriza.',
+     'Your browser will ask what to share. All of it is recorded, so choose one tab or one window.': 'O navegador vai perguntar o que partilhar. Fica tudo gravado, por isso escolhe um só separador ou uma só janela.',
+diff --git a/site/v0.2.3/app/recorder-api.js b/site/v0.2.4/app/recorder-api.js
+similarity index 100%
+copy from site/v0.2.3/app/recorder-api.js
+copy to site/v0.2.4/app/recorder-api.js
+diff --git a/site/v0.2.3/app/recorder.css b/site/v0.2.4/app/recorder.css
+similarity index 98%
+copy from site/v0.2.3/app/recorder.css
+copy to site/v0.2.4/app/recorder.css
+index ee28a96..3857d78 100644
+--- a/site/v0.2.3/app/recorder.css
++++ b/site/v0.2.4/app/recorder.css
+@@ -131,6 +131,7 @@ body { display: flex; flex-direction: column; }
+ .vr-big--go { margin-top: 16px; background: #0f766e; color: #fff; }
+ .vr-big--stop { background: #b91c1c; color: #fff; }
+ .vr-big--plain { border-color: var(--rec-border); background: var(--rec-card); color: var(--rec-text); font-size: 1.0625rem; }
++#vr-see { margin-top: 10px; }
+ .vr-easy__asks, .vr-easy__note { margin: 12px 0 0; font-size: 1rem; line-height: 1.45; }
+ .vr-easy__note { font-size: 0.9375rem; color: var(--rec-muted); }
+ .vr-easy__wrong { margin: 12px 0 0; font-size: 1rem; line-height: 1.45; color: var(--rec-danger); }
+@@ -142,7 +143,8 @@ body { display: flex; flex-direction: column; }
+ .vr-easy[data-step="live"] h2::before { content: ''; display: inline-block; width: 14px; height: 14px; margin-right: 10px; border-radius: 50%; background: #dc2626; }
+ .vr-easy__video { display: block; width: 100%; max-height: 46vh; max-height: 46dvh; border-radius: 14px; background: #000; object-fit: contain; }
+ .vr-easy__two { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; margin-top: 16px; }
+-.vr-easy__two .vr-big { padding: 10px 8px; }
++.vr-easy__two .vr-big { margin-top: 0; padding: 10px 8px; }
++.vr-easy[data-step="see"] .vr-easy__two { display: flex; flex-wrap: wrap; } #vr-easy .vr-easy__two #vr-go { flex: 2 1 10rem; } #vr-back { flex: 1 1 5rem; }
+ .vr-easy__made { margin-bottom: 14px; }
+ .vr-easy__made .rec-tab { display: flex; flex-direction: column; height: auto; overflow: visible; background: none; }
+ .vr-easy__made .rec-tab__header, .vr-easy__made .rec-tab__section-title { display: none; }
+diff --git a/site/v0.2.3/app/send-it.js b/site/v0.2.4/app/send-it.js
+similarity index 100%
+copy from site/v0.2.3/app/send-it.js
+copy to site/v0.2.4/app/send-it.js
+diff --git a/site/v0.1.0/app/sg-component.js b/site/v0.2.4/app/sg-component.js
+similarity index 100%
+copy from site/v0.1.0/app/sg-component.js
+copy to site/v0.2.4/app/sg-component.js
+diff --git a/site/v0.2.3/app/steady.js b/site/v0.2.4/app/steady.js
+similarity index 80%
+copy from site/v0.2.3/app/steady.js
+copy to site/v0.2.4/app/steady.js
+index 48ac691..4c457be 100644
+--- a/site/v0.2.3/app/steady.js
++++ b/site/v0.2.4/app/steady.js
+@@ -1,11 +1,11 @@
+-/* steady.js: one size for the film, also when a phone is turned while its camera records (Issues__Send #1129; found by cl-1.send.qa, 31 December 2026).
+- * A turned phone gives a tall picture where it gave a wide one. The MP4 that Chromium records cannot change its size: from there on the film did not play. So on a phone or a tablet the
++/* steady.js: one size for the film, also when the camera changes its size while it records (Issues__Send #1129, a turned phone, found by cl-1.send.qa, 31 December 2026; #1087, a computer).
++ * A turned phone gives a tall picture where it gave a wide one. The MP4 that Chromium records cannot change its size: from there on the film did not play. So the
+  * camera is drawn into a frame that keeps the size of the first picture, whole, with bars at its sides after a turn. The drawing and its ticker are those of sg-capture.js for the screen with the camera.
+- * Only where that was seen: Chromium, a screen that one touches, and MP4. Other browsers record as before. */
++ * A camera of a computer can do the same, for example a phone that is used as one. Only where that was seen: Chromium with MP4. Other browsers record as before. */
+ import { captureCanvasStream, startBackgroundSafeTicker } from '../engines/sg-capture/sg-capture.js'
+ import { getBestMimeType } from '../engines/sg-video-recorder/sg-video-recorder.js'
+ 
+-const needed = () => !!navigator.userAgentData && navigator.maxTouchPoints > 0 && getBestMimeType().startsWith('video/mp4')
++const needed = () => !!navigator.userAgentData && getBestMimeType().startsWith('video/mp4')
+ const seen = video => new Promise((ok, no) => { if (video.videoWidth) return ok(); const slow = setTimeout(() => no(new Error('The camera gave no picture.')), 5000); video.addEventListener('resize', () => { if (video.videoWidth) { clearTimeout(slow); ok() } }) })
+ 
+ /** The tracks of the camera's picture to record, and stop(). Sound is not in them. */
+diff --git a/site/v0.2.1/app/theme.css b/site/v0.2.4/app/theme.css
+similarity index 100%
+copy from site/v0.2.1/app/theme.css
+copy to site/v0.2.4/app/theme.css
+diff --git a/site/v0.1.0/app/ticker-worker.js b/site/v0.2.4/app/ticker-worker.js
+similarity index 100%
+copy from site/v0.1.0/app/ticker-worker.js
+copy to site/v0.2.4/app/ticker-worker.js
+diff --git a/site/v0.2.3/app/ui-recording-tab.js b/site/v0.2.4/app/ui-recording-tab.js
+similarity index 100%
+copy from site/v0.2.3/app/ui-recording-tab.js
+copy to site/v0.2.4/app/ui-recording-tab.js
+diff --git a/site/v0.2.3/app/words.js b/site/v0.2.4/app/words.js
+similarity index 100%
+copy from site/v0.2.3/app/words.js
+copy to site/v0.2.4/app/words.js
+diff --git a/site/v0.1.0/engines/sg-audio-viz/sg-audio-viz-draw.js b/site/v0.2.4/engines/sg-audio-viz/sg-audio-viz-draw.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-audio-viz/sg-audio-viz-draw.js
+copy to site/v0.2.4/engines/sg-audio-viz/sg-audio-viz-draw.js
+diff --git a/site/v0.1.0/engines/sg-audio-viz/sg-audio-viz.js b/site/v0.2.4/engines/sg-audio-viz/sg-audio-viz.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-audio-viz/sg-audio-viz.js
+copy to site/v0.2.4/engines/sg-audio-viz/sg-audio-viz.js
+diff --git a/site/v0.1.0/engines/sg-capture/sg-capture.js b/site/v0.2.4/engines/sg-capture/sg-capture.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-capture/sg-capture.js
+copy to site/v0.2.4/engines/sg-capture/sg-capture.js
+diff --git a/site/v0.1.0/engines/sg-layout/sg-layout-events.js b/site/v0.2.4/engines/sg-layout/sg-layout-events.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-layout/sg-layout-events.js
+copy to site/v0.2.4/engines/sg-layout/sg-layout-events.js
+diff --git a/site/v0.1.0/engines/sg-layout/sg-layout.css b/site/v0.2.4/engines/sg-layout/sg-layout.css
+similarity index 100%
+copy from site/v0.1.0/engines/sg-layout/sg-layout.css
+copy to site/v0.2.4/engines/sg-layout/sg-layout.css
+diff --git a/site/v0.2.1/engines/sg-layout/sg-layout.js b/site/v0.2.4/engines/sg-layout/sg-layout.js
+similarity index 100%
+copy from site/v0.2.1/engines/sg-layout/sg-layout.js
+copy to site/v0.2.4/engines/sg-layout/sg-layout.js
+diff --git a/site/v0.1.0/engines/sg-recorder/camera-warmup.js b/site/v0.2.4/engines/sg-recorder/camera-warmup.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recorder/camera-warmup.js
+copy to site/v0.2.4/engines/sg-recorder/camera-warmup.js
+diff --git a/site/v0.1.0/engines/sg-recorder/merge-infographic.js b/site/v0.2.4/engines/sg-recorder/merge-infographic.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recorder/merge-infographic.js
+copy to site/v0.2.4/engines/sg-recorder/merge-infographic.js
+diff --git a/site/v0.1.0/engines/sg-recorder/merge-vertical.js b/site/v0.2.4/engines/sg-recorder/merge-vertical.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recorder/merge-vertical.js
+copy to site/v0.2.4/engines/sg-recorder/merge-vertical.js
+diff --git a/site/v0.1.0/engines/sg-recorder/recorder-events.js b/site/v0.2.4/engines/sg-recorder/recorder-events.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recorder/recorder-events.js
+copy to site/v0.2.4/engines/sg-recorder/recorder-events.js
+diff --git a/site/v0.2.3/engines/sg-recorder/recorder-pipeline.js b/site/v0.2.4/engines/sg-recorder/recorder-pipeline.js
+similarity index 99%
+copy from site/v0.2.3/engines/sg-recorder/recorder-pipeline.js
+copy to site/v0.2.4/engines/sg-recorder/recorder-pipeline.js
+index 6e1e37c..58d0d37 100644
+--- a/site/v0.2.3/engines/sg-recorder/recorder-pipeline.js
++++ b/site/v0.2.4/engines/sg-recorder/recorder-pipeline.js
+@@ -309,7 +309,7 @@ export async function startPreview() {
+         });          // our change (v0.2.0): the stream of the camera is not in the event, ui-shell.js reads it from the state
+     } catch (err) {
+         state.lastError = err.message;
+-        _dispatchOnWindow(SGA_RECORDER.ERROR, { step: 'preview', message: err.message });
++        _dispatchOnWindow(SGA_RECORDER.ERROR, { step: 'preview', message: err.message, why: err.name });
+         throw err;
+     }
+ }
+diff --git a/site/v0.1.0/engines/sg-recorder/recorder-state.js b/site/v0.2.4/engines/sg-recorder/recorder-state.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recorder/recorder-state.js
+copy to site/v0.2.4/engines/sg-recorder/recorder-state.js
+diff --git a/site/v0.1.0/engines/sg-recording-size/sg-recording-size.js b/site/v0.2.4/engines/sg-recording-size/sg-recording-size.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-recording-size/sg-recording-size.js
+copy to site/v0.2.4/engines/sg-recording-size/sg-recording-size.js
+diff --git a/site/v0.1.0/engines/sg-video-player/sg-video-player.js b/site/v0.2.4/engines/sg-video-player/sg-video-player.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-video-player/sg-video-player.js
+copy to site/v0.2.4/engines/sg-video-player/sg-video-player.js
+diff --git a/site/v0.1.0/engines/sg-video-recorder/sg-video-recorder.js b/site/v0.2.4/engines/sg-video-recorder/sg-video-recorder.js
+similarity index 100%
+copy from site/v0.1.0/engines/sg-video-recorder/sg-video-recorder.js
+copy to site/v0.2.4/engines/sg-video-recorder/sg-video-recorder.js
+diff --git a/site/v0.2.3/files.json b/site/v0.2.4/files.json
+similarity index 82%
+copy from site/v0.2.3/files.json
+copy to site/v0.2.4/files.json
+index a573ac0..88a6c17 100644
+--- a/site/v0.2.3/files.json
++++ b/site/v0.2.4/files.json
+@@ -1,24 +1,24 @@
+ {
+- "version": "v0.2.3",
++ "version": "v0.2.4",
+  "licence": "Apache-2.0",
+  "source": [
+   "https://github.com/the-cyber-boardroom/SGraph-AI__Tools at a905a5cae8498d3f104234353b229c4c5c0af6e5, Video Recorder v0.1.64",
+   "https://github.com/SovereignWebsite/Site__Tool__Video-Recorder, v0.1.0 and what changed since"
+  ],
+  "sha256": {
+-  "SKILL.md": "d937df7863814c92cd7227675bfb5f3286745bfc81f30fdced1cd6b138e7fd66",
++  "SKILL.md": "ecd2b3f63f40e5b8fc5b55abea7da960e0e7c35a4f8d628ed607d7d2caf9901d",
+   "api/recorder-events.js": "ac2b8803f302348ac0959ae575ce335ffe892d41eb74093f544befec624b113d",
+-  "app/easy.js": "8b36a476d53e3baf30ed4e2a9ed16c8a76f9a030bd69d1bdfcd236475a67ecea",
+-  "app/js-api.js": "f285c4356834ef827c8b9fa35f94bb714fe97c553f40b0776594e22f5b2ac59e",
++  "app/easy.js": "62a1b09c94e4b983ed1db11bfeee7a6b8063b59a104c676cb315e858f2bbbc6d",
++  "app/js-api.js": "42bbc9520ba2eb8f3bfc9e5a7a97ccaf0766affd6a16d951fa0f3dae99c0155b",
+   "app/known.js": "4ad339adb07323bec21a84759de012993b3ca2d07aa40f74cfa9209252ac5c52",
+   "app/markup.js": "c1cf1b677bd831628e95e436ecfbf8bc2cc2d430ba6bf4eb05dced9171d85e87",
+   "app/menu.js": "9701d81acb68e6de12831dcd183db9f73691f642263d572946381dec1ef04f94",
+-  "app/pt.js": "98852b22d4bf4e69c040b46fb5f7c018c6f8e5e56669f05c9c6114dac7a7fef7",
++  "app/pt.js": "86c8fb18454f492bb2e2c66b51d7ab3543e3998c100c37e3b3ae19247bbe3684",
+   "app/recorder-api.js": "c473f1ad6531c2de2ad274056d994f3f143b83dc62c3d9d61f41d444c7f4c21d",
+-  "app/recorder.css": "a7b6572bd61c94d97e381956457d5aa5258eb164dbf98068662424fa2ac95ccf",
++  "app/recorder.css": "133cb02de86a7bb1aaf65003f9c6937708e2ff8ad7a87a9193b7945b0a534f8e",
+   "app/send-it.js": "61c145096b1050c73bdb126890181227be228342d2dce5a8fdfb8576e35787ae",
+   "app/sg-component.js": "dfb898f65f5f4e96211ce86c5e11c06d48724b9bdf21da54628c1f2f560933c2",
+-  "app/steady.js": "55659d71d580a5fb9fb07bad82d6f44f93b8254db20af69d1e6e062e35412777",
++  "app/steady.js": "0dc683bfd9b4f9434fc4af28e7884d99a51ce3a74f3873ceffe1ecc285c7a67a",
+   "app/theme.css": "d479a7d1d5c49c30b03bc3ffeb3ee3f16bbcf0430505e78c2eccb32ec8d34696",
+   "app/ticker-worker.js": "25ddd92a6f760809fecdbb030c19ae68fff8d672f6cbd2d5c97f578b54558fbd",
+   "app/ui-recording-tab.js": "73fe63a2e0769cc12e67de437b9c1931bd85eb06c4f3e0817c6b3f38e4638c8f",
+@@ -33,12 +33,12 @@
+   "engines/sg-recorder/merge-infographic.js": "f9f54a3fb9d69e3dfbe18cae0e1dd6b122757bbcebcc82bc8691244908705308",
+   "engines/sg-recorder/merge-vertical.js": "5c1cef04d6f8e7863f0c6183f0410421009def86e6722bcf0afb71294399f996",
+   "engines/sg-recorder/recorder-events.js": "df36934c6bce1e986e8ad6d6af22bf8e5d1b925a7145add30f424f15c01abdbd",
+-  "engines/sg-recorder/recorder-pipeline.js": "e9080a5533c0329226d748c54f01be94aa255c8ae1530c4316be17c7ae329675",
++  "engines/sg-recorder/recorder-pipeline.js": "133fa7c70b248f8377e2fda57f2451c39b903c1b318402cb5288728f050d3434",
+   "engines/sg-recorder/recorder-state.js": "6238dda8c4b177085d0c43cee75691eff6885ffa08318f6b0468ed80794e435b",
+   "engines/sg-recording-size/sg-recording-size.js": "8f211cdf5167a304524fc73cfcb49f4f629e58971eb0b01255b858d24fcea88f",
+   "engines/sg-video-player/sg-video-player.js": "62b2459a67ab0b918be5b0601f15fa59ddc0183e4ec1f1395460efcc92283291",
+   "engines/sg-video-recorder/sg-video-recorder.js": "273c1f52e35e73d765103e39a2fa33313706c772d956ad97bfaf7419974c8ecb",
+-  "index.html": "a8ae5d655acc6e52bd35354c5e5de82df46342250dea5b5b0b97048aee497f63",
++  "index.html": "7b54c9fcd86de8206e40ce48e2b78b2e315e471f86f6e9e8d58c64573666238d",
+   "styles/controls.css": "a069201078af942c43a79c90aadea114aca670f066cfc23cddd39d150fe21ed0",
+   "styles/preview.css": "b85e9e299379d528c346c5aad1658cd5920973abba2ef080de4fd4f92ee581a2",
+   "styles/recorder.css": "557c050d073808f199271d6882eda9d9936f8bfdf5b16279d63a3a22377f7941",
+diff --git a/site/v0.2.3/index.html b/site/v0.2.4/index.html
+similarity index 99%
+copy from site/v0.2.3/index.html
+copy to site/v0.2.4/index.html
+index 18950ff..d2f08cd 100644
+--- a/site/v0.2.3/index.html
++++ b/site/v0.2.4/index.html
+@@ -10,7 +10,7 @@
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="Video Recorder">
+ <meta property="og:locale" content="en_GB">
+-<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.3/">
++<meta property="og:url" content="https://video-recorder.tool.sovereignweb.site/v0.2.4/">
+ <meta property="og:title" content="Video Recorder: screen, camera and sound, in your browser">
+ <meta property="og:description" content="Record your screen, your camera and sound in the browser. Save the film on your device, or send it with SGit Send. There is no account.">
+ <meta property="og:image" content="https://video-recorder.tool.sovereignweb.site/assets/share/card-1200x630.jpg">
+diff --git a/site/v0.2.1/styles/controls.css b/site/v0.2.4/styles/controls.css
+similarity index 100%
+copy from site/v0.2.1/styles/controls.css
+copy to site/v0.2.4/styles/controls.css
+diff --git a/site/v0.1.0/styles/preview.css b/site/v0.2.4/styles/preview.css
+similarity index 100%
+copy from site/v0.1.0/styles/preview.css
+copy to site/v0.2.4/styles/preview.css
+diff --git a/site/v0.2.1/styles/recorder.css b/site/v0.2.4/styles/recorder.css
+similarity index 100%
+copy from site/v0.2.1/styles/recorder.css
+copy to site/v0.2.4/styles/recorder.css
+diff --git a/site/v0.2.3/ui/ui-controls.js b/site/v0.2.4/ui/ui-controls.js
+similarity index 100%
+copy from site/v0.2.3/ui/ui-controls.js
+copy to site/v0.2.4/ui/ui-controls.js
+diff --git a/site/v0.2.3/ui/ui-rec-indicator.js b/site/v0.2.4/ui/ui-rec-indicator.js
+similarity index 100%
+copy from site/v0.2.3/ui/ui-rec-indicator.js
+copy to site/v0.2.4/ui/ui-rec-indicator.js
+diff --git a/site/v0.2.3/ui/ui-shell.js b/site/v0.2.4/ui/ui-shell.js
+similarity index 100%
+copy from site/v0.2.3/ui/ui-shell.js
+copy to site/v0.2.4/ui/ui-shell.js
+diff --git a/tests/browser/bar.test.mjs b/tests/browser/bar.test.mjs
+index 9408b87..8bccc78 100644
+--- a/tests/browser/bar.test.mjs
++++ b/tests/browser/bar.test.mjs
+@@ -1,5 +1,5 @@
+ /* bar.test.mjs: the bar of the tools at the top, light and dark, and the header of SKILL.md (from v0.2.1).
+- *   [VERSION=v0.2.3] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/bar.test.mjs */
++ *   [VERSION=v0.2.4] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/bar.test.mjs */
+ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { execFileSync } from 'node:child_process'
+@@ -7,7 +7,7 @@ import { readFile } from 'node:fs/promises'
+ import path from 'node:path'
+ import { serve } from './serve.mjs'
+ 
+-const VERSION = process.env.VERSION ?? 'v0.2.3', ROOT = path.resolve(import.meta.dirname, '../../site')
++const VERSION = process.env.VERSION ?? 'v0.2.4', ROOT = path.resolve(import.meta.dirname, '../../site')
+ let browser, server, base
+ before(async () => {
+     const { chromium } = await import('playwright').catch(() => import(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright/index.mjs')))
+diff --git a/tests/browser/easy.test.mjs b/tests/browser/easy.test.mjs
+index dd9a6e3..d393c34 100644
+--- a/tests/browser/easy.test.mjs
++++ b/tests/browser/easy.test.mjs
+@@ -1,5 +1,5 @@
+ /* easy.test.mjs: the first screen in plain words, English and Portuguese (from v0.2.3, Issues__Send #1129).
+- *   [VERSION=v0.2.3] [LIVE=https://video-recorder.tool.sovereignweb.site] [AXE=…/axe.min.js] node --test tests/browser/easy.test.mjs     Chromium with a made-up camera, microphone and screen: nobody is recorded */
++ *   [VERSION=v0.2.4] [LIVE=https://video-recorder.tool.sovereignweb.site] [AXE=…/axe.min.js] node --test tests/browser/easy.test.mjs     Chromium with a made-up camera, microphone and screen: nobody is recorded */
+ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { execFileSync } from 'node:child_process'
+@@ -7,7 +7,7 @@ import { readFile, readdir } from 'node:fs/promises'
+ import path from 'node:path'
+ import { serve } from './serve.mjs'
+ 
+-const VERSION = process.env.VERSION ?? 'v0.2.3', ROOT = path.resolve(import.meta.dirname, '../../site'), HERE = path.join(ROOT, VERSION)
++const VERSION = process.env.VERSION ?? 'v0.2.4', ROOT = path.resolve(import.meta.dirname, '../../site'), HERE = path.join(ROOT, VERSION)
+ let browser, server, base
+ before(async () => {
+     const { chromium } = await import('playwright').catch(() => import(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright/index.mjs')))
+@@ -52,8 +52,8 @@ test('a no of the browser: plain words, Start again has the focus, and what was
+         assert.equal(await page.evaluate(() => document.activeElement.id), 'vr-go'); assert.equal(await page.isChecked(`#vr-kind-${kind}`), true); assert.equal(await live(), 0, 'a shared screen does not stay open when the microphone is refused'); await clean()
+     }
+ })
+-test('a phone that is turned while its camera records: the film plays to its end, in one size, and it is a film that every player knows (cl-1.send.qa, 31 December 2026)', async () => {
+-    const { page, live, clean } = await visit({ size: [390, 844], phone: true, hasTouch: true, isMobile: true })
++for (const [what, o] of [['a phone that is turned', { size: [390, 844], phone: true, hasTouch: true, isMobile: true }], ['a camera of a computer that changes its size (#1087)', {}]]) test(`${what} while it records: the film plays to its end, in one size, and it is a film that every player knows (cl-1.send.qa, 31 December 2026)`, async () => {
++    const { page, live, clean } = await visit(o)
+     await page.evaluate(() => {          // a camera that gives a wide picture after 1.5 seconds, as a turned phone does
+         const c = Object.assign(document.createElement('canvas'), { width: 720, height: 1280 }), p = c.getContext('2d'); let n = 0; setInterval(() => { p.fillStyle = `hsl(${n++ * 7 % 360} 80% 50%)`; p.fillRect(0, 0, c.width, c.height); p.fillStyle = '#fff'; p.fillRect(n * 9 % c.width, 50, 80, 80) }, 33)
+         const real = navigator.mediaDevices.getUserMedia; navigator.mediaDevices.getUserMedia = async q => { const s = await real({ audio: true }), v = c.captureStream(30).getVideoTracks()[0]; window.__tracks.push(v); setTimeout(() => { c.width = 1280; c.height = 720 }, 2500); return new MediaStream([v, ...s.getAudioTracks()]) }
+@@ -63,6 +63,18 @@ test('a phone that is turned while its camera records: the film plays to its end
+     assert.deepEqual([s.width, s.height], [720, 1280]); assert.ok(Number(s.nb_read_frames) > 60, s.nb_read_frames); assert.equal(new Set(frames.map(f => `${f.width}x${f.height}`)).size, 1); if (d.suggestedFilename().endsWith('.mp4')) assert.equal(s.codec_name, 'h264')
+     const end = await page.evaluate(async () => { const v = document.querySelector('.vr-easy__made sg-video-player').shadowRoot.querySelector('video'); v.muted = true; v.currentTime = 0; const over = new Promise(ok => { v.onended = () => ok('to the end'); v.onerror = () => ok(v.error.message) }); await v.play(); return over }); assert.equal(end, 'to the end'); await clean()
+ })
++test('see yourself first: the camera is open and nothing is recorded; Back closes it; Start goes on with the same camera and asks for nothing again (#1087)', async () => {
++    const { page, live, clean } = await visit(); assert.equal(await page.isVisible('#vr-see'), true); for (const k of ['voice', 'screen']) { await page.click(`label:has(#vr-kind-${k})`); assert.equal(await page.isVisible('#vr-see'), false, k) } await page.click('label:has(#vr-kind-self)')
++    const seen = () => page.waitForFunction(() => document.getElementById('vr-easy-see')?.videoWidth > 0); await page.click('#vr-see'); await seen(); assert.equal(await live(), 2); assert.ok(await page.isVisible('text=Nothing is recorded yet.')); assert.equal(await page.evaluate(() => document.activeElement.id), 'vr-go'); assert.equal(await page.locator('.vr-easy__time').count(), 0)
++    await page.click('#vr-back'); assert.equal(await live(), 0, 'Back closes the camera'); assert.equal(await page.evaluate(() => document.activeElement.id), 'vr-see')
++    await page.click('#vr-see'); await seen(); const asked = await page.evaluate(() => window.__tracks.length); await page.click('#vr-go'); await page.waitForSelector('#vr-stop'); await page.waitForTimeout(900); assert.equal(await page.evaluate(() => window.__tracks.length), asked, 'it does not ask again'); await stop(page); assert.equal(await live(), 0)
++    const [d] = await Promise.all([page.waitForEvent('download'), page.click('.vr-easy__made #dl-btns button')]); assert.deepEqual(JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'json', await d.path()]).toString()).streams.map(s => s.codec_type).sort(), ['audio', 'video'])
++    await page.click('#vr-again'); await page.click('label:has(#vr-kind-voice)'); await record(page, 'voice'); await stop(page); assert.equal(await live(), 0); await clean()
++})
++test('see yourself first: a no of the browser, and a camera that is pulled out, are said in plain words, and nothing stays open (#1087)', async () => {
++    const a = await visit({ refuse: { getUserMedia: 'NotAllowedError' } }); await a.page.click('#vr-see'); await a.page.waitForFunction(() => document.querySelector('.vr-easy__wrong')?.textContent); assert.match(await a.page.textContent('.vr-easy__wrong'), /did not get the camera or the microphone/); assert.equal(await a.page.evaluate(() => document.activeElement.id), 'vr-go'); await a.clean()
++    const { page, live, clean } = await visit(); await page.click('#vr-see'); await page.waitForSelector('#vr-easy-see'); await page.evaluate(() => { const t = window.__tracks.find(t => t.kind === 'video'); t.stop(); t.dispatchEvent(new Event('ended')) }); await page.waitForSelector('#vr-see'); assert.match(await page.textContent('.vr-easy__wrong'), /The camera or the microphone stopped/); assert.equal(await live(), 0); await record(page, 'self'); await stop(page); await clean()
++})
+ test('the camera is taken away while it records: the page says that it ended early; and after Save it says where the film is', async () => {
+     const { page, clean } = await visit(); await record(page, 'self'); await page.evaluate(() => { const t = window.__tracks.find(t => t.kind === 'video'); t.stop(); t.dispatchEvent(new Event('ended')) }); await page.waitForSelector('.vr-easy__made .rec-btn'); assert.ok(await page.isVisible('text=It ended early, because the camera stopped.')); assert.ok(await page.isVisible('text=Close this page and it is gone.'))
+     await Promise.all([page.waitForEvent('download'), page.click('.vr-easy__made #dl-btns button')]); assert.ok(await page.isVisible('text=Your browser saves it with your downloads.')); assert.equal(await page.locator('text=Close this page and it is gone.').count(), 0)
+@@ -78,7 +90,7 @@ test('where a screen cannot be shared, nothing speaks of it; where it can, the w
+ })
+ test('More choices and back: one state; the whole recorder is not reached while it is not shown; ?view=all and a JS API that is on open it at once', async () => {
+     const { page, clean } = await visit(); const at = []; await page.evaluate(() => document.querySelector('.vr-by').focus()); for (let i = 0; i < 7; i++) { await page.keyboard.press('Tab'); at.push(await page.evaluate(() => document.activeElement.id || document.activeElement.tagName)) }
+-    assert.deepEqual(at.slice(0, 4), ['vr-kind-self', 'vr-go', 'vr-more', 'vr-lang']); assert.ok(!at.some(id => ['btn-record', 'rec-name', 'toggle-screen'].includes(id)), at.join())
++    assert.deepEqual(at.slice(0, 5), ['vr-kind-self', 'vr-go', 'vr-see', 'vr-more', 'vr-lang']); assert.ok(!at.some(id => ['btn-record', 'rec-name', 'toggle-screen'].includes(id)), at.join())
+     await page.click('#vr-more'); assert.equal(await page.evaluate(() => document.activeElement.id), 'vr-fewer'); assert.equal(await page.isVisible('#rec-size'), false, 'no 0 B'); await page.click('#rec-mode-group [data-value="separate"]'); await page.click('#btn-record'); await page.waitForFunction(() => !document.getElementById('btn-pause').disabled); assert.ok(await page.isDisabled('#vr-fewer')); await page.waitForTimeout(700); assert.ok(await page.isVisible('#rec-size')); await page.click('#btn-stop'); await page.waitForSelector('.rec-tab')
+     await page.click('#vr-fewer'); await record(page, 'self'); await stop(page); assert.equal(await page.locator('.vr-easy__made #dl-btns button').count(), 1, 'one film, whatever was set before'); await page.click('#vr-again'); await page.click('#vr-discard')
+     await page.click('#vr-more'); await page.click('#vr-api summary'); await page.click('#vr-api-on'); await clean()
+@@ -91,7 +103,7 @@ test('the language: the browser says it, the address can say another, and the li
+ test('in Portuguese no English is left: each piece of text that is the same in both languages is on this list', async () => {
+     const SAME = /^(SGit Send|SGraph-AI__Tools|\(Apache 2\.0\)|Viz|Vertical \(Shorts 9:16\)|[\d.]+ Mbps|0s|[\d.:]+|window\.__tool|\.|English|Português|\W*|\d+(\.\d+)? [KM]?B|REC|● VIZ REC|[\d:]+ · [\d.]+ [KM]?B|\d+s)$/u
+     const words = async at => { const { page, clean } = await visit({ at }), out = new Set(), take = async () => { for (const w of await page.evaluate(() => { const l = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) if (!w.currentNode.parentElement.closest('style, script, noscript')) l.push(w.currentNode.data.trim()); for (const e of document.querySelectorAll('[title], [placeholder], [aria-label], [aria-description]')) l.push(...['title', 'placeholder', 'aria-label', 'aria-description'].map(a => e.getAttribute(a) ?? '')); return l.filter(Boolean) })) out.add(w) }
+-        for (const k of ['self', 'voice', 'screen']) { await page.click(`label:has(#vr-kind-${k})`); await take() } await record(page, 'screen'); await take(); await page.click('#vr-pause'); await take(); await stop(page); await take(); await page.click('#vr-again'); await take(); await page.click('#vr-discard')
++        for (const k of ['self', 'voice', 'screen']) { await page.click(`label:has(#vr-kind-${k})`); await take() } await page.click('label:has(#vr-kind-self)'); await page.click('#vr-see'); await page.waitForSelector('#vr-easy-see'); await take(); await page.click('#vr-back'); await record(page, 'screen'); await take(); await page.click('#vr-pause'); await take(); await stop(page); await take(); await page.click('#vr-again'); await take(); await page.click('#vr-discard')
+         await page.click('#vr-more'); await take(); await page.click('#btn-record'); await take(); await page.waitForTimeout(900); await take(); await page.click('#btn-stop'); await page.waitForSelector('.rec-tab'); await take(); await clean(); return out }
+     const [en, pt] = await Promise.all([words('/?lang=en'), words('/?lang=pt')]); assert.ok(en.size > 60, String(en.size)); assert.deepEqual([...pt].filter(w => en.has(w) && !SAME.test(w)), [])
+ })
+@@ -107,6 +119,7 @@ test('on small and large screens, light and dark, large text: Start is in sight,
+         const look = async step => { const r = await page.evaluate(() => ({ side: document.documentElement.scrollWidth > innerWidth || [...document.querySelectorAll('#vr-easy, #vr-easy *')].some(e => e.checkVisibility() && !e.closest('sg-video-player, .vr-kind input, svg') && e.tagName !== 'INPUT' && e.getBoundingClientRect().right > innerWidth + 1), small: [...document.querySelectorAll('#vr-easy button, #vr-easy a, .vr-kind')].filter(e => e.getBoundingClientRect().height < 44).map(e => e.id || e.className) })); assert.deepEqual(r, { side: false, small: [] }, `${name} ${step}`)
+             if (axe) { await page.evaluate(axe).catch(() => page.addScriptTag({ content: axe })); const bad = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'] })).violations.map(v => `${v.id} ${v.nodes[0].html.slice(0, 120)}`)); assert.deepEqual(bad, [], `${name} ${step}`) } }
+         await look('choose'); if (!large) assert.ok(await page.evaluate(() => document.getElementById('vr-go').getBoundingClientRect().bottom <= innerHeight), `${name}: Start`)
++        await page.click('#vr-see'); await page.waitForFunction(() => document.getElementById('vr-easy-see')?.videoWidth > 0); await look('see'); if (!large) assert.ok(await page.evaluate(() => document.getElementById('vr-go').getBoundingClientRect().bottom <= innerHeight), `${name}: Start, seen`); await page.click('#vr-back')
+         await record(page, null, 300); await look('live'); if (!large) assert.ok(await page.evaluate(() => document.getElementById('vr-stop').getBoundingClientRect().bottom <= innerHeight), `${name}: Stop`); await stop(page); await look('made'); await clean()
+     }
+ })
+diff --git a/tests/browser/js-api.test.mjs b/tests/browser/js-api.test.mjs
+index 815bed5..7b1cff6 100644
+--- a/tests/browser/js-api.test.mjs
++++ b/tests/browser/js-api.test.mjs
+@@ -1,12 +1,12 @@
+ /* js-api.test.mjs: the control API of the recorder (app/js-api.js, from v0.2.0), against the rules of security: off until a person turns it on, a press for every start, no film through it, nothing in a frame.
+- *   [VERSION=v0.2.3] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/js-api.test.mjs     Chromium with a made-up camera, microphone and screen: nobody is recorded */
++ *   [VERSION=v0.2.4] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/js-api.test.mjs     Chromium with a made-up camera, microphone and screen: nobody is recorded */
+ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { execFileSync } from 'node:child_process'
+ import path from 'node:path'
+ import { serve } from './serve.mjs'
+ 
+-const VERSION = process.env.VERSION ?? 'v0.2.3', ROOT = path.resolve(import.meta.dirname, '../../site'), MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
++const VERSION = process.env.VERSION ?? 'v0.2.4', ROOT = path.resolve(import.meta.dirname, '../../site'), MODES = ['audio', 'camera', 'screen', 'camera+audio', 'screen+audio', 'camera+screen', 'camera+screen+audio', 'viz+audio', 'screen+viz+audio']
+ let browser, server, base
+ before(async () => {
+     const { chromium } = await import('playwright').catch(() => import(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright/index.mjs')))
+diff --git a/tests/browser/release.test.mjs b/tests/browser/release.test.mjs
+index d36c42e..b0df4fd 100644
+--- a/tests/browser/release.test.mjs
++++ b/tests/browser/release.test.mjs
+@@ -1,5 +1,5 @@
+ /* release.test.mjs: a release of the Video Recorder, as its site serves it, in Chromium with a made-up camera, microphone and screen: nobody is recorded, and nothing is sent.
+- *   [VERSION=v0.2.3] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/release.test.mjs     needs Playwright with Chromium, and ffprobe for the nine modes
++ *   [VERSION=v0.2.4] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/release.test.mjs     needs Playwright with Chromium, and ffprobe for the nine modes
+  * Most of it is by cl-1.send.dev: taken/test_taken.mjs of SGit-AI__Website__Send, branch send-416-copy at 76b8140 (Issues__Send #416, #478, #480, #483). */
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+@@ -9,7 +9,7 @@ import { readFile, readdir } from 'node:fs/promises'
+ import path from 'node:path'
+ import { serve } from './serve.mjs'
+ 
+-const VERSION = process.env.VERSION ?? 'v0.2.3', ROOT = path.resolve(process.env.SITE ?? path.join(import.meta.dirname, '../../site'), VERSION)
++const VERSION = process.env.VERSION ?? 'v0.2.4', ROOT = path.resolve(process.env.SITE ?? path.join(import.meta.dirname, '../../site'), VERSION)
+ const served = async () => (await readdir(ROOT, { recursive: true, withFileTypes: true })).filter(e => e.isFile() && e.name !== 'files.json').map(e => path.join(e.parentPath, e.name))
+ const MODES = { audio: ['audio'], camera: ['video'], screen: ['video'], 'camera+audio': ['audio', 'video'], 'screen+audio': ['audio', 'video'], 'camera+screen': ['video'], 'camera+screen+audio': ['audio', 'video'], 'viz+audio': ['audio', 'video'], 'screen+viz+audio': ['audio', 'video'] }
+ 
+diff --git a/tests/browser/send-it.test.mjs b/tests/browser/send-it.test.mjs
+index 11a2d2f..3a7b57e 100644
+--- a/tests/browser/send-it.test.mjs
++++ b/tests/browser/send-it.test.mjs
+@@ -1,12 +1,12 @@
+ /* send-it.test.mjs: "Send it" (app/send-it.js, from v0.2.2), with a page of ours that stands in for https://send.sgit.ai/take/. Nothing goes to Send: every request to it is answered here.
+- *   [VERSION=v0.2.3] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/send-it.test.mjs */
++ *   [VERSION=v0.2.4] [LIVE=https://video-recorder.tool.sovereignweb.site] node --test tests/browser/send-it.test.mjs */
+ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { execFileSync } from 'node:child_process'
+ import path from 'node:path'
+ import { serve } from './serve.mjs'
+ 
+-const VERSION = process.env.VERSION ?? 'v0.2.3', ROOT = path.resolve(import.meta.dirname, '../../site')
++const VERSION = process.env.VERSION ?? 'v0.2.4', ROOT = path.resolve(import.meta.dirname, '../../site')
+ let browser, server, base
+ before(async () => {
+     const { chromium } = await import('playwright').catch(() => import(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright/index.mjs')))
+-- 
+2.43.0
+

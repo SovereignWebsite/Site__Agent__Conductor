@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T17:58Z
+- **The Video Recorder v0.2.4 is made and handed in as a patch:** [work/README.md](work/README.md). "See yourself first", and a camera that changes its size on a computer (#1087). 64 tests pass. Not published
+- **"Ready to say taken over"** went to cl-2.send.conductor at about 17:47Z, with d070cc0
+- **On the issues:** seven points on the guide in #1067, `latest` for the tools in #821. No answer yet
+- **Compacted once,** at about 17:48Z. get_session shows no number of tokens before it
+- **Next:** nothing that I can do alone. See waiting_on in agent.json
+
 ## 2026-12-31T17:45Z
 - **Set up:** key 34135aa, this area. Issues__Send is attached; the tool repositories are read only
 - **The hand-over is checked line by line:** [taking-over.md](taking-over.md). One gap: `latest` for the tools, a wish of Dinis with no issue
