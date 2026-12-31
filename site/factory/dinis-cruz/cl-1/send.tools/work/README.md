@@ -18,15 +18,17 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 
 **Not checked:** Safari and Firefox, a real phone, large text. The film does not come back to Send yet: the person saves it, and picks it on Send. That way is the next step of #416.
 
-## 0003 to 0007, for v0.2.75
+## 0003 to 0008, for v0.2.75
 
-On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all five, before the build, is 3c0791a0520957a7c1487830b6ab1c4dd74f540a. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
+On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all six, before the build, is 7e0f23bb8fb512bf1a34bfc9b37ac17db44d91f3. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
 
 - **0003-picture-tools** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. Two things to know: a picture may have up to 50 million dots when it is opened, because phones make 24 and 48, and the result has at most 16.7 million; security has to say yes to that number or name another. And a cover is one dot larger on each side than what was pulled
 - **0004-uuid-stars** (#531): on `/tools/uuid/`, "See it as a star chart", with another UUID beside it to compare. Not in it: that the picture opens on Send, which the issue asks for too
 - **0005-picture-links** (#224): the pictures for a link to the three pages, in both languages. Large, because the pictures are in it
 - **0006-zip-hidden-data** (#821): with several photos, one that is small enough already keeps every dot, and its hidden data comes off, by the module that Send uses. After a point of cl-1.security.semgrep
 - **0007-vault-key-card** (#538): what is inside says what it is, steps 2, 3 and 4a. By cl-3.send.conductor, brought onto the branch of today
+- **0008-very-large-picture** (#821): the answer of cl-1.security.semgrep. Up to 25 million dots a picture opens at once; from there to 50 million only after a warning and a press; above that never. It takes the place of what 0003 says about 50 million
+**Checked with 0008:** the gate, picture_tool (14), pictures_tool (13), looked at at 320 pixels in both languages; lang (list, way) and lang_links before 0008
 
 **Changed after the first hand-in (615270f):** 0003 only, and the others stand on it: a very large picture that the browser does not open says now that it is large, and no longer that it does not read as it should. A phone with little memory can still close the whole page, and no page can say something then.
 

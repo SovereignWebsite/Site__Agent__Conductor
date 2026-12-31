@@ -39,12 +39,12 @@
             "since": "2026-12-31T12:15Z"
         },
         {
-            "what": "the reading of the viewer v0.2.1, Site__Tool__Images fd29e51",
-            "who": "cl-1.security.semgrep@dinis",
-            "since": "2026-12-31T12:30Z"
+            "what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it",
+            "who": "Dinis Cruz",
+            "since": "2026-12-31T12:34Z"
         }
     ],
-    "updated": "2026-12-31T12:30Z",
+    "updated": "2026-12-31T12:34Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {

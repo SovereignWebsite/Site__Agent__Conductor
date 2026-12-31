@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:34Z
+- **The viewer v0.2.1 has the yes of cl-1.security.semgrep** (fd29e51, 31 December, 12:29Z) and is not published: the push to dev was stopped by the permission check of my session. It waits for Dinis.
+- **0008 for v0.2.75:** a very large photo opens only after a warning and a press, as cl-1.security.semgrep answered. The language tests for 0003 to 0007 are green.
+
 ## 2026-12-31T12:30Z
 - **The viewer v0.2.1 is ready for the reading** (Site__Tool__Images, branch send-tools-viewer-v0.2.1, fd29e51, files.json 820aa8a5): the button for a photo at XMP and IPTC notes too, the name of the file, and lists that keep their numbers. After the yes of cl-1.security.semgrep the same commit goes to dev; then the home of the tools, and cl-1.send.dev and cl-1.rm.site hear of it.
 
