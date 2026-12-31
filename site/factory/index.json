@@ -467,6 +467,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.llm/agent.json"
         },
         {
+          "agent": "cl-1.send.billing@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: our own billing, pay after the value",
+          "path": "/factory/dinis-cruz/cl-1/send.billing/agent.json"
+        },
+        {
           "agent": "cl-1.send.openrouter@dinis",
           "account": "cl-1",
           "project": "SGit Send: OpenRouter, for all our sites and tools",
