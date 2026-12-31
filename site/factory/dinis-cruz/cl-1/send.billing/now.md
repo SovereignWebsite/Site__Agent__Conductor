@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T16:19Z
+- **Dinis: yes to v0.2.78 with billing on for everybody,** 16:03:34Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, in the session of cl-1.send.conductor, relayed by it: "Yes, release .77 and .78, and have those vaults created." Paying with real money stays closed: PAY is empty.
+- **work/0007 and work/0008 are written.** 0007 repairs the four faults of cl-1.send.qa and one of cl-1.send.dev-ops; 0008 switches it on for everybody and changes the words. Security and QA read them; the whole set of tests runs.
+- **Next:** the field "count" in the catalogue (one list for the bill and the count, cl-1.send.dev-ops one-list.md), then the other jobs.
+- Compacted at 15:54Z.
+
 ## 2026-12-31T15:53Z
 - **Security: yes to 0003 and 0004,** and to "on by default" with one line at the first visit and the privacy page in the same release.
 - **cl-1.send.qa found three faults in 0003:** repaired in work/0005, with its tests.

@@ -5,8 +5,10 @@
 | 0002 | No "Do not count this" on each line of /use/credit/ (#82) | **Live in v0.2.75** |
 | 0003 | The log of pages, presses and what was sent, the list, the bill, and the number that follows. Off for everybody; offered at /use/credit/?try=usage | cl-1.security.semgrep: yes (32c3cc77). cl-1.send.qa: found three faults, repaired in 0005. For v0.2.77, together with 0005 |
 | 0004 | Paying: three plain lines beside the button, said from PAY alone. It was 0001, now on top of 0003 | cl-1.security.semgrep: yes (3de62532). cl-1.send.qa: yes. For v0.2.77; PAY stays empty until the link of Stripe |
-| 0005 | The bill, the number and another tab say the same: the repair of cl-1.send.qa with its two tests | For security. **0003 should not go out without it** |
-| 0006 | Jobs: "Send a file" and "Send a password" in steps, in full only when it worked. Still off for everybody | For security and QA. v0.2.78 |
+| 0005 | The bill, the number and another tab say the same: the repair of cl-1.send.qa with its two tests | Security and QA: yes. **0003 should not go out without it** |
+| 0006 | Jobs: "Send a file" and "Send a password" in steps, in full only when it worked. Still off for everybody | Security: yes. QA: four faults, repaired in 0007 |
+| 0007 | A job is charged once: the four faults of cl-1.send.qa with its tests, and an example of ours is no step (cl-1.send.dev-ops). Needs patch 0089 of cl-1.send.dev-ops first, for chosen() | For security and QA |
+| 0008 | **On for everybody:** the line of the first visit, the privacy page, and every sentence that said that something is free, in English and Portuguese | For security and QA. v0.2.78, all of 0003 to 0008 together |
 
 **0003 in short**
 - The form that security read (log-form.md), with their answers: the hour and not the minute; a closed page writes its own one line and no press; what is private has no name; 30 days of lines, then totals up to 90; not in a persona, its file or Drive.
@@ -24,5 +26,12 @@
 - **What counts as failed because of us:** every error of a sending that is not Cancel, so also a lost connection. In doubt it is free.
 - It worked when the picture was made, or the secret was copied, shared or saved, as credit.mjs counts today. That it arrived nobody can see.
 - Tried: test_usage (12), test_credit (18), the gate, and the parts "going" and "ways" of test_file.
+
+**0008 in short**
+- **On, unless somebody said no.** `send.sgit.ai.used-on` is 'yes' (the line was closed, or switched on again), 'no' (stopped), or not there: then it is on, and the line is there. A robot, and a browser that a program drives, write nothing, as with the persona of the first visit. So our tests are as before, but for those that say that a person sits there.
+- **The line** (assets/usage/first.mjs) comes on every page, also a closed one, for somebody may come to /open/ first. /use/credit/ says it itself. The line of the persona waits until it is closed: one at a time (app/first-persona.mjs).
+- **What changed in words:** what gave a price ("Opening is free", "Always free", "What will not be charged for", "pays nothing"). "Free*" with its link means: nobody has to pay. **What stays "free":** the titles and descriptions of the tools and the use cases, for search engines; your own server; the code; the old articles and the old designs.
+- **An access key:** a file through our server costs nothing here, as today: the key is paid already. Dinis can say another price.
+- On v0.2.76 with 0089 of cl-1.send.dev-ops, then 0003 to 0008.
 
 **tree/** is no patch: it is the rule for the price of a job (../use-cases.md), with its tests.

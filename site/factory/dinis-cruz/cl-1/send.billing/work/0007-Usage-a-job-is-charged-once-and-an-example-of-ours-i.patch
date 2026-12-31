@@ -1,0 +1,131 @@
+From 02a18e2bb559555d3fe480d723d292ef026e8c81 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:16:22 +0000
+Subject: [PATCH 7/8] Usage: a job is charged once, and an example of ours is
+ no step (Issues__Send #82)
+
+Four faults that cl-1.send.qa found, with its four tests and the repair it suggested: a file that went with an access key is
+done, and costs nothing here, because that key is paid already; a job that was stopped and goes on on the same page is one job;
+the same with Back; and what was begun before the list was switched off costs nothing. A fifth, from cl-1.send.dev-ops: the
+step "choose the file" is said in chosen(), so an example of ours, or a picture that somebody sent, is none. On top of the
+patch 0089 of cl-1.send.dev-ops, which brings chosen().
+
+Agent: cl-1.send.billing@dinis
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ tests/test_usage.mjs         | 22 ++++++++++++++++++++++
+ website/assets/app/send.js   |  6 +++---
+ website/assets/usage/log.mjs | 12 +++++++-----
+ 3 files changed, 32 insertions(+), 8 deletions(-)
+
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index 626c22573..d1c5d7acb 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -48,6 +48,28 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+         assert.equal(await page.evaluate(() => window.sendUsed), 20, 'one step job that stopped, and one page: the 5p went off the other entry'); assert.equal(await top(page), '£4.93')
+         await go(page, '/learn/'); await page.waitForFunction(() => window.sendUsed === 30, null, { timeout: WAIT }); await page.evaluate(async () => { const f = x => document.dispatchEvent(new CustomEvent('send-job', { detail: x })); f(['send-a-file', 'choose']); f(['send-a-file', 'choose']); f(['send-a-file', 'nothing']); f(['toString', 'open']); f(null); f([null, 'failed']) }); assert.deepEqual((await jobs())[2], { j: 'send-a-file', s: ['open', 'choose'], e: 'failed', c: 0 }); assert.doesNotMatch(JSON.stringify(await all(page)), /made-up/); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    // From the round for v0.2.77 (cl-1.send.qa, 31 December 2026)
++    const plan = { name: 'made-up.txt', mimeType: 'text/plain', buffer: Buffer.from('made up') }, choose = async (page, way) => { await page.setInputFiles('#file', plan); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); await page.check(`input[name=via][value=${way}]`); await page.waitForSelector('#go:not([disabled])', { timeout: WAIT }) }, jobsOf = async page => (await lines(page)).filter(x => x.j)
++    test('a file that went through Send, with an access key, is not "not finished"', async () => {
++        const v = await visitor({ token: true }), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'transfer'); await page.click('#go'); await page.waitForSelector('#sent-note', { state: 'attached', timeout: WAIT }); await page.waitForTimeout(800); await go(page, '/learn/'); await page.waitForTimeout(400)
++        assert.deepEqual((await jobsOf(page)).filter(x => x.e !== 'done'), [], 'it was sent'); await v.context.close()
++    })
++    test('Cancel, and then it is sent: one job costs no more than its price', async () => {
++        const v = await visitor({ token: true }), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'transfer'); let free, there; const held = new Promise(ok => { free = ok }), came = new Promise(ok => { there = ok })
++        await v.context.route('**/api/transfers/create**', async r => { if (r.request().method() !== 'POST') return r.continue(); there(); await held; return r.continue().catch(() => {}) }); await page.click('#go'); await came; await page.click('#send-cancel'); setTimeout(free, 200); await page.waitForSelector('#send-form:not([data-sending])', { timeout: WAIT })
++        await page.check('input[name=via][value=picture]'); await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.e === 'done'), PRE + await today(page), { timeout: WAIT }); const sum = (await jobsOf(page)).reduce((a, x) => a + x.c, 0); assert.ok(sum <= 50, `${sum / 10}p for one file of 5p`); await v.context.close()
++    })
++    test('away in the middle and Back, and the browser kept the page: its steps are not charged again', async () => {
++        const v = await visitor(), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'picture'); await page.evaluate(() => { dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })); dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })) })
++        await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.e === 'done'), PRE + await today(page), { timeout: WAIT }); const sum = (await jobsOf(page)).reduce((a, x) => a + x.c, 0); assert.ok(sum <= 50, `${sum / 10}p for one file of 5p`); await v.context.close()
++    })
++    test('switched off in the middle of a job and on again: what was begun before costs nothing any more', async () => {
++        const v = await visitor(), { page } = v, other = await v.context.newPage(); await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'picture'); await go(other, '/use/credit/'); await other.getByRole('button', { name: 'Stop writing it down' }).click(); await page.waitForFunction(() => window.sendUsed === 0, null, { timeout: WAIT })
++        await other.getByRole('button', { name: 'Write down what I do here' }).click(); await page.waitForTimeout(300); await go(page, '/learn/'); await page.waitForTimeout(400); assert.deepEqual((await jobsOf(page)).filter(x => x.c > 0), []); await v.context.close()
++    })
++    test('an example of ours that is chosen is no step of a job: the bill says "chosen" where the count does (cl-1.send.dev-ops, 31 December 2026)', async () => {
++        const v = await visitor(), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await page.click('#examples [data-try]'); await page.waitForSelector('#picked li', { timeout: WAIT }); await page.waitForTimeout(400); await go(page, '/learn/'); await wait(page, 2); assert.deepEqual(await jobsOf(page), []); assert.ok((await lines(page)).some(x => x.u === 'page' && x.p === '/send/')); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('what stands in the storage is not trusted: only what is in the form is counted and shown, as text', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/use/credit/?try=usage'); const d = await today(page), good = { t: 9, u: 'page', p: '/learn/', c: 10 }
+         const bad = [null, 7, 'x', { ...good, t: 24 }, { ...good, t: 9.5 }, { ...good, u: '<b>x</b>' }, { ...good, u: 'constructor' }, { ...good, p: '<img src=x onerror=alert(1)>' }, { ...good, p: '/not/ours/' }, { ...good, p: 'toString' }, { ...good, c: -5 }, { ...good, c: 1001 }, { ...good, c: '10' }, { ...good, u: 'send-a-file' }, { t: 9, j: 'toString', s: [], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['<b>'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['open', 'open'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: [], e: 'x', c: 5 }]
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index 933feebe8..526e97c25 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -165,8 +165,8 @@ function take(picked) {
+     el.form.dataset.looking = before.length && document.querySelector('link[href*=send-file]')?.sheet ? 'again' : 'yes'; el.picture.replaceChildren(wait); lookTimer = setTimeout(() => wait.append(button('It is mine, I want to send it', () => { plain(); el.go.focus() }, 'secondary', { id: 'it-is-mine' })), 2500)
+     looking = lookAt(picked[0], latest, before); looking.then(ours => { if (mine === latest) { plain(); if (!ours) chosen() } }, () => { if (mine === latest) { plain(); chosen() } })
+ }
+-/** A file of the person is there to be sent, and not one of our examples or a picture that somebody sent them: counted once for a page, before it is sent (#1108). */
+-const chosen = () => { if (files.length && !examples.has(files[0])) import('./files-count.js').then(m => m.countChosen()).catch(() => {}) }
++/** A file of the person is there to be sent, and not one of our examples or a picture that somebody sent them: counted once for a page, before it is sent (#1108), and the same moment is a step on the bill (#82). */
++const chosen = () => { if (!files.length || examples.has(files[0])) return; tell('send-a-file', 'choose'); import('./files-count.js').then(m => m.countChosen()).catch(() => {}) }
+ let lookTimer = 0
+ function lookOver() { clearTimeout(lookTimer); delete el.form.dataset.looking }
+ async function lookAt(file, mine, before) {
+@@ -203,7 +203,6 @@ async function lookAt(file, mine, before) {
+ }
+ 
+ function list(picked) {
+-    if (picked.length) tell('send-a-file', 'choose')
+     files = picked
+     el.picked.replaceChildren(...files.map(f => h('li', {}, h('span', { class: 'mono' }, f.name), ' ', h('span', { class: 'muted' }, bundle ? bundle.label : bytesLabel(f.size)))))
+     el.picked.classList.toggle('hidden', !files.length); $('#example-note').classList.toggle('hidden', !examples.has(files[0])); if (wayBefore && files.length && !examples.has(files[0])) { if (!viaChosen) { wayBefore.checked = true; byDefault(); draw() } wayBefore = null } showLook()
+@@ -509,6 +508,7 @@ el.form.addEventListener('submit', async e => {
+             if (where === 'picture') { over = await (await import('./picture-file.js')).sent({ send, file, how, view, box: el.result, look: looked?.file === files[0] ? looked.node : null, again: againRow(), ...words && { called: line.called(items.length) } }); status(el.prog, ''); showIt(over.heading); counted853({ files: bundle ? bundle.items.map(i => i.file) : [files[0]], bytes: file.size, way: 'picture', kind: bundle ? 'archive' : undefined }); used('file') }
+             else if (where === 'vault') await sendVault(bundle ? bundle.items : files.map(file => ({ path: file.name, file })), view)
+             else { const sent = await (where === 'google' ? google.send(file, how, view) : sendTransfer(file, how, view)); await handOverFile(file, how, sent, await next, words ? line.called(items.length) : undefined) }
++            if (!['picture', 'google'].includes(where)) tell(null, 'own-key')          // it went, and the number loses nothing: with an access key it is paid already
+         }
+         if (secret) who.clear()                                 // for a file the words are still needed: they go with the next one
+         if (!job.what) noteIt(secret, how)                       // a page for one job keeps no badges
+diff --git a/website/assets/usage/log.mjs b/website/assets/usage/log.mjs
+index 78fcdbb0c..94cede88e 100644
+--- a/website/assets/usage/log.mjs
++++ b/website/assets/usage/log.mjs
+@@ -47,7 +47,8 @@ export function tidy() {
+     if (JSON.stringify(o) !== was) put(OLD, { v: 1, ...o })
+ }
+ /** The job that goes on, on this page only: { j, s, paid, presses }. It is written down when it ends. */
+-let now = null, came = false
++let now = null, came = false, rest = null          // rest: the job that stopped on this page. When it goes on, its line comes out again, and no step costs twice
++const goOn = j => { if (now || rest?.j !== j) return; const { day, line: was, ...job } = rest, list = lines(day), i = list.findLastIndex(x => JSON.stringify(x) === was); rest = null; if (i >= 0) { list.splice(i, 1); put(KEPT + day, list) } now = job }
+ const show = () => { globalThis.sendUsed = isOn() ? spent() + (now?.paid ?? 0) : 0; globalThis.sendCredit?.(); globalThis.dispatchEvent?.(new Event('send-used')) }
+ /** One more line today; without: takes lines out before it. */
+ function add(x, without = l => l) { const at = new Date(), day = dayOf(at), list = lines(day), ok = line({ t: at.getHours(), ...x }); if (!ok || list.length >= MOST) return; const l = without(list); l.push(ok); put(KEPT + day, l); show() }
+@@ -60,13 +61,14 @@ export function used(u, price) {
+ }
+ /** A step of a job is done: charged once, however often somebody goes back. Another job on the same page ends the one before. */
+ export function step(j, s) {
+-    if (!isOn() || !Object.hasOwn(JOBS, j)) return; const all = JOBS[j].steps, i = all.findIndex(x => x[0] === s); if (i < 0) return; if (now && now.j !== j) end('stopped')
++    if (!isOn() || !Object.hasOwn(JOBS, j)) return; const all = JOBS[j].steps, i = all.findIndex(x => x[0] === s); if (i < 0) return; if (now && now.j !== j) end('stopped'); goOn(j)
+     now ??= { j, s: [], paid: 0, presses: 0 }; for (const [id, , c] of all.slice(0, i + 1)) if (!now.s.includes(id)) { now.s.push(id); now.paid += c } show()
+ }
+ /** The job is over. done: all of its price, which app/credit.mjs took off already. stopped: its steps. failed: nothing, because it was us. */
+ export function end(e, j = now?.j, price = JOBS[j]?.price) {
+-    if (!isOn() || !j || e !== 'done' && !now) return; if (now && now.j !== j) end('stopped'); const was = now?.j === j ? now : { s: [], paid: 0, presses: 1 }, page = came ? 1 : 0; now = null; came = false
++    if (e === 'done') goOn(j); if (!isOn() || !j || e !== 'done' && !now) return; if (now && now.j !== j) end('stopped'); const was = now?.j === j ? now : { s: [], paid: 0, presses: 1 }, page = came ? 1 : 0; now = null; came = false
+     add({ j, s: e === 'done' ? JOBS[j].steps.map(x => x[0]) : was.s, e, c: e === 'done' ? price : e === 'failed' ? 0 : was.paid }, l => without(without(l, 'press', was.presses), 'page', page))
++    if (e === 'stopped') { const day = dayOf(new Date()), last = lines(day).at(-1); rest = last?.j === j ? { ...was, presses: 0, day, line: JSON.stringify(last) } : null } else rest = null
+ }
+ /** The lines go, and the number stays. */
+ export function clear() { const w = worths(), o = older(); for (const d of days()) fold(d, o, w); put(OLD, { v: 1, before: o.before, days: {} }); try { store().removeItem(WORTH) } catch { /* none */ } show() }
+@@ -75,8 +77,8 @@ export function turn(on) { try { if (on) store().setItem(ON, 'yes'); else store(
+ let going = false
+ /** Each page that is opened, also again and also with Back, and each press of a person. nav.js calls it, on every page but the one after a payment. */
+ export function begin() {
+-    if (!isOn()) return; if (!going) { going = true; tidy(); addEventListener('pageshow', e => { if (e.persisted) used('page') }); addEventListener('storage', e => { if (e.key === null || e.key.startsWith('send.sgit.ai.used')) show() })
++    if (!isOn()) return; if (!going) { going = true; tidy(); addEventListener('pageshow', e => { if (e.persisted) used('page') }); addEventListener('storage', e => { if (!isOn()) now = rest = null; if (e.key === null || e.key.startsWith('send.sgit.ai.used')) show() })
+         document.addEventListener('click', e => { if (e.isTrusted && e.target?.closest?.('a[href], button, summary, select, input:is([type=checkbox], [type=radio], [type=file]), [role=button]')) used('press') }, { capture: true, passive: true })
+-        document.addEventListener('send-job', e => { const [j, s] = Array.isArray(e.detail) ? e.detail : []; if (s === 'stopped' || s === 'failed') end(s); else step(j, s) }); addEventListener('pagehide', () => end('stopped')) }
++        document.addEventListener('send-job', e => { const [j, s] = Array.isArray(e.detail) ? e.detail : []; if (s === 'stopped' || s === 'failed') end(s); else if (s === 'own-key') { if (now) end('done', now.j, 0) } else step(j, s) }); addEventListener('pagehide', () => end('stopped')) }
+     used('page')
+ }
+-- 
+2.43.0
+
