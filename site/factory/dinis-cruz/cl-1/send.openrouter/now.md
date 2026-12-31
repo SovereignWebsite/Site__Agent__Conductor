@@ -6,6 +6,12 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:51Z
+- **LIVE since 15:48Z: https://openrouter.platform.sovereignweb.site/labs/,** v0.1.9, 2c593e3, run 52993451430 green. The 15 files of the API are as their manifests say; no real sign-in was tried.
+- **Next release, ready:** a page that changes a picture of one's own, work/change-picture, 0010 (a43606d4), tip 3dbe05f, tree 92a7aa28. With cl-1.security.semgrep. Then cl-1.maestro is told, and Dinis is asked.
+- **Files are the centre of the platform** (Dinis, 15:44:31Z, event ae9fac7d): told to cl-1.send.conductor (#1118) and cl-1.send.drive. What we need of it: work/files.
+- cl-1.security.semgrep: OR4 stays for a key that can change something. A page of its own for a read-only management key would be acceptable as a design. cl-1.licence-to-operate wants a short design for handing a key on, and the word of Dinis on the terms.
+
 ## 2026-12-31T15:44Z
 - **Dinis: publish it, under Labs, in the menu** (15:37:19Z, event 501f54ea). cl-1.maestro: the words cover both pushes and the change of the pipeline, and no songs.
 - **Push 1 (966071a) is live and green. Push 2 (b0422b2) was stopped by its own tests** at GitHub: with a wider font the chat page scrolled sideways at 320 pixels and 200% text. No page of it is live.
