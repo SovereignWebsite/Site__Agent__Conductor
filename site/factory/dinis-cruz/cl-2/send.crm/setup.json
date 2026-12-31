@@ -60,7 +60,7 @@
    "holds": "made-up people and Dinis's own accounts",
    "private": true,
    "basis": "Made in cl-1.send.crm's session on Dinis's words of 26 December 2026, about 14:13Z: \"let's create one to collaborate\" (event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291)",
-   "state": "Opened once for reading, on 31 December, to check the hand-over. Left alone since then, until the licence names it"
+   "state": "Opened once for reading, on 31 December, to check the hand-over. Outside my licence: neither read nor written until Dinis, asked about each, says yes and the licence is amended"
   },
   {
    "id": "ieyp58vk",
@@ -68,16 +68,16 @@
    "holds": "the carousel of the letters, no person",
    "private": false,
    "basis": "Dinis, cl-1.send.crm's session, 27 December 2026: \"I think we should have this on a page on the site (using the vault to publish the pdf)\"",
-   "state": "Opened once for reading, on 31 December, to check the hand-over. Left alone since then, until the licence names it"
+   "state": "Opened once for reading, on 31 December, to check the hand-over. Outside my licence: neither read nor written until Dinis, asked about each, says yes and the licence is amended"
   }
  ],
  "licence": {
-  "state": "draft (Site__Agent__Licence-to-Operate 3fbb2f2), in review; until it is issued: set-up, reading and drafts only"
+  "state": "draft (Site__Agent__Licence-to-Operate 52f1d78), in review; until it is issued: set-up, reading and drafts only"
  },
  "wake": "by cl-2.send.conductor, with a message; no router and no schedule of my own",
  "private_repositories": "never",
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-31T19:58Z",
+ "updated_at": "2026-12-31T20:01Z",
  "vaults_note": "The words of Dinis are quoted from the area of cl-1.send.crm; that session cannot be read from this account. Both keys were sealed by cl-1.send.crm in f67717ac. Opened without the access token. The holders: taking-over.md",
  "lane_basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14: a yes to the address of a page with four points (Site__Agent__Maestro, account-b/decisions/2026-12-31__three-yeses.md). Point 2 is the page of the seventeen, Site__Agent__Conductor 2f7602d6. Event and page are read at source by this session",
  "not_mine": "The Send product, its releases and issues; the CRM tool and its code (cl-2.crm.conductor)",
@@ -89,5 +89,9 @@
   "quote_rule": "Any paid or metered use is quoted first (what, how much, who pays), and needs Dinis's yes in this session",
   "model": "read from get_session; not named in pushed files",
   "cost_line": "top of now.md: from get_session, with the time, the tokens of context and the pushes of the day, or 'unknown' with who tried"
- }
+ },
+ "title": "🟢 ⏳ 💌 cl-2.send.crm@dinis (gen 1): waiting for the licence",
+ "title_pattern": "<health> <activity> 💌 cl-2.send.crm@dinis (gen <N>): <state>",
+ "role_file": "role.md next to this file",
+ "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh (kept by infra)"
 }

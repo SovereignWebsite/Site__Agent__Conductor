@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in this sess
 
 ## Open now
 - Both vault keys are here, in ~/.sw-secret/vaults (zrweozj5.key and ieyp58vk.key), with the clones crm/ and carousel/ beside them. Look at the CRM only with ../../cl-1/send.crm/quiet/look.mjs, with the key of the marks in ~/.sw-secret/marks.key. Unset SG_SEND_ACCESS_TOKEN first: its use needs Dinis's yes in this session
-- The licence is in review (now.md). Until it is issued: set-up, reading and drafts only, and both vaults are left alone until it names them
+- The licence is in review (now.md). Until it is issued: set-up, reading and drafts only, and **the two vaults from account A are neither read nor written** until Dinis, asked about each, says yes and the licence is amended
 - What is open, line by line: [taking-over.md](taking-over.md)
 - Issues__Send 1084, round 2: a picture from cl-2.send.ambassador. Read it with one.py (Site__Agent__Outreach) and the trial key in ~/.sw-secret/one-picture, and answer. The picture does not go into Git
 

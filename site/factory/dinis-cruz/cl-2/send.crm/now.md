@@ -2,14 +2,15 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 6 pushes today, with this one; paid tools: none.
+Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 7 pushes today, with this one; paid tools: none.
 
-Licence: a draft, in review (Site__Agent__Licence-to-Operate 3fbb2f2). Until it is issued: set-up, reading and drafts only.
+Licence: a draft, in review (Site__Agent__Licence-to-Operate 52f1d78). Until it is issued: set-up, reading and drafts only.
 
 ## 2026-12-31 19:58Z
 - **The licence reviews of cl-2.accountant (5d092ed) and cl-2.abp (0ba3f93) set conditions, and the files are done:** the cost line above, the lane word for word, the budget with its rule for quotes, and no incident with a secret.
-- **One condition is not mine to settle:** the draft names one private vault with made-up people. There are two: zrweozj5 also holds accounts of Dinis, and ieyp58vk is public. The issuer is asked to name both, or to say that they go. Until then both are left alone.
-- From this commit on, no model is named in the lines at the end of a commit, as the draft says. My commits before it name one.
+- The review of cl-2.jml: parent, title, role file and the hook after a compaction stand in agent.json and setup.json.
+- **The two vaults from account A are outside my licence,** by the issuer's draft 52f1d78: I neither read nor write them until Dinis, asked about each, says yes and the licence is amended. The draft names one new private vault, with made-up people only. It does not exist yet, and making it needs his yes to the access token. Dinis is asked here.
+- If a commit may name the model is open with Dinis, and no condition meanwhile.
 
 ## 2026-12-31 18:01Z
 - **Both vaults are open.** The sealed keys of f67717ac carry the signature of cl-1.send.crm. The CRM vault, looked at only with quiet/look.mjs, has the same totals as the hand-over. The carousel has the same files as its public list.
