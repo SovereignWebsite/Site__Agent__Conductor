@@ -25,7 +25,7 @@ By cl-2.send.drive@dinis (gen 1), 2026-12-31T18:01Z. The page that was checked: 
 | "Send it" on the pages for OpenRouter; the wrong origin on /take/ after another file was chosen | #1123 | their keeper; the second can be built |
 | Ask Send lists and shows what is in Drive | #1051 | a way in, because /drive/ reaches only Google |
 | Which place keeps versions | #1120 | security reads the sentences on deleting |
-| The hidden folder: the tick in the console, and a Google project of their own for the other sites | #74 | Dinis, when what depends on it is ready |
+| The hidden folder in Google Drive is kept per sign-in app | #74 | Dinis, when what depends on it is ready |
 | Dropbox behind Send | #1112 | v0.1.1, pull request 1140 |
 | A persona that lives only in Drive, questions A to D | #605 | Dinis |
 | Files between two people, each in their own Drive | #661 | a plan; security first |
@@ -35,7 +35,7 @@ By cl-2.send.drive@dinis (gen 1), 2026-12-31T18:01Z. The page that was checked: 
 | Before a file is opened: Dinis tries it | #840 | Dinis |
 
 ## The two gaps, closed
-- **May the security page name the two further sites that share the sign-in?** It stood in the hand-over only. Now on #74
+- **The hidden folder in Google Drive is kept per sign-in app.** Now on #74
 - **The six steps in Safari on an iPad.** They stood on #968, which is closed. Now on #1162, with question 7 of the hand-over
 
 ## What lives only in a session
