@@ -71,10 +71,18 @@
     "model": "not named in files: read from get_session",
     "paid_or_metered_services": "Any paid or metered service that is present counts as a paid run when it is used: a quote first (what, how much, who pays), and the yes of Dinis in this session"
   },
-  "licence": null,
+  "licence": {
+    "state": "issued",
+    "file": "licence/licence.json",
+    "issued_at": "2026-12-31T20:19Z",
+    "by": "cl-2.licence-to-operate@dinis (gen 16)",
+    "source": "Site__Agent__Licence-to-Operate 92cebc2",
+    "sha256": "d1ee7c1226c8055b903a8a50f89c8b92553a33fc373258bf5d17c90f0b9c60a0",
+    "before_a_critical_action": "read ledger.json there at the head of dev: issued, and halt is null"
+  },
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
   "title_pattern": "<health> <activity> 🎨 cl-2.send.design@dinis (gen <N>): <state>",
-  "updated_at": "2026-12-31T20:03Z"
+  "updated_at": "2026-12-31T20:20Z"
 }

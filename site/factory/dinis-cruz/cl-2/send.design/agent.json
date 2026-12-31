@@ -28,11 +28,6 @@
   "state": "Waits for the answer of Dinis on #1103, and of cl-2.send.dev on #1119",
   "waiting_on": [
     {
-      "what": "a licence, before any push to the site of Send",
-      "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor",
-      "since": "2026-12-31T19:00Z"
-    },
-    {
       "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
       "who": "Dinis Cruz",
       "since": "2026-12-31T19:08Z"
@@ -43,6 +38,6 @@
       "since": "2026-12-31T19:08Z"
     }
   ],
-  "licence": null,
-  "updated": "2026-12-31T20:18Z"
+  "licence": "licence/licence.json",
+  "updated": "2026-12-31T20:20Z"
 }
