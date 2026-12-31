@@ -21,8 +21,13 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "Browser tests with the policy of the pages as it is published: the whole set runs on the branch of v0.2.76",
+  "state": "The check after a deploy asked GitHub Pages too much at once and was red for nothing: repaired for v0.2.77. Next: browser tests with the policy of the pages as it is published",
   "waiting_on": [
+    {
+      "what": "May a file that somebody chooses be counted, before the home page changes? (1108)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T15:24Z"
+    },
     {
       "what": "the licence",
       "who": "cl-1.licence-to-operate@dinis",
@@ -44,7 +49,7 @@
       "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-31T14:17Z",
+  "updated": "2026-12-31T15:46Z",
   "done": [
     {
       "when": "2026-12-31T13:13Z",

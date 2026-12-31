@@ -1,0 +1,165 @@
+From 8a483e21733f695019b7ce484b634e23d923d89d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:41:52 +0000
+Subject: [PATCH] The look at the live site after a deploy goes slower, and a
+ site that says 429 is not called one with missing files
+
+In the deploy of v0.2.76 (run 52991270898) GitHub Pages answered 429 for 1,263 of 4,342 files, and
+the check called them missing. All of them were there.
+- 40 files in a second at most, and the first question may be answered on the way, as for a visitor.
+- 429: everything waits as long as the site asks for, and goes on at half the pace.
+- A file that is not there is red, as before. When 429 does not end in 10 minutes it is red too, and
+  says that nobody knows.
+- The log says how many more there are than the 20 that it names.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json         |  2 +-
+ tests/test_open_tabs.mjs | 17 +++++++++++--
+ tools/open_tabs.py       | 54 +++++++++++++++++++++++++++++-----------
+ 3 files changed, 56 insertions(+), 17 deletions(-)
+
+diff --git a/tests/parts.json b/tests/parts.json
+index b26793847..d2ea0b8a1 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -51,7 +51,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
+-  {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
++  {"file": "open_tabs", "part": "all", "seconds": 8, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
+   {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
+   {"file": "memory", "part": "all", "seconds": 5, "about": "a test that takes too much memory is stopped and named, before it takes the machine"},
+   {"file": "progress", "part": "all", "seconds": 5, "about": "a part that was stopped names the test that was running, and says slow or hanging; one near its limit gives a warning"},
+diff --git a/tests/test_open_tabs.mjs b/tests/test_open_tabs.mjs
+index 8ec09c306..afb022cab 100644
+--- a/tests/test_open_tabs.mjs
++++ b/tests/test_open_tabs.mjs
+@@ -42,10 +42,23 @@ test('without the build that the live site shows nothing is published; after it,
+         clean(); r = await py(`${fast}print(json.dumps(o.add(R, N, ${JSON.stringify(L)}, anyway=True)))`); assert.ok(r.ok, r.err); assert.match(r.out, /::warning::the live site shows .* published all the same, as asked/)
+         shows = id(9); clean(); put('tools/dropped.json', JSON.stringify([id(9)])); r = await live(); assert.ok(r.ok, r.err); assert.match(r.out, new RegExp(`the live build r/${id(9)} is dropped on purpose`)); assert.ok(!existsSync(at('www/r', id(9)))); rmSync(at('tools/dropped.json'), { force: true })
+         down = true; clean(); r = await live(); assert.ok(r.ok); assert.match(r.out, /::warning::.*did not say/); down = false
+-        const look = async () => JSON.parse((await py(`${fast}print(json.dumps(o.look(${JSON.stringify(L)}, R)))`)).out); asked.length = 0; assert.deepEqual(await look(), [[], 12]); assert.equal(asked.length, 12); assert.ok(asked.every(u => /\?via=synthetic-checks&open-tabs=\d+$/.test(u)))
+-        gone = `/r/${id(6)}/assets/lang/late.mjs`; asked.length = 0; assert.deepEqual(await look(), [[[gone.slice(1), 404]], 12]); assert.equal(asked.length, 15, 'what is not there is asked for again, and nothing else')
++        const look = async () => JSON.parse((await py(`${fast}print(json.dumps(o.look(${JSON.stringify(L)}, R)))`)).out); asked.length = 0; assert.deepEqual(await look(), [[], 12, []]); assert.equal(asked.length, 12); assert.ok(asked.every(u => /\?via=synthetic-checks$/.test(u)), 'as a visitor asks, so that an answer on the way will do')
++        gone = `/r/${id(6)}/assets/lang/late.mjs`; asked.length = 0; assert.deepEqual(await look(), [[[gone.slice(1), 404]], 12, []]); assert.equal(asked.length, 15, 'what is not there is asked for again, and nothing else'); assert.ok(asked.slice(12).every(u => /&open-tabs=\d+$/.test(u)), 'and past every cache')
+     } finally { s.closeAllConnections(); s.close(); clean() }
+ })
++test('a site that says 429 is asked again later and slower, and no file is called missing for that; a file that is missing is found all the same; and when it never ends it is red, with words of its own', async () => {
++    let left = 0, gone = ''; const asked = [], s = http.createServer((q, r) => { const f = q.url.split('?')[0]; asked.push(f); if (left > 0) { left--; r.writeHead(429, { 'retry-after': '37' }); return r.end() } r.statusCode = f !== gone && existsSync(at('www', f)) ? 200 : 404; r.end() }).listen(0, '127.0.0.1'); await new Promise(ok => s.on('listening', ok)); const L = `http://127.0.0.1:${s.address().port}`
++    const clock = 'T = [0.0]; slept = []\ndef rest(s): T[0] += s; slept.append(s)\no.time.sleep = rest; o.time.monotonic = lambda: T[0]\n', look = async (more = '') => { const r = await py(`${clock}print(json.dumps([*o.look(${JSON.stringify(L)}, R${more}), slept]))`); assert.ok(r.ok, r.err); return { r: JSON.parse(r.out.split('\n').at(-1)), out: r.out } }
++    try {
++        left = 1; const first = await py(`${clock}o.now_live(${JSON.stringify(L)}); print(json.dumps(slept))`); assert.deepEqual(JSON.parse(first.out), [0, 37, 9], 'the question which build is live waits too')
++        await add(); const before = asked.length; left = 5; let { r, out } = await look(); assert.deepEqual(r.slice(0, 3), [[], 12, []]); assert.equal(asked.length - before, 17, 'only those five once more'); assert.ok(r[3].includes(37), 'it waits as long as the site says'); assert.match(out, /too much \(429\): 37 seconds of rest, then 20 files in a second\. 5 are left/)
++        left = 5; gone = `/r/${id(6)}/assets/lang/late.mjs`; ({ r } = await look()); assert.deepEqual(r.slice(0, 3), [[[gone.slice(1), 404]], 12, []])
++        gone = ''; left = Infinity; ({ r } = await look()); assert.deepEqual(r[0], [], 'none is called missing'); assert.equal(r[2].length, 12); assert.ok(r[3].reduce((a, b) => a + b, 0) < 800, 'it ends')
++        asked.length = 0; left = 0; await look(', rate=5'); assert.equal(asked.length, 12); left = Infinity; const main = await new Promise(ok => execFile('python3', ['-B', '-c', `import sys, runpy, time; sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'tools'))}); import open_tabs as o; from pathlib import Path\n${clock}src = Path(o.__file__).read_text().replace("Path(__file__).resolve().parent.parent", ${JSON.stringify(`Path(${JSON.stringify(dir)})`)}); sys.argv = ['x', '--look', ${JSON.stringify(L)}]; exec(compile(src, 'open_tabs', 'exec'), {'__name__': '__main__', '__file__': o.__file__, '__doc__': ''})`], { encoding: 'utf8' }, (e, out, err) => ok({ code: e?.code ?? 0, all: out + err })))
++        assert.equal(main.code, 1, main.all); assert.match(main.all, /::error::12 of 12 files: .* did not let us ask \(429\) for 10 minutes, so nobody knows/); assert.doesNotMatch(main.all, /cannot load it/)
++    } finally { s.closeAllConnections(); s.close(); clean() }
++    const w = await py(`print(json.dumps([o.wait_for(x, 1800000000) for x in ('30', None, 'soon', '-4', 'Fri, 15 Jan 2027 08:00:40 GMT')]))`); assert.deepEqual(JSON.parse(w.out), [30, 0, 0, 0, 40])
++})
+ test('the deploy: it adds them before the upload and asks which build is live, and looks at the live site at the end; on another branch than dev it publishes nothing', () => {
+     const w = readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8'), jobs = Object.fromEntries(w.split('\njobs:\n')[1].split(/^(?=  [a-z][a-z-]*:\n)/m).filter(j => /^  [a-z]/.test(j)).map(j => [j.match(/^  ([a-z-]+):/)[1], j])), { deploy, rehearsal } = jobs, end = jobs['verify-live'], here = t => { const i = deploy.indexOf(t); assert.ok(i > 0, t); return i }
+     assert.ok(here('open_tabs.py --add --live https://send.sgit.ai $ANYWAY') < here('uses: actions/upload-pages-artifact')); assert.ok(here('fetch-tags: true') < here('open_tabs.py')); assert.match(deploy, /ANYWAY: \$\{\{ inputs\.without_live && '--anyway' \|\| '' \}\}/); assert.ok(end.indexOf('fetch-tags: true') > 0 && end.indexOf('open_tabs.py --add') < end.indexOf('open_tabs.py --look https://send.sgit.ai\n')); assert.doesNotMatch(w, /open_tabs[^\n]*\|\|/)
+diff --git a/tools/open_tabs.py b/tools/open_tabs.py
+index 3de730fb6..195fa383d 100644
+--- a/tools/open_tabs.py
++++ b/tools/open_tabs.py
+@@ -16,6 +16,7 @@ A tag counts only when its commit is in the history of what is published, so tha
+ --history origin/dev: for a rehearsal on a branch that is joined for the next version. Such a branch does not have the commits of the releases, which are made on dev.
+ """
+ import concurrent.futures
++import email.utils
+ import io
+ import json
+ import re
+@@ -29,6 +30,7 @@ import urllib.request
+ from pathlib import Path
+ 
+ ROOT, DAY, LEAST, MOST = Path(__file__).resolve().parent.parent, 86400, 5, 14
++RATE, LONGEST = 40, 600          # how many files in a second --look asks for at first, and for how many seconds at most in all
+ BUILD, ID, TAG = re.compile(r'/r/([0-9a-f]{10})/assets/'), re.compile(r'[0-9a-f]{10}'), re.compile(r'v(\d+)\.(\d+)\.(\d+)')
+ ASK = {'User-Agent': 'open-tabs-check', 'Cache-Control': 'no-cache'}
+ 
+@@ -79,27 +81,49 @@ def add(root=ROOT, now=None, live=None, anyway=False, history='HEAD'):
+ 
+ 
+ def get(url, how='GET'):
+-    """(status, body), and 0 for no answer."""
++    """(status, body, how many seconds it asks us to wait), and 0 for no answer."""
+     try:
+-        with urllib.request.urlopen(urllib.request.Request(url, headers=ASK, method=how), timeout=30) as r: return r.status, r.read()
+-    except urllib.error.HTTPError as e: return e.code, b''
+-    except OSError: return 0, b''
++        with urllib.request.urlopen(urllib.request.Request(url, headers=ASK, method=how), timeout=30) as r: return r.status, r.read(), 0
++    except urllib.error.HTTPError as e: return e.code, b'', wait_for(e.headers.get('Retry-After'))
++    except OSError: return 0, b'', 0
++
++
++def wait_for(said, now=None):
++    """The seconds of a Retry-After, which is a number or a date. 0 when it says nothing that we understand."""
++    try: return max(0, int(said))
++    except (TypeError, ValueError): pass
++    try: return max(0, int(email.utils.parsedate_to_datetime(said).timestamp() - (now or time.time())))
++    except (TypeError, ValueError): return 0
+ 
+ 
+ def now_live(site):
++    asked_to = 0
+     for wait in (0, 3, 9):
+-        time.sleep(wait); status, body = get(f'{site}/send/?via=synthetic-checks&open-tabs={int(time.time())}'); found = status == 200 and BUILD.search(body.decode('utf-8', 'replace'))
++        time.sleep(max(wait, min(60, asked_to))); status, body, asked_to = get(f'{site}/send/?via=synthetic-checks&open-tabs={int(time.time())}'); found = status == 200 and BUILD.search(body.decode('utf-8', 'replace'))
+         if found: return found[1]
+     return None
+ 
+ 
+-def look(site, root=ROOT, waits=(0, 5, 15, 30)):
+-    """The files of the builds in www/r/ that are not at the live site: [(address, status)], and how many were asked for. What is not there is asked for again after a while: a new file needs a moment until it is everywhere."""
+-    files = [f.relative_to(root / 'www').as_posix() for b in sorted((root / 'www/r').iterdir()) if ID.fullmatch(b.name) for f in sorted(b.rglob('*')) if f.is_file()]; gone = [(f, None) for f in files]
+-    for wait in waits:
+-        time.sleep(wait if gone else 0); stamp = int(time.time())          # so that no old answer on the way counts
+-        with concurrent.futures.ThreadPoolExecutor(24) as pool: gone = [(f, s) for (f, _), s in zip(gone, pool.map(lambda x: get(f'{site}/{x[0]}?via=synthetic-checks&open-tabs={stamp}', 'HEAD')[0], gone)) if s != 200]
+-    return gone, len(files)
++def look(site, root=ROOT, waits=(0, 5, 15, 30), rate=RATE, most=LONGEST):
++    """The files of the builds in www/r/ that are not at the live site: ([(address, status)], how many were asked for, [the addresses that nobody knows of]).
++    What is not there is asked for again after a while: a new file needs a moment until it is everywhere. 429 is no answer about a file: GitHub Pages says that we ask too much (run 52991270898, 31 December 2026: 1,263 files
++    were called missing). Then everything waits, as long as it asks for, and goes on at half the pace. When that never ends, those files are the third list, and nobody may call them there or missing."""
++    files = [f.relative_to(root / 'www').as_posix() for b in sorted((root / 'www/r').iterdir()) if ID.fullmatch(b.name) for f in sorted(b.rglob('*')) if f.is_file()]
++    began, gone, todo = time.monotonic(), [], list(files); unknown = []
++    for i, wait in enumerate(waits):
++        time.sleep(wait if todo else 0); gone = []
++        while todo:
++            if time.monotonic() - began > most: unknown = todo; break
++            now, todo = todo[:rate], todo[rate:]; second = time.monotonic(); end = f'&open-tabs={int(time.time())}' if i else ''          # a first look may be answered on the way, as for a visitor. What is not there is asked for past every cache
++            with concurrent.futures.ThreadPoolExecutor(min(24, rate)) as pool: said = list(pool.map(lambda f: get(f'{site}/{f}?via=synthetic-checks{end}', 'HEAD'), now))
++            gone += [(f, s) for f, (s, _, _) in zip(now, said) if s not in (200, 429)]; slower = [f for f, (s, _, _) in zip(now, said) if s == 429]
++            if slower:
++                rest = min(120, max(20, *(w for s, _, w in said if s == 429))); rate = max(2, rate // 2); todo = slower + todo
++                print(f'the site says that we ask too much (429): {rest} seconds of rest, then {rate} files in a second. {len(todo)} are left', flush=True); time.sleep(rest)
++            else: time.sleep(max(0, 1 - (time.monotonic() - second)))
++        todo = [f for f, _ in gone]
++        if unknown or not todo: break
++    return gone, len(files), unknown
+ 
+ 
+ if __name__ == '__main__':
+@@ -108,9 +132,11 @@ if __name__ == '__main__':
+     if args[:1] == ['--add'] and args[1:2] in ([], ['--live']) and len(args) in (1, 3):
+         done = add(live=args[2] if len(args) > 2 else None, anyway=anyway, history=history); print('\n'.join(f'{v}: r/{b}, {what}' for v, b, what in done) or 'no version before this one')
+     elif args[:1] == ['--look'] and len(args) == 2:
+-        gone, asked = look(args[1], waits=(0,)) if say else look(args[1])
++        gone, asked, unknown = look(args[1], waits=(0,)) if say else look(args[1])
+         for f, s in gone[:20]: print(f'::{"notice" if say else "error"}::{args[1]}/{f} says {s or "nothing"}: a page that is open cannot load it')
++        if len(gone) > 20: print(f'and {len(gone) - 20} more')
++        if unknown: print(f'::{"notice" if say else "error"}::{len(unknown)} of {asked} files: {args[1]} did not let us ask (429) for {LONGEST // 60} minutes, so nobody knows if they are there. Look again later: python3 tools/open_tabs.py --add, then --look {args[1]}')
+         if say: print(f'{len(gone)} of {asked} files are not there now'); sys.exit(0)
+-        if gone or not asked: sys.exit(f'{len(gone)} of {asked} files of the builds before are not there')
++        if gone or unknown or not asked: sys.exit(f'{len(gone)} of {asked} files of the builds before are not there, and of {len(unknown)} nobody knows')
+         print(f'all {asked} files of {len(list((ROOT / "www/r").iterdir()))} builds are at {args[1]}')
+     else: sys.exit(__doc__)
+-- 
+2.43.0
+

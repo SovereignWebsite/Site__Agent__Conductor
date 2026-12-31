@@ -363,6 +363,14 @@ test_places took 2.9 GB of memory, and the runner stops a part above 3 GB (0082)
 
 tests/run.mjs says which test was running in a part that it stopped, how many had ended, and if it was slow or may hang (tests/progress.mjs). At GitHub a good part above half of its limit gives a warning. Six parts that were above half have their measured time in tests/parts.json. Tried with a real part that was stopped after 12 seconds. The gate is green.
 
+`0090-The-look-at-the-live-site-after-a-deploy-goes-slower.patch`, for v0.2.77, first, on v0.2.76. sha256 ea835d0d76d1c94ba8c310da645bedc11cd1a13952e36d668b7b794b945c1bd6
+
+The look at the live site after a deploy: 40 files in a second at most, a 429 of GitHub Pages is waited for and is never called a missing file, and one that does not end is red with words of its own. Tried on the live site after v0.2.76: all 4,342 files of eleven builds are there, in 1 minute 51, with no 429. The gate and the test of it are green.
+
+`0089-A-file-that-somebody-chooses-is-counted-once-while-t.patch`, for v0.2.77, **only with the yes of Dinis**, on send-276-join d5b7696b; it fits v0.2.76. sha256 0c6edb7b895af5e3f960b2ff077e2ec6ddaefcf1e7916ed47ad80d08cf43b63f
+
+#1108: a file that is chosen is counted, once while the page is open, with no value and on its own. The gate is green (before two small changes in the tests), and so are the tests of it.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

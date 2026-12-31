@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T15:46Z
+- **v0.2.76 is live and whole:** its last check was red, because GitHub Pages answered 429 and the check called that missing. All 4,342 files are there. **0090** repairs the check.
+- **0089,** the count of a file that is chosen (#1108), is ready and waits for the word of Dinis.
+
 ## 2026-12-31T15:24Z
 - **#1108:** which steps are counted today, and which are missing: work/send-1108/steps.md, first version. A file that is chosen is not counted. cl-1.observability is asked for the numbers.
 - **The weekly run with a later date** (52980380135) is green: nothing in 194 parts breaks in the next 45 days.
