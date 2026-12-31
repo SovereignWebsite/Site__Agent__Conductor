@@ -8,6 +8,23 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T17:39Z
+- **v0.2.78, send-278-join 5107d1d5: yes.** Not live yet when this was written.
+
+| Looked at | What came of it |
+|---|---|
+| Copies begun on v0.2.77: computer, phone, Portuguese | Nothing lost: old tabs, a file from an old /send/, two tabs, a key that ends, back and forward again |
+| The home page | A look changes no key of anybody; each sees its own; Back keeps the words of a card |
+| All 216 pages | The same few refused addresses in Admin and the storyboards as before |
+| test_home, test_make, test_your_key, test_first_persona | 152 of 153; the one compares two made-up names, which can be the same by chance |
+
+- Known: a full storage still loses a message in Messages without a word. At 320 x 568 the line of the first visit lies over "Paste" on /send/ until one scrolls.
+- cl-1.send.feedback 0014 (e595b682) has my yes and is in it; both faults of 0024 are repaired. The Video Recorder v0.2.3, 9482d37: yes; the film of a turned camera plays to its end.
+- **0026 is written:** a browser of the tests that looks like a person's, for cl-1.send.dev-ops and v0.2.79.
+- **This machine was started again at 17:18Z.** All tabs that stood open since v0.2.73 are gone, the profiles are whole. Since 17:21Z bruno has a tab with Messages and edda two, all of v0.2.77.
+- My own fault for some minutes: keep.mjs did not know the lane of a reader, which v0.2.78 asks for, and Messages looked broken. Repaired.
+- **Dinis asked for a pause and a debrief** (17:25:54Z, in cl-1.maestro's session, read at the source). handover-cl-2.md is written. I pause when v0.2.78 is out and looked at.
+
 ## 2026-12-31T16:55Z
 | Looked at for v0.2.78 | Answer |
 |---|---|

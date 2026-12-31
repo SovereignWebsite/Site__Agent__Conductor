@@ -20,9 +20,9 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.77 is live and looked at: nothing lost. For v0.2.78: the new home page and its key not yet, work/0021 and 0022; billing next",
+  "state": "v0.2.78 at 5107d1d5 has my yes. The debrief for cl-2 is written; I look at the release, and then pause",
   "waiting_on": [
-    { "what": "the closed head of v0.2.78", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T15:37Z" }
+    { "what": "the release of v0.2.78", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T15:37Z" }
   ],
-  "updated": "2026-12-31T16:29Z"
+  "updated": "2026-12-31T17:39Z"
 }

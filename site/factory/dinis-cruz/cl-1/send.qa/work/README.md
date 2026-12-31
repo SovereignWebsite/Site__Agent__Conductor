@@ -42,6 +42,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0024-one-way-to-repair-the-second.patch | the same | 34d156032387cd416a5e21c6c2d701f2b38e59b2c7000b66b3f428d82786a311 | Only a suggestion, for the second test: a failed message begins again |
 | 0025-Two-pictures-of-an-access-key-can-be-seen-and-say-where-they-go.patch | send-522-access-2 1b9e9579 | 76475beac3474d424ce7abff63001591c03589b767d9423b95971b467146f709 | The page that makes an access key in two pictures shows both; the one with the name names the page that takes them |
 | 0025-one-way-to-repair-it.patch | the same | 3f79574e8262daa578e675e0e16ae5ed0dccc37b310f84cc9222dc642c3c368f | Only a suggestion: the key picture is drawn on a canvas, and two sentences |
+| 0026-A-browser-that-looks-like-a-person-s.patch | send-278-join 5107d1d5 | 6da348f5f83f7801a0bb8c31c5c7d3ae7301b59643ad10728607e41b7b597ccf | visitor({ person: true }), and ten pages on three small phones as a first visitor sees them |
+| 0026-one-way-to-repair-the-end-of-the-page.patch | the same | 435bd48853e8b68c3ad92dc540184c1639294ef46f4135c24e2cae4694a23f9f | Only a suggestion: room at the end of the page |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -108,3 +110,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0024, tried here:** both tests fail on 0014 as it is; with the suggested line the second passes. For the first there is no repair of mine.
 
 **0025, tried here:** the test names four things without the repair; with it test_access passes, 28 of 28.
+
+**0026, tried here:** without 0023 it is red on six of the pages with a file. On 5107d1d5 two checks are red: the end of the page (repaired by the suggestion), and "Paste" on /send/ at 320 x 568 (open).

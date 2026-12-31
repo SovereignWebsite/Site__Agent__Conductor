@@ -26,7 +26,7 @@ const keepServer = () => writeFileSync(at('transfers.json'), JSON.stringify(pack
 // the made-up reader of Messages: its key files are made once, and the picture that sets Messages up
 const { reader } = await import('./reader.mjs').then(m => m.reader(SITE, HOME))
 const LINE = /^const READERS = \[.*\]$/m, whole = pem => `sha256:${createHash('sha256').update(Buffer.from(pem.replace(/-----[^-]+-----|\s/g, ''), 'base64')).digest('hex')}`
-const named = code => { if (!LINE.test(code)) throw new Error('page.mjs names its readers in another way now'); return code.replace(LINE, () => `const READERS = ${JSON.stringify([{ name: reader.label, key: whole(reader.encrypt), signs: whole(reader.sign) }])}`) }
+const named = code => { if (!LINE.test(code)) throw new Error('page.mjs names its readers in another way now'); return code.replace(LINE, () => `const READERS = ${JSON.stringify([{ name: reader.label, key: whole(reader.encrypt), signs: whole(reader.sign), lane: 'lryfuxhaazw6', answers: 'fiyd2udj', from: 0, agents: false }])}`) }
 const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*', 'access-control-expose-headers': '*' }
 
 const asks = (agent, title) => ({ agent, title, context: ['It is made up.'], why: 'It is made up.', issues: [1] })

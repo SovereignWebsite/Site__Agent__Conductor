@@ -28,6 +28,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **pictures.mjs** has the three picture tools. For twins.
 - **review.mjs** presses Start in Review, on each of the reviews. For twins.
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
+- **round.sh** is the whole round before a release, in one command. **home.mjs** looks at the key on the home page.
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 
 **Made by hand:** the key of cleo gets its end by a line of code, because a persona asks for no such key any more.
@@ -35,3 +36,5 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 Needs: Playwright for the whole machine, a checkout of the site (SITE) and of its API (SEND_API), a folder (HOME_OF).
 
 **A branch before its release:** run `python3 tools/open_tabs.py --add --history origin/dev` in its checkout first, as the deploy does, or the code of open pages is missing.
+
+**The reader in keep.mjs** is put into the line READERS of page.mjs. Since v0.2.78 a reader has a lane and a vault there too. When that line changes again, Messages says that the set-up is "damaged": then it is this tool, and not the site.

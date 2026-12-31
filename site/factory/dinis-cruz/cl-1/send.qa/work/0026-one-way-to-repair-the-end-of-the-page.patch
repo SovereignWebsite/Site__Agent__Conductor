@@ -1,0 +1,12 @@
+diff --git a/website/assets/first-line.css b/website/assets/first-line.css
+index c211492953..9eae10a360 100644
+--- a/website/assets/first-line.css
++++ b/website/assets/first-line.css
+@@ -6,6 +6,7 @@
+ .first-line :focus-visible { outline: 3px solid var(--first-ink); outline-offset: -3px; }
+ body:has(.first-line) .fb-button { bottom: 100px; }          /* the feedback button, where it is switched on, goes above it */
+ @media (max-width: 760px) { .first-line { font-size: .9rem; padding: 9px 50px 9px 14px; text-align: start; } .first-line .link { right: 3px; top: 8px; } }
++body:has(.first-line) { padding-bottom: 92px; }          /* room at the very end of the page, so that the last links of the foot can come free of it; nothing above moves */
+ @media print { .first-line { display: none; } }
+ /* once something is in the box, its button has the lower edge of a small screen */
+ body:has(#send-form:is([data-stage="file"], [data-stage="secret"])) .first-line { display: none; }
