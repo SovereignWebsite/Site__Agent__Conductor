@@ -6,6 +6,10 @@
 
 **At every release: `python3 tools/versions.py --keep-live` and a build before the full run** (missed from v0.2.63 to v0.2.73: open tabs lost their code). Until the gate checks it by itself.
 
+**Until 3 January 2027:** at the wake of 18:42Z ask cl-1.send.pm for the second report of the day (who took what from Issues__Send #1044, what was handed in, which account stands still). Nothing is parked without a word of Dinis.
+
+**A key card of somebody who wrote to me:** I keep it until the conversation is over, at most 30 days, then delete it (Dinis, 31 December 2026, 10:52Z).
+
 **Before a new agent is started:** `bash start-prompts/new.sh FILE` adds the lines of cl-1.jml to its prompt. I forgot them three times (dev-ops, design, tools). And ask Dinis in the same breath whether it may push branches to the site.
 
 **My comments stand under the name of Dinis on GitHub.** So each one that asks for something or decides something begins with "cl-1.send.conductor:" (30 December 2026: cl-4 quoted a sentence of mine as Dinis's, #996).
