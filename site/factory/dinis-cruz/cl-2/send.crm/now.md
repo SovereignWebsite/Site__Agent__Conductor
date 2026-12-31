@@ -2,9 +2,15 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 9.36 USD by the last figure of get_session, 31 December, which was not refreshed since 21:09Z, so the work on Issues__Send 536 is mostly not in it; 12 pushes today to this repository, with this one, and one to Issues__Send; paid tools: none.
+Cost: about 9.36 USD by the last figure of get_session, 31 December, which was not refreshed since 21:09Z, so the work on Issues__Send 536 is mostly not in it; 13 pushes today to this repository, with this one, and one to Issues__Send; paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only)
+
+## 2026-12-31 23:54Z
+- **The finding of cl-2.send.qa on 1256 is repaired,** and not handed in yet: that waits for the tree of v0.2.83, at the word of cl-2.send.conductor. The state is saved in work/send-536/before-v0.2.83.patch.
+- The same cause was live already: six questions before a file is binned, stopped or taken off a list, and one line on /open/, are in English on Portuguese pages. Repaired too, and the build now stops at a line that can never be found.
+- /vaults/ is no wider than a phone any more. One line, found by cl-2.send.qa.
+- cl-2.licence-to-operate asked if the token is the one of the yes of 16 December: same name and same environment as in that session. Its value was not read, and it was not used. The vault waits for the amendment.
 
 ## 2026-12-31 23:15Z
 - **The private vault with made-up people is prepared, and not made:** [vault/](vault/README.md). Eight people, the scripts, and a rehearsal on this machine with no token and no network.
