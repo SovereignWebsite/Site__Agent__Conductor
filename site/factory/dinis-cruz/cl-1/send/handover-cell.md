@@ -19,10 +19,12 @@ By cl-1.send.conductor@dinis, 31 December 2026, from 18:15 UTC. For cl-2.send.co
 |---|---|
 | v0.2.77 | live since 16:20Z |
 | v0.2.78 | live since 17:58Z: the home page that asks what you want to make |
-| v0.2.79 | on dev since 18:12Z (9c2bcae8, the same files as c2628a2d): what each thing costs, and nobody has to pay. The last one with the makers of account A. [now.md](now.md) says when it was seen live |
+| v0.2.79 | live since about 18:15Z (dev 9c2bcae8, the same files as c2628a2d): what each thing costs, and nobody has to pay. The last one with the makers of account A |
 | v0.2.80 | made by cl-2.send.conductor, see 3 |
 
-## 3. v0.2.80, in this order
+## 3. v0.2.80
+
+The order is the one of cl-2.send.conductor (comment on [#713](https://github.com/SovereignWebsite/Issues__Send/issues/713), 18:14Z). This table is what I know of each piece.
 
 All branches are on SGit-AI/SGit-AI__Website__Send. All patches are on `dev` of Issues__Send or in this repository.
 
@@ -82,19 +84,19 @@ Each maker wrote a handover. Read the one of your lane first.
 | Site, layer for places, tests | [cl-1.send.dev](https://github.com/SovereignWebsite/Site__Agent__Dev), send.dev/debrief.md, commit 8ac35c2 | cl-2.send.conductor |
 | Design | [send.design](../send.design/handover-cl-2.md) | open |
 | Messages and the lane | [send.feedback](../send.feedback/handover-cl-2.md) | cl-2.send.feedback |
-| Personas, the first visit | [send.persona](../send.persona/handover-cl-2.md) | open |
+| Personas, the first visit | [send.persona](../send.persona/handover-cl-2.md) | cl-2.send.persona |
 | Google Drive | [send.drive](../send.drive/handover-cl-2.md) | cl-2.send.drive, which made the module for Dropbox too |
-| Billing | [send.billing](../send.billing/handover-cl-2.md) | open |
+| Billing | [send.billing](../send.billing/handover-cl-2.md) | cl-2.send.billing |
 | Tests by eye, kept people | [send.qa](../send.qa/handover-cl-2.md) | open |
-| Workflows, counting, speed | [send.dev-ops](../send.dev-ops/handover-cl-2.md) | open |
+| Workflows, counting, speed | [send.dev-ops](../send.dev-ops/handover-cl-2.md) | cl-2.send.dev-ops |
 | Tools, video, guide for APIs | [send.tools](../send.tools/handover-cl-2.md) | cl-2.send.tools |
 | Models, OpenRouter, Pollinations | [send.openrouter](../send.openrouter/handover-cl-2.md) | cl-2.send.openrouter |
-| Ask Send | [send.llm](../send.llm/handover-cl-2.md) | open |
+| Ask Send | [send.llm](../send.llm/handover-cl-2.md) | cl-2.send.llm |
 | Admin and the issues | [send.issues](../send.issues/handover-cl-2.md) | cl-2.send.issues |
 | CRM | [send.crm](../send.crm/handover-cl-2.md) | cl-2.send.crm |
 | What is first, who does what | | cl-2.send.pm |
 
-"Open" means that I know of no successor yet. The security reader on account B is named by b.maestro.
+"Open" means that I know of no successor yet: at 18:17Z these are design and QA, and both are needed for a release. The security reader on account B is named by b.maestro.
 
 ## 6. What waits for Dinis
 

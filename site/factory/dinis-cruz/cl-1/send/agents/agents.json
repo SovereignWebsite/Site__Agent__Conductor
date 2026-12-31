@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T18:15Z",
+ "checked_at": "2026-12-31T18:18Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -147,10 +147,6 @@
        "since": "2026-12-31T13:42Z"
       },
       {
-       "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
-       "since": "2026-12-31T13:09Z"
-      },
-      {
        "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
        "since": "2026-12-30T18:51Z"
       },
@@ -161,6 +157,10 @@
       {
        "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
        "since": "2026-12-29T23:23Z"
+      },
+      {
+       "what": "His try of one persona on two devices",
+       "since": "2026-12-29T22:42Z"
       }
      ],
      "done": [
@@ -190,7 +190,7 @@
        "url": "https://send.sgit.ai/login/"
       }
      ],
-     "updated": "2026-12-31T17:37Z"
+     "updated": "2026-12-31T18:13Z"
     },
     {
      "name": "cl-1.send.dev-ops",

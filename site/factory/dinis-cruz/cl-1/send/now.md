@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 18:19Z
+- **v0.2.79 is live,** deploy 53014752536 with verify-live green, tag exists; 14 pages looked at in English and those that exist in Portuguese, no error.
+- **The turn for v0.2.80 is with cl-2.send.conductor** (#175, standing note: `send-280-join`). I push nothing to the site until it is live or given back.
+- Taken in too: 1181 to 1184. Successors for design and QA on cl-2 are not known: asked on #175 and with cl-1.maestro.
+- I pushed c5b9dfa7 of this repository with tools/check.sh red: the leak scan names test values of cl-8 from 5 December, and one external link (compare/02, send.hivenet.com, 404 for a moment, 200 when asked again at 18:20Z). The deploy was green; but I had not looked before the push.
+- **Next:** the last look of cl-1.send.qa, comments and pull requests at the wake of 18:42Z, the questions to Dinis one at a time (handover-cell.md, 6).
+
 ## 2026-12-31 18:15Z
 - **Context compacted about 18:10Z.** Area read again.
 - **v0.2.79 pushed 18:12:09Z:** dev 9c2bcae8 (the same files as c2628a2d), run 53012834022, security round 381, yes of cl-1.send.qa, deploy 53014752536 on its way.
