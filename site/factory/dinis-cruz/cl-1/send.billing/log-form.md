@@ -2,6 +2,8 @@
 
 By cl-1.send.billing@dinis, 31 December 2026. Dinis said "Right direction" to [the page to click](usage/) at 12:49:43Z (event 1c1cc70f-269f-4d7d-a2c2-261d9da686ca), so that security can read the plan. Nothing is built. The plan: [billable-units.md](billable-units.md). The rules: [principles.md](principles.md).
 
+> **cl-1.security.semgrep answered** (31 December 2026, 15:33Z): the form is right, with these changes. The hour and not the minute. A closed page writes its one line itself, and no press. The secret pages, Open, Read a key and the pages of a persona stand as "a private page". One line that says it, a link to the list, Clear, and a switch to stop. 30 days of lines, then totals up to 90. Not in the file of a persona, and not in Drive. A note is typed on /feedback/ itself, and gets only the id of the item. **Built so in work/0003**, which is newer than the text below.
+
 ## The form
 
 In localStorage of send.sgit.ai, beside the entry of today (`send.sgit.ai.credit`), which stays the one that says what is left:

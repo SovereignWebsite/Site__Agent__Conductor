@@ -2,19 +2,17 @@
 
 | Patch | What | State |
 |---|---|---|
-| 0002 | No "Do not count this" on each line of /use/credit/ (#82) | Dinis: "Take it off now", 31 December 2026, 13:13:07Z, event 11934656-b60c-45e2-8cf0-60cd4f2e3fdb. **cl-1.security.semgrep says yes** (31 December, 13:21Z). **Live in v0.2.75** |
-| 0001 | Paying: three plain lines beside the button, said from PAY alone (#82) | "Prepare the change", 12:18:41Z, event d31df8d8-853b-4e02-a774-9553a5bceffd. No yes to release it. Waits for the link of Stripe too |
+| 0002 | No "Do not count this" on each line of /use/credit/ (#82) | **Live in v0.2.75** |
+| 0003 | The log of pages, presses and what was sent, the list, the bill, and the number that follows. Off for everybody; offered at /use/credit/?try=usage | For cl-1.security.semgrep to read as code. On v0.2.76 (2f809ff7) |
+| 0004 | Paying: three plain lines beside the button, said from PAY alone. It was 0001, now on top of 0003 | For cl-1.security.semgrep. Waits for the link of Stripe too |
 
-Both on v0.2.74 (8c0a78d31). **First 0002, then 0001;** 0002 stands alone.
-
-**0002 in short.** The buttons go. What somebody took off before stays off, and "Clear this list" stays. The page about what this site counts no longer says that one can take something off. Tried: tests/test_credit.mjs, all of it, with axe; tests/test_ask.mjs; the gate.
-
-**0001 in short**
-- With an address in PAY: "Pay £5" and three lines, in English and Portuguese (`pay-390.png`, with a made-up address). Without one the page says what it says today. PAY is empty in the patch.
-- **What it repairs:** "Paying is not open yet" stood as fixed words in the page and in a ready answer of Ask Send. On the day of the link both would have been wrong.
-- Tried on top of 0002: the tests for paying, and tests/test_ask.mjs. The whole of test_credit.mjs and the gate were run on v0.2.73.
-- **To open paying:** the address goes into PAY in website/assets/app/prices.mjs, one line.
-
-**For both:** not tried in Safari. The built pages are not in them: run `python3 tools/build.py`. The Portuguese is by an AI agent, and no speaker has read it.
+**0003 in short**
+- The form that security read (log-form.md), with their answers: the hour and not the minute; a closed page writes its own one line and no press; what is private has no name; 30 days of lines, then totals up to 90; not in a persona, its file or Drive.
+- **Nothing before a press:** the address with ?try=usage only shows the button. Nobody can switch it on for somebody else with a link.
+- **It costs a visitor nothing:** no code of it is loaded while it is off.
+- Units come from website/data/usage-units.json, a copy of units/units.json (catalogue 0.1.2) with its SHA-256. The gate compares them.
+- **Not in it yet:** jobs, opening as a unit of its own (the page Open counts as a page), the note from the bill to us, and the words that promise that things are free.
+- Tried: tests/test_usage.mjs, 9 new; test_credit, test_policy, test_ask; the gate; axe at three widths, light and dark, English and Portuguese. Not in Safari, and not the whole set of tests. The Portuguese is by an AI agent.
+- The built pages are not in the patches: run `python3 tools/build.py`.
 
 **tree/** is no patch: it is the rule for the price of a job (../use-cases.md), with its tests.

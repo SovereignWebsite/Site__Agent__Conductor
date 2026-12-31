@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T15:42Z
+- **Dinis: "Yes built it all, since at the moment we don't have a lot of active users and we can experiment here"** (this session, about 15:37Z), to my question if I may build the first version.
+- **work/0003 is built:** the log, the list, the bill and the number that follows, off for everybody. Security reads it as code. It can go into v0.2.77 or v0.2.78 (cl-1.send.conductor).
+- **Next:** jobs in the page that sends; then the words on Send (promises.md) and the switch on for everybody, in one release.
+
 ## 2026-12-31T15:31Z
 - **Dinis: everything costs something, also opening, and opening again** (15:31:10Z, event 70a1594c-e67c-85f3-ae52-24d36e087272). My advice was the other way. Done: plan, principles, catalogue 0.1.2, the draft, and promises.md with every sentence on Send that would have to change on the same day.
 - The article is out: https://newsroom.sgit.ai/articles/pay-for-what-you-came-for.html . Changes on units/ and usage/ go to its journalist too.

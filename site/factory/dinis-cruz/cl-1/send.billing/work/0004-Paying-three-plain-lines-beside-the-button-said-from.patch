@@ -1,4 +1,4 @@
-From c0a283738e563a2950faabd0721a66d96ccde0b0 Mon Sep 17 00:00:00 2001
+From 9f860429cb5f54f000ca0dc7c01dfdfe04e8fe2a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:23:02 +0000
 Subject: [PATCH] Paying: three plain lines beside the button, said from PAY
@@ -55,10 +55,10 @@ index 67fda7a47..34850a55c 100644
      describe('after a payment, /use/credit/thanks/', { concurrency: 2 }, () => {
          const PAGE = '/use/credit/thanks/', LIVE = 'cs_live_a1Made0Up', back = async (page, id, more = '') => { await go(page, `${PAGE}?session_id=${id}${more}`); await page.waitForSelector('body[data-thanks]', { timeout: WAIT }); return [await page.getAttribute('body', 'data-thanks'), await page.innerText('#thanks-left')] }
 diff --git a/website/assets/app/credit-page.mjs b/website/assets/app/credit-page.mjs
-index 5b0bc70ac..bd9cff907 100644
+index a10d317cb..a2c7b74ea 100644
 --- a/website/assets/app/credit-page.mjs
 +++ b/website/assets/app/credit-page.mjs
-@@ -9,6 +9,8 @@ function draw() {
+@@ -9,7 +9,9 @@ function draw() {
      $('credit-list').replaceChildren(...list.map(x => h('li', x.off ? { class: 'off' } : {}, h('span', {}, SAYS[x.kind], ' ', h('small', {}, day(x.at))), h('b', {}, x.kind === 'paid' ? `+${money(x.pence)}` : money(-x.pence)))))
      $('credit-none').hidden = !!list.length; $('credit-clear').hidden = !list.length
  }
@@ -68,8 +68,9 @@ index 5b0bc70ac..bd9cff907 100644
 +    : [h('p', {}, 'Paying is not open yet. Nothing waits for it: everything works.')])
  $('credit-clear').append(button('Clear this list', () => { clear(); draw(); $('credit-none').focus() }, 'secondary'))
  addEventListener('storage', e => { if (e.key === KEY || e.key === null) draw() }); addEventListener('pageshow', draw); draw()
+ // the trial of usage/log.mjs: offered at /use/credit/?try=usage, and shown where somebody switched it on or has a list
 diff --git a/website/assets/ask/answers.mjs b/website/assets/ask/answers.mjs
-index 061d19ece..71fa183d5 100644
+index ff3d4caf1..4f518d87f 100644
 --- a/website/assets/ask/answers.mjs
 +++ b/website/assets/ask/answers.mjs
 @@ -20,7 +20,7 @@ export const ANSWERS = [
@@ -82,7 +83,7 @@ index 061d19ece..71fa183d5 100644
          says: [s('Up to 20 MB inside a picture, with no account. Up to 100 MB through your own Google Drive.')] },
      { id: 'why-google', page: '/learn/google-drive/', on: ['/send/', '/learn/google-drive/', '/answers/can-google-read-my-drive/'], q: w('What can Send see in my Google Drive?'), more: w('account permission sign in access'),
 diff --git a/website/assets/credit.css b/website/assets/credit.css
-index a2465f1c1..16ae98124 100644
+index 82a0ea73a..e6ef1da27 100644
 --- a/website/assets/credit.css
 +++ b/website/assets/credit.css
 @@ -6,7 +6,9 @@
@@ -97,35 +98,39 @@ index a2465f1c1..16ae98124 100644
  .credit-two > section { border: 2px solid var(--sg-border); border-radius: 22px; min-width: 0; padding: clamp(20px, 2.4vw, 26px); }
  .credit-soft > section { background: var(--sg-bg-secondary); border-color: transparent; }
 diff --git a/website/lang/pt/use-credit.json b/website/lang/pt/use-credit.json
-index b171eb82e..268cf432b 100644
+index a1b12f0d4..34972a413 100644
 --- a/website/lang/pt/use-credit.json
 +++ b/website/lang/pt/use-credit.json
-@@ -22,6 +22,7 @@
+@@ -33,6 +33,7 @@
   "Open the settings of your browser, and look for \"site data\" or \"cookies and site data\".": "Abre as definições do navegador, e procura \"dados de sites\" ou \"cookies e dados de sites\".",
   "Opening what somebody sent you. You did not choose this site": "Abrir o que alguém te enviou. Não foste tu que escolheste este site",
   "Pay £5": "Pagar £5",
 + "Pay £5, once. Nothing renews.": "Pagas £5, uma vez. Nada se renova.",
   "Paying is not open yet. Nothing waits for it: everything works.": "Ainda não se pode pagar. Nada fica à espera disso: tudo funciona.",
+  "Press an item, and say what it was worth to you. Nobody checks it.": "Toca num item, e diz quanto valeu para ti. Ninguém confirma.",
   "Price": "Preço",
-  "Reading, and your keys and contacts": "Ler, e as tuas chaves e contactos",
-@@ -32,12 +33,15 @@
+@@ -45,16 +46,19 @@
   "Thank you!": "Obrigado!",
-  "The number at the top": "O número no topo",
+  "The bill": "A conta",
   "The number at the top, send.sgit.ai": "O número no topo, send.sgit.ai",
 + "The number is kept in this browser. If the browser is cleared, it is gone, and what you paid too.": "O número fica guardado neste navegador. Se limpares o navegador, ele perde-se, e o que pagaste também.",
   "The number needs JavaScript, because it is kept in your browser. Everything on this site stays free to use without it.": "O número precisa de JavaScript, porque fica guardado no teu navegador. Sem ele, podes continuar a usar tudo de graça.",
+  "The price": "O preço",
+  "This browser writes down the page, the hour and the price. Never what you type, a name or a key, and we never see it. Whoever uses this browser can see it. After 30 days only totals are left.": "Este navegador aponta a página, a hora e o preço. Nunca o que escreves, um nome ou uma chave, e nós nunca o vemos. Quem usar este navegador pode vê-lo. Ao fim de 30 dias só ficam os totais.",
   "This deletes everything that Send keeps here: your personas, your keys and your contacts too. Save them as a file first.": "Isto apaga tudo o que o Send guarda aqui: também as tuas personas, as chaves e os contactos. Guarda-os primeiro num ficheiro.",
 + "This is not an access key for our server. That is the Starter Pack.": "Isto não é uma chave de acesso ao nosso servidor. Isso é o Starter Pack.",
   "This is where a payment comes back to": "É aqui que um pagamento volta",
   "This page counts nothing:": "Esta página não conta nada:",
   "This was a test payment": "Foi um pagamento de teste",
+  "Times": "Vezes",
+  "Together": "Tudo junto",
   "Use Send for free. If it is worth something to you, pay for it. What the number at the top counts, what things cost, and where it is kept: in your browser only.": "Usa o Send de graça. Se valer alguma coisa para ti, paga. O que o número no topo conta, quanto custam as coisas, e onde está guardado: só no teu navegador.",
 + "Use it for free. If it is worth something to you, pay for it.": "Usa de graça. Se valer alguma coisa para ti, paga.",
+  "What I did": "O que fiz",
   "What is sent": "O que é enviado",
   "What things cost": "Quanto custam as coisas",
-  "What you used": "O que usaste",
 diff --git a/website/pages/use/credit/index.html b/website/pages/use/credit/index.html
-index 89171fe37..99105d935 100644
+index 740b80163..99b0355c4 100644
 --- a/website/pages/use/credit/index.html
 +++ b/website/pages/use/credit/index.html
 @@ -5,8 +5,8 @@ look: product
