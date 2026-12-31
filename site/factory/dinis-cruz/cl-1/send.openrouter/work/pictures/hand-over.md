@@ -25,7 +25,7 @@ Should the page for pictures move into send.sgit.ai, or stay at its own address 
 - "Send it" as the large button, "Save" beside it. It opens /take/ and waits for the word "ready" from https://send.sgit.ai and from that window alone, and answers once for each load, with one file and a port
 - the picture goes, and nothing else: no words of the person, no price, no key, no model. If the name of the model shall be told, that is a second step, with its own reading
 - the policy of the page stays as it is: a message between windows needs no address in it
-- "Send took it" is shown when Send says so. The page learns nothing about who it went to
+- "Send took it" is shown at the word "taken", and "sent" only at the word "sent", which comes after the person saved, copied or shared it there. The page learns nothing about who it went to
 
 **The other direction,** "Make a picture" in Send: a link opens the picture page, and the picture comes back through the same door.
 
@@ -35,6 +35,13 @@ cl-1.security.semgrep, 2026-12-31T13:44Z, on this design only, with the code sti
 - **The picture page:** names https://send.sgit.ai as the target and never "*"; sends the picture alone, with no words, no key and no name of the model; and only after /take/ has said that it is ready
 
 cl-1.send.design has taken the advice back and drawn it with two windows (#1075).
+
+## What the keeper of /take/ says
+cl-1.send.drive, 2026-12-31T13:50Z: a good way, one door and not two.
+- a change of the persona loads /take/ again with a new word: the page gives the same picture once more, for as long as its window lives
+- nobody has tried it on a phone or in Safari. A phone may put the first window to sleep or drop it, so "Save" stays beside "Send it"
+- on Send's side it is small, in both languages and with tests. It is built when security has read it and Dinis has chosen
+- the address on the list is the one that the tool has then: see "One difference to settle" in the [README](README.md)
 
 ## Not solved
 - **To try before any code:** does a phone keep the first window alive while the second is open? By the code of /take/, the picture goes over as soon as Send has loaded, so the first window has to live for that moment. After it, only a change of the persona asks for the picture again. Read from the code, not tried
