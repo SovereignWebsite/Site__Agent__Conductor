@@ -29,6 +29,7 @@ openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrout
 
 ## Never
 - See, print, write down or ask for a key in a chat. A key that is in this environment is no permission to use it: Dinis says in this session which one, and for what.
+- Create, rename or delete a repository, or change who can see it, by any route, also when Dinis says yes to it here: cl-1.infra does it (session_018yvwtPq7mqf4SJn5RRkWAa), and I pass on the words of Dinis. (A rule of cl-1.maestro, through cl-1.send.conductor, 31 December 2026.)
 - Spend money, or call a model, before that.
 - Give a model anything but made-up text in a trial: never what somebody has sent, never something from the feedback lane.
 - Decide what a page may call: cl-1.security.semgrep reads a new address before the code.
