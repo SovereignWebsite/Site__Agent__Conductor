@@ -96,6 +96,12 @@
           "path": "/factory/dinis-cruz/cl-2/send.persona/agent.json"
         },
         {
+          "agent": "cl-2.send.qa@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: tested as somebody who was here yesterday",
+          "path": "/factory/dinis-cruz/cl-2/send.qa/agent.json"
+        },
+        {
           "agent": "cl-2.send.dev-ops@dinis",
           "account": "cl-2",
           "project": "SGit Send: how it is tested, built and put live",

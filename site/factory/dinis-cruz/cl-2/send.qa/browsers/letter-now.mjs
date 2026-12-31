@@ -1,0 +1,20 @@
+/* letter-now.mjs: somebody new writes a letter at once, from the home page, on a phone that looks like a person's (Issues__Send #1127). node letter-now.mjs <www> [pt] */
+import { stage, file, taken, faults, check } from './stage.mjs'
+const www = process.argv[2], pt = process.argv[3] === 'pt', at = pt ? '/pt' : '', n = pt ? 'letter-pt' : 'letter', WORDS = 'Dear Maren,\nThe spare key is with the neighbour.\nSee you on Friday.', a = await stage({ www, phone: true, lang: pt ? 'pt-PT' : 'en-GB' }), p = a.page
+await a.go(`${at}/`); await p.waitForTimeout(1500); await a.shot(`${n}-1-home`); await a.shot(`${n}-1-home-all`, p, true)
+const tiles = await p.locator('main a[href*="write-to-each-other"]').evaluateAll(l => l.map(e => [e.innerText.replace(/\s+/g, ' ').slice(0, 90), e.checkVisibility(), Math.round(e.getBoundingClientRect().top)])); console.log('ways to a letter from home', JSON.stringify(tiles))
+await p.locator('main a[href*="write-to-each-other"]:visible').first().tap(); await p.waitForURL('**/write-to-each-other/**'); await p.waitForTimeout(800); await a.shot(`${n}-2`); if (await p.locator('#letter-new:visible').count()) await p.locator('#letter-new').tap()
+await p.waitForSelector('#lo-text'); await p.locator('#lo-text').pressSequentially(WORDS); await p.waitForSelector('#lo-pic[data-state=ready]'); await a.shot(`${n}-3`, p, true)
+const got = await taken(p, () => p.locator('#lo-save').tap()); console.log('saved', got.name, got.body.length); await p.waitForTimeout(500); await a.shot(`${n}-4`)
+const kept = await p.evaluate(() => [JSON.stringify({ ...localStorage }).includes('neighbour'), JSON.stringify({ ...sessionStorage }).includes('neighbour')]); check('the words are in no lasting storage, only in the tab', !kept[0], { local: kept[0], tab: kept[1] })
+// away and back, and another tab
+await a.go("/open/"); await p.goBack(); await p.waitForSelector('#lo-text'); check('back again: the letter is there', await p.inputValue('#lo-text') === WORDS)
+// it is changed after saving: what is saved is what is written
+await p.locator('#lo-text').fill('Second letter, quite other words.'); await p.waitForTimeout(80); const fast = await taken(p, () => p.locator('#lo-save').tap()).catch(e => ({ error: e.message.split('\n')[0] }))
+// very long, with signs
+const long = 'Olá, ñ, 日本, 🙂 & <b>x</b> "q"\n'.repeat(400); await p.fill('#lo-text', long); await p.waitForTimeout(3000); const state = await p.evaluate(() => ({ state: document.querySelector('#lo-pic')?.dataset.state, says: document.querySelector('#letter-case').innerText.replace(/\s+/g, ' ').slice(-420) })); console.log('long letter', long.length, JSON.stringify(state)); const lg = state.state === 'ready' ? await taken(p, () => p.locator('#lo-save').tap()) : null
+await p.fill('#lo-text', ''); await p.waitForTimeout(500); await a.shot(`${n}-5-empty`); console.log('empty:', JSON.stringify(await p.evaluate(() => ({ state: document.querySelector('#lo-pic')?.dataset.state, save: document.querySelector('#lo-save')?.disabled }))))
+for (const [name, g, want] of [['the letter', got, WORDS], ['changed and saved at once', fast, 'Second letter, quite other words.'], ['the long one', lg, long]]) { if (!g?.body) { console.log(name, 'was not saved', g?.error ?? ''); continue }
+    const b = await stage({ www, phone: true, lang: pt ? 'pt-PT' : 'en-GB' }), q = b.page; await b.go("/open/"); await q.waitForSelector('#open-picture', { state: 'attached' }); await q.setInputFiles('#open-picture', file(g.name, g.body)); await q.waitForSelector('#read:not([hidden])'); const t = await q.textContent('#read-text'); check(`${name} opens, word for word`, t === want.trim() || t === want, t.length); if (name === 'the letter') { await b.shot(`${n}-6-open`); await q.locator('#read-next-link').tap(); await q.waitForSelector('#lo-text'); await b.shot(`${n}-7-back`); check('Write one back: an empty letter, not theirs', await q.inputValue('#lo-text') === '') }
+    check(`${name}: no error`, !faults(b).length, faults(b)); await b.end() }
+check('no error for the writer', !faults(a).length, faults(a)); await a.end(); process.exit(0)

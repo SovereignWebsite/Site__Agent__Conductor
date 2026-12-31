@@ -1,0 +1,6 @@
+/* two-tabs.mjs: Messages open in two tabs of the same version; one sends, and the other looks on. What does the other say, at once and after it is loaded again? For a twin of dario. */
+import { meet, go } from './people.mjs'
+const { c, page: a, leave } = await meet('dario'), b = await c.newPage(); b.setDefaultTimeout(8000); const open = async p => { await go(p, '/feedback/'); await p.waitForSelector('#fb-text'); await p.waitForTimeout(800) }, state = (p, t) => p.locator('.fb-message', { hasText: t }).getAttribute('data-state').catch(() => 'not there'), words = `Two tabs, ${Date.now() % 1e5}`
+await open(a); await open(b); await a.fill('#fb-text', words); await a.click('#fb-send'); await a.waitForTimeout(1500); const now = await state(b, words)
+await b.fill('#fb-text', 'y'); await b.waitForTimeout(700); await b.fill('#fb-text', ''); await b.waitForTimeout(700)          // the one that looks on writes something of its own
+const sender = await state(a, words); await open(b); const later = await state(b, words), why = await b.locator('.fb-why').allInnerTexts(); await open(a); console.log(JSON.stringify({ version: await a.locator('[data-version]').first().getAttribute('data-version'), lookingOn: now, senderAfter: sender, afterLoad: later, why, senderAfterLoad: await state(a, words) })); await b.close(); await leave()
