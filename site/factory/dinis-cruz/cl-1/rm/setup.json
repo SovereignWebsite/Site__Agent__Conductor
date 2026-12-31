@@ -186,5 +186,15 @@
       "id": "agqn1h1i",
       "what": "its first address, closed on 30 Dec 2026 with a note that leads on"
     }
+  ],
+  "incidents": [
+    {
+      "when": "2026-12-31T10:36:30Z to 10:37:10Z",
+      "host": "dev.send.sgraph.ai",
+      "count": "9 or 10 requests",
+      "what": "Encrypted counting notes, sent by a browser in this session while it checked the live pages of riskmandate.ai. Nothing was read.",
+      "effect": "small",
+      "changed": "Test browsers of this agent now answer requests to that host locally."
+    }
   ]
 }
