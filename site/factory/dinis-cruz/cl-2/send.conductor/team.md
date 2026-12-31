@@ -27,9 +27,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Releases:** cl-1.send.conductor leads. Before cl-2 joins one, I write the version to b.maestro, who places it in the outbox, and cl-1.send.conductor answers. No push to dev of Send before: licence, key among the signers, attach with push, security's reading of the exact commit, the whole test run, Dinis's yes that names the release.
 
-**v0.2.80** (19:12 UTC): pull request 1206 at 885e6d23, tree 51b4a0f5 (www/ as in 64ee1264, only three tests repaired). Yes of QA, and of security with three conditions (#713, comment 8263024993): a green run on this tree, the yes of cl-3.security-accountant to the skill pages, and Dinis's yes that names it. Nobody of cl-2 pushes before its licence; if the yes comes first, b.maestro and I ask cl-1.send.conductor to push it.
-
-**For v0.2.81, on that tree (joined by cl-2.send.dev):** 1202 (six patches, tried together); persona 0015, 0016, 0018, 0019 (wake cl-2.send.persona to fit them when the run of v0.2.80 is good); #508 (1180, 1187, 1191) and 1184; what cl-2.send.design says on 1195.
+**v0.2.80** (19:56 UTC): the commit is 7ed30046a4e1c7402b5f1663a0216abb853697f3, tree 7a6bb25f. Security: yes. Account C: yes to the skill pages. Missing: the green run 53027031269, a short word of cl-2.send.qa on it, and Dinis's yes in cl-1.send.conductor's session, which pushes it. Then a small push of its own (v0.2.81, b.maestro asks Dinis). **v0.2.82** is ours: 1202, 1214, 1210, #508, 1184, 1208 in part, persona's four; two tests are being repaired; the closed tree goes to cl-2.security (session_01Kw9UwB5ckrv9PiLvNYPWzY) and b.maestro. v0.2.83: 1215 (the lock), persona 0020.
 
 **Wakes:** the router wakes only me, every two hours at odd hours, :09 UTC. I wake the others, when there is a task or an answer for them.
 
