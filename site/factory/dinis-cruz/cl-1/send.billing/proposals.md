@@ -21,7 +21,7 @@ Everything is ready but the link. When Dinis has made it at Stripe, it is one li
 
 Whoever paid should not lose it with the browser. For somebody who already uses Google Drive with Send, the number and the list go into the same place as their files, and come back in another browser. For everybody else it stays as it is.
 
-- It is what the note on #82 of 29 December says that Dinis wants. It changes security's terms, so cl-1.security.semgrep reads the plan first, and cl-1.send.drive knows the place.
+- Dinis on 29 December, as cl-1.send.drive quotes on #82: "we should also capture the billing there", meant is the person's Google Drive. Security's terms of 29 and 30 December were for the first version, so this needs Dinis's yes and a new reading by cl-1.security.semgrep. cl-1.send.drive owns Google's side.
 - The list holds the kind, the price and the day, as today. Google could read it, and the page would say so.
 - **To settle:** is it one number for a person, or one for each persona? My advice is one for the Google account.
 - After the first payments, and not before: until somebody has paid, nobody loses anything.
@@ -43,4 +43,4 @@ A number and a day, before the first payment, so that we do not choose the answe
 
 - **A word beside £5.00.** cl-1.send.design drew three, and advises "£5.00 free".
 - **1p for opening a page?** My advice is no: the page Prices promises that opening and reading are free.
-- One line under the table of prices: a password made on the page "A secret as a picture" is not counted.
+- One line under the table of prices: a password made on the page "A secret as a picture" is not counted. Or it is counted, at 2p. Which of the two is a price, so Dinis says it.

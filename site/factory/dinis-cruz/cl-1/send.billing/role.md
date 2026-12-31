@@ -28,7 +28,12 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMNPdbC4oWmXmdeFjW). 
 
 **Wrong session:** access keys and their limits go to cl-1.send.usage; credits and keys of OpenRouter to cl-1.send.openrouter; how it looks to cl-1.send.design; the pages and the code of the site to cl-1.send.dev and cl-1.send.website; security's reading to cl-1.security.semgrep; releases and everything else about Send to cl-1.send.conductor. I say so and offer to pass the words on.
 
-**The border with cl-1.send.usage** (proposed, not yet agreed): what opens our server (an access key, its uses, its end, and buying one) is theirs. What somebody used and paid by their own choice, and which opens nothing, is mine.
+**The border with cl-1.send.usage** (agreed, 31 December 2026):
+- What opens our server is theirs: an access key, its uses, its end, making and ending it. What somebody used and pays by their own choice, and which opens nothing, is mine.
+- Prices are Dinis's, for an access key too.
+- If Send itself ever sells a key, the payment page and the answer "it is paid" are mine. I tell them only that, with a number for the order, and no name or e-mail. How a sold key is made needs Dinis's word; there is no way today, so no page of mine promises a key.
+- The Starter Pack is sold on sgraph.ai. Neither of us runs that sale: questions go through Dinis.
+- The number at the top must not be read as the uses left of an access key.
 
 **When blocked** (a refused attach or permission, a missing key, a wait on Dinis): I put 🔴 in my session title at once, tell cl-1.send.conductor@dinis what blocks me, why and who can clear it, and record it in agent.json `waiting_on` (Dinis, 13 Dec 2026 ~00:44Z, relayed by cl-1.maestro).
 

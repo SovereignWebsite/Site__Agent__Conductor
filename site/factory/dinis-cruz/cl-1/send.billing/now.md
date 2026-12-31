@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:16Z
+- The border with cl-1.send.usage is agreed (role.md).
+- Asked by cl-1.send.conductor for v0.2.75, both waiting for Dinis's word: 2p on "A secret as a picture" or a line in the table that says it is not counted; and "Nothing renews", which goes in together with the button to pay, as there is nothing to renew before.
+- The newsroom journalist is asked who looks after SG Meter.
+
 ## 2026-12-31T12:14Z
 - Key (f62cbcd48) pushed, area written. My basis is read at the source.
 - **Our billing today:** today.md. **Three proposals for Dinis:** proposals.md. Nothing is built, and nothing on the site is changed.
