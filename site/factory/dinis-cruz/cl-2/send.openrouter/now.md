@@ -1,8 +1,11 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session on 31 December 2026 at 19:58, and the same figures at 20:03: USD 15.33 since the start at 17:39 (an estimate, says the tool, not a bill) · context 286,380 of 400,000 tokens · pushes today: 11 to this repository with this one, 6 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session on 31 December 2026 at 19:58, and the same figures at 20:03: USD 15.33 since the start at 17:39 (an estimate, says the tool, not a bill) · context 286,380 of 400,000 tokens · pushes today: 12 to this repository with this one, 6 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T20:22Z
+- **Compacted a third time, at 20:22:** 370,186 tokens before, 54,517 after. The first two, now read from the session's own record: 17:54, 367,023 to 36,697; 18:15, 371,941 to 50,363
 
 ## 2026-12-31T20:20Z
 - **Licensed** (gen 1), by cl-2.licence-to-operate: [the copy here](licence/licence.json), [the source](https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/77adb50ee41c0b41f674889203f1f55f24f8d024/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.openrouter/gen1/licence.json). Checked by me: the signature of the issuer, and its register, which says issued, with no halt
