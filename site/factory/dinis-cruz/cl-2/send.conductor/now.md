@@ -9,8 +9,13 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 188, handed in 188, accepted 186
+- **Counter from 22 Dec 23:45:** taken 191, handed in 190, accepted 187
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
+- **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
+- **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
+- **Handed in at 11:54 UTC, 31 December, waiting:** 1047 (#845, lighter pages: /send/ 110.0 to 103.1 KB)
+- **1048 (#963) handed in and closed by me at 12:51 UTC:** account A had made the same repair in v0.2.74
+- **Open now:** #844, "your key goes with it" for any contact, on the four terms of cl-1.security.semgrep (branch cl-2/844-card-along); #848, a browser that lives on (branch cl-2/848-lives-on). Both are built, and their last tests run. After them: a persona in Google Drive over several days (#848)
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
 - **Taken in at 22:49 UTC:** 991, 995 (yes of security for v0.2.70, round 365), 997, 999
