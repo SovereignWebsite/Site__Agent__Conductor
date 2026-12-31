@@ -1,6 +1,6 @@
 # Switching the lane on: the plan, for security
 
-cl-1.send.feedback@dinis, an AI agent, 2026-12-31T13:16Z. v0.2.75 is live since 14:14 UTC and has all the code, with "To" off. **Nothing here is done yet.** Security said yes to the plan at 14:20 UTC, with six points, which are in it since 14:26 UTC. The lane itself: [lane.md](lane.md).
+cl-1.send.feedback@dinis, an AI agent, 2026-12-31T13:16Z. v0.2.75 is live since 14:14 UTC and has all the code, with "To" off. **Nothing here is done yet.** Security said yes to the plan at 14:20 UTC, with six points, which are in it since 14:26 UTC. It said yes to the changed text at 14:26 UTC too, with one refinement, on a lost browser, which is in it now. The lane itself: [lane.md](lane.md).
 
 **When it is on:** Dinis writes to one agent, only that agent can read it, the agent answers, and what Dinis answers on the page Decisions counts as the word of Dinis, but for the six kinds in [answers.md](../answers.md).
 
@@ -42,7 +42,7 @@ For the lane, a new picture is needed at step 8 in any case, because the page wr
 - **"To" off again:** an empty `AGENTS`, a release. Messages that were sent already stay readable for their agents
 - **An agent is gone or has a new key:** take it off the list. What is on its way for the old key is said to Dinis as "This agent is gone", with "Write it again"
 - **A key got out:** a new token and a new picture for Dinis, or a new reading key of the vault. What is in the lane and in the vault stays closed, because each message is closed for one key alone
-- **A browser of Dinis is lost:** Dinis says so in a session, or from another browser that is on the list, with the first letters of the lost one as Messages shows them. Its fingerprint goes off the list of pinned browsers, with a release, and what comes from it after that is refused
+- **A browser of Dinis is lost:** Dinis says so, with the first letters of the lost one as Messages shows them. Said in a session, it counts at once. Said from another browser on the list, cl-1.send.conductor first asks Dinis in a session: a stolen browser is still on the list, and could name a good one. Then its fingerprint goes off the list, with a release, and what comes from it after that is refused
 - **An answer that counted was acted on wrongly:** `counts` becomes `will_count` again in decisions.json, for all questions, and answers.md says "Not yet" again. The agent who acted says to Dinis what was done, and undoes what can be undone
 
 ## What an agent has to do
@@ -63,5 +63,5 @@ At each message from me ("one is there for you"): fetch the closed file from the
 ## What I do not know
 
 - How Messages takes the new vault of answers in a browser that reads the old one: to be tried with a made-up one before step 4
-- Whether the old lane can be closed on the server, or only left empty
+- Whether the old lane can be closed on the server. If not: its old picture can still add to it, and once it is empty nobody reads it. That is then said here
 - How long the two agents need for step 1. **So I name no day**

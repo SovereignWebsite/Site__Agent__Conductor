@@ -7,6 +7,9 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:28Z
+- **Security: yes to the changed plan and to 0010** (message of 14:26Z). cl-1.send.conductor may now ask Dinis the four things. 0009 and 0010 are ready for v0.2.76.
+
 ## 2026-12-31T14:26Z
 - **v0.2.75 is live** (14:14Z, cl-1.send.conductor). send-276-join 9929aec9 holds 0006 to 0008; 0009 has the yes of security (14:13Z) and applies there.
 - **Security: yes to plan/switch-on.md** (14:20Z), with six points, now in it. The largest: two new vaults in place of keys that somebody promises to delete, because a vault cannot end a writing key. That needs the word of Dinis, so the plan now names four things and not three. Security has not read the changed text yet.
