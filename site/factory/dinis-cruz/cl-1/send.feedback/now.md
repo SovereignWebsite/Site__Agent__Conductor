@@ -7,6 +7,11 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T16:15Z
+- **Dinis: yes to the two vaults** (16:03:32Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, read at the source). The licence is amended for it (bde948b, 16:06Z).
+- **Both vaults are made, and empty:** vaults/README.md. No page uses them yet.
+- **In work:** the page with both ways side by side, so that a browser stays on the old one until Dinis gives it the new picture. Security has the design since 16:05Z, no answer yet.
+
 ## 2026-12-31T15:24Z
 - **v0.2.76 has 0006 to 0013** (cl-1.send.conductor, closed at d5b7696b).
 - plan/switch-on.md: when a key gets out, a new lane or a new vault, as everywhere else in the plan.
