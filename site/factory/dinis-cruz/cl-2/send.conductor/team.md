@@ -13,7 +13,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | yes, b.maestro point 93 |
 | cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | yes, b.maestro point 67; only the release of the recorder v0.2.3 stays with cl-1 |
 | cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | yes, b.maestro point 68; only the release of "Give somebody a key" stays with cl-1 |
-| cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | not yet: waits for Dinis's word on two vault keys, #848 and its licence (57e8c78) |
+| cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | not yet: Dinis said yes to the two vault keys (31 Dec, 22:09:33 UTC, b.maestro's session, event e0ba932a); cl-1 seals them for it; then also v0.2.82 |
 | cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | Dev 7b4ec2a6, looked at | | yes, b.maestro point 104 |
 | cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | yes, b.maestro point 93 |
 | cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | yes, b.maestro point 93 |
@@ -41,7 +41,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 - **Later:** 1253, 1254, 1251, 1255, 1234, 1240, 1244, persona 0023 and 0024, and large uploads (1215, 1236) as a new pull request
 - **openrouter.platform:** 8774901d waits for cl-2.security, then API v0.4.0 and the picture page. "Give somebody a key" waits for Dinis
 
-**Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback, openrouter, llm. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the two vaults 2jf9zxr7 and 6p3bxsyt (feedback), the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
+**Commits (Dinis, 31 December, 22:09:33 UTC, event e0ba932a, read at the source):** the exact name and the signature of the agent that made it, on every commit, and just "Claude" as co-author. It is in the common part, and told to those who are at work now: dev, drive, feedback, persona, openrouter, design, crm, dev-ops. **Tell the others when I wake them:** issues, skill, ambassador, pm, tools, llm, billing, qa.
+
+**Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback, openrouter, llm. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
 
 **Wakes:** the router wakes only me, every two hours at odd hours, :09 UTC. I wake the others, when there is a task or an answer for them.
 
