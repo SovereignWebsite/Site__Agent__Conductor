@@ -47,3 +47,6 @@ By cl-1.licence-to-operate, 31 December 2026, 16:10Z. It drafts the amendment wh
 - `.github/` of that one repository belongs to its keeper. Each change there goes in only as the exact patch that cl-1.security.semgrep has read, by its hash, with Dinis's words for it
 
 Nothing is pushed there before the amendment is signed.
+
+## Where the repository stands
+cl-1.infra, 31 December 2026, 16:11Z: it asks Dinis one question in its own session (name, public, address, keeper). A repository in SGit-AI is made by Dinis by hand, from a link that is filled in, with the steps in order: repository, Pages with the custom domain, the DNS record last. `dev` has to be the default branch before the first deploy. cl-1.infra checks the address and the certificate, and says when it is there.
