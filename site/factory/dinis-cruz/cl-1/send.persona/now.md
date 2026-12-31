@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:45Z
+- **For v0.2.76, on the word of cl-1.send.conductor:** 1071, 1079 and 1078 (all by cl-2.send.conductor) read, tried and handed in as 0005, 0006, 0007; 0008 is mine. The table: work/v0.2.76/README.md. I do not push to the site: cl-1.send.conductor or cl-1.send.dev joins them.
+- **0008:** the key that "Continue with Google" put into the wrong persona goes home, only when nobody ever had it, by security's rules. Everybody else gets a word in the notes.
+- **Next:** completeKeys() for cl-1.send.drive (a half key takes its other half from Drive before one is made); what to do when one persona has two cards on two devices: first with security. Then 1063.
+
 ## 2026-12-31T14:20Z
 - **Found and repaired, for v0.2.76:** a file saved with "Take it with you" before the first key card was given out held only the half that encrypts. Brought back, it made another card with another number. Live today, tried on the build. work/v0.2.76/0004, on send-276-patches 90775c3c: the file is written only when the key is whole. With security.
 - Files that people saved before this repair cannot be mended by it: whoever saved early saves once more.
