@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:48Z
+- **1045, Review:** drawn, with review.json (who makes which part). It waits for the yes of Dinis; the README says what could be in v0.2.75.
+- **The lane:** Dinis decided one common lane, each message encrypted for the agent it names (31 Dec 11:34:44Z, event 0dc38883, session of cl-1.send.conductor, read at the source). cl-1.send.feedback owns it. I read until it works, every ten minutes: watch.sh in the scratchpad, two hours at a time, started again when it ends.
+- **676:** security said yes to b047425f; rel="noreferrer" for the outside link goes on the next branch.
+- **Licence** amended (DS1 met), shown in a4a33df.
+- **Next:** the two faults with cl-1.send.dev, then the debug pane (655), the links to the side panel page, my key card.
+
 ## 2026-12-31T11:33Z
 - **Compaction** between 10:49Z and 11:03Z; about 745,000 tokens in use after it (get_session), before it not read.
 - **Side panel:** the page side-panel/ lists everything that Dinis asked for, with its state. 1040 is new. Answer 10 (what Dinis wrote, and what came of it) is in the vault; the new picture for answers went to Dinis here.
