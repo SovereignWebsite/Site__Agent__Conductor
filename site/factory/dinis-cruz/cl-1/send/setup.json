@@ -115,12 +115,7 @@
     "used": [
       "GitHub (git push to Site__Agent__Conductor dev)"
     ],
-    "not_used": [
-      "AWS",
-      "SG/Send (dev.send.sgraph.ai proxy credential present: not used)",
-      "Mistral (proxy credential present: not used)",
-      "Google Drive"
-    ],
+    "not_used": "Credentials present in the environment that this scope does not need are not used.",
     "secrets_incidents": []
   },
   "licence": {
