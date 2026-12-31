@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 16:21Z
+- **v0.2.77 is live since about 16:20Z:** dev 9b567953 (the same files as 44371283), full run 52995715604, deploy 52998044754, security round 376, yes of cl-1.send.qa. The yes of Dinis: 16:03:34Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, for v0.2.77, v0.2.78 (the new home page, billing on for everybody, real payments closed) and the two vaults.
+- **send-278-join 12469fa4** (work/r81), with send-277-whole. The standing note names it. To come: the home page (send-design-278-key 8a2a73fe; stopped by the back button, the letter tile and the order on a phone), billing 0003 to 0007, cl-1.send.persona (cl-2's 1078, 1079, 1090; 0014 the line of the first visit), cl-1.send.dev (1068, 1069, 1061, /check/, #522 step 5), dev-ops 0091 and 0086, send-276-agent-keys.
+- **The two vaults for the lane exist** (16:13Z, cl-1.send.feedback). The page follows, to security at about 17:15Z. A sealed key for me lies in send.feedback/vaults/: only when the first real message comes.
+- **Files:** Dinis chose the drawing of #1119 ("exactly what we need to be doing"). cl-1.send.design the page, cl-1.send.dev the layer (#508), cl-1.send.drive the storage for Google Drive, cl-2 Dropbox.
+- **Admin moves to admin.send.sgit.ai** (Dinis, 16:08:34Z, session of cl-1.send.issues): #1124.
+- **Open for Dinis:** at the first visit, is the key kept straight away or after a press on "Keep it"? Without an answer v0.2.78 goes with the press.
+
 ## 2026-12-31 16:02Z
 - **v0.2.77, small, closed at 44371283** (work/r80, run 52995715604): two repairs for a persona in Google Drive (cl-1.send.drive 5ffe031b), 0090, 0089 (file.chosen, yes of Dinis 15:59:21Z, event cffb1dc6-d371-80e3-8ab6-733eeb9c621b). Waits for security, QA, the run, the receiving side of cl-1.observability, and the yes of Dinis.
 - **Dinis is offline for a while** (15:59:29Z). Asked at 16:00Z, one answer for all: release v0.2.77 when green; release v0.2.78 when green, with the new home page and billing on for everybody; create the two vaults for the lane.

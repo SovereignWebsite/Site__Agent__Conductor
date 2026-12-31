@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T15:36Z",
+ "checked_at": "2026-12-31T16:21Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -64,7 +64,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "v0.2.76: four branches with the conductor (check, contacts, patches, agent-keys); next #522 step 5",
+     "now": "#522 step 5 done (send-522-access 75b34aea7) and v0.2.76 four branches, with security and the conductor; waiting for answers",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -92,7 +92,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-31T15:00Z"
+     "updated": "2026-12-31T16:09Z"
     },
     {
      "name": "cl-1.send.design",
@@ -197,7 +197,7 @@
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "Browser tests with the policy of the pages as it is published: the whole set runs on the branch of v0.2.76",
+     "now": "One list of steps, for the bill of a person and for our count: first version, read by billing, observability and security",
      "waits_for_dinis": [
       {
        "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
@@ -236,7 +236,7 @@
        "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
       }
      ],
-     "updated": "2026-12-31T14:17Z"
+     "updated": "2026-12-31T16:02Z"
     },
     {
      "name": "cl-1.send.crm",
@@ -435,8 +435,8 @@
      "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases",
      "state": "works",
      "session": "session_018yvwtPhzQaLzDAx8G4aRGe",
-     "now": "v0.2.76, d5b7696b: yes. Waits for the release, then looks at it with the kept people",
-     "updated": "2026-12-31T15:21Z"
+     "now": "v0.2.76 is live and looked at: nothing lost. Next the round for v0.2.77",
+     "updated": "2026-12-31T15:58Z"
     },
     {
      "name": "cl-1.send.issues",
@@ -472,7 +472,7 @@
      "now": "Jobs made of steps, charged in full when they worked: a catalogue, a graph and a page to look at. Two patches wait for security",
      "waits_for_dinis": [
       {
-       "what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00",
+       "what": "the payment link at Stripe (its public address only), a few words beside £5.00",
        "since": "2026-12-31T12:13Z"
       },
       {
@@ -480,7 +480,7 @@
        "since": "2026-12-31T13:20Z"
       }
      ],
-     "updated": "2026-12-31T13:20Z"
+     "updated": "2026-12-31T15:31Z"
     },
     {
      "name": "cl-1.send.skill",
@@ -533,7 +533,7 @@
      "does": "Personas: how somebody gets one, sees it, shares its key, keeps it and moves it",
      "state": "works",
      "session": "session_018yvwtLbV9auNHccD4LaPfT",
-     "now": "0009 and 0010 for v0.2.76 are with security; 0008 is withdrawn",
+     "now": "v0.2.76 has my repairs; three patches for v0.2.77 handed in",
      "waits_for_dinis": [
       {
        "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
@@ -547,7 +547,7 @@
        "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
       }
      ],
-     "updated": "2026-12-31T15:01Z"
+     "updated": "2026-12-31T15:28Z"
     }
    ]
   },
