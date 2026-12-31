@@ -8,6 +8,17 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T16:24Z
+- **v0.2.77 is live and looked at, 16:23Z,** with all seven kept people, bruno and edda first, over tabs of v0.2.73, v0.2.74 and v0.2.76. Nothing is lost. /send/, /drive/, the user area, the privacy page and the versions open with no error. Not tried: a real Google account.
+- **The key on the new home page, send-design-278-key 8a2a73fe: not yet.** Three things touch what somebody has already; tests in work/0022.
+
+| Tried | What came of it |
+|---|---|
+| "Not here", in a persona with two keys | Both are deleted, after a question about one |
+| The home page opened, half a key here, the persona in Drive too | A card is made by the look alone: two numbers for one persona |
+| Two tabs, each with a key in memory, one given | The other gives a key that no persona holds |
+| Another name, before and after; "Not here" and "Make a new one"; a key from somebody | Good |
+
 ## 2026-12-31T16:19Z
 - **v0.2.77, send-277-join 44371283: yes.** Copies begun on v0.2.76 and v0.2.75: nothing lost; all 216 pages opened once. The new count of a chosen file, with its real code and waiting: once, alone, and nothing with the switch off, Do Not Track or Global Privacy Control, also when it is switched off in between. Not live yet when this was written.
 - **For v0.2.78:** send-277-whole of cl-1.send.drive, yes.

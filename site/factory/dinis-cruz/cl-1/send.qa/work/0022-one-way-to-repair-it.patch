@@ -1,0 +1,25 @@
+diff --git a/website/assets/app/your-key.mjs b/website/assets/app/your-key.mjs
+index 901c301a0e..2179304b99 100644
+--- a/website/assets/app/your-key.mjs
++++ b/website/assets/app/your-key.mjs
+@@ -18,7 +18,10 @@ const says = (text, kind = '') => status(at('k-says'), text, kind)
+ /** Whose key it is now: the persona of this tab, with its card, or the one in memory. null: none here. */
+ async function whose() {
+     const A = await import('./accounts.mjs'), a = A.current()
+-    if (a) { const api = await import('./api.js'), send = await api.loadApi(), k = await (await import('./swap.js')).mine(send); return { id: a.id, name: k.name, card: un(k.card) } }
++    if (a) {
++        const api = await import('./api.js'); await api.rebind(); (await import('./keystore.js')).reopen()          // another tab may have started this persona since the page was loaded: else its key is made outside of it, and given (#848)
++        if (a.drive && (await (await import('./identity-store.mjs')).keysIn(a.keys)).some(k => !k.until && !k.before && !(k.signingKey && k.card))) return null          // half a key, and the other half may lie in Drive: a look makes none
++        const send = await api.loadApi(), k = await (await import('./swap.js')).mine(send); return { id: a.id, name: k.name, card: un(k.card) } }
+     const f = globalThis.sendFirst; return f?.pending && f.card() ? { id: null, name: f.name(), card: f.card() } : null
+ }
+ async function draw() {
+@@ -86,7 +89,7 @@ async function no() {
+     if (!who) return
+     const A = await import('./accounts.mjs'), a = A.current()
+     if (a) {
+-        const more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await (await import('./identity-store.mjs')).contactsIn(a.keys)).length
++        const more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await (await import('./identity-store.mjs')).contactsIn(a.keys)).length || (await (await import('./identity-store.mjs')).keysIn(a.keys)).length > 1
+         if (more) return location.assign(`${LANG}/login/`)
+         if (!sure('Delete this key from this browser? If you gave it to somebody, what they send you with it opens nowhere any more.')) return
+         A.end(a.id); try { localStorage.setItem(DECLINED, '1') } catch { /* then for this page */ } globalThis.sendBar?.(null)

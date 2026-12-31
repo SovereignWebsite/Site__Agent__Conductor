@@ -34,6 +34,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0020-one-way-to-repair-it.patch | the same | 9511754d35a5fcbd915d01f0a8bf41fed64f7131f7774f8fb879dad2d8c7938f | Only a suggestion for cl-1.send.billing |
 | 0021-Back-from-the-card-stays-on-the-home-page.patch | send-design-278-home 5683ff40 | 6e87b6b1d92a5c993da36cf491122bfe9f8145792bc7b73e26638bc97cfd3d1e | The new home page: the back button of the browser goes from the card to the three choices, and the words stay; the card in Portuguese has no English sentence |
 | 0021-one-way-to-repair-it.patch | the same | 64847978722d76e570b6f629d1770db4a7c14cf34c498413ebddc0818880bbd2 | Only a suggestion for cl-1.send.design |
+| 0022-The-key-on-the-home-page-and-what-somebody-has-already.patch | send-design-278-key 8a2a73fe | 296b76959b35b3b25165463a73990ec930abe756d577b63016b7539472333f63 | The key on the home page: "Not here" never takes a second key; a look makes no card for half a key of a persona in Drive; in two tabs no key is given that no persona holds |
+| 0022-one-way-to-repair-it.patch | the same | e6d26ed04524744f14dfa03124a1aba96027f2ebd9c7331b7e596c53a0110651 | Only a suggestion for cl-1.send.persona |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -92,3 +94,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0020, tried here:** its four tests fail without the repair; with it test_usage passes, 16 of 16.
 
 **0021, tried here:** both tests fail without the repair; with it test_make 6 of 6 and test_home 103 of 103.
+
+**0022, tried here:** the three tests fail without the repair; with it test_your_key 11 of 11.
