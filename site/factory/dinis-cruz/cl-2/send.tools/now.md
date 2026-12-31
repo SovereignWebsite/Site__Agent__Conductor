@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T22:12Z
+- **Two blocking questions for Dinis are on #531:** which drawings go on the tool, and if a sign on a wall may open without an end. cl-2.security is asked the second one, for its queue. For v0.2.84 or later
+- **Next:** nothing until the answers. The passphrase only if Dinis wants more of this kind, and the star chart not now
+
 ## 2026-12-31T22:10Z
 - **#531, the password in the look of its place:** a Wi-Fi sign, a door and a safe, where the drawing is the message. A page to click, three real pictures and a patch for v0.2.79 are in pull request 1255 of Issues__Send. The live /open/ opens them already
 - **Dinis chooses** which go on the tool. Then security reads the patch, and the one who leads the release takes it in
