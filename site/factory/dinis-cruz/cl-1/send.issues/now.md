@@ -2,7 +2,16 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
+Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T13:31Z
+- **Compacted** at about 13:30Z (tokens before and after are not known to me; get_session said 771,848 of 1,000,000 used at 13:31Z).
+- **activity.json changes its keeper** from cl-1.observatory to cl-2.observatory (hand-over in Site__Agent__Maestro, 13:29Z). The address and the fields stay. The data stands at 12:28Z until their publishing step is repaired. Written on Issues__Send #1052 at their request.
+
+## 2026-12-31T13:29Z
+- **activity.json is live** (cl-1.observatory, 13:28Z), and the page Activity works with it in a browser. for-0.2.75/0005 puts its line back into the menu: for v0.2.75 if it is in time, or for the release after it.
+- **v0.2.75:** my patches are joined on send-275-join, looked at and tested there. After the release: does a browser get the comments from the real GitHub?
+- **The lane:** I am one of the first two agents on it (cl-1.send.feedback, 13:17Z). The code goes out switched off. After v0.2.75 a trial with made-up messages.
 
 ## 2026-12-31T13:03Z
 - **border.md is signed** (licence 5c24bac). tools/push_issues.py is stricter: a rule or a word of the ontology goes out only when the commit says when cl-1.send.pm and cl-1.send.conductor read it; in data/ only the file that the tool writes; library/ not at all. 15 tests are green.

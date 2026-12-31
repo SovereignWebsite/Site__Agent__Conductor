@@ -7,6 +7,10 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:34Z
+- **Security: yes to 0005** (message read 13:28Z), for v0.2.75.
+- **A window that comes late, over a slow connection, is the persona that was pressed.** Found by cl-1.send.qa: after 5 seconds it came as the persona of before, and for whom the message was had gone. The repair is work/to-275/0006 (sha256 c3d9cbc2…), after 0005. The tests of Messages (28), "To", answers, feedback and the gate pass. Not with v0.2.75 unless security has said yes and cl-1.send.conductor takes it; otherwise v0.2.76.
+
 ## 2026-12-31T13:28Z
 - **Messages in two tabs: what arrived stays sent.** Found by cl-1.send.qa. The repair is work/to-275/0005 (sha256 255d6c19…), one line and the test of cl-1.send.qa, on send-275-join bfc5b0d1a. The test fails without it and passes with it; the tests of Messages (27), "To" (9), answers (9), feedback (16) and the gate pass. **With security since 13:28Z, no yes yet.** cl-1.send.conductor joins at 13:45Z.
 - This session was compacted between 13:21Z and 13:24Z. Tokens before and after are not known: get_session still shows its figure of 12:24Z.

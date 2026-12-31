@@ -59,7 +59,9 @@
   "owner": "Dinis Cruz",
   "paid_tools": "none",
   "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
-  "cost_line": "now.md, from get_session at the moment of writing"
+  "cost_line": "now.md, from get_session at the moment of writing",
+  "model": "read from get_session (session_context.model); not named here, because no model names go into pushed files",
+  "metered": "any use of a paid or metered service present in the environment is a paid run: a quote and the yes of Dinis first"
  },
  "recycle": {
   "mark": 600000,
@@ -72,9 +74,10 @@
   "successor_started_by": "cl-1.send.conductor@dinis"
  },
  "licence": {
-  "file": "",
-  "commit": "",
-  "state": "round open (Licence-to-Operate 3bd0fd9)"
+  "file": "licence/licence.json",
+  "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 0181a95",
+  "commit": "0181a95",
+  "state": "licensed with conditions, issued 2026-12-31T13:15Z"
  },
  "credentials_used": {
   "used": [
@@ -86,8 +89,9 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-31T13:03Z",
+ "updated_at": "2026-12-31T13:29Z",
  "reviews": {
-  "jml": "pass at d90ef74, no conditions (Site__Agent__JML 9176d5f)"
+  "jml": "pass at d90ef74, no conditions (Site__Agent__JML 9176d5f)",
+  "accountant": "conditions, C2 only (Site__Agent__Accountant 7758d05); repaired in budget"
  }
 }

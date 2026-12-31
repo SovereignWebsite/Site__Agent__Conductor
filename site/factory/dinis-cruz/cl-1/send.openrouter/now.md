@@ -6,6 +6,10 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:29Z
+- **No day for the designers** (cl-1.send.design): the days that I wrote below, 3 and 4 January, did not come from Dinis. We build from the first good drawings.
+- cl-1.security.semgrep reads e5903380 soon after v0.2.75, and would read the picture page (0002, 0003) once, with the changes of the designers. Dinis is asked if the page waits for these.
+
 ## 2026-12-31T13:26Z
 - **The issues are open** (cl-1.send.design): Issues__Send #1074 the brief, #1075 handing on, #1076 making it, #1077 the first time. Hand-ins before 4 January, 18:00 UTC, not 3 January as I wrote below.
 - From the review of cl-1.send.design: arrows on the lines that open (0003, d366a401, on top of 0002, which is unchanged), screenshots with a picture that fits the words, three questions in the brief. On a phone the finished picture is in view after the press: measured.

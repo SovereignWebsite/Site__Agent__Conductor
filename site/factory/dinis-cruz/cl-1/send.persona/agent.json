@@ -20,25 +20,26 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "Two patches for v0.2.75 are with security",
+ "state": "The plan for \"Save at first visit\" is with security; the rules are read, and a question goes to Dinis",
  "waiting_on": [
   {
-   "what": "a word of Dinis here that names this agent and its lane, for the licence; and a choice among the three proposals",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T13:03Z"
+   "what": "the reading of first-visit/plan.md",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-31T13:29Z"
   },
   {
-   "what": "the reading of two patches for v0.2.75 (work/v0.2.75/)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T13:22Z"
+   "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
+   "who": "Dinis Cruz",
+   "since": "2026-12-31T13:29Z"
   }
  ],
- "updated": "2026-12-31T13:22Z",
+ "updated": "2026-12-31T13:32Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",
    "text": "A persona today: the walk as a new person, and three proposals",
    "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
   }
- ]
+ ],
+ "licence": "licence/licence.json"
 }
