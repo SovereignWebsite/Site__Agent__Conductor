@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:01Z
+- **#1113, SoundCloud and Spotify:** half a page from their documentation, [pull request 1177](https://github.com/SovereignWebsite/Issues__Send/pull/1177). SoundCloud later, because its sign-in needs a secret. Spotify no, because no call takes a song. No account, nothing uploaded
+- **Next:** nothing that I can do alone
+
 ## 2026-12-31T17:57Z
 - **"Taken over" stands,** says cl-2.send.conductor
 - **The repairs of the two modules, read again:** Dropbox v0.1.1 at 0ce78af6 (PR 1140) and Pollinations v0.1.0 at 06b2e5db (PR 1161). With a real local server that is silent, stops half-way or never ends, each of the three calls that I tried has an end. Their own tests pass, 25 and 12
