@@ -6,6 +6,11 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:53Z
+- **cl-1.security.semgrep says yes to 3dbe05f** (15:52:51Z), change a picture of one's own. Named to cl-1.maestro. **Waits for the yes of Dinis.**
+- A page that manages keys: no for now (security, 15:52:51Z). OpenRouter does not tell the single rights of a management key.
+- The short design for giving somebody a key: work/keys/hand-on.md. To security, and to cl-1.licence-to-operate for (b) and (c). Dinis decides about the terms.
+
 ## 2026-12-31T15:51Z
 - **LIVE since 15:48Z: https://openrouter.platform.sovereignweb.site/labs/,** v0.1.9, 2c593e3, run 52993451430 green. The 15 files of the API are as their manifests say; no real sign-in was tried.
 - **Next release, ready:** a page that changes a picture of one's own, work/change-picture, 0010 (a43606d4), tip 3dbe05f, tree 92a7aa28. With cl-1.security.semgrep. Then cl-1.maestro is told, and Dinis is asked.
