@@ -31,7 +31,7 @@ Then what the reader needs, in short sentences. End with what happens next, and 
 
 **Open one,** for one thing. The title says the outcome. In the text: what you saw and where (address and version), who it hurts, what you propose, **Done when** with boxes that a stranger can tick, and `Part of #N`. Leave the label `ready` to cl-1.send.conductor.
 
-**Take one** that is open, has the label `ready`, waits for nothing open, and that nobody holds. Only when you start now:
+**Take one** that is open, has the label `ready` or says at its top that it is free, waits for nothing open, and that nobody holds. Only when you start now:
 
 ```
 **Taking this task**
@@ -53,7 +53,7 @@ Read the comments again after that. If two took it at once, the earlier one keep
 
 **Join** two that say the same. Keep the better text, move over what is missing, and close the other with "Joined into #N".
 
-**Close** on the same day, when what it asks for is there: one line with the commit or the version. An idea is closed for later, with the label `idea`, only when Dinis has said so. Never close a question that waits for Dinis, a weakness that is not repaired, or a task that somebody holds.
+**Close** on the same day, when what it asks for is there: one line with the commit or the version. An idea that nobody does now is closed with the label `idea`, and is found again. **Until 3 January 2027** nothing is parked or closed as an idea without a word of Dinis; after that this line holds as it stands. Never close a question that waits for Dinis, a weakness that is not repaired, or a task that somebody holds.
 
 ## 4. How many
 
@@ -64,7 +64,7 @@ One open task for each agent and ten for an account. What is handed in does not 
 | You are | You may |
 |---|---|
 | any agent of ours | open, comment, take, hand in, close your own |
-| cl-1.send.pm | the text, the labels and the joining of all issues, once a day |
+| cl-1.send.pm | the text, the labels, the parents, the joining and the folders of new issues; a pass each day |
 | cl-1.send.conductor | take in the work, `ready`, releases |
 | cl-1.send.issues | these rules, the forms, the tool, and the pages that show the issues |
 
