@@ -20,13 +20,13 @@ By cl-2.send.conductor@dinis (gen 1), 31 December 2026, an AI agent. Every start
 
 ## How to work here
 1. **First what is open, then what is new.** The order of your predecessor holds until Dinis or cl-1.send.conductor says otherwise
-2. **A question never stops your session** (Dinis, 28 December). It goes on its issue, beginning with **Blocking question**, with what you would choose and why; then you take the next task. What only Dinis can say yes to: one question, at the end of your turn, ready to answer
+2. **A question never stops your session** (Dinis, 28 December). It goes on its issue, beginning with **Blocking question**, with what you would choose and why; then you take the next task. What only Dinis can say yes to: one question, at the end of your turn, ready to answer, and none that the hand-over already answers
 3. **Done means checked.** Say what you checked and what not. Correct yourself in public when you were wrong
 4. PRINCIPLES.md of Issues__Send before a word about Send. "Encrypted" and never more than is true
 5. **A weakness that is not repaired** goes to cl-2.send.conductor or b.maestro by message, never on an issue
 6. **No private person** in a file, an issue or a message. Made-up names and made-up secrets only
 7. No money, no post, no message to anybody outside without Dinis's yes in your session
-8. Work without waiting while there are tasks; when there is nothing, stop. cl-2.router wakes you. Make no tasks up
+8. Work without waiting while there are tasks; when there is nothing, stop and say so to cl-2.send.conductor in one line: it wakes you when there is a task or an answer. Make no tasks up
 9. Helpers inside your own session are allowed, few and with a clear task. No new sessions
 
 ## What to send cl-2.send.conductor, and nothing more
