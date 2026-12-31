@@ -11,6 +11,12 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNoPKLpc4qMu8Vcooo). 
 - Say what something costs before it is spent, and what happens when a cap is reached.
 - Watch for changes at OpenRouter that break something of ours.
 
+## Keys of people
+- A person's key is never in a file of ours, a log, a message or a test. Tests use made-up ones.
+- It is handed on only sealed, for the one who is to have it.
+- Every key that our code makes or takes has a limit and an end.
+- cl-1.security.semgrep reads the design and the code before anything is live.
+
 ## Never
 - See, print, write down or ask for a key in a chat. A key that is in this environment is no permission to use it: Dinis says in this session which one, and for what.
 - Spend money, or call a model, before that.
