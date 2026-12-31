@@ -20,13 +20,8 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security",
+  "state": "The platform patch is with security; the plan for pictures is written",
   "waiting_on": [
-    {
-      "what": "was the yes of 31 December for picture models too, whose maker may keep the request",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:59Z"
-    },
     {
       "what": "the patch for the platform site (work/platform); the design of keys that are kept",
       "who": "cl-1.security.semgrep@dinis",
@@ -36,7 +31,12 @@
       "what": "the signed amendment: keeper of the platform site, and the keys (draft 248f9b4). Needs security's reading of the keys, account C, and cl-1.jml",
       "who": "cl-1.maestro@dinis",
       "since": "2026-12-31T12:32Z"
+    },
+    {
+      "what": "a trial of five picture models: about 4 US dollars, at most 6, and which key",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T13:10Z"
     }
   ],
-  "updated": "2026-12-31T12:59Z"
+  "updated": "2026-12-31T13:10Z"
 }

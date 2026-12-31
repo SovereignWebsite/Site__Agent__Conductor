@@ -39,7 +39,7 @@ OpenRouter lists 67 on 31 December 2026, 12:31Z. The newsroom compared all ten t
 
 Newer ones came after it (Nano Banana 3, GPT Image 2.6) and were not compared yet. That needs a small trial, with a quote first.
 
-**Not the same promise as for words.** For chat we offer only providers that keep nothing. By OpenRouter's public list that holds for 8 of the 67 (4 of Microsoft, 4 of Krea). The six of Google may keep a picture's request to look for abuse, and those of OpenAI are not on the list at all. **Open:** Dinis answered "yes but it should be api/v0/v0/1/v0.1.0 [...]" to my question (31 December 2026), and that yes may be for the folders alone. Dinis is asked again. Until then no request goes to a provider that may keep it. If it is yes: with a clear notice, and the price before each picture.
+**Not the same promise as for words.** For chat we offer only providers that keep nothing. By OpenRouter's public list that holds for 8 of the 67 (4 of Microsoft, 4 of Krea). The six of Google may keep a picture's request to look for abuse, and those of OpenAI are not on the list at all. **Dinis said yes** (31 December 2026: "Yes, images too"), with a clear notice and the price before each picture. The plan: [work/pictures](../pictures/README.md).
 
 ## Where a picture goes
 Made in the browser, then the person's: a vault, a file in a picture, or for one person's key, with what Send has. Kept with it: the model, the words that were asked, the cost, the day. Never a key.
