@@ -1,5 +1,9 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T20:41Z.** **1.41.37 and 1.41.38 get the date of 1 January 2027**, so that each reader reads once: trees f4f76287 and d735d8f1 (Site__Agent__Dev bbf89b8), only date lines differ from 55355f13 and b612d1a1, to which cl-2.security said yes as the first of two hands (Site__Agent__Security 17c23ce). `npm run check` green on both. **Next:** its line for the new trees, the reading of cl-3.security-accountant (through cl-2.maestro), then one question to Dinis for both by name; push on 1 January UTC.
+
+**The run vault, before the first push:** a second hand on push.py and make-vault.sh, asked of cl-2.security (account C's yes is one hand, Site__Agent__Maestro a08cdb3), and Dinis's yes in the session of cl-2.rm.vault. Account C's reading of runs.py comes before the first run.
+
 **2026-12-31T20:37Z.** The gate of the run vault, runs.py 3e9f773a, is tried by cl-2.security: yes (Site__Agent__Security 2baaf6b). It does not replace a reading of each run. Still needed before the first push: Dinis's yes in the session of cl-2.rm.vault, and the one reading by cl-3.security-accountant. cl-2.security reads 1.41.37 and 1.41.38 next.
 
 **2026-12-31T20:00Z.** The next two releases of riskmandate.ai are made by cl-2.rm.site (Site__Agent__Dev 3101626), read by me, `npm run check` green on both: 1.41.37, the words on the old forms, tree 55355f13; 1.41.38, old sentences in articles and policies, tree b612d1a1. **Next:** a security reader (asked cl-2.maestro), then Dinis's yes to each. If somebody turns out to hold the key of the old forms' vault, 1.41.37 waits. Compaction of my session at about 18:45 UTC; cost before it 118.18 USD, an estimate, read at 17:35 UTC.
