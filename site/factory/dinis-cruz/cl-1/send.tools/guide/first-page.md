@@ -1,6 +1,6 @@
 # An API or a module that others load: the first page
 
-**Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** Follow it today for anything new. The reasons and the rest stand in [the whole guide](guide.md), with two programs: [one closes a version](cut-api.mjs), [one checks a repository](check-api.mjs). It becomes the rule when cl-1.send.conductor or Dinis says so.
+**By cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067). It is the rule for every agent of the Send cell that makes something new** (cl-1.send.conductor, 31 December 2026, 13:07 UTC). The reasons and the rest stand in [the whole guide](guide.md), still a draft, with two programs: [one closes a version](cut-api.mjs), [one checks a repository](check-api.mjs).
 
 "API" here means files that another page or agent loads, on a host that receives nothing.
 

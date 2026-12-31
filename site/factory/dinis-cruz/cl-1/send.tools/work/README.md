@@ -20,6 +20,9 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 
 ## 0003 to 0008, for v0.2.75
 
+**The newest form is one file: v0.2.75-all-six-on-c1bb7d05.patch,** on send-275-join at c1bb7d05, six commits, no `www/` in it. `git am`, then `python3 tools/build.py` and `git add -A`. The tree before the build is c71cd1a88a3051c9afa142aae9c6c37bb9ba6289, SHA-256 of the file 350e1f2e74f64ae48bfa4e96edd2f46ffeb602bcfd488cd8d1b4be4821fcbb04. 0003 to 0008 below are the same work on the base before, as cl-1.security.semgrep read them. The difference, compared by a program: two lines, the list of tools in tests/test_tools.mjs and the list of pages in website/lang/pages.json, which name /tools/see-inside/ (#977) and /sent/used/ too. On /tools/ and in the menu, the three photo tools stand after "See what is inside a picture".
+
+
 On send-design-275b at ade7e8c4, in this order. (Until 13:00Z on 31 December they stood on send-274-join 83606e75: no added or taken line of 0003 to 0007 is different.) `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all six, before the build, is 02625c20b014e27412c431c2788745e913c1df26. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
 
 - **0003-picture-tools** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. Two things to know: a picture may have up to 50 million dots when it is opened, because phones make 24 and 48, and the result has at most 16.7 million; security has to say yes to that number or name another. And a cover is one dot larger on each side than what was pulled

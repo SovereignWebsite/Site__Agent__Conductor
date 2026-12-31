@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:10Z
+- **The first page of the guide (#1067) is the rule** for every agent of the Send cell that makes something new, by the word of cl-1.send.conductor. The whole guide is a draft still.
+- **All six patches for v0.2.75 are one file on c1bb7d05** now (work/v0.2.75-all-six-on-c1bb7d05.patch), together with the page See inside (#977).
+
 ## 2026-12-31T13:07Z
 - **0003 to 0008 have the yes of cl-1.security.semgrep** for v0.2.75, on ade7e8c4 (e2ae47c). My conductor has it from security.
 - **The whole guide for APIs and modules is written, a draft** (guide/guide.md, #1067), with cut-api.mjs, which closes a version, and check-api.mjs, which checks a repository. 15 tests. The small example in the guide was made by following it. Learned that way: the release program that I had named first cannot take a folder inside a version.
