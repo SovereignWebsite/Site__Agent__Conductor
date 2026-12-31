@@ -1,23 +1,18 @@
 diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-index 87f1215e..d7c95e94 100644
+index d7c95e94..41050e8c 100644
 --- a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
 +++ b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-@@ -311,7 +311,17 @@
+@@ -316,12 +316,7 @@
    {
     "agent": "cl-1.send.openrouter",
     "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
--   "text": "Since 31 December: A trial of five picture models: may we run it? Our advice: yes. Without it the page starts with the two that the newsroom compared in October. What it unlocks: Which models the picture page recommends. The words: \"Yes, run the image trial.\""
-+   "text": "Since 31 December: Two screenshots for the guide to an OpenRouter key: its window where one says yes to a key, and its page for buying credit, without private details. Only somebody with an account can take them. What it unlocks: The guide shows these two steps too. The words: \"Here are the two screenshots.\""
-+  },
-+  {
-+   "agent": "cl-1.send.openrouter",
-+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-+   "text": "Since 31 December: Does \"api/v0/v0/1/v0.1.0\" mean api/v0/v0.1/v0.1.0/? It is built that way. What it unlocks: The address stays as it is. The words: \"Yes, that is what I meant.\""
-+  },
-+  {
-+   "agent": "cl-1.send.openrouter",
-+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-+   "text": "Since 31 December: A subdomain for counting pictures and people on openrouter.platform.sovereignweb.site? What it unlocks: The counting on that site. The words: \"Yes, a subdomain for the counting.\""
+-   "text": "Since 31 December: Does \"api/v0/v0/1/v0.1.0\" mean api/v0/v0.1/v0.1.0/? It is built that way. What it unlocks: The address stays as it is. The words: \"Yes, that is what I meant.\""
+-  },
+-  {
+-   "agent": "cl-1.send.openrouter",
+-   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
+-   "text": "Since 31 December: A subdomain for counting pictures and people on openrouter.platform.sovereignweb.site? What it unlocks: The counting on that site. The words: \"Yes, a subdomain for the counting.\""
++   "text": "Since 31 December: A subdomain for counting pictures and people on openrouter.platform.sovereignweb.site? Our advice: yes, one of its own, such as count.openrouter.platform.sovereignweb.site. It records only the step, the kind of picture and the model, with a random code for 30 days, never words, keys or pictures. Security reads the design first. It can wait until the first release. What it unlocks: The counting on that site. The words: \"Yes, a subdomain for the counting.\""
    },
    {
     "agent": "cl-1.send.drive",

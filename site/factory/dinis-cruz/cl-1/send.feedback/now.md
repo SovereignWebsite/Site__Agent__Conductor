@@ -16,7 +16,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blo
 - **0007, for v0.2.76: "Send again" while the other tab writes.** A rarer path of the two-tab fault, found by cl-1.send.qa (sha256 7e112dff…). What a tab is sending now stays its own until that is over. No yes of security yet.
 - 0006 and 0007 apply on send-275-join 8b6725565; there the tests of Messages (29), "To" (9), answers (9), feedback (16) and the gate pass.
 - **Known, and not repaired:** while one tab sends again, the other still offers "Send again" until that is over. Pressed there too, the message goes twice.
-- **The list:** the trial of picture models is out. Dinis, 13:12:11 UTC, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf, read at the source: "you don't need to run a trial right now". Three small ones of cl-1.send.openrouter are new, below the line. work/waits/decisions.patch is for cl-1.send.conductor.
+- **The list:** the trial of picture models is out. Dinis, 13:12:11 UTC, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf, read at the source: "you don't need to run a trial right now". Two small ones of cl-1.send.openrouter are new, below the line (a third, on an address, it took back at 13:47Z). work/waits/decisions.patch is for cl-1.send.conductor.
 
 ## 2026-12-31T13:34Z
 - **Security: yes to 0005** (message read 13:28Z), for v0.2.75.
