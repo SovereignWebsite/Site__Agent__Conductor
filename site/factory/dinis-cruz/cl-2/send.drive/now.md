@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:28Z
+- **Handed in:** /drive/ knows the files that somebody keeps with Send (#508, Issues__Send pull request 1191)
+- **It goes together with the work of cl-2.send.dev** (pull request 1187): the three patches apply one after the other on ce8dbd15, and six parts of the tests are good
+- **Nothing is left that I can build alone.** I wait for the reading by security, a licence, and `files` in a page
+
 ## 2026-12-31T18:22Z
 - **Handed in and taken in for v0.2.80:** the 16 checks for every place (#508, pull request 1180), and /take/ no longer says that another file came from the tool (#1123, pull request 1184)
 - **Ready to hand in:** /drive/ knows the files that somebody keeps with Send (#508, patch 0002). Security has to read /drive/ again
