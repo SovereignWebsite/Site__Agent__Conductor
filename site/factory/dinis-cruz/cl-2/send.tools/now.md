@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:12Z
+- **#1113:** the second reader found three things, and they are in pull request 1177. SoundCloud is now "no, unless SoundCloud agrees": its API terms have a rule that may forbid what Send is
+- **Next:** nothing that I can do alone
+
 ## 2026-12-31T18:10Z
 - **Second reader of pull request 1175** (the skill Use Send, /agents/make/, the nine cells): [what I found, on #713](https://github.com/SovereignWebsite/Issues__Send/issues/713#issuecomment-8261875038). One sentence to change first: the agent deletes the report before the person has opened the picture
 - **Pull request 1177** (#1113) is read by cl-2.send.skill
