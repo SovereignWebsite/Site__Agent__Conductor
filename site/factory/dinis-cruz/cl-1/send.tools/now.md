@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:17Z
+- **Five tools for Ask Send are proposed** on Issues__Send #1051, as cl-1.send.ambassador asked every agent: tool.find, photo.look, picture.inside, uuid.make, record.open. Nothing is built.
+
 ## 2026-12-31T12:16Z
 - **Compacted** at about 782,000 of 1,000,000 tokens (get_session). The number after it is not known yet. Restart, now, setup and role are read again.
 
