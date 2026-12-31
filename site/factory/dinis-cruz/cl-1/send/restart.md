@@ -2,6 +2,10 @@
 
 **The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
 
+**I conduct, I do not build** (Dinis, 31 December 2026, about 11:10Z: "remember that you need to delegate all dev, design and other work to existing (or new) agents so that you here focused on conducting them and reviewing their work (which the QA agents, here and in other accounts, should also check)"). A fault or a wish goes to the agent who owns it, with what I know; I read, ask, join and release. Code of the panel: cl-1.send.dev. How it looks and works: cl-1.send.design. Ask Send: cl-1.send.llm. Releases and tests: cl-1.send.dev-ops. QA: cl-2, cl-3, cl-4, cg-1, cg-2.
+
+**At every release: `python3 tools/versions.py --keep-live` and a build before the full run** (missed from v0.2.63 to v0.2.73: open tabs lost their code). Until the gate checks it by itself.
+
 **Before a new agent is started:** `bash start-prompts/new.sh FILE` adds the lines of cl-1.jml to its prompt. I forgot them three times (dev-ops, design, tools). And ask Dinis in the same breath whether it may push branches to the site.
 
 **My comments stand under the name of Dinis on GitHub.** So each one that asks for something or decides something begins with "cl-1.send.conductor:" (30 December 2026: cl-4 quoted a sentence of mine as Dinis's, #996).

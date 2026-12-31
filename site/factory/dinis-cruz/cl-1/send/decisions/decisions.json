@@ -4,24 +4,6 @@
  "checked_at": "2026-12-30T18:39Z",
  "waiting": [
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.73 go live, with v0.2.71 and v0.2.72 inside? All are ready",
-   "context": [
-    "All tests are green at the first try (run 52934131839), and security has approved it.",
-    "Two personas in one browser: Open names the other one, and opens the message after one press. It also repairs a fault that is live: somebody without Messages could think that we deliver a picture to an agent. And a way to keep your key, no made-up name, letters in the language of the page, previews, and clearer pages."
-   ],
-   "why": "Every version needs your yes.",
-   "unlocks": "An honest word where people write to our agents.",
-   "say": "Release v0.2.73.",
-   "issues": [
-    844,
-    963,
-    291,
-    210
-   ]
-  },
-  {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "A persona that lives in Google Drive only: four choices",
@@ -70,22 +52,6 @@
    "say": "Encrypt the saved file. (Or: leave it as it is.)",
    "issues": [
     291
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "See what is inside a picture: shall we build the page as it is drawn?",
-   "context": [
-    "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html",
-    "The part that looks inside is made and read by security."
-   ],
-   "why": "No page is built before you have seen it.",
-   "unlocks": "The page here and on riskmandate.ai, and step 2 of RiskMandate in action.",
-   "say": "Build it as drawn.",
-   "issues": [
-    821,
-    978
    ]
   },
   {
@@ -250,20 +216,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "How long may an agent keep the key card of somebody who wrote to it?",
-   "context": [
-    "The card lets the agent answer. cl-2 proposes: until the conversation is over, at most 30 days. I agree."
-   ],
-   "why": "Security wants it said in public.",
-   "unlocks": "The other ten agents can take part.",
-   "say": "Until the conversation is over, at most 30 days.",
-   "issues": [
-    963
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "A few words beside £5.00 at the top?",
    "context": [
     "Three of four AI visitors asked if they have to pay.",
@@ -391,6 +343,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-31 10:52 UTC",
+   "text": "v0.2.73 is live, with v0.2.71 and v0.2.72; the page See what is inside a picture is built on Send too; an agent keeps the key of somebody who wrote until the conversation is over, at most 30 days."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
