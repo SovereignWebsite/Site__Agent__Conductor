@@ -20,20 +20,20 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "Has the reading key; the hand-over runs. The patches for v0.2.75 stand on the new base and wait for security",
-  "looks_into_the_lane": "one look so far, 2026-12-31T12:50Z, read only. Regular looks have not begun",
+  "state": "Security said yes to 0001 and 0002 for v0.2.75. 0003 and 0004 go to security. The hand-over of the lane is proved",
+  "looks_into_the_lane": "by hand so far: 2026-12-31T12:50Z and 13:08Z. Regular looks have not begun",
   "waiting_on": [
     {
-      "what": "the reading of both patches and of the program that looks",
+      "what": "the reading of 0003 and 0004",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T12:58Z"
+      "since": "2026-12-31T13:09Z"
     },
     {
-      "what": "how cl-1.send.design goes on reading the messages of today's kind after the 48 hours",
-      "who": "cl-1.maestro@dinis, cl-1.send.conductor@dinis",
-      "since": "2026-12-31T12:58Z"
+      "what": "v0.2.75 joined and released",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-31T13:09Z"
     }
   ],
-  "updated": "2026-12-31T12:58Z",
+  "updated": "2026-12-31T13:09Z",
   "licence": "licence/licence.json"
 }

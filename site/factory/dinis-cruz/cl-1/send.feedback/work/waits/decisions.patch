@@ -1,5 +1,5 @@
 diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/build.py b/site/factory/dinis-cruz/cl-1/send/decisions/build.py
-index be5d750a..5a0135e6 100644
+index be5d750a..5ba5a294 100644
 --- a/site/factory/dinis-cruz/cl-1/send/decisions/build.py
 +++ b/site/factory/dinis-cruz/cl-1/send/decisions/build.py
 @@ -7,13 +7,14 @@ head = open(os.path.join(HERE, "..", "workflow", "index.html"), encoding="utf-8"
@@ -14,49 +14,36 @@ index be5d750a..5a0135e6 100644
      return f'''<section aria-labelledby="h{k}">
  <h2 id="h{k}"><span class="n">{k}</span>{e(w["title"])}</h2>
 -<p class="who">{e(w["agent"])}</p>
-+<p class="who">{e(w["agent"])}{f', since {int(w["since"][8:10])} {MONTHS[int(w["since"][5:7]) - 1]}' if w.get("since") else ""}{", with " + e(", ".join(w["also"])) if w.get("also") else ""}</p>
++<p class="who">{e(w["agent"])}{f', since {int(w["since"][8:10])} {MONTHS[int(w["since"][5:7]) - 1]}' if w.get("since") else ""}{", with " + e(", ".join(w["also"])) if w.get("also") else ""}. {"An answer on the page counts." if w.get("counts") is True and not w.get("about") else "An answer on the page is a note: say it in the session too."}</p>
  <ul>{"".join(f"<li>{e(c)}</li>" for c in w["context"])}</ul>
  <p><strong>Why you:</strong> {e(w["why"])}<br><strong>What it unlocks:</strong> {e(w["unlocks"])}</p>
  {say}
 diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-index 5f75051a..361dcb80 100644
+index 5f75051a..f63fc407 100644
 --- a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
 +++ b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-@@ -4,27 +4,33 @@
+@@ -3,28 +3,14 @@
+  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
   "checked_at": "2026-12-31T12:54Z",
   "waiting": [
-   {
+-  {
 -   "agent": "cl-1.send.drive",
 -   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "title": "A persona that lives in Google Drive only: four choices",
-+   "agent": "cl-1.send.dev-ops",
-+   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-+   "title": "Does an answer on this page count as your instruction?",
-+   "since": "2026-12-30",
-+   "also": [
-+    "cl-1.send.feedback"
-+   ],
-    "context": [
+-   "context": [
 -    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
 -    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
 -    "C: after an hour the tab locks, and one press opens it again.",
 -    "D: each new window asks to sign in, also when a tool opens Send."
-+    "Not for a release, money, writing to people outside, a new vault or an access key: there the agent asks in its own session too.",
-+    "It counts only when it is signed by a browser that you called yours, and only for the question that stood on the page.",
-+    "cl-1.security.semgrep agrees with these limits."
-    ],
+-   ],
 -   "why": "It changes what we promise about where the keys are.",
 -   "unlocks": "The persona in Drive, first for you alone.",
 -   "say": "Yes to A, B, C and D.",
-+   "why": "Only you can say what counts as your word.",
-+   "unlocks": "Most questions below can be answered here, with no visit to a session.",
-+   "say": "Yes, with those limits.",
-    "issues": [
+-   "issues": [
 -    605,
 -    866
-+    963
-    ]
-   },
+-   ]
+-  },
    {
     "agent": "cl-1.send.conductor",
     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -68,10 +55,14 @@ index 5f75051a..361dcb80 100644
     "context": [
      "From your film of this afternoon: the navigation stays at the top (Home, Inbox, Files, People, Your key, Badges, Settings), with an icon for you and a list of what you did.",
      "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
-@@ -39,39 +45,74 @@
+@@ -37,41 +23,81 @@
+     965,
+     844,
      967
-    ]
-   },
+-   ]
++   ],
++   "counts": true
++  },
 +  {
 +   "agent": "cl-1.send.billing",
 +   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
@@ -90,8 +81,10 @@ index 5f75051a..361dcb80 100644
 +   "say": "Here is the link: ...",
 +   "issues": [
 +    82
-+   ]
-+  },
++   ],
++   "counts": false,
++   "about": "money"
+   },
    {
     "agent": "cl-1.send.conductor",
     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
@@ -117,10 +110,12 @@ index 5f75051a..361dcb80 100644
 +   "say": "Build both. (Or: change this first: ...)",
     "issues": [
 -    291
+-   ]
 +    936,
 +    510,
 +    842
-    ]
++   ],
++   "counts": true
    },
    {
 -   "agent": "cl-1.send.design",
@@ -144,10 +139,12 @@ index 5f75051a..361dcb80 100644
 +   "say": "Those three. (Or your own choice.)",
     "issues": [
 -    848
+-   ]
 +    895,
 +    896,
 +    897
-    ]
++   ],
++   "counts": true
    },
    {
     "agent": "cl-1.send.conductor",
@@ -158,61 +155,128 @@ index 5f75051a..361dcb80 100644
     "context": [
      "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
      "Visitors played by our agents on 28 December stopped there. On 30 December three of four took Google Drive away again by themselves.",
-@@ -86,59 +127,49 @@
-    ]
-   },
-   {
--   "agent": "cl-1.send.skill",
--   "session": "session_018yvwtQXVACgm5564kVGgks",
--   "title": "The picture skill: may the first push go out?",
--   "context": [
--    "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
--    "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
--    "Before it, in the settings of that repository: Environments, github-pages, deploy from dev only.",
--    "The address after it: send-as-picture.skill.send.sgit.ai, as you asked on 30 December."
--   ],
--   "why": "Readers of the article find an empty repository today.",
--   "unlocks": "The other accounts can test the skill.",
--   "say": "Setting done, push it.",
--   "issues": []
--  },
--  {
--   "agent": "cl-1.send.billing",
--   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
--   "title": "The payment link at Stripe, £5",
+@@ -83,12 +109,75 @@
+    "issues": [
+     936,
+     749
+-   ]
++   ],
++   "counts": true
++  },
++  {
 +   "agent": "cl-1.send.drive",
 +   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 +   "title": "A persona that lives in Google Drive only: four choices",
 +   "since": "2026-12-30",
 +   "also": [],
-    "context": [
--    "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
--    "I need only the address that begins with https://buy.stripe.com/ , never a key.",
--    "v0.2.59 is live, so you can make it now."
++   "context": [
 +    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
 +    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
 +    "C: after an hour the tab locks, and one press opens it again.",
 +    "D: each new window asks to sign in, also when a tool opens Send."
++   ],
++   "why": "It changes what we promise about where the keys are.",
++   "unlocks": "The persona in Drive, first for you alone.",
++   "say": "Yes to A, B, C and D.",
++   "issues": [
++    605,
++    866
++   ],
++   "counts": true
++  },
++  {
++   "agent": "cl-1.send.drive",
++   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
++   "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
++   "since": "2026-12-31",
++   "also": [],
++   "context": [
++    "You said today that Google's hidden folder is a great place for secrets and support files. cl-1.send.drive writes one plan for all that would live there.",
++    "Google deletes that folder when somebody removes the app. So for a persona, whose keys cannot be made again, we would keep the visible file beside it, as the copy that survives."
++   ],
++   "why": "It decides what somebody can lose, and what they see in their Drive.",
++   "unlocks": "One place for keys, settings, history and the bill, on every device.",
++   "say": "Hidden folder, with the visible copy for a persona.",
++   "issues": [
++    74,
++    605
++   ],
++   "counts": true
++  },
++  {
++   "agent": "cl-1.send.conductor",
++   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
++   "title": "\"Is this for confidential files at work?\" What does Send say?",
++   "since": "2026-12-30",
++   "also": [],
++   "context": [
++    "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
++    "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
++   ],
++   "why": "It is a promise in your name.",
++   "unlocks": "An honest answer on the page.",
++   "say": "Take the draft. (Or in your words.)",
++   "issues": [
++    951
++   ],
++   "counts": true
+   },
+   {
+    "agent": "cl-1.send.skill",
+    "session": "session_018yvwtQXVACgm5564kVGgks",
+    "title": "The picture skill: may the first push go out?",
++   "since": "2026-12-28",
++   "also": [
++    "cl-1.send.conductor"
++   ],
+    "context": [
+     "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
+     "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
+@@ -98,79 +187,89 @@
+    "why": "Readers of the article find an empty repository today.",
+    "unlocks": "The other accounts can test the skill.",
+    "say": "Setting done, push it.",
+-   "issues": []
++   "issues": [],
++   "counts": false,
++   "about": "release"
+   },
+   {
+-   "agent": "cl-1.send.billing",
+-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+-   "title": "The payment link at Stripe, £5",
++   "agent": "cl-1.send.conductor",
++   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
++   "title": "A real Google account for tests of Send's storage?",
++   "since": "2026-12-31",
++   "also": [],
+    "context": [
+-    "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
+-    "I need only the address that begins with https://buy.stripe.com/ , never a key.",
+-    "v0.2.59 is live, so you can make it now."
++    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
++    "Today the agents test with made-up data and no account of their own."
     ],
 -   "why": "Only you have the account at Stripe.",
 -   "unlocks": "Paying for Send, with one line of code.",
 -   "say": "Here is the link: ...",
-+   "why": "It changes what we promise about where the keys are.",
-+   "unlocks": "The persona in Drive, first for you alone.",
-+   "say": "Yes to A, B, C and D.",
++   "why": "An account at Google is a new service in your name.",
++   "unlocks": "The Drive parts of the user area, tried on the real thing.",
++   "say": "Yes, one test account with no real data. Or: no, go on as today.",
     "issues": [
 -    82
-+    605,
-+    866
-    ]
+-   ]
++    511,
++    605
++   ],
++   "counts": false,
++   "about": "key"
    },
    {
--   "agent": "cl-1.send.conductor",
--   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+    "agent": "cl-1.send.conductor",
+    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
 -   "title": "Two drawings to click: sending a file, and What you sent as a drive",
-+   "agent": "cl-1.send.drive",
-+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-+   "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
++   "title": "May your key go along when you write to a person, so that they can answer?",
 +   "since": "2026-12-31",
 +   "also": [],
     "context": [
@@ -220,176 +284,196 @@ index 5f75051a..361dcb80 100644
 -    "Your files as a drive: https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html",
 -    "From your two films of 30 December. The picture that says what is inside is decided, and being built.",
 -    "An older drawing for the page of all files, by cl-2 (842), begins with the files too. cl-1.send.drive and I would build the new one, which takes in both."
-+    "You said today that Google's hidden folder is a great place for secrets and support files. cl-1.send.drive writes one plan for all that would live there.",
-+    "Google deletes that folder when somebody removes the app. So for a persona, whose keys cannot be made again, we would keep the visible file beside it, as the copy that survives."
++    "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
++    "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
     ],
 -   "why": "Your taste, before any code.",
 -   "unlocks": "The build of both pages.",
 -   "say": "Build both. (Or: change this first: ...)",
-+   "why": "It decides what somebody can lose, and what they see in their Drive.",
-+   "unlocks": "One place for keys, settings, history and the bill, on every device.",
-+   "say": "Hidden folder, with the visible copy for a persona.",
++   "why": "You want to be able to reply to a first message.",
++   "unlocks": "An answer with one press. cl-2 builds it now, and off or on is one word.",
++   "say": "Off at first. (Or: on for everybody.)",
     "issues": [
 -    936,
 -    510,
 -    842
-+    74,
-+    605
-    ]
-   },
-   {
-    "agent": "cl-1.send.conductor",
-    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-    "title": "\"Is this for confidential files at work?\" What does Send say?",
-+   "since": "2026-12-30",
-+   "also": [],
-    "context": [
-     "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
-     "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
-@@ -151,42 +182,48 @@
-    ]
+-   ]
++    844
++   ],
++   "counts": true
    },
    {
 -   "agent": "cl-1.send.conductor",
 -   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
--   "title": "Which candidates go on the roadmap?",
-+   "agent": "cl-1.send.skill",
-+   "session": "session_018yvwtQXVACgm5564kVGgks",
-+   "title": "The picture skill: may the first push go out?",
-+   "since": "2026-12-28",
-+   "also": [
-+    "cl-1.send.conductor"
-+   ],
-    "context": [
--    "My three for January: see what is inside before you send (895), four plain lines when it opens (896), a page on what we do not do (897).",
--    "The other five are 898 to 902."
-+    "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
-+    "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
-+    "Before it, in the settings of that repository: Environments, github-pages, deploy from dev only.",
-+    "The address after it: send-as-picture.skill.send.sgit.ai, as you asked on 30 December."
-    ],
--   "why": "Question 5 of debrief 6 has no answer yet.",
--   "unlocks": "The next tasks for the other accounts.",
--   "say": "Those three. (Or your own choice.)",
--   "issues": [
--    895,
--    896,
--    897
--   ]
-+   "why": "Readers of the article find an empty repository today.",
-+   "unlocks": "The other accounts can test the skill.",
-+   "say": "Setting done, push it.",
-+   "issues": []
-   },
-   {
--   "agent": "cl-1.send.billing",
--   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
--   "title": "A few words beside £5.00 at the top?",
-+   "agent": "cl-1.send.conductor",
-+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-+   "title": "A real Google account for tests of Send's storage?",
-+   "since": "2026-12-31",
-+   "also": [],
-    "context": [
--    "Three of four AI visitors asked if they have to pay.",
--    "For example: £5.00 to try, free."
-+    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
-+    "Today the agents test with made-up data and no account of their own."
-    ],
--   "why": "It is about money, so the words are yours.",
--   "unlocks": "A first minute with one doubt less.",
--   "say": "Yes, a few words. (Or: leave the number alone.)",
-+   "why": "An account at Google is a new service in your name.",
-+   "unlocks": "The Drive parts of the user area, tried on the real thing.",
-+   "say": "Yes, one test account with no real data. Or: no, go on as today.",
-    "issues": [
--    82,
--    210
-+    511,
-+    605
-    ]
-   },
-   {
-    "agent": "cl-1.send.conductor",
-    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-    "title": "May your key go along when you write to a person, so that they can answer?",
-+   "since": "2026-12-31",
-+   "also": [],
-    "context": [
-     "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
-     "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
-@@ -198,40 +235,144 @@
-     844
-    ]
-   },
-+  {
+-   "title": "\"Is this for confidential files at work?\" What does Send say?",
 +   "agent": "cl-1.send.design",
 +   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
 +   "title": "Messages: a second view, one line for each thing you asked?",
 +   "since": "2026-12-31",
 +   "also": [],
-+   "context": [
+    "context": [
+-    "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
+-    "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
 +    "Drawn to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html"
-+   ],
+    ],
+-   "why": "It is a promise in your name.",
+-   "unlocks": "An honest answer on the page.",
+-   "say": "Take the draft. (Or in your words.)",
 +   "why": "It changes how you follow a question until it is done.",
 +   "unlocks": "You see in the panel what became of each question and answer.",
 +   "say": "Yes, build it as drawn.",
-+   "issues": [
+    "issues": [
+-    951
+-   ]
 +    848
-+   ]
-+  },
++   ],
++   "counts": true
+   },
    {
     "agent": "cl-1.send.conductor",
     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
--   "title": "A real Google account for tests of Send's storage?",
+-   "title": "Which candidates go on the roadmap?",
 +   "title": "The backup file of a persona: encrypted with eight words by default?",
 +   "since": "2026-12-31",
 +   "also": [],
     "context": [
--    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
--    "Today the agents test with made-up data and no account of their own."
+-    "My three for January: see what is inside before you send (895), four plain lines when it opens (896), a page on what we do not do (897).",
+-    "The other five are 898 to 902."
 +    "Today the file opens by itself: who has it, has the keys. Encrypted, it needs eight words that nobody can bring back.",
 +    "My advice: yes for the file that you save, with the open file as a named choice; no change for the copy in Google Drive."
     ],
--   "why": "An account at Google is a new service in your name.",
--   "unlocks": "The Drive parts of the user area, tried on the real thing.",
--   "say": "Yes, one test account with no real data. Or: no, go on as today.",
+-   "why": "Question 5 of debrief 6 has no answer yet.",
+-   "unlocks": "The next tasks for the other accounts.",
+-   "say": "Those three. (Or your own choice.)",
 +   "why": "On 27 December you took words and passkeys out for Google Drive.",
 +   "unlocks": "The programs that read it are written already, by cl-3.",
 +   "say": "Encrypt the saved file. (Or: leave it as it is.)",
     "issues": [
+-    895,
+-    896,
+-    897
+-   ]
++    291
++   ],
++   "counts": true
+   },
+   {
+    "agent": "cl-1.send.billing",
+    "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+    "title": "A few words beside £5.00 at the top?",
++   "since": "2026-12-31",
++   "also": [],
+    "context": [
+     "Three of four AI visitors asked if they have to pay.",
+     "For example: £5.00 to try, free."
+@@ -181,57 +280,149 @@
+    "issues": [
+     82,
+     210
+-   ]
++   ],
++   "counts": true
+   },
+   {
+-   "agent": "cl-1.send.conductor",
+-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+-   "title": "May your key go along when you write to a person, so that they can answer?",
++   "agent": "cl-1.send.billing",
++   "title": "Does opening what somebody sent you stay free?",
++   "since": "2026-12-31",
+    "context": [
+-    "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
+-    "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
++    "Our advice: free, and written down at £0.00, so that the list is whole and the promise holds."
+    ],
+-   "why": "You want to be able to reply to a first message.",
+-   "unlocks": "An answer with one press. cl-2 builds it now, and off or on is one word.",
+-   "say": "Off at first. (Or: on for everybody.)",
++   "why": "It is what we promise on Prices, on the home page and in the use cases.",
++   "unlocks": "The price list of the new usage page, and whether \"Opening is free\" may stay.",
++   "say": "Keep opening free.",
+    "issues": [
+-    844
+-   ]
++    82
++   ],
++   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
++   "also": [],
++   "counts": false,
++   "about": "money"
+   },
+   {
+-   "agent": "cl-1.send.conductor",
+-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+-   "title": "A real Google account for tests of Send's storage?",
++   "agent": "cl-1.send.openrouter",
++   "title": "May the picture page use models whose maker may keep the request?",
++   "since": "2026-12-31",
+    "context": [
+-    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
+-    "Today the agents test with made-up data and no account of their own."
++    "Of the 67 picture models at OpenRouter only 8 keep nothing, by its public list, and nobody of us has tried those.",
++    "Our advice: yes, with a clear notice and the price before each picture.",
++    "No: \"Only no-retention ones.\""
+    ],
+-   "why": "An account at Google is a new service in your name.",
+-   "unlocks": "The Drive parts of the user area, tried on the real thing.",
+-   "say": "Yes, one test account with no real data. Or: no, go on as today.",
+-   "issues": [
 -    511,
 -    605
-+    291
-    ]
+-   ]
++   "why": "It is about what a maker may keep of what somebody writes.",
++   "unlocks": "Which models the picture page is planned for, and then the page.",
++   "say": "Yes, images too.",
++   "issues": [],
++   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
++   "also": [],
++   "counts": true
    },
    {
 -   "agent": "cl-1.send.drive",
 -   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
 +   "agent": "cl-1.send.billing",
-+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-+   "title": "A few words beside £5.00 at the top?",
++   "title": "May usage, prices and how they work move to a home of their own, /usage/?",
 +   "since": "2026-12-31",
-+   "also": [],
     "context": [
 -    "You said today that Google's hidden folder is a great place for secrets and support files. cl-1.send.drive writes one plan for all that would live there.",
 -    "Google deletes that folder when somebody removes the app. So for a persona, whose keys cannot be made again, we would keep the visible file beside it, as the copy that survives."
-+    "Three of four AI visitors asked if they have to pay.",
-+    "For example: £5.00 to try, free."
++    "The old addresses go on working. Our advice: yes."
     ],
 -   "why": "It decides what somebody can lose, and what they see in their Drive.",
 -   "unlocks": "One place for keys, settings, history and the bill, on every device.",
 -   "say": "Hidden folder, with the visible copy for a persona.",
-+   "why": "It is about money, so the words are yours.",
-+   "unlocks": "A first minute with one doubt less.",
-+   "say": "Yes, a few words. (Or: leave the number alone.)",
++   "why": "It changes where people find what Send costs.",
++   "unlocks": "The plan for the move, with cl-1.send.dev and cl-1.send.design.",
++   "say": "Move to usage.",
     "issues": [
 -    74,
 -    605
-+    82,
-+    210
-    ]
+-   ]
++    82
++   ],
++   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
++   "also": [],
++   "counts": true
++  },
++  {
++   "agent": "cl-1.send.ambassador",
++   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
++   "since": "2026-12-30",
++   "context": [
++    "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
++    "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
++    "Begin with the domain, which can take up to 24 hours."
++   ],
++   "why": "Only you can make a repository in SGit-AI and verify a domain.",
++   "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
++   "say": "Both demo repositories are there.",
++   "issues": [],
++   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
++   "also": []
    }
   ],
   "maybe": [
@@ -417,11 +501,6 @@ index 5f75051a..361dcb80 100644
 +   "agent": "cl-1.send.drive",
 +   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 +   "text": "Since 29 December: The page of all your files: files first, or projects and people first? What the answer unlocks is not said yet."
-+  },
-+  {
-+   "agent": "cl-1.send.ambassador",
-+   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
-+   "text": "Since 30 December: Two public repositories for the demo rooms, and the domain demo.send.sgit.ai. What the answer unlocks is not said yet."
 +  },
 +  {
 +   "agent": "cl-1.send.design",
@@ -457,16 +536,6 @@ index 5f75051a..361dcb80 100644
 +   "agent": "cl-1.send.design",
 +   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
 +   "text": "Since 31 December: The page Review, as drawn. What the answer unlocks is not said yet."
-+  },
-+  {
-+   "agent": "cl-1.send.billing",
-+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-+   "text": "Since 31 December: Does opening what somebody sent you stay free? What the answer unlocks is not said yet."
-+  },
-+  {
-+   "agent": "cl-1.send.openrouter",
-+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-+   "text": "Since 31 December: May pictures use models whose maker can keep the request? What the answer unlocks is not said yet."
 +  },
 +  {
 +   "agent": "cl-1.send.tools",

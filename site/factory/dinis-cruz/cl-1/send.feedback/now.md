@@ -7,6 +7,13 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:09Z
+- **Dinis: yes to v0.2.75, and agents act on answers of the Decisions page** (12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, read at the source). The limits stood in the question of cl-1.send.conductor: releases, money, people outside, keys, new agents and licences still need the word in a session.
+- **Security: yes to 0001, 0002 and lane-watch.mjs** (13:00Z). Filling the list of agents, which turns "To" on, goes to it again. 0003 and 0004 are new and go to it now.
+- **The hand-over is proved:** cl-1.send.design compared the 17 names at 12:53Z, the same. cl-1.maestro lets both hold the key until the lane is switched on, 3 January 2027, 18:00Z at the latest. Until the switch only design may take away.
+- **What a look costs (C3), so far:** the program looked twice on the real lane at 13:08Z: about one second each, no tokens, no USD. **What a wake costs is not measured:** the usage in get_session has not moved since 12:24Z. So no regular looks yet; design looks every ten minutes.
+- The key is opened in memory only, each time from the sealed file; the plain copy on this machine is deleted.
+
 ## 2026-12-31T12:59Z
 - **What waits for Dinis, as a patch for decisions.json:** work/waits/decisions.patch, 15 questions with their day, and 17 below the line. Seven makers are asked what an answer unlocks.
 

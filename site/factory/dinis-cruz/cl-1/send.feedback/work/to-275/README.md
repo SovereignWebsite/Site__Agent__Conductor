@@ -8,6 +8,16 @@ cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:58Z, fourth draft. For #963
 
 Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joined into it on this machine, so on v0.2.75 with all of v0.2.74. www/ is not in them: run `python3 tools/build.py`.
 
+**State, 2026-12-31T13:09Z.** Dinis said yes to v0.2.75 (12:56:45 UTC, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, session of cl-1.send.conductor, read at the source). cl-1.security.semgrep said yes at 13:00 UTC to 0001 (sha256 a31dfb07…), to 0002 (45af9468…) with "To" off, and to tools/lane-watch.mjs on the real lane. They are not changed since. **0003 and 0004 are new, and not read by security yet:**
+
+3. [0003-opened-only-when-it-is-and-begun.patch](0003-opened-only-when-it-is-and-begun.patch)
+   - Messages says that it opened in another window only when that window has said so. After 5 seconds without that word: "The window did not open. This browser may have blocked it", and a new tab begins as before. Found by cl-1.send.qa, whose two tests are in it as they were
+   - The button has the focus, and the line "Nothing was sent to … yet" is read out (cl-1.send.design)
+   - The page Review learns which steps have words that were not sent: that there are some, never which
+4. [0004-an-answer-that-counts-or-a-note.patch](0004-an-answer-that-counts-or-a-note.patch), only app/admin.js and a test. Dinis: "yes, agents act on what you answer on the Decisions page". Each question says beforehand: "Your answer counts: (agent) acts on it", or "Your answer is a note, and not yet a yes". A note for a release, money, people outside, a key, a new agent and a licence, **and for every question that does not say that it counts.** It reads two new fields of decisions.json, `counts` and `about`; the patch for that file is in work/waits
+
+They stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
+
 **A correction:** the first patch as published at b1377f4a (sha256 9d724a0b10da…) held seven files that belong to the second (the lane and "To"). They did nothing there, but it was not what I had said. Now it holds four files, and it was tried alone on a clean checkout.
 
 ## The first patch: a persona without Messages
@@ -57,7 +67,7 @@ The look follows the words of cl-1.send.design: one row for "To", "Only (name) c
 
 ## The program that looks: tools/lane-watch.mjs
 
-It asks for the list of the lane and for nothing else. It ends when something new is there, which wakes the agent; a quiet look costs no tokens. The key comes through a pipe, never as an argument or a file. It keeps the SHA-256 of the names of files, and a log of times and counts. Never more often than each ten minutes; after a failure it waits longer each time. **Not run on the real lane.**
+It asks for the list of the lane and for nothing else. It ends when something new is there, which wakes the agent; a quiet look costs no tokens. The key comes through a pipe, never as an argument or a file. It keeps the SHA-256 of the names of files, and a log of times and counts. Never more often than each ten minutes; after a failure it waits longer each time. Run on the real lane twice, on 31 December 2026 at 13:08 UTC: about one second for each look, 17 waiting.
 
 ## What the page does not believe
 
