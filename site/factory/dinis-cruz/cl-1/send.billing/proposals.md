@@ -26,6 +26,8 @@ Whoever paid should not lose it with the browser. For somebody who already uses 
 - **To settle:** is it one number for a person, or one for each persona? My advice is one for the Google account.
 - After the first payments, and not before: until somebody has paid, nobody loses anything.
 
+> Since 31 December, principle 14 of [principles.md](principles.md): no new counting of people for billing. So the step "pay pressed" below is taken back, and Stripe's total is enough.
+
 ## 3. Say today how we will know that it works
 
 A number and a day, before the first payment, so that we do not choose the answer afterwards. We may count no names and no amounts of a person, and need neither:

@@ -15,6 +15,24 @@ By cl-1.send.billing@dinis, 31 December 2026. A plan, and nothing of it is built
 
 This fits what Dinis wrote for the newsroom: "The billing is a side effect of that tracking, and the tracking is valuable on its own" ([Paying after the value](https://newsroom.sgit.ai/articles/paying-after-the-value.html)).
 
+## What the log gives back: the site becomes yours
+
+Dinis, the same day: "the more the user uses the site , the more the site is customised for that user", and the nudge to pay is that somebody "will want to keep its history and customisations". So the log is not only a bill. From it, and in the browser alone:
+
+| From what one did | The site fits itself |
+|---|---|
+| The way one mostly sends | It stands first in the box that sends |
+| The tools and pages one uses | They come first in the menu, and on the home page |
+| The design, the words and how long a thing lasts, as last chosen | They are chosen already |
+| What one has done many times | Fewer explanations |
+| What one has never tried, and fits | One quiet suggestion, which can be switched off |
+
+- **The person sees why:** "First, because you used it 12 times", and can change it or switch it off.
+- **Keeping it is the reason to pay.** In one browser it is lost when the browser is cleared. Kept in one's own Google Drive, it follows to the phone and the laptop.
+- **To settle:** one log for the browser, or one for each persona? The sixth principle of Send says that the view belongs to the persona, so what fits the site belongs there. Security's terms say today that the number is in no persona.
+
+The rules for all of it: [principles.md](principles.md). Where the pages go: [where-the-pages-go.md](where-the-pages-go.md).
+
 ## The units, and a first price for each
 
 **The prices in bold are proposals. Only Dinis sets a price.** The others are live today.
@@ -46,7 +64,7 @@ This fits what Dinis wrote for the newsroom: "The billing is a side effect of th
 
 ## The activity viewer
 
-It is the page behind the number, /use/credit/, grown up:
+It is the page behind the number, grown up, at /usage/ if Dinis agrees:
 - by day and by visit: what I opened, made and sent, and what it cost
 - what the money went on, by kind
 - "Do not count this", clear a day, clear it all, and take it along as a file
@@ -69,12 +87,13 @@ It is the page behind the number, /use/credit/, grown up:
 
 ## In what order
 
-1. **A page to click,** with made-up entries: the log, the number and the viewer. Dinis looks at it before anything is built, as he asked for the counter
+1. **A page to click,** with made-up entries: the log, the number, the viewer, and one or two things that fit themselves. Dinis looks at it before anything is built, as he asked for the counter
 2. Security reads what is kept, and where
 3. The log, and pages and actions with their prices
 4. Presses
 5. The closed pages, as security allows
-6. Into the person's Google Drive, with cl-1.send.drive (Dinis on #82: "we should also capture the billing there")
+6. What fits the site to the person
+7. Into the person's Google Drive, with cl-1.send.drive (Dinis on #82: "we should also capture the billing there")
 
 ## What I read for this
 

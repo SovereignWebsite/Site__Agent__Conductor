@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:24Z
+- **Dinis in this session** (12:23:36Z, event efd42f68-3d9d-470e-87e3-171b55863a27): I own /use/credit/; pay per usage; history and customisation are why somebody pays; write it down as principles. Done: principles.md. The plan has the customisation now. /use is not the right place: where-the-pages-go.md proposes /usage/.
+- My lane is confirmed in the licence round (652c93a). It waits for the accountant.
+
 ## 2026-12-31T12:23Z
 - **Dinis in this session** (12:20:04Z, event ad1d42dc): everything somebody does on the site costs something and is logged in the browser, and the billing is also an activity viewer. The plan: billable-units.md. This is my main work from now on.
 - **The patch for paying is ready** (Dinis, "Prepare the change", 12:18:41Z, event d31df8d8): work/. It waits for security, the link, and the word to release.
