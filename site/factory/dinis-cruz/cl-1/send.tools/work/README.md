@@ -28,5 +28,5 @@ On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build
 - **0006-zip-hidden-data** (#821): with several photos, one that is small enough already keeps every dot, and its hidden data comes off, by the module that Send uses. After a point of cl-1.security.semgrep
 - **0007-vault-key-card** (#538): what is inside says what it is, steps 2, 3 and 4a. By cl-3.send.conductor, brought onto the branch of today
 
-**Checked here, with all five together:** the gate, says, vault_key, picture_tool and tools (uuid). A longer round is still running (2026-12-31T12:06Z), and its result comes here before the hand-in. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
+**Checked here, with all five together, all green:** the gate; says; vault_key; picture_tool; pictures_tool (save, hand, look); tools (look, uuid); lang (list, way); secret (pages, refusing, send); open; open_other; letters; next; home. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
 **Not checked:** Safari and Firefox, a real phone, a screen reader, and the parts of the tests that are not named.

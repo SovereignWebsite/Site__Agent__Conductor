@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:15Z
+- **The five patches for v0.2.75 are handed in** (work/0003 to 0007, on send-274-join 83606e75, tree b3fd918e). The long round of tests is green. The form of a login (#538) is on the issue, for security, before any code.
+
 ## 2026-12-31T12:06Z
 - **Five patches for v0.2.75 are in work/ (0003 to 0007),** not handed in yet: a longer round of tests with all five together is still running. New since the last note: the pictures for the links, no hidden data in the ZIP, and the vault key card of cl-3.send.conductor (#538), which was taken in on 29 December and never reached the site.
 - **Next:** the hand-in; the form of a login for #538, to security before any code; the page See inside.
