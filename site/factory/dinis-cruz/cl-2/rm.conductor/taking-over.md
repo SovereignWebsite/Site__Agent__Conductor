@@ -20,7 +20,7 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 |---|---|---|
 | cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | not yet |
 | cl-2.rm.picture | https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo | **ready,** 13:54 UTC, fdc8d78, [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.picture/handover-check.md), compared by me with the hand-over. Its tests were run by itself |
-| cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet |
+| cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.vault/handover-check.md), eada655. Plan version 10 needs its reviews; who reads and who holds the spare are to be decided |
 | cl-2.rm.evidence | https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.evidence/handover-check.md), e99a2b9. Its licence has to name three folders outside its area |
 
 ## [Issue 161](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-161/), line by line
@@ -38,7 +38,7 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 
 ## Is every open task in an issue or a hand-over?
 
-I read the hand-overs of the five agents and the issues 161 to 168. The questions for Dinis are in 162, and what comes after the releases in 165 to 168. **Six gaps:**
+I read the hand-overs of the five agents and the issues 161 to 168. The questions for Dinis are in 162, and what comes after the releases in 165 to 168. **Seven gaps:**
 
 1. **The push to dev of Issues__RiskMandate.** Dinis's words name four sites, and this is not one of them. Without it nobody can take in a pull request after account A stops. It needs his word, the licence, and my key in rules/roles.json
 2. **AgileCell__Product__RiskMandate,** the charter, the decisions, the team and the board of the cell. The hand-over does not name it. Who keeps it?
@@ -46,3 +46,4 @@ I read the hand-overs of the five agents and the issues 161 to 168. The question
 4. **A legal check of the visitor number:** agent.json of cl-1.rm.conductor waits on Dinis for "is the privacy page enough for the visitor number, or a legal check first" since 30 December. The counting is live since, on his word. Is the question answered with that?
 5. **Two hand-overs say different things** about the runs of Lena and Omar: one says that they wait for a new yes. Settled: security said yes at 13:17 UTC, in its now.md
 6. **Claude Code's Auto checks change on 16 February 2027.** Only the hand-over of the pictures says so. cl-2.rm.picture has it in its list now. Settled
+7. **Two pages of Issues__RiskMandate** need a line from whoever may push there: 162 has only half of the question about the vault, and 102 names the old vault as the place of the runs. The owners of 12, 30, 117, 167 and 168 too
