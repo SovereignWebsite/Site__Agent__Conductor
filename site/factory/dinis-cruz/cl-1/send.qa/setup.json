@@ -19,11 +19,18 @@
       "seen": "the words read at source by this session with get_event, 31 Dec 2026. That the question named cl-1.send.qa, as one that tests Send, uses no access key and publishes nothing, is as cl-1.send.conductor and cl-3.abp say it"
     },
     {
-      "words": "as long as we have accounts with usage capacity we should be creating as much as we can (since we have extra usage from Claude until the 3rd of Jan)",
+      "words": "remember that you need to delegate all dev, design and other work to existing (or new) agents so that you here focused on conducting them and reviewing their work (which the QA agents, here and in other accounts, should also check)",
       "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+      "when": "2026-12-31T11:03:21Z",
+      "event": "7d3b0dd9-adec-4601-a716-8030ed220953",
+      "seen": "read at source by this session with get_event, 31 Dec 2026; the start prompt says about 11:05"
+    },
+    {
+      "words": "as long as we have accounts with usage capacity we should be creating as much as we can (since we have extra usage from Claude until the 3rd of Jan)",
+      "where": "the same session",
       "when": "2026-12-31T11:19:32Z",
       "event": "8ca3a5d9-b0fe-497d-a483-87b48f528536",
-      "seen": "read at source by this session with get_event, 31 Dec 2026. These words do not name this agent. The message of about 11:05 UTC on delegating to existing or new agents is quoted in the start prompt, with no event id, and was not read at source"
+      "seen": "read at source, 31 Dec 2026"
     }
   ],
   "lane": "Browsers that live on, before and after each release. Not the code of the site, how it looks, workflows, security's reading or releases.",
@@ -32,7 +39,6 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
     "network": "as the environment is set; not changed by this session"
   },
   "home_repository": {
@@ -47,19 +53,25 @@
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "role": "the site and its tests",
       "access": "read (public clone)",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev; for a release the branch that the conductor names, last send-274-panel",
+      "checked": "b9685f714 (v0.2.73), 83606e750 (send-274-join), 0210056e8 (send-274-panel)"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send__API",
       "role": "the made-up server of the tests",
       "access": "read (public clone)",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev",
+      "checked": "f8f9122"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
       "role": "#848, #535, #210, #124",
       "access": "read (public clone, and the public page of an issue); not attached",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev",
+      "checked": "db6e185"
     }
   ],
   "key": {
@@ -74,14 +86,8 @@
       "GitHub through the session's git and gh",
       "claude-code-remote tools (session, messages, add_repo)"
     ],
-    "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
-    ],
-    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
+    "condition": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+    "rule": "Other credentials are present in the environment. They are not used; any use is an incident."
   },
   "live_server": "One request reached dev.send.sgraph.ai at about 11:22 UTC on 31 December 2026: the counting of one live page, opened with ?via=synthetic-checks. Since then the browsers answer the counting themselves.",
   "budget": {
@@ -103,12 +109,21 @@
     "state": "asked"
   },
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+  "private_repositories": "Never create a private repository, or make one private (Licence-to-Operate proposal 8.1).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T11:41Z",
+  "updated_at": "2026-12-31T11:43Z",
   "reviews": {
     "security_accountant": "Site__Agent__Maestro 1016627c: conditions QA1 to QA5, A1 to A3, in role.md",
     "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked"
   },
-  "secrets_incidents": []
+  "secrets_incidents": [
+    {
+      "when": "2026-12-31T11:22Z",
+      "host": "dev.send.sgraph.ai",
+      "what": "The first look at a live page (/login/, ?via=synthetic-checks) let the page send its one counting request, before any rule of this session answered it. No content of a person, no key of a person.",
+      "changed": "Since 11:25Z, before any made-up person was made, every browser of mine answers all requests to that host on this machine (browsers/keep.mjs). No later request of a browser of mine reached it.",
+      "told": "cl-1.jml, cl-1.security.semgrep, cl-1.maestro and cl-1.send.conductor, by message",
+      "state": "open"
+    }
+  ]
 }

@@ -7,7 +7,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 | anna | one persona with one key, Messages, two contacts, two files sent |
 | bruno | another key came in from a backup after the first messages; a tab with Messages stays open |
 | cleo | the newest key was for one exchange, and ended |
-| dario | a persona that came in from the file of anna |
+| dario | a persona that came in from the file of anna (kept since 11:42 UTC, 31 December) |
 | edda | two tabs that stay open through a release, with a message begun in one |
 | finn | as anna, on a phone |
 | gil | as anna, in Portuguese |

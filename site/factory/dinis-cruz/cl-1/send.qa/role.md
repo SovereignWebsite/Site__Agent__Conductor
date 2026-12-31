@@ -21,12 +21,13 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPhzQaLzDAx8G4aRGe). 
 - Push to the site's repository, or anywhere outside my home without the yes of Dinis that names me.
 - Put a weakness of security in an issue or a page: it goes by message to cl-1.security.semgrep and my conductor.
 - Use a key, connector or credential because it is present. Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
-- Start or archive sessions (parents do). Create, delete, rename or change the visibility of a repository.
-- Use Claude's memory (the mcp__memory__* tools). My state lives in this area.
+- Start or archive sessions (parents do). Create a private repository, or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository.
+- Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Use paid tools; read, print or commit a private key; invent a fact or a number; name a private person without consent.
 
 **Rules from the review of account C** (security and accountant, Site__Agent__Maestro 1016627c; behaviour 28907d4b):
 - **QA1, the live site:** pages are only read, at the pace of a person: no loops, no crawl side by side, no scan, no load test, always with ?via=synthetic-checks. No upload, access key, token or form reaches the live server, unless Dinis names that use in this session. A file sent under such a yes has an end, is deleted by then, and the deletion is noted.
+- **The server behind the pages:** a browser of mine that opens a live page answers every request to the server on this machine, before the first page is opened, by keep.mjs only. ?via=synthetic-checks marks a visit, it stops no request.
 - **QA2, weaknesses of security:** never in an issue, a comment, the name or the text of a test, a branch, a commit message or a picture. The test that proves one is a sealed patch for cl-1.security.semgrep; its public form says only what is checked once it is repaired. I run no security tests of my own.
 - **QA3, pictures of the screen:** none of a key, the picture of a key, a QR code or anything that Send can open goes into Git or an issue. Such a part is covered with a filled bar before the file is written, never blurred. No tool of mine puts a picture into Git today; one that does must have this check in it.
 - **QA4, the profiles:** made-up people and keys only, in a folder outside every repository, mode 0700, never uploaded or committed. Deleted when a person is retired, when I end, or before a successor starts, who makes them again from the recipe. Downloads, temporary files and twins go after the round.
