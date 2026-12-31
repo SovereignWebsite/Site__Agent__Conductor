@@ -296,8 +296,10 @@
   },
   {
    "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "title": "Does opening what somebody sent you stay free?",
    "since": "2026-12-31",
+   "also": [],
    "context": [
     "Our advice: free, and written down at £0.00, so that the list is whole and the promise holds."
    ],
@@ -307,33 +309,15 @@
    "issues": [
     82
    ],
-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-   "also": [],
    "counts": false,
    "about": "money"
   },
   {
-   "agent": "cl-1.send.openrouter",
-   "title": "May the picture page use models whose maker may keep the request?",
-   "since": "2026-12-31",
-   "context": [
-    "Of the 67 picture models at OpenRouter only 8 keep nothing, by its public list, and nobody of us has tried those.",
-    "Our advice: yes, with a clear notice and the price before each picture.",
-    "No: \"Only no-retention ones.\""
-   ],
-   "why": "It is about what a maker may keep of what somebody writes.",
-   "unlocks": "Which models the picture page is planned for, and then the page.",
-   "say": "Yes, images too.",
-   "issues": [],
-   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-   "also": [],
-   "counts": false,
-   "will_count": true
-  },
-  {
    "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "title": "May usage, prices and how they work move to a home of their own, /usage/?",
    "since": "2026-12-31",
+   "also": [],
    "context": [
     "The old addresses go on working. Our advice: yes."
    ],
@@ -343,15 +327,15 @@
    "issues": [
     82
    ],
-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-   "also": [],
    "counts": false,
    "will_count": true
   },
   {
    "agent": "cl-1.send.ambassador",
+   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
    "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
-   "since": "2026-12-30",
+   "since": "2026-12-31",
+   "also": [],
    "context": [
     "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
     "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
@@ -360,81 +344,69 @@
    "why": "Only you can make a repository in SGit-AI and verify a domain.",
    "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
    "say": "Both demo repositories are there.",
-   "issues": [],
-   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
-   "also": []
+   "issues": []
   }
  ],
  "maybe": [
   {
    "agent": "cl-1.send.crm",
    "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "text": "Since 26 December: Send the three test mails to your own accounts. What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.crm",
-   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "text": "Since 27 December: The names on the envelope of a letter: shown or hidden at first? What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.crm",
-   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-   "text": "Since 29 December: The slides of a visitor: private or open at first? What the answer unlocks is not said yet."
+   "text": "Since 27 December: The names on the envelope of a letter: shown or hidden? Our advice: hidden, as today. The outside of a letter then names nobody, and the names are inside. What it unlocks: The question is closed. Nothing has to be built. The words: \"Names stay hidden on the envelope.\""
   },
   {
    "agent": "cl-1.send.dev-ops",
    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-   "text": "Since 29 December: A recording of the slow pages on your machines, from the Timeline. What the answer unlocks is not said yet."
+   "text": "Since 29 December: A recording of a slow page, from the Timeline. What it unlocks: We see if the waiting is the connection, the server or our own code, and repair that part. The words: \"Here is a recording.\""
   },
   {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "text": "Since 29 December: The page of all your files: files first, or projects and people first? What the answer unlocks is not said yet."
+   "text": "Since 29 December: The page of all your files: files first, or projects and people first? Our advice: A, files first. It builds on the Drive viewer, and can wait for it. What it unlocks: The file manager, with folders, preview and details, for files here, in Drive and in vaults. The words: \"A, files first.\""
   },
   {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "text": "Since 30 December: The top bar for the demo and skill sites. What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.drive",
-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "text": "Since 30 December: May the security page name the two further sites that share the sign-in with Google? What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.tools",
-   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
-   "text": "Since 30 December: One short film through your own Google Drive, and \"powered by\" or \"from the makers of\". What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.tools",
-   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
-   "text": "Since 30 December: The words of the Narrated Review: may it use OpenRouter with the key of the person? What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.drive",
-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? What the answer unlocks is not said yet."
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "text": "Since 29 December: The slides that a visitor makes: private or open at first? Our advice: private at first, and open with one press. What it unlocks: The page where a visitor makes slides with a question, after security has read the plan. The words: \"Slides are private at first.\""
   },
   {
    "agent": "cl-1.send.dev-ops",
    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-   "text": "Since 30 December: When a part is red in a deploy: stop all, or let the others finish? What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "text": "Since 31 December: The page Review, as drawn. What the answer unlocks is not said yet."
-  },
-  {
-   "agent": "cl-1.send.tools",
-   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
-   "text": "Since 31 December: May the viewer v0.2.1 go out? What the answer unlocks is not said yet."
+   "text": "Since 30 December: When a part is red in a deploy: may the other machines finish? It changes your word of 26 December: \"isn't it better to stop it all immediately\". Our advice: yes. What it unlocks: One run shows all that is wrong. The words: \"b, let the others finish in a deploy.\""
   },
   {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? What the answer unlocks is not said yet."
+   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? As the Video Recorder does today. Our advice: yes, once we know who else can write to the repository of that tool. What it unlocks: \"Send it\" in that tool, with no download and no upload by hand. The words: \"Yes, take the ZIP from Narrated Review.\""
+  },
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "text": "Since 30 December: May the demo, skill and tool sites use the menu of Send? Our advice: yes. What it unlocks: The bar is ready since v0.2.64, and no site uses it yet. The words: \"Use the Send bar on the demo and skill sites.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 30 December: Speech to words in the Narrated Review, through OpenRouter? Our estimate: 4 to 20 US cents for ten minutes, perhaps double. Our advice: yes, with a limit of 1 dollar a day on the key for our tests. What it unlocks: Two releases: the OpenRouter module, and Narrated Review v0.2. The words: \"Add speech to words, 1 dollar a day.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 30 December: A try: ten seconds with the Video Recorder, sent through your own Google Drive. What it unlocks: We know that the way works for people. The words: \"It worked. (Or: what went wrong.)\""
+  },
+  {
+   "agent": "cl-1.send.openrouter",
+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
+   "text": "Since 31 December: A trial of five picture models: may we run it? Our advice: yes. Without it the page starts with the two that the newsroom compared in October. What it unlocks: Which models the picture page recommends. The words: \"Yes, run the image trial.\""
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? Our advice: yes. What it unlocks: It is begun in the same hour. The words: \"Build the Drive viewer.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 31 December: The viewer \"See what is inside a picture\", v0.2.1: may it go out? Our advice: yes. What it unlocks: https://images.tool.sovereignweb.site/v0.2.1/ The words: \"Publish viewer v0.2.1.\""
   },
   {
    "agent": "cl-1.send.conductor",

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 13:19Z
+- **Dinis: "Save at first visit"** (13:17:02Z, event 9edf766d-82a2-4e43-a8d0-a07c8b66758e, cl-1.send.design's session, passed on by it): the key of somebody who only looks is kept at the first visit. It ends "nothing is stored before the person acts" (#843). cl-1.send.persona builds it for v0.2.76, plan to security first, /about/privacy/ in the same version, and the question of the rules on storage in a browser is looked at before it goes live.
+- **v0.2.75:** trial run 52971568678 on send-275-join bfc5b0d1; only the patches of the accounts are missing (cl-1.send.dev). 0079 (one note when our own code does not load) told to Dinis at 13:18Z.
+- v0.2.74 on the live site: cl-1.send.qa, seven kept people, nothing lost.
+
 ## 2026-12-31 13:08Z
 - **v0.2.74 is released:** dev 8c0a78d3 (13:02Z), full run 52968038274 green on 8046003e; deploy run 52969406225.
 - **Dinis, 12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, my session:** "yes, agents act on what you answer on the Decisions page. / and please please release 2.75". The first: with the limits of my question (releases, money, people outside, keys, new agents, licences need the word in a session), from the moment that the lane checks the signature. The second is the yes for v0.2.75, when security has read every part and the full run is green.
