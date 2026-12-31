@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 14:17Z
+- **v0.2.75 is live since about 14:14Z:** dev 8c6adc5a, full run 52977376188 on 92e59fc3, deploy 52979084239, 3,897 files of 10 builds. Looked at live: the main pages in both languages, Issues with the real comments of GitHub, Activity.
+- **v0.2.76: send-276-join 9929aec9** (work/r79): feedback 0006 to 0008, persona 0003. To come: feedback 0009, send-276-check and 1039, 1043 (cl-1.send.dev), send-design-276 694ddcf2, /drive/ (send-276-drive 45d30a8a, waits for cl-1.send.qa and security), dev-ops 0086 and 0088, the five of cl-1.send.skill (agents-make-2 stands on the local branch hold-agents-make until security has read it), #1063, the first visit.
+- **Twelve pull requests open** in Issues__Send: 1061, 1066, 1068 to 1073, 1078, 1079, 1080, 1082.
+- The standing note on #175 names send-276-join. I had forgotten it at the last change, and cg-1 stood still from 13:57 to 14:13Z: change it in the same minute as the branch.
+
 ## 2026-12-31 13:43Z
 - **Dinis: "Move five, close two"** (13:40:55Z, event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b, cl-1.maestro's session, passed on by it): cl-1.send.skill, ambassador, pm, crm and tools go to cl-2; website and usage are closed. The five get nothing new, finish what is in hand, and move open points to Issues__Send. The key of cl-2.send.pm goes into rules/roles.json in place of cl-1's when it is published. I stay the conductor of the cell; cl-2's agents hand in by pull request. The limit of twenty tasks for cl-2 has no yes yet.
 - **v0.2.75, last head 8b672556,** full run 52974801154; security yes by reading, its scan runs; cl-1.send.qa yes to 20ef4016, looks at the button of Review.
