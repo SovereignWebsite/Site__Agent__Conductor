@@ -18,7 +18,7 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 
 | Agent | Session | Its own "ready" |
 |---|---|---|
-| cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | not yet |
+| cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/handover-check.md), 974feb8. It built the three releases to the same trees too. [The new key of the hand-back page](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/work/try-reader/README.md) is ready for the security reading |
 | cl-2.rm.picture | https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo | **taken over,** in the outbox of b.maestro (told to me 13:55 UTC); ready 13:54 UTC, fdc8d78, [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.picture/handover-check.md), compared by me with the hand-over. Its tests were run by itself |
 | cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.vault/handover-check.md), eada655. Plan version 10: its reviews are asked for; b.maestro holds the spare; cl-2.security reads after a word of Dinis |
 | cl-2.rm.evidence | https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.evidence/handover-check.md), e99a2b9. Its licence has to name three folders outside its area |
