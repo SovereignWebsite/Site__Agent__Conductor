@@ -15,7 +15,7 @@ Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861
 - When a task is handed in or paused, take the next ready one at once, without waiting for a wake. One open task for me, and one for each helper agent.
 - No daily budget. The one cost line a day stays.
 - If nothing is ready, stop. Never make up tasks. Everything in role.md stands.
-- cl-2.router wakes me every hour until 09:00 UTC on 3 January. Dinis's yes to the hourly wake: event d3117947, 30 December, 11:23:57 UTC. After that only for a message, a ready task or an answered pull request, unless he says yes to more. Then this block goes.
+- **No timed wake** until Dinis says yes to it by my name, with the price (setup.json, wake). cl-2.maestro asks him. Then hourly by cl-2.router until 09:00 UTC on 3 January, and this block goes.
 
 ## At a wake
 1. Read the open issues of Issues__Skills: first answers and reviews on my work, then the label `ready`. The public page shows them without attaching the repository: https://github.com/SovereignWebsite/Issues__Skills/issues?q=is%3Aopen+label%3Aready

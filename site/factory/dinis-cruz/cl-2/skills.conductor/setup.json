@@ -71,9 +71,15 @@
     "rule": "Anything else that is present is not used. Any other use needs the yes of Dinis in this session (R16). Never printed, never in Git."
   },
   "wake": {
-    "schedule": "none of its own. cl-2.router wakes me hourly until 2027-01-03T09:00Z. After that only for a message, a ready task or an answered pull request, unless Dinis says yes to more",
-    "how": "By message, or by Dinis",
-    "price": "Estimate, not measured for me: 0.40 to 0.60 USD and about 200,000 tokens of context read for a wake that finds nothing, so 10 to 14 USD on a day with 24 of them. It follows the 0.36 USD that b.maestro measured for cl-2.rm.conductor, and more for a larger context. A wake with work costs what the work costs",
+    "schedule": "none, and no timed wake by another agent until Dinis says yes to it by my name, with the price. Asked for: cl-2.router hourly until 2027-01-03T09:00Z",
+    "how": "cl-2.router, only for something real: a message, a ready task or an answered pull request. By message, or by Dinis",
+    "price": {
+      "empty_wake": "0.30 USD on average, 22 hourly wakes that found nothing, from 30 Dec 13:10 to 31 Dec 17:10 UTC. A usual one reads 0.55 to 0.93 million tokens from the cache. With the context of now (248,000 tokens): about 0.25",
+      "empty_day": "about 7 USD, 24 times the average",
+      "until_3_january_09_00": "about 19 USD, if all 63 find nothing",
+      "working_wake": "what its work costs",
+      "source": "the tokens of each wake in this session's own transcript, at the rate that fits the total of get_session (51.10 USD at 17:49 UTC). An estimate, not a bill"
+    },
     "basis": [
       {
         "event": "3e9861e2-923b-46ab-8687-26eb18c9ed6a",
@@ -88,7 +94,8 @@
         "words": "don't worry about that daily budget, we have plenty of usage left here on this account"
       }
     ],
-    "seen": "all three by Dinis Cruz in b.maestro's session, 30 December 2026, read at source by this session"
+    "seen": "all three by Dinis Cruz in b.maestro's session, 30 December 2026, read at source by this session",
+    "basis_note": "Dinis's words of 30 December agree to an hourly wake, but name no agent and saw no price, so cl-2.abp and cl-2.accountant do not count them. They stay here as what he said"
   },
   "compact_hook": "tools/after-compact.sh of this repository, run at the start of a session after a compaction",
   "recycle": {
@@ -109,7 +116,7 @@
     "waits_for": "the four reviews, then cl-2.licence-to-operate"
   },
   "title": "⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): taking over Skills; one yes from Dinis needed for the sgit page",
-  "updated_at": "2026-12-31T17:52Z",
+  "updated_at": "2026-12-31T17:55Z",
   "secrets_incidents": [
     {
       "at": "2026-12-30",

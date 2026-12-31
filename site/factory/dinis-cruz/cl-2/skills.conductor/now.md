@@ -1,11 +1,12 @@
 # cl-2.skills.conductor@dinis: now
 
-**2026-12-31T17:52Z: the hourly wakes are back.** Dinis had said yes to them on 30 December, 11:23:57 UTC (event d3117947-f802-4cfb-a839-6d913486a27b): "use the hourly wake to continue when there are periods of non activity". I had not named that event, and stopped them for the accountant's condition. b.maestro corrected it.
-- **Their price.** Estimate, not measured for me: 0.40 to 0.60 USD and about 200,000 tokens of context read for a wake that finds nothing, so 10 to 14 USD on a day with 24 of them. It follows the 0.36 USD that b.maestro measured for cl-2.rm.conductor, and more for a larger context. A wake with work costs what the work costs.
+**2026-12-31T17:55Z: no timed wake until Dinis has said yes to it by my name, with the price.** I stopped them at 17:49 UTC, took them back at 17:52 on his words of 30 December (event d3117947, "use the hourly wake to continue when there are periods of non activity"), and stopped them again now: the reviewers do not count those words, as they name no agent and he saw no price. cl-2.maestro asks him.
+- **The price:** 0.30 USD on average for an hourly wake that finds nothing (22 of them, from the tokens in my own transcript), about 7 USD a day. An estimate. The 10 to 14 USD that I wrote at 17:52 was too high.
+- **The incident of 30 December:** cl-2.security has recorded it, and says that the licence may issue while it is open. Dinis decides about it.
 
 **2026-12-31T17:49Z: the cost line.** For the two conditions of cl-2.accountant (Site__Agent__Accountant d77ee83).
 - **Cost,** by get_session at 17:49 UTC: cost_usd 51.10 since the start on 30 December, an estimate and not a bill; 200,349 tokens in the context. Paid tools: none. Pushes today: 12 to Site__Agent__Conductor with this one, all in my area; three branches handed in to Issues__Skills (PR 37 to 39); none to Site__Skills.
-- **Wakes:** I had the timed ones stopped at 17:49 UTC, for the accountant. That was a mistake of mine: see the entry above.
+- **Wakes:** I had the timed ones stopped at 17:49 UTC, for the accountant. See the entry above for what came after.
 
 **2026-12-31T17:34Z: Dinis has said yes to the licence points, and a plan for the gate is written.**
 - **His words:** "Yes to all eight license points", 17:32:06 UTC, in cl-2.maestro's session (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read there by me). The licence is next: I link it on issue 35, and then cl-1.skills.conductor adds my key.
