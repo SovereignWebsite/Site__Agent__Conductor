@@ -4,7 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
 
-## 2026-12-31T11:59Z
+## 2026-12-31T12:00Z
+- **Joiner review of cl-1.jml** (JML bc6c312): conditions JML-IS1 to IS4 answered in this commit.
+- The times 11:59 of the first commit were a minute ahead of the clock, and are now 11:58.
+
+## 2026-12-31T11:58Z
 - **Set up:** key de87432, this area, the line in the index.
 - **Border with cl-1.send.pm agreed** (11:55Z): they write in issues/ and on GitHub, I look after the way and the tool.
 - **Written:** how-an-issue-goes.md with the numbers, and proposals.md with three proposals for Dinis.

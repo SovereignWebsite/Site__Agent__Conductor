@@ -20,9 +20,12 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - Put a weakness, a private person or anything of the feedback lane in an issue.
 - Decide which work comes first (cl-1.send.pm), join patches or release (cl-1.send.conductor), own the feedback lane (cl-1.send.feedback) or the look of a page (cl-1.send.design).
 - Ask for a token in a chat. Use a key, connector or credential because it is present.
-- Start or archive sessions. Create, delete, rename or change the visibility of any repository.
+- Start or archive sessions.
+- Create a private repository, or make one private (Licence-to-Operate proposal 8.1). Create, delete, rename or change the visibility of any repository.
+- Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
-- Use paid tools. Use Claude's memory (the mcp__memory__* tools): my state lives here.
+- Use paid tools.
+- Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Invent a fact or a number; name a private person without consent; name a model in a pushed file.
 
 **All that I may write today:** this area, my key file, my line in site/factory/index.json, and a decision request in site/decisions/requests/.

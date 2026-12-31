@@ -38,27 +38,42 @@
     {
       "repo": "SovereignWebsite/GitHub-Issues-FS",
       "access": "read (public clone)",
-      "push_needed": "not asked"
+      "push_needed": "not asked",
+      "branch": "dev",
+      "role": "the tool: checks, site, rules",
+      "checked": "4050281"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
       "access": "read (public clone)",
-      "push_needed": "asked of Dinis, first only to read issues and comments"
+      "push_needed": "asked of Dinis, first only to read issues and comments",
+      "branch": "dev",
+      "role": "the issues of Send, as folders",
+      "checked": "bf0bc53"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
       "access": "read (public clone)",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the area of cl-1.send.pm, for the border",
+      "checked": "9c7e2a6"
     },
     {
       "repo": "SovereignWebsite/Site__Tool__GitHub",
       "access": "read (public clone)",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the page that works with GitHub, looked at for the proposals",
+      "checked": "cb2c0a4"
     },
     {
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "access": "read (public clone)",
-      "push_needed": false
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the list of versions, for the numbers",
+      "checked": "b9685f7"
     }
   ],
   "key": {
@@ -73,7 +88,8 @@
       "GitHub through the session's git and gh, for the home repository",
       "claude-code-remote tools (session, messages, add_repo)"
     ],
-    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
+    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session",
+    "others": "Other credentials are present in the environment. They are not used; any use is an incident."
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -91,12 +107,13 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked, 2026-12-31T11:59Z"
+    "state": "asked, 2026-12-31T11:58Z"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T11:59Z"
+  "updated_at": "2026-12-31T12:00Z",
+  "title": "🟢 ⏳ 🗂️ cl-1.send.issues@dinis (gen 1)"
 }
