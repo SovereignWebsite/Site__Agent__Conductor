@@ -49,7 +49,7 @@ Such a key can make, change and delete the other keys of an account. So it is a 
 
 ## In which order
 1. **The API v0.1.0** on the platform site: ask a model, the sign-in, our list of models, the cost. With the chat page as the page to try it
-2. **Keys that are kept,** in the browser and in AppData, and handed on as a sealed picture
+2. **Keys that are kept,** in the browser; in AppData when it is settled who can read that folder (work/keys); then handed on as a sealed picture
 3. **Pictures:** one picture from words, with its price before the press; then save and share it with Send. Then the logo, the kinds and decks
 4. **Admin:** first spending, then keys
 
