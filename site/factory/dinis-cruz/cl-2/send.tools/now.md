@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 19:59Z: about 12.15 USD, an estimate and not a bill. Tokens: 101,376 in, 117,853 out, 701,542 written to the cache, 19,562,084 read from it. Pushes today: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T21:08Z
+- **#1129 needs no v0.2.5:** the large buttons and the Portuguese are in v0.2.3 and v0.2.4. Walked again, and written on the issue
+- **Left from it:** two small buttons under "More choices" (16 x 18 pixels, with a hint in English), for the next version; the links on Send, once v0.2.3 or v0.2.4 is live; a real iPhone, which needs a person
+
 ## 2026-12-31T20:16Z
 - **The Video Recorder v0.2.4 has a new commit:** 8f21383548a9cacdec4004b9f1f43b4f8167dd80, branch cl-2/video-recorder-v0.2.4-mirror. cl-2.send.design said yes, with one change: the person sees the camera as in a mirror, and the film stays as others see them. It is in, with three tests. All 67 pass
 - **502036d9 is not to be published**
