@@ -6,6 +6,12 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T11:19Z
+- **https://ask.send.sgit.ai is live**, v0.1.2, every file as released, and /model opens it from the live Send. Not tried by me: the sign-in and a question, which need an account of a person.
+- **0011 is ready** (work/patches): a list of commands with "/", and /model says that it opens. To security.
+- **Next: v0.1.3,** the model of the browser itself (Chrome). Then a program on one's own computer. Security says yes to both, with conditions.
+- Compaction at about 11:10Z; context 749408 tokens by get_session at 11:11Z. Cost about 75 US dollars by get_session, an estimate and not a bill.
+
 ## 2026-12-31T11:07Z
 - **v0.1.2 of Ask Send with a model is released** (a451a1a, 11:04Z), with the yes of Dinis here. /model is in the live Send (v0.2.73), and goes back to the ready answers, because the address has no DNS record.
 - **0010 is ready:** each tool can be tried from its list. Dinis asked how to get at them.

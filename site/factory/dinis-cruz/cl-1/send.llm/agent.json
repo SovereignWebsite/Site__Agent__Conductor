@@ -20,17 +20,22 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send with a model, v0.1.2, is released for the trial by Dinis. It opens when ask.send.sgit.ai has its domain and DNS record",
+  "state": "Ask Send with a model is live at ask.send.sgit.ai, for the trial by Dinis. Next: the model of the browser itself",
   "waiting_on": [
     {
-      "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai",
+      "what": "the first question to a model, signed in at OpenRouter",
       "who": "Dinis Cruz",
-      "since": "2026-12-30T17:58Z"
+      "since": "2026-12-31T11:19Z"
     }
   ],
-  "updated": "2026-12-31T11:07Z",
+  "updated": "2026-12-31T11:19Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T11:19Z",
+      "text": "ask.send.sgit.ai is live, and /model opens it. A list of commands is ready as patch 0011",
+      "url": "https://ask.send.sgit.ai"
+    },
     {
       "when": "2026-12-31T11:07Z",
       "text": "Ask Send with a model, v0.1.2, is released. It waits for its address",
@@ -50,11 +55,6 @@
       "when": "2026-12-30T16:47Z",
       "text": "Ask Send is live, without a model: ready answers and a search in English and Portuguese. For browsers set up for Messages: open Messages, then the tab Ask Send",
       "url": "https://send.sgit.ai/send/"
-    },
-    {
-      "when": "2026-12-30T15:26Z",
-      "text": "The part with which our pages can ask a language model at OpenRouter, tried with made-up answers only",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/openrouter/README.md"
     }
   ],
   "confirmed_by_owner": {

@@ -60,3 +60,13 @@ The ready answers in English and Portuguese, the six tools as data with the one 
 
 **Checked, on this machine:** 15 and 14 tests of its own; six faults that I put into the panel were each found; axe finds nothing in the panel at 1280 and 390 pixels, light and dark; the gate passes. In the second form, of the others: feedback_page and policy. In the first form also who_reads, twin, speed, counted, versions, timeline, answers_back, home:size, obs, contacts, cases, briefing, briefing_page, secret:pages, secret:send, tools.
 **Not checked:** the whole set, above all because of `.htm`; Safari, Firefox, a real phone, a screen reader; a second reader for the Portuguese.
+
+## 0011: a list of commands, and /model says what it does
+On send-274-join 83606e75, SHA-256 ee8a43d2448885da817e453d2e79c24b47955cc830c684500f9233776efa97da. Asked by Dinis (31 December 2026, about 11:09Z). Picture: 0011.png.
+- a "/" in the box, or "All commands" under it, opens a list: each command, and what it does in plain words. Letters make it shorter, arrows and Enter choose, Escape closes only the list. /show, /go and /answer then list what one can choose
+- short names: /model /search /answer /look /show /go /timeline. The long ones, as /docs.search, still work
+- /model stands also as a button on the first view. While its address is asked, the panel says so, with Stop; an address that is not there is told after some three seconds, not ten
+- a tool that is switched off is not offered to a model, and is refused when it asks (cl-1.security.semgrep)
+- the frame of ask.send.sgit.ai gets allow="language-model", for a next version that can use the model of the browser itself
+
+**Checked:** ask, ask_panel 18, ask_model (33 with ask); the gate passes; looked at in English at 1280 and Portuguese at 390, day and night. **Not checked:** Safari, Firefox, a real phone, a screen reader, a second reader for the Portuguese.
