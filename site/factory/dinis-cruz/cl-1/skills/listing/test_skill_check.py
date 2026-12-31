@@ -15,8 +15,8 @@ class T(unittest.TestCase):
     def faults(self): return " | ".join(s.check(self.d)["faults"])
     def test_good(self): self.assertEqual(self.faults(), "")
     def test_hash_is_the_one_of_sha256sum(self):
-        self.put("scripts/a.py", "print(1)\n"); self.put("Zed.txt", "z"); self.put("a b.txt", b"\xff\x00")
-        o = subprocess.run("find . -type f | sed 's|^\\./||' | LC_ALL=C sort | tr '\\n' '\\0' | xargs -0 sha256sum | sha256sum", shell=True, cwd=self.d, capture_output=True, text=True).stdout.split()[0]
+        self.put("scripts/a.py", "print(1)\n"); self.put("Zed.txt", "z"); self.put("a b.txt", b"\xff\x00"); self.put("-t", "x")
+        o = subprocess.run("find . -type f -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum | sed 's|  \\./|  |' | sha256sum", shell=True, cwd=self.d, capture_output=True, text=True).stdout.split()[0]
         self.assertEqual(o, s.skill_hash(s.files_of(self.d)))
     def test_hash_changes(self):
         a = s.check(self.d)["hash"]; self.put("x.md", "x"); b = s.check(self.d)["hash"]; os.rename(os.path.join(self.d, "x.md"), os.path.join(self.d, "y.md")); c = s.check(self.d)["hash"]
@@ -26,6 +26,9 @@ class T(unittest.TestCase):
     def test_empty_folder(self): os.mkdir(os.path.join(self.d, "e")); self.assertIn("empty folder", self.faults())
     def test_odd_name(self): self.put("a\nb.md", "x"); self.assertIn("unusual", self.faults())
     def test_capitals(self): self.put("skill.md", "x"); self.assertIn("capitals", self.faults())
+    def test_capitals_of_folders(self): self.put("Docs/a", "1"); self.put("docs/b", "2"); self.assertIn("capitals", self.faults())
+    def test_capitals_file_and_folder(self): self.put("Docs", "1"); self.put("docs/b", "2"); self.assertIn("capitals", self.faults())
+    def test_capitals_in_different_folders(self): self.put("a/README", "1"); self.put("b/readme", "2"); self.assertEqual(self.faults(), "")
     def test_colon(self): self.put("SKILL.md", GOOD.replace('"Counts the words of a text. Use it for: a text."', "Counts. Use it for: a text")); self.assertIn("strict YAML", self.faults())
     def test_twice(self): self.put("SKILL.md", GOOD.replace("license:", "name: other\nlicense:")); self.assertIn("twice", self.faults())
     def test_licence_and_version(self):

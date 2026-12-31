@@ -20,7 +20,7 @@ def files_of(folder):
     """Every file, as (path, bytes), in the order of the bytes of the path. Anything unusual stops it."""
     if os.path.islink(folder) or not os.path.isdir(folder):
         raise ValueError(f"not a folder: {folder}")
-    out = []
+    out, seen = [], {}
     def stop(e): raise ValueError(f"cannot be read: {e.filename}")
     for base, dirs, names in os.walk(folder, onerror=stop):
         if not dirs and not names:
@@ -29,12 +29,10 @@ def files_of(folder):
             full = os.path.join(base, n); rel = os.path.relpath(full, folder).replace(os.sep, "/"); mode = os.lstat(full).st_mode
             if stat.S_ISLNK(mode): raise ValueError(f"a link, and not a file: {rel!r}")
             if not PATH.fullmatch(rel): raise ValueError(f"a name with unusual characters: {rel!r}")
+            if seen.setdefault(rel.lower(), rel) != rel: raise ValueError(f"two names that differ only in capitals: {rel!r}")
             if n in names:
                 if not stat.S_ISREG(mode): raise ValueError(f"not a normal file: {rel!r}")
                 with open(full, "rb") as f: out.append((rel, f.read()))
-    seen = {}
-    for rel, _ in out:
-        if seen.setdefault(rel.lower(), rel) != rel: raise ValueError(f"two names that differ only in capitals: {rel!r}")
     return sorted(out, key=lambda x: x[0].encode())
 
 
