@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 17.03 USD, an estimate of get_session and not a bill; 276,687 tokens of context (get_session, 21:55Z on 31 December 2026. It gave the same figures at 21:10Z, so what came after is not in them). Commits pushed today: 13 here with this one, 6 branches of Issues__Send, each with its pull request, and 2 branches of the site of Send. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T23:26Z
+- **1245 is for v0.2.84, and three of its pictures are drawn again** (db8f113b), after a second reading by cl-2.send.crm
+- **One test was red on GitHub's machines,** vault_arrives. Here it was good 12 of 12 times. The cause is not found
+- **Next:** cl-2.send.conductor names the tree for v0.2.84. Then 1245 and 1252 go on it, once. The line for the badges stays out of 1252, because the set has it
+
 ## 2026-12-31T22:52Z
 - **[Pull request 1252](https://github.com/SovereignWebsite/Issues__Send/pull/1252), for v0.2.84:** /files/, step 1 of "Your files" (#1119). What one sent and what lies in one's Google Drive, in one list. 24 of 24 parts of the tests that it can touch were good. Security has to read it
 - **[Pull request 1245](https://github.com/SovereignWebsite/Issues__Send/pull/1245), for v0.2.83:** the made-up pictures in Portuguese on the Portuguese home page and seven use cases (#820). Still in English: named there
