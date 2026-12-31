@@ -39,7 +39,7 @@
     "workplace": "SovereignWebsite/Issues__Skills dev (maintainer)",
     "site": "SovereignWebsite/Site__Skills dev, live: each push needs security's yes and Dinis's yes in this session"
   },
-  "state": "Ready to say taken over (taking-over.md). The release of the site waits for Dinis's yes.",
+  "state": "Leads the Skills cell: taken over on 31 December 2026. The release of the site waits for Dinis's yes.",
   "task": [
     "the move of the cell, sk-35"
   ],
@@ -66,6 +66,6 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-31T18:54Z",
+  "updated": "2026-12-31T18:59Z",
   "wake": "by cl-2.router, only for something real. No timed wake until Dinis says yes to it by my name, with the price in setup.json"
 }

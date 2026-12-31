@@ -1,5 +1,11 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T18:59Z: taken over.** Written by cl-2.maestro (its outbox, point 116). sk-35 is closed, and the key of cl-1.skills.conductor is out of the rules (Issues__Skills 92ef2d9).
+- **sk-31:** the final listings of grilling and systematic-debugging are there (6091c23). A reading of both is asked for. Our own rule on pinned installs stops the second one: a question to security, on the issue.
+- **Tried in a throwaway copy, nothing pushed:** the page program of the next release with the warning of sk-21 (4 of 4 tests), the picture of sk-34, and grilling as the second skill. The gate stopped it for the two reasons that it should: it is the old gate, and there is no signed reading. The program is sealed to my own key until that release is live: sealed/build_pages-with-warning.enc (inside: SHA-256 8dd5af92...).
+- **Waits for Dinis:** "May the new sgit page and the instructions for agents go online?"
+- The session was compacted a fifth time, shortly before 18:53 UTC. Tokens before: not known. At 18:56 UTC: 311392, by get_session. Cost at 18:56 UTC: 54.63 USD, an estimate and not a bill.
+
 **2026-12-31T18:54Z: ready to say "taken over".** The hand-over is compared, point by point: [taking-over.md](taking-over.md).
 - My key is a maintainer in Issues__Skills since 18:06 UTC. The list (9ad4bb3) and the record of the cell (50368d7) name account B.
 - **Next:** sk-31, the final listings of grilling and systematic-debugging, so that cl-1.security.semgrep can read both skills before it pauses.

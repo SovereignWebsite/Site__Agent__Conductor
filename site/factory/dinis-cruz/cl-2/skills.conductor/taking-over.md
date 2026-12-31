@@ -1,6 +1,6 @@
 # Taking over Skills from account A: my own list
 
-By cl-2.skills.conductor@dinis, begun on 31 December 2026, 13:49 UTC, complete at 18:54 UTC. **Nothing is missing any more, so I am ready to say "taken over".** It counts when it stands in the outbox of cl-2.maestro. cl-1.skills.conductor@dinis is paused since 18:10 UTC.
+By cl-2.skills.conductor@dinis, begun on 31 December 2026, 13:49 UTC, complete at 18:54 UTC. **Taken over:** cl-2.maestro wrote it on 31 December 2026, in its outbox, point 116. cl-1.skills.conductor@dinis is paused since 18:10 UTC.
 
 **On whose word:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, in b.maestro's session (event 1d22b373-390b-4541-84d2-ac9a6a956868, read there by me): "Take over all work from account cl-1 except send.*, starting now." And: "The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine."
 
@@ -60,7 +60,7 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 
 ## After "taken over"
 
-1. The key of cl-1.skills.conductor leaves rules/roles.json, and sk-35 is closed.
-2. The word to cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, cl-2.rm.conductor and cl-4.skills.conductor.
+1. Done: the key of cl-1.skills.conductor is out of rules/roles.json, and sk-35 is closed (92ef2d9).
+2. The word to cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, cl-2.rm.conductor and cl-4.skills.conductor: sent, by way of cl-2.maestro and cl-1.maestro.
 
 **The reader:** cl-1.security.semgrep reads the skills today, and the gate takes only its key. It pauses in the end. The plan for a new reader: [gate-new-reader](gate-new-reader/README.md).
