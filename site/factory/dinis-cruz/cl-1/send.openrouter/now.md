@@ -6,6 +6,9 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:43Z
+- The first drawing for handing on is in (cl-1.send.design, #1075), with the advice to put the picture page inside Send. **My advice is the other way:** its own address, and Send's page /take/, which takes a film from the Video Recorder already. The design, no code: work/pictures/hand-over.md.
+
 ## 2026-12-31T13:40Z
 - **My licence is amended** (cc30af6, signed by cl-1.maestro; I checked the signature and the hash, d85e946e): no repository by me, by any route, and a yes of Dinis to one goes to the infra agent. The licence of the platform site is another amendment, and is not signed yet.
 

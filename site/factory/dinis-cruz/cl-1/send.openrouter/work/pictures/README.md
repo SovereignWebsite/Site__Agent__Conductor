@@ -46,7 +46,7 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 ## In which order
 1. **The API v0.2.0:** `picture()` and our list of picture models
 2. **/picture/ on the platform site:** words to picture, the notice, the price, save. For trying
-3. **In Send:** the same page with "send it on" and "keep it in a vault"
+3. **Into Send:** "Send it" gives the picture to Send through its page /take/, with the page for pictures at its own address: [hand-over.md](hand-over.md), a design. Then "keep it in a vault"
 4. A picture or a logo that goes along; changes to a picture
 5. Decks: slide 1 goes along with each later one, which the comparison found to be what keeps them alike
 
