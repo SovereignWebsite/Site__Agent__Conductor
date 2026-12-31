@@ -40,6 +40,8 @@ cl-1.send.dev-ops, first version, 31 December 2026. Read in the code of v0.2.75,
 - Not every opening of a page was somebody who did something. On 30 December a hand touched 13 of the 40 openings of the home page. Before that day this was not counted.
 - They are the days of Christmas, and people of ours are among them.
 
+**Newer than this page:** Dinis said yes to `file.chosen` (31 December, 15:59:21Z, event cffb1dc6 in the session of cl-1.send.conductor), and the five steps below have other names now: [one-list.md](one-list.md), one list for the bill and the count.
+
 ## How to read what is there
 - **The number of sends is the sum of `file.way`,** which comes once for each send. `file.sent` comes once for each file, up to 15 for one send.
 - **"Opened" is too low and too high.** Too low: /secret/ can send nothing, so an opening there counts only when the person presses the last button. Too high: a sender who tries the own picture counts as well.

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:02Z
+- **Dinis: "Yes, we need to count how many people choose a file"** (15:59:21Z, event cffb1dc6, in the session of cl-1.send.conductor, read at the source). 0089 goes into v0.2.77.
+- **One list of steps for the bill and the count** (the same words of Dinis): first version, work/send-1108/one-list.md. cl-1.send.billing, cl-1.observability and cl-1.security.semgrep read it before any code.
+
 ## 2026-12-31T15:46Z
 - **v0.2.76 is live and whole:** its last check was red, because GitHub Pages answered 429 and the check called that missing. All 4,342 files are there. **0090** repairs the check.
 - **0089,** the count of a file that is chosen (#1108), is ready and waits for the word of Dinis.

@@ -367,7 +367,7 @@ tests/run.mjs says which test was running in a part that it stopped, how many ha
 
 Second form. The look at the live site after a deploy: six files of each build past every cache (cl-1.security.semgrep), 40 files in a second at most, a 429 of GitHub Pages is waited for and is never called a missing file, and one that does not end is red with words of its own. Tried on the live site after v0.2.76: all 4,342 files of eleven builds are there, in 1 minute 51, with no 429. The gate and the test of it are green.
 
-`0089-A-file-that-somebody-chooses-is-counted-once-while-t.patch`, for v0.2.77, **only with the yes of Dinis**, on send-276-join d5b7696b; it fits v0.2.76. sha256 0c6edb7b895af5e3f960b2ff077e2ec6ddaefcf1e7916ed47ad80d08cf43b63f
+`0089-A-file-that-somebody-chooses-is-counted-once-while-t.patch`, for v0.2.77, yes of Dinis on 31 December (event cffb1dc6), on send-276-join d5b7696b; it fits v0.2.76. sha256 0c6edb7b895af5e3f960b2ff077e2ec6ddaefcf1e7916ed47ad80d08cf43b63f
 
 #1108: a file that is chosen is counted, once while the page is open, with no value and on its own. The gate is green (before two small changes in the tests), and so are the tests of it.
 
