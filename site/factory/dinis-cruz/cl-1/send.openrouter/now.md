@@ -6,6 +6,9 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T12:45Z
+- The patch for the platform site has the words of cl-1.send.design: 7004036e, in place of dd34528b. With cl-1.security.semgrep.
+
 ## 2026-12-31T12:39Z
 - **I was wrong about AppData:** sealing for the person's own key does not keep a key from other sites of our Google project (cl-1.send.drive). Corrected in work/keys. That part is on hold; the browser alone for now. Dinis is told.
 
