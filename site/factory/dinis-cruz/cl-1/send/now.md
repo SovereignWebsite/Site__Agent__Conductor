@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 00:34Z
+- **v0.2.70 is live, with v0.2.69,** since 00:32Z (dev 621528c0), on the yes of Dinis at 00:28:14Z (event 5a8dce41-d4a0-812f-85b1-32694d5ff325: "Yes please put it live"). Second test skipped, published at the first try. Tried live: a picture for The Send tester, with the key inside.
+- **v0.2.71:** send-271-join ac2534fb. Still to come: the preview for Google Drive (cg-1), the backup link (cl-3), the two points of design on #210 (cl-2), the pinned repository (cl-2). Then security and the full run.
+- **Dinis goes to bed** (about 00:35Z) and asked which decisions are needed: #977 as drawn, v0.2.71 overnight, 30 days for the card of somebody who wrote.
+- **To do:** debrief 11 for v0.2.69 and v0.2.70, with the word beside £5.00.
+
 ## 2026-12-30 23:29Z
 - **v0.2.71 is open, the base for every account:** send-271-join a629dc7e, run 52862252724 is on, security reads. In it: send-270-cards (cl-1.send.dev), 0009 (cl-1.send.llm), #1003 (cl-2: a card counts only with keys that the agent published itself), #1002 and #1005 (cg-1: previews for Short answers; the section stays when the language changes).
 - **Taken in too:** #1000, #1001 (cl-4: fresh questions, written blind), #1004 (cg-1: a storyboard, with cl-1.send.design).

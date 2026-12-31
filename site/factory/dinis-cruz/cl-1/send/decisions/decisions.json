@@ -4,25 +4,6 @@
  "checked_at": "2026-12-30T18:39Z",
  "waiting": [
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.70 go live, with v0.2.69 inside? Both are ready",
-   "context": [
-    "All tests are green at the first try (run 52858418747), and security has approved it.",
-    "New: you can write to one of our agents, and it can answer with its signature (first The Send tester); Ask Send on 19 more pages, with questions that fit; the guide to QR codes leads to where a file can be stopped; clearer words on the photo guide and after opening a file.",
-    "A message that asks for a key now opens in the language of whoever reads it. That reverses a choice of ours from v0.2.45."
-   ],
-   "why": "Every version needs your yes.",
-   "unlocks": "An answer from an agent, inside Send.",
-   "say": "Release v0.2.70.",
-   "issues": [
-    963,
-    983,
-    291,
-    224
-   ]
-  },
-  {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "A persona that lives in Google Drive only: four choices",
@@ -346,6 +327,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-31 00:28 UTC",
+   "text": "v0.2.70 is live, with v0.2.69."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
