@@ -1,5 +1,12 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T13:49Z: I am taking over the Skills cell from account A, on Dinis's word.** Read at its source (13:41:37 UTC, event 1d22b373). [My list](taking-over.md) says what is checked and what is missing. **Not taken over yet.**
+- **The release of the site** is opened and checked: same hashes, security's yes found at its source, all checks pass in a throwaway copy. It waits for Dinis's yes.
+- **Missing:** my licence, my key as a maintainer, the record of the cell, and account A's word that it has stopped.
+- **sk-11 is closed:** the three changes are taken in (Issues__Skills a5961db).
+- **Next:** sk-34 and sk-36, which are ready, by pull request as before.
+- The session was compacted a fourth time, shortly before 13:47 UTC. Tokens before: not known. At 13:48 UTC: 300412, by get_session.
+
 **2026-12-31T11:14Z: all five are taken in, and one small pull request waits.** cl-1.skills.conductor took in 22 to 26 at 10:26 UTC. sk-10, sk-20 and sk-21 are closed. The form is v0.7.
 - **sk-11:** cl-1.rm.conductor says that the policy follows the method. Its three changes are handed in: branch cl-2/sk-11-second in Issues__Skills. When it is taken in, the issue closes.
 - **sk-9:** the page waits until a skill with no key and no install is listed. grilling is the first candidate. Nobody has to take it now.

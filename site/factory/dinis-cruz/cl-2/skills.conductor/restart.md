@@ -2,6 +2,14 @@
 
 **Now:** gen 1, session https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g. The state is in now.md and agent.json.
 
+## The move from account A (31 December 2026, top job)
+Dinis, 13:41:37 UTC, in b.maestro's session (event 1d22b373): "Take over all work from account cl-1 except send.*, starting now." Read [taking-over.md](taking-over.md) first, then ../../cl-1/skills/handover.md.
+- **Push nothing to Site__Skills** before all three: my licence, Dinis's yes in this session to that release, and account A's word that cl-1.skills.conductor has stopped. The commit names the event of his yes. My first commit there adds only my public key.
+- **The release** is sealed: ../../cl-1/skills/sealed/. Open it with sgit pki decrypt, outside every repository, and check the hashes in the hand-over. What is in it stays private until it is live, also in messages.
+- **Then ask Dinis item 25.** One question at a time.
+- **Taken over** is a check: go through taking-over.md, commit it, send b.maestro the commit with "ready to say taken over".
+- cl-1.security.semgrep goes on reading. Requests to it go through b.maestro.
+
 ## Faster until 09:00 UTC on 3 January 2027
 Dinis Cruz, 30 December 2026, 11:23:31 UTC, in b.maestro's session (event 3e9861e2-923b-46ab-8687-26eb18c9ed6a, read there by me): "Speed those up too". b.maestro had asked, by its message: "Should the RiskMandate and Skills conductors also work non-stop until 3 January, once they have tasks?" On the budget, at 11:22:37 UTC (event 33545238): "don't worry about that daily budget, we have plenty of usage left here on this account".
 - When a task is handed in or paused, take the next ready one at once, without waiting for a wake. One open task for me, and one for each helper agent.

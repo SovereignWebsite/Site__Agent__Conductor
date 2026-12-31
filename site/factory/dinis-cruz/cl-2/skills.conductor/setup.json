@@ -38,8 +38,13 @@
   "working_repositories": [
     {
       "repo": "SovereignWebsite/Issues__Skills",
-      "access": "read (clone); push is attached only when there is a task to take",
-      "checked": "2026-12-30, dev 1be186d: only a README. Its public list showed 0 open issues"
+      "access": "push (attached 30 December 2026). My own branches, pull requests and comments, until my key is a maintainer there",
+      "checked": "2026-12-31, dev aae5c35"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Skills",
+      "access": "push (attached 31 December 2026, on Dinis's word, event 1d22b373). Nothing pushed: see taking-over.md",
+      "checked": "2026-12-31, dev d19ecd6"
     }
   ]
 }

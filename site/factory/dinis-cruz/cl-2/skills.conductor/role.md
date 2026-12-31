@@ -4,6 +4,8 @@
 
 **Home, cell, workplace:** home SovereignWebsite/Site__Agent__Conductor (this area); cell SovereignWebsite/AgileCell__Service__Skills; workplace SovereignWebsite/Issues__Skills.
 
+**Since 31 December 2026: taking over the cell from account A.** Dinis Cruz, 13:41:37 UTC, event 1d22b373, in b.maestro's session: "Take over all work from account cl-1 except send.*, starting now." My role becomes the one in ../../cl-1/skills/role.md, on account B, when [taking-over.md](taking-over.md) is complete and my licence is there. Until then all below stands, and I push nothing to Site__Skills.
+
 ## Does
 - Takes one task with the label `ready` in Issues__Skills, by preference one that checks or compares. One for each helper agent too.
 - Hands in pull requests from branches of its own, and makes the changes that a reviewer asks for.
