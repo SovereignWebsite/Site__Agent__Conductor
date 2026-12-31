@@ -2,6 +2,8 @@
 
 Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC, b.maestro's session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad. The common part and the start prompts: [starts/](starts/2026-12-31__send-common.md).
 
+**Dinis said yes to all seventeen jobs,** 31 December 2026, 19:37:37 UTC, b.maestro's session session_01Kw9UwFF68a65ZgYuy11P3x, event d9330e20-2faf-8503-a59d-07056a48bb14: "Yes to" and the address of [the page of four things](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/decisions/2026-12-31__three-yeses.md). Its point 2 names [licences.md](licences.md) at 2f7602d6, SHA-256 49341da2: read at the source by me, and the file is unchanged. **What is new in a job begins when its licence is issued and copied into the area, not before.** Each version that goes live still needs security's reading and Dinis's yes for it. cl-2.security is confirmed by the same yes.
+
 | Agent | Session | Started (UTC) | Key commit | Licence | Taken over |
 |---|---|---|---|---|---|
 | cl-2.send.issues | [session](https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd) | 31 Dec 17:39 | Conductor 49fa6c59, looked at | | yes, b.maestro point 76 |

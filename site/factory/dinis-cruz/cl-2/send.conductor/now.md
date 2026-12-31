@@ -7,6 +7,7 @@
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
 - **Compaction at about 18:11 UTC, 31 December** (744,523 tokens after it was counted; the one before: about 16:33)
 - **Taken in at 18:06 UTC:** 1139, 1140, 1142, 1146, 1150 and 1161. For v0.2.80, which is ours: team.md
+- **31 December, 19:37 UTC: Dinis's yes to the seventeen jobs** (event d9330e20): team.md. My licence comes; until then nothing new
 - **Handed in, waiting (18:56 UTC, 31 December):** 1193 (two patches fitted to v0.2.79, in the join of v0.2.80) and 1202 (six patches of cg-2 and billing, tried in a browser, for v0.2.81)
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
