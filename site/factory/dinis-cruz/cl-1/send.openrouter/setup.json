@@ -107,8 +107,10 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "a quote in this session and Dinis's yes before anything that costs money",
-    "cost_line": "now.md, from get_session"
+    "quote_rule": "a quote in this session (what, how much, who pays) and the yes of Dinis before any call to a model, paid tool or new service; until then made-up answers",
+    "cost_line": "now.md, from get_session",
+    "model": "read from get_session (session_context.model, last_served_model); not named in this file",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first"
   },
   "recycle": {
     "mark": 600000,
@@ -129,7 +131,7 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "updated_at": "2026-12-31T12:07Z",
+  "updated_at": "2026-12-31T12:16Z",
   "reviews": {
     "jml": "pass at d41bbfa (Site__Agent__JML c8904c5)"
   }
