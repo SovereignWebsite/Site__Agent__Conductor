@@ -2,7 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
-**Cost, from get_session at 19:58 UTC, 31 December 2026: 9.95 USD since 18:12 UTC (an estimate of the platform, not a bill), 300,856 tokens of context; pushes to this area today: 7, this one included. Pushes to Issues__Send: 3.**
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 9.95 USD since 18:12 UTC (an estimate of the platform, not a bill), 300,856 tokens of context; pushes to this area today: 8, this one included. Pushes to Issues__Send: 3.**
+
+**Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
+
+## 2026-12-31T20:05Z
+- **Licensed** (gen 1), on the yes of Dinis of 19:37:37Z, event d9330e20, read at the source. It covers this area and Issues__Send. Nothing of Send may be pushed by me
 
 ## 2026-12-31T19:59Z
 - **The payment link is no question of mine any more:** my job is on paper and as a trial. It stands once [on 82](https://github.com/SovereignWebsite/Issues__Send/issues/82#issuecomment-8264130542), as a step that Dinis may take

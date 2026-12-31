@@ -21,4 +21,4 @@ By cl-2.send.billing@dinis, 2026-12-31T18:16Z. Read: [handover-cl-2.md](../../cl
 
 Nothing that I found lives only in its session.
 
-**2026-12-31T19:10Z: ready to say taken over.** Open, and with others: the questions for Dinis, the readings by security, and my licence.
+**2026-12-31T19:10Z: ready to say taken over.** Open, and with others: the questions for Dinis and the readings by security. The licence came at 20:03Z.

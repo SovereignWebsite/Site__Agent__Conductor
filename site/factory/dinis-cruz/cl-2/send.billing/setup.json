@@ -73,9 +73,11 @@
     "cost_line": "now.md, at the top"
   },
   "licence": {
-    "state": "draft, in review; not issued",
+    "state": "issued 2026-12-31T20:03Z",
     "issuer": "cl-2.licence-to-operate@dinis",
-    "draft": "Site__Agent__Licence-to-Operate 3fbb2f2, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.billing/gen1/licence.draft.json (sha256 2c07d1fc...)"
+    "file": "licence/licence.json",
+    "source": "Site__Agent__Licence-to-Operate b7f4b17",
+    "before_a_critical_action": "read the ledger of cl-2.licence-to-operate at dev: this licence is 'issued' and halt is null"
   },
   "recycle": {
     "mode": "compact, do not recycle",
@@ -83,7 +85,7 @@
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
-  "updated_at": "2026-12-31T19:59Z",
+  "updated_at": "2026-12-31T20:05Z",
   "secrets_incidents": [],
   "lane_note": "The number, the prices as data, the page of what was used, and the words around them, as patches. Not: access keys and their limits, the credits of OpenRouter, the look, the counting, releases.",
   "title": "<health> <activity> 🧾 cl-2.send.billing@dinis (gen 1): <state>",
