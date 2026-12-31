@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T15:20Z
+- **Context compacted** at about 15:19 UTC (782,624 tokens before; get_session gave no number after).
+- **v0.2.76 is closed at fd0dcb27,** with the yes of cl-1.send.qa. It goes live only on the yes of Dinis to cl-1.send.conductor.
+- **For v0.2.77:** send-276-nokey-4 729aaad2, and completeKeys() as below.
+
 ## 2026-12-31T15:03Z
 - **v0.2.75 is live:** /sent/used/ and the language of a persona.
 - **For v0.2.76, all with the yes of security and qa:** /drive/ (5931ca96, joined), and send-276-nokey afae39d2 on 01497710: two repairs in login-drive.js and drive-identity.mjs.
