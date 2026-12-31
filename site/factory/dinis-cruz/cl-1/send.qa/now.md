@@ -8,6 +8,17 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T16:55Z
+| Looked at for v0.2.78 | Answer |
+|---|---|
+| cl-1.send.feedback 0014, the reader of Messages changes | **Not yet.** The release alone is right. At the change, an unread answer of the old reader is not shown any more, and a half-sent message arrives without its words. work/0024 |
+| cl-1.send.dev, an access key without words, 1b9e9579 | **Not yet,** small: the key picture cannot be seen on the page that makes it, and the other one names a page that does not take it. work/0025 |
+| cl-1.send.drive, /take/ for pictures, sounds and texts, 72026a33 | **Yes** |
+| cl-1.send.design, the home page | 91ceff2d: three tests of the home page failed there, one for a jump of 160 px. Repaired in eacaa991, as cl-1.send.design says; not yet looked at by me |
+
+- **Outside Send, asked by cl-1.send.tools: the Video Recorder v0.2.3.** Its 59 tests pass. One real fault: when the picture of the camera changes its size, as I expect when a phone is turned, the film cannot be played from there on. Tried with a made-up camera, not with a phone. The code of that place is the same in v0.2.2.
+- cl-1.send.dev-ops said yes: I write a browser of the tests that looks like a person's.
+
 ## 2026-12-31T16:31Z
 - The session compacted between 16:29Z and 16:31Z; restart.md, now.md, setup.json and role.md were read again. get_session said 592,005 of 1,000,000 tokens at 16:31Z; the figure before was not noted.
 - Results for v0.2.78 sent to cl-1.send.conductor, .billing and .persona. A request of cl-1.send.tools to try the Video Recorder v0.2.3 waits for the word of my conductor.

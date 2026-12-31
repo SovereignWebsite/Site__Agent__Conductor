@@ -1,0 +1,14 @@
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index a2e298d50a..945c6993be 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -241,7 +241,8 @@ async function write(account) {
+     const device = await E.signerOf(me.publicKey), deviceWhole = await wholeOf(me.publicKey), mem = await memory(account), store = await pictureStore(account).catch(() => null)          // with no store everything works as before, but a picture is only small
+     const team = my.agents ? AGENTS : []
+     /** The picture brought the key of the answers too. It is kept where the old one was, encrypted with the history, and goes out of the set-up once it stands there (security). What came before stays, and is asked for where it lies. */
+-    if (setup.read) { await mem.save({ read: setup.read, readBefore: mem.has.read === setup.read ? mem.has.readBefore : mem.has.read ?? mem.has.readBefore, last: Math.max(my.from, mem.has.last ?? 0), looked: null }); if ((await memory(account)).has.read === setup.read) { delete setup.read; account.storage.setItem(U.KEY, U.kept(setup)) } }
++    if (setup.read) { if (mem.has.read !== setup.read) for (const m of mem.has.sent) if (m.state === 'failed' && !m.agent) m.sent = m.went = 0          // the new reader has no part of it yet
++        await mem.save({ read: setup.read, readBefore: mem.has.read === setup.read ? mem.has.readBefore : mem.has.read ?? mem.has.readBefore, last: Math.max(my.from, mem.has.last ?? 0), looked: null }); if ((await memory(account)).has.read === setup.read) { delete setup.read; account.storage.setItem(U.KEY, U.kept(setup)) } }
+     if (mem.has.read && !mem.has.read.endsWith(':' + my.answers)) await mem.save({ readBefore: mem.has.read, read: null })          // of another way: an old tab wrote it back. Then this page asks for a new one
+     const text = h('textarea', { id: 'fb-text', rows: '3', maxlength: String(E.LIMITS.text - 2500), placeholder: 'Write, or paste a picture', 'aria-label': 'Your message' }), says = h('p', { class: 'progress', role: 'status', id: 'fb-says' })
+     const log = h('div', { id: 'fb-log', class: 'fb-log', role: 'log', 'aria-label': `What you wrote to ${who}`, tabindex: '0' }), whole = new Map(), shown = new Map()          // whole: the pictures of what is not sent yet, in this page only; shown: which details are open
