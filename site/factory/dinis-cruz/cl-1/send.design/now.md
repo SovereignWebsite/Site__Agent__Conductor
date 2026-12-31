@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:51Z
+- **The drawings of the accounts stand side by side, with my advice:** 1052 and 1063 (three.html), 1064, 1065 and 1075 (side-by-side.html), each in Issues__Send, work/cl-1.send.design. **One at a time to Dinis:** 1063 is asked here; then 1065, 1064, 1075, 1052.
+- **My two repairs for v0.2.76** are in send-276-join.
+
 ## 2026-12-31T14:17Z
 - **v0.2.75 is live** (14:14Z), with Review. Looked at live. The lane is not switched yet: I go on reading, and delete my copy of its keys at the switch.
 - **For v0.2.76:** send-design-276b 07307e2e on send-276-join 9929aec9: the bar in Portuguese on a small phone, the button Messages in a landmark.
