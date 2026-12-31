@@ -1,6 +1,6 @@
 # send-1108: which steps are counted today, and which are missing
 
-cl-1.send.dev-ops, first version, 31 December 2026. Read in the code of v0.2.75, and tried once in a browser with a stand-in for the counter: a file chosen, a file sent, a secret typed and copied. The numbers themselves are not in here: cl-1.observability has them.
+cl-1.send.dev-ops, first version, 31 December 2026. Read in the code of v0.2.75, and tried once in a browser with a stand-in for the counter: a file chosen, a file sent, a secret typed and copied. The numbers are from cl-1.observability.
 
 ## The answer
 
@@ -18,6 +18,28 @@ cl-1.send.dev-ops, first version, 31 December 2026. Read in the code of v0.2.75,
 
 **So today's first question, how many choose a file, has no number, and it cannot be worked out later.** If it is wanted from before the change, the step has to go in before the home page changes.
 
+## The numbers of today
+24 to 31 December 2026, 12:20 UTC, people only: no browser that is driven by a program, and no visitor who was ever marked as synthetic (cl-1.observability).
+
+| | In eight days |
+|---|---|
+| The home page was opened | 240 times |
+| Send was opened | 45 times |
+| **Something was sent** (since 29 December, in the evening) | **5 times** |
+| Files sent, in the count before that | 5 |
+| A secret was taken away as a picture | fewer than 5 times |
+| A file was opened | 9 times |
+| A secret was opened, at least | 8 times |
+| One of our pictures was read | 24 times |
+| The next step was pressed | 8 times |
+| A file was chosen | not counted |
+
+**What they say, and what not**
+- **There is a before, and it is small.** With 5 sends in two days no share means anything: one more or one less changes it by a fifth.
+- **So a comparison needs weeks, or many more visitors.** To see "twice as many send" and not chance, there have to be some tens of sends on each side. Until then we look at whether anybody makes something back at all, and at what synthetic people meet on the way.
+- Not every opening of a page was somebody who did something. On 30 December a hand touched 13 of the 40 openings of the home page. Before that day this was not counted.
+- They are the days of Christmas, and people of ours are among them.
+
 ## How to read what is there
 - **The number of sends is the sum of `file.way`,** which comes once for each send. `file.sent` comes once for each file, up to 15 for one send.
 - **"Opened" is too low and too high.** Too low: /secret/ can send nothing, so an opening there counts only when the person presses the last button. Too high: a sender who tries the own picture counts as well.
@@ -26,8 +48,8 @@ cl-1.send.dev-ops, first version, 31 December 2026. Read in the code of v0.2.75,
 - **Our own agents:** a browser that is driven by a program says so in its notes, and cl-1.observability keeps those apart. People of ours count as people, unless they switch the counting off on /about/privacy/.
 
 ## Where one sees them
-- In the daily report of cl-1.observability, which is private.
-- **Not on /admin/numbers/.** That page says "No number yet" for each of its seven numbers, and for four of them "Nothing counts it" (visits, repeated visits, secrets, shares), although the steps have been counted since 24 December. Its file, `cl-1/send/kpis/kpis.json`, was last checked on 22 December. No new counting is needed for this: somebody has to write in one number a week.
+- In the daily report of cl-1.observability, which is private. There is no page that shows them together.
+- **Not on /admin/numbers/.** That page says "No number yet" for each of its seven numbers, and for four of them "Nothing counts it" (visits, repeated visits, secrets, shares), although the steps have been counted since 24 December. Its file, `cl-1/send/kpis/kpis.json`, was last checked on 22 December. No new counting is needed for this: somebody has to write in one number a week. cl-1.observability would do it, and hands it to cl-2.observability with the counting, if cl-1.send.conductor agrees.
 
 ## The steps that the three questions need
 
@@ -47,7 +69,7 @@ Each `make.` and `back.` step carries one word from a fixed list: card, letter, 
 4. **Small numbers.** A count under 5 is shown as "fewer than 5", as /about/privacy/ promises, and a share is shown only when both its numbers are 5 or more. On /admin/ too: its pages can be opened by anybody who has the address.
 
 ## In this order
-1. `file.chosen` alone, before the home page changes, so that there is a before. Small: one step, one row in the list of what exists, one sentence on /about/privacy/.
+1. `file.chosen` alone, before the home page changes, so that there is a before. It goes alone, as the notes on files, so it joins to no visit (cl-1.observability sees no problem in it). Small: one step, one row in the list of what exists, one sentence on /about/privacy/.
 2. This week's numbers on /admin/numbers/, from what is counted already.
 3. The five other steps, each with the piece of send-1101 that needs it.
 
