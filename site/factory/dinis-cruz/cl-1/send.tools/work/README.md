@@ -17,3 +17,16 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 **Checked here:** The parts tools (look), lang (list) and lang_links and the gate pass. Looked at in Chromium: 320 pixels light, 390 dark in Portuguese, 1280 light; nothing is wider than the screen.
 
 **Not checked:** Safari and Firefox, a real phone, large text. The film does not come back to Send yet: the person saves it, and picks it on Send. That way is the next step of #416.
+
+## 0003 to 0007, for v0.2.75
+
+On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all five, before the build, is b3fd918e71a3dfc98b7d138490899a98c60513f4. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
+
+- **0003-picture-tools** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. Two things to know: a picture may have up to 50 million dots when it is opened, because phones make 24 and 48, and the result has at most 16.7 million; security has to say yes to that number or name another. And a cover is one dot larger on each side than what was pulled
+- **0004-uuid-stars** (#531): on `/tools/uuid/`, "See it as a star chart", with another UUID beside it to compare. Not in it: that the picture opens on Send, which the issue asks for too
+- **0005-picture-links** (#224): the pictures for a link to the three pages, in both languages. Large, because the pictures are in it
+- **0006-zip-hidden-data** (#821): with several photos, one that is small enough already keeps every dot, and its hidden data comes off, by the module that Send uses. After a point of cl-1.security.semgrep
+- **0007-vault-key-card** (#538): what is inside says what it is, steps 2, 3 and 4a. By cl-3.send.conductor, brought onto the branch of today
+
+**Checked here, with all five together:** the gate, says, vault_key, picture_tool and tools (uuid). A longer round is still running (2026-12-31T12:06Z), and its result comes here before the hand-in. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
+**Not checked:** Safari and Firefox, a real phone, a screen reader, and the parts of the tests that are not named.

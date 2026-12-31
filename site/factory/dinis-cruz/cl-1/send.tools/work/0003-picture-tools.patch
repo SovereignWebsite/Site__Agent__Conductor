@@ -1,0 +1,1112 @@
+From 176eb2a7ad688a6c8c227879ac60041c9d0e9cce Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:45:26 +0000
+Subject: [PATCH 1/5] Three tools for a picture: smaller, cover a part, crop
+ and turn (Issues__Send #821)
+
+One engine (assets/tools/picture.mjs) and one tool (pictures.mjs), with a page for each job.
+The new file is written from the dots alone. English and Portuguese.
+
+Agent: cl-1.send.tools@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
+---
+ tests/parts.json                              |   4 +
+ tests/picture-tool/check.py                   |  14 ++
+ tests/picture-tool/make.py                    |  35 ++++
+ tests/test_picture_tool.mjs                   | 104 +++++++++++
+ tests/test_pictures_tool.mjs                  |  83 +++++++++
+ tests/test_tools.mjs                          |   4 +-
+ website/assets/tools/picture.mjs              | 137 ++++++++++++++
+ website/assets/tools/pictures.mjs             | 169 ++++++++++++++++++
+ website/assets/tools/tools.css                |  28 +++
+ website/data/features.json                    |   8 +
+ website/data/page-kinds.json                  |   3 +
+ website/lang/pages.json                       |   5 +-
+ website/lang/pt/every-persona.json            |   3 +
+ website/lang/pt/tools-every.json              |   5 +
+ website/lang/pt/tools-list.json               |   3 +
+ website/lang/pt/tools-photo-says.json         |   1 -
+ website/lang/pt/tools-photo.json              |   1 -
+ website/lang/pt/tools-pictures.json           |  99 ++++++++++
+ .../tools/cover-part-of-a-picture/index.html  |  31 ++++
+ website/pages/tools/crop-a-photo/index.html   |  30 ++++
+ website/pages/tools/index.html                |   3 +
+ website/pages/tools/smaller-photo/index.html  |  31 ++++
+ website/site.json                             |  12 ++
+ 23 files changed, 808 insertions(+), 5 deletions(-)
+ create mode 100644 tests/picture-tool/check.py
+ create mode 100644 tests/picture-tool/make.py
+ create mode 100644 tests/test_picture_tool.mjs
+ create mode 100644 tests/test_pictures_tool.mjs
+ create mode 100644 website/assets/tools/picture.mjs
+ create mode 100644 website/assets/tools/pictures.mjs
+ create mode 100644 website/lang/pt/tools-pictures.json
+ create mode 100644 website/pages/tools/cover-part-of-a-picture/index.html
+ create mode 100644 website/pages/tools/crop-a-photo/index.html
+ create mode 100644 website/pages/tools/smaller-photo/index.html
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 0b7d591b4..14a2ca684 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -107,6 +107,10 @@
+   {"file": "tools", "part": "look", "seconds": 28},
+   {"file": "tools", "part": "uuid", "seconds": 3},
+   {"file": "tools", "part": "hand", "seconds": 40, "about": "what a tool made goes on to Send, and the tools reach no server (Issues__Send #415)"},
++  {"file": "picture_tool", "part": "all", "seconds": 18, "pip": ["pillow"], "about": "the engine of the picture tool: smaller, crop, turn, cover, words, read again by Pillow (Issues__Send #821)"},
++  {"file": "pictures_tool", "part": "save", "seconds": 14, "pip": ["pillow"], "about": "the three pages of the picture tool: what they save, read again by Pillow (Issues__Send #821)"},
++  {"file": "pictures_tool", "part": "hand", "seconds": 10, "pip": ["pillow"]},
++  {"file": "pictures_tool", "part": "look", "seconds": 25, "pip": ["pillow"]},
+   {"file": "tools", "part": "cards", "seconds": 61, "about": "/tools/cards/, a card for an occasion (Issues__Send #525)"},
+   {"file": "drawn", "part": "chat", "seconds": 188},
+   {"file": "drawn", "part": "chat-more", "seconds": 115},
+diff --git a/tests/picture-tool/check.py b/tests/picture-tool/check.py
+new file mode 100644
+index 000000000..ecb32e5fa
+--- /dev/null
++++ b/tests/picture-tool/check.py
+@@ -0,0 +1,14 @@
++"""Reads a picture again with Pillow, a program that is not ours. python3 check.py <file> [x y width height] -> JSON; the four numbers are a part of it"""
++import json, sys
++from PIL import ExifTags, Image
++
++data = open(sys.argv[1], 'rb').read(); im = Image.open(sys.argv[1]); im.load()
++segments = []
++if data[:2] == b'\xff\xd8':
++    at = 2
++    while data[at + 1] != 0xDA: segments.append('%02x' % data[at + 1]); at += 2 + int.from_bytes(data[at + 2:at + 4], 'big')
++out = {'format': im.format, 'size': im.size, 'bytes': len(data), 'exif': len(im.getexif()), 'xmp': b'xmpmeta' in data, 'segments': segments, 'pictures': data.count(b'\xff\xd8\xff'), 'zip': b'PK\x03\x04' in data, 'preview': 0x0201 in im.getexif().get_ifd(ExifTags.IFD.IFD1), 'mode': im.mode,
++       'corners': [im.convert('RGBA').getpixel(p) for p in ((0, 0), (im.width - 1, 0), (0, im.height - 1), (im.width - 1, im.height - 1))]}
++rgb = im.convert('RGB'); out['pink'] = sum(1 for r, g, b in rgb.get_flattened_data() if r > 150 and b > 150 and g < 90) if im.width * im.height <= 2e6 else None
++if len(sys.argv) > 2: x, y, w, h = map(int, sys.argv[2:6]); out['part'] = [c for c in rgb.crop((x, y, x + w, y + h)).getextrema()]
++print(json.dumps(out))
+diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
+new file mode 100644
+index 000000000..4d091e5e7
+--- /dev/null
++++ b/tests/picture-tool/make.py
+@@ -0,0 +1,35 @@
++"""Made-up pictures for test_picture_tool.mjs. Nothing in them is anybody's. python3 make.py <folder>"""
++import io, struct, sys, zipfile, zlib
++from pathlib import Path
++from PIL import Image, ImageDraw
++
++to = Path(sys.argv[1])
++photo = Image.effect_noise((1600, 1000), 60).convert('RGB')          # hard to pack, as a photo is
++d = ImageDraw.Draw(photo)
++d.rectangle([608, 400, 1007, 495], fill=(255, 0, 255))               # what gets covered: a colour that is nowhere else. On whole blocks of 16, so that the JPEG carries nothing of it to the dots beside it
++exif = Image.Exif(); exif[0x010F] = 'Madeup'; exif.get_ifd(0x8825).update({1: 'N', 2: (0.0, 30.0, 0.0), 3: 'W', 4: (0.0, 30.0, 0.0)})
++xmp = b'<x:xmpmeta xmlns:x="adobe:ns:meta/">made-up place</x:xmpmeta>'
++photo.save(to / 'photo.jpg', quality=95, exif=exif, xmp=xmp)
++# the same photo, with every place where the old picture can stay inside a file: a small preview in the Exif, a second picture behind the end, as phones write it, and a ZIP behind that
++small = io.BytesIO(); photo.resize((160, 100)).save(small, 'JPEG', quality=80); small = small.getvalue(); second = io.BytesIO(); photo.resize((800, 500)).save(second, 'JPEG'); second = second.getvalue()
++ifd = lambda rows, after: struct.pack('<H', len(rows)) + b''.join(struct.pack('<HHII', *r) for r in rows) + struct.pack('<I', after)
++tiff = b'II*\0' + struct.pack('<I', 8) + ifd([(0x0112, 3, 1, 1)], 26) + ifd([(0x0103, 3, 1, 6), (0x0201, 4, 1, 68), (0x0202, 4, 1, len(small))], 0) + small
++plain = io.BytesIO(); photo.save(plain, 'JPEG', quality=95); plain = plain.getvalue(); block = b'Exif\0\0' + tiff; box = io.BytesIO()
++with zipfile.ZipFile(box, 'w') as z: z.writestr('old.jpg', second)
++(to / 'preview.jpg').write_bytes(plain[:2] + b'\xff\xe1' + struct.pack('>H', len(block) + 2) + block + plain[2:] + second + box.getvalue())
++side = Image.new('RGB', (300, 200), 'blue'); ImageDraw.Draw(side).rectangle([0, 0, 99, 99], fill='red'); turned = Image.Exif(); turned[0x0112] = 6
++side.save(to / 'side.jpg', quality=95, subsampling=0, exif=turned)                # shown upright it is 200 x 300, with the red at the top right
++photo.crop((0, 0, 400, 300)).save(to / 'photo.webp', lossless=True)
++clear = Image.new('RGBA', (400, 300), (0, 0, 0, 0)); ImageDraw.Draw(clear).ellipse([100, 50, 300, 250], fill=(0, 128, 0, 255)); clear.save(to / 'clear.png')
++flat = Image.new('P', (1600, 1000)); flat.putpalette([0, 0, 0, 255, 255, 255] + [i % 256 for i in range(762)]); f = ImageDraw.Draw(flat)
++for i in range(0, 1600, 8): f.line([i, 0, 1599 - i, 999], fill=1)
++flat.save(to / 'lines.png', optimize=True)                           # two colours: half as wide it has greys, and more bytes
++Image.effect_noise((600, 450), 40).convert('RGB').resize((6000, 4500)).save(to / 'phone.jpg', quality=80)          # 27 million dots, as a new phone makes
++frames = [Image.new('RGB', (40, 30), c) for c in ('red', 'green', 'blue')]
++for name in ('moves.gif', 'moves.png', 'moves.webp'): frames[0].save(to / name, save_all=True, append_images=frames[1:], duration=100)
++frames[0].save(to / 'still.gif')
++(to / 'cut.jpg').write_bytes((to / 'photo.jpg').read_bytes()[:500])
++chunk = lambda t, b: struct.pack('>I', len(b)) + t + b + struct.pack('>I', zlib.crc32(t + b))
++for name, w, h in (('huge.png', 60000, 60000), ('long.png', 16385, 1), ('many.png', 8001, 6250)):
++    (to / name).write_bytes(b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', w, h, 8, 2, 0, 0, 0)) + chunk(b'IDAT', zlib.compress(b'')) + chunk(b'IEND', b''))
++(to / 'drawing.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9"><script>1</script></svg>')
+diff --git a/tests/test_picture_tool.mjs b/tests/test_picture_tool.mjs
+new file mode 100644
+index 000000000..3fda14a5f
+--- /dev/null
++++ b/tests/test_picture_tool.mjs
+@@ -0,0 +1,104 @@
++/* test_picture_tool.mjs: the engine of the picture tools (Issues__Send #821, assets/tools/picture.mjs), in Chromium and with no page. The pictures are made up by
++ * tests/picture-tool/make.py, and what comes out is read again by Pillow (tests/picture-tool/check.py).
++ *   node --test tests/test_picture_tool.mjs   (python3 with Pillow; SEND_API as for the other tests) */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { mkdtemp, readFile, writeFile } from 'node:fs/promises'
++import { execFileSync } from 'node:child_process'
++import { tmpdir } from 'node:os'
++import path from 'node:path'
++import { ROOT, start, end, visitor, go } from './browser.mjs'
++import { emptyPage } from './code.mjs'
++
++const PY = path.join(ROOT, 'tests/picture-tool'), folder = await mkdtemp(path.join(tmpdir(), 'send-821-')); execFileSync('python3', [path.join(PY, 'make.py'), folder])
++const near = (got, want, by = 12) => assert.ok(got.every((n, i) => Math.abs(n - want[i]) <= by), `${got} is not near ${want}`)
++let v, count = 0
++/** Runs a job of the engine in the browser. { code } when it does not go on, else what Pillow says about the new file. */
++async function job(name, how, edit = {}, options = {}, part = []) {
++    const b64 = (await readFile(path.join(folder, name))).toString('base64')
++    const got = await v.page.evaluate(async ([b64, how, edit, options]) => {
++        const m = await import('/assets/tools/picture.mjs')
++        try {
++            const pic = await m.open(new Blob([Uint8Array.from(atob(b64), c => c.charCodeAt(0))])), r = await m[how](pic, edit, options); pic.close()
++            const u = new Uint8Array(await r.blob.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); return { out: btoa(s), type: r.blob.type }
++        } catch (e) { return { code: e.code ?? String(e) } }
++    }, [b64, how, edit, options])
++    if (got.code) return got
++    const to = path.join(folder, `out-${++count}`); await writeFile(to, Buffer.from(got.out, 'base64'))
++    return JSON.parse(execFileSync('python3', [path.join(PY, 'check.py'), to, ...part.map(String)]).toString())
++}
++const SECRET = { x: 608, y: 400, width: 400, height: 96 }
++
++describe('the engine of the picture tools (#821)', () => {
++    before(async () => { await start(); v = await visitor(); await emptyPage(v.context); await go(v.page, '/404.html') })
++    after(async () => { await v?.context.close(); await end() })
++
++    test('a photo that is written again has the same size and nothing hidden: no Exif, no place, no XMP, no small picture', async () => {
++        const r = await job('photo.jpg', 'make'); assert.deepEqual([r.format, r.size, r.exif, r.xmp], ['JPEG', [1600, 1000], 0, false]); assert.ok(!r.segments.includes('e1') && !r.segments.includes('ed') && !r.segments.includes('fe'), r.segments.join())
++    })
++    test('a photo that lies on its side comes out upright', async () => { const r = await job('side.jpg', 'make'); assert.deepEqual(r.size, [200, 300]); near(r.corners[1], [254, 0, 0, 255]); near(r.corners[0], [0, 0, 254, 255]) })
++    test('crop, and each quarter turn: the size, and which corner is where', async () => {
++        const crop = { x: 100, y: 0, width: 100, height: 200 }          // of the upright one: red above, blue below
++        for (const [turn, size, red, blue] of [[0, [100, 200], [0, 1], [2, 3]], [1, [200, 100], [1, 3], [0, 2]], [2, [100, 200], [2, 3], [0, 1]], [3, [200, 100], [0, 2], [1, 3]]]) {
++            const r = await job('side.jpg', 'make', { crop, turn }, { type: 'image/png' }); assert.deepEqual(r.size, size, `turn ${turn}`)
++            for (const i of red) near(r.corners[i], [254, 0, 0, 255]); for (const i of blue) near(r.corners[i], [0, 0, 254, 255])
++        }
++    })
++    test('cover: every dot of the part has the one colour, and nothing of what was there is left, also at half dots, turned, cropped and made smaller', async () => {
++        assert.ok((await job('photo.jpg', 'make')).pink > 30000, 'without a cover it can be seen')
++        for (const type of ['image/jpeg', 'image/png', 'image/webp']) { const r = await job('photo.jpg', 'make', { covers: [SECRET] }, { type }, [608, 400, 400, 96]); assert.equal(r.pink, 0, type); for (const [, most] of r.part) assert.ok(most <= (type === 'image/png' ? 0 : 40), `${type} ${most}`) }
++        const half = { x: 608.6, y: 400.6, width: 398.8, height: 94.8 }; assert.equal((await job('photo.jpg', 'make', { covers: [half] }, { type: 'image/png' })).pink, 0, 'rounded outward')
++        for (const turn of [0, 1, 2, 3]) for (const [width, height] of [[1200, 700], [377, 233], [101, 67]]) {
++            const [w, h] = turn % 2 ? [height, width] : [width, height], r = await job('photo.jpg', 'make', { crop: { x: 300, y: 200, width: 1200, height: 700 }, turn, width: w, height: h, covers: [SECRET] }, { type: 'image/png' }); assert.equal(r.pink, 0, `${turn} ${width}`); assert.deepEqual(r.size, [w, h])
++        }
++    })
++    test('cover: no other picture is left in the file: not the small preview in the Exif, not the second picture behind the end, and not a ZIP', async () => {
++        const was = JSON.parse(execFileSync('python3', [path.join(PY, 'check.py'), path.join(folder, 'preview.jpg')]).toString()); assert.deepEqual([was.preview, was.pictures, was.zip], [true, 4, true], 'the old file has all three')
++        for (const [type, pictures] of [['image/jpeg', 1], ['image/png', 0], ['image/webp', 0]]) for (const how of ['make', 'smaller']) { const r = await job('preview.jpg', how, { covers: [SECRET] }, how === 'make' ? { type } : { type, most: 300000 }); assert.deepEqual([r.preview, r.pictures, r.zip, r.exif, r.pink], [false, pictures, false, 0, 0], `${how} ${type}`) }
++    })
++    test('words are drawn, and stand on top of a cover', async () => {
++        const r = await job('photo.jpg', 'make', { covers: [SECRET], words: [{ text: 'made up', x: 620, y: 410, size: 60, colour: '#ffffff', bold: true }] }, { type: 'image/png' }, [608, 400, 400, 96]); assert.deepEqual(r.part, [[0, 255], [0, 255], [0, 255]])
++    })
++    test('another format: see-through stays in PNG and WebP, and becomes white in a JPEG; a GIF that stands still becomes a PNG', async () => {
++        assert.equal((await job('clear.png', 'make')).corners[0][3], 0); assert.equal((await job('clear.png', 'make', {}, { type: 'image/webp' })).corners[0][3], 0); near((await job('clear.png', 'make', {}, { type: 'image/jpeg' })).corners[0], [255, 255, 255, 255], 2)
++        assert.equal((await job('still.gif', 'make')).format, 'PNG'); assert.equal((await job('photo.webp', 'make')).format, 'WEBP')
++    })
++    test('smaller is always smaller, and a size that was asked for is kept', async () => {
++        const was = (await readFile(path.join(folder, 'photo.jpg'))).length, r = await job('photo.jpg', 'smaller'); assert.ok(r.bytes < was); assert.deepEqual(r.size, [1600, 1000], 'nobody asked for fewer dots')
++        for (const most of [200000, 40000]) { const s = await job('photo.jpg', 'smaller', {}, { most }); assert.ok(s.bytes <= most, `${s.bytes} of ${most}`); assert.ok(Math.abs(s.size[0] / s.size[1] - 1.6) < 0.03, s.size.join()) }
++        assert.equal((await job('photo.jpg', 'smaller', { covers: [SECRET] }, { most: 100000 })).pink, 0, 'covered, also when it lost dots')
++        assert.equal((await job('photo.jpg', 'smaller', {}, { most: 50 })).code, 'most')
++        const lines = (await readFile(path.join(folder, 'lines.png'))).length; assert.ok((await job('lines.png', 'make', { width: 800, height: 500 })).bytes > lines, 'half as wide, and more bytes'); assert.equal((await job('lines.png', 'smaller', { width: 800, height: 500 })).code, 'not-smaller')
++    })
++    test('a photo with more dots than a canvas may have comes out with as many as fit, in the same shape, and a cover is still at its place', async () => {
++        const r = await job('phone.jpg', 'make'), [w, h] = r.size; assert.ok(w * h <= 16777216 && w * h > 16.7e6, r.size.join()); assert.ok(Math.abs(w / h - 4 / 3) < 0.001)
++        const c = await job('phone.jpg', 'make', { covers: [{ x: 3000, y: 2250, width: 3000, height: 2250 }] }, { type: 'image/png' }, [Math.ceil(w / 2), Math.ceil(h / 2), Math.floor(w / 2) - 1, Math.floor(h / 2) - 1]); assert.deepEqual(c.part, [[0, 0], [0, 0], [0, 0]])
++        assert.deepEqual((await job('phone.jpg', 'make', { crop: { x: 0, y: 0, width: 4000, height: 4000 } })).size, [4000, 4000], 'a part that fits keeps every dot')
++    })
++    test('what does not go on says why with a code, and never gets a canvas: moving pictures, SVG, a cut file, too many dots, numbers that are none', async () => {
++        for (const n of ['moves.gif', 'moves.png', 'moves.webp']) assert.equal((await job(n, 'make')).code, 'moves', n)
++        assert.equal((await job('drawing.svg', 'make')).code, 'kind'); assert.equal((await job('cut.jpg', 'make')).code, 'damaged'); for (const n of ['huge.png', 'long.png', 'many.png']) assert.equal((await job(n, 'make')).code, 'dots', n)
++        const bad = await v.page.evaluate(async () => {
++            const m = await import('/assets/tools/picture.mjs'), pic = { width: 100, height: 80 }, out = [], real = document.createElement; document.createElement = () => { throw new Error('a canvas') }
++            const c = { x: 0, y: 0, width: 10, height: 10 }
++            for (const e of [{ crop: { ...c, x: -1 } }, { crop: { ...c, width: 101 } }, { crop: { ...c, height: 0 } }, { crop: { ...c, x: 0.5 } }, { crop: { ...c, y: NaN } }, { turn: 4 }, { turn: 0.5 }, { width: 50 }, { width: NaN, height: 5 }, { width: -5, height: 5 }, { width: 101, height: 80 }, { width: 1e9, height: 1e9 },
++                { covers: [{ ...c, width: 0 }] }, { covers: [{ ...c, x: Infinity }] }, { covers: [{ ...c, colour: 'rgba(0,0,0,.5)' }] }, { words: [{ text: 'a', x: 0, y: 0, size: NaN }] }, { words: [{ text: 'a', x: 0, y: 0, size: 5, colour: 'url(x)' }] }]) out.push(await m.make({ ...pic, kind: 'png' }, e).then(() => 'made', x => x.code ?? x.message))
++            document.createElement = real; return out
++        }); assert.deepEqual([...new Set(bad)], ['edit'])
++    })
++    test('too many bytes are not read; a decoder that hangs is stopped, one that gives another size is refused, and no error has a word of the file', async () => {
++        const b64 = (await readFile(path.join(folder, 'still.gif'))).toString('base64')
++        const got = await v.page.evaluate(async b64 => {
++            const m = await import('/assets/tools/picture.mjs'), file = new File([Uint8Array.from(atob(b64), c => c.charCodeAt(0))], 'a stranger.gif'), code = p => p.then(() => 'opened', e => `${e.code}${/stranger/.test(e.message) ? ' with its name' : ''}`), out = []; let closed = 0
++            out.push(await code(m.open({ size: m.LIMITS.bytes + 1, arrayBuffer() { throw new Error('read') } })))
++            m.LIMITS.wait = 50; let give; out.push(await code(m.open(file, () => new Promise(ok => { give = ok })))); give({ close: () => closed++ }); await new Promise(ok => setTimeout(ok, 20))
++            out.push(await code(m.open(file, async () => ({ width: 41, height: 30, close: () => closed++ }))), await code(m.open(file, () => Promise.reject(new Error('a stranger'))))); return [...out, closed]
++        }, b64); assert.deepEqual(got, ['large', 'slow', 'damaged', 'damaged', 2])
++    })
++    test('a browser that has no room for the canvas, or cannot write the type, says so and saves nothing', async () => {
++        const got = await v.page.evaluate(async () => {
++            const m = await import('/assets/tools/picture.mjs'), c = document.createElement('canvas'); c.width = c.height = 20; const pic = { kind: 'png', width: 20, height: 20, bytes: 1e6, source: c }, P = CanvasRenderingContext2D.prototype, H = HTMLCanvasElement.prototype, fill = P.fillRect, blob = H.toBlob, code = p => p.then(() => 'made', e => e.code)
++            P.fillRect = () => {}; const empty = await code(m.make(pic)); P.fillRect = fill; H.toBlob = function (ok) { blob.call(this, ok, 'image/png') }; const other = await code(m.make(pic, {}, { type: 'image/webp' })); H.toBlob = blob; return [empty, other, await code(m.make(pic))]
++        }); assert.deepEqual(got, ['canvas', 'format', 'made'])
++    })
++})
+diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
+new file mode 100644
+index 000000000..3f384ed42
+--- /dev/null
++++ b/tests/test_pictures_tool.mjs
+@@ -0,0 +1,83 @@
++/* test_pictures_tool.mjs: the pages of the picture tool (Issues__Send #821): /tools/smaller-photo/, /tools/cover-part-of-a-picture/ and /tools/crop-a-photo/, in Chromium, with the made-up
++ * pictures of tests/picture-tool/make.py. What a page saves is read again by Pillow. The engine alone is in test_picture_tool.mjs.
++ *   node --test tests/test_pictures_tool.mjs   PART=save, hand or look; AXE and SHOTS as in browser.mjs */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { mkdtemp, writeFile } from 'node:fs/promises'
++import { execFileSync } from 'node:child_process'
++import { tmpdir } from 'node:os'
++import path from 'node:path'
++import { ROOT, WAIT, start, end, visitor, go, saved, look } from './browser.mjs'
++import { parts } from './stop.mjs'
++
++const { skip } = parts('save', 'hand', 'look'), PY = path.join(ROOT, 'tests/picture-tool'), folder = await mkdtemp(path.join(tmpdir(), 'send-pictures-')); execFileSync('python3', [path.join(PY, 'make.py'), folder])
++const SMALL = '/tools/smaller-photo/', COVER = '/tools/cover-part-of-a-picture/', CROP = '/tools/crop-a-photo/', f = name => path.join(folder, name); let count = 0
++before(start); after(end)
++async function tool(at, files, options) {
++    const v = await visitor(options), { page } = v; await go(page, at); await page.waitForSelector('[data-tool]:not([hidden])', { timeout: WAIT }); await page.waitForLoadState('networkidle'); v.sent.length = 0
++    if (files) { await page.setInputFiles('#file', [files].flat().map(f)); await page.waitForSelector('#edit:not([hidden]), #several:not([hidden])', { timeout: WAIT }) } return v
++}
++const ready = page => page.waitForFunction(() => !document.querySelector('#save').disabled && !document.querySelector('#new').hidden, null, { timeout: WAIT })
++/** What Pillow says about a file that the page saved. */
++async function read(file, part = []) { const to = path.join(folder, `saved-${++count}`); await writeFile(to, file.body); return { ...JSON.parse(execFileSync('python3', [path.join(PY, 'check.py'), to, ...part.map(String)]).toString()), name: file.name } }
++const save = async (page, part) => { await ready(page); return read(await saved(page, () => page.click('#save')), part) }
++const quiet = v => { assert.deepEqual(v.sent.filter(s => !/^GET (blob:|http:\/\/127\.0\.0\.1:\d+\/((r\/[0-9a-f]{10}\/)?assets)\/)/.test(s)), [], 'a request'); assert.deepEqual(v.faults, []) }
++/** Where a part stands, as shares of the picture. */
++const place = (page, which) => page.evaluate(w => { const s = document.querySelector('.t-stage').getBoundingClientRect(), r = document.querySelector(`[data-part="${w}"]`).getBoundingClientRect(); return [(r.x - s.x) / s.width, (r.y - s.y) / s.height, r.width / s.width, r.height / s.height].map(n => +n.toFixed(3)) }, which)
++async function pull(page, x0, y0, x1, y1) { await page.locator('.t-stage').scrollIntoViewIfNeeded(); const b = await page.locator('.t-stage').boundingBox(), at = (x, y) => [b.x + b.width * x, b.y + b.height * y]; await page.mouse.move(...at(x0, y0)); await page.mouse.down(); await page.mouse.move(...at((x0 + x1) / 2, (y0 + y1) / 2)); await page.mouse.move(...at(x1, y1)); await page.mouse.up() }
++
++describe('what is saved', { concurrency: 3, skip: skip('save') }, () => {
++    test('smaller: under 1 MB at once, under 500 KB, and a size of one\'s own; the page says both sizes, and nothing hidden is left', async () => {
++        const v = await tool(SMALL, 'photo.jpg'), { page } = v; let r = await save(page); assert.equal(r.name, 'photo-smaller.jpg'); assert.ok(r.bytes <= 1e6 && r.bytes > 3e5, String(r.bytes)); assert.deepEqual([r.exif, r.xmp], [0, false]); assert.match(await page.innerText('#now'), /^Before: 1\.\d+ MB, 1,600 × 1,000 dots\. Now: 0\.\d+ MB, /)
++        await page.check('input[value="500000"]'); r = await save(page); assert.ok(r.bytes <= 5e5, String(r.bytes)); await page.check('input[value=own]'); await page.fill('#own-size', '60'); r = await save(page); assert.ok(r.bytes <= 6e4, String(r.bytes)); assert.ok(r.size[0] < 1600); assert.match(await page.innerText('#now'), /fewer dots, so it is less sharp/)
++        await page.selectOption('#kind', 'image/webp'); r = await save(page); assert.deepEqual([r.format, r.name], ['WEBP', 'photo-smaller.webp']); quiet(v); await v.context.close()
++    })
++    test('a picture that is small enough stays as it is, and a phone photo of 27 million dots goes on', async () => {
++        const v = await tool(SMALL, 'side.jpg'), { page } = v; assert.match(await page.innerText('#now'), /smaller than that already/); assert.ok(await page.isDisabled('#save')); await page.setInputFiles('#file', f('phone.jpg')); await page.waitForFunction(() => document.querySelector('#opened').textContent === 'phone.jpg'); const r = await save(page); assert.ok(r.bytes <= 1e6); quiet(v); await v.context.close()
++    })
++    test('several photos: each to the size, one ZIP, and a file that is no picture is named', async () => {
++        const { page, context } = await tool(SMALL, ['photo.jpg', 'phone.jpg', 'side.jpg', 'drawing.svg']); await page.waitForSelector('#several .btn:not([disabled])', { timeout: WAIT }); assert.match(await page.innerText('#several'), /drawing\.svg\s+This file is none of these/); const z = await saved(page, () => page.click('#several .btn')); await writeFile(f('all.zip'), z.body)
++        const got = JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);assert z.testzip() is None;print(json.dumps({i.filename:i.file_size for i in z.infolist()}))', f('all.zip')]).toString()); assert.deepEqual(Object.keys(got), ['photo.jpg', 'phone.jpg', 'side.jpg']); assert.ok(Object.values(got).every(n => n <= 1e6)); await context.close()
++    })
++    for (const turn of [0, 1]) test(`cover: what is under it is gone in the file, with the mouse${turn ? ', on a picture that was turned first' : ''}`, async () => {
++        const v = await tool(COVER, 'photo.jpg'), { page } = v; assert.match(await page.innerText('#now'), /Nothing is covered yet/); assert.ok(await page.isDisabled('#save'))
++        if (turn) { await page.click('[data-to=crop]'); await page.click('text=Turn right'); await page.click('[data-to=cover]') }          // turned, x is 1 - y of before, and y is x
++        await pull(page, ...(turn ? [0.49, 0.37, 0.62, 0.64] : [0.37, 0.38, 0.64, 0.51])); const r = await save(page); assert.deepEqual(r.size, turn ? [1000, 1600] : [1600, 1000]); assert.equal(r.pink, 0); assert.equal(r.name, 'photo-covered.jpg'); assert.match(await page.innerText('#now'), /what is under the cover is gone\. Your original still has it\./); quiet(v); await v.context.close()
++    })
++    test('crop: the part that was pulled, a square, and turned; a crop leaves the covers at their places', async () => {
++        const v = await tool(CROP, 'photo.jpg'), { page } = v; await pull(page, 0.25, 0.2, 0.75, 0.8); let r = await save(page); assert.ok(Math.abs(r.size[0] - 800) < 12 && Math.abs(r.size[1] - 600) < 12, r.size.join()); assert.ok(r.pink > 20000); await page.click('text=Turn left'); r = await save(page); assert.ok(r.size[1] > r.size[0])
++        await page.click('text=All of it again'); assert.ok(await page.isDisabled('#save')); await page.click('text=A square'); assert.deepEqual((await save(page)).size, [1000, 1000]); await page.click('[data-to=cover]'); await pull(page, 0.37, 0.38, 0.64, 0.51); r = await save(page); assert.deepEqual([r.size, r.pink], [[1000, 1000], 0]); quiet(v); await v.context.close()
++    })
++})
++describe('nothing of the old picture', { skip: skip('save') }, () => {
++    test('a photo with a small preview, a second picture and a ZIP inside: covered and saved from the page, only the new picture is in the file', async () => {
++        const v = await tool(COVER, 'preview.jpg'), { page } = v; await pull(page, 0.37, 0.38, 0.64, 0.51); const r = await save(page); assert.deepEqual([r.preview, r.pictures, r.zip, r.exif, r.pink], [false, 1, false, 0, 0]); quiet(v); await v.context.close()
++    })
++})
++describe('by hand', { concurrency: 3, skip: skip('hand') }, () => {
++    test('with the keyboard alone: a cover is made, moved, made larger and taken away, and each step is said', async () => {
++        const { page, context } = await tool(COVER, 'photo.jpg'); await page.focus('#another-cover'); await page.keyboard.press('Enter'); assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'Cover 1'); const was = await place(page, 0)
++        for (const k of ['ArrowRight', 'ArrowRight', 'ArrowDown', 'Shift+ArrowRight', 'Shift+ArrowDown']) await page.keyboard.press(k); const now = await place(page, 0); assert.deepEqual(now.map((n, i) => n > was[i]), [true, true, true, true]); await page.waitForFunction(() => /dots, .* from the left and .* from the top/.test(document.querySelector('#part-says').textContent))
++        for (let i = 0; i < 120; i++) await page.keyboard.press('ArrowRight'); const edge = await place(page, 0); assert.ok(edge[0] + edge[2] <= 1.001 && edge[0] + edge[2] > 0.99, 'it stays on the picture'); await page.keyboard.press('Delete'); assert.equal(await page.locator('.t-part--cover').count(), 0); assert.equal(await page.evaluate(() => document.activeElement.id), 'another-cover'); assert.ok(await page.isDisabled('#save')); await context.close()
++    })
++    test('a cover is moved, and pulled larger at its corner; the old result cannot be saved while the new one is made', async () => {
++        const { page, context } = await tool(COVER, 'photo.jpg'); await pull(page, 0.1, 0.1, 0.3, 0.3); await ready(page); await pull(page, 0.2, 0.2, 0.5, 0.5); assert.deepEqual((await place(page, 0)).map(n => +n.toFixed(1)), [0.4, 0.4, 0.2, 0.2]); assert.ok(await page.isHidden('#new'), 'the old one is gone at once'); await pull(page, 0.6, 0.6, 0.9, 0.8); assert.deepEqual((await place(page, 0)).map(n => +n.toFixed(1)), [0.4, 0.4, 0.5, 0.4]); assert.equal(await page.locator('.t-part--cover').count(), 1); await context.close()
++    })
++    test('dropped and pasted; a new picture takes the place of the old one; what does not open is said', async () => {
++        const { page, context } = await tool(COVER), give = (kind, name, type, body) => page.evaluate(([kind, name, type, b]) => { const d = new DataTransfer(); d.items.add(new File([Uint8Array.from(atob(b), c => c.charCodeAt(0))], name, { type })); document.dispatchEvent(kind === 'drop' ? new DragEvent('drop', { dataTransfer: d, bubbles: true, cancelable: true }) : new ClipboardEvent('paste', { clipboardData: d, bubbles: true, cancelable: true })) }, [kind, name, type, body])
++        const { readFile } = await import('node:fs/promises'), b64 = async n => (await readFile(f(n))).toString('base64'); await give('drop', 'a.gif', 'image/gif', await b64('still.gif')); await page.waitForFunction(() => document.querySelector('#opened')?.textContent === 'a.gif'); await give('paste', 'b.png', 'image/png', await b64('clear.png')); await page.waitForFunction(() => document.querySelector('#opened').textContent === 'b.png')
++        for (const [n, w] of [['moves.gif', /This picture moves/], ['cut.jpg', /does not read as it should/], ['many.png', /more than 50 million dots/]]) { await give('drop', n, '', await b64(n)); await page.waitForFunction(t => new RegExp(t).test(document.querySelector('#says').textContent), w.source, { timeout: WAIT }); assert.ok(await page.isHidden('#edit')) } await context.close()
++    })
++    test('"Send it" takes the new picture to the box that sends, and nothing of the original', async () => {
++        const v = await tool(COVER, 'photo.jpg'), { page } = v; await pull(page, 0.37, 0.38, 0.64, 0.51); await ready(page); await page.click('#send'); await page.waitForURL(u => u.pathname === '/', { timeout: WAIT }); await page.waitForFunction(() => /photo-covered\.jpg/.test(document.body.innerText), null, { timeout: WAIT }); assert.ok(!v.sent.some(r => /^(POST|PUT)/.test(r))); await v.context.close()
++    })
++})
++describe('look', { concurrency: 2, skip: skip('look') }, () => {
++    for (const [lang, colorScheme] of [['', 'light'], ['/pt', 'dark']]) test(`no page is wider than the screen, also with double text, and the accessibility check finds nothing; ${lang || 'English'}, ${colorScheme}`, async () => {
++        for (const at of [SMALL, COVER, CROP]) {
++            const v = await tool(lang + at, 'photo.jpg', { colorScheme }), { page } = v; if (at === COVER) await page.click('#another-cover'); if (at === CROP) await page.locator('#controls .h-btns .btn').nth(2).click()
++            for (const width of [320, 390, 1280]) { await page.setViewportSize({ width, height: 844 }); for (const size of ['200%', '']) { await page.evaluate(s => { document.documentElement.style.fontSize = s }, size); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${at} ${width} ${size}`) } if (width !== 320) await look(page, `picture-${at.split('/')[2]}-${width}-${colorScheme}${lang.replace('/', '-')}`) }
++            if (lang) { await ready(page); const left = (await page.innerText('main')).match(/\b(the|picture|cover|dots|with|size)\b/gi); assert.equal(left, null, `${at}: ${left}`) } await v.context.close()
++        }
++    })
++})
+diff --git a/tests/test_tools.mjs b/tests/test_tools.mjs
+index 00e404329..8749b65c4 100644
+--- a/tests/test_tools.mjs
++++ b/tests/test_tools.mjs
+@@ -17,7 +17,7 @@ import { v4, v7, shape, make as uuids } from '../website/assets/tools/ids.mjs'
+ import { DRAWINGS } from '../website/assets/secret/drawn/index.mjs'
+ import { parts } from './stop.mjs'
+ 
+-const TOOLS = ['photo-data', 'password', 'passphrase', 'key-pair', 'read-a-key', 'uuid', 'cards'], { skip } = parts('make', 'keys', 'look', 'uuid', 'hand', 'cards')
++const TOOLS = ['photo-data', 'smaller-photo', 'cover-part-of-a-picture', 'crop-a-photo', 'password', 'passphrase', 'key-pair', 'read-a-key', 'uuid', 'cards'], { skip } = parts('make', 'keys', 'look', 'uuid', 'hand', 'cards')
+ const { WORDS } = await import(path.join(path.resolve(process.env.SEND_API ?? path.join(ROOT, '..', 'SGit-AI__Website__Send__API')), 'releases', JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8')).release, 'send/send-words.js'))
+ let folder
+ before(async () => { await start(); folder = await mkdtemp(path.join(tmpdir(), 'send-tools-')) })
+@@ -489,7 +489,7 @@ describe('look: the pages', { concurrency: 2, skip: skip('look') }, () => {
+     test('the list leads to each tool and to a secret as a picture; every tool has a way on, one main button first, and its words for a search', async () => {
+         const { page } = await visitor(); await go(page, '/tools/'); assert.deepEqual(await page.$$eval('.h-links a', a => a.map(x => x.getAttribute('href'))), [...TOOLS.map(t => `/tools/${t}/`), '/secret/share/', 'https://video-recorder.tool.sovereignweb.site/v0.2.2/', 'https://narrated-review.tool.sovereignweb.site/v0.1.1/']);
+         assert.equal((await page.innerText('main')).split('Nothing that you type or make is sent, nothing is kept, no ads.').length, 2, 'once'); assert.match(await page.innerText('main'), /Switch off the internet\.[\s\S]*Content-Security-Policy/)          // the recorder has an address of its own: a browser gives the camera to a whole site (#416)
+-        for (const [name, words] of Object.entries({ password: /password generator/i, passphrase: /passphrase generator/i, 'key-pair': /public key and a private key/i, 'read-a-key': /fingerprint/i, uuid: /UUID generator/i, 'photo-data': /EXIF viewer and remover/i })) { await loaded(page, name + '/'); assert.match(await page.title() + await page.getAttribute('meta[name=description]', 'content'), words); assert.equal(await page.locator({ password: '#as-picture', passphrase: '#as-picture', 'key-pair': '#keep-on-send', 'read-a-key': '#to-send', uuid: '.t-next a[href="/tools/password/"]', 'photo-data': '.t-next a[href="/send/"]' }[name]).count(), 1, name + ': its way on (#415)'); assert.equal(await page.locator('h1').count(), 1); assert.equal(await page.locator('[data-tool] button:not(.secondary):not([data-step]):visible').count(), 1, name + ': one main button') }
++        for (const [name, words] of Object.entries({ password: /password generator/i, passphrase: /passphrase generator/i, 'key-pair': /public key and a private key/i, 'read-a-key': /fingerprint/i, uuid: /UUID generator/i, 'photo-data': /EXIF viewer and remover/i, 'smaller-photo': /smaller, in KB or MB/i, 'cover-part-of-a-picture': /black out part of a picture/i, 'crop-a-photo': /crop and turn/i })) { await loaded(page, name + '/'); assert.match(await page.title() + await page.getAttribute('meta[name=description]', 'content'), words); assert.equal(await page.locator({ password: '#as-picture', passphrase: '#as-picture', 'key-pair': '#keep-on-send', 'read-a-key': '#to-send', uuid: '.t-next a[href="/tools/password/"]', 'photo-data': '.t-next a[href="/send/"]', 'smaller-photo': '.t-next a[href="/send/"]', 'cover-part-of-a-picture': '.t-next a[href="/send/"]', 'crop-a-photo': '.t-next a[href="/send/"]' }[name]).count(), 1, name + ': its way on (#415)'); assert.equal(await page.locator('h1').count(), 1); assert.equal(await page.locator('[data-tool] button:not(.secondary):not([data-step]):visible').count(), 1, name + ': one main button') }
+     })
+     test('the menu and the foot lead there, and the row of the menu stays one row at 1160 px in a wide font', async () => {
+         const { page } = await visitor({ viewport: { width: 1160, height: 800 } }); for (const p of ['/', '/tools/', '/tools/password/']) { await go(page, p); await page.evaluate(() => { document.body.style.fontFamily = '"DejaVu Sans"' }); assert.ok(await page.isHidden('.nav-toggle'), p); assert.ok((await page.locator('.sg-header').boundingBox()).height <= 66, p); assert.equal(await page.locator('nav.site a[href="/tools/"]').count(), 1) }
+diff --git a/website/assets/tools/picture.mjs b/website/assets/tools/picture.mjs
+new file mode 100644
+index 000000000..d402fc914
+--- /dev/null
++++ b/website/assets/tools/picture.mjs
+@@ -0,0 +1,137 @@
++/* picture.mjs: the engine of the picture tools (Issues__Send #821): smaller, crop, turn, cover, words, another format. It has no page and no words for people: what goes
++ * wrong has a code, and the page has the sentence. After sg-image.js of SGraph-AI__Tools (Apache 2.0). The conditions are those of cl-1.security.semgrep, 29 December 2026.
++ *
++ *   const pic = await open(file)            ->  { kind, width, height, bytes, moves, clear, close() }. Upright: a photo that lies on its side is turned as its Exif says
++ *   await make(pic, edit, { type, quality }) ->  { blob, width, height }
++ *   await smaller(pic, edit, { most, type }) ->  the same, of at most `most` bytes, and always of fewer bytes than the file had; else Trouble 'not-smaller' or 'most'
++ *
++ * edit, all of it optional, and always about the picture as it was opened, so that the jobs can be done in any order and nothing is lost on the way:
++ *   crop { x, y, width, height }    whole dots, inside the picture
++ *   turn 0 to 3                     quarter turns, clockwise, after the crop
++ *   width, height                   the size of the result, both, never more dots than there are. Left out: as many as there are, or as many as a canvas may have
++ *   covers [{ x, y, width, height, colour }]     written over the dots at the end, after everything that moves dots, rounded outward
++ *   words [{ text, x, y, size, colour, bold }]   on top of that, always upright
++ *
++ * "For good" is true for the new file: it is written from the dots of the canvas, so the old Exif with its small picture, the XMP and the place do not come along. The
++ * file that somebody opened still has everything, and the page has to say so. */
++
++/** Before reading: bytes, files, all, and source, the most dots of a picture that is opened: phones make 24 and 48 million. Before any canvas: side and dots, which is what an iPhone can
++ * draw. So a larger picture comes out with fewer dots: room() says how many. wait: milliseconds for one decode. */
++export const LIMITS = { bytes: 50e6, files: 100, all: 500e6, source: 50e6, side: 16384, dots: 16777216, wait: 20000 }
++/** code: 'kind', 'large', 'dots', 'damaged', 'slow', 'moves', 'edit', 'canvas', 'format', 'not-smaller' or 'most'. Never a word from the file or its name. */
++export class Trouble extends Error { constructor(code) { super(`The picture does not go on: ${code}.`); this.name = 'Trouble'; this.code = code } }
++const no = code => { throw new Trouble(code) }
++export const TYPES = { jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' }
++
++const ascii = (b, at, n) => String.fromCharCode(...b.subarray(at, at + n))
++/** What the file says about itself, before anybody decodes it: { kind, width, height, moves, clear }. clear: it may have see-through parts. SVG and all that is not in the list: 'kind'. */
++export function head(b) {
++    const v = new DataView(b.buffer, b.byteOffset, b.length)
++    try {
++        if (ascii(b, 0, 8) === '\x89PNG\r\n\x1a\n') {
++            let moves = false, clear = [4, 6].includes(b[25])
++            for (let at = 8; at + 12 <= b.length; at += 12 + v.getUint32(at)) { const t = ascii(b, at + 4, 4); if (t === 'acTL') moves = true; if (t === 'tRNS') clear = true; if (t === 'IDAT') break }
++            return { kind: 'png', width: v.getUint32(16), height: v.getUint32(20), moves, clear }
++        }
++        if (b[0] === 0xff && b[1] === 0xd8) {
++            for (let at = 2; at + 9 < b.length;) {
++                if (b[at] !== 0xff) no('damaged')
++                const m = b[at + 1]; if (m === 0xff) { at++; continue }
++                if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { kind: 'jpeg', width: v.getUint16(at + 7), height: v.getUint16(at + 5), moves: false, clear: false }
++                if (m === 0xda || m === 0xd9) break
++                at += 2 + v.getUint16(at + 2)
++            }
++            no('damaged')
++        }
++        if (ascii(b, 0, 4) === 'RIFF' && ascii(b, 8, 4) === 'WEBP') {
++            const t = ascii(b, 12, 4), kind = 'webp'
++            if (t === 'VP8X') return { kind, width: 1 + (v.getUint32(24, true) & 0xffffff), height: 1 + (v.getUint32(27, true) & 0xffffff), moves: !!(b[20] & 2), clear: !!(b[20] & 16) }
++            if (t === 'VP8L') { const n = v.getUint32(21, true); return { kind, width: 1 + (n & 0x3fff), height: 1 + (n >>> 14 & 0x3fff), moves: false, clear: !!(n >>> 28 & 1) } }
++            if (t === 'VP8 ') return { kind, width: v.getUint16(26, true) & 0x3fff, height: v.getUint16(28, true) & 0x3fff, moves: false, clear: false }
++            no('damaged')
++        }
++        if (/^GIF8[79]a$/.test(ascii(b, 0, 6))) {
++            let at = 13 + (b[10] & 128 ? 3 << (b[10] & 7) + 1 : 0), images = 0, clear = false
++            const blocks = () => { while (b[at]) at += 1 + b[at]; at++ }
++            while (at < b.length && b[at] !== 0x3b && images < 2) {
++                if (b[at] === 0x21) { if (b[at + 1] === 0xf9 && b[at + 3] & 1) clear = true; at += 2; blocks() }
++                else if (b[at] === 0x2c) { images++; at += 11 + (b[at + 9] & 128 ? 3 << (b[at + 9] & 7) + 1 : 0); blocks() } else no('damaged')
++            }
++            return { kind: 'gif', width: v.getUint16(6, true), height: v.getUint16(8, true), moves: images > 1, clear }
++        }
++    } catch (e) { if (e instanceof Trouble) throw e; no('damaged') }          // it ended too early
++    no('kind')
++}
++
++const fits = (w, h, dots = LIMITS.dots) => w <= LIMITS.side && h <= LIMITS.side && w * h <= dots
++/** The largest size of the same shape that a canvas may have. */
++export function room(w, h) { const by = Math.sqrt(LIMITS.dots / (w * h)); return by >= 1 ? [w, h] : [Math.max(1, Math.floor(w * by)), Math.max(1, Math.floor(h * by))] }
++/** decode: a test gives its own. */
++export async function open(file, decode = b => createImageBitmap(b, { imageOrientation: 'from-image' })) {
++    if (file.size > LIMITS.bytes) no('large')
++    const h = head(new Uint8Array(await file.arrayBuffer())); if (!(h.width > 0 && h.height > 0)) no('damaged'); if (!fits(h.width, h.height, LIMITS.source)) no('dots')
++    let clock, late = false; const work = decode(new Blob([file], { type: TYPES[h.kind] ?? 'image/gif' })); work.then(p => { if (late) p.close() }, () => {})
++    const source = await Promise.race([work, new Promise((_, end) => { clock = setTimeout(() => { late = true; end(new Trouble('slow')) }, LIMITS.wait) })]).catch(e => no(e instanceof Trouble ? e.code : 'damaged')).finally(() => clearTimeout(clock))
++    const { width, height } = source; if (!(width === h.width && height === h.height || width === h.height && height === h.width)) { source.close(); no('damaged') }
++    return { ...h, width, height, bytes: file.size, source, close: () => source.close() }
++}
++
++const whole = n => Number.isInteger(n), number = n => typeof n === 'number' && Number.isFinite(n), COLOUR = /^#[0-9a-f]{6}$/i
++/** The edit with everything in it that was left out. What does not fit stops here, before there is a canvas. */
++export function checked(pic, { crop = { x: 0, y: 0, width: pic.width, height: pic.height }, turn = 0, width, height, covers = [], words = [] } = {}) {
++    if (![crop.x, crop.y, crop.width, crop.height].every(whole) || crop.x < 0 || crop.y < 0 || crop.width < 1 || crop.height < 1 || crop.x + crop.width > pic.width || crop.y + crop.height > pic.height) no('edit')
++    if (![0, 1, 2, 3].includes(turn) || (width === undefined) !== (height === undefined)) no('edit')
++    const [w, h] = turn % 2 ? [crop.height, crop.width] : [crop.width, crop.height]; if (width === undefined) [width, height] = room(w, h)
++    if (!whole(width) || !whole(height) || width < 1 || height < 1 || width > w || height > h || !fits(width, height)) no('edit')
++    if (covers.length > 500 || words.length > 100) no('edit')
++    for (const c of covers) if (![c.x, c.y, c.width, c.height].every(number) || c.width <= 0 || c.height <= 0 || !COLOUR.test(c.colour ?? '#000000')) no('edit')
++    for (const t of words) if (typeof t.text !== 'string' || t.text.length > 2000 || ![t.x, t.y, t.size].every(number) || t.size <= 0 || t.size > LIMITS.side || !COLOUR.test(t.colour ?? '#000000')) no('edit')
++    return { crop, turn, width, height, covers, words, w, h }
++}
++
++function draw(pic, edit, white) {
++    const { crop: c, turn, width, height, covers, words, w, h } = checked(pic, edit), canvas = document.createElement('canvas'); canvas.width = width; canvas.height = height
++    const x = canvas.getContext('2d'); if (!x) no('canvas')
++    // a browser that has no room for a canvas gives one that keeps nothing: one dot in the first and the last corner says so
++    for (const [px, py] of [[0, 0], [width - 1, height - 1]]) { x.fillStyle = '#ff8040'; x.fillRect(px, py, 1, 1); const [r, g, b, a] = x.getImageData(px, py, 1, 1).data; if (a !== 255 || Math.abs(r - 255) + Math.abs(g - 128) + Math.abs(b - 64) > 12) { canvas.width = 0; no('canvas') } }
++    x.clearRect(0, 0, width, height); if (white) { x.fillStyle = '#ffffff'; x.fillRect(0, 0, width, height) }
++    const sx = width / w, sy = height / h, moved = sx !== 1 || sy !== 1
++    /** A dot of the opened picture, on the new one. */
++    const at = (px, py) => { const u = px - c.x, v = py - c.y, [a, b] = [[u, v], [c.height - v, u], [c.width - u, c.height - v], [v, c.width - u]][turn]; return [a * sx, b * sy] }
++    const [ox, oy] = at(c.x, c.y), [ux, uy] = at(c.x + 1, c.y), [vx, vy] = at(c.x, c.y + 1)
++    x.imageSmoothingEnabled = moved; x.imageSmoothingQuality = 'high'; x.setTransform(ux - ox, uy - oy, vx - ox, vy - oy, ox, oy)
++    x.drawImage(pic.source, c.x, c.y, c.width, c.height, 0, 0, c.width, c.height); x.setTransform(1, 0, 0, 1, 0, 0)
++    // a JPEG gives a little of its colour to the dot beside it, and a picture that was made smaller has mixed more of them: so one dot more on each side, or two, and nothing of what is covered shines through at the edge
++    const more = moved ? 2 : 1
++    for (const r of covers) {
++        const [ax, ay] = at(r.x, r.y), [bx, by] = at(r.x + r.width, r.y + r.height), l = Math.floor(Math.min(ax, bx)) - more, t = Math.floor(Math.min(ay, by)) - more
++        x.fillStyle = r.colour ?? '#000000'; x.fillRect(l, t, Math.ceil(Math.max(ax, bx)) + more - l, Math.ceil(Math.max(ay, by)) + more - t)
++    }
++    x.textBaseline = 'top'
++    for (const t of words) { const [px, py] = at(t.x, t.y), size = t.size * Math.min(sx, sy); x.font = `${t.bold ? 'bold ' : ''}${size}px system-ui, sans-serif`; x.fillStyle = t.colour ?? '#000000'; t.text.split('\n').forEach((line, i) => x.fillText(line, px, py + i * size * 1.2)) }
++    return canvas
++}
++
++/** The type that a picture keeps when nobody chose one: a GIF that stands still becomes a PNG. */
++export const usual = pic => TYPES[pic.kind] ?? TYPES.png
++export async function make(pic, edit = {}, { type = usual(pic), quality = 0.9 } = {}) {
++    if (pic.moves) no('moves'); if (!Object.values(TYPES).includes(type) || !(quality > 0 && quality <= 1)) no('format')
++    const canvas = draw(pic, edit, type === TYPES.jpeg), { width, height } = canvas
++    try {
++        const blob = await new Promise(ok => canvas.toBlob(ok, type, quality)); if (!blob?.size) no('canvas'); if (blob.type !== type) no('format')          // a browser that cannot write this type gives a PNG
++        return { blob, width, height }
++    } finally { canvas.width = canvas.height = 0 }          // gives the memory back at once: Safari waits otherwise
++}
++
++/** Less quality first, down to where one begins to see it, and then fewer dots. A PNG has no quality, so it has fewer dots at once. */
++export async function smaller(pic, edit = {}, { most = pic.bytes - 1, type = usual(pic) } = {}) {
++    if (!(most > 0)) no('edit')
++    const full = checked(pic, edit), goal = Math.min(most, pic.bytes - 1), asked = most < pic.bytes - 1, miss = () => no(asked ? 'most' : 'not-smaller'); let got
++    for (const quality of type === TYPES.png ? [1] : [0.85, 0.75, 0.65, 0.55]) if ((got = await make(pic, edit, { type, quality })).blob.size <= goal) return got
++    if (!asked) miss()          // nobody asked for a size, so nobody loses dots without a word
++    for (let i = 0, by = 1; i < 10; i++) {
++        by *= Math.min(0.9, 0.97 * Math.sqrt(goal / got.blob.size)); const width = Math.round(full.width * by), height = Math.round(full.height * by); if (width < 16 || height < 16) break
++        if ((got = await make(pic, { ...edit, width, height }, { type, quality: 0.65 })).blob.size <= goal) return got
++    }
++    miss()
++}
+diff --git a/website/assets/tools/pictures.mjs b/website/assets/tools/pictures.mjs
+new file mode 100644
+index 000000000..572698726
+--- /dev/null
++++ b/website/assets/tools/pictures.mjs
+@@ -0,0 +1,169 @@
++/* pictures.mjs: the picture tool (Issues__Send #821): smaller, cover, crop and turn. One tool, and a page for each job, because each is what somebody looks for: /tools/smaller-photo/,
++ * /tools/cover-part-of-a-picture/ and /tools/crop-a-photo/. data-job says with which one it begins; the picture stays open when somebody goes on to another. The work is done by picture.mjs.
++ * Nothing is sent and nothing is kept: the policy of the page refuses every connection. "Send it" takes the new picture to the box that sends, by ../app/photo-in.js.
++ * What is seen here is drawn small on a canvas. A part is { x, y, width, height } in dots of the picture as it was opened, whichever way it is turned. */
++import { $, h, say, saveAs, leaving } from './common.mjs'
++import { open, make, smaller, usual, room, TYPES } from './picture.mjs'
++
++const JOBS = { smaller: 'Smaller', cover: 'Cover a part', crop: 'Crop and turn' }, MANY = 50
++const first = document.querySelector('[data-tool]').dataset.job
++let job, pic, name, edit, goal, type, chosen, fresh, made, url, round = 0, clock, colour = '#000000'
++
++const number = n => Math.round(n).toLocaleString(document.documentElement.lang || 'en-GB'), dots = (w, h) => `${number(w)} × ${number(h)}`
++const size = n => n < 0.1 * 1024 * 1024 ? `${number(Math.max(1, n / 1024))} KB` : `${(n / 1024 / 1024).toLocaleString(document.documentElement.lang || 'en-GB', { maximumFractionDigits: 2 })} MB`
++const END = { [TYPES.jpeg]: '.jpg', [TYPES.png]: '.png', [TYPES.webp]: '.webp' }, PART = { smaller: 'smaller', cover: 'covered', crop: 'cropped' }
++const WHY = {
++    kind: 'This file is none of these: JPEG, PNG, WebP or GIF. A HEIC photo of an iPhone can be sent as it is.', large: 'This file is larger than 50 MB.', dots: 'This picture has more than 50 million dots, or a side longer than 16,384.',
++    damaged: 'This picture does not read as it should, so it was not opened.', slow: 'This picture took too long to open in this browser.', moves: 'This picture moves, and only its first image would be left. So it is not changed here.',
++    canvas: 'This browser has no room for a picture of this size. Close other tabs, or cut out a part of it.', format: 'This browser cannot write this kind of file. Choose another kind.',
++    'not-smaller': 'It cannot be made smaller without taking dots away. Choose a size, or JPEG as the kind of file.', most: 'It cannot be made as small as that. Choose a larger size, or JPEG as the kind of file.',
++}
++const why = e => WHY[e.code] ?? 'That did not work in this browser. Nothing was saved.'
++const button = (text, onclick, kind = 'btn secondary', set = {}) => h('button', { type: 'button', class: kind, onclick, ...set }, text)
++
++// ---------------------------------------------------------------- where a part stands, when the picture is turned
++/** A part of a picture of w × h dots, after n quarter turns clockwise. */
++const turned = ({ x, y, width, height }, n, w, h) => [{ x, y, width, height }, { x: h - y - height, y: x, width: height, height: width }, { x: w - x - width, y: h - y - height, width, height }, { x: y, y: w - x - width, width: height, height: width }][n]
++const view = () => edit.turn % 2 ? [pic.height, pic.width] : [pic.width, pic.height], seen = r => turned(r, edit.turn, pic.width, pic.height), back = r => turned(r, (4 - edit.turn) % 4, ...view())
++/** Whole dots, inside the picture, and never nothing. r: in the view. */
++function inside({ x, y, width, height }, [w, h] = view()) { width = Math.min(w, Math.max(1, Math.round(width))); height = Math.min(h, Math.max(1, Math.round(height))); return { x: Math.min(w - width, Math.max(0, Math.round(x))), y: Math.min(h - height, Math.max(0, Math.round(y))), width, height } }
++const whole = () => ({ x: 0, y: 0, width: pic.width, height: pic.height }), isWhole = r => r.width === pic.width && r.height === pic.height
++
++// ---------------------------------------------------------------- the picture, and the parts on it
++const stage = h('div', { class: 't-stage' }), screen = h('canvas', { 'aria-hidden': 'true' })
++function draw() {
++    const [w, h] = view(), by = Math.min(1, 1400 / Math.max(w, h)), x = screen.getContext('2d'), n = edit.turn; screen.width = Math.max(1, Math.round(w * by)); screen.height = Math.max(1, Math.round(h * by))
++    x.setTransform(...[[by, 0, 0, by, 0, 0], [0, by, -by, 0, screen.width, 0], [-by, 0, 0, -by, screen.width, screen.height], [0, -by, by, 0, 0, screen.height]][n]); x.drawImage(pic.source, 0, 0); x.setTransform(1, 0, 0, 1, 0, 0)
++    stage.style.aspectRatio = `${w} / ${h}`; stage.style.width = `min(100%, ${(60 * w / h).toFixed(2)}vh, ${Math.max(w, 160)}px)`; parts()
++}
++function parts() {
++    const on = stage.querySelector('.t-part:focus')?.dataset.part, [w, h2] = view(), all = [...(job === 'crop' || !isWhole(edit.crop) ? [['crop', edit.crop]] : []), ...edit.covers.map((c, i) => [i, c])]
++    stage.replaceChildren(screen, ...all.map(([which, r]) => {
++        const s = seen(r), live = which === 'crop' ? job === 'crop' : job === 'cover', b = h('div', { class: which === 'crop' ? 't-part t-part--crop' : 't-part t-part--cover', 'data-part': which, ...live ? { tabindex: '0', role: 'group', 'aria-describedby': 'part-how' } : { 'aria-hidden': 'true' } }, live && h('span', { class: 't-corner', 'aria-hidden': 'true' }))
++        if (live) b.setAttribute('aria-label', which === 'crop' ? 'The part that stays' : `Cover ${which + 1}`)
++        Object.assign(b.style, { left: `${100 * s.x / w}%`, top: `${100 * s.y / h2}%`, width: `${100 * s.width / w}%`, height: `${100 * s.height / h2}%` }); if (which !== 'crop') b.style.background = r.colour; return b
++    })); if (on !== undefined) stage.querySelector(`[data-part="${on}"]`)?.focus()
++}
++const get = which => which === 'crop' ? edit.crop : edit.covers[which]
++/** r: in the view. */
++function set(which, r, quiet) { const at = back(inside(r)); if (which === 'crop') edit.crop = at; else edit.covers[which] = { ...at, colour: edit.covers[which].colour }; parts(); if (!quiet) changed() }
++function add(r) { edit.covers.push({ ...back(inside(r)), colour }); parts(); return edit.covers.length - 1 }
++
++/** With a finger or a mouse: a part is moved, its corner makes it larger, and a pull beside it makes a new one. */
++stage.addEventListener('pointerdown', e => {
++    if (job === 'smaller' || e.button || !pic) return
++    const box = stage.getBoundingClientRect(), [w, h] = view(), at = v => [(v.clientX - box.left) / box.width * w, (v.clientY - box.top) / box.height * h], [x0, y0] = at(e), on = e.target.closest('[data-part]'), live = on?.tabIndex === 0 && !(job === 'crop' && !e.target.closest('.t-corner') && isWhole(edit.crop))
++    let which = live ? on.dataset.part === 'crop' ? 'crop' : Number(on.dataset.part) : null; const was = live ? seen(get(which)) : null, corner = !!e.target.closest('.t-corner') && live; let moved = false
++    e.preventDefault(); if (live) on.focus(); stage.setPointerCapture(e.pointerId)
++    const move = v => {
++        const [x, y] = at(v), dx = x - x0, dy = y - y0; if (!moved && Math.hypot(v.clientX - e.clientX, v.clientY - e.clientY) < 5) return; moved = true
++        if (corner) return set(which, { ...was, width: Math.min(w, x) - was.x, height: Math.min(h, y) - was.y }, true)
++        if (live) return set(which, { ...was, x: was.x + dx, y: was.y + dy }, true)
++        const cx = Math.min(w, Math.max(0, x)), cy = Math.min(h, Math.max(0, y)), sx = Math.min(w, Math.max(0, x0)), sy = Math.min(h, Math.max(0, y0)), r = { x: Math.min(cx, sx), y: Math.min(cy, sy), width: Math.abs(cx - sx), height: Math.abs(cy - sy) }
++        if (which === null) which = job === 'crop' ? 'crop' : add(r); set(which, r, true)
++    }
++    const end = () => { stage.removeEventListener('pointermove', move); stage.removeEventListener('pointerup', end); stage.removeEventListener('pointercancel', end); if (moved) { stage.querySelector(`[data-part="${which}"]`)?.focus(); changed() } }
++    stage.addEventListener('pointermove', move); stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end)
++})
++/** With the keyboard: the arrows move it, with Shift they change its size, and Delete takes a cover away. */
++stage.addEventListener('keydown', e => {
++    const on = e.target.closest('[data-part]'); if (!on || e.ctrlKey || e.metaKey) return; const which = on.dataset.part === 'crop' ? 'crop' : Number(on.dataset.part), d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]
++    if (e.key === 'Delete' || e.key === 'Backspace') { if (which === 'crop') return; e.preventDefault(); edit.covers.splice(which, 1); parts(); changed(); (stage.querySelector('.t-part') ?? $('another-cover')).focus(); return }
++    if (!d) return; e.preventDefault(); const r = seen(get(which)), [w, h] = view(), by = e.altKey ? 1 : Math.max(1, Math.round(Math.max(w, h) / 100))
++    if (e.shiftKey) { const width = Math.min(w - r.x, Math.max(1, r.width + d[0] * by)), height = Math.min(h - r.y, Math.max(1, r.height + d[1] * by)); set(which, { ...r, width, height }) } else set(which, { ...r, x: r.x + d[0] * by, y: r.y + d[1] * by })
++    say($('part-says'), `${dots(...(v => [v.width, v.height])(seen(get(which))))} dots, ${number(seen(get(which)).x)} from the left and ${number(seen(get(which)).y)} from the top.`)
++})
++
++// ---------------------------------------------------------------- what one chooses for each job
++const pick = (group, value, text, small, on, then) => h('label', {}, h('input', { type: 'radio', name: group, value, checked: on, autocomplete: 'off', onchange: then }), h('span', {}, h('b', {}, text), small && h('small', {}, small)))
++const GOALS = [['1000000', 'Under 1 MB', 'For a mail or a chat'], ['500000', 'Under 500 KB', 'For a form or a web page'], ['2000000', 'Under 2 MB', 'Many forms take this'], ['own', 'Another size']]
++function goals(then) {
++    const own = h('input', { type: 'number', id: 'own-size', min: '10', max: '50000', value: '300', inputmode: 'numeric', autocomplete: 'off' }), field = h('div', { class: 't-own', hidden: true }, h('label', { class: 't-label', for: 'own-size' }, 'At most, in KB'), own)
++    const read = () => { const v = document.querySelector('input[name=goal]:checked')?.value; field.hidden = v !== 'own'; const n = own.valueAsNumber; goal = v === 'own' ? n >= 10 && n <= 50000 ? n * 1000 : goal : Number(v); then() }
++    own.addEventListener('input', read); return h('fieldset', {}, h('legend', {}, 'How small?'), h('div', { class: 't-pick' }, GOALS.map(([v, t, s]) => pick('goal', v, t, s, v === String(goal), read))), field)
++}
++const kinds = () => { const s = h('select', { id: 'kind', autocomplete: 'off', onchange: () => { chosen = true; type = s.value; changed() } }, Object.entries({ JPEG: TYPES.jpeg, PNG: TYPES.png, WebP: TYPES.webp }).map(([t, v]) => h('option', { value: v, selected: v === type, translate: 'no' }, t))); return h('div', { class: 't-kind' }, h('label', { class: 't-label', for: 'kind' }, 'The kind of file'), s, h('p', { class: 't-note' }, 'JPEG is the smallest for a photo. PNG keeps the sharp edges of a drawing, and what is see-through.')) }
++const howTo = text => h('p', { class: 't-note', id: 'part-how' }, text)
++function controls() {
++    const [w, h2] = view()
++    if (job === 'smaller') return [goals(changed), kinds()]
++    if (job === 'cover') return [howTo('Pull over the part that has to go. Move a cover, or pull its corner. With the keyboard: the arrows move it, Shift and the arrows change its size, and Delete takes it away.'),
++        h('fieldset', {}, h('legend', {}, 'The colour of the cover'), h('div', { class: 't-pick' }, [['#000000', 'Black'], ['#ffffff', 'White'], ['#808080', 'Grey']].map(([v, t]) => pick('colour', v, t, '', v === colour, () => { colour = v; for (const c of edit.covers) c.colour = v; parts(); changed() })))),
++        h('div', { class: 'h-btns' }, button('Add a cover', () => { const n = edit.covers.length % 6, i = add({ x: w * 0.3, y: h2 * (0.12 + 0.14 * n), width: w * 0.4, height: h2 * 0.1 }); changed(); stage.querySelector(`[data-part="${i}"]`).focus() }, 'btn secondary', { id: 'another-cover' }), button('Take the last one away', () => { edit.covers.pop(); parts(); changed() }))]
++    const square = () => { const n = Math.min(w, h2); set('crop', { x: (w - n) / 2, y: (h2 - n) / 2, width: n, height: n }) }, turn = by => { edit.turn = (edit.turn + by + 4) % 4; draw(); changed() }
++    return [howTo('Pull over the part that stays. Move it, or pull its corner. With the keyboard: the arrows move it, and Shift and the arrows change its size.'),
++        h('div', { class: 'h-btns' }, button('Turn left', () => turn(-1)), button('Turn right', () => turn(1)), button('A square', square), button('All of it again', () => { edit.crop = whole(); edit.turn = 0; draw(); changed() }))]
++}
++function choose(which, focus) {
++    job = which; if (job === 'smaller' && !goal) goal = 1000000
++    const old = $('controls'), bar = h('div', { class: 't-jobs', role: 'group', 'aria-label': 'What do you want to do?' }, Object.entries(JOBS).map(([k, t]) => button(t, () => choose(k, true), 't-job', { 'aria-pressed': String(k === job), 'data-to': k })))
++    old.replaceChildren(bar, h('div', { class: 't-choices' }, controls())); stage.classList.toggle('t-stage--pull', job !== 'smaller'); draw(); changed(); if (focus) bar.querySelector(`[data-to=${job}]`).focus()
++}
++
++// ---------------------------------------------------------------- the new picture
++/** Somebody asked only for a size, and the picture has it: writing it again would take quality for nothing. */
++const same = () => isWhole(edit.crop) && !edit.turn && !edit.covers.length && !chosen, already = () => goal > 0 && same() && pic.bytes <= goal
++const nothing = () => !goal && same()
++/** After each change: the old result is not offered any more, and a moment later the new one is there, with its size. */
++function changed() {
++    clearTimeout(clock); round++; fresh = false; made = null; const small = already(), none = nothing() || small; $('save').disabled = $('send').disabled = none; $('new').hidden = true; say($('did'), ''); say($('part-says'), '')
++    if (none) { $('now').textContent = small ? 'This picture is smaller than that already. Choose a smaller size.' : job === 'cover' ? 'Nothing is covered yet.' : 'Nothing is changed yet.'; return } $('now').textContent = 'Making it…'; clock = setTimeout(() => result().catch(() => {}), 450)
++}
++async function result() {
++    if (fresh) return made; const mine = round, p = pic; clearTimeout(clock)
++    if (!type) type = usual(p)
++    try {
++        const r = goal ? await smaller(p, edit, { most: goal, type }) : await make(p, edit, { type, quality: 0.92 }); if (mine !== round) return null
++        made = r; fresh = true; if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(r.blob); $('new').hidden = false; $('new-picture').src = url; tell(r); return r
++    } catch (e) { if (mine === round) { $('now').textContent = why(e); $('save').disabled = $('send').disabled = true } throw e }
++}
++function tell(r) {
++    const c = edit.turn % 2 ? [edit.crop.height, edit.crop.width] : [edit.crop.width, edit.crop.height], less = r.width < c[0] || r.height < c[1], lines = [`Before: ${size(pic.bytes)}, ${dots(pic.width, pic.height)} dots.`, `Now: ${size(r.blob.size)}, ${dots(r.width, r.height)} dots.`]
++    if (less) lines.push(!goal && room(...c)[0] < c[0] ? 'It has fewer dots, because a phone could not draw more.' : 'It has fewer dots, so it is less sharp when it is shown large.')
++    if (edit.covers.length) lines.push('In the new file, what is under the cover is gone. Your original still has it.')
++    $('now').replaceChildren(...lines.flatMap((t, i) => [i ? ' ' : '', h('span', {}, t)]))
++}
++const newName = () => `${(name.replace(/\.[^.]*$/, '') || 'picture').slice(0, 80)}-${edit.covers.length ? PART.cover : PART[job]}${END[made.blob.type]}`
++async function working(b, f) { b.disabled = true; try { await f() } catch { /* why it did not go on stands there already */ } finally { b.disabled = nothing() || already() } }
++
++const editor = h('div', { class: 't-card t-edit', id: 'edit', hidden: true }, h('div', { class: 't-photo-head' }, h('h2', { class: 't-photo-name', id: 'opened', tabindex: '-1', translate: 'no' }), button('Another picture', () => $('file').click())), h('div', { class: 't-stage-place' }, stage), h('p', { class: 't-says', id: 'part-says', role: 'status' }), h('div', { id: 'controls' }), h('p', { class: 't-now', id: 'now', role: 'status' }),
++    h('div', { class: 'h-btns' }, button('Save the new picture', e => working(e.currentTarget, async () => { const r = await result(); if (r) { saveAs(r.blob, newName(), r.blob.type); say($('did'), 'Saved, as a new file. The place, the time and the phone are not in it. Look at it before you share it.') } }), 'btn', { id: 'save' }),
++        button('Send it, encrypted', e => working(e.currentTarget, async () => { const r = await result(); if (!r) return; if (await (await import('../app/photo-in.js')).put(new File([r.blob], newName(), { type: r.blob.type }), true)) location.href = '/'; else say($('did'), 'This browser keeps nothing for the next page. Save the picture, and choose it on Send.') }), 'btn secondary', { id: 'send' })), h('p', { class: 't-says', id: 'did', role: 'status' }),
++    h('details', { id: 'new', class: 't-new', hidden: true }, h('summary', {}, 'Look at the new picture'), h('img', { id: 'new-picture', alt: 'The new picture' })))
++const list = h('div', { class: 't-card', id: 'several', hidden: true }); $('drop').after(editor, list)
++
++// ---------------------------------------------------------------- opening one, or several
++function close() { clearTimeout(clock); round++; pic?.close(); pic = null; made = null; fresh = false; if (url) URL.revokeObjectURL(url); url = null; editor.hidden = list.hidden = true; list.replaceChildren(); screen.width = screen.height = 0; $('new-picture').removeAttribute('src'); say($('did'), ''); say($('part-says'), '') }
++async function take(files) {
++    const all = [...files]; if (!all.length) return; if (first === 'smaller' && all.length > 1) return several(all); close(); const mine = round; say($('says'), 'Opening the picture, in this browser…')
++    try {
++        const p = await open(all[0]); if (mine !== round) return p.close(); if (p.moves) { p.close(); throw { code: 'moves' } }
++        pic = p; name = all[0].name || 'picture.png'; edit = { crop: whole(), turn: 0, covers: [] }; goal = 0; chosen = false; type = usual(p); $('opened').textContent = name; editor.hidden = false; say($('says'), all.length > 1 ? 'One at a time here: this is the first of them.' : ''); choose(first); $('opened').focus()
++    } catch (e) { if (mine === round) say($('says'), why(e)) }
++}
++/** Several photos, only smaller: each to the same size, and one ZIP. */
++async function several(all) {
++    close(); goal ||= 1000000; const files = all.slice(0, MANY), rows = files.map(f => h('li', {}, h('b', { translate: 'no' }, f.name), h('span', { role: 'status' }, 'Waiting…'))), done = new Map(), zip = button('Save them as a ZIP', () => save(), 'btn', { disabled: true }), told = h('p', { class: 't-says', role: 'status' }); say($('says'), all.length > MANY ? `The first ${MANY} of them. Choose the others after these.` : '')
++    list.replaceChildren(h('h2', { tabindex: '-1' }, `Your ${files.length} photos`), goals(() => run()), h('ul', { class: 't-several' }, rows), h('div', { class: 'h-btns' }, zip), told); list.hidden = false; list.querySelector('h2').focus()
++    async function run() {
++        const mine = ++round; done.clear(); zip.disabled = true; for (const r of rows) r.lastChild.textContent = 'Waiting…'
++        for (const [i, f] of files.entries()) {
++            const line = rows[i].lastChild; let p; if (f.size <= goal && Object.values(TYPES).includes(f.type)) { done.set(i, f); line.textContent = `${size(f.size)}, small already. It stays as it is.`; continue }
++            line.textContent = 'Making it…'
++            try { p = await open(f); if (mine !== round) return; if (p.moves) throw { code: 'moves' }; const r = await smaller(p, {}, { most: goal }); if (mine !== round) return; done.set(i, r.blob); line.textContent = `${size(f.size)} before, ${size(r.blob.size)} now` } catch (e) { if (mine !== round) return; if (e.code === 'not-smaller') { done.set(i, f); line.textContent = 'It is small already, so it stays as it is.' } else line.textContent = why(e) } finally { p?.close() }
++        }
++        zip.disabled = !done.size; say(told, done.size === files.length ? '' : done.size ? `${done.size} of ${files.length} go into the ZIP.` : 'None of them could be made smaller.')
++    }
++    async function save() {
++        zip.disabled = true
++        try { const { writeZip } = await import('../app/zip.js'); saveAs(await writeZip([...done].map(([i, b]) => ({ path: b === files[i] ? files[i].name : `${files[i].name.replace(/\.[^.]*$/, '') || 'photo'}${END[b.type]}`, file: b }))), 'smaller-photos.zip', 'application/zip'); say(told, 'Saved. In the photos that were made smaller, the place, the time and the phone are gone.') } catch { say(told, 'That did not work in this browser. Nothing was saved.') } finally { zip.disabled = false }
++    }
++    run()
++}
++
++// ---------------------------------------------------------------- the page
++$('choose').addEventListener('click', () => $('file').click()); $('file').addEventListener('change', e => { const f = [...e.target.files]; e.target.value = ''; take(f) })
++const files = e => [...e.dataTransfer?.types ?? []].includes('Files'), drop = $('drop')
++document.addEventListener('dragover', e => { if (files(e)) { e.preventDefault(); drop.classList.add('t-over') } }); document.addEventListener('dragleave', e => { if (!e.relatedTarget) drop.classList.remove('t-over') })
++document.addEventListener('drop', e => { if (files(e)) { e.preventDefault(); drop.classList.remove('t-over'); take(e.dataTransfer.files) } }); document.addEventListener('paste', e => { if (e.clipboardData?.files.length) { e.preventDefault(); take(e.clipboardData.files) } })
++leaving(() => { close(); say($('says'), '') }, () => {})
+diff --git a/website/assets/tools/tools.css b/website/assets/tools/tools.css
+index 6a1c31a40..9049d9a0f 100644
+--- a/website/assets/tools/tools.css
++++ b/website/assets/tools/tools.css
+@@ -118,3 +118,31 @@
+ #hand-on > :not(:first-child), #tool-on > .h-btns { margin-top: 12px; }
+ #hand-on input[type="file"] { max-width: 100%; min-width: 0; width: 100%; }          /* its own width follows the letters of the system, and is wider than a small phone */
+ #routes[hidden], #hand-on [hidden] { display: none; }
++
++/* the picture tool: smaller, cover, crop and turn (Issues__Send #821) */
++.t-edit .t-photo-head { flex-wrap: wrap; justify-content: space-between; }
++.t-edit .t-photo-name { flex: 1 1 12rem; }
++.t-stage-place { background: var(--sg-tint); border-radius: 14px; overflow: hidden; padding: 14px; }
++.t-stage { margin: 0 auto; max-width: 100%; overflow: hidden; position: relative; }
++.t-stage canvas { display: block; height: 100%; width: 100%; }
++.t-stage--pull { cursor: crosshair; touch-action: none; }
++.t-part { position: absolute; }
++.t-part[tabindex] { cursor: move; min-height: 6px; min-width: 6px; }
++.t-part--crop { box-shadow: 0 0 0 9999px rgba(0, 0, 0, .55), inset 0 0 0 2px #fff, inset 0 0 0 4px #000; }
++.t-part--cover[tabindex] { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #000; }
++.t-part:focus { outline: 4px solid var(--sg-accent); outline-offset: 3px; }
++.t-part--crop:focus { outline-offset: -4px; }
++.t-corner { background: #fff; border: 3px solid #000; border-radius: 50%; bottom: 0; cursor: nwse-resize; height: 26px; position: absolute; right: 0; width: 26px; }
++.t-corner::after { content: ""; inset: -12px; position: absolute; }
++.t-part--cover .t-corner { transform: translate(50%, 50%); }
++#controls { display: grid; gap: 18px; }
++.t-jobs { display: flex; flex-wrap: wrap; gap: 8px; }
++.t-job { background: transparent; border: 2px solid var(--sg-control-border); border-radius: 999px; color: var(--sg-text-heading); cursor: pointer; flex: 1 1 auto; font: inherit; font-weight: 700; min-height: 48px; padding: 6px 18px; }
++.t-job[aria-pressed=true] { background: var(--sg-tint); border-color: var(--sg-accent); }
++.t-own { margin-top: 12px; }
++.t-own input, .t-kind select { background: var(--sg-bg); border: 2px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text-heading); font: inherit; min-height: 48px; padding: 6px 12px; }
++.t-now { background: var(--sg-tint); border-radius: 14px; color: var(--sg-text-heading); font-weight: 600; padding: 14px 18px; }
++.t-new summary { color: var(--sg-accent); cursor: pointer; min-height: 44px; }
++.t-new img { border-radius: 10px; display: block; height: auto; max-height: 80vh; max-width: 100%; }
++.t-several { display: grid; gap: 10px; list-style: none; padding: 0; }
++.t-several li { border-bottom: 1px solid var(--sg-border); display: flex; flex-wrap: wrap; gap: 2px 16px; justify-content: space-between; overflow-wrap: anywhere; padding-bottom: 8px; }
+diff --git a/website/data/features.json b/website/data/features.json
+index 406181000..61e6c77c1 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -901,6 +901,14 @@
+           "since": "v0.1.56",
+           "evidence": "`/tools/uuid/`, `assets/tools/ids.mjs`, `tests/test_tools.mjs`"
+         },
++        {
++          "id": "tool-pictures",
++          "feature": "The picture tool (Issues__Send #821), with a page for each job: a photo smaller than a size that one chooses, one or up to 50 at once as a ZIP; a part covered with one solid colour that is written over the dots; and crop and turn. The new file is written from the dots alone, so no Exif, no place and no small preview come along, and the page says what was lost, in bytes and in dots. With the mouse, a finger or the keyboard. JPEG, PNG and WebP, and a GIF that does not move, up to 50 MB and 50 million dots; a result has at most 16.7 million",
++          "status": "trial",
++          "since": "v0.2.75",
++          "evidence": "`/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/`, `/tools/crop-a-photo/`, `assets/tools/picture.mjs`, `assets/tools/pictures.mjs`, `tests/test_picture_tool.mjs`, `tests/test_pictures_tool.mjs`, in Chromium only",
++          "counted": "no: the visit of the page is counted as any other one, and so is the picture that is sent from it; what somebody does to a picture is theirs"
++        },
+         {
+           "id": "tool-photo-data",
+           "feature": "See and remove what a photo says (Issues__Send #451, the first slice): the place as numbers and to within how many metres, with no map loaded and no address looked up, the time, the phone, names and numbers of its own, and everything as a table; for JPEG, PNG and WebP, and for HEIC and movies whether a place is in them. One press saves a clean copy, by the same module that Send uses, and several go as one zip. \"Change\" comes next",
+diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
+index 1eeb7d669..90afdc1d8 100644
+--- a/website/data/page-kinds.json
++++ b/website/data/page-kinds.json
+@@ -36,12 +36,15 @@
+   "test-agents": {"talks": []},
+   "tools": {"talks": [], "closed": true},
+   "tools/cards": {"talks": [], "closed": true, "picture": true},
++  "tools/cover-part-of-a-picture": {"talks": [], "closed": true, "picture": true},
++  "tools/crop-a-photo": {"talks": [], "closed": true, "picture": true},
+   "tools/heic-test": {"talks": [], "closed": true, "picture": true},
+   "tools/key-pair": {"talks": [], "closed": true},
+   "tools/passphrase": {"talks": [], "closed": true, "picture": true},
+   "tools/password": {"talks": [], "closed": true, "picture": true},
+   "tools/photo-data": {"talks": [], "closed": true, "picture": true},
+   "tools/read-a-key": {"talks": [], "closed": true},
++  "tools/smaller-photo": {"talks": [], "closed": true, "picture": true},
+   "tools/uuid": {"talks": [], "closed": true},
+   "use-cases/ask-for-a-secret": {"talks": [], "closed": true},
+   "use-cases/between-agents": {"talks": [], "closed": true, "picture": true},
+diff --git a/website/lang/pages.json b/website/lang/pages.json
+index 56d019536..e3d763075 100644
+--- a/website/lang/pages.json
++++ b/website/lang/pages.json
+@@ -46,6 +46,9 @@
+   "/tools/passphrase/": ["every-*", "tools-every", "tools-hand", "tools-passphrase", "open-picture", "open-swap", "shared-wrong", "shared-drawings", "send-who"],
+   "/tools/photo-data/": ["every-*", "tools-every", "tools-photo*", "send-photo"],
+   "/tools/cards/": ["every-*", "tools-every", "tools-cards", "shared-drawings", "shared-examples"],
++  "/tools/smaller-photo/": ["every-*", "tools-every", "tools-pictures"],
++  "/tools/cover-part-of-a-picture/": ["every-*", "tools-every", "tools-pictures"],
++  "/tools/crop-a-photo/": ["every-*", "tools-every", "tools-pictures"],
+   "/tools/uuid/": ["every-*", "tools-uuid", "tools-every"],
+   "/tools/read-a-key/": ["every-*", "tools-every", "tools-read-a-key"],
+   "/tools/key-pair/": ["every-*", "tools-every", "tools-key-pair"],
+@@ -75,6 +78,6 @@
+   "/skills/": ["every-*", "use-with-agent", "skills"],
+   "/use/agents/picture/": ["every-*", "agents-common", "use-agents-steps", "agents-picture"]
+  },
+- "whole": ["/", "/send/", "/sent/", "/keys/", "/contacts/", "/settings/", "/vaults/", "/learn/start/", "/learn/problems/", "/learn/problems/letter/", "/learn/what-a-letter-proves/", "/learn/google-drive/", "/learn/", "/learn/security/", "/learn/security/bounty/", "/learn/from-sgraph/", "/learn/letters/", "/learn/qr-codes/", "/learn/vaults-and-keys/", "/examples/", "/use-cases/", "/use-cases/send-a-password/", "/use-cases/wifi-for-a-guest/", "/use-cases/for-one-person/", "/use-cases/send-a-film/", "/use-cases/send-pictures/", "/use-cases/send-something-to-read/", "/use-cases/file-for-one-person/", "/use-cases/security-report/", "/use-cases/several-files/", "/use-cases/send-a-quote/", "/use-cases/send-an-invitation/", "/use-cases/ask-for-a-secret/", "/use-cases/between-agents/", "/use-cases/write-to-each-other/", "/use-cases/brief-a-board/", "/tools/", "/tools/password/", "/tools/passphrase/", "/tools/uuid/", "/tools/read-a-key/", "/tools/key-pair/", "/tools/photo-data/", "/tools/cards/", "/login/", "/login/drive/", "/use/", "/use/pricing/", "/use/credit/", "/use/rest-api/", "/use/agents/", "/use/agents/picture/", "/use/phone/", "/use/with-your-agent/", "/use/chat-licence/", "/skills/", "/use/embed/", "/for/", "/for/handing-over-logins/", "/for/ai-agents/", "/answers/", "/answers/password-on-whatsapp/", "/answers/photos-without-losing-quality/", "/answers/can-google-read-my-drive/", "/answers/send-an-api-key/", "/answers/photo-location/", "/for/msps/"],
++ "whole": ["/", "/send/", "/sent/", "/keys/", "/contacts/", "/settings/", "/vaults/", "/learn/start/", "/learn/problems/", "/learn/problems/letter/", "/learn/what-a-letter-proves/", "/learn/google-drive/", "/learn/", "/learn/security/", "/learn/security/bounty/", "/learn/from-sgraph/", "/learn/letters/", "/learn/qr-codes/", "/learn/vaults-and-keys/", "/examples/", "/use-cases/", "/use-cases/send-a-password/", "/use-cases/wifi-for-a-guest/", "/use-cases/for-one-person/", "/use-cases/send-a-film/", "/use-cases/send-pictures/", "/use-cases/send-something-to-read/", "/use-cases/file-for-one-person/", "/use-cases/security-report/", "/use-cases/several-files/", "/use-cases/send-a-quote/", "/use-cases/send-an-invitation/", "/use-cases/ask-for-a-secret/", "/use-cases/between-agents/", "/use-cases/write-to-each-other/", "/use-cases/brief-a-board/", "/tools/", "/tools/password/", "/tools/passphrase/", "/tools/uuid/", "/tools/read-a-key/", "/tools/key-pair/", "/tools/photo-data/", "/tools/smaller-photo/", "/tools/cover-part-of-a-picture/", "/tools/crop-a-photo/", "/tools/cards/", "/login/", "/login/drive/", "/use/", "/use/pricing/", "/use/credit/", "/use/rest-api/", "/use/agents/", "/use/agents/picture/", "/use/phone/", "/use/with-your-agent/", "/use/chat-licence/", "/skills/", "/use/embed/", "/for/", "/for/handing-over-logins/", "/for/ai-agents/", "/answers/", "/answers/password-on-whatsapp/", "/answers/photos-without-losing-quality/", "/answers/can-google-read-my-drive/", "/answers/send-an-api-key/", "/answers/photo-location/", "/for/msps/"],
+  "same": ["CC BY 4.0", "RiskMandate", "SGit", "Send", "llms.txt"]
+ }
+diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
+index 04b3dc147..355a6d151 100644
+--- a/website/lang/pt/every-persona.json
++++ b/website/lang/pt/every-persona.json
+@@ -13,6 +13,8 @@
+  "Colour": "Cor",
+  "Colour and look": "Cor e aspeto",
+  "Continue with Google": "Continuar com o Google",
++ "Cover a part of a picture": "Tapar uma parte de uma imagem",
++ "Crop and turn a photo": "Recortar e rodar uma fotografia",
+  "Dark": "Escuro",
+  "Find a persona": "Procurar uma persona",
+  "Find one": "Procurar",
+@@ -28,6 +30,7 @@
+  "Light": "Claro",
+  "Light or dark": "Claro ou escuro",
+  "Log in": "Entrar",
++ "Make a photo smaller": "Tornar uma fotografia mais pequena",
+  "No new account and no new password.": "Sem conta nova e sem palavra-passe nova.",
+  "No persona in this browser yet": "Ainda não há nenhuma persona neste navegador",
+  "None with that name.": "Nenhuma com esse nome.",
+diff --git a/website/lang/pt/tools-every.json b/website/lang/pt/tools-every.json
+index faf086f7a..0160ac7ee 100644
+--- a/website/lang/pt/tools-every.json
++++ b/website/lang/pt/tools-every.json
+@@ -3,6 +3,9 @@
+  "All tools": "Todas as ferramentas",
+  "Card": "Cartão",
+  "Characters": "Caracteres",
++ "Choose photos": "Escolher fotografias",
++ "Cover": "Tapar",
++ "Crop": "Recortar",
+  "How it is made": "Como se faz",
+  "How to check that": "Como verificar isso",
+  "Key pair": "Par de chaves",
+@@ -12,6 +15,8 @@
+  "Password": "Palavra-passe",
+  "Save as a file": "Guardar num ficheiro",
+  "Saved.": "Guardado.",
++ "Smaller": "Mais pequena",
++ "That did not work in this browser. Nothing was saved.": "Isso não funcionou neste navegador. Nada foi guardado.",
+  "This did not load. Load the page again.": "Isto não carregou. Carrega a página de novo.",
+  "UUID": "UUID",
+  "Your browser did not let us copy. The text is marked: copy it by hand.": "O teu navegador não nos deixou copiar. O texto está marcado: copia-o à mão."
+diff --git a/website/lang/pt/tools-list.json b/website/lang/pt/tools-list.json
+index aa62d19a0..1151f8991 100644
+--- a/website/lang/pt/tools-list.json
++++ b/website/lang/pt/tools-list.json
+@@ -2,6 +2,7 @@
+  ". It begins with": ". Começa por",
+  ". The page may load its own code, its style and its pictures from our two addresses, and one small frame of ours that counts the visit, which cannot read the page. Your browser refuses every other connection.": ". A página pode carregar o seu próprio código, o seu estilo e as suas imagens dos nossos dois endereços, e uma pequena moldura nossa que conta a visita e não consegue ler a página. O teu navegador recusa todas as outras ligações.",
+  "A long, random one, as you need it": "Comprida, ao acaso, e como precisas dela",
++ "A number, a name or a face, gone for good in the new file": "Um número, um nome ou uma cara, que desaparecem de vez no ficheiro novo",
+  "A public key to give away, and a private key to keep": "Uma chave pública para dar, e uma chave privada para guardar",
+  "At the top of each of these pages stands a rule for your browser,": "No topo de cada uma destas páginas está uma regra para o teu navegador,",
+  "Both recording tools were tested only in Chromium, the basis of Chrome and Edge.": "As duas ferramentas de gravação só foram testadas no Chromium, a base do Chrome e do Edge.",
+@@ -9,6 +10,7 @@
+  "For a birthday, the new year or a thank-you, with your message inside the drawing": "Para um aniversário, o ano novo ou um agradecimento, com a tua mensagem dentro do desenho",
+  "Free tools for photos, passwords and keys, send.sgit.ai": "Ferramentas grátis para fotografias, palavras-passe e chaves, send.sgit.ai",
+  "Get the pictures, with what you said about each, on a site of its own. Tried in Chromium only": "Ficas com as imagens e com o que disseste sobre cada uma, num site próprio. Experimentado só no Chromium",
++ "Keep the part that matters, the right way up": "Fica com a parte que interessa, e direita",
+  "Look at the source.": "Vê o código da página.",
+  "Made in your browser. Nothing that you type or make is sent, nothing is kept, no ads.": "Tudo feito no teu navegador. Nada do que escreves ou fazes é enviado, nada fica guardado, e não há anúncios.",
+  "One note says that the page was opened and left. It holds which page, and nothing that you type or make. GitHub hosts this site and its code, and sees your internet address, as every host does.": "Uma nota diz que a página foi aberta e fechada. Diz qual foi a página, e nada do que escreves ou fazes. O GitHub aloja este site e o código dele, e vê o teu endereço de internet, como qualquer serviço de alojamento.",
+@@ -22,6 +24,7 @@
+  "The place, the time and the phone, taken off": "O lugar, a hora e o telemóvel, fora da fotografia",
+  "The video recorder and the screen walkthrough run on separate sites because a browser gives camera, screen and microphone access to a whole site. Their rule allows these pages no connection, and they count no visit.": "A gravação de vídeo e a apresentação do ecrã ficam em sites separados porque o navegador dá acesso à câmara, ao ecrã e ao microfone a um site inteiro. A regra destas páginas não permite qualquer ligação e as visitas não são contadas.",
+  "Tools for photos, passwords and keys": "Ferramentas para fotografias, palavras-passe e chaves",
++ "Under 1 MB, under 500 KB, or a size of your own": "Menos de 1 MB, menos de 500 KB, ou o tamanho que quiseres",
+  "What is it, what is its fingerprint, and are these two the same?": "O que é, qual é a impressão digital, e estas duas são iguais?",
+  "You do not have to believe that. Check it:": "Não tens de acreditar. Verifica:",
+  "Your screen, camera and sound, on a site of its own. Tried in Chromium only": "O teu ecrã, a câmara e o som, num site à parte. Testado só no Chromium"
+diff --git a/website/lang/pt/tools-photo-says.json b/website/lang/pt/tools-photo-says.json
+index f34a8d750..e1a7497e8 100644
+--- a/website/lang/pt/tools-photo-says.json
++++ b/website/lang/pt/tools-photo-says.json
+@@ -41,7 +41,6 @@
+  "Show it on OpenStreetMap": "Mostrar no OpenStreetMap",
+  "Show it on a map": "Mostrar num mapa",
+  "Something else:": "Outra coisa:",
+- "That did not work in this browser. Nothing was saved.": "Isso não funcionou neste navegador. Nada foi guardado.",
+  "The XMP, notes and comments go too, because they can say the same again, and so do the phone's own notes, the small preview and the second picture for bright screens, because they cannot be moved. Which way is up and the colours stay.": "O XMP, as notas e os comentários também saem, porque podem dizer o mesmo outra vez, e saem as notas do próprio telemóvel, a pequena pré-visualização e a segunda imagem para ecrãs brilhantes, porque não se podem mudar de sítio. Ficam as cores e o lado que está para cima.",
+  "The camera": "A câmara",
+  "The copy did not look the same as the photo, so it was not saved.": "A cópia não ficou igual à fotografia, por isso não foi guardada.",
+diff --git a/website/lang/pt/tools-photo.json b/website/lang/pt/tools-photo.json
+index 633bc7d2c..2aaea227d 100644
+--- a/website/lang/pt/tools-photo.json
++++ b/website/lang/pt/tools-photo.json
+@@ -1,7 +1,6 @@
+ {
+  "A free tool that shows the hidden data of a photo, the place where it was taken, the time and the phone, and removes it, in your browser. JPEG, PNG and WebP, one photo or several. Nothing is uploaded, no map is loaded, no ads.": "Uma ferramenta grátis que mostra os dados escondidos de uma fotografia, o lugar onde foi tirada, a hora e o telemóvel, e os tira, no teu navegador. JPEG, PNG e WebP, uma fotografia ou várias. Nada é enviado, nenhum mapa é carregado, sem anúncios.",
+  "A photo from a phone can say where it was taken, when, and with which phone. See it here, and take it off. The photo stays on your device.": "Uma fotografia de um telemóvel pode dizer onde foi tirada, quando, e com que telemóvel. Vê isso aqui, e tira-o. A fotografia fica no teu aparelho.",
+- "Choose photos": "Escolher fotografias",
+  "HEIC as a JPEG.": "HEIC em JPEG.",
+  "How do I remove the location from a photo?": "Como posso remover a localização de uma fotografia?",
+  "One kind at a time, or changed.": "Um tipo de cada vez, ou mudado.",
+diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
+new file mode 100644
+index 000000000..245bb4e7c
+--- /dev/null
++++ b/website/lang/pt/tools-pictures.json
+@@ -0,0 +1,99 @@
++{
++ "A number, a name, an address, a face: put a cover on it. In the new file, what was under it is gone. The picture stays on your device.": "Um número, um nome, uma morada, uma cara: tapa-os. No ficheiro novo, o que estava por baixo desaparece. A imagem fica no teu dispositivo.",
++ "A picture with a lot of text,": "Uma imagem com muito texto,",
++ "A square": "Um quadrado",
++ "Add a cover": "Tapar mais uma parte",
++ "All of it again": "Outra vez tudo",
++ "Another picture": "Outra imagem",
++ "Another size": "Outro tamanho",
++ "At most, in KB": "No máximo, em KB",
++ "Before: {}, {} dots.": "Antes: {}, {} pontos.",
++ "Black": "Preto",
++ "Black out part of a picture, for good, send.sgit.ai": "Tapar uma parte de uma imagem, de vez, send.sgit.ai",
++ "Choose a photo": "Escolher uma fotografia",
++ "Cover a name, a number or a face in a photo or a screenshot. The dots under the cover are gone in the new file, not only hidden. Free, in your browser. Nothing is uploaded, no ads.": "Tapa um nome, um número ou uma cara numa fotografia ou numa captura de ecrã. No ficheiro novo, os pontos por baixo desaparecem, e não ficam só escondidos. Grátis, no teu navegador. Nada é enviado, sem anúncios.",
++ "Cover a part": "Tapar uma parte",
++ "Cover {}": "Tapado {}",
++ "Crop and turn": "Recortar e rodar",
++ "Crop and turn a photo, send.sgit.ai": "Recortar e rodar uma fotografia, send.sgit.ai",
++ "Cut out a part of a photo, turn it left or right, or make it square. What you cut away is gone in the new file. Free, in your browser. Nothing is uploaded, no ads.": "Recorta uma parte de uma fotografia, roda-a para a esquerda ou para a direita, ou torna-a quadrada. O que cortas desaparece no ficheiro novo. Grátis, no teu navegador. Nada é enviado, sem anúncios.",
++ "First the quality goes down a little, as far as one hardly sees it. Only when that is not enough, the photo gets fewer dots. The page tells you the size and the dots, before and after, and shows the new picture.": "Primeiro, a qualidade desce um pouco, até onde mal se nota. Só quando isso não chega é que a fotografia fica com menos pontos. A página diz-te o tamanho e os pontos, antes e depois, e mostra a imagem nova.",
++ "For a form or a web page": "Para um formulário ou uma página",
++ "For a mail or a chat": "Para um e-mail ou um chat",
++ "Grey": "Cinzento",
++ "How small?": "Que tamanho?",
++ "In the new file, what is under the cover is gone. Your original still has it.": "No ficheiro novo, o que está por baixo desapareceu. O teu original ainda o tem.",
++ "In the new file, yes. It is written from the dots that you see, and the cover is one solid colour in place of the dots that were there. There is no layer to take off, no blur to work back from, and no small preview of the old picture inside.": "No ficheiro novo, sim. Ele é escrito a partir dos pontos que vês, e a parte tapada é uma só cor no lugar dos pontos que lá estavam. Não há uma camada para tirar, nem um desfoque para desfazer, nem uma imagem pequena da antiga lá dentro.",
++ "Is it really gone?": "Desapareceu mesmo?",
++ "It cannot be made as small as that. Choose a larger size, or JPEG as the kind of file.": "Não consegue ficar tão pequena. Escolhe um tamanho maior, ou JPEG como tipo de ficheiro.",
++ "It cannot be made smaller without taking dots away. Choose a size, or JPEG as the kind of file.": "Não fica mais pequena sem perder pontos. Escolhe um tamanho, ou JPEG como tipo de ficheiro.",
++ "It has fewer dots, because a phone could not draw more.": "Tem menos pontos, porque um telemóvel não conseguiria desenhar mais.",
++ "It has fewer dots, so it is less sharp when it is shown large.": "Tem menos pontos, por isso é menos nítida quando se mostra em grande.",
++ "It is small already, so it stays as it is.": "Já é pequena, por isso fica como está.",
++ "JPEG is the smallest for a photo. PNG keeps the sharp edges of a drawing, and what is see-through.": "Para uma fotografia, JPEG é o mais pequeno. PNG guarda os contornos nítidos de um desenho, e o que é transparente.",
++ "Keep the part that matters, and turn it the right way up. The photo stays on your device.": "Fica com a parte que interessa, e põe-na direita. A fotografia fica no teu dispositivo.",
++ "Look at the new picture": "Vê a imagem nova",
++ "Make a photo or a picture smaller than 500 KB, 1 MB, 2 MB or a size of your own. JPEG, PNG and WebP, one or several at once. Free, in your browser. Nothing is uploaded, no ads.": "Torna uma fotografia ou uma imagem mais pequena do que 500 KB, 1 MB, 2 MB ou o tamanho que quiseres. JPEG, PNG e WebP, uma ou várias de uma vez. Grátis, no teu navegador. Nada é enviado, sem anúncios.",
++ "Make a photo smaller, in KB or MB, send.sgit.ai": "Tornar uma fotografia mais pequena, em KB ou MB, send.sgit.ai",
++ "Making it…": "A preparar…",
++ "Many forms take this": "Muitos formulários aceitam isto",
++ "None of them could be made smaller.": "Nenhuma delas pôde ficar mais pequena.",
++ "Nothing is changed yet.": "Ainda não mudaste nada.",
++ "Nothing is covered yet.": "Ainda não tapaste nada.",
++ "Nothing that you choose is sent, and nothing is kept: when you close this page, it is gone. Your original file is not changed.": "Nada do que escolhes é enviado, e nada fica guardado: quando fechas esta página, desaparece. O teu ficheiro original não muda.",
++ "Now: {}, {} dots.": "Agora: {}, {} pontos.",
++ "One at a time here: this is the first of them.": "Aqui, uma de cada vez: esta é a primeira.",
++ "Opening the picture, in this browser…": "A abrir a imagem, neste navegador…",
++ "Or drop it here, or paste a screenshot. JPEG, PNG, WebP, and a GIF that does not move.": "Ou larga-a aqui, ou cola uma captura de ecrã. JPEG, PNG, WebP, e um GIF que não se mexe.",
++ "Or drop it here, or paste one. JPEG, PNG, WebP, and a GIF that does not move.": "Ou larga-a aqui, ou cola uma. JPEG, PNG, WebP, e um GIF que não se mexe.",
++ "Or drop them here, or paste one. JPEG, PNG, WebP, and a GIF that does not move. Several come back as one ZIP.": "Ou larga-as aqui, ou cola uma. JPEG, PNG, WebP, e um GIF que não se mexe. Várias voltam num só ZIP.",
++ "Pull over the part that has to go. Move a cover, or pull its corner. With the keyboard: the arrows move it, Shift and the arrows change its size, and Delete takes it away.": "Arrasta por cima da parte que tem de desaparecer. Move o que tapaste, ou puxa o canto. Com o teclado: as setas movem, Shift e as setas mudam o tamanho, e Delete tira.",
++ "Pull over the part that stays. Move it, or pull its corner. With the keyboard: the arrows move it, and Shift and the arrows change its size.": "Arrasta por cima da parte que fica. Move-a, ou puxa o canto. Com o teclado: as setas movem, e Shift e as setas mudam o tamanho.",
++ "Save the new picture": "Guardar a imagem nova",
++ "Save them as a ZIP": "Guardar num ZIP",
++ "Saved, as a new file. The place, the time and the phone are not in it. Look at it before you share it.": "Guardada, como um ficheiro novo. O lugar, a hora e o telemóvel não estão nela. Vê-a antes de a partilhares.",
++ "Saved. In the photos that were made smaller, the place, the time and the phone are gone.": "Guardado. Nas fotografias que ficaram mais pequenas, o lugar, a hora e o telemóvel desapareceram.",
++ "Say how small it has to be, and see what it costs before you save it. The photo stays on your device.": "Diz que tamanho pode ter, e vê o que se perde antes de guardares. A fotografia fica no teu dispositivo.",
++ "Send it, encrypted": "Enviar, encriptada",
++ "Some programs only hide what one cuts away, and somebody else can bring it back. The new file here is written from the part that you kept, and has nothing of the rest. Your original still has it.": "Alguns programas só escondem o que se corta, e outra pessoa pode trazê-lo de volta. Aqui, o ficheiro novo é escrito a partir da parte que guardaste, e não tem nada do resto. O teu original ainda o tem.",
++ "Take the last one away": "Tirar a última",
++ "The colour of the cover": "A cor que tapa",
++ "The first {} of them. Choose the others after these.": "As primeiras {}. Escolhe as outras depois destas.",
++ "The kind of file": "O tipo de ficheiro",
++ "The new picture": "A imagem nova",
++ "The part that stays": "A parte que fica",
++ "The place, the time and the phone": "O lugar, a hora e o telemóvel",
++ "Then send it, encrypted": "Depois envia-a, encriptada",
++ "This browser cannot write this kind of file. Choose another kind.": "Este navegador não consegue escrever este tipo de ficheiro. Escolhe outro.",
++ "This browser has no room for a picture of this size. Close other tabs, or cut out a part of it.": "Este navegador não tem espaço para uma imagem deste tamanho. Fecha outros separadores, ou recorta uma parte.",
++ "This browser keeps nothing for the next page. Save the picture, and choose it on Send.": "Este navegador não guarda nada para a página seguinte. Guarda a imagem, e escolhe-a no Send.",
++ "This file is larger than 50 MB.": "Este ficheiro tem mais de 50 MB.",
++ "This file is none of these: JPEG, PNG, WebP or GIF. A HEIC photo of an iPhone can be sent as it is.": "Este ficheiro não é JPEG, PNG, WebP nem GIF. Uma fotografia HEIC de um iPhone pode ser enviada como está.",
++ "This page needs JavaScript, because it changes the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque muda a imagem no teu navegador. Liga-o e carrega a página de novo.",
++ "This picture does not read as it should, so it was not opened.": "Esta imagem não se lê como devia, por isso não foi aberta.",
++ "This picture has more than 50 million dots, or a side longer than 16,384.": "Esta imagem tem mais de 50 milhões de pontos, ou um lado com mais de 16 384.",
++ "This picture is smaller than that already. Choose a smaller size.": "Esta imagem já é mais pequena do que isso. Escolhe um tamanho menor.",
++ "This picture moves, and only its first image would be left. So it is not changed here.": "Esta imagem mexe-se, e só ficaria a primeira imagem. Por isso não é mudada aqui.",
++ "This picture took too long to open in this browser.": "Esta imagem demorou demasiado a abrir neste navegador.",
++ "Turn left": "Rodar para a esquerda",
++ "Turn right": "Rodar para a direita",
++ "Under 1 MB": "Menos de 1 MB",
++ "Under 2 MB": "Menos de 2 MB",
++ "Under 500 KB": "Menos de 500 KB",
++ "Waiting…": "À espera…",
++ "What gets lost": "O que se perde",
++ "What is cut away is gone": "O que se corta desaparece",
++ "What this page cannot do:": "O que esta página não consegue fazer:",
++ "White": "Branco",
++ "Your {} photos": "As tuas {} fotografias",
++ "are not in the new file, because it is written from the dots alone.": "não estão no ficheiro novo, porque ele é escrito só a partir dos pontos.",
++ "are not in the new file.": "não estão no ficheiro novo.",
++ "before you share it. The place, the time and the phone are not in it.": "antes de a partilhares. O lugar, a hora e o telemóvel não estão nela.",
++ "such as a photo of a letter, is hard to read when it is made very small. Look at it before you send it.": "como a fotografia de uma carta, lê-se mal quando fica muito pequena. Vê-a antes de a enviares.",
++ "your original file still has everything, and so has each copy that you sent before. It does not look for more: the same number can stand in another place of the picture, and what is around a cover can still tell who it is.": "o teu ficheiro original ainda tem tudo, e cada cópia que já enviaste também. A página não procura mais: o mesmo número pode estar noutro sítio da imagem, e o que fica à volta ainda pode dizer quem é.",
++ "{} before, {} now": "{} antes, {} agora",
++ "{} dots, {} from the left and {} from the top.": "{} pontos, {} a contar da esquerda e {} a contar de cima.",
++ "{} of {} go into the ZIP.": "{} de {} vão para o ZIP.",
++ "{}, small already. It stays as it is.": "{}, já é pequena. Fica como está.",
++ "“Send it, encrypted” takes the new picture to the box that sends, on this device. Nothing is sent until you send it.": "“Enviar, encriptada” leva a imagem nova para a caixa que envia, neste dispositivo. Nada é enviado até tu enviares."
++}
+diff --git a/website/pages/tools/cover-part-of-a-picture/index.html b/website/pages/tools/cover-part-of-a-picture/index.html
+new file mode 100644
+index 000000000..2c67d8190
+--- /dev/null
++++ b/website/pages/tools/cover-part-of-a-picture/index.html
+@@ -0,0 +1,31 @@
++---
++title: Black out part of a picture, for good
++description: Cover a name, a number or a face in a photo or a screenshot. The dots under the cover are gone in the new file, not only hidden. Free, in your browser. Nothing is uploaded, no ads.
++look: product
++strict: yes
++api: yes
++pictures: own
++head: <link rel="stylesheet" href="/assets/tools/tools.css">
++---
++<div class="h-wrap t">
++<div class="t-top"><h1>Cover a part of a picture</h1>
++<p class="h-lead">A number, a name, an address, a face: put a cover on it. In the new file, what was under it is gone. The picture stays on your device.</p></div>
++<noscript><p class="t-msg">This page needs JavaScript, because it changes the picture in your browser. Switch it on and load the page again.</p></noscript>
++<div data-tool="pictures" data-job="cover" hidden>
++<div class="t-card t-drop" id="drop">
++<div class="h-btns"><button type="button" class="btn" id="choose">Choose a picture</button></div>
++<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" aria-label="Choose a picture" tabindex="-1" hidden>
++<p class="t-note">Or drop it here, or paste a screenshot. JPEG, PNG, WebP, and a GIF that does not move.</p>
++<p class="t-says" id="says" role="status"></p>
++</div>
++<div class="t-next"><h2>Then send it, encrypted</h2>
++<p>“Send it, encrypted” takes the new picture to the box that sends, on this device. Nothing is sent until you send it.</p>
++<p><a class="btn secondary" href="/send/">Send a photo</a></p></div>
++</div>
++<section class="t-how"><h2>Is it really gone?</h2>
++<p>In the new file, yes. It is written from the dots that you see, and the cover is one solid colour in place of the dots that were there. There is no layer to take off, no blur to work back from, and no small preview of the old picture inside.</p>
++<p><strong>What this page cannot do:</strong> your original file still has everything, and so has each copy that you sent before. It does not look for more: the same number can stand in another place of the picture, and what is around a cover can still tell who it is.</p>
++<p><strong>Look at the new picture</strong> before you share it. The place, the time and the phone are not in it.</p>
++<p>Nothing that you choose is sent, and nothing is kept: when you close this page, it is gone. Your original file is not changed. <a href="/tools/#check">How to check that</a></p></section>
++</div>
++<script type="module" src="/assets/tools/start.mjs"></script>
+diff --git a/website/pages/tools/crop-a-photo/index.html b/website/pages/tools/crop-a-photo/index.html
+new file mode 100644
+index 000000000..f921f651b
+--- /dev/null
++++ b/website/pages/tools/crop-a-photo/index.html
+@@ -0,0 +1,30 @@
++---
++title: Crop and turn a photo
++description: Cut out a part of a photo, turn it left or right, or make it square. What you cut away is gone in the new file. Free, in your browser. Nothing is uploaded, no ads.
++look: product
++strict: yes
++api: yes
++pictures: own
++head: <link rel="stylesheet" href="/assets/tools/tools.css">
++---
++<div class="h-wrap t">
++<div class="t-top"><h1>Crop and turn a photo</h1>
++<p class="h-lead">Keep the part that matters, and turn it the right way up. The photo stays on your device.</p></div>
++<noscript><p class="t-msg">This page needs JavaScript, because it changes the picture in your browser. Switch it on and load the page again.</p></noscript>
++<div data-tool="pictures" data-job="crop" hidden>
++<div class="t-card t-drop" id="drop">
++<div class="h-btns"><button type="button" class="btn" id="choose">Choose a photo</button></div>
++<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" aria-label="Choose a photo" tabindex="-1" hidden>
++<p class="t-note">Or drop it here, or paste one. JPEG, PNG, WebP, and a GIF that does not move.</p>
++<p class="t-says" id="says" role="status"></p>
++</div>
++<div class="t-next"><h2>Then send it, encrypted</h2>
++<p>“Send it, encrypted” takes the new picture to the box that sends, on this device. Nothing is sent until you send it.</p>
++<p><a class="btn secondary" href="/send/">Send a photo</a></p></div>
++</div>
++<section class="t-how"><h2>What is cut away is gone</h2>
++<p>Some programs only hide what one cuts away, and somebody else can bring it back. The new file here is written from the part that you kept, and has nothing of the rest. Your original still has it.</p>
++<p><strong>The place, the time and the phone</strong> are not in the new file.</p>
++<p>Nothing that you choose is sent, and nothing is kept: when you close this page, it is gone. Your original file is not changed. <a href="/tools/#check">How to check that</a></p></section>
++</div>
++<script type="module" src="/assets/tools/start.mjs"></script>
+diff --git a/website/pages/tools/index.html b/website/pages/tools/index.html
+index fee9666dd..dcd719d25 100644
+--- a/website/pages/tools/index.html
++++ b/website/pages/tools/index.html
+@@ -11,6 +11,9 @@ head: <link rel="stylesheet" href="/assets/tools/tools.css">
+ <p class="h-lead">What do you want to do?</p></div>
+ <ul class="h-links">
+ <li><a href="/tools/photo-data/"><b>See and remove what a photo says</b> <span>The place, the time and the phone, taken off</span></a></li>
++<li><a href="/tools/smaller-photo/"><b>Make a photo smaller</b> <span>Under 1 MB, under 500 KB, or a size of your own</span></a></li>
++<li><a href="/tools/cover-part-of-a-picture/"><b>Cover a part of a picture</b> <span>A number, a name or a face, gone for good in the new file</span></a></li>
++<li><a href="/tools/crop-a-photo/"><b>Crop and turn a photo</b> <span>Keep the part that matters, the right way up</span></a></li>
+ <li><a href="/tools/password/"><b>Make a password</b> <span>A long, random one, as you need it</span></a></li>
+ <li><a href="/tools/passphrase/"><b>Make a passphrase</b> <span>Random words that you can say, type and remember</span></a></li>
+ <li><a href="/tools/key-pair/"><b>Make a key pair</b> <span>A public key to give away, and a private key to keep</span></a></li>
+diff --git a/website/pages/tools/smaller-photo/index.html b/website/pages/tools/smaller-photo/index.html
+new file mode 100644
+index 000000000..5f61cbee3
+--- /dev/null
++++ b/website/pages/tools/smaller-photo/index.html
+@@ -0,0 +1,31 @@
++---
++title: Make a photo smaller, in KB or MB
++description: Make a photo or a picture smaller than 500 KB, 1 MB, 2 MB or a size of your own. JPEG, PNG and WebP, one or several at once. Free, in your browser. Nothing is uploaded, no ads.
++look: product
++strict: yes
++api: yes
++pictures: own
++head: <link rel="stylesheet" href="/assets/tools/tools.css">
++---
++<div class="h-wrap t">
++<div class="t-top"><h1>Make a photo smaller</h1>
++<p class="h-lead">Say how small it has to be, and see what it costs before you save it. The photo stays on your device.</p></div>
++<noscript><p class="t-msg">This page needs JavaScript, because it changes the picture in your browser. Switch it on and load the page again.</p></noscript>
++<div data-tool="pictures" data-job="smaller" hidden>
++<div class="t-card t-drop" id="drop">
++<div class="h-btns"><button type="button" class="btn" id="choose">Choose photos</button></div>
++<input type="file" id="file" multiple accept="image/jpeg,image/png,image/webp,image/gif" aria-label="Choose photos" tabindex="-1" hidden>
++<p class="t-note">Or drop them here, or paste one. JPEG, PNG, WebP, and a GIF that does not move. Several come back as one ZIP.</p>
++<p class="t-says" id="says" role="status"></p>
++</div>
++<div class="t-next"><h2>Then send it, encrypted</h2>
++<p>“Send it, encrypted” takes the new picture to the box that sends, on this device. Nothing is sent until you send it.</p>
++<p><a class="btn secondary" href="/send/">Send a photo</a></p></div>
++</div>
++<section class="t-how"><h2>What gets lost</h2>
++<p>First the quality goes down a little, as far as one hardly sees it. Only when that is not enough, the photo gets fewer dots. The page tells you the size and the dots, before and after, and shows the new picture.</p>
++<p><strong>The place, the time and the phone</strong> are not in the new file, because it is written from the dots alone.</p>
++<p><strong>A picture with a lot of text,</strong> such as a photo of a letter, is hard to read when it is made very small. Look at it before you send it.</p>
++<p>Nothing that you choose is sent, and nothing is kept: when you close this page, it is gone. Your original file is not changed. <a href="/tools/#check">How to check that</a></p></section>
++</div>
++<script type="module" src="/assets/tools/start.mjs"></script>
+diff --git a/website/site.json b/website/site.json
+index c5fd6a8f2..4e61d00d1 100644
+--- a/website/site.json
++++ b/website/site.json
+@@ -54,6 +54,18 @@
+     {
+       "title": "Photo",
+       "href": "/tools/photo-data/"
++    },
++    {
++      "title": "Smaller",
++      "href": "/tools/smaller-photo/"
++    },
++    {
++      "title": "Cover",
++      "href": "/tools/cover-part-of-a-picture/"
++    },
++    {
++      "title": "Crop",
++      "href": "/tools/crop-a-photo/"
+     }
+   ],
+   "nav": [
+-- 
+2.43.0
+

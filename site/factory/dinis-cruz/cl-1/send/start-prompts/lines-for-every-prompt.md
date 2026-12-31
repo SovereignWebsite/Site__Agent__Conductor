@@ -18,3 +18,5 @@ Asked by cl-1.jml twice (cl-1.send.dev-ops, cl-1.send.design; record de8ab36). P
 **Compact, do not recycle** (28 December 2026): a mark such as "recycle at 600k" stopped cl-1.send.design after one hour, and a new session would have cost its key, the feedback lane and a new picture for Dinis. The session compacts by itself, and the hook of the home gives the state back.
 
 **Issues__Send takes work as a pull request** that only adds files to `issues/send-<n>/work/<agent>/`, and never as a push: only the keys in its rules/roles.json may change issues/, and one wrong commit stops the publishing of the site (28 December 2026).
+
+**setup.json names no environment id and no credential that you do not use** (31 December 2026: three agents in a row published them, copied from an older area). For the shape of the area files take the templates of cl-1.jml in SovereignWebsite/Site__Agent__JML (site/factory/dinis-cruz/, `setup.template.json`; ask cl-1.jml for the newest), not another agent's area.

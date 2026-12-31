@@ -21,8 +21,13 @@
   "signing_fingerprint": "sha256:b343d4491b820de2",
   "note": "A session key: it ends with this session."
  },
- "state": "Tools in the menu for v0.2.74; then two faults of the side panel and its debug pane",
+ "state": "The page Review is drawn and waits for a yes; Messages is read every ten minutes",
  "waiting_on": [
+  {
+   "what": "a yes to the page Review as drawn (1045)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-31T11:48Z"
+  },
   {
    "what": "the £5 payment link from Stripe, for \"Pay £5\"",
    "who": "Dinis Cruz",
@@ -59,7 +64,7 @@
    "since": "2026-12-30T10:55Z"
   }
  ],
- "updated": "2026-12-31T11:33Z",
+ "updated": "2026-12-31T11:48Z",
  "done": [
   {
    "when": "2026-12-31T11:12Z",

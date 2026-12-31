@@ -1,0 +1,126 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.issues@dinis",
+  "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.issues-gen1.md",
+  "started_at": "2026-12-31T11:54:00Z",
+  "basis": {
+    "words": "also do we have an agent here just for GitHub issues, I want to do some focused work on that",
+    "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+    "when": "2026-12-31T11:52:38Z",
+    "event": "d441a12b-e657-4c17-8278-db9c1bf629b5",
+    "seen": "read at source by this session with get_event, 31 December 2026",
+    "confirmed_in_own_session": {
+      "words": "hi, so you own the issues UX and workflows",
+      "who": "Dinis Cruz",
+      "where": "this session",
+      "when": "2026-12-31T12:05:37Z",
+      "event": "591f1cad-301c-4356-a854-ef89730398e9",
+      "note": "The lane. It does not answer the question about attaching Issues__Send with push"
+    }
+  },
+  "lane": "Owns the issues UX and workflows (Dinis, 31 December 2026): how we work with issues, what one sees of them, and the tool GitHub-Issues-FS. Workflows means the way of working, not CI files. Not which work comes first or the daily pass (cl-1.send.pm), not joining and releases (cl-1.send.conductor), not the feedback lane (cl-1.send.feedback), not the look of a page (cl-1.send.design).",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.send.conductor@dinis (send_message)"
+  ],
+  "environment": {
+    "network": "as the environment is set; not changed by this session"
+  },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.issues/",
+    "access": "push (session source)",
+    "key_commit": "de87432"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/GitHub-Issues-FS",
+      "access": "read (public clone)",
+      "push_needed": "not asked",
+      "branch": "dev",
+      "role": "the tool: checks, site, rules",
+      "checked": "4050281"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "access": "read (public clone)",
+      "push_needed": "asked of Dinis, first only to read issues and comments",
+      "branch": "dev",
+      "role": "the issues of Send, as folders",
+      "checked": "bf0bc53"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the area of cl-1.send.pm, for the border",
+      "checked": "9c7e2a6"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__GitHub",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the page that works with GitHub, looked at for the proposals",
+      "checked": "cb2c0a4"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "access": "read (public clone)",
+      "push_needed": false,
+      "branch": "dev",
+      "role": "the list of versions, for the numbers",
+      "checked": "b9685f7"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.issues.json",
+    "commit": "de87432",
+    "signing_fingerprint": "sha256:51ba2d673ad7bcee",
+    "note": "A session key: it ends with this session.",
+    "previous_generations": "none"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh, for the home repository",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "rule": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+    "others": "Other credentials are present in the environment. They are not used; any use is an incident."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "mark": null,
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.send.conductor@dinis"
+  },
+  "title_pattern": "<health> <activity> 🗂️ cl-1.send.issues@dinis (gen <N>)",
+  "role_file": "role.md",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.issues/gen1/round.json (9220e43). Attaching Issues__Send with push is not in it: Dinis's yes in this session, then an amendment"
+  },
+  "secrets_incidents": [],
+  "key_exposures": [],
+  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
+  "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
+  "updated_at": "2026-12-31T12:09Z",
+  "title": "🟢 ⏳ 🗂️ cl-1.send.issues@dinis (gen 1)"
+}

@@ -24,9 +24,9 @@
   "state": "lane confirmed by Dinis; tools ready; waits for a narrower control key; nothing read or changed on the service",
   "waiting_on": [
     {
-      "what": "the review of the sealed draft (sealed/); then cl-1.maestro puts it to Dinis, who hands it to the SG/Send team. This account does not change or release that service",
-      "who": "cl-1.security.semgrep@dinis and account C, then Dinis Cruz",
-      "since": "2026-12-31T11:37Z"
+      "what": "Dinis passes the package to the SG/Send team, who own the service; they test and release it, and send back the ten points",
+      "who": "Dinis Cruz, then the SG/Send team",
+      "since": "2026-12-31T12:15Z"
     },
     {
       "what": "a first batch of access keys as pictures (proposal: 10 with 5 uses each, 30 days, at most 50 transfers)",
@@ -49,5 +49,5 @@
       "since": "2026-12-23T15:16Z"
     }
   ],
-  "updated": "2026-12-31T11:37Z"
+  "updated": "2026-12-31T12:15Z"
 }

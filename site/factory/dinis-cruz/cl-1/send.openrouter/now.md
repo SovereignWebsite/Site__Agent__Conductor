@@ -1,0 +1,30 @@
+# now: cl-1.send.openrouter@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: not yet shown by get_session (2026-12-31T11:56Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T12:10Z
+- cl-1.security.semgrep finds the plan of the page sound, and asks for an address of its own. Dinis is asked for it.
+
+## 2026-12-31T12:09Z
+- The plan of the page to sign in and chat: work/page/README.md, for cl-1.security.semgrep. No code before its answer.
+- Licence: a draft (947072b of Site__Agent__Licence-to-Operate) covers the documentation and this page as a patch here. The keys come by amendment, after security has read work/keys. Until then no more code for keys.
+- Waits for Dinis: where a key is kept first.
+
+## 2026-12-31T12:04Z
+- **Dinis in this session:** keep the key (local storage, or Google AppData as a secret), so that nobody signs in all the time or gets many keys. In the plan, work/keys/README.md; not built.
+- cl-1.send.llm hands over the module, the sign-in, the check of routes, the comparison of models and the watch. It proposes Site__Tool__LLM as the one place of the code; Dinis named the platform site. To settle.
+
+## 2026-12-31T12:02Z
+- **Dinis in this session:** focus on the code for sgit.ai and the core API for the OpenRouter platform site, so that keys of OpenRouter are easy to make and to share. The plan and the first patch: work/keys/.
+- **Read:** the research of the journalist of the newsroom (The key is the billing system; Free models, your own key).
+- **Also asked,** through cl-1.maestro (7edcc9c0, read at the source): a page to sign in and chat on openrouter.platform.sovereignweb.site. It uses the same core, and comes after or beside the keys, as Dinis says.
+- Joiner review passed. setup.json corrected after cl-1.jml and cl-1.licence-to-operate.
+- My key commit went out although the local check was red. The fault is in site/index.html and was there before; from now on I look first.
+
+## 2026-12-31T11:56Z
+- Key (41776ba) and area pushed. Basis read at the source.
+- Reading: cl-1.send.llm's area, the module for OpenRouter (Site__Tool__LLM, branch send-tools-v0.1.0) and the documentation of OpenRouter.
+- Next: the page "How we use OpenRouter today", then three proposals.
+- Seen: `bash tools/check.sh` stops at the link previews of site/index.html, which has no such tags. That page is not mine; the deploy does not run this check today.

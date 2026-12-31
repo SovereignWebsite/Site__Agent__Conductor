@@ -27,5 +27,6 @@ const WORK = {
     async dario({ page }) { await step('dario', 'the persona from its file', async () => { const a = await D.all(page); return [has(a.messages.words, ['Damson one']) && a.contactsShown.length === 2 && a.sent.length >= 2, a] }) },
 }
 const who = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(JSON.parse(readFileSync(path.join(HOME, 'born.json'), 'utf8')))
-await Promise.all(who.map(async w => { const m = await meet(w); try { await WORK[w](m) } finally { await m.leave() } }))
+const each = async (list, f) => { if (readFileSync(path.join(HOME, 'version'), 'utf8').trim() !== 'live') return Promise.all(list.map(f)); for (const x of list) await f(x) }          // on the live site one after another, at the pace of a person
+await each(who, async w => { const m = await meet(w); try { await WORK[w](m) } finally { await m.leave() } })
 if (existsSync(path.join(HOME, 'log.jsonl'))) { const miss = readFileSync(path.join(HOME, 'log.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l)).filter(l => l.missing && !/settings/.test(l.page ?? '')); for (const x of new Set(miss.map(l => `${l.version}: ${l.who} asked for ${l.missing}`))) console.log('missing', x) }

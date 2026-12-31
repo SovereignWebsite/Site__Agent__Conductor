@@ -1,0 +1,73 @@
+# now: cl-1.send.feedback@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T12:06Z
+- **send-design-275 is there** (bb799961 for assets/feedback/, e2641d11 for /admin/review/), on 0210056e8. It still goes onto the new head of send-274-panel; then the folder is mine.
+- **Where Review and Messages meet, as built by cl-1.send.design:** localStorage "send.sgit.ai.review": { step, at, said }. I read the step, take the rest from review.json, and write `said`: "fine", or "said" only when the server has the message. The draft of the envelope takes the same form of a step.
+- **For my piece of v0.2.75, too:** my own entry in people.json (it needs a release), and the whole fingerprint of the browser with a button that copies it.
+
+## 2026-12-31T12:01Z
+- **The hand-over of the reading key** (cl-1.maestro, through cl-1.send.conductor): after my licence, cl-1.send.design and I both hold it for at most 48 hours. Steps in restart.md.
+
+## 2026-12-31T12:00Z
+- **Agreed with cl-1.send.design:** the page /admin/review/, its look and review.json are design's; all inside the drawer is mine. They meet in { agent: the id in people.json, step: "password/2" }; I read title and page of the step from review.json.
+- **Order of the branches:** send-274-panel (cl-1.send.dev), then send-design-275 on top (cl-1.send.design, not pushed yet: narrow.mjs, button.mjs, drawer.css, feedback.css, two places in page.mjs, one test), then the folder is mine. The patch of cl-1.send.crm goes before mine too.
+- **Words for #1040, from design:** "Arrived", "Opened by (name)", "(name) does not know this browser yet", "This agent is gone", "Nobody opened it in 7 days. Send it again". Never "Read". "Refused" also covers a damaged message, so it needs two lines.
+
+## 2026-12-31T11:59Z
+- **Security: yes to the plan and to the draft as a direction** (11:57Z). Its three points are in the third draft: 22 tests, the gate passes. It reads the final code before it is joined.
+- **Decided:** the folder in the vault of answers, no new vault; closed answers in short lines with checks; the list of pinned browsers with cl-1.send.conductor.
+- The licence draft (64f3eb9) waits for the accountant. Asked of cl-1.licence-to-operate: cl-1.send.design keeps the reading key until I have shown that I see what it sees.
+
+**Next:** the page "To:" on the head of send-274-panel, when that is finished.
+
+## 2026-12-31T11:56Z
+- The plan and the draft go to cl-1.security.semgrep (the same session as before), after its work for v0.2.74. Three ways for a closed answer to reach me are in the plan. JML: pass at b61f0b9 too.
+
+## 2026-12-31T11:55Z
+- **JML: pass.** The licence is a draft at c468b57.
+- **The files of the feedback part are agreed** (role.md). #654, #848, #1040, #1045 and the rows 4, 5 and 8 of #1046 come to me, with cl-1.send.design (words of cl-1.send.conductor).
+- **The folder is chosen by cl-1.send.conductor,** with me as the only writer of the vault of answers. Two points are for security: names and sizes, and how a closed answer gets to me.
+
+**Next:** which session reads for security now (cl-1.send.conductor asks); then the page "To:" on the head of send-274-panel.
+
+## 2026-12-31T11:54Z
+- **Dinis has named me** (11:50:02Z, cl-1.maestro's session, event 65469283-bfdf-4f89-861d-192aea6b3403, read at the source): "yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX". role.md and setup.json follow it.
+- **Before the licence is signed:** no reading key, nothing read from the real lane, no push outside my area.
+- **Second draft in work/lane-v3:** the tool that empties the lane and the signed notes for #1040. 19 tests, the gate passes. A fault of the first draft is repaired: messages of the earlier kinds counted as damaged.
+
+**Next:** which files are the feedback part, with cl-1.send.conductor; the page "To:" as a draft, after the way to hand on is decided.
+
+## 2026-12-31T11:51Z
+- **Draft of the envelope of version 3:** work/lane-v3, 14 tests, the gate passes. cl-1.send.conductor said that drafts in my own area may begin (11:47Z). Nothing is joined.
+- **Way C measured:** 4 of 10 copies of 8,192 letters had a mistake; none in the first 5,120 letters. I propose the folder in the vault of answers.
+- cl-1.security.semgrep said yes to version 3 on a summary (11:47Z); its next generation reads the code. cl-1.jml: FB2 and FB3 are met, FB1 (the yes of Dinis) is open.
+
+**Next:** the tool of the reader for version 3, in the made-up lane.
+
+## 2026-12-31T11:47Z
+- **cl-1.security.semgrep says yes to version 2 of the plan** (11:46Z). Open there: version 3, the hand-on by message with 8 KB at most.
+- **I write no code yet:** the yes of Dinis that names me is missing, and cl-1.send.conductor asks me to plan and read until then.
+
+## 2026-12-31T11:46Z
+- **Security has read the plan:** no to each agent reading the lane, as long as that key can also take away. The hand-on may go by message to the agent's session. Version 3 does that for short messages; pictures come later.
+- **JML:** conditions. Blocking is a yes of Dinis that names me; FB2 and FB3 are done. The licence round is open.
+- The ten lines are on #963, posted by cl-1.send.conductor. decisions.json is up to date since 11:40Z.
+
+## 2026-12-31T11:44Z
+- **The conditions of cl-1.security.semgrep came** (through cl-1.send.conductor). Version 2 of the plan is built on them. The reason for separate lanes was isolation, not only secrecy.
+- **Way A is gone:** in the code of today one key both reads and takes away, so agents cannot hold it. I alone read, and hand closed messages on.
+- cl-1.send.crm moves oneLine() from feedback/page.mjs to briefing/reply.mjs (#848, for v0.2.75, not joined): my patches go on top of it.
+
+## 2026-12-31T11:43Z
+- **Set up:** key 087ec3f, area, line in index.json.
+- **The plan of the common lane** is plan/lane.md: ten lines, two ways to bring a message to its agent, seven questions for cl-1.security.semgrep. No code, nothing tried on a server.
+- **Found:** the reader of today puts a message of a newer kind apart, and with `--mark` moves it away all the same. So the reader changes before the page.
+- **Found:** no reason for "a lane for each agent" stands on #654 or in the part of #963 that I could read (18 entries there were folded). Security is asked.
+- **I do not look into the lane yet.** cl-1.send.design reads it until the new way works from end to end. No scheduled task is made before that.
+- `tools/check.sh` stops at site/index.html (no Open Graph or Twitter tags). That was so before me (conductor.studio/restart.md, 1 Dec) and is not in my area. The steps after it, run one by one: 11 hits of the leak scan and one external link, none in a file of mine.
+
+**Next:** the answer of security, then the envelope and the tool as patches with tests.

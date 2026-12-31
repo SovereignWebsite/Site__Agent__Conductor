@@ -1,8 +1,10 @@
 {
- "at": "31 December 2026, 11:33 UTC", "live": "0.2.73",
+ "at": "31 December 2026, 12:05 UTC",
+ "live": "0.2.73",
  "lede": "Everything that Dinis asked for about Messages, feedback and Ask Send, since 28 December: from Messages, from two films, and from the sessions. What waits for a decision comes first.",
  "who": [
-  "**Messages, the panel itself, how it looks and works:** cl-1.send.design. Write in Messages, or in its session. It keeps this page",
+  "**How the panel looks, and what it should do:** cl-1.send.design. Write in Messages, or in its session. It keeps this page",
+  "**The lane, and the code of the panel:** cl-1.send.feedback, since 31 December",
   "**Ask Send, the second tab:** cl-1.send.llm",
   "**Releases and the order of the work:** cl-1.send.conductor"
  ],
@@ -13,47 +15,341 @@
   "[What came in each version](https://send.sgit.ai/versions/)"
  ],
  "states": [
-  {"id": "you", "title": "Waits for you", "says": "Each needs one word from Dinis."},
-  {"id": "now", "title": "Being built", "says": "Somebody is at it."},
-  {"id": "open", "title": "Not built yet", "says": "It has an issue, and nobody has begun."},
-  {"id": "live", "title": "Live", "says": "On send.sgit.ai today. What was made for v0.2.49 and v0.2.50 went live with v0.2.51."},
-  {"id": "else", "title": "Answered or parked", "says": "Nothing is being built here."}
+  {
+   "id": "you",
+   "title": "Waits for you",
+   "says": "Each needs one word from Dinis."
+  },
+  {
+   "id": "now",
+   "title": "Being built",
+   "says": "Somebody is at it."
+  },
+  {
+   "id": "open",
+   "title": "Not built yet",
+   "says": "It has an issue, and nobody has begun."
+  },
+  {
+   "id": "live",
+   "title": "Live",
+   "says": "On send.sgit.ai today. What was made for v0.2.49 and v0.2.50 went live with v0.2.51."
+  },
+  {
+   "id": "else",
+   "title": "Answered or parked",
+   "says": "Nothing is being built here."
+  }
  ],
  "asked": [
-  {"state": "you", "when": "28, 29 and 30 December", "issues": [963, 654], "ask": "Write to more agents than the designer", "now": "The button \"Send it to (name) in Messages\" is built, tried and switched off. Each agent needs a private lane of its own first. Question: may we make them?"},
-  {"state": "you", "when": "30 December", "issues": [848], "ask": "See what became of each question and each answer", "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html): a second view in Messages, one line for each thing. Question: build it this way?"},
-  {"state": "you", "when": "30 December", "issues": [605], "ask": "A user area with an inbox, where messages come together", "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html). Question: build it this way? It is in debrief 11 too"},
-  {"state": "you", "when": "30 December", "issues": [], "ask": "Something that you needed to find", "now": "Your message about the user area breaks off there, at 10:30 UTC. Question: what did you need to find?"},
-
-  {"state": "now", "when": "31 December", "version": "for v0.2.74", "issues": [848], "ask": "What was written before must not be lost", "now": "This morning Messages could not open its history, because a second key had come into the persona. The repair tries every key, and never writes over what it cannot open. By cl-1.send.dev"},
-  {"state": "now", "when": "30 December", "version": "the page's side since v0.2.69", "issues": [933, 951], "ask": "A language model in the panel, with tools, to ask what there is and how to use it", "now": "Ask Send answers from ready texts today. The part with a model stands at ask.send.sgit.ai, which does not answer yet. By cl-1.send.llm"},
-
-  {"state": "open", "when": "30 December, in a film", "issues": [848], "ask": "Messages must not vanish after \"A new persona\"", "now": "Not repaired. That page may show no panel inside it, and a new persona is not set up for Messages"},
-  {"state": "open", "when": "29 December, in a recording", "issues": [848], "ask": "Room for the page when the panel is open beside it", "now": "Not repaired. Looked at again today: on the home page the small pictures cover the large one"},
-  {"state": "open", "when": "30 December, in a film", "issues": [848], "ask": "Send the answers to a debrief through Messages with one press", "now": "It works for a debrief that came in Messages. One that is opened on the page Open still needs copy and paste"},
-  {"state": "open", "when": "30 December, in a film", "issues": [848], "ask": "Less in the panel, and more room beside a debrief", "now": "Not begun"},
-  {"state": "open", "when": "29 December", "issues": [848], "ask": "A button that takes a picture of the page beside the panel", "now": "Not begun. The browser asks for leave each time, so first a trial in Safari and Chrome. Until then a pasted picture works"},
-  {"state": "open", "when": "29 December", "issues": [848], "ask": "Show what goes along with a message: the page, and its state", "now": "The page and the version go along, and \"What goes along\" shows them. The state of the page does not yet"},
-  {"state": "open", "when": "28 and 29 December", "issues": [654, 848], "ask": "Speak a message, with what macOS has built in", "now": "The dictation of macOS types into any text box, so into this one too; not tried by us on a Mac. The panel does not say so, and has no button of its own"},
-  {"state": "open", "when": "28 and 31 December", "version": "in part: the Timeline in Admin", "issues": [655], "ask": "The site knows that I build it, and shows me a debug panel", "now": "It was parked for January, and is taken up again since this morning. cl-1.send.design draws one pane for the whole panel, and cl-1.send.dev builds it"},
-  {"state": "open", "when": "28 December", "issues": [1040], "ask": "The message workflow of an earlier site of ours", "now": "**Not captured until today.** That site says when the agent looks next, moves each message on by itself, and takes a message that a chat wrote from a link"},
-
-  {"state": "live", "when": "28 December", "version": "v0.2.39", "issues": [653], "ask": "Paste pictures straight into a message", "now": "Up to five in one message"},
-  {"state": "live", "when": "28 December", "version": "v0.2.41", "issues": [654], "ask": "Messages at the right of every page, a mix of mail and chat", "now": "On pages that may reach nothing, such as Contacts, it opens in a small window of its own"},
-  {"state": "live", "when": "28 December", "version": "v0.2.41", "issues": [654], "ask": "The history stays in the browser, encrypted with your key", "now": "It broke this morning: see Being built"},
-  {"state": "live", "when": "28 December", "version": "v0.2.41, answers since v0.2.51", "issues": [654], "ask": "Say what happens to a message", "now": "Each message shows its steps, and the answers of the agent with their state"},
-  {"state": "live", "when": "29 December", "version": "v0.2.51", "issues": [848], "ask": "Make the panel wider or smaller", "now": "Drag its edge, or use the arrow keys. The width is kept"},
-  {"state": "live", "when": "29 December", "version": "v0.2.51", "issues": [848], "ask": "It stays open from page to page, and a message can be about several pages", "now": "Also in a new tab. What was begun keeps its words and pictures"},
-  {"state": "live", "when": "29 December", "version": "v0.2.51", "issues": [848], "ask": "A press on a small picture shows it large", "now": "Built as asked"},
-  {"state": "live", "when": "29 December", "version": "v0.2.51", "issues": [848], "ask": "A sign while a picture is being pasted", "now": "It says so at once, the same picture counts once, and there are never more than five"},
-  {"state": "live", "when": "29 December", "version": "v0.2.55", "issues": [496, 303], "ask": "Where a page explains how to send something, let me start it there", "now": "The examples on the home page lead to their use case, and use cases such as a file for one person have the box that sends on the page"},
-  {"state": "live", "when": "30 December", "version": "v0.2.61", "issues": [605], "ask": "A press on my own name leads to my area, with Messages beside it", "now": "Messages opens there in a small window of its own"},
-  {"state": "live", "when": "22 December", "version": "v0.2.61", "issues": [228], "ask": "Answer a question of Admin right there", "now": "The answer goes through Messages, with the question"},
-  {"state": "live", "when": "30 December", "version": "v0.2.65, 19 more pages since v0.2.69", "issues": [933, 951], "ask": "Ask the site about itself, in the panel", "now": "The tab Ask Send, with ready answers from our own pages. It can also read what the Timeline wrote down about the page"},
-  {"state": "live", "when": "30 December", "version": "v0.2.66", "issues": [931], "ask": "Slides that stand out, with notes, references and links", "now": "On a dark stage of their own, with the question that belongs to each slide"},
-  {"state": "live", "when": "30 December", "version": "v0.2.66", "issues": [963], "ask": "Choose one of our agents from a list, and encrypt for it", "now": "Eleven agents. You give them the picture yourself, until the lanes are there"},
-
-  {"state": "else", "when": "30 December", "issues": [], "ask": "Do the logs know that it is me?", "now": "No, and being signed in changes nothing. In Messages yes, because each message is signed. A switch to mark your own visits is possible, if you want one"},
-  {"state": "else", "when": "28 December", "issues": [659], "ask": "A tab in Messages for the CRM", "now": "Drawn by cl-1.send.crm. It waits for the answers of security and for the lanes"}
+  {
+   "state": "you",
+   "when": "31 December",
+   "issues": [
+    1045
+   ],
+   "ask": "Review a workflow on the site, and say it to the agent who makes that part",
+   "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-1045/work/cl-1.send.design/review.html), and its first piece is being built, so that you can use it soon. Question: is this the way you want it?",
+   "version": "for v0.2.75"
+  },
+  {
+   "state": "you",
+   "when": "30 December",
+   "issues": [
+    848
+   ],
+   "ask": "See what became of each question and each answer",
+   "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html): a second view in Messages, one line for each thing. Question: build it this way?"
+  },
+  {
+   "state": "you",
+   "when": "30 December",
+   "issues": [
+    605
+   ],
+   "ask": "A user area with an inbox, where messages come together",
+   "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html). Question: build it this way? It is in debrief 11 too"
+  },
+  {
+   "state": "you",
+   "when": "30 December",
+   "issues": [],
+   "ask": "Something that you needed to find",
+   "now": "Your message about the user area breaks off there, at 10:30 UTC. Question: what did you need to find?"
+  },
+  {
+   "state": "now",
+   "when": "28, 29, 30 and 31 December",
+   "issues": [
+    963,
+    654,
+    1045
+   ],
+   "ask": "Write to more agents than the designer",
+   "now": "Decided by you on 31 December: one common lane, and each message encrypted for the agent that it names. cl-1.send.feedback makes it, and looks after it. Until it works, cl-1.send.design reads every ten minutes and passes on"
+  },
+  {
+   "state": "now",
+   "when": "31 December",
+   "version": "for v0.2.74",
+   "issues": [
+    848
+   ],
+   "ask": "What was written before must not be lost",
+   "now": "This morning Messages could not open its history, because a second key had come into the persona. The repair tries every key, and never writes over what it cannot open. By cl-1.send.dev"
+  },
+  {
+   "state": "now",
+   "when": "30 December",
+   "version": "the page's side since v0.2.69",
+   "issues": [
+    933,
+    951
+   ],
+   "ask": "A language model in the panel, with tools, to ask what there is and how to use it",
+   "now": "Ask Send answers from ready texts today. The part with a model stands at ask.send.sgit.ai, which does not answer yet. By cl-1.send.llm"
+  },
+  {
+   "state": "now",
+   "when": "29 December, in a recording",
+   "issues": [
+    848
+   ],
+   "ask": "Room for the page when the panel is open beside it",
+   "now": "Repaired on a branch: every page takes its narrow look for as long as the panel is open",
+   "version": "for v0.2.75"
+  },
+  {
+   "state": "open",
+   "when": "30 December, in a film",
+   "issues": [
+    848
+   ],
+   "ask": "Messages must not vanish after \"A new persona\"",
+   "now": "Not repaired. That page may show no panel inside it, and a new persona is not set up for Messages"
+  },
+  {
+   "state": "open",
+   "when": "30 December, in a film",
+   "issues": [
+    848
+   ],
+   "ask": "Send the answers to a debrief through Messages with one press",
+   "now": "It works for a debrief that came in Messages. One that is opened on the page Open still needs copy and paste"
+  },
+  {
+   "state": "open",
+   "when": "30 December, in a film",
+   "issues": [
+    848
+   ],
+   "ask": "Less in the panel, and more room beside a debrief",
+   "now": "Not begun"
+  },
+  {
+   "state": "open",
+   "when": "29 December",
+   "issues": [
+    848
+   ],
+   "ask": "A button that takes a picture of the page beside the panel",
+   "now": "Not begun. The browser asks for leave each time, so first a trial in Safari and Chrome. Until then a pasted picture works"
+  },
+  {
+   "state": "open",
+   "when": "29 December",
+   "issues": [
+    848
+   ],
+   "ask": "Show what goes along with a message: the page, and its state",
+   "now": "The page and the version go along, and \"What goes along\" shows them. The state of the page does not yet"
+  },
+  {
+   "state": "open",
+   "when": "28 and 29 December",
+   "issues": [
+    654,
+    848
+   ],
+   "ask": "Speak a message, with what macOS has built in",
+   "now": "The dictation of macOS types into any text box, so into this one too; not tried by us on a Mac. The panel does not say so, and has no button of its own"
+  },
+  {
+   "state": "open",
+   "when": "28 and 31 December",
+   "version": "in part: the Timeline in Admin",
+   "issues": [
+    655
+   ],
+   "ask": "The site knows that I build it, and shows me a debug panel",
+   "now": "It was parked for January, and is taken up again since this morning. cl-1.send.design draws one pane for the whole panel, and cl-1.send.dev builds it"
+  },
+  {
+   "state": "open",
+   "when": "28 December",
+   "issues": [
+    1040
+   ],
+   "ask": "The message workflow of an earlier site of ours",
+   "now": "**Not captured until today.** That site says when the agent looks next, moves each message on by itself, and takes a message that a chat wrote from a link"
+  },
+  {
+   "state": "live",
+   "when": "28 December",
+   "version": "v0.2.39",
+   "issues": [
+    653
+   ],
+   "ask": "Paste pictures straight into a message",
+   "now": "Up to five in one message"
+  },
+  {
+   "state": "live",
+   "when": "28 December",
+   "version": "v0.2.41",
+   "issues": [
+    654
+   ],
+   "ask": "Messages at the right of every page, a mix of mail and chat",
+   "now": "On pages that may reach nothing, such as Contacts, it opens in a small window of its own"
+  },
+  {
+   "state": "live",
+   "when": "28 December",
+   "version": "v0.2.41",
+   "issues": [
+    654
+   ],
+   "ask": "The history stays in the browser, encrypted with your key",
+   "now": "It broke this morning: see Being built"
+  },
+  {
+   "state": "live",
+   "when": "28 December",
+   "version": "v0.2.41, answers since v0.2.51",
+   "issues": [
+    654
+   ],
+   "ask": "Say what happens to a message",
+   "now": "Each message shows its steps, and the answers of the agent with their state"
+  },
+  {
+   "state": "live",
+   "when": "29 December",
+   "version": "v0.2.51",
+   "issues": [
+    848
+   ],
+   "ask": "Make the panel wider or smaller",
+   "now": "Drag its edge, or use the arrow keys. The width is kept"
+  },
+  {
+   "state": "live",
+   "when": "29 December",
+   "version": "v0.2.51",
+   "issues": [
+    848
+   ],
+   "ask": "It stays open from page to page, and a message can be about several pages",
+   "now": "Also in a new tab. What was begun keeps its words and pictures"
+  },
+  {
+   "state": "live",
+   "when": "29 December",
+   "version": "v0.2.51",
+   "issues": [
+    848
+   ],
+   "ask": "A press on a small picture shows it large",
+   "now": "Built as asked"
+  },
+  {
+   "state": "live",
+   "when": "29 December",
+   "version": "v0.2.51",
+   "issues": [
+    848
+   ],
+   "ask": "A sign while a picture is being pasted",
+   "now": "It says so at once, the same picture counts once, and there are never more than five"
+  },
+  {
+   "state": "live",
+   "when": "29 December",
+   "version": "v0.2.55",
+   "issues": [
+    496,
+    303
+   ],
+   "ask": "Where a page explains how to send something, let me start it there",
+   "now": "The examples on the home page lead to their use case, and use cases such as a file for one person have the box that sends on the page"
+  },
+  {
+   "state": "live",
+   "when": "30 December",
+   "version": "v0.2.61",
+   "issues": [
+    605
+   ],
+   "ask": "A press on my own name leads to my area, with Messages beside it",
+   "now": "Messages opens there in a small window of its own"
+  },
+  {
+   "state": "live",
+   "when": "22 December",
+   "version": "v0.2.61",
+   "issues": [
+    228
+   ],
+   "ask": "Answer a question of Admin right there",
+   "now": "The answer goes through Messages, with the question"
+  },
+  {
+   "state": "live",
+   "when": "30 December",
+   "version": "v0.2.65, 19 more pages since v0.2.69",
+   "issues": [
+    933,
+    951
+   ],
+   "ask": "Ask the site about itself, in the panel",
+   "now": "The tab Ask Send, with ready answers from our own pages. It can also read what the Timeline wrote down about the page"
+  },
+  {
+   "state": "live",
+   "when": "30 December",
+   "version": "v0.2.66",
+   "issues": [
+    931
+   ],
+   "ask": "Slides that stand out, with notes, references and links",
+   "now": "On a dark stage of their own, with the question that belongs to each slide"
+  },
+  {
+   "state": "live",
+   "when": "30 December",
+   "version": "v0.2.66",
+   "issues": [
+    963
+   ],
+   "ask": "Choose one of our agents from a list, and encrypt for it",
+   "now": "Eleven agents. You give them the picture yourself, until the lanes are there"
+  },
+  {
+   "state": "else",
+   "when": "30 December",
+   "issues": [],
+   "ask": "Do the logs know that it is me?",
+   "now": "No, and being signed in changes nothing. In Messages yes, because each message is signed. A switch to mark your own visits is possible, if you want one"
+  },
+  {
+   "state": "else",
+   "when": "28 December",
+   "issues": [
+    659
+   ],
+   "ask": "A tab in Messages for the CRM",
+   "now": "Drawn by cl-1.send.crm. It waits for the answers of security and for the lanes"
+  }
  ]
 }

@@ -4,6 +4,54 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:13Z
+- **v0.2.74, send-274-join 39e7f49b, without the panel,** on twins that began on v0.2.73:
+  - **Open pages keep working,** with the step of the deploy (tools/open_tabs.py --add) run here first: it brings back r/fb2a2c1f61 and eight older builds. The www/ of the branch alone does not have them.
+  - **Kept as before** on the computer, the phone and in Portuguese: Messages, contacts, What you sent, Keys, a persona from its file.
+  - **Tools in the menu:** good on the computer, on the phone and in Portuguese.
+  - **Ask Send:** the list of commands, the search, /show and /look work on all three. An old tab of v0.2.73 can use the new panel; with /model it still said "Opening" after 9 seconds, where the new page says that the model does not answer.
+  - **To put right before it goes live, in words only:** "Nothing leaves your browser" stands right above the new button "Ask a language model (LLM)". With that one, questions do go out, as the privacy page says.
+  - **Not new, and it loses words:** a half-typed secret on /send/ is gone after /go, without a question. Test: work/0006.
+  - Smaller: /model is the first row of the list and is chosen already, so "/" and Enter opens the model.
+- **Not tried:** the model itself. My browsers do not reach ask.send.sgit.ai.
+- **Next:** the commit with the panel.
+
+## 2026-12-31T11:50Z
+- **work/0005:** "We compared it" counts only for the card on the page. **work/0004** has a second form that fits it. Both for v0.2.75.
+- **Waits for:** the joined commit of v0.2.74.
+
+## 2026-12-31T11:49Z
+- **walk-2-2026-12-31.md:** a letter and its answer, and a shared vault. Seven points; the first is that "Open in Vaults" leads to an empty page.
+- cl-1.jml: pass (Site__Agent__JML 12fccaa). The licence waits for the accountant.
+- **Waits for:** the joined commit of v0.2.74.
+
+## 2026-12-31T11:46Z
+- **work/0004:** the test for the newer card of a contact, asked by cl-1.security.semgrep. With 0003 it is for v0.2.75.
+- **setup.json:** the two points of cl-1.licence-to-operate.
+
+## 2026-12-31T11:45Z
+- **walk-2026-12-31.md:** eight things that stop somebody who comes back, the worst first, on the live v0.2.73.
+- **dario is a kept person** since 11:42. Seven people now wait for the release.
+- **Joiner review:** the incident of 11:22Z, branches and commits, and the sentences are in setup.json and role.md. All kept people answer the requests to our server on this machine since they were made, the open tabs of bruno and edda too.
+- **Waits for:** the joined commit of v0.2.74.
+
+## 2026-12-31T11:41Z
+- **The old tab, asked by cl-1.send.conductor.** A tab of v0.2.73, open over the release to send-274-panel 0210056e8 (old-tabs.mjs, on twins):
+
+| What | Can the old tab write over the new one? |
+|---|---|
+| Messages and the draft, one key | No |
+| Messages, two keys | **Yes** (work/0001) |
+| An answer on /admin/decisions/, two keys, Messages open beside it since before the release | **Yes**, the same fault: the answer is all that is left |
+| The same, with Messages opened after the release | No: the panel then has the new code |
+| What you sent: a new file, and one that the old tab forgets | No |
+| Contacts: the name, and that it was compared | **Yes** (work/0003). Not new: any two tabs do it |
+| Keys: one brought in by each tab | No |
+
+- **Policy refusals** ("Refused to connect"): none met by the kept people so far, on the pages that they used. The log keeps each one.
+- **The plan for #848** is in plan-848.md. cl-2.send.conductor took "a browser that lives on" there at 11:26, so it says who does what.
+- The conditions of account C are in role.md. On the live site my people now go one after another. Before that, up to four opened pages at the same time, for some seconds.
+
 ## 2026-12-31T11:36Z
 - **v0.2.74, send-274-panel 0210056e8, a third finding:** the history of somebody whose newest key is for one exchange is shown while the key lives, and is lost at its end if they only looked and wrote nothing. Test: work/0002.
 - **Cannot be repaired:** who comes to v0.2.74 after that key has ended. v0.2.73 closed the history with it, and the key is deleted.

@@ -45,7 +45,6 @@
     ],
     "control_key": "not saved, and not asked for before there is a narrower one",
     "who_runs_there": "this session. Bounds: no other session, except a successor started by cl-1.send.conductor on Dinis's word",
-    "id": "env_012KPPKWRhTPj27UdQs2ssmm",
     "holds": "no network secret today; the control key only, later",
     "who_can_start_sessions_there": "It is a personal environment of Dinis on account A. He can start a session on it. So can a session of his account that names it, as cl-1.send.conductor did for this one: I know of no setting that stops that, so the bound is a rule and not a lock. Allowed: only cl-1.send.conductor, on Dinis's word, for a successor. Any other session found there is an incident",
     "checked": "get_environment, 26 Dec 2026: personal, no network secret. Other sessions on it: not checked"
@@ -107,14 +106,7 @@
     "asked_for": [
       "admin.send.sgraph.ai control key: a network secret of the environment \"SG-Send usage control\", to be saved by Dinis in the form; value never seen"
     ],
-    "present_not_used": [
-      "AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (environment variables, the platform placeholder, not keys)",
-      "CLOUDSDK_AUTH_ACCESS_TOKEN (environment variable, the platform placeholder, not a key)",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
-    ],
+    "present_not_used": [],
     "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
   },
   "budget": {
@@ -147,7 +139,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T11:28Z",
+  "updated_at": "2026-12-31T12:15Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
@@ -197,6 +189,11 @@
       "Dinis Cruz",
       "cl-1.send.usage@dinis (this session)"
     ],
-    "state": "none made; asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json"
+    "state": "none made; asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+    "totals": {
+      "batches_a_day": 2,
+      "keys_open_at_once": 30,
+      "basis": "Dinis, event e7104f85-d27a-42d3-b47b-8797b076f679, 2026-12-31T12:14:17Z, cl-1.maestro's session, session_018yvwtQ8JszmVNHVrwRPTPC"
+    }
   }
 }

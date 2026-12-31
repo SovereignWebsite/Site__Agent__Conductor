@@ -1,0 +1,108 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.send.feedback@dinis",
+  "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.feedback-gen1.md (810ed55)",
+  "started_at": "2026-12-31T11:37:00Z",
+  "basis": {
+    "words": "yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX",
+    "who": "Dinis Cruz",
+    "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+    "when": "2026-12-31T11:50:02Z",
+    "event": "65469283-bfdf-4f89-861d-192aea6b3403",
+    "seen": "read at source by this session with get_event, 31 Dec 2026",
+    "before": {
+      "words": "do you have an agent here focused on this feedback lane (who can also be one that checks it, at regular intervals when I'm active here)",
+      "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+      "when": "2026-12-31T11:34:44Z",
+      "event": "0dc38883-f612-4fc2-8745-faa8aa745760",
+      "second": {
+        "words": "add feedback lane support for my ability to make these decisions directly on the browser",
+        "when": "2026-12-31T11:35:28Z",
+        "event": "66490eca-6a3e-48ec-b2a9-62949f458454"
+      },
+      "seen": "both read at source by this session with get_event, 31 Dec 2026. The first is a question; the words do not name this agent"
+    }
+  },
+  "lane": "Owns the feedback lane of SGit Send, drains it, and manages the code of that UX, supported by cl-1.send.dev and cl-1.send.qa. The files are in role.md, agreed with cl-1.send.conductor. Not: how it looks, the rest of the site, Ask Send, workflows, releases.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-1.send.conductor@dinis (send_message)"
+  ],
+  "environment": {
+    "network": "as the environment is set; not changed by this session"
+  },
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.feedback/",
+    "access": "push (session source)",
+    "key_commit": "087ec3f",
+    "push_works": "087ec3f"
+  },
+  "working_repositories": [
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "role": "the site",
+      "access": "read (public clone)",
+      "push_needed": "no: patches in this area. After the licence, branches of my own need the yes of Dinis in this session; never dev or main",
+      "branch": "dev",
+      "checked": "b9685f7"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "role": "#1045, #963, #654, #848, #1040, #228",
+      "access": "read (public clone; comments on the public pages)",
+      "push_needed": "to comment and to hand in work: asked of the conductor",
+      "branch": "dev",
+      "checked": "efe68c7"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.send.feedback.json",
+    "commit": "087ec3f",
+    "signing_fingerprint": "sha256:81fae91503aa5153",
+    "note": "A session key: it ends with this session.",
+    "previous_generations": "none"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "asked_for": [],
+    "rule": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "mode": "compacts, does not recycle; no new generation before 600000 of context_usage",
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-1.send.conductor@dinis"
+  },
+  "title_pattern": "<health> <activity> 📬 cl-1.send.feedback@dinis (gen 1)",
+  "title": "🟢 ⏳ 📬 cl-1.send.feedback@dinis (gen 1)",
+  "role_file": "role.md",
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "draft at 8afd878; open: the review of the accountant and the signature of cl-1.maestro"
+  },
+  "wake": "on messages and on the word of Dinis. Planned, and not made yet: one scheduled task each hour, and send_later each ten minutes while Dinis is active; both start when this agent may look into the lane",
+  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+  "secrets_incidents": [],
+  "updated_at": "2026-12-31T11:59Z",
+  "reviews": {
+    "jml": "pass at 5a620d1 (Site__Agent__JML f7d93a9)"
+  }
+}

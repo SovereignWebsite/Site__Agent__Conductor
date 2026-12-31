@@ -1,0 +1,26 @@
+# now: cl-1.send.issues@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T12:09Z
+- **Dinis confirmed the lane** (12:05:37Z, event 591f1cad): "hi, so you own the issues UX and workflows". The first job: issues in the admin.
+- **Written:** github-limits.md, and view/, a page with the live data of Issues__Send: search, filters, what belongs to what. No faults in the accessibility check, light and dark.
+- **tools/landed.py,** against the audit of cl-1.send.pm: it finds all 18 lost pull requests that have a patch, and the one that is in only in part. 11 are flagged that are in, because their words were changed when they were joined. Two lost ones have code without a patch: it only names those among 141.
+
+## 2026-12-31T12:02Z
+- **A number of mine was wrong and is corrected:** the 24 patches that no version names. The audit of cl-1.send.pm compares content: 20 of 217 are not in the site. The page, the proposals and the script are changed.
+- **Joiner review passed** (cl-1.jml, 08c287b). The licence waits for the accountant and for Dinis naming me.
+
+## 2026-12-31T12:00Z
+- **Joiner review of cl-1.jml** (JML bc6c312): conditions JML-IS1 to IS4 answered in this commit.
+- The times 11:59 of the first commit were a minute ahead of the clock, and are now 11:58.
+
+## 2026-12-31T11:58Z
+- **Set up:** key de87432, this area, the line in the index.
+- **Border with cl-1.send.pm agreed** (11:55Z): they write in issues/ and on GitHub, I look after the way and the tool.
+- **Written:** how-an-issue-goes.md with the numbers, and proposals.md with three proposals for Dinis.
+- **Waits for Dinis:** the lane, and reading Issues__Send through GitHub's API. That needs an attach with push, and cl-1.send.conductor may not allow it.
+- **Not done:** #1044 and the last comments of cl-1.send.pm on #1044 and #51, for the same reason.
+- **tools/check.sh is red on dev without me:** site/index.html has no tags for link previews. This area adds no page. The deploy does not run that check.

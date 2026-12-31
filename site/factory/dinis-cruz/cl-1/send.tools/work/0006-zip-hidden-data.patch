@@ -1,0 +1,110 @@
+From 5ad68bfb5dabb41866123c519ad1fb2a3d54ce2b Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:00:43 +0000
+Subject: [PATCH 4/5] The picture tool: no photo in the ZIP keeps its hidden
+ data (Issues__Send #821)
+
+A photo that is under the chosen size already keeps every dot, and what it says about the
+person comes off, by the module that Send uses. After a point of cl-1.security.semgrep.
+
+Agent: cl-1.send.tools@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
+---
+ tests/picture-tool/make.py          |  2 +-
+ tests/test_pictures_tool.mjs        |  4 ++--
+ website/assets/tools/pictures.mjs   | 12 ++++++++----
+ website/lang/pt/tools-pictures.json |  6 +++---
+ 4 files changed, 14 insertions(+), 10 deletions(-)
+
+diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
+index 4d091e5e7..1a329faa0 100644
+--- a/tests/picture-tool/make.py
++++ b/tests/picture-tool/make.py
+@@ -17,7 +17,7 @@ tiff = b'II*\0' + struct.pack('<I', 8) + ifd([(0x0112, 3, 1, 1)], 26) + ifd([(0x
+ plain = io.BytesIO(); photo.save(plain, 'JPEG', quality=95); plain = plain.getvalue(); block = b'Exif\0\0' + tiff; box = io.BytesIO()
+ with zipfile.ZipFile(box, 'w') as z: z.writestr('old.jpg', second)
+ (to / 'preview.jpg').write_bytes(plain[:2] + b'\xff\xe1' + struct.pack('>H', len(block) + 2) + block + plain[2:] + second + box.getvalue())
+-side = Image.new('RGB', (300, 200), 'blue'); ImageDraw.Draw(side).rectangle([0, 0, 99, 99], fill='red'); turned = Image.Exif(); turned[0x0112] = 6
++side = Image.new('RGB', (300, 200), 'blue'); ImageDraw.Draw(side).rectangle([0, 0, 99, 99], fill='red'); turned = Image.Exif(); turned[0x0112] = 6; turned[0x010F] = 'Madeup'
+ side.save(to / 'side.jpg', quality=95, subsampling=0, exif=turned)                # shown upright it is 200 x 300, with the red at the top right
+ photo.crop((0, 0, 400, 300)).save(to / 'photo.webp', lossless=True)
+ clear = Image.new('RGBA', (400, 300), (0, 0, 0, 0)); ImageDraw.Draw(clear).ellipse([100, 50, 300, 250], fill=(0, 128, 0, 255)); clear.save(to / 'clear.png')
+diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
+index 3f384ed42..59e2c5843 100644
+--- a/tests/test_pictures_tool.mjs
++++ b/tests/test_pictures_tool.mjs
+@@ -36,8 +36,8 @@ describe('what is saved', { concurrency: 3, skip: skip('save') }, () => {
+         const v = await tool(SMALL, 'side.jpg'), { page } = v; assert.match(await page.innerText('#now'), /smaller than that already/); assert.ok(await page.isDisabled('#save')); await page.setInputFiles('#file', f('phone.jpg')); await page.waitForFunction(() => document.querySelector('#opened').textContent === 'phone.jpg'); const r = await save(page); assert.ok(r.bytes <= 1e6); quiet(v); await v.context.close()
+     })
+     test('several photos: each to the size, one ZIP, and a file that is no picture is named', async () => {
+-        const { page, context } = await tool(SMALL, ['photo.jpg', 'phone.jpg', 'side.jpg', 'drawing.svg']); await page.waitForSelector('#several .btn:not([disabled])', { timeout: WAIT }); assert.match(await page.innerText('#several'), /drawing\.svg\s+This file is none of these/); const z = await saved(page, () => page.click('#several .btn')); await writeFile(f('all.zip'), z.body)
+-        const got = JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);assert z.testzip() is None;print(json.dumps({i.filename:i.file_size for i in z.infolist()}))', f('all.zip')]).toString()); assert.deepEqual(Object.keys(got), ['photo.jpg', 'phone.jpg', 'side.jpg']); assert.ok(Object.values(got).every(n => n <= 1e6)); await context.close()
++        const { page, context } = await tool(SMALL, ['photo.jpg', 'phone.jpg', 'side.jpg', 'still.gif', 'cut.jpg', 'drawing.svg']); await page.waitForSelector('#several .btn:not([disabled])', { timeout: WAIT }); assert.match(await page.innerText('#several'), /drawing\.svg\s+This file is none of these/); assert.match(await page.innerText('#several'), /side\.jpg\s+\d+ KB, small already\. Only its hidden data came off\./); assert.match(await page.innerText('#several'), /cut\.jpg\s+It does not read as it should.*It is not in the ZIP\./); const z = await saved(page, () => page.click('#several .btn')); await writeFile(f('all.zip'), z.body)
++        const got = JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json;z=zipfile.ZipFile(sys.argv[1]);assert z.testzip() is None;print(json.dumps({i.filename:i.file_size for i in z.infolist()}))', f('all.zip')]).toString()); assert.ok(JSON.parse(execFileSync('python3', ['-c', 'import zipfile,sys,json,io;from PIL import Image,ExifTags;z=zipfile.ZipFile(sys.argv[1]);print(json.dumps([[k for k in Image.open(io.BytesIO(z.read(n))).getexif() if k!=274] for n in z.namelist()]))', f('all.zip')]).toString()).every(x => !x.length), 'no hidden data but which way is up'); assert.deepEqual(Object.keys(got), ['photo.jpg', 'phone.jpg', 'side.jpg', 'still.png']); assert.ok(Object.values(got).every(n => n <= 1e6)); await context.close()
+     })
+     for (const turn of [0, 1]) test(`cover: what is under it is gone in the file, with the mouse${turn ? ', on a picture that was turned first' : ''}`, async () => {
+         const v = await tool(COVER, 'photo.jpg'), { page } = v; assert.match(await page.innerText('#now'), /Nothing is covered yet/); assert.ok(await page.isDisabled('#save'))
+diff --git a/website/assets/tools/pictures.mjs b/website/assets/tools/pictures.mjs
+index 572698726..30457a868 100644
+--- a/website/assets/tools/pictures.mjs
++++ b/website/assets/tools/pictures.mjs
+@@ -148,15 +148,19 @@ async function several(all) {
+     async function run() {
+         const mine = ++round; done.clear(); zip.disabled = true; for (const r of rows) r.lastChild.textContent = 'Waiting…'
+         for (const [i, f] of files.entries()) {
+-            const line = rows[i].lastChild; let p; if (f.size <= goal && Object.values(TYPES).includes(f.type)) { done.set(i, f); line.textContent = `${size(f.size)}, small already. It stays as it is.`; continue }
+-            line.textContent = 'Making it…'
+-            try { p = await open(f); if (mine !== round) return; if (p.moves) throw { code: 'moves' }; const r = await smaller(p, {}, { most: goal }); if (mine !== round) return; done.set(i, r.blob); line.textContent = `${size(f.size)} before, ${size(r.blob.size)} now` } catch (e) { if (mine !== round) return; if (e.code === 'not-smaller') { done.set(i, f); line.textContent = 'It is small already, so it stays as it is.' } else line.textContent = why(e) } finally { p?.close() }
++            const line = rows[i].lastChild; let p; line.textContent = 'Making it…'
++            if (f.size <= goal && Object.values(TYPES).includes(f.type)) {          // small already: no dot of it changes, and only what it says about the person comes off, by the module that Send uses
++                const c = await import('../secret/photo-data.mjs').then(m => m.strip(f)).catch(() => null); if (mine !== round) return
++                if (c?.blob && !c.unchanged) { done.set(i, c.blob); line.textContent = `${size(f.size)}, small already. Only its hidden data came off.` } else line.textContent = 'It does not read as it should, so its hidden data could not be taken off. It is not in the ZIP.'
++                continue
++            }
++            try { p = await open(f); if (mine !== round) return; if (p.moves) throw { code: 'moves' }; const r = f.size <= goal ? await make(p) : await smaller(p, {}, { most: goal }); if (r.blob.size > goal) throw { code: 'most' }; if (mine !== round) return; done.set(i, r.blob); line.textContent = `${size(f.size)} before, ${size(r.blob.size)} now` } catch (e) { if (mine !== round) return; line.textContent = why(e) } finally { p?.close() }
+         }
+         zip.disabled = !done.size; say(told, done.size === files.length ? '' : done.size ? `${done.size} of ${files.length} go into the ZIP.` : 'None of them could be made smaller.')
+     }
+     async function save() {
+         zip.disabled = true
+-        try { const { writeZip } = await import('../app/zip.js'); saveAs(await writeZip([...done].map(([i, b]) => ({ path: b === files[i] ? files[i].name : `${files[i].name.replace(/\.[^.]*$/, '') || 'photo'}${END[b.type]}`, file: b }))), 'smaller-photos.zip', 'application/zip'); say(told, 'Saved. In the photos that were made smaller, the place, the time and the phone are gone.') } catch { say(told, 'That did not work in this browser. Nothing was saved.') } finally { zip.disabled = false }
++        try { const { writeZip } = await import('../app/zip.js'); saveAs(await writeZip([...done].map(([i, b]) => ({ path: `${files[i].name.replace(/\.[^.]*$/, '') || 'photo'}${END[b.type || files[i].type]}`, file: b }))), 'smaller-photos.zip', 'application/zip'); say(told, 'Saved. The place, the time and the phone are in none of them.') } catch { say(told, 'That did not work in this browser. Nothing was saved.') } finally { zip.disabled = false }
+     }
+     run()
+ }
+diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
+index 6dcd94b45..9c2018b74 100644
+--- a/website/lang/pt/tools-pictures.json
++++ b/website/lang/pt/tools-pictures.json
+@@ -17,9 +17,9 @@
+  "In the new file, what is under the cover is gone. Your original still has it.": "No ficheiro novo, o que está por baixo desapareceu. O teu original ainda o tem.",
+  "It cannot be made as small as that. Choose a larger size, or JPEG as the kind of file.": "Não consegue ficar tão pequena. Escolhe um tamanho maior, ou JPEG como tipo de ficheiro.",
+  "It cannot be made smaller without taking dots away. Choose a size, or JPEG as the kind of file.": "Não fica mais pequena sem perder pontos. Escolhe um tamanho, ou JPEG como tipo de ficheiro.",
++ "It does not read as it should, so its hidden data could not be taken off. It is not in the ZIP.": "Não se lê como devia, por isso não foi possível tirar os dados escondidos. Não está no ZIP.",
+  "It has fewer dots, because a phone could not draw more.": "Tem menos pontos, porque um telemóvel não conseguiria desenhar mais.",
+  "It has fewer dots, so it is less sharp when it is shown large.": "Tem menos pontos, por isso é menos nítida quando se mostra em grande.",
+- "It is small already, so it stays as it is.": "Já é pequena, por isso fica como está.",
+  "JPEG is the smallest for a photo. PNG keeps the sharp edges of a drawing, and what is see-through.": "Para uma fotografia, JPEG é o mais pequeno. PNG guarda os contornos nítidos de um desenho, e o que é transparente.",
+  "Look at the new picture": "Vê a imagem nova",
+  "Making it…": "A preparar…",
+@@ -35,7 +35,7 @@
+  "Save the new picture": "Guardar a imagem nova",
+  "Save them as a ZIP": "Guardar num ZIP",
+  "Saved, as a new file. The place, the time and the phone are not in it. Look at it before you share it.": "Guardada, como um ficheiro novo. O lugar, a hora e o telemóvel não estão nela. Vê-a antes de a partilhares.",
+- "Saved. In the photos that were made smaller, the place, the time and the phone are gone.": "Guardado. Nas fotografias que ficaram mais pequenas, o lugar, a hora e o telemóvel desapareceram.",
++ "Saved. The place, the time and the phone are in none of them.": "Guardado. O lugar, a hora e o telemóvel não estão em nenhuma delas.",
+  "Send it, encrypted": "Enviar, encriptada",
+  "Take the last one away": "Tirar a última",
+  "The colour of the cover": "A cor que tapa",
+@@ -65,5 +65,5 @@
+  "{} before, {} now": "{} antes, {} agora",
+  "{} dots, {} from the left and {} from the top.": "{} pontos, {} a contar da esquerda e {} a contar de cima.",
+  "{} of {} go into the ZIP.": "{} de {} vão para o ZIP.",
+- "{}, small already. It stays as it is.": "{}, já é pequena. Fica como está."
++ "{}, small already. Only its hidden data came off.": "{}, já é pequena. Só saíram os dados escondidos."
+ }
+-- 
+2.43.0
+
