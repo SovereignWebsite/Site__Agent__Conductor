@@ -9,7 +9,7 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
 ## Pay for usage
 
 1. **You pay for what you use** (His). Not for a month, and not for a promise.
-   - *In the work:* every page, action and press is a unit with a price. All prices stand in one file, and Dinis sets them.
+   - *In the work:* every page, action and press is a unit with a price, also a page that is opened again, and what somebody sent you (Dinis, 31 December). All prices stand in one file, and Dinis sets them.
 2. **You start with £5.00, and can go below zero** (His). Nothing stops there.
    - *In the work:* no wall, no reminder that jumps up, no countdown. The number changes its colour, and that is all. It is no debt, and nobody collects it.
 3. **You pay after the value, when you can see it** (His, #82).

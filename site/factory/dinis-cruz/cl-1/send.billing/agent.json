@@ -23,7 +23,7 @@
   "state": "Jobs made of steps, charged in full when they worked: a catalogue, a graph and a page to look at. Two patches wait for security",
   "waiting_on": [
     {
-      "what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00",
+      "what": "the payment link at Stripe (its public address only), a few words beside £5.00",
       "who": "Dinis Cruz",
       "since": "2026-12-31T12:13Z"
     },
@@ -38,6 +38,6 @@
       "since": "2026-12-31T13:20Z"
     }
   ],
-  "updated": "2026-12-31T13:20Z",
+  "updated": "2026-12-31T15:31Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json"
 }

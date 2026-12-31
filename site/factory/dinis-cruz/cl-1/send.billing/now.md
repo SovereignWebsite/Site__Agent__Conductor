@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T15:31Z
+- **Dinis: everything costs something, also opening, and opening again** (15:31:10Z, event 70a1594c-e67c-85f3-ae52-24d36e087272). My advice was the other way. Done: plan, principles, catalogue 0.1.2, the draft, and promises.md with every sentence on Send that would have to change on the same day.
+- The article is out: https://newsroom.sgit.ai/articles/pay-for-what-you-came-for.html . Changes on units/ and usage/ go to its journalist too.
+
 ## 2026-12-31T14:16Z
 - **Live in v0.2.75: no "Do not count this" on /use/credit/.** Looked at on the live page at 390 pixels, English and Portuguese, with a made-up entry; what was taken off before stays off. No error on the page.
 - No change of numbers on units/ and usage/ until the journalist's article is out (v0.15.30 of the newsroom).

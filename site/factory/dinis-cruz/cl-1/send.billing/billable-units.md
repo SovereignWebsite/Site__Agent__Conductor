@@ -50,12 +50,12 @@ The rules for all of it: [principles.md](principles.md). Where the pages go: [wh
 | A page opened | **1p** | "Maybe one P for everything" (Dinis, in a film, as the decisions page quotes it). The newsroom takes 1p for most pages |
 | A press, on a button or a link | **0.1p** | So small that nobody is afraid to look around |
 | A question to Ask Send | **1p** | With one's own model, its cost is paid to OpenRouter, and not in this price |
-| Opening what somebody sent you | **the question below** | We promise today that it is free |
+| Opening what somebody sent you | **1p** | Dinis: it costs something too (15:31:10Z, event 70a1594c-e67c-85f3-ae52-24d36e087272). The 1p is my proposal, as for a page |
 
 **An example:** somebody opens the home page, presses six times and sends a file. 1p + 0.6p + 5p = 6.6p, so £5.00 is about 75 such visits. Today it is 100.
 
 **Two rules, so that it stays fair:**
-1. **One thing, one price.** The press that sends a file is in the 5p, and is not charged again. Loading the same page again within one visit costs nothing more.
+1. **One thing, one price.** The press that sends a file is in the 5p, and is not charged again. **Opening a page again costs again** (Dinis, 15:31:10Z, event 70a1594c-e67c-85f3-ae52-24d36e087272: "No all all actions even opening or re-opening  a page should cost something").
 2. **Nothing stops below zero,** as today.
 
 ## One line of the log
@@ -97,9 +97,9 @@ Read in the pages of v0.2.73. No page may say less than what is kept, so these w
 
 | Where | What it says | With this plan |
 |---|---|---|
-| Prices | "Opening a link, ever. The recipient did not choose this site." | Holds, if opening is logged at £0.00. Else it goes |
+| Prices | "Opening a link, ever. The recipient did not choose this site." | Goes |
 | Prices | "Reading a vault with its read key", "Exporting your keys, or leaving", "The code", all not charged | The page that one opens for it would cost 1p. To settle |
-| Home | "Sending and opening are free", "The person who gets a file does not pay" | "Free*" for sending. Opening as above |
+| Home | "Sending and opening are free", "The person who gets a file does not pay" | "Free*" for both |
 | The use cases, Open, the secret pages | "Free.", "Free, no account." on many of them | "Free*", with the way to what it means, where the page or the action costs something |
 | The tools, each one | "Nothing that you type or make is sent, and nothing is kept." | "Nothing that you type or make is kept" stays true. That the tool was used is kept, and the page has to say so |
 | The page behind the number | "Never a name, and never to whom", "In this browser only", "It does not go along with a persona: not in its file, and not to Google Drive" | The first two hold. The last goes when Drive comes |
@@ -112,9 +112,20 @@ Read in the pages of v0.2.73. No page may say less than what is kept, so these w
 - Dinis wrote on 29 December: "you pay when we do the work", and that safety is no extra ([A new home for SGit Send](https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.html)). The new word goes further. If it is for this stage only, the page can say so.
 - Closed pages write nothing down, and the list holds no time of day, both on the terms of cl-1.security.semgrep. My proposal: on closed pages only the name of the page and the price, and no presses.
 
-## The question for Dinis
+## Answered: opening costs something too
 
-**Does opening something that somebody sent you cost something too?** His words of today say everything. On 29 December he asked that the counter does not go down for it (#82), and the site promises it in many places. **My advice:** write it in the log like everything else, at £0.00, with the words "free: somebody sent it to you". Then the viewer is whole, and the promise holds.
+I asked if opening what somebody sent you stays free, and advised that it does. **Dinis said no** (15:31:10Z, event 70a1594c-e67c-85f3-ae52-24d36e087272): "No all all actions even opening or re-opening  a page should cost something", and "This also allow us to experiment with user expectations and value proposition".
+
+- So the promise goes, on every page that has it: [promises.md](promises.md). It says "free*" instead, and nothing stops at zero.
+- **Somebody who only opens did not choose Send,** and sees a number go down that they never asked for. So the page they open should say in one line what it is: "£4.99 left of the £5.00 that you start with. You do not have to pay." That is a proposal, and the words are Dinis's.
+
+## To experiment
+
+An experiment is one version of the catalogue (units/units.json) from one day to another, with what we expect written down before:
+1. **One thing changes at a time:** a price, how a job is split, the start of £5.00, or the words beside it.
+2. **What we look at:** how many of the begun jobs finish, how many people open the page of the bill (its page views are counted today), and how many payments there are at Stripe, which Dinis reads.
+3. **For everybody at the same time,** so that we do not have to know who saw which price. Two prices at once would need a mark for each browser, and that is a question for cl-1.security.semgrep first.
+4. **No secret prices:** the page of prices says what holds today.
 
 ## In what order
 

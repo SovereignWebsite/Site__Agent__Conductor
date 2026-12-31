@@ -10,7 +10,7 @@ Written 2026-12-31T12:13Z.
 - Before that: billable-units.md (Dinis, 31 December 2026, event ad1d42dc): everything costs something, one log in the browser, and an activity viewer. The page to click is made: usage/ (python3 usage/make.py writes it). Dinis: "Right direction" (31 December, event 1c1cc70f). Security has log-form.md and work/0001. Build only after their answer.
 - work/0001: the patch for paying. It waits for security, the link, and the word to release.
 - First work: today.md ("Our billing today") and proposals.md (three proposals). Dinis chooses, in this session.
-- With Dinis, one at a time: the payment link at Stripe (only its public address), whether opening what somebody sent is free, a few words beside £5.00.
+- With Dinis, one at a time: the payment link at Stripe (only its public address), a few words beside £5.00.
 - Joiner review: pass at 484559d. Asked: the licence (cl-1.licence-to-operate). Until the licence: read, plan, push only to this home.
 - In a browser that I drive, the counting requests of live pages are answered locally.
 

@@ -1,6 +1,6 @@
 {
  "schema": "billing.graph/1",
- "version": "0.1.1",
+ "version": "0.1.2",
  "ontology": "ontology.json",
  "taxonomy": "taxonomy.json",
  "nodes": [
@@ -392,7 +392,7 @@
   {
    "id": "unit:page",
    "type": "unit",
-   "name": "A page opened",
+   "name": "A page opened, or opened again",
    "price": 10,
    "state": "proposed"
   },
@@ -414,8 +414,8 @@
    "id": "unit:open-what-was-sent",
    "type": "unit",
    "name": "Something opened that somebody sent you",
-   "price": 0,
-   "state": "asked"
+   "price": 10,
+   "state": "proposed"
   }
  ],
  "links": [

@@ -1,6 +1,6 @@
 {
  "schema": "billing.units/1",
- "version": "0.1.1",
+ "version": "0.1.2",
  "site": "send.sgit.ai",
  "currency": "GBP",
  "prices_in": "tenths of a penny",
@@ -291,11 +291,11 @@
  "around": [
   {
    "id": "page",
-   "name": "A page opened",
+   "name": "A page opened, or opened again",
    "price": 10,
    "on": false,
    "state": "proposed",
-   "note": "Not when it is a step of a job"
+   "note": "Each time. Not when it is a step of a job"
   },
   {
    "id": "press",
@@ -316,11 +316,11 @@
   {
    "id": "open-what-was-sent",
    "name": "Something opened that somebody sent you",
-   "price": 0,
+   "price": 10,
    "on": false,
-   "state": "asked",
+   "state": "proposed",
    "today": 0,
-   "note": "We promise today that it is free. The question is with Dinis"
+   "note": "Dinis, 31 December 2026: it costs something too. The 1p is a proposal, and the words on the site change on the same day"
   }
  ]
 }
