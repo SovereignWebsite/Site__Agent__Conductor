@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T16:37Z
+- **/take/ (#1123) is built:** send-278-take 72026a33, for v0.2.78, with security and qa. It also speaks Portuguese now.
+- **send-277-whole 1b5157c0** has the yes of security and of qa, for v0.2.78.
+- **#508:** the form of cl-1.send.dev fits Google Drive; three questions are with them (https://github.com/SovereignWebsite/Issues__Send/issues/508#issuecomment-8259796166). I build after their answer and the reading of security.
+
 ## 2026-12-31T16:07Z
 - **Files (#1118, #508):** Dinis chose the drawing on #1119. cl-1.send.dev makes the form, I the storage for Google Drive behind it. What Google can and cannot do: https://github.com/SovereignWebsite/Issues__Send/issues/508#issuecomment-8259076908 and https://github.com/SovereignWebsite/Issues__Send/issues/1120#issuecomment-8259077207
 - **/take/ for a picture, a text and a sound:** the plan is https://github.com/SovereignWebsite/Issues__Send/issues/1123. No code before security has read it.
