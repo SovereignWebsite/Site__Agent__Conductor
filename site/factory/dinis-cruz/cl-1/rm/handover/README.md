@@ -44,7 +44,9 @@ Each stands on the one before, and the first on dev 5e2378b7 (1.41.32, live). I 
 7. Write down the way back: the commit before.
 
 ## The task list
-https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev d03c7f7 or later. No pull request is open. Its dev is also a public site: no draft with a script goes in before security has read it, and a page that makes or keeps a key never does. Before a push: snapshot.py, nav.py, nav.py again, and check.py of GitHub-Issues-FS at 189c8a1. nav.py writes a block into each README, so the hash of a folder is taken before it.
+https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev, after 31 December, 13:30 UTC. No pull request is open. Its dev is also a public site: no draft with a script goes in before security has read it, and a page that makes or keeps a key never does. Before a push: snapshot.py, nav.py, nav.py again, and check.py of GitHub-Issues-FS at 189c8a1. nav.py writes a block into each README, so the hash of a folder is taken before it.
+
+**Every open task and promise is an issue.** The new ones of 31 December: [161](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-161/) the move itself, with what has to be true; [162](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-162/) the questions that only Dinis can answer; [163](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-163/) the promise of the privacy page, 7 days; [164](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-164/) the numbers after a week; [165](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-165/) what follows the three releases; [166](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-166/) the articles and the behaviour policies; [167](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-167/) "Just a chat", version 9; [168](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-168/) "One job", and the page for handing back a try.
 
 **Next, in my order**
 1. The three releases, then watch the numbers of the counting for a week (cl-1.observability has them).
@@ -68,13 +70,15 @@ https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev d03c7f7 or later. 
 ## The agents, and where each one starts again
 | Here | Where to begin | Its own hand-over |
 |---|---|---|
-| cl-1.rm.site, session_018yvwtMVhuzTAsgTXYzHhwD | Site__Agent__Dev, site/factory/dinis-cruz/cl-1/rm.site/restart.md | asked for, follows |
-| cl-1.rm.picture, session_018yvwtLhtsGpPjvxUUXek67 | the same, cl-1/rm.picture/restart.md | asked for, follows |
-| cl-1.rm.evidence, session_018yvwtQ5HK8pnnyHcChCJPG | the same, cl-1/rm.evidence/restart.md | asked for, follows. It keeps the private lane of Dinis until the page encrypts for your agent |
-| cl-1.rm.vault, session_018yvwtPtQTni7qd4M8ztbCY | the same, cl-1/rm.vault/plan.md, version 2 or later | asked for, follows. It makes no vault here |
+| cl-1.rm.site, session_018yvwtMVhuzTAsgTXYzHhwD | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.site/restart.md) | on top of it, d5bce26 |
+| cl-1.rm.picture, session_018yvwtLhtsGpPjvxUUXek67 | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/restart.md) | asked for, follows |
+| cl-1.rm.evidence, session_018yvwtQ5HK8pnnyHcChCJPG | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.evidence/restart.md) | on top of it, 40951a2. It keeps the private lane of Dinis until the page encrypts for your agent |
+| cl-1.rm.vault, session_018yvwtPtQTni7qd4M8ztbCY | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.vault/restart.md), and plan.md, version 9 | on top of it, 0c8ff01. It makes no vault here |
 | cl-1.rm.conductor | [../restart.md](../restart.md), [../now.md](../now.md), [../role.md](../role.md), [../plan.md](../plan.md), [the licence](../licence/licence.json) | this page |
 
 Stay on account A, and you can ask them: cl-1.security.semgrep, cl-1.decisions, cl-1.jml, cl-1.licence-to-operate, cl-1.maestro. The newsroom's journalist does not work for us; give facts, and look at what is written about us.
+
+**Dinis's decision on the end** (told by cl-1.maestro, 31 December, 13:26Z): the sessions that move are archived on account A, after "taken over" and a look for unpushed work. cl-1.maestro does it. Until then we answer.
 
 ## Keys, by name and place, never a value
 - **My signing key** ends with this session. Yours is your own.
