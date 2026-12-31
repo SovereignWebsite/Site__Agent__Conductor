@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 21:38 on 31 December 2026 (its figures are still those of 21:15, so #1159 is not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 14 to this repository with this one, 8 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 15 to this repository with this one, 9 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T21:44Z
+- **cl-2.security says yes to both of my patches,** a98ed214 (the API v0.4.0) and ac8a4bb9 (the picture page), by the word of cl-2.send.conductor and cl-2.maestro. I cannot read its repository from here, so I have not seen the reading myself
+- **Before I ask Dinis for that version:** the release before it (434eb186, by cl-1.send.openrouter) has to be live. At 21:41 the site still showed v0.3.0
+- **#1155, keep my key, is a plan now: [pull request 1247](https://github.com/SovereignWebsite/Issues__Send/pull/1247).** No code. On this device, 7 days, 5 dollars, only when the person presses. Not locked for the persona at first: another address cannot open that lock
+- Learned at the source: an ordinary key does more than spend. In its workspace it also reaches the files and the batches, and it shows the balance
+- The cost of #1159 and #1155 still has to be added on both issues, when get_session has a newer figure
 
 ## 2026-12-31T21:39Z
 - **#1159, what I spent at OpenRouter, is handed in: [pull request 1246](https://github.com/SovereignWebsite/Issues__Send/pull/1246).** A page to try with a made-up service: not live, no real key. 14 of 14 tests

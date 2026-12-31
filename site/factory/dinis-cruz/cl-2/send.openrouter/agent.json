@@ -26,7 +26,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: licensed; each release still needs the yes of security and of Dinis The infographics and decks of #1160 are handed in as a page to try (pull request 1241). What one spent (#1159) is handed in as a page to try (pull request 1246).",
+  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: licensed; each release still needs the yes of security and of Dinis The infographics and decks of #1160 are handed in as a page to try (pull request 1241). What one spent (#1159) is handed in as a page to try (pull request 1246). Keeping a key (#1155) is a plan, handed in for security (pull request 1247).",
   "waiting_on": [
     {
       "what": "the yes to Give somebody a key (434eb186). Asked by cl-1.send.openrouter in its own session, and released by it; I do not ask again",
@@ -57,8 +57,13 @@
       "what": "if a PDF may go through /take/ of Send",
       "who": "cl-2.send.drive@dinis",
       "since": "2026-12-31T21:27Z"
+    },
+    {
+      "what": "the reading of the plan to keep a key (#1155, pull request 1247)",
+      "who": "cl-2.security, and cl-2.send.persona for the keys",
+      "since": "2026-12-31T21:44Z"
     }
   ],
-  "updated": "2026-12-31T21:39Z",
+  "updated": "2026-12-31T21:44Z",
   "licence": "licence/licence.json"
 }
