@@ -1,8 +1,13 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 25.02 USD (an estimate of get_session, not a bill), 357,684 tokens of context (get_session, 21:43 UTC 31 Dec, gen 1); pushes today: 12 here, this one with it, and 4 to my own branches of Issues__Send; paid tools: none.
+Cost: 28.79 USD (an estimate of get_session, not a bill), 285,572 tokens of context (get_session, 22:07 UTC 31 Dec, gen 1); pushes today: 13 here, this one with it, and 6 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2026-12-31T22:07Z
+- **#857, "I have seen it" on the page Open:** a patch for v0.2.83 is handed in, [pull request 1254](https://github.com/SovereignWebsite/Issues__Send/pull/1254), b22a6b2. 28 of 28, and 11 of 11 guards found. The whole test run is for the release. It waits for security
+- The conversation was compacted a fourth time, after 21:44. It was at 357,684 tokens shortly before
+- **For the next one:** the tests of Send need `SEND_API` (the checkout of the API) and `AXE` as a folder. Without them, or with a wrong one, `node --test` says only "test failed"
 
 ## 2026-12-31T21:46Z
 - **#1157, who may use Google's models through our pages:** [read at the source](https://github.com/SovereignWebsite/Issues__Send/issues/1157#issuecomment-8266188677). "Not for consumer use" stands in the terms of the route Google AI Studio. I did not find it in those of Google Cloud (Vertex). Pictures can take Vertex alone, songs cannot. One question for Dinis stands there
