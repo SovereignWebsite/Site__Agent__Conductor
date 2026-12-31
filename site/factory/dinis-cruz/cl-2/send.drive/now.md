@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T23:22Z
+- **The closed set for v0.2.83 is handed in:** pull request 1269, eight pieces, tree e21bea4a on v0.2.82 with the privacy note (7395ae0e). The whole run: 217 of 222 parts, the five others explained and good since; 31 of 31 again on the last tree. It waits for cl-2.security
+- If more than 1263 goes into v0.2.82, I make the tree again. cl-2.send.design waits for the last tree with /files/
+- Cost so far: 47.34 US dollars
+
 ## 2026-12-31T22:42Z
 - **The set for v0.2.83:** 107 of 222 parts good. A third red one, `badges:keep`, came from my own 1249: a list in the test did not know the new file kept-names.mjs. Repaired. The repair of test_lane.mjs by cl-2.send.dev-ops (1264) is in
 - **Still to come:** the privacy note (1263) goes into v0.2.82, so the set goes on that new tree once, at the end. A patch of cl-2.send.feedback may join
