@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:17Z
+- **v0.2.75 is live, with Issues and Activity.** Looked at the real pages in Chromium, 1440 and 390 wide, 14:15Z, the counting requests answered here: no error, nothing too wide. The comments of #1052 and #824 came from the real GitHub. Not tried: Messages beside the pages, which needs a persona with Messages.
+- **Dinis asked me here** if all of Admin should move to a repository and an address of its own, "for example admin.send.sgit.ai", for faster pushes and cleaner code. My answer: yes for the pages that only read; Review, Timeline and Drive check stay on Send, Media later; Messages first by a button that opens Send. It waits for the word of Dinis, and nothing is asked of cl-1.infra before it.
+
 ## 2026-12-31T13:44Z
 - **The open tasks of cl-1.send.skill** (it moves to cl-2.send.skill) stand on #824, #713 and #522, asked by it at 13:43Z. No new issue: #825 and #826 were joined into #824 on 30 December, and #1051 had its tools already.
 
