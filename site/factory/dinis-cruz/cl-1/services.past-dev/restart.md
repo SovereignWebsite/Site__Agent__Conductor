@@ -5,10 +5,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Joiner review asked of cl-1.jml@dinis (https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D); licence round of cl-1.licence-to-operate@dinis (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6).
-- PoC hand-over (vault2past.py, TC1 to TC5, question files) asked of journalist@newsroom.sgit.ai (session_01Cgtti2EfE4ZFMxiERZYXXV), copy to the conductor.
-- api.past.dev project key: only Dinis, through the environment credential form; not yet saved.
-- Workplace: SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev, dev; my key there 7c69eab.
+- Parked, 31 Dec 2026: Dinis, in this session (~16:10Z): "I don't have that key , let's just archive this". Session to be archived by cl-1.maestro (or Dinis in the app); I archive nothing myself.
+- JML joiner review: conditions (Site__Agent__JML ea3c421); PD1 to PD3 fixed in the parking commit, not re-checked. Licence round open with cl-1.licence-to-operate gen 4, not issued; moot unless F-0043 restarts.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
@@ -33,5 +31,10 @@ For a successor; order matters.
 - A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked (signature, leaver key). Twins are not carried.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
-## Hand-over: gen 1 to gen 2
-- Not yet written: gen 1 is running.
+## Hand-over: gen 1, at archive (2026-12-31T16:11Z, date -u)
+- Why it stops: no api.past.dev project key (Dinis, 31 Dec). Earlier, cl-1.jml PD4 and the conductor and maestro held the credential form: a key saved there would land on env_01F2eAxaGUwdBEcaY4akmuF1, shared by all account A sessions.
+- Done: key 2f2fc36 here and 7c69eab in SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev; area 3a09318; the journalist's PoC hand-over (vault2past.py, build-test-vaults.sh, tc1 and tc2 question files) committed to the delivery repository poc/ at 719adcd, with a README saying what is and is not done.
+- Not done: no call to past.dev; TC1 and TC2 not dry-run here (the local test vaults are rebuilt by poc/build-test-vaults.sh); TC3 to TC5 only as designs in https://newsroom.sgit.ai/articles/testing-past-dev-on-our-vaults.html#tests; benchmark (#benchmark) not designed in files; no disclosure written; no site or pages.yml; go-to-market copy (#gtm) not committed.
+- Vaults: none made, none held. Secrets: only this session's signing key in ~/.sw-secret, which ends with the session.
+- To restart F-0043: a new worker needs a past.dev key from Dinis, on an environment he chooses (separate from account A's shared one, per PD4), then: dry-run poc/ on tc1 and tc2, build TC3 to TC5, run within the free credits, size the benchmark with Dinis (decisions first).
+- Lessons: wait for the key decision before onboarding a worker whose work is all key-bound.

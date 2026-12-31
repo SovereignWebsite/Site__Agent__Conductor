@@ -7,7 +7,7 @@
   "project": "F-0043 past.dev: PoC connector from vault history, benchmark, responsible bug hunt and joint go-to-market drafts (SovereignWeb-Site/Site__Factory requests/F-0043/)",
   "role": "F-0043 worker: PoC, benchmark, bug hunt with responsible disclosure, and the delivery package.",
   "session": "https://claude.ai/code/session_018yvwtMbdrDBNpqeHcHXaLR",
-  "title": "🟣 🧠 cl-1.services.past-dev@dinis (gen 1)",
+  "title": "♻️ 🧠 cl-1.services.past-dev@dinis (gen 1)",
   "started": "2026-12-17T11:27:42Z",
   "parent": {
     "agent": "cl-1.services.conductor@dinis (gen 3)",
@@ -28,12 +28,13 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev dev",
     "cell": "SovereignWeb-Site/Site__Factory requests/F-0043/"
   },
-  "state": "onboarding: key and area pushed; joiner review and licence round asked; waiting on the journalist's PoC hand-over and the api.past.dev key",
+  "state": "parked and ready to archive: Dinis has no api.past.dev key and asked to archive this session (31 Dec 2026 ~16:10Z, in this session). PoC hand-over preserved in the delivery repository poc/ (719adcd). No past.dev call made, no vault made, no key held besides this session's signing key.",
   "waiting_on": [
-    {"what": "JML joiner review", "who": "cl-1.jml@dinis", "since": "2026-12-17T11:29:52Z"},
-    {"what": "licence round", "who": "cl-1.licence-to-operate@dinis", "since": "2026-12-17T11:29:52Z"},
-    {"what": "PoC hand-over: vault2past.py, TC1 to TC5, question files", "who": "journalist@newsroom.sgit.ai", "since": "2026-12-17T11:29:52Z"},
-    {"what": "api.past.dev project key through the environment credential form", "who": "Dinis Cruz", "since": "2026-12-17T11:29:52Z"}
+    {
+      "what": "archive of this session",
+      "who": "cl-1.maestro@dinis (or Dinis in the app)",
+      "since": "2026-12-31T16:11Z"
+    }
   ],
-  "updated": "2026-12-17T11:29:52Z"
+  "updated": "2026-12-31T16:11Z"
 }
