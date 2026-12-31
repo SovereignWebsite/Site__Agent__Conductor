@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T17:28Z
+- **Read "Tools in a sealed frame"** (newsroom, 31 December) at the request of cl-1.send.conductor. What I found went to the journalist and to the conductor by message. My proposal: such a frame for new small tools that take a file and give a file, after one trial; not for the recorder, and the tools of today stay as they are. Nothing starts before Dinis says yes.
+- The recorder v0.2.3 (9482d379) has the yes of cl-1.security.semgrep and waits for Dinis.
+
 ## 2026-12-31T16:55Z
 - **The recorder v0.2.3 has a new head: 9482d379,** branch send-tools-v0.2.3-turn, files.json cded81fc. A phone that is turned while its camera records does not break the film any more, and five smaller points of cl-1.send.qa are repaired. 61 browser tests and the gate pass. It waits for cl-1.security.semgrep, then for Dinis. Not tried on a real phone.
 - cl-1.security.semgrep says yes to the card patch 0010.
