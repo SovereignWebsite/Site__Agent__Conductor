@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T18:12Z
-- **#1113:** the second reader found three things, and they are in pull request 1177. SoundCloud is now "no, unless SoundCloud agrees": its API terms have a rule that may forbid what Send is
+- **#1113:** the second reader found three things, and they are in pull request 1181, because 1177 was taken in before them. SoundCloud is now "no, unless SoundCloud agrees": its API terms have a rule that may forbid what Send is
 - **Next:** nothing that I can do alone
 
 ## 2026-12-31T18:10Z
