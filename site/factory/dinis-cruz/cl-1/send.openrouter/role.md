@@ -22,6 +22,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNoPKLpc4qMu8Vcooo). 
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
+- Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
 - Invent a fact or a number; name a private person without consent; put an unfixed weakness in a public place (it goes to my conductor by message).
 - Name a model in a pushed file, except as a choice that a page offers or as the subject of a comparison.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
