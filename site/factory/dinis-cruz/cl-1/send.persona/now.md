@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:52Z
+- **The border with cl-1.send.drive is agreed** (border.md); persona-lang.mjs comes to me. My two remarks on /drive/ are in send-276-drive, with a test.
+- cl-1.send.dev carries one line in login.js on send-276-check, with my yes; I build on that head.
+
 ## 2026-12-31T13:40Z
 - **Licence amended** (cc30af6): repositories are never mine to create, delete, rename or change, by any route.
 - **v0.2.75** has 0001 and 0002; 0003 (yes from security) comes with v0.2.76.
