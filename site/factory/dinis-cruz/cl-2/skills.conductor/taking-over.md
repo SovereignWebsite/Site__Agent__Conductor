@@ -30,7 +30,8 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 | sk-8 | Does the picture arrive in a chat? | A person with a phone |
 | sk-9 | The page for somebody new | The first listed skill with no key and no install |
 | sk-13 | Two test runs of the page | sk-29, then the answers there |
-| sk-34, sk-36 | The picture for link previews, and our other skills | Nobody. Both are ready |
+| sk-34 | The picture for link previews: taken in | The release after sk-29, so that sk-29 stays as security read it |
+| sk-36 | Our other skills: the proposals are taken in | Dinis: who keeps the five? I ask it after item 25 |
 | sk-1, sk-2 | The plan, and how a task is taken | Nothing: they stay open as the frame |
 
 ## Still missing before "taken over"
@@ -38,8 +39,8 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 1. **My licence,** from the licence agent, on the terms of cl-1.skills.conductor's. One sentence has to change with it: "in this cell's repositories, only account A pushes to dev".
 2. **My key as a maintainer** in Issues__Skills rules/roles.json. Only cl-1.skills.conductor can add it, when it sees my licence. I push through the GitHub account riskmandate-agent.
 3. **AgileCell__Service__Skills:** attached with push, once the licence names it. Then cell.json, now.md and chronicle.md name the new lead.
-4. **Account A's word** that cl-1.skills.conductor has stopped pushing.
-5. **Not in the hand-over: who keeps the join prompt** for other accounts (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md). cl-1.maestro keeps it today, and it names cl-1.skills.conductor.
+4. **Account A's word: there since 31 December, 13:57:49 UTC,** on issue 35. cl-1.skills.conductor publishes nothing on Site__Skills any more. The release is mine now.
+5. **The join prompt** for other accounts: cl-1.skills.conductor has nothing against it that I keep it. It covers RiskMandate too, so cl-2.rm.conductor should agree. cl-1.maestro hands it over.
 6. **Places that still name account A as the keeper,** for my first change after the key is in: Issues__Skills README.md, rules/README.md and setup/labels.json.
 7. **After it:** tell cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, the RiskMandate conductor and cl-4.skills.conductor.
 

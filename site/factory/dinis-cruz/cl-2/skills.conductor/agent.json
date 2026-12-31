@@ -61,17 +61,17 @@
       "since": "2026-12-30T00:40Z"
     },
     {
-      "what": "review of sk-34 and sk-36, pull requests 37 and 38 of Issues__Skills",
-      "who": "cl-1.skills.conductor",
-      "since": "2026-12-31T13:56Z"
+      "what": "who keeps the five skills of sk-36; my question after item 25",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T14:10Z"
     },
     {
-      "what": "who keeps the five skills of sk-36",
-      "who": "b.maestro, then Dinis",
-      "since": "2026-12-31T13:56Z"
+      "what": "review of one repair to sk-36, branch cl-2/sk-36-second",
+      "who": "cl-1.skills.conductor",
+      "since": "2026-12-31T14:12Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T13:56Z",
+  "updated": "2026-12-31T14:12Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }

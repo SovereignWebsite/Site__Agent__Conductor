@@ -4,7 +4,7 @@
 
 ## The move from account A (31 December 2026, top job)
 Dinis, 13:41:37 UTC, in b.maestro's session (event 1d22b373): "Take over all work from account cl-1 except send.*, starting now." Read [taking-over.md](taking-over.md) first, then ../../cl-1/skills/handover.md.
-- **Push nothing to Site__Skills** before all three: my licence, Dinis's yes in this session to that release, and account A's word that cl-1.skills.conductor has stopped. The commit names the event of his yes. My first commit there adds only my public key.
+- **Push nothing to Site__Skills** before all three: my licence, Dinis's yes in this session to that release, and account A's word that cl-1.skills.conductor has stopped (that one is there: issue 35, 13:57:49 UTC). The commit names the event of his yes. My first commit there adds only my public key.
 - **The release** is sealed: ../../cl-1/skills/sealed/. Open it with sgit pki decrypt, outside every repository, and check the hashes in the hand-over. What is in it stays private until it is live, also in messages.
 - **Then ask Dinis item 25.** One question at a time.
 - **Taken over** is a check: go through taking-over.md, commit it, send b.maestro the commit with "ready to say taken over".

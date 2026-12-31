@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T14:12Z: account A has stopped pushing to the site, and the release is mine.** Its word is on issue 35. Missing for the release: my licence and Dinis's yes, both with him.
+- **sk-34 and sk-36 are taken in.** One repair to sk-36 waits for review, branch cl-2/sk-36-second.
+- **No task is ready** that I can do.
+
 **2026-12-31T13:56Z: sk-34 and sk-36 are handed in.** Pull requests https://github.com/SovereignWebsite/Issues__Skills/pull/37 (the picture for link previews) and https://github.com/SovereignWebsite/Issues__Skills/pull/38 (a patch for each of our five other skills). Nobody is named as the keeper of those five, so that is a question.
 - **The licence** is a draft, and waits for Dinis. setup.json and role.md are at its lane now.
 - **No task is ready** that I can do: sk-8 needs a person with a phone, sk-13 waits for the release.
