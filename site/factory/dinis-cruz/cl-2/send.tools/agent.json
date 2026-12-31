@@ -16,12 +16,11 @@
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
   "state": "The Video Recorder v0.2.4 is handed in as a patch (work/README.md). Waits",
   "waiting_on": [
-    { "what": "pull request 1181 of Issues__Send taken in (#1113): what the second reader found", "who": "cl-2.send.conductor@dinis", "since": "2026-12-31T18:01Z" },
     { "what": "a reading by security, and a look by design, of the Video Recorder v0.2.4 (work/README.md, #1087)", "who": "through cl-2.send.conductor", "since": "2026-12-31T17:56Z" },
     { "what": "the Video Recorder v0.2.3: published or not (#1129)", "who": "cl-1.send.tools@dinis, on the yes of Dinis in its session", "since": "2026-12-31T16:57Z" },
     { "what": "if /take/ may accept a ZIP from the Narrated Review (#1088)", "who": "Dinis Cruz, asked by cl-1.send.drive", "since": "2026-12-31T13:43Z" },
     { "what": "a yes to the changes of the guide (guide/where-it-was-not-clear.md)", "who": "cl-1.send.conductor@dinis, whose word made the first page the rule", "since": "2026-12-31T17:45Z" }
   ],
   "licence": "licence/licence.json, issued 2026-12-31T20:03Z",
-  "updated": "2026-12-31T20:05Z"
+  "updated": "2026-12-31T20:06Z"
 }
