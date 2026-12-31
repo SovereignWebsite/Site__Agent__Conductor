@@ -363,9 +363,9 @@ test_places took 2.9 GB of memory, and the runner stops a part above 3 GB (0082)
 
 tests/run.mjs says which test was running in a part that it stopped, how many had ended, and if it was slow or may hang (tests/progress.mjs). At GitHub a good part above half of its limit gives a warning. Six parts that were above half have their measured time in tests/parts.json. Tried with a real part that was stopped after 12 seconds. The gate is green.
 
-`0090-The-look-at-the-live-site-after-a-deploy-goes-slower.patch`, for v0.2.77, first, on v0.2.76. sha256 ea835d0d76d1c94ba8c310da645bedc11cd1a13952e36d668b7b794b945c1bd6
+`0090-The-look-at-the-live-site-after-a-deploy-goes-slower.patch`, for v0.2.77, first, on v0.2.76. sha256 cc4c1374971945c910cd535db9842c96d1918f1d2192723a5aa91bcd724c0646
 
-The look at the live site after a deploy: 40 files in a second at most, a 429 of GitHub Pages is waited for and is never called a missing file, and one that does not end is red with words of its own. Tried on the live site after v0.2.76: all 4,342 files of eleven builds are there, in 1 minute 51, with no 429. The gate and the test of it are green.
+Second form. The look at the live site after a deploy: six files of each build past every cache (cl-1.security.semgrep), 40 files in a second at most, a 429 of GitHub Pages is waited for and is never called a missing file, and one that does not end is red with words of its own. Tried on the live site after v0.2.76: all 4,342 files of eleven builds are there, in 1 minute 51, with no 429. The gate and the test of it are green.
 
 `0089-A-file-that-somebody-chooses-is-counted-once-while-t.patch`, for v0.2.77, **only with the yes of Dinis**, on send-276-join d5b7696b; it fits v0.2.76. sha256 0c6edb7b895af5e3f960b2ff077e2ec6ddaefcf1e7916ed47ad80d08cf43b63f
 
