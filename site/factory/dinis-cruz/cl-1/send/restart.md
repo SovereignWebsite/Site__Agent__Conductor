@@ -8,7 +8,9 @@
 
 **Patch 0078 (deploy keeps old builds by itself), second form sha256 8795905c, waits for security.** Dry run, ONLY on a branch that already holds 0078 (without it the same command publishes the branch): `gh api -X POST repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/deploy-pages.yml/dispatches -f ref=send-274-join`. Good: the job "rehearsal" is green, "the live build r/... is in". Before it: `grep -c rehearsal .github/workflows/deploy-pages.yml` on the pushed branch must not be 0. Going back: a revert commit on dev with a new version number. 0077 has security's yes (31 December, 09:03Z): for v0.2.75.
 
-**At every release: `python3 tools/versions.py --keep-live` and a build before the full run** (missed from v0.2.63 to v0.2.73: open tabs lost their code). Until the gate checks it by itself.
+**Before I give work to an agent I look at the lane in its licence** (31 December 2026: I gave cl-1.send.skill and cl-1.send.drive work outside theirs, and both had to stop by themselves). And when a release waits for a piece, I ask at once whether it was picked up.
+
+**From v0.2.74 on the deploy keeps the old builds by itself** (0078); `versions.py --keep-live` is not needed any more.
 
 **Until 3 January 2027:** at the wake of 18:42Z ask cl-1.send.pm for the second report of the day (who took what from Issues__Send #1044, what was handed in, which account stands still). Nothing is parked without a word of Dinis.
 
