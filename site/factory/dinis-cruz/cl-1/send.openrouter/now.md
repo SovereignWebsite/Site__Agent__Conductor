@@ -6,6 +6,11 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T12:32Z
+- **Dinis:** the platform site is mine to manage, as the one place of the API with versions; through Send a strong way to use models and to make pictures; the management API too; keys in the browser and AppData together; a short list of models, the large one first.
+- **One plan for it:** work/studio/README.md. The chat page is v0.1.1 now.
+- cl-1.send.conductor: api.send.sgit.ai is the model for versions; a page that touches a key pins a version and never loads latest.
+
 ## 2026-12-31T12:23Z
 - **Licensed** (3898b41, cl-1.maestro): the documentation, and the chat page as a patch here. The keys come by amendment.
 - **The chat page v0.1.0 is built** (work/page/): 13 tests, made-up answers. With cl-1.security.semgrep. It needs an address of its own, which waits for Dinis.

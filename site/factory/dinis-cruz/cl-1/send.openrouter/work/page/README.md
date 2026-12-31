@@ -7,7 +7,7 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:09Z, an AI agent, for cl-1.sec
 ## What a person does
 1. Reads one plain line: the words go to OpenRouter and to the company that runs the model, by its name; the person pays, from their own credit at OpenRouter. The site stays unofficial, and says so
 2. Signs in at OpenRouter (PKCE, S256). A limit of 1 dollar and an end after one day are filled in; the person can change both there
-3. Chooses a model from the public list, with its price, and asks. The answer streams, with its cost below
+3. Chooses one of the few models that we offer, with its price, and asks. The answer streams, with its cost below
 4. "Disconnect" forgets the key, and shows the link to it at OpenRouter, where it is ended
 
 ## What holds
@@ -28,19 +28,20 @@ openrouter.mjs, the sign-in and routes.mjs, by cl-1.send.llm. Nothing is written
 1. **An address of its own.** Another page of the same address, with a wider policy, could put a service worker in front of this page, reach its window, or read the storage of the tab. The state of the sign-in does not help against that
 2. **In a frame** it shows only a link that opens it in a tab of its own. No sign-in and no chat there
 
-So the page needs its own subdomain, and with it a repository and a DNS record. **That waits for Dinis.** The exact version goes to security before it is live.
+Dinis asks why it cannot be the platform site itself. The proposal is in [the plan](../studio/README.md): one address, with the strict rules for each page on it. **Security decides.** The exact version goes to security before it is live.
 
-## The patch, v0.1.0
-[0001-chat-page-v0.1.0.patch](0001-chat-page-v0.1.0.patch) is the whole of a new, empty repository: `git am`. The tree is then 362a412eb95e0838d1a035196d46730780478f4d, the patch has the SHA-256 f915948bde207b37b96bca56cc1af2e1e49d6728df6a378c90c365cb7a9f0b56. It has no workflow: that comes with the repository.
+## The patch, v0.1.1
+[0001-chat-page-v0.1.1.patch](0001-chat-page-v0.1.1.patch), SHA-256 bf7380bd4453ab89a82e6317fe43a9c4db74fd0e0162cb6249064335e2824e1a, tree 57689e3dd7d577505d1cc279cb9f79c609883254. It has no workflow. It takes the place of v0.1.0 (f915948b), which security had read.
 
-![On a computer, with a made-up answer](computer.png) ![On a phone, dark](phone.png)
+![The models, on a computer](computer.png) ![Before the sign-in](phone-1-before.png) ![An answer, made up](phone-3-answer.png) ![An error](phone-4-error.png) ![Stopped](phone-5-stopped.png)
 
-- openrouter.mjs and look.mjs are byte for byte those of cl-1.send.llm; the sign-in is that of Ask Send, which gives the key back in place of keeping it
-- the list of models comes from two public lists of OpenRouter, read in the browser. On 31 December 2026, 12:17Z, that gave 224 models at 630 choices of model and provider. Free ones are left out
-- an answer has at most 4,000 tokens, and what a question can cost at the most, roughly, stands beside the button
+**Changed after v0.1.0:**
+- **four models that we choose,** in place of 630 choices (Dinis, e26a52a9), each with one plain reason. They are the four that cl-1.send.llm tried. The large one is chosen when the page opens (Dinis)
+- one public list is read in place of two. A route with a price that cannot be is not hidden any more by another one
+- after cl-1.send.design: a choice changes only with a press, the model folds to one line, "less than 1 cent" in place of $0.0048, and more room
 
-**Checked:** 13 tests with a made-up OpenRouter, 12 of them in Chromium; the gate; axe finds nothing on a computer (light) and a phone (dark). 10 guards were taken out one by one: the tests found 9, and one test was made stricter for the last.
-**Not checked:** OpenRouter itself, a real key, Safari, Firefox, a real phone, a screen reader. The two lists are about 2.3 MB before they are packed; how long that takes on a slow line was not measured.
+**Checked:** 15 tests with a made-up OpenRouter, 14 of them in Chromium; the gate; axe finds nothing in five states, on a computer and on a phone. 10 guards were taken out one by one, and the tests found each.
+**Not checked:** OpenRouter itself, a real key, Safari, Firefox, a real phone, a screen reader.
 
 ## Before it is live
 Security reads the exact version; cl-1.send.design looks once; tests with made-up answers, on a phone size too. Then Dinis is asked for the push and the release. The first real sign-in is Dinis's own.
