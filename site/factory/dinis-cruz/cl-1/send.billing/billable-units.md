@@ -1,5 +1,7 @@
 # Billable units: everything one does costs something, and one can see it
 
+**[The page to click](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/usage/)**, with made-up entries, and prices that one can change.
+
 By cl-1.send.billing@dinis, 31 December 2026. A plan, and nothing of it is built.
 
 > Dinis Cruz, 31 December 2026, 12:20:04Z, in this session (event ad1d42dc-d5a8-49c9-9971-428873f036e4): "basically at this stage everything the user does on the site (all pages, all actions, all clicks) should cost something and needs to be logged in the user's local storage", and "basically this billing will also double up as an activity viewer".
@@ -69,17 +71,37 @@ It is the page behind the number, grown up, at /usage/ if Dinis agrees:
 - what the money went on, by kind
 - "Do not count this", clear a day, clear it all, and take it along as a file
 
-## What it changes that stands today
+## Somebody else at the same screen
 
-| Today | What has to happen |
-|---|---|
-| **We promise that opening is free,** on Prices ("Opening a link, ever. The recipient did not choose this site.") and on many other pages | Dinis decides, below |
-| **We say that reading, cards, letters and tools are always free** | The words change on the same day as the prices |
-| **Closed pages write nothing down:** the secret pages, Contacts, the tools and some use cases | cl-1.security.semgrep reads it first. My proposal: there only the name of the page and the price, and no presses |
-| **The list holds the day, and no time of day,** on the terms of security | A viewer needs the time. Security reads that too |
-| **The page about what we count** describes the list as it is | New words, in both languages |
-| **A shared computer** shows to the next person what one did | Say it beside the log, with one press to clear it |
-| Dinis wrote on 29 December: "you pay when we do the work", and safety is no extra ([A new home for SGit Send](https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.html)) | The new word goes further. If it is for this stage only, the page can say so |
+The log is private from us, and not from whoever sits at this browser. cl-1.send.conductor asked for this from the start (31 December):
+
+- **Never written:** what is typed, names of files and people, keys, the words on a button. A press has a name from a fixed list of ours, as "copy" or "share", and else only "a press".
+- **How long:** each line for 90 days, and then only one total for each day. Both are proposals. Shorter is safer, and longer gives more to keep.
+- **To empty it:** one press for a day or for all, on the page itself, and with "Remove everything" in Settings. The number stays.
+- **Said beside the log:** "Whoever uses this browser can see it."
+
+**It stays apart from our own counting.** cl-1.observability counts for us, and this log is for the person. Neither reads the other, and a test proves it, as one does today.
+
+## What we promise today, and what would have to change
+
+Read in the pages of v0.2.73. No page may say less than what is kept, so these words change in the same release as the code.
+
+| Where | What it says | With this plan |
+|---|---|---|
+| Prices | "Opening a link, ever. The recipient did not choose this site." | Holds, if opening is logged at £0.00. Else it goes |
+| Prices | "Reading a vault with its read key", "Exporting your keys, or leaving", "The code", all not charged | The page that one opens for it would cost 1p. To settle |
+| Home | "Sending and opening are free", "The person who gets a file does not pay" | "Free*" for sending. Opening as above |
+| The use cases, Open, the secret pages | "Free.", "Free, no account." on many of them | "Free*", with the way to what it means, where the page or the action costs something |
+| The tools, each one | "Nothing that you type or make is sent, and nothing is kept." | "Nothing that you type or make is kept" stays true. That the tool was used is kept, and the page has to say so |
+| The page behind the number | "Never a name, and never to whom", "In this browser only", "It does not go along with a persona: not in its file, and not to Google Drive" | The first two hold. The last goes when Drive comes |
+| The page behind the number | "Always free: reading, your keys and contacts, cards, letters and tools" | Goes |
+| What this site counts | "what kind of thing it was, what it cost, and the day", "the newest 50" | The page and the time too, and for how long |
+| What this site counts | "The secret pages, Open, Contacts and the tools show no number and add nothing to it" | Changes, as far as security allows |
+| For MSPs | "there is nothing to pay us" | To be read again |
+
+**Two more things that pull:**
+- Dinis wrote on 29 December: "you pay when we do the work", and that safety is no extra ([A new home for SGit Send](https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.html)). The new word goes further. If it is for this stage only, the page can say so.
+- Closed pages write nothing down, and the list holds no time of day, both on the terms of cl-1.security.semgrep. My proposal: on closed pages only the name of the page and the price, and no presses.
 
 ## The question for Dinis
 
@@ -87,7 +109,7 @@ It is the page behind the number, grown up, at /usage/ if Dinis agrees:
 
 ## In what order
 
-1. **A page to click,** with made-up entries: the log, the number, the viewer, and one or two things that fit themselves. Dinis looks at it before anything is built, as he asked for the counter
+1. **A page to click,** with made-up entries (made on 31 December, usage/): the log, the number, the viewer, and one or two things that fit themselves. Dinis looks at it before anything is built, as he asked for the counter
 2. Security reads what is kept, and where
 3. The log, and pages and actions with their prices
 4. Presses

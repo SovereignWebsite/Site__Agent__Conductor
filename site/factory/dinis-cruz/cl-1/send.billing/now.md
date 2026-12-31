@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:27Z
+- **The page to click is made:** usage/, with made-up entries: the log, the number, what fits itself, and prices that Dinis can change. Tried in Chromium at 1280, 390 and 320, light and dark, with axe. Not Safari, and English only.
+- The plan has what the site promises today, sentence by sentence, and what somebody else at the same screen sees (asked by cl-1.send.conductor).
+- /usage/ waits for Dinis. After his yes: cl-1.send.dev after v0.2.74, and cl-1.send.design for the menu. The old addresses go on working.
+
 ## 2026-12-31T12:24Z
 - **Dinis in this session** (12:23:36Z, event efd42f68-3d9d-470e-87e3-171b55863a27): I own /use/credit/; pay per usage; history and customisation are why somebody pays; write it down as principles. Done: principles.md. The plan has the customisation now. /use is not the right place: where-the-pages-go.md proposes /usage/.
 - My lane is confirmed in the licence round (652c93a). It waits for the accountant.

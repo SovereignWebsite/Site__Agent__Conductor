@@ -5,7 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 Written 2026-12-31T12:13Z.
 - **Read principles.md first** (Dinis, 31 December 2026). I own /use/credit/. Where the pages go: where-the-pages-go.md, with Dinis.
-- **First now:** billable-units.md (Dinis, 31 December 2026, event ad1d42dc): everything costs something, one log in the browser, and an activity viewer. Next: a page to click.
+- **First now:** billable-units.md (Dinis, 31 December 2026, event ad1d42dc): everything costs something, one log in the browser, and an activity viewer. The page to click is made: usage/ (python3 usage/make.py writes it). Next: what Dinis says of it, then security reads the plan.
 - work/0001: the patch for paying. It waits for security, the link, and the word to release.
 - First work: today.md ("Our billing today") and proposals.md (three proposals). Dinis chooses, in this session.
 - With Dinis, one at a time: the payment link at Stripe (only its public address), whether opening what somebody sent is free, a few words beside £5.00.

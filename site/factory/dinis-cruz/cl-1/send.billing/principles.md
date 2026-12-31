@@ -20,7 +20,7 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
 4. **The more you use it, the more it is yours** (His). The site fits itself to the person.
    - *In the work:* each thing that we write down has to give something back to the person. What only we would like to know is not written down.
 5. **What you pay to keep is your history and how you have set it up** (His).
-   - *In the work:* so both have to be worth keeping, and easy to see. We never take them away from somebody who does not pay, and never say that we will.
+   - *In the work:* so both have to be worth keeping, and easy to see. We never take them away from somebody who does not pay, and never say that we will. What somebody has today, they keep: when something changes, the page says it before, and not after.
 6. **It is yours: see it, change it, take it along, delete it.**
    - *In the work:* each line can be taken off. All of it leaves as one file, and another copy of Send can take it in, as principle 7 of Send asks.
 
