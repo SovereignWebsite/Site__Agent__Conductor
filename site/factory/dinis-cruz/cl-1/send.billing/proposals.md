@@ -42,5 +42,5 @@ A number and a day, before the first payment, so that we do not choose the answe
 ## Smaller, and ready when Dinis wants it
 
 - **A word beside £5.00.** cl-1.send.design drew three, and advises "£5.00 free".
-- **1p for opening a page?** My advice is no: the page Prices promises that opening and reading are free.
+- **1p for opening a page?** Answered by Dinis on 31 December: everything costs something. See [billable-units.md](billable-units.md).
 - One line under the table of prices: a password made on the page "A secret as a picture" is not counted. Or it is counted, at 2p. Which of the two is a price, so Dinis says it.

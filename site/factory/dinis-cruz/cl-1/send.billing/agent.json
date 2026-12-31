@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:f32afc935e08340c",
     "note": "A session key: it ends with this session."
   },
-  "state": "Key and area pushed; the page Our billing today and three proposals",
+  "state": "Billable units: everything costs something, one log, and an activity viewer (Dinis). The patch for paying is ready",
   "waiting_on": [
     {
       "what": "the licence: round open; the accountant, then cl-1.maestro",
@@ -28,10 +28,10 @@
       "since": "2026-12-31T12:13Z"
     },
     {
-      "what": "the payment link at Stripe (its public address only), whether opening a page costs 1p, a few words beside £5.00",
+      "what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00",
       "who": "Dinis Cruz",
       "since": "2026-12-31T12:13Z"
     }
   ],
-  "updated": "2026-12-31T12:18Z"
+  "updated": "2026-12-31T12:23Z"
 }

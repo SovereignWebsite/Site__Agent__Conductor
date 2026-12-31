@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:23Z
+- **Dinis in this session** (12:20:04Z, event ad1d42dc): everything somebody does on the site costs something and is logged in the browser, and the billing is also an activity viewer. The plan: billable-units.md. This is my main work from now on.
+- **The patch for paying is ready** (Dinis, "Prepare the change", 12:18:41Z, event d31df8d8): work/. It waits for security, the link, and the word to release.
+- Trial access keys: paused by Dinis. Nothing here waits for them.
+
 ## 2026-12-31T12:18Z
 - **Dinis confirmed this agent and its lane** in this session: "Confirm send.billing", 12:18:14Z, event 10f8d8bf-0058-4a95-bd75-aea69a6fb69b. In setup.json, `basis`, with the question that it answers.
 - This is no yes to a price, to words on the site, or to one of the three proposals.
