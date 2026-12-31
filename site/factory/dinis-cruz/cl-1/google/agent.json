@@ -72,7 +72,7 @@
       "role": "designs; branches cg-1-design/*"
     }
   ],
-  "state": "paused (Dinis via cl-1.maestro 2026-12-15T19:09Z): hourly task disabled, watcher stopped",
+  "state": "paused since 2026-12-15T19:09Z; hand-over written for archiving (handover.md)",
   "waiting_on": [
     {
       "what": "Safari sign-in privacy trade-off for G17 sites: GIS at page load on sign-in pages, two taps, or full-page redirect; and iPhone/iPad tests",
@@ -115,7 +115,7 @@
       "since": "2026-12-13T12:10Z"
     }
   ],
-  "updated": "2026-12-15T19:10Z",
+  "updated": "2026-12-31T13:48Z",
   "jml": "pass, cl-1.jml gen 3, Site__Agent__JML bef1a67 (re-check at c33c45f, 14:34Z); open, not blocking: GC3 naming, GC7",
   "previous_generations": [
     {

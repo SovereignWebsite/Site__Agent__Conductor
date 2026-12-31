@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits. get_session at 2026-12-11T14:24Z: used_tokens 0 as reported (not yet counted), cost_usd not reported.
 
+## 2026-12-31T13:48Z
+- For archiving (Dinis via cl-1.maestro, 31 Dec): handover.md written. Vaults: none. Only key material is this session's own signing key (ends with the session). Nothing unpushed.
+- 29 Dec: cl-1.maestro's Drive-scope ask about the health check redirected (site is the health cell's, now on cl-8); nothing changed.
+
 ## 2026-12-15T19:10Z
 - PAUSED. cl-1.maestro 19:09Z, on Dinis's word in its session ("pause those sessions and also pause the refresh for now"): my hourly task (trig_01T2znVpCkt4pn4pmGwHCp4z) is disabled (checked: enabled false) and the watcher is stopped. Do not re-arm either; no new generations; compact if needed; message cl-1.maestro only what needs Dinis.
 - Before the pause (18:10Z wake): context 660k; no PRs; ChatGPT CG-20261215-1 (skeleton models for Site__Health__Skeleton) routed to the health cell; Note-CL-17 relayed cl-1.health.conductor gen 2's terms (AgileCell__Platform__Google 0a70e80); the health cell now keeps its own ChatGPT notes (Site__Health__Skeleton docs/to-cg-1.md).
