@@ -144,8 +144,8 @@
   "role_file": "role.md",
   "licence": {
     "file": "licence/licence.json",
-    "commit": "cc30af6 (Site__Agent__Maestro__Claude__1), amended from 3898b41",
-    "state": "licensed with conditions, 2026-12-31T12:16Z; amended with the repositories condition, 2026-12-31T13:36Z"
+    "commit": "935cae6 (Site__Agent__Maestro__Claude__1), amended from cc30af6 and 3898b41",
+    "state": "licensed with conditions, 2026-12-31T12:16Z; amended with the repositories condition, 13:36Z, and as keeper of the platform site, part (a), 14:00Z"
   },
   "secrets_incidents": [],
   "key_exposures": [],
