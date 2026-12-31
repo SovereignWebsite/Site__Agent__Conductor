@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T13:42Z
+- **0087:** the memory of the good tests is measured. test_places was too near to the stop at 3 GB of 0082; it needs 0.4 GB now.
+
 ## 2026-12-31T13:37Z
 - **The browser tests with the policy as it is published:** the whole set ran once. No new fault of a page. Found: four checks of /open/ were green whatever the page did, because their question was always refused; they ask honestly now, and the page does it right. The patch runs again on send-275-join 20ef4016 before it goes to cl-1.security.semgrep.
 - **Repositories:** cl-1.infra makes and changes them, nobody else, also when Dinis says yes elsewhere (cl-1.maestro).

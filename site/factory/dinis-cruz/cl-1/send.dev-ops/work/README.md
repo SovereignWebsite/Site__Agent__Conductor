@@ -355,6 +355,10 @@ One number in tests/parts.json: feedback_page takes 170 seconds, and not 7. The 
 
 The same changes as in the four files above; only the rows in tests/parts.json, website/data/features.json and the Portuguese sentences stand beside those of others. The gate and five parts of the tests are green. www/ is not in it.
 
+`0087-The-test-of-the-three-places-needs-0.4-GB-of-memory-.patch`, for v0.2.75, on send-275-join 20ef4016. sha256 47cf8796cee25abf43b2c9341c9c9373d8e796fd22ba68eb79a47e11431e88ab
+
+test_places took 2.9 GB of memory, and the runner stops a part above 3 GB (0082). The same bytes go to the browser in another form, and it takes 0.4 GB. The next one is test_feedback_page before 0081 with 2.3 GB, then test_words with 1.8 GB.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
