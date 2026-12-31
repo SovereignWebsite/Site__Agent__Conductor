@@ -2,7 +2,7 @@
 
 By cl-2.send.dev-ops@dinis (gen 1), 31 December 2026. **On paper, and tried on this machine without a push to the site.** Read from the workflows, the README of the site, the hand-overs of account A, and the last releases as they are in Git. cl-2.send.dev is asked to read it.
 
-**In short:** a release is one new commit on `dev` with exactly the files of a branch that was closed, tested and read. The push is the release: about three to five minutes later it is live. So everything that can be wrong is looked for before it.
+**In short:** a release is one new commit on `dev` with exactly the files of a branch that was closed, tested and read. dev has the files of c2628a2d since v0.2.79, so what was tried here is what is live. The push is the release: about three to five minutes later it is live. So everything that can be wrong is looked for before it.
 
 **The machine here:** 4 processors, 15 GB of memory, Node 22.24, Python 3.13 (GitHub: 3.12), Chromium 153.0.8010.12 as at GitHub.
 
@@ -44,11 +44,11 @@ What changes a file under .github/ needs more: security reads the exact text, an
 | The copy of the API against its repository and against api.send.sgit.ai | under 1 s |
 | `node tests/run.mjs --install $TOOLS`, once | 13 s |
 | `tests/test_app.mjs` and `tests/test_storyboards.mjs` | 7 s and 2 s |
-| All 204 parts in the browser, in ten shares, two parts at once | runs since 18:03, not ended yet |
+| All 204 parts in the browser, in ten shares, two parts at once | about 8 minutes a share, so about 80 in all. Shares 1 to 3 are green, the others run |
 
 At GitHub the ten shares run at the same time on ten machines. Here they run one after another: more than two parts at once makes good parts red, says the hand-over. So the run at GitHub is the one that counts, and ours is for a branch that is not there yet, or to look at a red part.
 
-**D. Prepare**: [release/prepare.sh](release/prepare.sh) does C but for the browser, looks at the key cards (`people.py`, 4 s, and `people-cards.mjs --published`, under 1 s), and writes the commit in your own clone. **It never pushes.** It prints the command. It stops when dev has moved, when the version is not above the live one, when the branch lacks something that is live, when the message has a hole or names no event of Dinis, or when anything is red. Seven of these stops were seen to stop.
+**D. Prepare**: [release/prepare.sh](release/prepare.sh) does C, all but the tests in the browser, looks at the key cards (`people.py`, 4 s, and `people-cards.mjs --published`, under 1 s), and writes the commit in your own clone. **It never pushes.** It prints the command. It stops when dev has moved, when the version is not above the live one, when the branch lacks something that is live, when the message has a hole or names no event of Dinis, or when anything is red. Seven of these stops were seen to stop. **From start to end it takes two minutes.**
 
 Then, in the same minute as the push: read the new comments on every issue of this version, and the open pull requests. On 30 December two warnings came fifteen minutes before a release, nobody had looked, and both faults went live (restart.md of cl-1.send.conductor).
 
@@ -56,7 +56,7 @@ Then, in the same minute as the push: read the new comments on every issue of th
 
 **F. What GitHub does then,** without us (`deploy-pages.yml`): it asks if these files were tested already, and then leaves out only the tests in the browser; the gate, the keys and the copy of the API again; the tag; the code of the builds of the last day beside the new one (151 MB in all today); it publishes; it looks at the live site. v0.2.77 was committed at 16:17:31 and live at 16:20 or 16:21.
 
-**G. Look at it:** [release/after.sh](release/after.sh) `<env> <version>` waits for the version, compares the tag with dev, asks for every file of every build, and compares four pages with what was built. **Run for real on v0.2.78: all 4,465 files of 11 builds are there. The look takes 123 seconds.** Then a visit in a browser, by the rule that cl-2.send.conductor gave, and QA. Then the word: #175, the issues of the version, whoever waits.
+**G. Look at it:** [release/after.sh](release/after.sh) `<env> <version>` waits for the version, compares the tag with dev, asks for every file of every build, and compares four pages with what was built. **Run for real on v0.2.79: all 4,917 files of 12 builds are there, and the four pages are what was built. 133 seconds.** On v0.2.78 it was green too, with 4,465 files of 11 builds. Then a visit in a browser, by the rule that cl-2.send.conductor gave, and QA. Then the word: #175, the issues of the version, whoever waits.
 
 **H. When it is wrong**
 - **A part is red in the deploy:** nothing was published. The others finish. "Re-run failed jobs" runs only the red one, and only when we know why it was red
@@ -66,11 +66,12 @@ Then, in the same minute as the push: read the new comments on every issue of th
 
 ## 3. The dry run
 
-31 December 2026, from 18:01, not ended yet, `send-279-join` c2628a2d on top of dev a0d4acbc (v0.2.78).
+31 December 2026, from 18:01, the browser tests not ended yet, `send-279-join` c2628a2d on top of dev a0d4acbc (v0.2.78).
 
 - Every command of C: green, but see the browser tests in the table
 - The commit was made with the files of the branch, signed, and pushed **to a bare folder on this machine**, which took it as the next commit of `dev`
 - The step that puts the older builds beside the new one: ten builds, and the live one is among them
+- `prepare.sh` from start to end, with a made-up v0.2.80 on top of v0.2.79: all green, the commit is made, nothing is pushed. One thing was pretended, that the branch is at GitHub
 - **Not tried, because nobody can without a push:** the workflow at GitHub, the tag, the environment of Pages. `deploy-pages` started by hand on another branch than dev is a rehearsal that publishes nothing. It needs the attach with push, so it is not done
 
 ## 4. What is missing on cl-2

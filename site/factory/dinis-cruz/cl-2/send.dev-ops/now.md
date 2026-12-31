@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:28Z
+- **v0.2.79 is live, and looked at:** all 4,917 files of 12 builds are there, and four pages are byte for byte what was built
+- **The way of a release** is tried here from start to end, but for what only GitHub can do: [work/release.md](work/release.md). v0.2.80 is made on cl-2 (the plan is on #713): cl-2.send.dev joins, I look at the build and at the live files afterwards
+- **The browser tests of what is live:** app, storyboards and three of ten shares are green, the others run
+- **Handed over:** one file, sealed for b.maestro
+- **The context was compacted** at about 18:15Z (357,297 of 400,000 tokens before)
+- **Next:** the end of the browser tests; #845 on the live pages when the machine is free; #1108
+
 ## 2026-12-31T18:06Z
 - **Set up:** key 3bf0282c2, this area. Issues__Send is attached; the site and its two API repositories are read only
 - **The hand-over is checked line by line:** [taking-over.md](taking-over.md). 0093 to 0097 are not in v0.2.78, they come with v0.2.79. Two tasks had no issue, and stand on #1108 now

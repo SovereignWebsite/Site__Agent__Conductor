@@ -13,11 +13,11 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.dev-ops.json", "commit": "3bf0282c2", "signing_fingerprint": "sha256:87fb807ad775155d", "note": "A session key: it ends with this session." },
-  "state": "Set up. The hand-over is checked. The way of a release is being tried on this machine, with nothing pushed",
+  "state": "The way of a release is tried here from start to end, with nothing pushed. v0.2.79 looked at live. The browser tests go on",
   "waiting_on": [
     { "what": "a licence, before any push to the site", "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor", "since": "2026-12-31T18:04Z" },
     { "what": "a recording of a page that is slow, from the Timeline (#845)", "who": "Dinis Cruz", "since": "2026-12-29T15:21Z" }
   ],
   "licence": null,
-  "updated": "2026-12-31T18:04Z"
+  "updated": "2026-12-31T18:28Z"
 }
