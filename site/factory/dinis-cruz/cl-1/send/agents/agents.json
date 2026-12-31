@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T12:18Z",
+ "checked_at": "2026-12-31T12:54Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -64,7 +64,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "send-274-panel-2 32fa17b46 with security for v0.2.74; #977 for v0.2.75; contacts helper next",
+     "now": "send-274-panel-2: QA 0007 repaired (join draft, the further state wins), suites running; then head to security, QA, conductor",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -92,7 +92,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-31 12:13 UTC"
+     "updated": "2026-12-31T12:27Z"
     },
     {
      "name": "cl-1.send.design",
@@ -106,20 +106,12 @@
        "since": "2026-12-31T11:48Z"
       },
       {
-       "what": "the £5 payment link from Stripe, for \"Pay £5\"",
-       "since": "2026-12-30T11:38Z"
-      },
-      {
        "what": "a yes to the page that shows what is inside a picture (977)",
        "since": "2026-12-30T18:09Z"
       },
       {
-       "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
-       "since": "2026-12-30T16:10Z"
-      },
-      {
-       "what": "a yes to the drawings: sending a file (936), your files (510)",
-       "since": "2026-12-30T11:12Z"
+       "what": "a yes to the top bar for the demo and skill sites (941)",
+       "since": "2026-12-30T11:47Z"
       }
      ],
      "done": [
@@ -149,15 +141,19 @@
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
       }
      ],
-     "updated": "2026-12-31T11:48Z"
+     "updated": "2026-12-31T12:45Z"
     },
     {
      "name": "cl-1.send.drive",
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "Two pieces are built and wait for their release: what you used and what is left, and a language of its own for each persona.",
+     "now": "Two pieces wait for their release. A plan is written for Google's hidden folder, a page that shows what is in your Drive, and Ask Send reading it.",
      "waits_for_dinis": [
+      {
+       "what": "May I build the page that shows what is in your Google Drive, first the visible files? My advice: yes",
+       "since": "2026-12-31T12:36Z"
+      },
       {
        "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
        "since": "2026-12-30T18:51Z"
@@ -173,10 +169,6 @@
       {
        "what": "May the security page name the two further sites that share the sign-in with Google? My advice: yes",
        "since": "2026-12-30T11:55Z"
-      },
-      {
-       "what": "His try of one persona on two devices",
-       "since": "2026-12-29T22:42Z"
       }
      ],
      "done": [
@@ -206,7 +198,7 @@
        "url": "https://send.sgit.ai/login/drive/"
       }
      ],
-     "updated": "2026-12-31T12:12Z"
+     "updated": "2026-12-31T12:36Z"
     },
     {
      "name": "cl-1.send.dev-ops",
@@ -362,22 +354,14 @@
      "state": "waits",
      "note": "The control key",
      "session": "session_018yvwtLnatUnns3wJYjebLG",
-     "now": "lane confirmed by Dinis; tools ready; waits for a narrower control key; nothing read or changed on the service",
+     "now": "paused by Dinis (event b6868659-888c-4fff-95c4-266cafcbdfe8): the work on live and trial access keys. No control key, no key made, nothing changed on the service",
      "waits_for_dinis": [
       {
-       "what": "Dinis passes the package to the SG/Send team, who own the service; they test and release it, and send back the ten points",
-       "since": "2026-12-31T12:15Z"
-      },
-      {
-       "what": "a first batch of access keys as pictures (proposal: 10 with 5 uses each, 30 days, at most 50 transfers)",
-       "since": "2026-12-23T23:41Z"
-      },
-      {
-       "what": "the number of free transfers for each day",
-       "since": "2026-12-23T15:14Z"
+       "what": "Dinis's word to take up the paused work again. Nothing is asked of Dinis or anybody until then",
+       "since": "2026-12-31T12:16Z"
       }
      ],
-     "updated": "2026-12-31T12:15Z"
+     "updated": "2026-12-31T12:18Z"
     },
     {
      "name": "cl-1.send.pm",
@@ -435,6 +419,10 @@
       {
        "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
        "since": "2026-12-30T14:15Z"
+      },
+      {
+       "what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it",
+       "since": "2026-12-31T12:34Z"
       }
      ],
      "done": [
@@ -464,84 +452,66 @@
        "url": "https://tool.sovereignweb.site/"
       }
      ],
-     "updated": "2026-12-31T12:15Z"
+     "updated": "2026-12-31T12:34Z"
     },
     {
      "name": "cl-1.send.feedback",
      "does": "Owns Messages: what you write on the site reaches the right agent, and is answered",
      "state": "works",
      "session": "session_018yvwtPekBiVLhFwziemrVx",
-     "now": "Security said yes to the plan and the draft as a direction. Waits for the licence, and for the head of send-274-panel",
-     "updated": "2026-12-31T12:00Z"
+     "now": "\"To\", the step of a review and the watcher are drafts that pass their tests. Waits for the reading key, and for v0.2.74",
+     "updated": "2026-12-31T12:48Z"
     },
     {
      "name": "cl-1.send.qa",
      "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases",
      "state": "works",
      "session": "session_018yvwtPhzQaLzDAx8G4aRGe",
-     "now": "v0.2.74 tried on the branches: seven findings, seven tests handed in. Waits for the joined commit",
-     "updated": "2026-12-31T12:16Z"
+     "now": "v0.2.74, head f3b8d69ed: yes. Waits for the release, then looks at it with the kept people",
+     "updated": "2026-12-31T12:52Z"
     },
     {
      "name": "cl-1.send.issues",
      "does": "How we work with issues, and the page to find and follow them",
      "state": "works",
      "session": "session_018yvwtPYf51HteSpfYgvV8d",
-     "now": "The lane is confirmed. A first issues page with live data is in view/, to go into the admin of Send",
-     "waits_for_dinis": [
-      {
-       "what": "Whether I may attach Issues__Send with push, first only to read issues and comments",
-       "since": "2026-12-31T11:58Z"
-      },
-      {
-       "what": "A yes to the issues page (view/), or what to change, so that it can go into the admin of Send",
-       "since": "2026-12-31T12:09Z"
-      }
-     ],
-     "updated": "2026-12-31T12:17Z"
+     "now": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75",
+     "updated": "2026-12-31T12:43Z"
     },
     {
      "name": "cl-1.send.openrouter",
      "does": "OpenRouter for all our sites: signing in, keys, models and what they cost",
      "state": "works",
      "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-     "now": "Keys for OpenRouter that one makes and hands on: the core is drafted with tests, the plan is with Dinis",
+     "now": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security",
      "waits_for_dinis": [
       {
-       "what": "which key I may use, and for what. Until then nothing that costs money",
-       "since": "2026-12-31T11:56Z"
-      },
-      {
-       "what": "the plan for keys: only inside a team first, or ask OpenRouter first",
-       "since": "2026-12-31T12:02Z"
-      },
-      {
-       "what": "an address of its own for the page to sign in and chat (security asks for it): a repository and a DNS record",
-       "since": "2026-12-31T12:10Z"
+       "what": "may pictures use models whose maker can keep the request",
+       "since": "2026-12-31T12:32Z"
       }
      ],
-     "updated": "2026-12-31T12:10Z"
+     "updated": "2026-12-31T12:39Z"
     },
     {
      "name": "cl-1.send.billing",
      "does": "Our own billing: the £5.00 at the top, the prices, and how one pays",
      "state": "works",
      "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-     "now": "Key and area pushed; the page Our billing today and three proposals",
+     "now": "Billable units: everything costs something, one log, and an activity viewer (Dinis). The patch for paying is ready",
      "waits_for_dinis": [
       {
-       "what": "the payment link at Stripe (its public address only), whether opening a page costs 1p, a few words beside £5.00",
+       "what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00",
        "since": "2026-12-31T12:13Z"
       }
      ],
-     "updated": "2026-12-31T12:17Z"
+     "updated": "2026-12-31T12:23Z"
     },
     {
      "name": "cl-1.send.skill",
      "does": "The skills that a person gives to their own agent, and the pages that agents read",
      "state": "works",
      "session": "session_018yvwtQXVACgm5564kVGgks",
-     "now": "The kit Send as Picture is ready, and its first push waits for Dinis. Five patches for Send v0.2.75 are handed over, and Use Send 0.3.0 waits for a reading by security.",
+     "now": "The kit Send as Picture is ready, and its first push waits for Dinis. Security says yes to Use Send 0.3.1, which is handed over for Send v0.2.75.",
      "waits_for_dinis": [
       {
        "what": "the yes to the first push of the kit Send as Picture, which also publishes its page",
@@ -553,6 +523,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T12:30Z",
+       "text": "Use Send as a zip for the page Skills of Send, handed over as a patch. A sixth agent tried it with the words of that page",
+       "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.skill/work/use-send-trials.md"
+      },
       {
        "when": "2026-12-31T12:02Z",
        "text": "A test for Send: made on the page, by our program or from our description, and opened by each of the three. It found one thing that no page said, and all 36 cells open now",
@@ -572,14 +547,9 @@
        "when": "2026-12-30T11:30Z",
        "text": "The kit's page is ready for send-as-picture.skill.send.sgit.ai, and security says yes to the first push",
        "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dev/site/factory/dinis-cruz/cl-1/send.skill/work/send-as-picture"
-      },
-      {
-       "when": "2026-12-29T21:50Z",
-       "text": "A review of the article Seven circles, on what the other tools do for agents: eight findings",
-       "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.skill/work/send-882/review.md"
       }
      ],
-     "updated": "2026-12-31T12:16Z"
+     "updated": "2026-12-31T12:37Z"
     }
    ]
   },

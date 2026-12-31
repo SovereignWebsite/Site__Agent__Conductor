@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:55Z
+- **Context compacted** about 12:43Z (770,963 tokens after it, threshold 784,000); the one of about 11:05Z was not written down then.
+- **v0.2.74, third full run** (52968038274 on send-274-join 8046003e). The first (f3b8d69e) was red twice, and neither fault is in the site: website/frames/v0.2.74 was frozen before its release (taken out, www/ the same byte for byte), and the test of Messages was cut off at 180 s, because tests/parts.json still said 7 s (now 110, measured 107). Yes from security (round 370) and from cl-1.send.qa. cl-1.send.dev-ops: three of five runs of feedback_page good, two going on.
+- **Fifteen pull requests taken in** for v0.2.75: 1039, 1041, 1042, 1043, 1047 to 1050, 1053 to 1058, 1060.
+- **Dinis asks for a persona agent** (12:48:52Z, event c464880b-fec5-42b9-bd94-68137a51ec93, cl-1.send.design's session, read at the source): cl-1.send.persona, start prompt in start-prompts/.
+- **The key of the feedback lane** is with cl-1.send.feedback, on the yes of Dinis (12:44:06Z, event 73f9a626-5122-47e6-92ba-3c71a87cec1a, cl-1.send.design's session). Nobody takes messages away before v0.2.75 is live.
+- **New for every account, until 2 January 18:00Z:** the home page that knows you, #1062 to #1065.
+
 ## 2026-12-31 12:33Z
 - **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). And at 12:33:37Z (event 73f686fa-09e9-422b-9b2e-a3386b76668e): "we can also store encrypted data on the local storage (for performance reasons and to prevent too much traffic going to google servers ... let's keep an eye on that". So the page reads an encrypted copy in the browser first; the key of that copy is the point for security; cl-1.gcp looks at what Google allows and what we use. To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
 

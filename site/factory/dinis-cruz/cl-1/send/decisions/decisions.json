@@ -1,23 +1,8 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-31T11:40Z",
+ "checked_at": "2026-12-31T12:54Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "title": "Hand the key of the feedback lane to cl-1.send.feedback?",
-   "context": [
-    "You named cl-1.send.feedback as the owner, its licence is signed, and security has agreed.",
-    "The key is encrypted for that agent alone. The permission check of the session stopped this step, so it needs your word there."
-   ],
-   "why": "The check asks for your word, in that session.",
-   "unlocks": "Messages with \"To: the conductor\": it works already with made-up people.",
-   "say": "Yes, make the closed copy for cl-1.send.feedback.",
-   "issues": [
-    963
-   ]
-  },
   {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
@@ -324,6 +309,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "when": "2026-12-31 12:44 UTC",
+   "text": "The reading key of the feedback lane goes to cl-1.send.feedback, encrypted for it, with a copy for cl-1.maestro. Done."
+  },
   {
    "agent": "cl-1.send.feedback",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
