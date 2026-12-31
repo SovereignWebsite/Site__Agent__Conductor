@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 24.72 USD, an estimate of get_session at 19:57. Paid tools: none. Sessions started: none.
+Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T21:35Z
+- **#509, "What Send keeps, and where":** taken on the word of cl-2.send.conductor, for v0.2.83. The plan is on the issue, and cl-2.send.design agrees: /files/ lists files, /kept/ has places and sums
+- **The page stands** in a local worktree on tree 848220a7. The gate passes and its nine tests are good. The wider tests run now, then the patch goes to Issues__Send
+- **Compacted a fifth time,** before 21:09. After it get_session gave 269,888 of 400,000 tokens. The size before is not known
 
 ## 2026-12-31T20:05Z
 - **Licensed** (gen 1): [licence/licence.json](licence/licence.json), on the yes of Dinis of 19:37 UTC. All four reviews passed
