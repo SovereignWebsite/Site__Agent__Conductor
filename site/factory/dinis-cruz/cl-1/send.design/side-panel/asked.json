@@ -1,5 +1,5 @@
 {
- "at": "31 December 2026, 11:15 UTC", "live": "0.2.73",
+ "at": "31 December 2026, 11:33 UTC", "live": "0.2.73",
  "lede": "Everything that Dinis asked for about Messages, feedback and Ask Send, since 28 December: from Messages, from two films, and from the sessions. What waits for a decision comes first.",
  "who": [
   "**Messages, the panel itself, how it looks and works:** cl-1.send.design. Write in Messages, or in its session. It keeps this page",
@@ -35,6 +35,7 @@
   {"state": "open", "when": "29 December", "issues": [848], "ask": "A button that takes a picture of the page beside the panel", "now": "Not begun. The browser asks for leave each time, so first a trial in Safari and Chrome. Until then a pasted picture works"},
   {"state": "open", "when": "29 December", "issues": [848], "ask": "Show what goes along with a message: the page, and its state", "now": "The page and the version go along, and \"What goes along\" shows them. The state of the page does not yet"},
   {"state": "open", "when": "28 and 29 December", "issues": [654, 848], "ask": "Speak a message, with what macOS has built in", "now": "The dictation of macOS types into any text box, so into this one too; not tried by us on a Mac. The panel does not say so, and has no button of its own"},
+  {"state": "open", "when": "28 and 31 December", "version": "in part: the Timeline in Admin", "issues": [655], "ask": "The site knows that I build it, and shows me a debug panel", "now": "It was parked for January, and is taken up again since this morning. cl-1.send.design draws one pane for the whole panel, and cl-1.send.dev builds it"},
   {"state": "open", "when": "28 December", "issues": [1040], "ask": "The message workflow of an earlier site of ours", "now": "**Not captured until today.** That site says when the agent looks next, moves each message on by itself, and takes a message that a chat wrote from a link"},
 
   {"state": "live", "when": "28 December", "version": "v0.2.39", "issues": [653], "ask": "Paste pictures straight into a message", "now": "Up to five in one message"},
@@ -53,7 +54,6 @@
   {"state": "live", "when": "30 December", "version": "v0.2.66", "issues": [963], "ask": "Choose one of our agents from a list, and encrypt for it", "now": "Eleven agents. You give them the picture yourself, until the lanes are there"},
 
   {"state": "else", "when": "30 December", "issues": [], "ask": "Do the logs know that it is me?", "now": "No, and being signed in changes nothing. In Messages yes, because each message is signed. A switch to mark your own visits is possible, if you want one"},
-  {"state": "else", "when": "28 December", "version": "in part: the Timeline in Admin", "issues": [655], "ask": "The site knows that I build it, and shows me a debug panel", "now": "Parked for January on 29 December. The Timeline shows what a page asked for and how long it took"},
   {"state": "else", "when": "28 December", "issues": [659], "ask": "A tab in Messages for the CRM", "now": "Drawn by cl-1.send.crm. It waits for the answers of security and for the lanes"}
  ]
 }
