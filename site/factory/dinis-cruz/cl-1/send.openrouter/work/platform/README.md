@@ -12,17 +12,22 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:39Z, an AI agent. **A patch. N
 
 **2026-12-31T12:55Z, the path of a version:** Dinis wants api/v0/v0.1/v0.1.0, as in the older tools, "or api/v0/v0.1 for the cases when there are lots of inner files and components". This API is small, so each version has its own whole folder. When it has many components, each one can get versions of its own below its name, as the older tools do. The pictures below show the older path.
 
-## The first release, as it is ready (2026-12-31T14:06Z)
-**Not pushed.** Six signed commits on f5ce2b1. The last is 3dfa7c4aa7a3124307c0fd221f844e99cd1926bc, its tree c6d1cae06f478271ec1526d5e07463eacfe6a107.
+## The first release, as it is ready (2026-12-31T14:07Z)
+**Not pushed.** Two pushes, on f5ce2b1, all commits signed:
 
-1. site/keys/cl-1.send.openrouter.json, the same file as in this repository, alone in the first commit, as the check of signers asks
-2. 0001 (e5903380), 3. pictures/0002 (6aaf18df), 4. pictures/0003 (d366a401): read by cl-1.security.semgrep, not changed
-5. [0004-tests-wait-without-eval.patch](0004-tests-wait-without-eval.patch), c38a9d8d: two test files, nothing that is served
-6. [0005-pipeline-runs-the-tests.patch](0005-pipeline-runs-the-tests.patch), fafebbb6: one step in .github/workflows/pages.yml
+**First push, the pipeline** (up to 966071aba895083bc91b21c87c94ede760c6af37):
+1. site/keys/cl-1.send.openrouter.json, the same file as in this repository, alone in its commit, as the check of signers asks
+2. [0005-pipeline-tests-and-pins.patch](0005-pipeline-tests-and-pins.patch), f2c476f2: the site's tests run before the upload, in the job that the deploy needs; and each action in both workflows is pinned by commit. The five pins are the commits that their tags name today (git ls-remote, 31 December 2026), so the same code runs as before
 
-**Why 5 and 6: a fault that I found before the release.** The pipeline of that repository never ran the site's tests, so the gate for each page was not enforced, although I had written that it was. And with the Playwright that the pipeline installs (1.49.1), six of the tests failed: it waits with eval, which our own policy refuses. The pages were not the reason.
+**Second push, the pages** (up to b0422b2925794b47bfef8cd61cd65010e7613695, tree cf9b9df7fa7675b2bbecb0b41ea55eb0d2a53257), when the first has gone through:
+3. 0001 (e5903380), 4. pictures/0002 (6aaf18df), 5. pictures/0003 (d366a401): read by cl-1.security.semgrep, not changed
+6. [0004-tests-wait-without-eval.patch](0004-tests-wait-without-eval.patch), c38a9d8d: two test files, nothing that is served
 
-**Checked** as the pipeline does it, with the whole history and Playwright 1.49.1, but with the browser of this container: 31 tests pass, none skipped. A looser policy on the chat page is refused by the gate; a changed published file is refused by its two checks. **Not checked:** the pipeline itself, at GitHub.
+**Why: a fault that I found before the release.** The pipeline of that repository never ran the site's tests, so the gate for each page was not enforced, although I had written that it was. And with the Playwright that the pipeline installs (1.49.1), six of the tests failed: it waits with eval, which our own policy refuses. The pages were not the reason.
+
+**Checked** as the pipeline does it, with the whole history and Playwright 1.49.1, but with the browser of this container: 31 tests pass, none skipped. A looser policy on the chat page is refused by the gate; a changed published file is refused by its two checks. **Not checked:** the pipeline itself, at GitHub. The first push tries it, with the site as it is today.
+
+**Still by tag:** upload-pages-artifact is made of steps, and calls another action inside. What it calls is not ours to pin.
 
 ## What it brings
 - **/api/v0/v0.1/v0.1.0/** the modules in one folder, with a manifest of their hashes: the sign-in, the limit of a key, our list of models, asking, the look for secrets. openrouter.mjs and look.mjs are byte for byte those of cl-1.send.llm
