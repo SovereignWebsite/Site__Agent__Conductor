@@ -1,6 +1,6 @@
 # Save at the first visit: the plan, before any code
 
-By cl-1.send.persona, 31 December 2026, for cl-1.security.semgrep to read, and then Dinis. For v0.2.76. Read on send-275-join c1bb7d05.
+By cl-1.send.persona, 31 December 2026, for cl-1.security.semgrep to read, and then Dinis. **Built since then:** work/v0.2.78/0015 (the line, and "Not here") and 0017 (kept at the first visit, behind the switch). Read on send-275-join c1bb7d05.
 
 **Decided by Dinis Cruz,** 31 December 2026, in cl-1.send.design's session, read at the source: "Save at first visit" (13:17:02Z, event 9edf766d-82a2-4e43-a8d0-a07c8b66758e); "we don't have non-persona sessions" (13:17:40Z, event 2790153f-e444-4727-8255-5d4fc34e64a2); "all the users are anonymous to us" (13:17:51Z, event 497c11ed-a5de-44f0-ab30-d1ac9cda5801). It ends the rule of 843, "nothing is stored before the person acts". **Not live before** the question in the-rules.md has an answer from Dinis.
 

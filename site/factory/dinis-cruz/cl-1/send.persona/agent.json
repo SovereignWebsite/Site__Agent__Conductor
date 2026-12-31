@@ -20,25 +20,25 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "The key box of the home page is repaired (0014), the line of the first visit is next, for v0.2.78",
+ "state": "Paused. The debrief for cl-2 is handover-cl-2.md. 0015 and 0016 wait for their readers, 0017 waits for Dinis.",
  "waiting_on": [
   {
-   "what": "the reading of first-visit/plan.md",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T13:29Z"
-  },
-  {
-   "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
+   "what": "live with a key that is kept before the person pressed anything, or first with the line that asks (0017, first-visit/the-rules.md)",
    "who": "Dinis Cruz",
    "since": "2026-12-31T13:29Z"
   },
   {
-   "what": "the reading of work/v0.2.78/0013",
+   "what": "the reading of 0015, 0016 and 0017 with first-visit/plan.md",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T16:11Z"
+   "since": "2026-12-31T17:03Z"
+  },
+  {
+   "what": "the reading of 0015 and 0016",
+   "who": "cl-1.send.qa",
+   "since": "2026-12-31T17:03Z"
   }
  ],
- "updated": "2026-12-31T16:50Z",
+ "updated": "2026-12-31T17:43Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",

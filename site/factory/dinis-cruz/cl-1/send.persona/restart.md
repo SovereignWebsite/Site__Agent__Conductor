@@ -5,11 +5,12 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules, so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- **"Save at first visit"** (Dinis, event 9edf766d): first-visit/plan.md is with security, first-visit/the-rules.md is the question for Dinis. No code before security, nothing live before Dinis.
+- **Paused since 31 December 2026.** The work goes to cl-2: handover-cl-2.md. Nothing new here without a yes of Dinis.
+- **"Save at first visit"** (Dinis, events 9edf766d and 5259f710): built as work/v0.2.78/0017, with first-visit/plan.md; the question of the law (first-visit/the-rules.md) is with Dinis by cl-1.send.conductor. Nothing of it live before the answer.
 - Licensed: licence/licence.json. A `Licence:` trailer on every commit. Pull requests on Issues__Send only after a yes of Dinis in this session.
 - The border with cl-1.send.dev is agreed: border.md. "A persona today" (today/index.html) has three proposals: Dinis chooses.
 - The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
-- v0.2.77: work/v0.2.77/. v0.2.78: work/v0.2.78/0013, the key box of the home page (your-key.mjs); cl-1.send.design builds the page around it on send-design-278-home. Next: the line of the first visit with its switch, and the list of what is closed with "the newest key".
+- v0.2.78: work/v0.2.78/README.md has the state of each patch, 0013 to 0017. Next: the list of what is closed with "the newest key".
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

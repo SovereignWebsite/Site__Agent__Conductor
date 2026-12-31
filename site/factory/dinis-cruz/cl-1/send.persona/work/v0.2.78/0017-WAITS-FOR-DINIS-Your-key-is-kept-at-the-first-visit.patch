@@ -1,0 +1,390 @@
+From 71ff1d4795fd3c0e87421c70277355d1169b20f2 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:58:20 +0000
+Subject: [PATCH] Your key is kept at the first visit, and the line says so:
+ one press on "Not here" deletes it (#1064)
+
+NOT TO BE JOINED before Dinis Cruz has answered the question about the law (first-visit/the-rules.md of cl-1.send.persona): keeping something in the browser of a person in the EU who pressed nothing may need their consent.
+
+Dinis Cruz, 31 December 2026: "Save at first visit" (event 9edf766d-82a2-4e43-a8d0-a07c8b66758e); "we want the key to be created as soon as the user lands" (event 5259f710-153b-8e6a-b7f7-b0ca10bb4aec). It ends the rule that nothing is stored before the person acts (#843), and turns the tests of that round. One switch, KEEP_AT_FIRST_VISIT.
+
+The line says it on each page of that tab until it is closed. A browser that sends Do Not Track or Global Privacy Control is asked first, as before; so are Keys, whose page is drawn by then, and a page where the person has pressed something already. Robots, /open/, /secret/ and the closed pages get none, as before. The browser is not asked to keep its storage for good at a first visit. A page that another tab was faster than takes up that persona. What this site counts says what is kept, for how long and how to delete it; nothing of it is in any request (tested).
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/browser.mjs                      |  2 +
+ tests/test_first_persona.mjs           | 27 +++++++++--
+ tests/test_obs.mjs                     |  2 +-
+ tests/test_your_key.mjs                | 14 ++++--
+ website/assets/app/device.js           |  3 +-
+ website/assets/app/first-persona.mjs   | 66 +++++++++++++++++---------
+ website/assets/app/keystore.js         |  4 +-
+ website/assets/nav.js                  |  4 +-
+ website/data/features.json             |  2 +-
+ website/lang/pt/keys-device.json       |  3 +-
+ website/pages/about/privacy/index.html |  9 ++++
+ 11 files changed, 100 insertions(+), 36 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 5e2a9a10..d4cc5166 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -161,6 +161,8 @@ export async function noFault(page, name, rules) {
+  *  noteBlobs before the page is opened: it writes down what the page gives an address, and what it takes back. */
+ export const noteBlobs = v => v.context.addInitScript(() => { const give = URL.createObjectURL, take = URL.revokeObjectURL, all = window.blobs = new Set(); URL.createObjectURL = x => { const u = give.call(URL, x); all.add(u); return u }; URL.revokeObjectURL = u => { all.delete(u); return take.call(URL, u) } })
+ export const held = (page, urls) => page.evaluate(all => all.map(u => window.blobs.has(u) ? 'there' : 'gone'), urls)
++/** Playwright's own looks at a page count as a press of the person (userActivation): here only a real press does. */
++export const pressesOnly = context => context.addInitScript(() => { let pressed = false; for (const on of ['pointerdown', 'keydown']) addEventListener(on, e => { if (e.isTrusted) pressed = true }, true); if (globalThis.UserActivation) Object.defineProperty(UserActivation.prototype, 'hasBeenActive', { get: () => pressed, configurable: true }) })
+ /** Goes to a page as a new visit, also when only the part after # differs. */
+ export const go = async (page, to) => { await page.goto('about:blank').catch(e => { if (!/interrupted by another navigation/.test(e.message)) throw e }); await page.goto(to.startsWith('http') ? to : origin + to) }
+ /** /send/ when its code runs. */
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index dd2bc599..ac60c393 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -1,4 +1,4 @@
+-/* test_first_persona.mjs (Issues__Send #843): a persona with a key of its own from the first visit, kept only when the person first acts.
++/* test_first_persona.mjs (Issues__Send #843): a persona with a key of its own from the first visit, kept at once; or, in a browser that sends Global Privacy Control, when the person first acts.
+  *
+  *   node --test tests/test_first_persona.mjs
+  *
+@@ -7,9 +7,10 @@
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { pt } from './lang.mjs'
+-import { start, end, visitor, go, lockSecret, look, noFault, WAIT, keyFromBackup, saved } from './browser.mjs'
++import { origin, pressesOnly, start, end, visitor, go, lockSecret, look, noFault, WAIT, keyFromBackup, saved } from './browser.mjs'
+ 
+-const asTest = v => v.context.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.first.test', '1') } catch { /* none */ } })
++const byItself = async v => { await pressesOnly(v.context); await v.context.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.first.test', '1') } catch { /* none */ } }) }          // as most people come: kept at the first visit
++const asTest = async v => { await byItself(v); await v.context.addInitScript(() => Object.defineProperty(Navigator.prototype, 'globalPrivacyControl', { get: () => true, configurable: true })) }          // a browser that asks not to be followed: nothing is kept before the person acts
+ const offered = page => page.waitForFunction(() => globalThis.sendFirst?.pending, null, { timeout: WAIT })
+ const stored = page => page.evaluate(async () => ({ accounts: JSON.parse(localStorage.getItem('send.sgit.ai.accts') || '[]'), dbs: (await indexedDB.databases()).map(d => d.name).filter(n => n.startsWith('send.sgit.ai.keys')), ring: localStorage.getItem('send.sgit.ai.keyring.v1') }))
+ const keysOf = page => page.evaluate(async () => { await (await import('/assets/app/api.js')).loadApi(); return (await (await import('/assets/app/keystore.js')).myKeys.list()).map(k => ({ name: k.name, card: !!k.card, signs: !!k.signingKey, fp: k.fingerprint })) })
+@@ -58,6 +59,26 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         const w = await visitor({ viewport: { width: 320, height: 568 } }); await asTest(w); await go(w.page, '/pt/use-cases/'); await offered(w.page); assert.equal(await w.page.innerText('#first-line span'), pt('You have a key of your own. Keep it in this browser?')); await w.page.click('#first-keep'); await w.page.waitForSelector('#first-line[data-says=kept]'); await w.page.waitForFunction(([a, b]) => { const t = document.querySelector('#first-line span').innerText; return t.startsWith(a) && t.endsWith(b) }, pt('You are {} here. Your key is kept in this browser.', '|').split('|'), { timeout: WAIT }); await look(w.page, 'first-line-kept-320-pt'); assert.ok((await w.page.locator('#first-line').boundingBox()).height <= 88); await w.context.close()
+     })
+ 
++    test('kept at the first visit: the key is there, the line says so on each page of the tab until it is closed, the browser is not asked for anything, and nothing of it is in any request; one press deletes it', async () => {
++        const v = await visitor(); await byItself(v); await v.context.addInitScript(() => { globalThis.persisted = 0; if (navigator.storage) navigator.storage.persist = async () => { globalThis.persisted++; return false } }); const { page } = v, at = what => page.waitForSelector(`#first-line[data-says=${what}]`, { timeout: WAIT }), line = () => page.innerText('#first-line span')
++        await go(page, '/use-cases/'); await at('kept'); let s = await stored(page); assert.equal(s.accounts.length, 1); const { name, unnamed, ends } = s.accounts[0]; assert.deepEqual([unnamed, ends], [true, 'never']); assert.equal(await line(), `You are ${name} here. Your key is kept in this browser.`); assert.match(await page.innerText('a.nl.sign'), new RegExp(name)); assert.equal(await page.evaluate(() => persisted), 0, 'the browser puts no question of its own')
++        await go(page, '/learn/'); await at('kept'); assert.equal(await line(), `You are ${name} here. Your key is kept in this browser.`); await look(page, 'first-line-by-itself'); await go(page, '/keys/'); const keys = await keysOf(page); assert.deepEqual(keys.map(k => [k.name, k.card, k.signs]), [[name, true, true]]); assert.equal(await page.locator('#first-line').count(), 0)
++        const all = v.sent.join(' '); assert.ok(!all.includes(name) && !all.includes(encodeURIComponent(name)) && !all.includes(keys[0].fp) && !all.includes('PUBLIC KEY'), 'nothing of it in any request')
++        await go(page, '/learn/'); await at('kept'); await page.click('#first-close'); await go(page, '/use-cases/'); await page.waitForTimeout(2500); assert.equal(await page.locator('#first-line').count(), 0, 'closed'); assert.equal((await stored(page)).accounts.length, 1, 'the cross deletes nothing'); assert.deepEqual(v.faults, []); await v.context.close()
++        for (const [width, most] of [[390, 66], [320, 88]]) for (const to of ['/use-cases/', '/pt/use-cases/']) { const p = await visitor({ viewport: { width, height: 664 } }); await byItself(p); await go(p.page, to); await p.page.waitForSelector('#first-line[data-says=kept]', { timeout: WAIT }); await p.page.waitForTimeout(300); const { height } = await p.page.locator('#first-line').boundingBox(); assert.ok(height <= most, `${width} ${to}: ${height}, ${await p.page.innerText('#first-line')}`); await noFault(p.page, `kept-${width}`); await p.context.close() }
++        const w = await visitor(); await byItself(w); await go(w.page, '/use-cases/'); await w.page.waitForSelector('#first-line[data-says=kept]', { timeout: WAIT }); await go(w.page, '/learn/'); await w.page.click('#first-no'); await w.page.waitForSelector('#first-line[data-says=gone]', { timeout: WAIT }); assert.equal(w.asked, '', 'one press, also on the next page'); s = await stored(w.page); assert.deepEqual([s.accounts, s.dbs], [[], []]); await go(w.page, '/use-cases/'); await w.page.waitForTimeout(2500); assert.deepEqual((await stored(w.page)).accounts, []); await w.context.close()
++    })
++
++    test('kept at the first visit: ten tabs at once make one persona with one key; a page that was drawn before it takes it up at the first act; Keys, robots and a browser with no room are as before', async () => {
++        const v = await visitor(); await byItself(v); const tabs = await Promise.all(Array.from({ length: 10 }, () => v.context.newPage())); await Promise.all(tabs.map(t => t.goto(origin + '/use-cases/'))); await tabs[0].waitForFunction(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts') || '[]').length, null, { timeout: WAIT }); await tabs[0].waitForTimeout(5000)
++        const s = await stored(tabs[0]); assert.equal(s.accounts.length, 1); assert.equal(s.dbs.length, 1); for (const t of tabs) { assert.equal((await keysOf(t)).length, 1); assert.match(await t.innerText('a.nl.sign'), new RegExp(s.accounts[0].name), 'each tab is the same persona') } await v.context.close()
++        const w = await visitor(); await byItself(w); const { page } = w; await go(page, '/send/'); await page.waitForSelector('#first-line[data-says=kept]', { timeout: WAIT }); await lockSecret(page, 'a made-up secret'); const t = await stored(page); assert.equal(t.accounts.length, 1); assert.equal(t.ring, null, 'what was sent is with the persona, and not beside it'); assert.deepEqual(w.faults, []); await w.context.close()
++        const u = await visitor(); await byItself(u); const [one, two] = [u.page, await u.context.newPage()]; await Promise.all([one, two].map(p => p.goto(origin + '/send/'))); await Promise.all([one, two].map(p => p.waitForFunction(() => globalThis.sendFirst?.pending && document.querySelector('a.nl.sign').hasAttribute('data-identity'), null, { timeout: WAIT }))); for (const p of [one, two]) await lockSecret(p, 'a made-up secret'); const b = await stored(one); assert.equal(b.accounts.length, 1); assert.equal(b.ring, null, 'from either tab, it is with the persona'); await u.context.close()
++        const k = await visitor(); await byItself(k); await go(k.page, '/keys/'); await offered(k.page); assert.deepEqual((await stored(k.page)).accounts, []); await k.page.click('#make-key'); await k.page.waitForFunction(() => JSON.parse(localStorage.getItem('send.sgit.ai.accts') || '[]').length, null, { timeout: WAIT }); await k.page.waitForTimeout(1500); assert.equal((await keysOf(k.page)).length, 1); await k.context.close()
++        const r = await visitor(); await go(r.page, '/use-cases/'); await r.page.waitForTimeout(3000); assert.deepEqual((await stored(r.page)).accounts, [], 'a robot leaves nothing'); await r.context.close()
++        const f = await visitor(); await byItself(f); await f.context.addInitScript(() => { IDBObjectStore.prototype.put = function () { throw new Error('made up: no room') } }); await go(f.page, '/use-cases/'); await f.page.waitForSelector('#first-line[data-says=asks]', { timeout: WAIT }); assert.deepEqual((await stored(f.page)).accounts, [], 'no persona without its key'); await f.context.close()
++    })
++
+     test('sending is the first act: the persona that was shown is kept, with its key and card, and the bar names it', async () => {
+         const v = await visitor(); await asTest(v); const { page } = v
+         await go(page, '/send/'); await offered(page); const name = await page.evaluate(() => globalThis.sendFirst.name())
+diff --git a/tests/test_obs.mjs b/tests/test_obs.mjs
+index 0a1f9c9a..b564e48c 100644
+--- a/tests/test_obs.mjs
++++ b/tests/test_obs.mjs
+@@ -359,7 +359,7 @@ test('Remove everything with the counting on: the number goes, this page writes
+     assert.ok(await kept(page), 'a number for counting visits is kept, before')
+     await page.reload(); await settle(page); await page.click('#remove-all', { timeout: 10000 }); await page.click('#remove-yes', { timeout: 10000 }); await page.waitForSelector('#removed', { timeout: 10000 })
+     assert.equal(await page.innerText('#removed h1'), 'Everything is removed', await page.innerText('#removed'))
+-    assert.match(await page.innerText('#count-again'), /If you open a page of Send in this browser again, it gets a new random number for counting visits, and you can pause that on What this site counts\./)
++    assert.match(await page.innerText('#count-again'), /If you open a page of Send in this browser again, it gets a new random number for counting visits and a new key of its own\. You can pause the counting, and read about the key, on What this site counts\./)
+     assert.equal(await page.getAttribute('#count-again a', 'href'), '/about/privacy/')
+     await page.evaluate(() => window.SGObs.event('made-up-after'))          // a note after the removal goes without a number
+     await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))); await page.waitForTimeout(300)
+diff --git a/tests/test_your_key.mjs b/tests/test_your_key.mjs
+index 70f02856..0dffd91c 100644
+--- a/tests/test_your_key.mjs
++++ b/tests/test_your_key.mjs
+@@ -2,16 +2,18 @@
+  *   SEND_API=<checkout> node --test tests/test_your_key.mjs */
+ import { describe, test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+-import { start, end, visitor, go, says, saved, onClipboard, picture, WAIT } from './browser.mjs'
++import { pressesOnly, start, end, visitor, go, says, saved, onClipboard, picture, WAIT } from './browser.mjs'
+ import { pt } from './lang.mjs'
+ 
+ /** The place, with the ids of the page. When the home page has it itself, that one is used. */
+ const PLACE = [['img', { id: 'k-pic', alt: '', width: 320, height: 400 }], ['label', { for: 'k-name' }, 'Your name on it'], ['input', { id: 'k-name', maxlength: 40 }], ['a', { id: 'k-give', class: 'btn', href: '/keys/' }, 'Your key'], ['button', { type: 'button', id: 'k-beside' }, 'They are beside me'], ['button', { type: 'button', id: 'k-got' }, 'I got a key from somebody'], ['button', { type: 'button', id: 'k-no' }, 'I do not want it'], ['p', { id: 'k-says', role: 'status' }]]
+-const asTest = v => v.context.addInitScript(place => {
++/** A browser that asks not to be followed, where nothing is kept before the person acts; byItself: as most people come, kept at the first visit. */
++const asTest = async v => { await byItself(v); await v.context.addInitScript(() => Object.defineProperty(Navigator.prototype, 'globalPrivacyControl', { get: () => true, configurable: true })) }
++const byItself = async v => { await pressesOnly(v.context); await v.context.addInitScript(place => {
+     if (self.origin === 'null') return          // a sandboxed frame has no storage
+     try { localStorage.setItem('send.sgit.ai.first.test', '1') } catch { /* none */ }
+     if (/^(\/pt)?\/$/.test(location.pathname)) addEventListener('DOMContentLoaded', () => { if (document.getElementById('your-key')) return; const s = document.createElement('section'); s.id = 'your-key'; for (const [tag, set, text = ''] of place) { const e = document.createElement(tag); for (const [k, x] of Object.entries(set)) e.setAttribute(k, x); e.textContent = text; s.append(e) } document.querySelector('main').prepend(s); import('/assets/app/your-key.mjs') })
+-}, PLACE)
++}, PLACE) }
+ const ready = page => page.waitForSelector('#your-key[data-state=ready]', { timeout: WAIT }), name = page => page.inputValue('#k-name')
+ const kept = page => page.evaluate(async () => { const A = await import('/assets/app/accounts.mjs'), S = await import('/assets/app/identity-store.mjs'), a = A.current(), k = a ? await S.keysIn(a.keys) : []; return { personas: A.list().map(x => [x.name, !!x.unnamed]), keys: k.map(x => [x.name, x.card]), dbs: (await indexedDB.databases()).map(d => d.name).filter(n => n.startsWith('send.sgit.ai.keys')), no: localStorage.getItem('send.sgit.ai.first.no') } })
+ /** The card in a picture, as the page of whoever gets it reads it. */
+@@ -89,4 +91,10 @@ describe('the key on the home page (#1063)', { concurrency: 2 }, () => {
+         const w = await visitor(); await asTest(w); await go(w.page, '/404.html'); await w.page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.start('never', { name: 'No Key Made-Up' }))); await go(w.page, '/'); await state(w.page); await w.page.waitForTimeout(500); assert.deepEqual((await kept(w.page)).keys, [], 'none is made by a look'); assert.equal(await head(w.page), make); assert.equal(await w.page.innerText('#k-give'), 'Make my key'); await go(w.page, '/pt/'); await state(w.page); await says(w.page, '#your-key h2', new RegExp(`^${pt(make)}$`)); await w.page.click('#k-give'); await w.page.waitForURL('**/keys/', { timeout: WAIT }); await w.context.close()
+         const o = await visitor(); await go(o.page, '/404.html'); await o.page.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(); await (await import('/assets/app/swap.js')).mine(send, 'Before Made-Up', true) }); await asTest(o); await go(o.page, '/'); await state(o.page); assert.equal(await head(o.page), yours, 'a key from before, and no persona: it is on Keys'); await o.page.click('#k-give'); await o.page.waitForURL('**/keys/', { timeout: WAIT }); assert.deepEqual([...v.faults, ...w.faults, ...o.faults], []); await v.context.close(); await o.context.close()
+     })
++    test('kept at the first visit: the key that is shown is the one that is kept, a press gives it, and another name is on both', async () => {
++        const v = await visitor(phone); await byItself(v); await menu(v); const { page } = v; await go(page, '/'); await ready(page); const n = await name(page); let k = await kept(page); assert.deepEqual(k.personas, [[n, true]]); assert.equal(k.keys.length, 1); await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); let got = await inside(page, Buffer.from(await page.evaluate(() => gave[0].png), 'base64')); assert.deepEqual(k.keys, [[n, got.card]])
++        await page.fill('#k-name', 'Ana Made-Up'); await says(page, '#k-give', /^Give the key of Ana Made-Up$/); await page.click('#k-give'); await page.waitForFunction(() => gave.length === 2, null, { timeout: WAIT }); got = await inside(page, Buffer.from(await page.evaluate(() => gave[1].png), 'base64')); k = await kept(page); assert.deepEqual(k.keys, [['Ana Made-Up', got.card]]); assert.deepEqual(k.personas, [['Ana Made-Up', false]])
++        v.accept = false; await page.click('#k-no'); await page.waitForTimeout(400); assert.match(v.asked, /^Delete this key from this browser\?/, 'it was given: a question'); assert.deepEqual(v.faults, []); await v.context.close()
++        const w = await visitor(phone); await byItself(w); await go(w.page, '/'); await ready(w.page); await w.page.click('#k-no'); await says(w.page, '#k-says', /^Deleted\./); assert.equal(w.asked, '', 'nobody has it: one press'); assert.deepEqual((await kept(w.page)).personas, []); await w.context.close()
++    })
+ })
+diff --git a/website/assets/app/device.js b/website/assets/app/device.js
+index 07a8c250..01754bfc 100644
+--- a/website/assets/app/device.js
++++ b/website/assets/app/device.js
+@@ -83,7 +83,7 @@ export function thisDevice({ send, ring, box, counted, identity, tabOnly }) {
+         main.replaceChildren(h('div', { id: 'removed' }, title,
+             rest.length ? [h('p', { class: 'sg-danger' }, 'This browser did not let us remove all of it. Close every other tab of Send, load this page again, and try once more.'), h('ul', {}, rest.map(r => h('li', { class: 'mono' }, r)))]
+                 : h('p', { class: 'sg-lead' }, 'This browser keeps nothing of Send any more. We looked again to be sure.'),
+-            h('p', { id: 'count-again' }, 'If you open a page of Send in this browser again, it gets a new random number for counting visits, and you can pause that on ', h('a', { href: '/about/privacy/' }, 'What this site counts'), '.'),
++            h('p', { id: 'count-again' }, 'If you open a page of Send in this browser again, it gets a new random number for counting visits and a new key of its own. You can pause the counting, and read about the key, on ', h('a', { href: '/about/privacy/' }, 'What this site counts'), '.'),
+             h('h2', {}, 'What we cannot remove'),
+             h('ul', {}, h('li', {}, 'Files and pictures that you saved: look in the folder for downloads.'),
+                 h('li', {}, h('strong', {}, 'The history of this browser.'), ' A link to a file has its key in the address. Clear the history too, if somebody else can use this computer.'),
+@@ -118,6 +118,7 @@ function browserNotes(counted, identity, tabOnly) {
+         ['send.sgit.ai.acct.swept', 'Notice that a temporary persona was removed'],
+         ['send.sgit.ai.first.closed', 'The line about your key was closed in this tab'],
+         ['send.sgit.ai.first.no', 'You wanted no key here'],
++        ['send.sgit.ai.first.here', 'Your key was made in this tab'],
+         ['send.sgit.ai.first.new', 'Your key is new, and nobody has it yet'],
+         ['send.sgit.ai.pass-on', 'Note for the next page'],
+         ['send.sgit.ai.api-base', 'Alternative source for the Send API'],
+diff --git a/website/assets/app/first-persona.mjs b/website/assets/app/first-persona.mjs
+index 674eb917..0cf8584f 100644
+--- a/website/assets/app/first-persona.mjs
++++ b/website/assets/app/first-persona.mjs
+@@ -1,9 +1,9 @@
+-/* first-persona.mjs (Issues__Send #843): a persona with a key of its own from the first visit, kept only when the person first acts.
++/* first-persona.mjs (Issues__Send #843): a persona with a key of its own from the first visit.
+  *
+- * Dinis, 29 Dec 2026: everybody has a persona with a key from the first visit, sees that it is there, and then chooses. The line at the lower edge asks: keep it here, or not here (#1064). Nothing is stored before the person acts: that is one of the two
+- * answers, changing the name, sending something, copying or sharing the key, or "Keep it" on the page of the persona (which shows it first, and keeps nothing for a look). Looking around stores nothing. nav.js loads this once the page is quiet, when this browser has no persona; with keys from before, the bar says "Log in" (oldHere).
++ * Dinis, 31 Dec 2026: the persona is kept at the first visit. The line at the lower edge says so, and "Not here" deletes it (#1064). A browser that sends Do Not Track or Global Privacy Control is asked first, and then nothing is stored before the person acts: that is
++ * one of the two answers, changing the name, sending something, copying or sharing the key, or "Keep it" on the page of the persona. nav.js loads this once the page is quiet, when this browser has no persona; with keys from before, the bar says "Log in" (oldHere).
+  *
+- * Until the first act the persona is in this page's memory only: the keys (persona-keys.mjs), a made-up name and nothing else. The bar shows a neutral
++ * Where it is not kept yet, the persona is in this page's memory only: the keys (persona-keys.mjs), a made-up name and nothing else. The bar shows a neutral
+  * "Your persona" (form b), because a name kept nowhere would change from page to page. NAME_FOR_THE_TAB is form a, behind one switch that is off: then the
+  * made-up name, never a key, is kept in this tab's sessionStorage until the first act, and shown. Dinis decides between a and b.
+  *
+@@ -11,6 +11,13 @@
+ import { madeUpName } from './made-up-name.mjs'
+ 
+ export const NAME_FOR_THE_TAB = false
++/** Dinis, 31 December 2026, "Save at first visit" (event 9edf766d-82a2-4e43-a8d0-a07c8b66758e): the persona is kept as soon as it is made, and the line says so. false: the line asks first, as it does for a browser that sends Do Not Track or Global Privacy Control. */
++export const KEEP_AT_FIRST_VISIT = true
++export const HERE_NOW = 'send.sgit.ai.first.here'          // in this tab the persona was kept by itself: the line goes on saying so on its next pages, until it is closed
++const asksLittle = (win = globalThis) => win.navigator.doNotTrack === '1' || win.doNotTrack === '1' || win.navigator.globalPrivacyControl === true
++/** Not on Keys, whose page is drawn by then and says that there is no key yet; and not once the person has pressed something, which may be on its way without a persona. There, and where nothing can be kept, it stays in memory until the first act. */
++const byItself = () => KEEP_AT_FIRST_VISIT && !asksLittle() && !KEYS.test(location.pathname) && !navigator.userActivation?.hasBeenActive && mayOffer()
++const KEYS = /^(\/pt)?\/keys\/$/
+ export const DECLINED = 'send.sgit.ai.first.no', TEST = 'send.sgit.ai.first.test', TAB_NAME = 'send.sgit.ai.first.name', CLOSED = 'send.sgit.ai.first.closed', LOCK = 'send.sgit.ai.first-persona', NEW = 'send.sgit.ai.first.new'          // NEW: the id of a persona whose key no page has read since it was kept, so nobody can have it (keystore.js takes it away)
+ const ACCOUNTS = 'send.sgit.ai.accts', HERE = 'send.sgit.ai.acct.here', TAB = 'send.sgit.ai.acct.tab', RING = 'send.sgit.ai.keyring.v1'
+ const NOT_HERE = /^\/(?:[a-z]{2}\/)?(?:login|open|secret)\//          // /login/ makes its own at once; /open/ and /secret/ read keys first (security)
+@@ -46,7 +53,7 @@ export async function oldHere(win = globalThis) {
+ }
+ function loginBar() { const bar = document.querySelector('a.nl.sign'); if (bar && !bar.hasAttribute('data-identity')) bar.textContent = SAYS.en.login }
+ 
+-let made = null, kept = false, line = null, wasBar = null
++let made = null, kept = false, auto = false, line = null, wasBar = null
+ /** The contacts that this browser kept before it had a persona (a friend's card, on this page or on an earlier visit: early, keystore.js) do not count as from before: they go in with the first key. */
+ let brought = []
+ const bringKept = async () => { try { brought = await (await import('./identity-store.mjs')).moveContactsIn() } catch { /* the old copy stays, and the persona keeps its own at the press */ } }
+@@ -60,17 +67,32 @@ const SAYS = {
+ /** Makes the persona in memory and shows it. Gives the made persona's name, or null when this page offers none. */
+ export async function offer({ loadApi } = {}) {
+     if (made) return made.name
+-    if (!mayOffer() || !await nothingBefore()) { if (await oldHere()) loginBar(); return null }
++    if (await still()) return null
++    if (!mayOffer() || !await nothingBefore()) { if (await oldHere()) loginBar(); else if (!NOT_HERE.test(location.pathname) && document.querySelector('a.nl.sign:not([data-identity])')) return takeUp(); return null }          // takeUp: another tab kept one after this page was drawn
+     let name = madeUpName()
+     if (NAME_FOR_THE_TAB) { try { name = sessionStorage.getItem(TAB_NAME) || name; sessionStorage.setItem(TAB_NAME, name) } catch { /* then only in memory */ } }
+     const [{ makeInMemory }, api] = await Promise.all([import('./persona-keys.mjs'), loadApi ? { loadApi } : import('./api.js')])
+     made = await makeInMemory(await api.loadApi(), { name })
+-    if (!mayOffer()) { made = null; return null }          // another tab kept one while the keys were made
+-    await dressed(); if (!mayOffer()) { made = null; return null }
+-    show()
+-    globalThis.sendFirst = { pending: true, keep, name: () => made?.name, card: () => made?.card, rename: another }; document.dispatchEvent(new Event('send-first'))          // for a page that shows the key itself (your-key.mjs, #1063)
+-    addEventListener('storage', e => { if (!kept && (e.key === ACCOUNTS || e.key === HERE)) { made = null; hide(); if (globalThis.sendFirst) globalThis.sendFirst.pending = false } })          // kept in another tab: that one is ours now
+-    return made.name
++    if (!mayOffer()) return takeUp()          // another tab kept one while the keys were made
++    await dressed(); if (!mayOffer()) return takeUp()
++    globalThis.sendFirst = { pending: true, keep, name: () => made?.name, card: () => made?.card, rename: another }
++    if (byItself()) { try { name = (await keep({ quiet: true })).name; auto = true; globalThis.sendFirst.pending = true; try { sessionStorage.setItem(HERE_NOW, '1') } catch { /* then on this page only */ } } catch { /* no room: in memory, and the line asks */ } }          // pending: this page was drawn without a persona, so its first act still calls keep() and takes up the persona's place
++    show(auto ? 'kept' : 'asks', name); document.dispatchEvent(new Event('send-first'))          // for a page that shows the key itself (your-key.mjs, #1063)
++    addEventListener('storage', e => { if (!kept && (e.key === ACCOUNTS || e.key === HERE)) takeUp() })          // kept in another tab: that one is ours now
++    return made?.name ?? name
++}
++/** Another tab kept its persona first: that one is ours too, and this page takes it up now, or at its first act (pending), so that nothing is sent beside it. Gives its name, or null. */
++async function takeUp() {
++    made = null; hide(); const a = await (async () => (await import('./accounts.mjs')).current())().catch(() => null); if (!a) { if (globalThis.sendFirst) globalThis.sendFirst.pending = false; return null }
++    kept = auto = true; await (await import('./api.js')).rebind(); (await import('./keystore.js')).reopen()
++    globalThis.sendFirst = { pending: true, keep, name: () => null, card: () => null, rename: another }; globalThis.sendBar?.(a.name); document.dispatchEvent(new Event('send-first')); return a.name
++}
++/** Kept by itself on an earlier page of this tab: the line says so here too. */
++async function still() {
++    try { if (!sessionStorage.getItem(HERE_NOW)) return false } catch { return false }
++    const a = (await import('./accounts.mjs')).current(); if (!a) return false
++    if (!NOT_HERE.test(location.pathname)) { await dressed(); show('kept', a.name) }
++    return true
+ }
+ 
+ /** Another name, chosen on the page before anything is kept: on the card in memory too, so that the picture that is given is the card that is kept (#1063). */
+@@ -90,7 +112,7 @@ export async function leave() {
+         if (!untouched(a.id) && !(await import('./ui.js')).sure('Delete this key from this browser? If you gave it to somebody, what they send you with it opens nowhere any more.')) return false
+         A.end(a.id); globalThis.sendBar?.(null)
+     }
+-    made = null; kept = false; used(); if (globalThis.sendFirst) globalThis.sendFirst.pending = false; try { localStorage.setItem(DECLINED, '1') } catch { /* then for this page */ } unmark(); return true
++    made = null; kept = false; used(); if (globalThis.sendFirst) globalThis.sendFirst.pending = false; try { localStorage.setItem(DECLINED, '1') } catch { /* then for this page */ } try { sessionStorage.removeItem(HERE_NOW) } catch { /* no storage */ } unmark(); return true
+ }
+ const untouched = id => { try { return localStorage.getItem(NEW) === id } catch { return false } }
+ /** The key is given to somebody, or read to be: from here on "Not here" asks first. */
+@@ -101,13 +123,13 @@ export function anew() { try { localStorage.removeItem(DECLINED); if (localStora
+ /** Its look comes with it, and nobody else waits for that (cl-1.send.design). */
+ const dressed = () => new Promise(ok => { document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: '/assets/first-line.css', onload: ok, onerror: ok })) })
+ 
+-function show() {
++function show(what, name = '') {
+     const w = SAYS.en, bar = document.querySelector('a.nl.sign')
+-    if (bar && !bar.hasAttribute('data-identity')) { wasBar ??= bar.textContent; bar.textContent = NAME_FOR_THE_TAB ? made.name : w.mark }
++    if (what === 'asks' && bar && !bar.hasAttribute('data-identity')) { wasBar ??= bar.textContent; bar.textContent = NAME_FOR_THE_TAB ? made.name : w.mark }
+     if (line || !document.querySelector('nav.site') || document.getElementById('your-key')) return          // the home page shows the key itself
+-    if (/^(\/pt)?\/keys\/$/.test(location.pathname)) return          // that page says that no key is kept yet, and has the button: "ready" beside it reads as if there were one already (#210, 30 December 2026)
++    if (KEYS.test(location.pathname)) return          // that page says that no key is kept yet, and has the button: "ready" beside it reads as if there were one already (#210, 30 December 2026)
+     try { if (sessionStorage.getItem(CLOSED)) return } catch { /* then it shows */ }
+-    line = document.createElement('p'); line.id = 'first-line'; line.className = 'first-line'; line.setAttribute('role', 'status'); document.body.append(line); say('asks')          // at the lower edge of the window: below the bar it lay over the first words of the page
++    line = document.createElement('p'); line.id = 'first-line'; line.className = 'first-line'; line.setAttribute('role', 'status'); document.body.append(line); say(what, name)          // at the lower edge of the window: below the bar it lay over the first words of the page
+ }
+ 
+ /** The line (words and look: cl-1.send.design, #1064). It asks, with two answers that look the same; then it says what is true: kept, with the name, or deleted, with the way back. The cross only takes the line away, in this tab. */
+@@ -136,8 +158,8 @@ const P256 = { name: 'ECDSA', namedCurve: 'P-256' }
+  * persona that this page shows from memory is the one, when there is one: then it is kept with its key, and the page makes no second one.
+  */
+ export async function begin(name = '') {
+-    if (!await fresh()) return null          // things of Send from before (an access key, vaults, a list, keys, contacts): the persona would hide them, so the key is made as before and Welcome back offers to bring all in
+-    if (globalThis.sendFirst?.pending) { const a = await keep(), said = name || (NAME_FOR_THE_TAB ? '' : 'You'); if (a && said && a.name !== said) { (await import('./accounts.mjs')).rename(a.id, said); await (await import('./api.js')).rebind(); globalThis.sendBar?.(said) } await bringKept(); return a }          // the made-up name was in this page's memory only and nobody saw it: "You", as without it (#210)
++    if (!(auto && globalThis.sendFirst?.pending) && !await fresh()) return null          // things of Send from before (an access key, vaults, a list, keys, contacts): the persona would hide them, so the key is made as before and Welcome back offers to bring all in
++    if (globalThis.sendFirst?.pending) { const a = await keep(), said = name || (NAME_FOR_THE_TAB || auto ? '' : 'You'); if (a && said && a.name !== said) { (await import('./accounts.mjs')).rename(a.id, said); await (await import('./api.js')).rebind(); globalThis.sendBar?.(said) } await bringKept(); return a }          // the made-up name was in this page's memory only and nobody saw it: "You", as without it (#210)
+     return navigator.locks.request(LOCK, async () => {
+         const A = await import('./accounts.mjs'); if (A.current()) return A.current()
+         const a = A.start('never', { name: name || made?.name || 'You' })          // one name for the persona and its card: the one typed, or the one the page showed, else "You", never a random name nobody saw (cl-2, 30 Dec; security)
+@@ -161,8 +183,8 @@ async function fresh(win = globalThis) {
+  * The first act: the persona in memory is kept, as "Start" on /login/ keeps one: a persona until removed, with its key and its card. One tab at a time
+  * (a Web Lock); a persona that another tab kept meanwhile is the one, and this one is dropped. Gives the persona (accounts.mjs current()).
+  */
+-export async function keep() {
+-    if (kept || !made) return (await import('./accounts.mjs')).current()
++export async function keep({ quiet = false } = {}) {          // quiet: at the first visit, where the browser is not asked to keep its storage for good: Firefox can put that question to the person
++    if (kept || !made) { if (globalThis.sendFirst) globalThis.sendFirst.pending = false; return (await import('./accounts.mjs')).current() }
+     return navigator.locks.request(LOCK, async () => {
+         const A = await import('./accounts.mjs')
+         if (A.current() || kept) { kept = true; made = null; hide(); return A.current() }
+@@ -171,7 +193,7 @@ export async function keep() {
+             const api = await import('./api.js'); await api.rebind(); const send = await api.loadApi(), K = await import('./keystore.js'); K.reopen()
+             const out = K.leaves(), key = await send.keys.importPrivateKey(await send.keys.privateKeyPem(now.pair.privateKey), { extractable: out })
+             const signingKey = await crypto.subtle.importKey('pkcs8', await crypto.subtle.exportKey('pkcs8', now.signing.privateKey), P256, out, ['sign'])
+-            await K.myKeys.put({ fingerprint: key.fingerprint, privateKey: key.privateKey, publicText: now.publicText, created: new Date().toISOString(), backup: false, signingKey, signingPublic: now.signing.publicKey, name: now.name, card: b64(now.card) })
++            await K.myKeys.put({ fingerprint: key.fingerprint, privateKey: key.privateKey, publicText: now.publicText, created: new Date().toISOString(), backup: false, signingKey, signingPublic: now.signing.publicKey, name: now.name, card: b64(now.card) }, { quiet })
+         } catch (e) { A.end(a.id); throw e }          // no persona without its key
+         kept = true; made = null; try { localStorage.setItem(NEW, a.id) } catch { /* then it asks */ } try { sessionStorage.removeItem(TAB_NAME) } catch { /* none */ }
+         if (globalThis.sendFirst) globalThis.sendFirst.pending = false
+diff --git a/website/assets/app/keystore.js b/website/assets/app/keystore.js
+index 8c0e7658..731446f9 100644
+--- a/website/assets/app/keystore.js
++++ b/website/assets/app/keystore.js
+@@ -82,10 +82,10 @@ export const myKeys = {
+         touched(); const k = await mine.get(id); if (!k?.until || k.until >= Date.now()) return k
+         await mine.remove(k.fingerprint).catch(() => {}); return null
+     },
+-    async put(entry) {
++    async put(entry, { quiet = false } = {}) {
+         if (!acct() && (entry.privateKey?.extractable !== false || entry.signingKey && entry.signingKey.extractable !== false)) throw new TypeError('a private key that can be taken out is not kept')
+         await mine.put(entry)
+-        stay()
++        if (!quiet) stay()
+         return entry
+     },
+ }
+diff --git a/website/assets/nav.js b/website/assets/nav.js
+index 7cc7e152..7f0ca777 100644
+--- a/website/assets/nav.js
++++ b/website/assets/nav.js
+@@ -137,7 +137,7 @@ try {
+     ;['pointerenter', 'touchstart', 'focus'].forEach(function (on) { idLink.addEventListener(on, idWarm, { passive: true, once: true }) })
+     idLink.addEventListener('keydown', function (e) { if (e.key === ' ' && idMenu()) { e.preventDefault(); idLink.click() } })
+ } catch (e) { /* no storage: no identity */ }
+-// #843: app/first-persona.mjs, once the page has loaded and is quiet, where there is no persona yet; it turns robots away itself, and a driven browser never loads it
++// #843: app/first-persona.mjs, once the page has loaded and is quiet, where there is no persona yet, or one that was kept by itself in this tab (its line); it turns robots away itself, and a driven browser never loads it
+ try {
+-    if (!(navigator.webdriver && !localStorage.getItem('send.sgit.ai.first.test')) && !localStorage.getItem('send.sgit.ai.accts') && !localStorage.getItem('send.sgit.ai.first.no') && !sessionStorage.getItem('send.sgit.ai.acct.tab')) addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 500) })(function () { import('/assets/app/first-persona.mjs').then(function (m) { return m.offer() }).catch(function () {}) }, { timeout: 3000 }) })
++    if (!(navigator.webdriver && !localStorage.getItem('send.sgit.ai.first.test')) && (!localStorage.getItem('send.sgit.ai.accts') && !localStorage.getItem('send.sgit.ai.first.no') && !sessionStorage.getItem('send.sgit.ai.acct.tab') || sessionStorage.getItem('send.sgit.ai.first.here') && !sessionStorage.getItem('send.sgit.ai.first.closed'))) addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 500) })(function () { import('/assets/app/first-persona.mjs').then(function (m) { return m.offer() }).catch(function () {}) }, { timeout: 3000 }) })
+ } catch (e) {}
+diff --git a/website/data/features.json b/website/data/features.json
+index 31863080..ffe18b85 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -70,7 +70,7 @@
+           "evidence": "`assets/app/contacts.js`, `tests/test_contacts.mjs` (Issues__Send #844)"
+         },
+         {
+-          "feature": "A persona with a key of its own from the first visit, with no account: it is in the memory of the page only, and is kept in this browser at the first press that needs it. The page of the persona shows it before it is kept, and a browser with contacts from before is welcomed back",
++          "feature": "A persona with a key of its own from the first visit, with no account, kept in this browser. A line says so, and \"Not here\" deletes it. A browser that sends Do Not Track or Global Privacy Control is asked before anything is kept, and a browser with contacts from before is welcomed back",
+           "status": "trial",
+           "since": "v0.2.57",
+           "counted": "no: a persona that is only shown is not made; the ones that are kept are to be counted with the sign-ins (Issues__Send #868)",
+diff --git a/website/lang/pt/keys-device.json b/website/lang/pt/keys-device.json
+index d023b84e..e2cec865 100644
+--- a/website/lang/pt/keys-device.json
++++ b/website/lang/pt/keys-device.json
+@@ -18,7 +18,7 @@
+  "Google Drive trial in this tab": "Teste do Google Drive neste separador",
+  "Home page design": "Aspeto da página inicial",
+  "How Send reads settings and notes": "Como o Send lê as definições e as notas",
+- "If you open a page of Send in this browser again, it gets a new random number for counting visits, and you can pause that on": "Se abrires de novo uma página do Send neste navegador, ela recebe um novo número aleatório para contar visitas, e podes pausar isso em",
++ "If you open a page of Send in this browser again, it gets a new random number for counting visits and a new key of its own. You can pause the counting, and read about the key, on": "Se abrires de novo uma página do Send neste navegador, ele recebe um novo número aleatório para contar visitas e uma nova chave própria. Podes pausar a contagem, e ler sobre a chave, em",
+  "In this tab": "Neste separador",
+  "Keep it": "Deixar ficar",
+  "Keep this tab signed out": "Manter a sessão terminada neste separador",
+@@ -93,6 +93,7 @@
+  "You wanted no key here": "Não quiseste nenhuma chave aqui",
+  "Your access key.": "A tua chave de acesso.",
+  "Your key is new, and nobody has it yet": "A tua chave é nova, e ainda ninguém a tem",
++ "Your key was made in this tab": "A tua chave foi feita neste separador",
+  "Your keys for opening messages": "As tuas chaves para abrir mensagens",
+  "Your own key cannot be saved here again. You saved its backup when you made it.": "A tua própria chave não se pode guardar aqui outra vez. Guardaste a cópia de segurança quando a fizeste.",
+  "Your {} access keys.": "As tuas {} chaves de acesso.",
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index 9f72dfd0..020521da 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -40,6 +40,15 @@ description: send.sgit.ai counts page views, six steps, five counts of the files
+ <h2>Where the notes go</h2>
+ <p>Each note is sealed in your browser to our key before it leaves, and dropped into a write-only box in an encrypted vault at dev.send.sgraph.ai, the SG/Send service. Nobody but us can open it. The notes hold no internet address; the server that stores them sees it, as any site your browser talks to does. No analytics company is involved. What we do with it: a daily report of these counts, read by Dinis Cruz and the agents he names.</p>
+ <p><strong>How long we keep it:</strong> we keep the notes and the daily totals for as long as this site runs. Notes sent before 29 December 2026 are taken out of our records after 400 days, as this page promised then; the vault keeps a history, so older versions of it still hold them. Only the few who look after the counts can open it. The notes hold no name, but notes with the same random number belong to the same browser.</p>
++<h2 id="your-key">The key that your browser makes for you</h2>
++<p>At your first visit, your browser makes a key of your own, once the page has loaded. With it, people can send you things that only you can open, with no account. A line on the page says that it is there, and "Not here" in that line deletes it.</p>
++<ul>
++<li><strong>What this browser keeps:</strong> the two halves of the key that opens things, the two halves of the key that signs, a card with the public halves, a name that is made up (such as Bright Swallow), and the day it was made. Whoever uses this browser can use it.</li>
++<li><strong>What we get: nothing.</strong> The key is made in your browser and is not sent, and neither is the name. It is not counted, and the notes above say nothing about it. Somebody else gets the public half only when you give it to them.</li>
++<li><strong>How long:</strong> until you delete it, or the browser does. Safari deletes what a site keeps when you used Safari on seven days, and did not touch that site on any of them.</li>
++<li><strong>How to delete it:</strong> press "Not here" where you see it, "Delete this persona" on <a href="/login/">the page of your persona</a>, or "Remove everything of Send from this browser" on <a href="/keys/">Keys</a>. After "Not here" this browser keeps one note, that you wanted no key, so that no other is made until you ask for one.</li>
++<li><strong>When your browser sends Do Not Track or Global Privacy Control,</strong> nothing of this is kept before you say so: the line asks first. No key is made on the secret pages, Open and the tools.</li>
++</ul>
+ <h2 id="credit">The number at the top</h2>
+ <p>It starts at £5.00, and each thing that you send takes a little off. This browser keeps the number and a list of the newest 50: what kind of thing it was, what it cost, and the day. On this browser, for whoever uses it: the list names no file, no person and no persona. It never leaves this browser, and the notes above say nothing about it. You can <a href="/use/credit/">look at it, or clear it</a>. The secret pages, Open, Contacts and the tools show no number and add nothing to it.</p>
+ <p>On trial, and only where you switch it on yourself: a longer list, of each page that you open and how often you press something, with the hour and the price. It never says what you type, a name, a key, or the words of a button. The secret pages, Open, Keys, Contacts and your persona stand in it as "a private page". It stays in this browser, for whoever uses it, and the notes above never have anything of it. After 30 days only totals are left, and after 90 days one number. You can stop it, and clear it.</p>
+-- 
+2.43.0
+

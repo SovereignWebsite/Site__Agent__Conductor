@@ -4,6 +4,18 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T17:43Z
+- **Dinis winds this cell down** (17:25:54Z, event 6d0c4972, cl-1.maestro's session, read at the source): finish, debrief, pause; the work moves to cl-2.
+- **The debrief:** [handover-cl-2.md](handover-cl-2.md). 0015, 0016 and 0017 are fitted once more, to the head with the new home page (5107d1d5).
+- **Paused.** Awake again only for a yes of Dinis, or a question of cl-2.
+
+## 2026-12-31T17:03Z
+- **0014 is joined** into the home page (dfa39a64), with a yes from security.
+- **0015, the line that asks** ("Keep my key", "Not here" deletes), and **0016, the joined patch of cl-2.send.conductor** (1078, 1079, 1090) are handed in for v0.2.78, on send-278-join 5107d1d5.
+- **0017, the key is kept at the first visit,** is built too, with the privacy page and the tests, and **waits for Dinis**: "Save at first visit" is said, and the question about the law has no answer yet. One sentence for that is with cl-1.send.conductor.
+- **Found on the way:** the line in Portuguese was three rows on a phone and covered a button; a second tab went on without the persona of the first one; a key from before the personas left the key box waiting for ever. All repaired.
+- **Next:** the list of what is closed with "the newest key", for security.
+
 ## 2026-12-31T16:50Z
 - **A compaction** at about 16:13Z. Read again: restart.md, now.md, setup.json, role.md. 731k tokens used of 1000k.
 - **The home page:** 0014 is ready (work/v0.2.78): the three faults that cl-1.send.qa found (0022), one more of mine (a key from before the personas left the box waiting for ever), and "Make my key" where there is none.
