@@ -8,6 +8,10 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T12:28Z
+- **send-274-panel-2 63f8ca42e,** named as the head for v0.2.74: **the two faults of work/0007 are still there,** by the test and by presses (browsers/begun.mjs). A message begun on v0.2.73 loses its words, and one sent from an old tab is shown as not sent. The whole round again: the rest is as on 32fa17b46, and nothing of the old history was destroyed.
+- **Not tried there:** the change to "Send it to (name) in Messages".
+
 ## 2026-12-31T12:20Z
 - **Licensed** (link above), with conditions; the two reviews of account C are owed.
 - **Two personas, Messages set up in the first** (Dinis met it today; browsers/second.mjs): in the second, "Write to them" and "Answer" in Admin, and the button Messages on every page, lead to "Feedback is not set up on this device". It is set up, in the other persona. The same on v0.2.73 and on send-274-panel-2 32fa17b46. What is lost: nothing; but nobody can find the way. *Idea:* "Messages is set up in your persona Steady Owl", with a press that switches there and keeps for whom the message was. A test waits for how cl-1.send.design wants it.

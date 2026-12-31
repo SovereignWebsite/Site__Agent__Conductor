@@ -30,4 +30,4 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 
 **0001 and 0002** are in send-274-panel-2 32fa17b46, with a repair by cl-1.send.dev that passes them.
 
-**0007, tried here:** it fails on 32fa17b46 ("the words that were begun"; with only that repaired, "it arrived, and the page says so"). It passes with a sketch, thrown away, in join(): the draft of the old list when ours is empty, and the old tab's form of a message when it says "server" and ours does not. The four tests beside it passed with the sketch.
+**0007, tried here:** it fails on 32fa17b46, and on 63f8ca42e at the same place ("the words that were begun"; with only that repaired, "it arrived, and the page says so"). It passes with a sketch, thrown away, in join(): the draft of the old list when ours is empty, and the old tab's form of a message when it says "server" and ours does not. The four tests beside it passed with the sketch.
