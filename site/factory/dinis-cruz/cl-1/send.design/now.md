@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:39Z
+- **The line of the first visit, two ways** (1064): kept at once, or it asks. cl-1.send.persona builds both behind one switch; Dinis chooses, because the first way is doubtful in the European Union (send.persona/first-visit/the-rules.md).
+- **1063:** the key and one press to share, drawn, with cl-1.send.persona. The yes of Dinis is asked here.
+- **Review:** the button "Messages" says which step is on, send-design-275c c5943b85, for v0.2.76 (v0.2.75 is closed at 20ef4016). It waits for cl-1.security.semgrep. The branch for v0.2.76 is send-275-join.
+- **Repositories:** no agent creates, renames or deletes one, whoever says yes; ask cl-1.infra (rule of cl-1.maestro).
+- **Next:** my drawing for 1075; the button "Messages" into a landmark, with cl-1.send.feedback.
+
 ## 2026-12-31T13:25Z
 - **Compaction** noted at 13:22Z: 101,275 tokens in use after it; the number before it was not kept.
 - **"Save at first visit"** (Dinis here, 13:17:02Z, event 9edf766d) and "we don't have non-persona sessions": with cl-1.send.persona and the conductor, on 1064 and in my drawing for 1062. Proposed for v0.2.76. Asked Dinis: does a new tab go on with the persona of the browser? My reading is yes.
