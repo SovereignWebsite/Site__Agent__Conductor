@@ -15,7 +15,7 @@ const { chromium } = createRequire(import.meta.url)('playwright')
 const { page: published } = await import(path.join(SITE, 'tools/serve.mjs')), { release } = JSON.parse(readFileSync(path.join(SITE, 'tools/api.json')))
 const { startServer } = await import(path.join(API, 'releases', release, 'tests/server.mjs'))
 const at = f => path.join(HOME, f), json = (f, or) => existsSync(at(f)) ? JSON.parse(readFileSync(at(f), 'utf8')) : or
-mkdirSync(HOME, { recursive: true }); if (!existsSync(at('version'))) writeFileSync(at('version'), 'live')
+mkdirSync(HOME, { recursive: true, mode: 0o700 }); if (!existsSync(at('version'))) writeFileSync(at('version'), 'live')
 const version = () => readFileSync(at('version'), 'utf8').trim(), note = o => appendFileSync(at('log.jsonl'), JSON.stringify({ at: new Date().toISOString(), version: path.basename(path.dirname(version())), ...o }) + '\n')
 
 // the made-up server: what was sent is there tomorrow
@@ -28,6 +28,9 @@ const { reader } = await import('./reader.mjs').then(m => m.reader(SITE, HOME))
 const LINE = /^const READERS = \[.*\]$/m, whole = pem => `sha256:${createHash('sha256').update(Buffer.from(pem.replace(/-----[^-]+-----|\s/g, ''), 'base64')).digest('hex')}`
 const named = code => { if (!LINE.test(code)) throw new Error('page.mjs names its readers in another way now'); return code.replace(LINE, () => `const READERS = ${JSON.stringify([{ name: reader.label, key: whole(reader.encrypt), signs: whole(reader.sign) }])}`) }
 const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*', 'access-control-expose-headers': '*' }
+
+const asks = (agent, title) => ({ agent, title, context: ['It is made up.'], why: 'It is made up.', issues: [1] })
+const MADE = { 'decisions.json': { v: 1, waiting: [asks('made.up-one', 'Made-up question one?'), asks('made.up-two', 'Made-up question two?')], review: [], done: [] }, 'agents.json': { v: 1, states: {}, accounts: [{ name: 'X', job: 'y', agents: [{ name: 'made.up-one', does: 'z' }] }], helpers: [] } }
 
 async function route(r, who) {
     const q = r.request(), u = new URL(q.url())
@@ -46,6 +49,8 @@ async function route(r, who) {
         }
         if (u.pathname.startsWith('/api/vault/append/write/lryfuxhaazw6')) { appendFileSync(at('lane.jsonl'), JSON.stringify({ at: new Date().toISOString(), who, size: q.postData().length }) + '\n'); return r.fulfill({ headers: cors, contentType: 'application/json', body: '{"ok":true}' }) }
         if (u.pathname.startsWith('/api/vault/append/write/')) return r.fulfill({ headers: cors, contentType: 'application/json', body: '{"ok":true}' })          // the counting: answered here, and sent nowhere
+        // Admin reads what waits for an answer from another site of ours: here it is made up
+        if (u.host === 'conductor.agents.sovereignweb.site' && MADE[path.basename(u.pathname)]) return r.fulfill({ headers: cors, contentType: 'application/json', body: JSON.stringify(MADE[path.basename(u.pathname)]) })
         note({ who, refused: `${q.method()} ${u.host}${u.pathname.slice(0, 80)}` }); return r.abort()
     } catch (e) { note({ who, fault: String(e.message).split('\n')[0], url: u.pathname }); return r.abort().catch(() => {}) }
 }

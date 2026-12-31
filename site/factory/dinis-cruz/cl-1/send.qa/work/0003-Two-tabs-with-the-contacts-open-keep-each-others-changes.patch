@@ -1,0 +1,18 @@
+diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
+index 9301b5d35..1332296f7 100644
+--- a/tests/test_contacts.mjs
++++ b/tests/test_contacts.mjs
+@@ -70,6 +70,13 @@ const teamFile = (page, contacts) => page.setInputFiles('#team-file', { name: 't
+ const inFile = print => `[data-in-file="${print}"]`
+ 
+ describe('contacts', { concurrency: 3 }, () => {
++    test('two tabs with the contacts open: what one changes about somebody stays when the other changes something else about them (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor(), { page } = v; await open(v); await added(page, maren.text, 'Otis Lanternby'); await added(page, second.text, 'Petra Millpond')
++        const two = await v.context.newPage(), at = (p, k) => p.locator(card(k.print)), stored = () => page.evaluate(async () => (await (await import('/assets/app/keystore.js')).contacts.list()).map(c => [c.name, !!c.compared]).sort()); await go(two, '/contacts/'); await at(two, second).waitFor({ timeout: WAIT })
++        const rename = async (p, k, name) => { await at(p, k).locator('button:text-is("Rename")').click(); await at(p, k).locator('input.short').fill(name); await at(p, k).locator('button:text-is("Save the name")').click(); await says(p, '#list-says', /The name is changed/) }, compared = async (p, k) => { await at(p, k).locator('button:text-is("We compared it")').click(); await says(p, '#list-says', /Noted/) }
++        await rename(page, maren, 'Otto Lanternby'); await compared(two, maren); assert.deepEqual((await stored())[0], ['Otto Lanternby', true], 'the new name stays')
++        await compared(page, second); await rename(two, second, 'Petra Weir'); assert.deepEqual((await stored())[1], ['Petra Weir', true], 'that it was compared stays'); clean(v); await v.context.close()
++    })
+     test('add one from a link, a pasted key, a bundle of sgit and a picture; each has a name, both fingerprints, where it came from, the date, and whether it was compared', async () => {
+         const v = await visitor(), { page } = v; await open(v); assert.match(await page.innerText('#people'), /Nobody yet/); assert.ok(await page.isDisabled('#export'))
+         await page.fill('#key-text', `${origin}/send/#${maren.text}`); await says(page, '#new-one', new RegExp(`${maren.print}[\\s\\S]*${maren.compare}`))

@@ -26,10 +26,10 @@ export async function all(page) { const m = await messages(page), k = await keys
 /** The access key of the made-up server, as a person gives it on Settings: then /send/ sends through "our server", which here is a list on this disk. */
 export async function accessKey(page) { await go(page, '/settings/'); await page.waitForSelector('#token', { state: 'attached', timeout: WAIT }); await page.waitForTimeout(500); if (!await page.isVisible('#token')) return 'there'; await page.fill('#token', 'made-up-access-key-of-the-qa-people'); await page.click('#settings-form button[type=submit]'); await page.waitForSelector('#access-now:not(.hidden)', { timeout: WAIT }) }
 /** Another key comes into the persona, on Keys, from a backup that was made elsewhere: "Bring another key back from a backup". */
-export async function anotherKey(page) {
+export async function anotherKey(page, stay = false) {
     const send = await import(path.join(process.env.SEND_API, 'releases/v0.1.3/send/send-api.js')), words = send.friendly.randomWords(8).join(' '), pair = await send.keys.makeKeyPair(), print = await send.keys.fingerprint(pair.publicKey), sealed = await send.keys.backupKey({ privateKey: pair.privateKey, passphrase: words })
     const file = ['A backup of a key for send.sgit.ai. It is encrypted with words that are not in this file.', '', `Key: ${print}`, `Made: ${new Date().toISOString().slice(0, 10)}`, '', 'To bring the key back: open https://send.sgit.ai/keys/ and choose "I have a backup of my key".', 'Then give it this file, and type the words.', '', sealed, ''].join('\n')
-    await go(page, '/keys/'); await page.waitForSelector('#backup', { timeout: WAIT }); if (!await page.isVisible('#backup-file')) await page.click('#backup > summary')
+    if (!stay) await go(page, '/keys/'); await page.waitForSelector('#backup', { timeout: WAIT }); if (!await page.isVisible('#backup-file')) await page.click('#backup > summary')
     await page.setInputFiles('#backup-file', { name: 'backup.txt', mimeType: 'text/plain', buffer: Buffer.from(file) }); await page.fill('#backup-phrase', words); await page.click('#backup .ask button[type=submit]'); await page.waitForSelector(`.my-key[data-key="${print}"]`, { timeout: WAIT }); return print
 }
 /** The newest key becomes one for one exchange, which ends in so many milliseconds. In the store, as swap.js writes it: a persona of today asks no question, so there is no press for it. */

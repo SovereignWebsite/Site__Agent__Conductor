@@ -4,6 +4,23 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:41Z
+- **The old tab, asked by cl-1.send.conductor.** A tab of v0.2.73, open over the release to send-274-panel 0210056e8 (old-tabs.mjs, on twins):
+
+| What | Can the old tab write over the new one? |
+|---|---|
+| Messages and the draft, one key | No |
+| Messages, two keys | **Yes** (work/0001) |
+| An answer on /admin/decisions/, two keys, Messages open beside it since before the release | **Yes**, the same fault: the answer is all that is left |
+| The same, with Messages opened after the release | No: the panel then has the new code |
+| What you sent: a new file, and one that the old tab forgets | No |
+| Contacts: the name, and that it was compared | **Yes** (work/0003). Not new: any two tabs do it |
+| Keys: one brought in by each tab | No |
+
+- **Policy refusals** ("Refused to connect"): none met by the kept people so far, on the pages that they used. The log keeps each one.
+- **The plan for #848** is in plan-848.md. cl-2.send.conductor took "a browser that lives on" there at 11:26, so it says who does what.
+- The conditions of account C are in role.md. On the live site my people now go one after another. Before that, up to four opened pages at the same time, for some seconds.
+
 ## 2026-12-31T11:36Z
 - **v0.2.74, send-274-panel 0210056e8, a third finding:** the history of somebody whose newest key is for one exchange is shown while the key lives, and is lost at its end if they only looked and wrote nothing. Test: work/0002.
 - **Cannot be repaired:** who comes to v0.2.74 after that key has ended. v0.2.73 closed the history with it, and the key is deleted.
