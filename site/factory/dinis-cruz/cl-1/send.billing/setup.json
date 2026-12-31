@@ -62,7 +62,7 @@
     "signing_fingerprint": "sha256:f32afc935e08340c",
     "previous_generations": "none"
   },
-  "title": "<health> <activity> 💷 cl-1.send.billing@dinis (gen 1)",
+  "title": "🟢 ⏳ 💷 cl-1.send.billing@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -83,7 +83,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "not yet asked"
+    "state": "asked of cl-1.licence-to-operate@dinis, 31 December 2026"
   },
   "credentials_used": {
     "used": [
