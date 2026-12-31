@@ -8,6 +8,10 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:29Z
+- **0005 of cl-1.send.feedback** repairs Messages in two tabs. One path is left: Send again after a failure, while the other tab writes. Test: work/0011.
+- bruno and edda have tabs of v0.2.74 too since 13:27, beside those of v0.2.73.
+
 ## 2026-12-31T13:26Z
 - **send-275-accounts 19cb4d9f3 of cl-1.send.dev,** my two walks walked again by presses (browsers/again.mjs), on copies:
 
