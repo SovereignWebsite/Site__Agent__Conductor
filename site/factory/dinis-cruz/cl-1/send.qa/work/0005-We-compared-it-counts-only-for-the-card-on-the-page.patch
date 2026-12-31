@@ -1,0 +1,21 @@
+diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
+index 75bc747e0..e419adc08 100644
+--- a/tests/test_contacts.mjs
++++ b/tests/test_contacts.mjs
+@@ -70,6 +70,16 @@ const teamFile = (page, contacts) => page.setInputFiles('#team-file', { name: 't
+ const inFile = print => `[data-in-file="${print}"]`
+ 
+ describe('contacts', { concurrency: 3 }, () => {
++    test('"We compared it" counts only for the card that stood on the page: when a newer one has come in, nothing is noted, and the page shows the newer one (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor(), { page } = v; await open(v); await added(page, maren.text, 'Otis Lanternby')
++        const two = await v.context.newPage(), at = page.locator(card(maren.print)), number = () => at.locator('.about-key .compare').innerText(); await go(two, '/contacts/'); await two.waitForSelector('.person', { timeout: WAIT })
++        const arrives = () => two.evaluate(async ([print, text]) => { const send = await (await import('/assets/app/api.js')).loadApi(), kc = await import('/assets/secret/key-card.mjs'), { contacts } = await import('/assets/app/keystore.js'); const made = btoa(String.fromCharCode(...await kc.makeCard({ encryptKey: (await send.keys.readPublicKey(text)).publicKey, signing: await kc.makeSigningKey(), name: 'Otis' }))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); await contacts.put({ ...await contacts.get(print), card: made }); return made }, [maren.print, maren.text])
++        const kept = () => page.evaluate(async print => { const c = await (await import('/assets/app/keystore.js')).contacts.get(print); return { card: c.card, compared: !!c.compared } }, maren.print)
++        await arrives(); await go(page, '/contacts/'); await at.waitFor({ timeout: WAIT }); const was = await number(), newer = await arrives()
++        await at.locator('button:text-is("We compared it")').click(); await page.waitForFunction(([at, was]) => { const n = document.querySelector(at + ' .about-key .compare')?.innerText; return n && n !== was }, [card(maren.print), was], { timeout: 10000 }).catch(() => {})
++        assert.deepEqual(await kept(), { card: newer, compared: false }, 'the newer card is there, and nobody compared it'); assert.notEqual(await number(), was, 'the page shows the number of the newer card'); assert.ok(await at.locator('button:text-is("We compared it")').isVisible(), 'and asks again')
++        await at.locator('button:text-is("We compared it")').click(); await says(page, '#list-says', /Noted/); assert.deepEqual(await kept(), { card: newer, compared: true }, 'now it was the one on the page'); clean(v); await v.context.close()
++    })
+     test('two tabs with the contacts open: the newer card of somebody, and what was opened from them, stay when the other tab gives them a name or notes that they compared (cl-1.send.qa, 31 December 2026)', async () => {
+         const v = await visitor(), { page } = v; await open(v); await added(page, maren.text, 'Otis Lanternby'); await added(page, second.text, 'Petra Millpond')
+         const two = await v.context.newPage(), at = k => page.locator(card(k.print)); await go(two, '/contacts/'); await two.waitForSelector('.person', { timeout: WAIT })

@@ -1,5 +1,5 @@
 diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
-index 1332296f7..43e9d6a1b 100644
+index 1332296f7..75bc747e0 100644
 --- a/tests/test_contacts.mjs
 +++ b/tests/test_contacts.mjs
 @@ -70,6 +70,17 @@ const teamFile = (page, contacts) => page.setInputFiles('#team-file', { name: 't
@@ -11,9 +11,9 @@ index 1332296f7..43e9d6a1b 100644
 +        const two = await v.context.newPage(), at = k => page.locator(card(k.print)); await go(two, '/contacts/'); await two.waitForSelector('.person', { timeout: WAIT })
 +        const make = name => two.evaluate(async ([text, name]) => { const send = await (await import('/assets/app/api.js')).loadApi(), kc = await import('/assets/secret/key-card.mjs'); return btoa(String.fromCharCode(...await kc.makeCard({ encryptKey: (await send.keys.readPublicKey(text)).publicKey, signing: await kc.makeSigningKey(), name }))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '') }, [name === 'Otis' ? maren.text : second.text, name])
 +        const put = (print, more) => two.evaluate(async ([print, more]) => { const { contacts } = await import('/assets/app/keystore.js'); await contacts.put({ ...await contacts.get(print), ...more }) }, [print, more]), held = print => page.evaluate(async print => { const { card, seen, last } = await (await import('/assets/app/keystore.js')).contacts.get(print); return { card, seen, last } }, print)
-+        for (const [k, name] of [[maren, 'Otis'], [second, 'Petra']]) await put(k.print, { card: await make(name), seen: ['first'], last: 1000 })
++        const first = {}; for (const [k, name] of [[maren, 'Otis'], [second, 'Petra']]) await put(k.print, { card: first[name] = await make(name), seen: ['first'], last: 1000 })
 +        await go(page, '/contacts/'); await at(second).waitFor({ timeout: WAIT })          // this tab knows the first card
-+        const newer = { otis: { card: await make('Otis'), seen: ['first', 'second'], last: 2000 }, petra: { card: await make('Petra'), seen: ['first', 'second'], last: 2000 } }; await put(maren.print, newer.otis); await put(second.print, newer.petra)
++        const newer = { otis: { card: await make('Otis'), seen: ['first', 'second'], last: 2000 }, petra: { card: first.Petra, seen: ['first', 'second'], last: 2000 } }; await put(maren.print, newer.otis); await put(second.print, newer.petra)
 +        await at(maren).locator('button:text-is("Rename")').click(); await at(maren).locator('input.short').fill('Otto Lanternby'); await at(maren).locator('button:text-is("Save the name")').click(); await says(page, '#list-says', /The name is changed/); assert.deepEqual(await held(maren.print), newer.otis, 'after a new name')
 +        await at(second).locator('button:text-is("We compared it")').click(); await says(page, '#list-says', /Noted/); assert.deepEqual(await held(second.print), newer.petra, 'after they compared'); clean(v); await v.context.close()
 +    })

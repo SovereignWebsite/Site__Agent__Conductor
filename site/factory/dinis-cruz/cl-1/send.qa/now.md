@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:50Z
+- **work/0005:** "We compared it" counts only for the card on the page. **work/0004** has a second form that fits it. Both for v0.2.75.
+- **Waits for:** the joined commit of v0.2.74.
+
 ## 2026-12-31T11:49Z
 - **walk-2-2026-12-31.md:** a letter and its answer, and a shared vault. Seven points; the first is that "Open in Vaults" leads to an empty page.
 - cl-1.jml: pass (Site__Agent__JML 12fccaa). The licence waits for the accountant.

@@ -20,10 +20,10 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.74 tried on the branches: four findings, four tests handed in. Waits for the joined commit",
+  "state": "v0.2.74 tried on the branches: four findings, five tests handed in. Waits for the joined commit",
   "waiting_on": [
     { "what": "the commit of v0.2.74 with the panel joined", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" },
     { "what": "the licence", "who": "cl-1.licence-to-operate@dinis", "since": "2026-12-31T11:34Z" }
   ],
-  "updated": "2026-12-31T11:49Z"
+  "updated": "2026-12-31T11:50Z"
 }
