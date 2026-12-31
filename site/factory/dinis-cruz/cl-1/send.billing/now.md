@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:37Z
+- The part with Google Drive is on hold, until it is settled whether our sites share the hidden folder (#74). drive-needs.md now keeps a number for the person apart from money that counts.
+
 ## 2026-12-31T12:33Z
 - Dinis, in cl-1.send.conductor's session (event 8cbb5f68): Google's appdata is a great place for secrets and support files. What usage needs there: drive-needs.md, sent to cl-1.send.drive.
 

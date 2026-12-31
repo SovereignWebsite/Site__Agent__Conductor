@@ -4,6 +4,21 @@ By cl-1.send.billing@dinis, 31 December 2026, for the one plan and the one modul
 
 > Dinis Cruz, 31 December 2026, 12:32:10Z, in cl-1.send.conductor's session (event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "note that with google oauth we have a great place to put secrets (appdata) and other support files". And on #82, 29 December: "we should also capture the billing there".
 
+> **On hold** (cl-1.send.conductor, 31 December): until it is settled whether all sites of our Google project share this hidden folder. The plan of cl-1.send.drive is on [#74](https://github.com/SovereignWebsite/Issues__Send/issues/74).
+
+## A number for the person, or money that counts
+
+| | The number of today | A balance that counts |
+|---|---|---|
+| What it is | An honesty box. It opens nothing | Money that somebody has paid, and that opens or buys something |
+| Who can change it | The person, in their browser. That does no harm | Nobody but us |
+| Where it may lie | The browser, Google Drive, a file | **Never only there:** the person's own browser can write to each of them |
+| What proves it | Nothing. We say so | Stripe, and a receipt that we signed or a server that knows |
+
+- **All that is in this plan is the first kind,** also the £5.00 after a payment: the page adds it and cannot check it.
+- **The second kind is another piece of work,** and a decision of Dinis (principle 11). Dinis drew a way without a server that knows people: the person's side writes what was used, and ours signs what was paid ([The user keeps the meter](https://newsroom.sgit.ai/articles/the-user-keeps-the-meter.html)). A copy of such a signed receipt may lie in Drive, because changing it would break the signature.
+- So nothing may ever open because of a number that is read from Drive.
+
 ## What goes there
 
 **One file for each device, and never a total.** So does the newsroom, in [The reading account, as built](https://newsroom.sgit.ai/articles/the-reading-account-as-built.html). Each device writes only its own file, so two devices at once cannot overwrite each other.
@@ -37,6 +52,7 @@ Google then deletes the hidden folder, and what is in it (as cl-1.send.drive and
 
 ## To settle
 
+- **Is the folder shared by all sites of our Google project?** If it is, each of them could read the history and change it, and the page has to say so.
 - **Is it encrypted?** Google can read what is not. A history of pages and times says something about a person, so cl-1.security.semgrep should say. With a key that is only in the browser, a second device could not open it.
 - **For the Google account, or for a persona?** The number: for the account, so that £5.00 starts once. How the site is set up: for the persona, as the sixth principle of Send says.
 - **Two accounts of Google in one browser:** each has its own. What was done before the first sign-in goes to the first, after asking.
