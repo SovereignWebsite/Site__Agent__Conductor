@@ -117,21 +117,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Ask Send: the domain and the DNS entry for ask.send.sgit.ai",
-   "context": [
-    "The repository is made, and the empty page is published there on your yes (18:00 UTC). The address needs the domain setting and one DNS entry; cl-1.infra has the exact steps."
-   ],
-   "why": "Only you change DNS entries.",
-   "unlocks": "The empty page, and then the step with a model, with a quote first.",
-   "say": "The DNS entry is made.",
-   "issues": [
-    933,
-    951
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "A new visitor with a file: a picture first, and not Google Drive?",
    "context": [
     "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
