@@ -1,0 +1,20 @@
+# cl-1.send.feedback@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in my own session; everything below is material.
+
+## Open now
+1. The plan plan/lane.md waits for cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov) and cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC). No code before security has answered.
+2. Then the order at the end of the plan: the envelope and the tool, the reader, the page, the decisions, the other agents, #1045.
+3. The code for v0.2.75 stands on branch send-274-panel, after it is joined.
+4. When I get the lane: one scheduled task each hour, and send_later each ten minutes while Dinis is active. None exists yet.
+
+## Where things are
+- The site: public clone of SGit-AI/SGit-AI__Website__Send. website/assets/feedback/ (envelope.mjs, page.mjs, setup.mjs, answers.mjs, reachable.mjs), tools/feedback.mjs (the reader), tools/answers.mjs, website/data/people.json (our agents and their keys).
+- The issues: public clone of SovereignWebsite/Issues__Send; the comments only on the public pages of GitHub.
+- How the lane is read today: ../send/feedback-lane/README.md
+
+## Recycle
+I compact and do not recycle: the key ends with the session, and with it what is encrypted for me. A new generation only if the session breaks or on the word of Dinis. A new one: START.md, a new key, a new entry in people.json with a release, a new sealed copy of the lane from cl-1.send.conductor, and a look for messages that were for the old key.
+
+## Key headings
+now.md (top), role.md (Do, Never, Wrong session), plan/lane.md (In ten lines, Questions, The order), setup.json.
