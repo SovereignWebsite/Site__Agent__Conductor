@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T11:33Z
+- **My lane is confirmed by Dinis** (licence condition DR1), 31 Dec 2026, 11:26:32 UTC, in cl-1.maestro's session, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, read at source. The amended licence is in licence/licence.json. **Not keys.**
+- **So:** of #490 only the files and the room, not the access keys. Of #74 only settings and history; the keys there go to cl-1.send.dev, with security.
+
 ## 2026-12-31T11:32Z
 - **From cl-1.send.conductor, on the word of Dinis to them (31 Dec, 11:19 UTC, event 8ca3a5d9-b0fe-497d-a483-87b48f528536, read at source):** use the capacity until 3 January. In order: #490, #74, then #507 once it is drawn and Dinis has said yes. Base send-274-join 83606e75, for v0.2.75. Not on an answer to A to D that is not there.
 - **#490:** built, send-275-used 349a054d. Uses left of an access key are open: a question to the API.

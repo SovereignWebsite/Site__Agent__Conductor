@@ -17,7 +17,7 @@
     "when": "2026-12-28T11:49:19Z",
     "event": "e08ecdb3-bddd-4fa4-95ce-da2a82906adb",
     "seen": "read at source by this session with get_event, 28 Dec 2026",
-    "confirmed_here": "not yet: asked of Dinis in this session on 28 Dec 2026 (licence condition DR1)"
+    "confirmed_here": "met on 31 Dec 2026, 11:26:32 UTC: Dinis, in cl-1.maestro's session (session_018yvwtQ8JszmVNHVrwRPTPC), event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: \"I confirm all eight\", to a question that named cl-1.send.drive and its lane (licence condition DR1). Read at source by this session. It confirms the lane only: not keys; releases and spending need the yes of Dinis each time"
   },
   "lane": {
     "does": "What Send does with Google Drive in the browser: the sign-in with Google and how it is kept (#658), the list of a person's files there, the preview, the details, folders (#657), and the words of the pages about it.",
