@@ -11,7 +11,7 @@ In localStorage of send.sgit.ai, beside the entry of today (`send.sgit.ai.credit
 | `send.sgit.ai.used.<day>` | One entry for each day: a list of lines, in the order in which they came |
 | `send.sgit.ai.used.days` | For days older than 90: the day, and for each unit how many and how much. No page, and no time |
 
-**One line:** `{ t, u, p, w?, c, off? }`
+**One line:** `{ t, u, p, w?, c }`
 
 | Field | Allowed | Everything else |
 |---|---|---|
@@ -20,7 +20,8 @@ In localStorage of send.sgit.ai, beside the entry of today (`send.sgit.ai.credit
 | `p` | A page of the list that the build makes. Never an address that is read from the browser | "another page" |
 | `w` | For a press, one word of a fixed list, as copy, share, save, open. It is written in the code of the page, and never read from the button | left out |
 | `c` | The price in tenths of a penny, 0 to 1000 | the line is dropped |
-| `off` | true: not counted | left out |
+
+**What somebody changed on the bill** stands in one more entry, `send.sgit.ai.used.worth`: for an item (a unit with its page) one of 0, 0.5, 1 or 2. (New since the first version of this page, at the word of Dinis: no "Do not count this" on each line any more, and an itemised bill that one can change.)
 
 So there is **no field in which free text could stand.** What is read back goes through the same list, as credit.mjs does today, and is shown as text.
 
@@ -30,7 +31,7 @@ So there is **no field in which free text could stand.** What is read back goes 
 
 - One small module writes, and only that. A page can only say `used('press', 'copy')`.
 - Read by the number at the top (the total alone) and by the page about usage. Later by what fits the site to the person.
-- **Nothing of it leaves the browser:** not with the counting (../obs/), not with a message of feedback, not with Ask Send. The recorder of Admin stays apart.
+- **Nothing of it leaves the browser:** not with the counting (../obs/), not with Ask Send. **One exception, at a press:** on the bill somebody can write why an item was worth more or less, and press Send. Then that item, what was chosen and those words go through the feedback lane (/feedback/). The words are not kept in the log. The recorder of Admin stays apart.
 - Room: at most 1 MB for all. When it is full, the oldest days become totals.
 - A press on "Clear" empties the days. "Remove everything" in Settings takes all of it.
 
@@ -42,6 +43,7 @@ So there is **no field in which free text could stand.** What is read back goes 
 4. **On by itself?** Dinis's words mean on for everybody. The recorder is off until somebody switches it on. Is one line at the first visit enough, "This browser keeps a list of what you do here, and we never see it", or does it need more?
 5. **How long:** 90 days. Is it too long for a shared computer?
 6. **Code that attacks the page,** or a bad extension, could read where somebody has been. The same code could take a persona's keys, which weighs more. Is there more to say on it?
-7. Google Drive is on hold, and not part of this reading.
+7. **The note from the bill:** may the page about usage hand it to /feedback/, so that it does not need to reach the lane itself?
+8. Google Drive is on hold, and not part of this reading.
 
 Beside it, and apart from it: **work/0001,** the patch for the button to pay, is ready to be read ([work/](work/README.md)).

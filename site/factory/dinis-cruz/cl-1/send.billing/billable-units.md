@@ -54,7 +54,7 @@ The rules for all of it: [principles.md](principles.md). Where the pages go: [wh
 
 **Two rules, so that it stays fair:**
 1. **One thing, one price.** The press that sends a file is in the 5p, and is not charged again. Loading the same page again within one visit costs nothing more.
-2. **Nothing stops below zero,** as today, and each line has "Do not count this".
+2. **Nothing stops below zero,** as today.
 
 ## One line of the log
 
@@ -69,7 +69,14 @@ The rules for all of it: [principles.md](principles.md). Where the pages go: [wh
 It is the page behind the number, grown up, at /usage/ if Dinis agrees:
 - by day and by visit: what I opened, made and sent, and what it cost
 - what the money went on, by kind
-- "Do not count this", clear a day, clear it all, and take it along as a file
+- clear it, and take it along as a file
+
+**The list has no buttons on its lines.** Dinis, 31 December, 12:51:52Z, event 5fadb06d-840d-4c01-a70b-59c21c21c0cf: "I don'y think we need that 'do not count this' on all of them, since we are not enforcing payment (and this is polluting the UI)". Presses that follow each other stand on one line.
+
+**The itemised bill is the one place for changes,** "(not by default, but via an option)", and "this will also allow me to provide feedback on some of those items":
+- Each item with its times, its price and its sum.
+- "Make changes" is a choice. Then one presses an item, and only that one opens: what it was worth, from nothing to double, as the newsroom does, and why, if one likes.
+- **The words go to us only at a press on Send,** through the feedback that Send has: the item, what was chosen and the words, and nothing else of the list.
 
 ## Somebody else at the same screen
 

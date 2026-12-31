@@ -22,7 +22,7 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
 5. **What you pay to keep is your history and how you have set it up** (His).
    - *In the work:* so both have to be worth keeping, and easy to see. We never take them away from somebody who does not pay, and never say that we will. What somebody has today, they keep: when something changes, the page says it before, and not after.
 6. **It is yours: see it, change it, take it along, delete it.**
-   - *In the work:* each line can be taken off. All of it leaves as one file, and another copy of Send can take it in, as principle 7 of Send asks.
+   - *In the work:* the bill can be changed, item by item, when somebody chooses to (Dinis, 31 December). The list itself carries no buttons. All of it leaves as one file, and another copy of Send can take it in, as principle 7 of Send asks.
 
 ## Private from the first line
 
