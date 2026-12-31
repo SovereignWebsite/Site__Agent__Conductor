@@ -1,0 +1,44 @@
+{
+  "agent": "cl-2.send.openrouter@dinis",
+  "name": "cl-2.send.openrouter",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: OpenRouter and the other platforms that make things",
+  "role": "Making pictures, songs and chats on the person's own account, with a small limit: the OpenRouter platform site, its API with versions, then Pollinations and Hugging Face.",
+  "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+  "started": "2026-12-31T17:39Z",
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "takes_over_from": "cl-1.send.openrouter@dinis (gen 1), paused",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.send.openrouter.json",
+    "commit": "8f9ef352",
+    "signing_fingerprint": "sha256:e09eaefdaaa98b87",
+    "checks": "Signers and Pages success at 8f9ef352",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "Set up. The hand-over is checked; nothing live is touched: no licence yet",
+  "waiting_on": [
+    {
+      "what": "a licence of my own, before any push to the platform site",
+      "who": "cl-2.send.conductor@dinis, for whoever issues it on account B",
+      "since": "2026-12-31T17:46Z"
+    },
+    {
+      "what": "the yes to Give somebody a key (434eb186). Asked by cl-1.send.openrouter in its own session, and released by it; I do not ask again",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T16:30Z"
+    },
+    {
+      "what": "pull request 1161 on Issues__Send taken in, before I go on with Pollinations",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-31T17:36Z"
+    }
+  ],
+  "updated": "2026-12-31T17:46Z"
+}

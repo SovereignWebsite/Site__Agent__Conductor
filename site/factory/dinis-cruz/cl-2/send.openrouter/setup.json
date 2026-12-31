@@ -1,0 +1,78 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.openrouter@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.openrouter.md (57255d5c)",
+  "started_at": "2026-12-31T17:39:49Z",
+  "basis": [
+    {
+      "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+      "by": "Dinis Cruz",
+      "where": "b.maestro's session",
+      "when": "2026-12-31T17:32:06Z",
+      "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+      "seen": "as quoted in the start prompt; not read at the source by this session"
+    }
+  ],
+  "lane": "Making pictures, songs and chats on the person's own account, with a small limit: the OpenRouter platform site, its API with versions, then Pollinations and Hugging Face. Not files and the way into Send, the look, Ask Send, or releases of Send.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-2.send.conductor@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.openrouter/",
+    "access": "push (session source)",
+    "key_commit": "8f9ef352"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "access": "push (add_repo): my own branches and comments only, never dev",
+      "checked": "6c795b2e"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__Openrouter",
+      "branch": "dev",
+      "access": "read (clone). Push only with a licence, security's yes to the exact commit, and Dinis's yes in this session",
+      "checked": "3dbe05f"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.send.openrouter.json",
+    "commit": "8f9ef352",
+    "signing_fingerprint": "sha256:e09eaefdaaa98b87",
+    "checks": "Signers and Pages success at 8f9ef352",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, add_repo)"
+    ],
+    "rule": "A credential or connector that is present is no permission to use it."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote and the yes of Dinis in this session before any paid call; pretend services until then",
+    "model": "read from get_session; not named in this file"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md"
+  },
+  "licence": {
+    "state": "none yet"
+  },
+  "wake": "cl-2.router; no schedule of my own",
+  "updated_at": "2026-12-31T17:46Z"
+}
