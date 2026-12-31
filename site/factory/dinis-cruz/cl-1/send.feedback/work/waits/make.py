@@ -43,18 +43,20 @@ NEW = [
 ]
 ALSO = []
 # answered by Dinis, or taken back by who asked: out, wherever they stand
+# work goes on without these this week, by the words of who asks (billing, ambassador) or as nothing is held up: below the line (at most 12 above: cl-1.send.conductor, 13:17 UTC)
+WAIT = ['Does opening what somebody sent you stay free?', 'May usage, prices and how they work move to a home of their own, /usage/?', 'Two public repositories for the demo rooms, and the domain demo.send.sgit.ai', 'A few words beside £5.00 at the top?', 'Messages: a second view, one line for each thing you asked?']
 GONE = ['May the picture page use models whose maker may keep the request?']
 w = []
 for x in d['waiting']:
     since, also = MORE.get(x['title'], (FIRST.get(x['title']), [])); since = min(s for s in (since, FIRST.get(x['title'])) if s)
     w.append({**{k: x[k] for k in ('agent', 'session', 'title')}, 'since': since, 'also': also, **{k: v for k, v in x.items() if k not in ('agent', 'session', 'title', 'since', 'also')}})
-w = [x for x in w if x['title'] not in GONE]; have = {x['title'] for x in w}; below = [x for x in NEW if x['title'] not in have]          # above the line only what somebody cannot go on without: cl-1.send.conductor puts it there
+w = [x for x in w if x['title'] not in GONE]; have = {x['title'] for x in w}; below = [x for x in NEW if x['title'] not in have] + [x for x in w if x['title'] in WAIT]; w = [x for x in w if x['title'] not in WAIT]          # above the line only what somebody cannot go on without: cl-1.send.conductor puts it there
 for x in w:
     if 'counts' in x: continue          # who keeps the file has marked it already: that stands
     if x['title'] in ABOUT: x.update(counts=False, about=ABOUT[x['title']])
     elif any(x['title'].startswith(c) for c in COUNTS): x.update(counts=False, will_count=True)          # nothing counts before the lane checks a signature; will_count: which do then (cl-1.send.conductor)
 w.sort(key=lambda x: (rank(x['title']), x['since']))
-low = [{'agent': x['agent'], 'session': S[x['agent']], 'text': f"Since {day(x['since'])}: {x['title']}{'' if x['title'].endswith('?') else '.'} {x['context'][-1] if 'advice' in x['context'][-1] else ''} What it unlocks: {x['unlocks']} The words: \"{x['say']}\"".replace('  ', ' ')} for x in sorted(below, key=lambda x: x['since'])]
+low = [{'agent': x['agent'], 'session': S[x['agent']], 'text': f"Since {day(x['since'])}: {x['title']}{'' if x['title'].endswith('?') else '.'} {next((c for c in reversed(x['context']) if 'advice' in c), '')} What it unlocks: {x['unlocks']} The words: \"{x['say']}\"".replace('  ', ' ')} for x in sorted(below, key=lambda x: x['since'])]
 new = {**d, 'waiting': w, 'maybe': low + [m for m in d['maybe'] if not m['text'].startswith('Since ')]}
 for i, x in enumerate(w, 1): print(i, x['since'], x['agent'], '|', x['title'], '|', 'will count' if x.get('will_count') else 'a note' + (': ' + x['about'] if x.get('about') else ''))
 print(len(low), 'below the line;', len(new['maybe']) - len(low), 'later ones stay after them'); assert all(m['session'] for m in low)
