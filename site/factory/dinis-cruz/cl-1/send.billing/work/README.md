@@ -14,6 +14,7 @@
 | 0011 | Catalogue 0.1.3: each step says under which name it is counted (one list with cl-1.send.dev-ops). No price changed | Security: yes |
 | 0012 | Below the switch of the list: it does not stop our counting. And the check for Portuguese pages knows 0.1p, which the table of 0008 has. Goes with 0008 | Security: yes |
 | 0013 | A test only: the Portuguese comes from the list of words (cl-1.send.dev-ops). Goes with 0009 | A test only |
+| 0015 | In on-278/: a test only, the words of the secret page. On send-279-join 56218c8e | A test only |
 | 0014 | Catalogue 0.1.4: only names that are true today. On 0011, data only | Security: yes |
 
 **The switch-on, ready for the release branch:** [on-278/](on-278/) has 0008 to 0014 made once more on send-278-join 5107d1d50, with the new home page. `git am on-278/*.patch` goes through, then the build. 0009 to 0014 are the same as above, and 0008 adds and takes away the same lines; only the lines around them moved. 0003 to 0007 are in that branch already, off for everybody. **Dinis said yes to 1p, 0.1p and the line of the first visit** (17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8).
