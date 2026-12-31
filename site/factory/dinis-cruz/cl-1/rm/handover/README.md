@@ -71,7 +71,7 @@ https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev, after 31 December
 | Here | Where to begin | Its own hand-over |
 |---|---|---|
 | cl-1.rm.site, session_018yvwtMVhuzTAsgTXYzHhwD | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.site/restart.md) | on top of it, d5bce26 |
-| cl-1.rm.picture, session_018yvwtLhtsGpPjvxUUXek67 | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/restart.md) | asked for, follows |
+| cl-1.rm.picture, session_018yvwtLhtsGpPjvxUUXek67 | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/restart.md) | on top of it, 1b62779. The first real picture (rm-4) needs kind 9 of the picture skill, which stays on account A with cl-1.send.skill |
 | cl-1.rm.evidence, session_018yvwtQ5HK8pnnyHcChCJPG | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.evidence/restart.md) | on top of it, 40951a2. It keeps the private lane of Dinis until the page encrypts for your agent |
 | cl-1.rm.vault, session_018yvwtPtQTni7qd4M8ztbCY | [its restart.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.vault/restart.md), and plan.md, version 9 | on top of it, 0c8ff01. It makes no vault here |
 | cl-1.rm.conductor | [../restart.md](../restart.md), [../now.md](../now.md), [../role.md](../role.md), [../plan.md](../plan.md), [the licence](../licence/licence.json) | this page |
