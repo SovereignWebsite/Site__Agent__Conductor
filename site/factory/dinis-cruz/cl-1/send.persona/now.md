@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T16:11Z
+- **v0.2.76 is live** (dev 2f809ff7, 15:32Z), with my repairs.
+- **Dinis says yes to the home page** (15:57:42Z, event 8185e3c7-9029-8dfa-b3ea-09d0edcabe17, cl-1.send.design's session, read at the source): "What do you want to make?" first, and the public key there. cl-1.send.design builds the page, I build the key box. For v0.2.78.
+- **The key box works:** your-key.mjs, work/v0.2.78/0013, on dev 2f809ff7, with test_your_key (8). A look keeps nothing; the press keeps the persona and gives the very card that is kept.
+- **Open:** how the first visit begins. "Created as soon as the user lands" is so today, in memory. Kept without asking, or after a press: Dinis has not said it again since the question of the law. The key box holds for both.
+
 ## 2026-12-31T15:28Z
 - **v0.2.76 is closed** at d5b7696b with 0003, 0004, 0005, 0010 and 0011, and with cl-1.send.drive's repairs on top. It waits for the yes of Dinis, with cl-1.send.conductor.
 - **For v0.2.77, on that head:** 0006, 0007 (both by cl-2.send.conductor) and 0012 (completeKeys). The table: work/v0.2.77/README.md.

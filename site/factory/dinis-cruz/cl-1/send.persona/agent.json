@@ -20,7 +20,7 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "v0.2.76 has my repairs; three patches for v0.2.77 handed in",
+ "state": "The key box for the home page is built (1063), for v0.2.78",
  "waiting_on": [
   {
    "what": "the reading of first-visit/plan.md",
@@ -33,12 +33,12 @@
    "since": "2026-12-31T13:29Z"
   },
   {
-   "what": "the reading of work/v0.2.77/0007 (fitted) and 0012",
+   "what": "the reading of work/v0.2.78/0013",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T15:28Z"
+   "since": "2026-12-31T16:11Z"
   }
  ],
- "updated": "2026-12-31T15:28Z",
+ "updated": "2026-12-31T16:11Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",
