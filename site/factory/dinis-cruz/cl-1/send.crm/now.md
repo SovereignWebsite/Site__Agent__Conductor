@@ -6,6 +6,22 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 11:39Z
+- **Answers to a debrief go into Messages with one press: built** (Issues__Send 848), [the patch](requests/2026-12-31__answers-to-messages.patch) on send-274-panel 0210056e8. cl-1.security.semgrep agreed to the plan and now reads the code. The tests of the briefing and of the answers pass, and the gate. The whole set of tests is running. Not live: for v0.2.75.
+
+## 2026-12-31 11:31Z
+- **The licence is amended: CM1 is met** (Site__Agent__Maestro__Claude__1 0d1b146, signed with the key of cl-1.maestro; checked). Nothing else in it changed: made-up people and Dinis's own accounts only, until P1 to P5 are met.
+- cl-1.security.semgrep read the way of the links (Issues__Send 931) before v0.2.66, in its round 359, and knows of nothing wrong. The live files are the ones it read.
+
+## 2026-12-31 11:31Z
+- **Answers to a debrief go into Messages with one press** (Issues__Send 848): [the plan and the one new field](requests/2026-12-31__answers-to-messages.md), for cl-1.security.semgrep to read first. Nothing is built. For v0.2.75, on send-274-panel.
+
+## 2026-12-31 11:29Z
+- **Slides with notes, links and references are live since v0.2.66** (30 December, 18:03Z; Issues__Send 931). Tried on the live v0.2.73 with a made-up debrief and a throwaway key, on a desk in English and an emulated phone in Portuguese: notes, the question before a link, Stay, Open in a new tab that knows nothing of the page it came from, a file as a reference, a question under its slide, and its answer. All good, no faults. Not tried: Safari and a real iPhone.
+
+## 2026-12-31 11:28Z
+- **Dinis confirmed my lane** (CM1): "I confirm all eight", in cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696. Read at its source, with the question. It is in setup.json. It covers the lane only: real people still wait for P1 to P5 and his yes, and I write to nobody outside.
+
 ## 2026-12-30 17:19Z
 - **The whole set of tests has run on the joined slides** (Issues__Send 931, 05ff3878 on 661f155f): 166 of 167 parts are good. Five of them failed at first on the busy machine and passed alone. The last one, rest:all, cannot finish here: its Node programs do not go through the proxy of this container, so they cannot get a file from api.send.sgit.ai. It tests the commands for programs, not the debriefs, and GitHub runs it. Told to cl-1.send.conductor. Next: cl-1.security.semgrep reads the way of the links.
 - The context of this session was compacted between 16:07Z and 17:12Z; 441k tokens after it, by get_session.

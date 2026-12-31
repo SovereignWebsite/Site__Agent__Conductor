@@ -4,6 +4,33 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 11:31Z
+- **First after v0.2.74: #1045, review a workflow on the site and say it to the agent who makes it.** Dinis: "one of the most important workflows that we need to unlock is my ability (and eventually the users) to use the website to review current workflows and provide feedback directly to you (or specific agents)". Drawn by cl-1.send.design after the menu. It needs the lanes: asked.
+- **cl-1.send.qa stops v0.2.74 as it stands:** one letter typed in a tab of v0.2.73 writes over the history that the new version has saved. cl-1.send.dev closes it.
+- An agent cannot see how much usage an account has left (Dinis is right); #1044 does not ask for it any more. The sorted list of cl-1.send.pm stands there: 24 free.
+
+## 2026-12-31 11:22Z
+- **Nothing is parked for January any more.** Dinis, 11:19:32Z (event 8ca3a5d9-b0fe-497d-a483-87b48f528536): "as long as we have accounts with usage capacity we should be creating as much as we can (since we have extra usage from Claude until the 3rd of Jan)". Ten issues taken up again (1, 51, 74, 124, 311, 384, 400, 490, 507, 655), each with who does it; #1044 calls every account; cl-1.send.pm sorts the labels next and ready.
+- **cl-1.send.qa started** (session_018yvwtPhzQaLzDAx8G4aRGe): browsers that live on. A fault that it finds stops v0.2.74.
+- **v0.2.74, security so far:** yes to all in 83606e75; 0078 yes once the check of ancestry is in; the panel and the menu: heads awaited. Then the joined head.
+- **ask.send.sgit.ai is live, v0.1.2** (cl-1.send.llm). Patches 0008 (privacy text) and 0011 (commands with "/") are not in the yes for v0.2.74: ask Dinis, or v0.2.75.
+
+## 2026-12-31 11:18Z
+- **Dinis says yes to v0.2.74, on conditions** (11:18:50Z, event 76fd12e5-0d38-40b1-a03c-d77df2935a51: "Yes, v0.2.74 when green"). My question was: live as soon as security has approved every part and the full test run is green, without asking again; if the Tools menu holds it up, it moves to v0.2.75. **The yes covers only:** what stands in send-274-join 83606e75 (0010 is in), send-274-panel (cl-1.send.dev), patch 0078 (cl-1.send.dev-ops), the Tools menu (cl-1.send.design). Anything more needs a new yes.
+- Before it goes out: security's yes for each part and for the joined whole, the full run on the very head, new comments and open pull requests read in the same minute, the build of v0.2.73 kept.
+
+## 2026-12-31 11:05Z
+- **v0.2.73 is live, with v0.2.71 and v0.2.72,** since 10:55:58Z (dev b9685f71), on the yes of Dinis at 10:52:46Z (event 3578b43f-2ce6-8f75-8d2f-e31182761384: "Yes release it now and yes to the other two"). The other two: #977 on Send (cl-1.send.dev), and 30 days for a key card (the call for cards is on #963).
+- **Two faults in Messages, found by Dinis:** the history looks lost when another key comes; an open tab loses its code at a release (my omission since v0.2.63). Branch send-274-panel, owned by cl-1.send.dev; the release check by cl-1.send.dev-ops; QA asked on #848; the page of all wishes for the panel by cl-1.send.design.
+- **Dinis: I conduct and do not build.** In restart.md.
+- **v0.2.74:** send-274-join a1295fb6, no full run yet; waits for the panel, #1039, #844 and the cards.
+
+## 2026-12-31 10:48Z, wake
+- **Dinis is up:** a yes at 10:21:07Z in the session of cl-1.rm.conductor (event 55c4eb75-8d81-89f8-a10f-69d54ccae7c0, "Yes on 1 and 2"): version 8 of "Just a chat", and the look of "See what is inside" for riskmandate.ai. For the page on Send it is not an answer; asked again.
+- **Taken in:** #1034 to #1038. **v0.2.74 is the base:** send-274-join 7f5b1746: version 8 on the licence page, #1035 and #1036 (cg-1), #1037 (cl-4: one next step), #1038 (cl-2: a message for you opens at once). No full run yet: #1039 (cl-3) and two repairs of the note 24 are on their way.
+- **v0.2.73 is ready, with v0.2.71 and v0.2.72,** and waits for the yes of Dinis. cl-2 walked every way of making and opening on it: no difference to the live site.
+- With security: #1038; and may the card of a persona go along to any contact (#844).
+
 ## 2026-12-31 09:01Z
 - **v0.2.73 is ready, with v0.2.71 and v0.2.72 inside:** send-273-join c71979c9, run 52934131839 green at its first try, security yes (round 368). release73.sh and release73.msg are prepared (@TIME@, @EVENT@, @WORDS@).
 

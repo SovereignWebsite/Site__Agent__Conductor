@@ -144,5 +144,14 @@
     "access": "read only"
   },
   "lane_confirmed_by_dinis": "not yet in a form that names cl-1.send.design and its lane (DS1); asked here on 2026-12-28",
-  "key_exposures": []
+  "key_exposures": [],
+  "lane_confirmed": {
+    "by": "Dinis Cruz",
+    "words": "I confirm all eight",
+    "when": "2026-12-31T11:26:32Z",
+    "where": "cl-1.maestro's session",
+    "event": "f8ad78ee-e58e-45cb-b7f3-ffd965f5f696",
+    "what": "the lane only (DS1)",
+    "seen": "passed on by cl-1.send.conductor, 31 Dec 2026; not read at the source yet"
+  }
 }

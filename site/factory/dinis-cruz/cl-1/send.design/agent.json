@@ -1,90 +1,90 @@
 {
-  "agent": "cl-1.send.design@dinis",
-  "name": "cl-1.send.design",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "owner": "dinis-cruz",
-  "project": "SGit Send: how it looks and feels",
-  "role": "Takes the notes and bugs of Dinis on how send.sgit.ai looks and feels, makes the design, and makes the repair.",
-  "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
-  "started": "2026-12-28T10:52Z",
-  "started_by": {
-    "agent": "cl-1.send.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ "agent": "cl-1.send.design@dinis",
+ "name": "cl-1.send.design",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "SGit Send: how it looks and feels",
+ "role": "Takes the notes and bugs of Dinis on how send.sgit.ai looks and feels, makes the design, and makes the repair.",
+ "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+ "started": "2026-12-28T10:52Z",
+ "started_by": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.send.conductor@dinis (send_message)",
+ "cell": "SovereignWebsite/AgileCell__App__SGit-Send (not yet a listed member)",
+ "key": {
+  "file": "site/keys/cl-1.send.design.json",
+  "commit": "449ab03",
+  "signing_fingerprint": "sha256:b343d4491b820de2",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "Tools in the menu for v0.2.74; then two faults of the side panel and its debug pane",
+ "waiting_on": [
+  {
+   "what": "the £5 payment link from Stripe, for \"Pay £5\"",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:38Z"
   },
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.send.conductor@dinis (send_message)",
-  "cell": "SovereignWebsite/AgileCell__App__SGit-Send (not yet a listed member)",
-  "key": {
-    "file": "site/keys/cl-1.send.design.json",
-    "commit": "449ab03",
-    "signing_fingerprint": "sha256:b343d4491b820de2",
-    "note": "A session key: it ends with this session."
+  {
+   "what": "a yes to the page that shows what is inside a picture (977)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T18:09Z"
   },
-  "state": "Two drawings wait for a yes: the user area, and what is inside a picture",
-  "waiting_on": [
-    {
-      "what": "the £5 payment link from Stripe, for \"Pay £5\"",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T11:38Z"
-    },
-    {
-      "what": "a yes to the page that shows what is inside a picture (977)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T18:09Z"
-    },
-    {
-      "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T16:10Z"
-    },
-    {
-      "what": "a yes to the drawings: sending a file (936), your files (510)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T11:12Z"
-    },
-    {
-      "what": "a yes to the top bar for the demo and skill sites (941)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T11:47Z"
-    },
-    {
-      "what": "the word beside the £5.00 at the top (82)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T13:10Z"
-    },
-    {
-      "what": "a yes to the drawing: what became of it (932)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T10:55Z"
-    }
-  ],
-  "updated": "2026-12-31T10:26Z",
-  "done": [
-    {
-      "when": "2026-12-31T10:26Z",
-      "text": "Live, from my drawing: see what is inside a picture",
-      "url": "https://images.tool.sovereignweb.site/v0.2.0/"
-    },
-    {
-      "when": "2026-12-30T18:09Z",
-      "text": "See what is inside a picture, as a page to click",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
-    },
-    {
-      "when": "2026-12-30T18:09Z",
-      "text": "Live in v0.2.66: the slides of a debrief come first, on a dark stage",
-      "url": "https://send.sgit.ai/open/"
-    },
-    {
-      "when": "2026-12-30T16:08Z",
-      "text": "The user area with its own navigation, people, inbox and key, as a page to click",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
-    },
-    {
-      "when": "2026-12-30T14:41Z",
-      "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
-      "url": "https://send.sgit.ai/login/"
-    }
-  ]
+  {
+   "what": "a yes to the user area as drawn (964 to 967), and whether opening stays free",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T16:10Z"
+  },
+  {
+   "what": "a yes to the drawings: sending a file (936), your files (510)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:12Z"
+  },
+  {
+   "what": "a yes to the top bar for the demo and skill sites (941)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T11:47Z"
+  },
+  {
+   "what": "the word beside the £5.00 at the top (82)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T13:10Z"
+  },
+  {
+   "what": "a yes to the drawing: what became of it (932)",
+   "who": "Dinis Cruz",
+   "since": "2026-12-30T10:55Z"
+  }
+ ],
+ "updated": "2026-12-31T11:33Z",
+ "done": [
+  {
+   "when": "2026-12-31T11:12Z",
+   "text": "The side panel: everything that Dinis asked for, and where it stands",
+   "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.design/side-panel/"
+  },
+  {
+   "when": "2026-12-31T10:26Z",
+   "text": "Live, from my drawing: see what is inside a picture",
+   "url": "https://images.tool.sovereignweb.site/v0.2.0/"
+  },
+  {
+   "when": "2026-12-30T18:09Z",
+   "text": "See what is inside a picture, as a page to click",
+   "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
+  },
+  {
+   "when": "2026-12-30T18:09Z",
+   "text": "Live in v0.2.66: the slides of a debrief come first, on a dark stage",
+   "url": "https://send.sgit.ai/open/"
+  },
+  {
+   "when": "2026-12-30T16:08Z",
+   "text": "The user area with its own navigation, people, inbox and key, as a page to click",
+   "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
+  }
+ ]
 }

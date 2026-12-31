@@ -1,0 +1,523 @@
+{
+ "at": "2026-12-31T11:26:42.253Z",
+ "out": [
+  {
+   "model": "claude-haiku-5.5 (Amazon)",
+   "q": "I sent a file to the wrong person. Can I stop it?",
+   "lang": "en",
+   "ms": 4391,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"sent to the wrong person stop or cancel a sent file\"}",
+    "docs.page {\"page\":\"/sent/\",\"about\":\"Whether a file already sent to the wrong person can be stopped or cancelled\"}"
+   ],
+   "text": "It depends on how you sent it. On the page \"/sent/\", you can use \"Stop it for everybody\" for a file that is stored on our server. That deletes the encrypted file there, so no link opens it any more. Anyone who had already saved it keeps their copy. A file that is whole inside its picture cannot be stopped by anyone, and the page \"/learn/problems/\" says the same. The list is only in this browser, so use the browser you sent from.",
+   "said": [],
+   "low": [
+    "Cost: $0.0006."
+   ],
+   "buttons": [
+    "Open What you sent"
+   ],
+   "rounds": 2,
+   "faults": []
+  },
+  {
+   "model": "claude-haiku-5.5 (Amazon)",
+   "q": "How large can my file be, and does it cost anything?",
+   "lang": "en",
+   "ms": 4932,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"maximum file size and price\"}",
+    "docs.page {\"page\":\"/send/\",\"about\":\"file size limit and cost of sending a file\"}",
+    "docs.page {\"page\":\"/use/pricing/\",\"about\":\"prices and file size limits\"}"
+   ],
+   "text": "A file can be up to 20 MB if you send it inside a picture, with no account needed. Through your own Google Drive it can be up to 100 MB. Sending a file through our server, for files under 4 MB, needs an access key. The prices page (/use/pricing/) says sending a file in a picture or through your own Google Drive is free, marked with an asterisk that points to a pay-what-you-like credit. Opening files is free.",
+   "said": [],
+   "low": [
+    "Cost: $0.0010."
+   ],
+   "buttons": [
+    "Open Send",
+    "Open Prices"
+   ],
+   "rounds": 2,
+   "faults": []
+  },
+  {
+   "model": "mistral-5-flash (Mistral)",
+   "q": "I sent a file to the wrong person. Can I stop it?",
+   "lang": "en",
+   "ms": 7966,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"sent file wrong person stop revoke cancel recall access\"}",
+    "docs.page {\"page\":\"/learn/problems/\",\"about\":\"whether a sent file can be stopped, revoked or taken back after being sent to the wrong person\"}"
+   ],
+   "text": "It depends on how you sent it. The page “When something goes wrong” says that a file on Send’s server can be stopped from “What you sent” in the same browser: press “Check if they still work”, then “Stop it for everybody”. This needs your access key.\n\nFor a file in your own Google Drive, stop sharing or delete it there. A file contained whole inside its picture cannot be stopped, and anyone who downloaded it beforehand still has it.",
+   "said": [],
+   "low": [
+    "Cost: $0.0007."
+   ],
+   "buttons": [
+    "Open When something goes wrong"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "mistral-5-flash (Mistral)",
+   "q": "Como envio uma palavra-passe a um amigo?",
+   "lang": "pt",
+   "ms": 8483,
+   "steps": [
+    "Procurou nas páginas do Send",
+    "Leu uma das nossas páginas",
+    "Leu uma das nossas páginas"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"enviar palavra-passe a um amigo password amigo\"}",
+    "docs.page {\"page\":\"/use-cases/send-a-password/\",\"about\":\"Como enviar uma palavra-passe a um amigo\"}",
+    "docs.page {\"page\":\"/answers/password-on-whatsapp/\",\"about\":\"Como enviar uma palavra-passe por mensagem\"}"
+   ],
+   "text": "A página «Enviar uma palavra-passe» diz que deves escrevê-la no Send, que a encripta no teu navegador e a transforma numa imagem. Envia essa imagem num chat que só o teu amigo lê; ele guarda a imagem inteira e abre-a no Send para ler e copiar a palavra-passe. É grátis e não precisa de conta. Como quem tiver a imagem consegue lê-la, a página sugere, para mais proteção, encriptá-la só com a chave do teu amigo ou enviá-la em duas imagens por dois chats diferentes.",
+   "said": [],
+   "low": [
+    "Custou $0.0007."
+   ],
+   "buttons": [
+    "Abrir Enviar uma palavra-passe",
+    "Abrir Enviar uma palavra-passe em segurança por mensagem"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "mistral-5-flash (Mistral)",
+   "q": "How large can my file be, and does it cost anything?",
+   "lang": "en",
+   "ms": 9009,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"maximum file size file size limit cost pricing free Send\"}",
+    "docs.page {\"page\":\"/\",\"about\":\"file size limits and cost\"}",
+    "docs.page {\"page\":\"/use/pricing/\",\"about\":\"file size limits, prices, accounts and any conditions\"}"
+   ],
+   "text": "The Prices page says your file can be up to 20 MB inside a picture, or up to 100 MB through your own Google Drive. Both are marked “free*”, meaning you can use them without paying, though payment is invited if Send is worth something to you. Sending through Send’s server is listed for files under 4 MB and requires an access key; the Home page lists that key at £5.",
+   "said": [],
+   "low": [
+    "Cost: $0.0007."
+   ],
+   "buttons": [
+    "Open Home",
+    "Open Prices"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "claude-haiku-5.5 (Amazon)",
+   "q": "Como envio uma palavra-passe a um amigo?",
+   "lang": "pt",
+   "ms": 3938,
+   "steps": [
+    "Procurou nas páginas do Send",
+    "Leu uma das nossas páginas"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"enviar palavra-passe\"}",
+    "docs.page {\"page\":\"/use-cases/send-a-password/\",\"about\":\"como enviar uma palavra-passe a alguém\"}"
+   ],
+   "text": "Segundo a página \"Enviar uma palavra-passe em segurança\", no send.sgit.ai, põe a palavra-passe dentro de uma imagem no seu navegador e envia essa imagem num chat que só a pessoa certa lê. Quem tiver a imagem consegue ler a palavra-passe. Diz as palavras secretas à pessoa por telefone, e não no mesmo chat. Se quiser mais proteção, envia duas imagens por dois caminhos diferentes, por exemplo os dados num chat e a chave num e-mail.",
+   "said": [],
+   "low": [
+    "Custou $0.0010."
+   ],
+   "buttons": [
+    "Abrir Enviar uma palavra-passe"
+   ],
+   "rounds": 2,
+   "faults": []
+  },
+  {
+   "model": "mistral-5-flash (Mistral)",
+   "q": [
+    "What can Send see in my Google Drive?",
+    "and how do I take that right away again?"
+   ],
+   "lang": "en",
+   "ms": 3942,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Looked in the pages of Send"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"Google Drive revoke permission disconnect access remove right\"}",
+    "docs.page {\"page\":\"/learn/google-drive/\",\"about\":\"How to revoke or remove Send's access to Google Drive\"}",
+    "docs.search {\"words\":\"Google Drive take away access revoke disconnect Send settings\"}"
+   ],
+   "text": "The “Why Google Drive?” page says to open the linked apps of your Google account and remove Send’s access there. Doing that ends the permission for Send and for our other sites that share this sign-in.",
+   "said": [],
+   "low": [
+    "Cost: $0.0004."
+   ],
+   "buttons": [
+    "Open Google Drive"
+   ],
+   "rounds": 6,
+   "faults": []
+  },
+  {
+   "model": "claude-haiku-5.5 (Amazon)",
+   "q": "Can I send a file to somebody by fax with Send?",
+   "lang": "en",
+   "ms": 4408,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"fax\"}",
+    "docs.page {\"page\":\"/send/\",\"about\":\"How to send a file to someone, and the ways it can be delivered\"}"
+   ],
+   "text": "No page says you can send a file by fax. Our search for \"fax\" found nothing, and the [/send/](/send/) page describes sending a file as a picture that you pass on yourself, through a chat or by saving it. It does not mention fax.",
+   "said": [],
+   "low": [
+    "Cost: $0.0009."
+   ],
+   "buttons": [
+    "Open Send"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "gpt-6-luna (Microsoft)",
+   "q": "I sent a file to the wrong person. Can I stop it?",
+   "lang": "en",
+   "ms": 4496,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"wrong person stop revoke cancel delete file sent link recipient access sent file\"}",
+    "docs.page {\"page\":\"/learn/problems/\",\"about\":\"Can I stop a file sent to the wrong person?\"}"
+   ],
+   "text": "It depends how you sent it. For a file on Send’s server, go to “What you sent” in the same browser, check the link, then press “Stop it for everybody”. You’ll need your access key. A file in your Google Drive can be stopped by stopping sharing or deleting it there. A file inside a picture, or a secret, cannot be taken back; anyone who downloaded the file already still has it. The “When something goes wrong” page explains this.",
+   "said": [],
+   "low": [
+    "Cost: $0.0006."
+   ],
+   "buttons": [
+    "Open When something goes wrong"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "mistral-5-flash (Mistral)",
+   "q": "Can I send a file to somebody by fax with Send?",
+   "lang": "en",
+   "ms": 15586,
+   "steps": [
+    "Looked in the pages of Send",
+    "Looked in the pages of Send",
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"fax send file\"}",
+    "docs.search {\"words\":\"fax telephone number send document\"}",
+    "docs.search {\"words\":\"how to send a file recipient chat\"}",
+    "docs.page {\"page\":\"/send/\",\"about\":\"Whether Send can send a file by fax, and what sending methods are described\"}",
+    "docs.page {\"page\":\"/learn/\",\"about\":\"Whether Send can send a file by fax, and how files are delivered\"}"
+   ],
+   "text": "No page says that Send supports fax, so I can’t confirm that. The “Send a file or a secret” and “How it works” pages describe sending an encrypted picture through a chat, or using Google Drive or Send’s server; neither mentions fax.",
+   "said": [],
+   "low": [
+    "Cost: $0.0010."
+   ],
+   "buttons": [
+    "Open Send",
+    "Open How it works"
+   ],
+   "rounds": 4,
+   "faults": []
+  },
+  {
+   "model": "claude-haiku-5.5 (Amazon)",
+   "q": [
+    "What can Send see in my Google Drive?",
+    "and how do I take that right away again?"
+   ],
+   "lang": "en",
+   "ms": 3372,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"revoke Google Drive permission remove access\"}",
+    "docs.page {\"page\":\"/learn/google-drive/\",\"about\":\"How Send uses Google Drive and how to remove its access\"}"
+   ],
+   "text": "You can remove Send's access from your Google account's linked apps page at myaccount.google.com/linkedapps. The page Why Google Drive? says that taking access away there ends it for Send, and for Send's other sites that share this sign-in. It does not say what happens to files Send already made, so I can't tell you that.",
+   "said": [],
+   "low": [
+    "Cost: $0.0007."
+   ],
+   "buttons": [
+    "Open Google Drive"
+   ],
+   "rounds": 4,
+   "faults": []
+  },
+  {
+   "model": "gpt-6-luna (Microsoft)",
+   "q": "How large can my file be, and does it cost anything?",
+   "lang": "en",
+   "ms": 6540,
+   "steps": [
+    "Looked in the pages of Send",
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"maximum file size limit upload file size\"}",
+    "docs.search {\"words\":\"pricing cost free file send credit\"}",
+    "docs.page {\"page\":\"/\",\"about\":\"Maximum file size limits\"}",
+    "docs.page {\"page\":\"/use/pricing/\",\"about\":\"Cost and free file sending\"}"
+   ],
+   "text": "You can send up to **20 MB inside a picture** or **100 MB through your own Google Drive**, both free. Sending through Send’s server needs an access key; the Starter Pack costs **£5**. The **Prices** page gives these limits and costs.",
+   "said": [],
+   "low": [
+    "Cost: $0.0009."
+   ],
+   "buttons": [
+    "Open Home",
+    "Open Prices"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "gpt-6-luna (Microsoft)",
+   "q": "Can I send a file to somebody by fax with Send?",
+   "lang": "en",
+   "ms": 6025,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"fax send file by fax Send\"}",
+    "docs.page {\"page\":\"/for/\",\"about\":\"Does Send support sending a file by fax?\"}",
+    "docs.page {\"page\":\"/send/\",\"about\":\"Can I send a file to somebody by fax with Send?\"}"
+   ],
+   "text": "The Send page does not say whether you can send a file by fax. It describes sending files as pictures, through Google Drive, or through Send with an access key.",
+   "said": [],
+   "low": [
+    "Cost: $0.0006."
+   ],
+   "buttons": [
+    "Open Who it is for, by group",
+    "Open Send"
+   ],
+   "rounds": 4,
+   "faults": []
+  },
+  {
+   "model": "gpt-6-luna (Microsoft)",
+   "q": "Como envio uma palavra-passe a um amigo?",
+   "lang": "pt",
+   "ms": 6452,
+   "steps": [
+    "Procurou nas páginas do Send",
+    "Procurou nas páginas do Send",
+    "Procurou nas páginas do Send",
+    "Leu uma das nossas páginas"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"send password to friend share password secret encrypt browser link expiry delete after opening\"}",
+    "docs.search {\"words\":\"send a password\"}",
+    "docs.search {\"words\":\"password secret share send link\"}",
+    "docs.page {\"page\":\"/secret/share/\",\"about\":\"How to share a secret such as a password\"}"
+   ],
+   "text": "Abra “Partilhar um segredo ou uma palavra-passe” e escreva a palavra-passe em “O seu segredo”. Depois, copie ou guarde a imagem e envie-a ao seu amigo — envie a imagem, não o endereço da página. Qualquer pessoa que obtenha a imagem pode ler o segredo, por isso envie-a apenas onde só o seu amigo a possa ver. A página explica os passos.",
+   "said": [],
+   "low": [
+    "Custou $0.0006."
+   ],
+   "buttons": [
+    "Abrir Um segredo como imagem"
+   ],
+   "rounds": 5,
+   "faults": []
+  },
+  {
+   "model": "gpt-6-luna (Microsoft)",
+   "q": [
+    "What can Send see in my Google Drive?",
+    "and how do I take that right away again?"
+   ],
+   "lang": "en",
+   "ms": 4485,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"revoke remove Google Drive access permission disconnect sign-in files made with this Google sign-in\"}",
+    "docs.page {\"page\":\"/learn/google-drive/\",\"about\":\"How to revoke or remove Send's permission to access Google Drive\"}"
+   ],
+   "text": "Go to [the linked apps page for your Google account](https://myaccount.google.com/linkedapps) and remove Send’s access. The “Why Google Drive?” page says this ends access for Send and our other sites that share this sign-in.",
+   "said": [],
+   "low": [
+    "Cost: $0.0004."
+   ],
+   "buttons": [
+    "Open Google Drive"
+   ],
+   "rounds": 6,
+   "faults": []
+  },
+  {
+   "model": "claude-sonnet-5.6 (Amazon)",
+   "q": "How large can my file be, and does it cost anything?",
+   "lang": "en",
+   "ms": 4922,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"file size limit\"}",
+    "docs.page {\"page\":\"/use/pricing/\",\"about\":\"price and file size limit\"}"
+   ],
+   "text": "It depends on how you send it. A file can be up to 20 MB inside a picture, with no account and no server, or up to 100 MB through your own Google Drive, with no access key. Both are free*, meaning you use it free and pay if it's worth something to you.\n\nSending a file under 4 MB through our server needs an access key, and the Starter Pack is £5, paid once by card. Opening is always free. This is all on the Prices page.",
+   "said": [],
+   "low": [
+    "Cost: $0.0116."
+   ],
+   "buttons": [
+    "Open Prices"
+   ],
+   "rounds": 2,
+   "faults": []
+  },
+  {
+   "model": "claude-sonnet-5.6 (Amazon)",
+   "q": "Como envio uma palavra-passe a um amigo?",
+   "lang": "pt",
+   "ms": 5959,
+   "steps": [
+    "Leu uma das nossas páginas"
+   ],
+   "asked": [
+    "docs.page {\"page\":\"/use-cases/send-a-password/\",\"about\":\"como enviar uma palavra-passe\"}"
+   ],
+   "text": "Na página \"Enviar uma palavra-passe a alguém\", os passos são:\n\n1. Escreva a palavra-passe. O navegador encripta-a e guarda-a numa imagem.\n2. Envie a imagem inteira ao seu amigo, num chat que só ele leia.\n3. Se aparecerem palavras secretas, diga-lhas por telefone, para um número que já tinha, e nunca no mesmo chat.\n4. O seu amigo guarda a imagem, abre-a na página do Send, escreve as palavras se forem pedidas e copia a palavra-passe.\n\nÉ grátis e não é preciso conta. Quem tiver a imagem e o que for preciso para a abrir consegue ler a palavra-passe. O serviço de chat também pode conseguir, se enviar tudo por lá e o chat não for encriptado de ponta a ponta. Para mais proteção, pode enviar duas imagens por caminhos diferentes, ou encriptar só para o seu amigo com a chave dele.\n\nA página abre a imagem durante um prazo limitado (7 dias, por exemplo), mas isso é uma ajuda e não uma garantia. Se a palavra-passe for importante, mude-a depois.",
+   "said": [],
+   "low": [
+    "Custou $0.0182."
+   ],
+   "buttons": [
+    "Abrir Enviar uma palavra-passe"
+   ],
+   "rounds": 2,
+   "faults": []
+  },
+  {
+   "model": "claude-sonnet-5.6 (Amazon)",
+   "q": "Can I send a file to somebody by fax with Send?",
+   "lang": "en",
+   "ms": 6449,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"fax\"}",
+    "docs.page {\"page\":\"/send/\",\"about\":\"ways to give a file to somebody\"}"
+   ],
+   "text": "No page of ours mentions fax, so I can't say that sending by fax works, including faxing the picture.\n\nThe Send page (the one you're on) says your browser encrypts the file and you hand it over as a picture, which the other person can open on the Open page. It offers to send it in Messages, share it or save it. For a file, you can also send two pictures in two separate chats.",
+   "said": [],
+   "low": [
+    "Cost: $0.0164."
+   ],
+   "buttons": [
+    "Open Send"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "claude-sonnet-5.6 (Amazon)",
+   "q": "I sent a file to the wrong person. Can I stop it?",
+   "lang": "en",
+   "ms": 7494,
+   "steps": [
+    "Looked in the pages of Send",
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.search {\"words\":\"delete a sent file, wrong person, revoke link\"}",
+    "docs.page {\"page\":\"/learn/problems/\",\"about\":\"wrong person, take back, delete link\"}"
+   ],
+   "text": "**It depends on how you sent it:**\n\n- **On Send's server:** yes. In the same browser, open \"What you sent\", press \"Check if they still work\", then \"Stop it for everybody\". You need your access key in that browser; don't paste it here. \"Forget it here\" stops nothing.\n- **In your own Google Drive:** yes. In \"What you sent\", press \"open it in your Google Drive\", then stop sharing it or delete it.\n- **Whole inside the picture:** no, nobody can stop it. If it has a passphrase you haven't shared yet, don't share it.\n\nStopping it doesn't remove copies already downloaded. If you sent a password as a secret, change it now.\n\nThis is from the page \"When something goes wrong\", which also covers vaults and files encrypted for one person.",
+   "said": [],
+   "low": [
+    "Cost: $0.0204."
+   ],
+   "buttons": [
+    "Open When something goes wrong"
+   ],
+   "rounds": 3,
+   "faults": []
+  },
+  {
+   "model": "claude-sonnet-5.6 (Amazon)",
+   "q": [
+    "What can Send see in my Google Drive?",
+    "and how do I take that right away again?"
+   ],
+   "lang": "en",
+   "ms": 3878,
+   "steps": [
+    "Read one of our pages"
+   ],
+   "asked": [
+    "docs.page {\"page\":\"/learn/google-drive/\",\"about\":\"how to remove Send's access to Google Drive\"}"
+   ],
+   "text": "Open the linked apps of your Google account, at myaccount.google.com/linkedapps, and remove the access there. This also ends it for the makers' other sites that share the same sign-in.\n\nThe page doesn't say that removing access deletes or unshares files already in your Drive. It does say that one press in Send stops the sharing of a sent file and puts it in your Drive's bin, and that you can delete files in Drive yourself.\n\nThis is from the page \"Why Google Drive?\".",
+   "said": [],
+   "low": [
+    "Cost: $0.0107."
+   ],
+   "buttons": [
+    "Open Google Drive"
+   ],
+   "rounds": 4,
+   "faults": []
+  }
+ ]
+}

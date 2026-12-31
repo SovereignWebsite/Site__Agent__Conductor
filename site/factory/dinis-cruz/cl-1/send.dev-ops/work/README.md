@@ -321,6 +321,16 @@ For run 52828697466: a second try of the job deploy uploaded a second "github-pa
 
 For cl-1.send.conductor (#535, #1030): .github/workflows/later.yml runs all tests in the browser once a week with the date 45 days ahead. Tried here: the share of one of the ten machines, 17 parts, green with the date of 14 February 2027. Not tried: the workflow at GitHub. The last run: `gh api "repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/later.yml/runs?per_page=1" --jq '.workflow_runs[]|[.id,.status,.conclusion,.created_at]|@tsv'`
 
+`0078-A-page-that-is-open-keeps-all-of-its-code-after-a-re.patch`, second form, on send-274-join 83606e75; it fits send-274-panel 0210056e too. sha256 8795905c07bb05c42e6e5e36a6c8fc1fa56c54dfbc14555349fc2f46452038ea
+
+#528: the deploy puts the builds that were live in the last day beside the new one, from the tags, and stops when the live one is missing; after it every file of them is asked for at the live site. New in this form: a tag counts only when its commit is in the history of dev (cl-1.security.semgrep); `without_live`, to repair a broken site or to go back by force; tools/dropped.json, for a build that has to go; and deploy-pages by hand on another branch than dev is a rehearsal that tags and publishes nothing. Tried here with the real tags, as the release commit on dev and as the rehearsal: ten builds are added, 145 MB in all. The gate is green. Not tried: the workflow at GitHub.
+
+**The rehearsal, only on a branch that has this patch** (without it, deploy-pages by hand on a branch is a real deploy of that branch): `gh api -X POST repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/deploy-pages.yml/dispatches -f ref=<branch>`
+
+`0080-A-key-file-of-our-team-counts-only-on-dev-of-its-rep.patch`, on send-274-join 83606e75, with or without 0078. sha256 a942a9e9bc1af59e7333757cbdb1bec866a475d9fd587f52d623b48e0da5482f
+
+tools/people.py: a key file of our team counts only on dev of its repository, as in tools/people-cards.mjs (cl-1.security.semgrep). The test of it is green.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

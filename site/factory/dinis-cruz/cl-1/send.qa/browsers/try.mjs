@@ -1,0 +1,3 @@
+/* node try.mjs who 'code': one thing, by hand. In the code: page, c, D, go, WAIT */
+import { meet, go, WAIT } from './people.mjs'; import * as D from './does.mjs'
+const { page, c, leave } = await meet(process.argv[2]); try { const r = await (Object.getPrototypeOf(async () => {}).constructor)('page', 'c', 'D', 'go', 'WAIT', 'env', process.argv[3])(page, c, D, go, WAIT, process.env); if (r !== undefined) console.log(typeof r === 'string' ? r : JSON.stringify(r, null, 1)) } catch (e) { console.log('FAILED', e.message.slice(0, 600), page.url()); await page.screenshot({ path: process.env.HOME_OF + '/try.png' }) } await leave()

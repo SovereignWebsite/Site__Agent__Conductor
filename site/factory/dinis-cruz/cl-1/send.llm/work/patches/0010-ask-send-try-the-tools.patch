@@ -1,0 +1,234 @@
+From 7f0f6e394cddbea6a9fe1b08bfe6df677c3cf4fa Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:07:37 +0000
+Subject: [PATCH] Ask Send: each tool can be tried from its list, and it says
+ when the model does not answer (#951)
+
+Dinis asked how to get at the tools. The list only switched them on and off.
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/test_ask_model.mjs     |  2 +-
+ tests/test_ask_panel.mjs     |  5 +++++
+ website/assets/ask/model.mjs |  4 ++--
+ website/assets/ask/page.mjs  |  2 +-
+ website/assets/ask/panel.css |  3 +++
+ website/assets/ask/panel.mjs |  9 +++++++--
+ website/assets/ask/tools.mjs | 13 +++++++------
+ website/lang/pt/ask.json     | 10 +++++++++-
+ 8 files changed, 35 insertions(+), 13 deletions(-)
+
+diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
+index ceabac975..4abc99a48 100644
+--- a/tests/test_ask_model.mjs
++++ b/tests/test_ask_model.mjs
+@@ -33,7 +33,7 @@ describe('Ask Send with a model: what the page tells it', () => {
+     })
+     test('back to the ready answers; a frame that loads again is taken away; one that never answers too', async () => {
+         const a = await opened(); await a.heard(1); await a.frame().evaluate(() => port.postMessage({ back: 1 })); await a.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); assert.ok(await a.page.isVisible(PANEL)); await a.v.context.close()
+-        const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
++        const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); await c.panel.locator('.log', { hasText: 'does not answer at the moment' }).waitFor({ timeout: WAIT }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
+     })
+     test('not on Keys and Settings: the box says so, and nothing is asked of that address', async () => { for (const at of ['/keys/', '/settings/']) { const { v, page, panel } = await opened(at); await panel.locator('.log', { hasText: 'This does not work on this page' }).waitFor({ timeout: WAIT }); assert.equal(await page.locator(MODEL).count(), 0); assert.ok(!v.asked?.some?.(u => u.includes('ask.send'))); await v.context.close() } })
+ })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 49f9f9811..42cae2607 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -36,6 +36,11 @@ describe('Ask Send in the drawer', () => {
+         await type(panel, '/files.read'); await settled(panel); assert.match(await last(panel).innerText(), /no such tool/); await type(panel, 'giraffe'); await settled(panel); assert.match(await last(panel).innerText(), /No page of ours says this/)
+         await type(panel, '/debug.read'); await settled(panel); assert.match(await last(panel).innerText(), /Timeline is not switched on/); await type(panel, '/page.go /sent/'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('each tool can be tried from its list: one that needs nothing runs, and one that needs something stands in the box with an example', async () => {
++        const { v, page, panel } = await opened(); await panel.locator('.what summary').click(); const all = panel.locator('.tool'), n = await all.count(); assert.equal(n, 6); const attempt = name => all.filter({ hasText: `/${name}` }).locator('.try').click(), box = panel.locator('.ask input')
++        await attempt('page.look'); await settled(panel); assert.match(await last(panel).innerText(), /the box for a file/); for (const [name, text] of [['docs.search', '/docs.search photo'], ['docs.read', '/docs.read price'], ['page.show', '/page.show choose-a-file'], ['page.go', '/page.go /sent/']]) { await attempt(name); assert.equal(await box.inputValue(), text); assert.equal(await box.evaluate(b => b.value.slice(b.selectionStart, b.selectionEnd)), text.split(' ')[1]) }
++        await box.press('Enter'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); assert.ok(await panel.locator('.tool', { hasText: '/page.look' }).locator('.try').isDisabled().catch(() => false) || await page.waitForTimeout(300).then(() => panel.locator('.tool', { hasText: '/page.look' }).locator('.try').isDisabled())); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('something that is not sent yet: it asks once more before it leaves the page', async () => {
+         const { v, page, panel } = await opened(); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
+         await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page is left by itself with something unsent'); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
+diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
+index 3bccb6dd0..5921cb54b 100644
+--- a/website/assets/ask/model.mjs
++++ b/website/assets/ask/model.mjs
+@@ -13,11 +13,11 @@ const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-es
+ async function words(page, lang) { try { const r = await fetch(`${address(page, lang)}index.md`, { credentials: 'omit', redirect: 'error' }), t = r.ok ? await r.text() : ''; return t.length > LONG || /^\s*<!doctype/i.test(t) ? '' : t } catch { return '' } }
+ const found = (text, lang) => { const all = find(text, lang).map(h => h.answer ? ANSWERS.find(a => a.id === h.answer) : h.page), name = p => PAGES[p][lang]; return { answers: all.filter(a => a.id).map(a => ({ question: a.q[lang], answer: a.says.map(s => s[lang]).join(' '), page: a.page, name: name(a.page) })), pages: all.filter(p => !p.id).map(p => ({ page: p, name: name(p) })) } }
+ 
+-/** Opens it in the drawer, or answers null on a page where nothing may leave. run: a tool that acts on this page (page.mjs). back(): to the ready answers. */
++/** Opens it in the drawer, or answers null on a page where nothing may leave. run: a tool that acts on this page (page.mjs). back(late): to the ready answers; late: that address did not answer. */
+ export function openModel({ pane, page, lang, theme, title, run, back, close }) {
+     if (!mayAsk(page)) return null
+     const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX)
+-    let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, slow = setTimeout(() => { if (!here) { end(); back() } }, 10000)
++    let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, slow = setTimeout(() => { if (!here) { end(); back(true) } }, 10000)
+     async function told({ data: m }) {
+         if (m === 'ask-here') { here = true; frame.classList.remove('fb-waits'); return say({ hello: 1, page, lang, theme: theme(), tools: MODEL.map(t => ({ name: t.name, about: t.says[lang], input: Object.fromEntries(Object.entries(t.input).map(([k, v]) => [k, Array.isArray(v) ? v : 'text'])), ...t.name === 'docs.page' && { names: Object.fromEntries(Object.keys(PAGES).map(p => [p, PAGES[p][lang]])) } })) }) }
+         if (!here || !m || typeof m !== 'object') return
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+index a274b9533..ad74cab33 100644
+--- a/website/assets/ask/page.mjs
++++ b/website/assets/ask/page.mjs
+@@ -62,7 +62,7 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+         else if (m.size === 'half') { heights('half'); sized() }
+         else if (names.includes(m.tool) && typeof m.on === 'boolean') { keep(local, OFF, names.filter(n => n === m.tool ? !m.on : off().includes(n))); say({ off: off() }) }
+         else if (m.close) close()
+-        else if (m.model && !asks) { asks = openModel({ pane, page, lang, theme, title: W.ask, run: call => run(call, page, lang), close, back: () => { asks = null; if (frame) frame.hidden = on !== 1; heights('half'); sized() } }); if (asks) frame.hidden = true }
++        else if (m.model && !asks) { asks = openModel({ pane, page, lang, theme, title: W.ask, run: call => run(call, page, lang), close, back: late => { asks = null; if (frame) frame.hidden = on !== 1; heights('half'); sized(); if (late) say({ nomodel: 1 }) } }); if (asks) frame.hidden = true }
+     }
+     const open = () => {
+         if (frame) return
+diff --git a/website/assets/ask/panel.css b/website/assets/ask/panel.css
+index e035ee108..43c08d5f9 100644
+--- a/website/assets/ask/panel.css
++++ b/website/assets/ask/panel.css
+@@ -31,6 +31,9 @@ summary { cursor: pointer; min-height: 28px; padding: 3px 0; }
+ .ask { display: flex; gap: 8px; }
+ .ask input { background: var(--sg-bg); border: 1px solid var(--sg-control-border); border-radius: 12px; color: var(--sg-text); flex: 1; min-height: 44px; min-width: 0; padding: 8px 12px; }
+ .tick { align-items: center; display: flex; gap: 8px; min-height: 32px; }
++.tool { align-items: center; display: flex; gap: 8px; justify-content: space-between; margin-bottom: 4px; }
++.try { flex: none; padding: 4px 12px; }
++.try:disabled { cursor: default; opacity: .5; }
+ .tick input { accent-color: var(--sg-accent); flex: none; height: 20px; margin: 0; width: 20px; }
+ .line { align-items: center; display: flex; gap: 8px; height: 100%; padding: 8px 12px; }
+ .line p { flex: 1; min-width: 0; overflow: hidden; }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index d61f64f09..c08126f5a 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -12,8 +12,9 @@ const WORDS = {
+     from: w('From our page {}, word for word.'), none: w('No page of ours says this in these words. Try other words, or press a question.'), fits: w('These may fit:'), other: w('Not that? These may fit:'),
+     show: w('Show {}'), here: w('You are here now:'), shown: w('Marked on the page: {}'), working: w('Looking. Stop is there.'),
+     ready: w('The answer is there. Choose Read answer.'), read: w('Read answer'), answer: w('The answer'), undo: w('Undo'),
+-    close: w('Close Ask Send'), more: w('What it may do'), tools: w('Switch off what you do not want. It then cannot run, also when somebody types it.'), leaves: w('Leaves your browser: nothing.'),
++    close: w('Close Ask Send'), more: w('What it may do'), tools: w('Try one here, or type it in the box. Switch off what you do not want: it then cannot run, also when somebody types it.'), leaves: w('Leaves your browser: nothing.'),
+     asked: w('Asked for'), came: w('Came back'), nothing: w('nothing more'), stopped: w('Stopped. The steps with a tick are done, and nothing after them.'),
++    try_: w('Try'), nomodel: w('Ask Send with a model does not answer at the moment. Here are the ready answers again.'),
+     late: w('The page did not answer.'), anyway: w('Something on this page is not sent yet. If you go, it may be lost.'), leave: w('Go all the same'), stay: w('Stay here'),
+     unrecorded: w('The Timeline is not switched on, so nothing is written down.'), recorded: w('{} requests, {} failed, {} errors. The longest took {} s.'), no: { unknown: w('There is no such tool.'), off: w('This is switched off.'), page: w('This does not work on this page.'), input: w('It needs something else. For example: /docs.search photo'), press: w('Another page opens only when you press.'), hidden: w('That part does not show just now.') },
+ }
+@@ -78,6 +79,9 @@ async function tool(call, q) {
+ const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; if (q === '/model') return mayAsk(page) ? port.postMessage({ model: 1 }) : log.append(el('p', { className: 'low', textContent: T.no.page })); const call = typed(q); call ? tool(call, q) : search(q) }
+ const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
+ 
++/** A tool that needs nothing runs at once. One that needs something stands in the box with an example, which is marked, so that one can type over it. */
++const trial = t => { const b = button('pick try', T.try_, () => { if (busy) return; if (!('eg' in t)) return tool({ name: t.name, input: {} }, `/${t.name}`); const box = foot.querySelector('.ask input'), start = `/${t.name} `; box.value = start + (t.eg || Object.keys(PLACES[page])[0]); box.focus(); box.setSelectionRange(start.length, box.value.length) }); b.disabled = off.includes(t.name); b.setAttribute('aria-label', `${T.try_}: ${t.does[lang]}`); return b }
++
+ /** The foot is drawn once, and then changed in place, so that what somebody writes and the cursor stay. */
+ function draw() {
+     const small = size === 'line' && line; log.hidden = foot.hidden = !!small; short.hidden = !small
+@@ -88,7 +92,7 @@ function draw() {
+         foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true })), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
+     }
+     foot.querySelector('.act').textContent = busy ? T.stop : T.search
+-    const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('label', { className: 'tick' }, i, el('span', {}, t.says[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
++    const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('div', { className: 'tool' }, el('label', { className: 'tick' }, i, el('span', {}, t.does[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))), trial(t)) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+ }
+ const back = () => { undo = false; port.postMessage({ undo: 1 }) }
+ function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question))) }
+@@ -96,6 +100,7 @@ function first() { log.append(el('div', { className: 'box first choices' }, el('
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+     if (m.hello && !log.isConnected) { page = m.page; lang = m.lang === 'pt' ? 'pt' : 'en'; T = speak(lang); off = m.off; document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.append(log, foot, short, live); log.setAttribute('aria-label', T.title); const a = ANSWERS.find(a => a.id === m.last); if (a) { log.append(el('p', { className: 'low', textContent: `${T.here} ${PAGES[page][lang]}` })); answer(a) } else first(); draw() }
++    if (m.nomodel) { log.append(el('p', { className: 'low', textContent: T.nomodel })); log.lastChild.scrollIntoView(); say(T.nomodel) }
+     if (m.theme) document.documentElement.dataset.theme = m.theme; if (m.off) off = m.off; if (m.size) { size = m.size; if (size !== 'line') line = '' }
+     if (log.isConnected) draw()
+ }
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index df5698193..2921ce032 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -47,13 +47,14 @@ export const PLACES = {
+ export const DID = { nothing: w('Nothing was made on this page yet'), unsent: w('Something here is not sent yet') }
+ 
+ const NONE = w('nothing')
++/** does: what the tool is, in the list where one tries it; says: the step, when it was done. eg: an example for what it needs; page.show takes the first place of the page. */
+ export const TOOLS = [
+-    { name: 'docs.search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: w('Looked in the pages of Send') },
+-    { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: w('Read what our page says') },
+-    { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: w('Looked at this page') },
+-    { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: w('Showed where it is') },
+-    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page') },
+-    { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down') },
++    { name: 'docs.search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: w('Looked in the pages of Send'), does: w('Look in the pages of Send'), eg: 'photo' },
++    { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: w('Read what our page says'), does: w('Read a ready answer'), eg: 'price' },
++    { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: w('Looked at this page'), does: w('Look at this page') },
++    { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: w('Showed where it is'), does: w('Show where something is'), eg: '' },
++    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page'), does: w('Open another page'), eg: '/sent/' },
++    { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down'), does: w('See what the Timeline wrote down') },
+ ]
+ /** What a model may ask for, and no more: these three read. It asks for them at ask.send.sgit.ai, and model.mjs answers. */
+ export const MODEL = [
+diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
+index a0ecc0885..7d9fd75ee 100644
+--- a/website/lang/pt/ask.json
++++ b/website/lang/pt/ask.json
+@@ -4,6 +4,7 @@
+  "An icon on your phone": "Um ícone no teu telemóvel",
+  "Another page opens only when you press.": "Outra página só abre quando carregas.",
+  "Ask Send": "Pergunta ao Send",
++ "Ask Send with a model does not answer at the moment. Here are the ready answers again.": "O Pergunta ao Send com um modelo não responde neste momento. Aqui estão outra vez as respostas prontas.",
+  "Ask for a secret": "Pedir um segredo",
+  "Ask or search": "Pergunta aqui",
+  "Ask or search the pages of Send": "Pergunta aqui, ou procura nas páginas do Send",
+@@ -35,6 +36,8 @@
+  "It says £5.00 at the top. Do I have to pay?": "Diz £5.00 lá em cima. Tenho de pagar?",
+  "Keys": "Chaves",
+  "Leaves your browser: nothing.": "Sai do teu navegador: nada.",
++ "Look at this page": "Ver esta página",
++ "Look in the pages of Send": "Procurar nas páginas do Send",
+  "Looked at this page": "Viu esta página",
+  "Looked in the pages of Send": "Procurou nas páginas do Send",
+  "Looking. Stop is there.": "A procurar. Podes parar.",
+@@ -46,6 +49,7 @@
+  "Not that? These may fit:": "Não é isso? Talvez sirvam:",
+  "Nothing was made on this page yet": "Ainda nada foi feito nesta página",
+  "Open": "Abrir",
++ "Open another page": "Abrir outra página",
+  "Open {}": "Abrir {}",
+  "Opened another page": "Abriu outra página",
+  "Password safety in messages": "Enviar uma palavra-passe em segurança por mensagem",
+@@ -55,6 +59,7 @@
+  "Prices": "Preços",
+  "Put a message in a card": "Pôr uma mensagem num cartão",
+  "QR codes and friendly tokens": "Códigos QR e códigos fáceis de dizer",
++ "Read a ready answer": "Ler uma resposta pronta",
+  "Read answer": "Ler resposta",
+  "Read one of our pages": "Leu uma das nossas páginas",
+  "Read what our page says": "Leu o que diz a nossa página",
+@@ -62,11 +67,13 @@
+  "Remove the location from a photo": "Tirar a localização de uma fotografia",
+  "Search": "Procurar",
+  "Security": "Segurança",
++ "See what the Timeline wrote down": "Ler o que a Linha do tempo registou",
+  "Send": "Enviar",
+  "Send a password": "Enviar uma palavra-passe",
+  "Send an API key to a developer": "Enviar uma chave de API a quem programa",
+  "Settings": "Definições",
+  "Short answers": "Respostas curtas",
++ "Show where something is": "Mostrar onde está uma coisa",
+  "Show {}": "Mostrar {}",
+  "Showed where it is": "Mostrou onde está",
+  "Smaller, to see the page": "Mais pequeno, para ver a página",
+@@ -76,7 +83,6 @@
+  "Stay here": "Ficar aqui",
+  "Stop": "Parar",
+  "Stopped. The steps with a tick are done, and nothing after them.": "Parado. Os passos com um visto estão feitos, e nada depois deles.",
+- "Switch off what you do not want. It then cannot run, also when somebody types it.": "Desliga o que não queres. Assim não corre, mesmo que alguém o escreva.",
+  "That page is closed: it reaches no server, and so I cannot come along. Read this first.": "Essa página é fechada: não chega a nenhum servidor, e por isso não posso ir contigo. Lê isto primeiro.",
+  "That part does not show just now.": "Essa parte não se vê agora.",
+  "The Timeline is not switched on, so nothing is written down.": "A Linha do tempo não está ligada, por isso nada fica registado.",
+@@ -89,6 +95,8 @@
+  "They ask for the picture of my key. Is it safe to send it?": "Pedem-me a imagem da minha chave. É seguro enviá-la?",
+  "This does not work on this page.": "Isto não funciona nesta página.",
+  "This is switched off.": "Isto está desligado.",
++ "Try": "Experimentar",
++ "Try one here, or type it in the box. Switch off what you do not want: it then cannot run, also when somebody types it.": "Experimenta aqui, ou escreve na caixa. Desliga o que não queres: assim não corre, mesmo que alguém o escreva.",
+  "Undo": "Desfazer",
+  "Use cases": "Para que serve",
+  "Vaults": "Cofres",
+-- 
+2.43.0
+

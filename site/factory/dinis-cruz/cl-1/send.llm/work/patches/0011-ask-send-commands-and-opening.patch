@@ -1,0 +1,413 @@
+From c0dbbf8957cef2e945e0a09a32b9969dfb9aa31d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:15:53 +0000
+Subject: [PATCH] Ask Send: a list of commands opens with a "/", /model says
+ that it opens, and a tool that is off is off for a model too (#951)
+
+---
+ tests/test_ask.mjs           |  2 +-
+ tests/test_ask_model.mjs     | 13 ++++++++---
+ tests/test_ask_panel.mjs     | 19 +++++++++++-----
+ website/assets/ask/menu.mjs  | 40 +++++++++++++++++++++++++++++++++
+ website/assets/ask/model.mjs | 14 ++++++------
+ website/assets/ask/page.mjs  |  5 +++--
+ website/assets/ask/panel.css |  8 +++++++
+ website/assets/ask/panel.mjs | 43 ++++++++++++++++++++++++------------
+ website/assets/ask/tools.mjs | 22 +++++++++---------
+ website/lang/pt/ask.json     |  9 +++++---
+ 10 files changed, 130 insertions(+), 45 deletions(-)
+ create mode 100644 website/assets/ask/menu.mjs
+
+diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
+index a9d561fb5..39c413dfb 100644
+--- a/tests/test_ask.mjs
++++ b/tests/test_ask.mjs
+@@ -69,7 +69,7 @@ describe('Ask Send: who may do what', () => {
+         for (const words of ['', '  ', 'x'.repeat(301), 5]) assert.equal(ok({ name: 'docs.search', input: { words } }), 'input'); assert.equal(ok({ name: 'files.read', input: {} }), 'unknown'); assert.equal(ok(null), 'unknown')
+     })
+     test('another page of the list may open by itself, and a tool of the kind press waits for a person', () => { assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), undefined); const t = TOOLS.find(t => t.name === 'page.go'), was = t.kind; try { t.kind = 'press'; assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }), 'press'); assert.equal(ok({ name: 'page.go', input: { page: '/sent/' } }, { pressed: true }), undefined) } finally { t.kind = was } })
+-    test('a typed tool is a call, and a question is not', () => { assert.deepEqual(typed('/docs.search my photo'), { name: 'docs.search', input: { words: 'my photo' } }); assert.deepEqual(typed('/page.look'), { name: 'page.look', input: {} }); assert.equal(ok(typed('/page.look now')), 'input'); assert.equal(typed('Where is /sent/ ?'), null); assert.equal(typed('/sent/'), null) })
++    test('a typed tool is a call, and a question is not', () => { assert.deepEqual(typed('/docs.search my photo'), { name: 'docs.search', input: { words: 'my photo' } }); assert.deepEqual(typed('/page.look'), { name: 'page.look', input: {} }); assert.equal(ok(typed('/page.look now')), 'input'); assert.equal(typed('Where is /sent/ ?'), null); assert.equal(typed('/sent/'), null); for (const t of TOOLS) assert.equal(typed(`/${t.cmd}`).name, t.name); assert.equal(new Set(TOOLS.map(t => t.cmd)).size, TOOLS.length) })
+     test('what was done here is said with words of ours alone', () => { for (const x of Object.values(DID)) for (const l of LANGS) assert.ok(x[l]) })
+ 
+     // cl-1.security.semgrep's condition for step 1 (30 December 2026): before anything can leave the browser, the panel goes from every page with a field for a key, a passphrase or the words of a backup.
+diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
+index 4abc99a48..46867e753 100644
+--- a/tests/test_ask_model.mjs
++++ b/tests/test_ask_model.mjs
+@@ -13,13 +13,13 @@ const SITE = `<!doctype html><title>made up</title><script>heard = []; ports = 0
+ async function opened(at = '/send/', { site = SITE } = {}) {
+     const v = await visitor({ viewport: { width: 1280, height: 800 } }), { page } = v; await page.addInitScript(() => { try { localStorage.setItem('send.sgit.ai.feedback-on', '1') } catch { /* no storage */ } }); await v.context.route('https://ask.send.sgit.ai/**', r => r.fulfill({ contentType: 'text/html', body: site }))
+     await go(page, at); await page.click('#fb-button', { timeout: WAIT }); await page.click('#ask-tab', { timeout: WAIT }); const panel = page.frameLocator(PANEL); await panel.locator('.act').waitFor({ timeout: WAIT }); await panel.locator('.ask input').fill('/model'); await panel.locator('.ask input').press('Enter')
+-    if (await panel.locator('.log', { hasText: 'This does not work' }).count() === 0 && !/keys|settings/.test(at)) await page.waitForSelector(MODEL, { state: 'attached', timeout: WAIT })
++    if (!/keys|settings/.test(at)) await page.waitForSelector(MODEL, { state: 'attached', timeout: WAIT })
+     const frame = () => page.frames().find(f => f.url().startsWith('https://ask.send.sgit.ai/')), heard = async n => { await frame().waitForFunction(n => heard.length >= n, n, { timeout: WAIT }); return frame().evaluate(() => heard) }, ready = async () => { for (let i = 0; i < 100 && !frame(); i++) await page.waitForTimeout(50) }, call = async (name, input, more = {}) => { const n = (await frame().evaluate(() => heard.length)) + 1; await frame().evaluate(m => port.postMessage(m), { id: n, call: { name, input }, ...more }); return (await heard(n)).at(-1) }
+     if (!/keys|settings/.test(at)) await ready(); return { v, page, panel, frame, heard, call }
+ }
+ describe('Ask Send with a model: what the page tells it', () => {
+     test('/model opens it at its own address; it gets three tools that read, and the text of the page that the person sees', async () => {
+-        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL))
++        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL)); assert.equal(await page.getAttribute(MODEL, 'allow'), 'language-model')
+         const t = await call('docs.page', { page: '/sent/', about: 'list' }); assert.deepEqual(Object.keys(t).sort(), ['kind', 'path', 'text']); assert.equal(t.text, readFileSync(path.join(M.WWW ?? path.resolve(import.meta.dirname, '../www'), 'pt/sent/index.md'), 'utf8')); const long = await call('docs.page', { page: '/learn/problems/', about: 'palavras da cópia de segurança' }); assert.ok(long.text.length < 11500 && long.text.length > 2000); assert.match(long.text, /This page has more parts/); const f = await call('docs.search', { words: 'quanto custa' }); assert.equal(f.came.answers[0].page, '/use/pricing/'); assert.ok(f.came.answers[0].answer.length > 20); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('on a page to read, which has no policy of its own, it opens too', async () => { const { v, heard } = await opened('/learn/'); assert.equal((await heard(1))[0].page, '/learn/'); assert.deepEqual(v.faults, []); await v.context.close() })
+@@ -31,9 +31,16 @@ describe('Ask Send with a model: what the page tells it', () => {
+         const { v, page, call } = await opened(); for (const [name, input] of [['page.go', { page: '/sent/' }], ['page.show', { place: 'choose-a-file' }], ['docs.page', { page: 'https://example.com/', about: 'x' }], ['docs.page', { page: '/feedback/', about: 'x' }], ['docs.page', { page: '/learn/' }], ['vaults.stop_sharing', {}], ['debug.read', {}]]) assert.ok((await call(name, input)).no, name); assert.ok((await call('page.go', { page: 'https://example.com/' }, { pressed: true })).no)
+         assert.equal(new URL(page.url()).pathname, '/send/'); const { frame } = { frame: page.frames().find(f => f.url().startsWith('https://ask.send')) }; await frame.evaluate(() => port.postMessage({ id: 99, call: { name: 'page.go', input: { page: '/sent/' } }, pressed: true })); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await v.context.close()
+     })
++    test('a tool that is switched off is not offered to a model, and is refused when it asks all the same', async () => {
++        const { v, page, call } = await opened(); await page.evaluate(() => localStorage.setItem('send.sgit.ai.ask-off', '["docs.search"]')); assert.equal((await call('docs.search', { words: 'file' })).no, 'off'); await v.context.close()
++    })
+     test('back to the ready answers; a frame that loads again is taken away; one that never answers too', async () => {
+         const a = await opened(); await a.heard(1); await a.frame().evaluate(() => port.postMessage({ back: 1 })); await a.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); assert.ok(await a.page.isVisible(PANEL)); await a.v.context.close()
+-        const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); await c.panel.locator('.log', { hasText: 'does not answer at the moment' }).waitFor({ timeout: WAIT }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
++        const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); await c.panel.locator('.log', { hasText: 'ask.send.sgit.ai, is not there' }).waitFor({ timeout: WAIT }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
++    })
++    test('while it opens, one sees that it opens, and Stop stops it: never an empty panel; an address that is not there is told within some seconds', async () => {
++        const { v, page, panel } = await opened('/send/', { site: '<!doctype html>silent' }); assert.ok(await page.isVisible(PANEL)); assert.match(await panel.locator('.log').innerText(), /Opening Ask Send with a model/); await panel.locator('.act', { hasText: 'Stop' }).click(); await page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); assert.match(await panel.locator('.log').innerText(), /Stopped/)
++        await v.context.unroute('https://ask.send.sgit.ai/**'); await v.context.route('https://ask.send.sgit.ai/**', r => r.abort('namenotresolved')); const from = Date.now(); await panel.locator('.ask input').fill('/model'); await panel.locator('.ask input').press('Enter'); await panel.locator('.log', { hasText: 'is not there at the moment' }).waitFor({ timeout: 6000 }); assert.ok(Date.now() - from < 6000); await v.context.close()
+     })
+     test('not on Keys and Settings: the box says so, and nothing is asked of that address', async () => { for (const at of ['/keys/', '/settings/']) { const { v, page, panel } = await opened(at); await panel.locator('.log', { hasText: 'This does not work on this page' }).waitFor({ timeout: WAIT }); assert.equal(await page.locator(MODEL).count(), 0); assert.ok(!v.asked?.some?.(u => u.includes('ask.send'))); await v.context.close() } })
+ })
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 42cae2607..bffb442ad 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -20,7 +20,7 @@ const settled = panel => panel.locator('.act', { hasText: /^(Search|Procurar)$/
+ 
+ describe('Ask Send in the drawer', () => {
+     test('a question is answered with the words of our page, each step can be opened, and a press leads to the page with the answer beside it', async () => {
+-        const { v, page, panel } = await opened(); assert.equal(await panel.locator('.first .pick').count(), 3)
++        const { v, page, panel } = await opened(); assert.equal(await panel.locator('.first .pick').count(), 4, 'three questions, and the way to a model')
+         await press(panel, 'Where do I see what I sent?'); await settled(panel); assert.match(await last(panel).innerText(), /The list stays here\. It is on no other device/); await panel.locator('.steps summary').first().click()
+         assert.match(await panel.locator('.steps details p').first().innerText(), /docs\.read \{ answer: "what-i-sent" \}[^]*The files that you sent from this browser/, 'the tool, what it was given, and what came back')
+         await press(panel, 'Open What you sent'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await panel.locator('.log').waitFor({ timeout: WAIT }); await settled(panel); assert.match(await panel.locator('.log').innerText(), /You are here now: What you sent[^]*The list stays here/)
+@@ -33,13 +33,21 @@ describe('Ask Send in the drawer', () => {
+     test('a typed tool runs, one that is off does not, and what no page says is told; a typed page opens by itself, with a way to it when something is unsent', async () => {
+         const { v, page, panel } = await opened(); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /Send\. Nothing was made on this page yet\. the box for a file, the box for a secret/)
+         await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); await page.waitForFunction(() => localStorage.getItem('send.sgit.ai.ask-off')?.includes('page.look')); await type(panel, '/page.look'); await settled(panel); assert.match(await last(panel).innerText(), /This is switched off/)
+-        await type(panel, '/files.read'); await settled(panel); assert.match(await last(panel).innerText(), /no such tool/); await type(panel, 'giraffe'); await settled(panel); assert.match(await last(panel).innerText(), /No page of ours says this/)
++        await type(panel, '/files.read'); await settled(panel); assert.match(await last(panel).innerText(), /no such command/); await type(panel, 'giraffe'); await settled(panel); assert.match(await last(panel).innerText(), /No page of ours says this/)
+         await type(panel, '/debug.read'); await settled(panel); assert.match(await last(panel).innerText(), /Timeline is not switched on/); await type(panel, '/page.go /sent/'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('each tool can be tried from its list: one that needs nothing runs, and one that needs something stands in the box with an example', async () => {
+-        const { v, page, panel } = await opened(); await panel.locator('.what summary').click(); const all = panel.locator('.tool'), n = await all.count(); assert.equal(n, 6); const attempt = name => all.filter({ hasText: `/${name}` }).locator('.try').click(), box = panel.locator('.ask input')
+-        await attempt('page.look'); await settled(panel); assert.match(await last(panel).innerText(), /the box for a file/); for (const [name, text] of [['docs.search', '/docs.search photo'], ['docs.read', '/docs.read price'], ['page.show', '/page.show choose-a-file'], ['page.go', '/page.go /sent/']]) { await attempt(name); assert.equal(await box.inputValue(), text); assert.equal(await box.evaluate(b => b.value.slice(b.selectionStart, b.selectionEnd)), text.split(' ')[1]) }
+-        await box.press('Enter'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); assert.ok(await panel.locator('.tool', { hasText: '/page.look' }).locator('.try').isDisabled().catch(() => false) || await page.waitForTimeout(300).then(() => panel.locator('.tool', { hasText: '/page.look' }).locator('.try').isDisabled())); assert.deepEqual(v.faults, []); await v.context.close()
++        const { v, page, panel } = await opened(); await panel.locator('.what summary').click(); const all = panel.locator('.tool'), n = await all.count(); assert.equal(n, 6); const attempt = name => all.filter({ has: page.locator(`code:text-is("/${name}")`) }).locator('.try').click(), box = panel.locator('.ask input')
++        await attempt('look'); await settled(panel); assert.match(await last(panel).innerText(), /the box for a file/); await attempt('search'); assert.equal(await box.inputValue(), '/search photo'); assert.equal(await box.evaluate(b => b.value.slice(b.selectionStart, b.selectionEnd)), 'photo'); assert.ok(await panel.locator('.menu').isHidden())
++        for (const [name, first] of [['answer', /price|what-i-sent/], ['show', /choose-a-file/], ['go', /Home/]]) { await attempt(name); assert.equal(await box.inputValue(), `/${name} `); assert.match(await panel.locator('.menu li').first().innerText(), first) }
++        await box.pressSequentially('what you s'); assert.equal(await panel.locator('.menu li').count(), 1); await box.press('Enter'); await page.waitForURL(M.origin + '/sent/', { timeout: WAIT }); await panel.locator('.what summary').click(); await panel.locator('[data-tool="page.look"]').uncheck(); assert.ok(await panel.locator('.tool', { hasText: '/look' }).locator('.try').isDisabled().catch(() => false) || await page.waitForTimeout(300).then(() => panel.locator('.tool', { hasText: '/look' }).locator('.try').isDisabled())); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a "/" opens a list of the commands with what each one does; letters make it shorter, the arrows and Enter choose, Escape closes only the list', async () => {
++        const { v, page, panel } = await opened(), box = panel.locator('.ask input'), row = panel.locator('.menu li'); await panel.locator('.all').click(); assert.equal(await box.inputValue(), '/'); assert.equal(await row.count(), 7); assert.match(await row.first().innerText(), /\/model\s+Ask a language model \(LLM\)/); assert.equal(await box.getAttribute('aria-expanded'), 'true')
++        await box.press('ArrowDown'); assert.equal(await box.getAttribute('aria-activedescendant'), 'm1'); assert.equal(await panel.locator('#m1').getAttribute('aria-selected'), 'true'); await box.press('Escape'); assert.ok(await panel.locator('.menu').isHidden()); assert.ok(await page.isVisible('#fb-pane'), 'the panel stays')
++        await box.fill('/lo'); assert.equal(await row.count(), 1); await box.press('Enter'); await settled(panel); assert.match(await last(panel).innerText(), /the box for a file/); assert.equal(await box.inputValue(), ''); await type(panel, '/help'); assert.equal(await row.count(), 7); await box.fill('how large'); assert.ok(await panel.locator('.menu').isHidden())
++        await box.fill('/'); await row.filter({ hasText: '/show' }).click(); assert.equal(await row.count(), 2); await row.nth(1).click(); await page.waitForSelector('.ask-ring', { timeout: WAIT }); assert.equal(await page.evaluate(() => document.querySelector('.ask-ring').id), 'or-type'); assert.deepEqual(v.faults, []); await v.context.close()
++        const k = await opened('/keys/'); await k.panel.locator('.ask input').fill('/'); assert.ok(!(await k.panel.locator('.menu').innerText()).includes('/model'), 'no model on Keys'); await k.v.context.close()
+     })
+     test('something that is not sent yet: it asks once more before it leaves the page', async () => {
+         const { v, page, panel } = await opened(); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
+@@ -111,4 +119,5 @@ describe('Ask Send on a phone, and how it looks', () => {
+             assert.ok(await fits(), `${path} ${width}`); if (width < 900) { const at = s => page.locator(s).boundingBox(), [t, b, x] = await Promise.all(['.ask-tall', '.ask-tabs', '.fb-pane__bar .fb-x'].map(at)); assert.ok(t.y < b.y + b.height && t.x >= b.x + b.width && x.x >= t.x + t.width && Math.abs(t.y - x.y) < 8, `${path} ${width}: the size button is in the row of the tabs`); assert.ok(await panel.locator('.ask input').evaluate(i => { const c = document.createElement('canvas').getContext('2d'); c.font = getComputedStyle(i).font; return c.measureText(i.placeholder).width <= i.clientWidth - 24 }), `${path} ${width}: the words in the box are whole`) } await frame.evaluate(() => { document.documentElement.style.fontSize = '200%' }); assert.ok(await fits(), `${path} ${width}, double text`); await panel.locator('.ask input').press('Escape'); await page.waitForSelector('#fb-pane', { state: 'hidden' }); assert.equal(await page.evaluate(() => document.activeElement.id), 'fb-button'); await v.context.close()
+         }
+     })
++    test('the list of commands fits at 320 pixels, also with double text', async () => { const { v, page, panel } = await opened('/pt/send/', { width: 320, height: 700 }), frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm')); for (const size of ['100%', '200%']) { await frame.evaluate(s => { document.documentElement.style.fontSize = s }, size); await panel.locator('.ask input').fill('/'); assert.ok(await frame.evaluate(() => { const m = document.querySelector('.menu'); return m.scrollWidth <= m.clientWidth && document.documentElement.scrollWidth <= innerWidth })) } await v.context.close() })
+ })
+diff --git a/website/assets/ask/menu.mjs b/website/assets/ask/menu.mjs
+new file mode 100644
+index 000000000..0a89a5231
+--- /dev/null
++++ b/website/assets/ask/menu.mjs
+@@ -0,0 +1,40 @@
++/* menu.mjs: the commands of Ask Send, as a list that opens with a "/" in the box (Issues__Send #933; Dinis, 31 December 2026: "very easy to see and understand what those / (slash) commands are").
++ *
++ * It runs nothing by itself: what one chooses goes the same way as what one types. The cursor stays in the box; the arrows move in the list, Enter takes a row, Escape closes it. */
++import { listed, offers, mayAsk } from './tools.mjs'
++import { w } from './words.mjs'
++/** What is no tool: it opens Ask Send with a model. */
++export const MODEL_ROW = { cmd: 'model', does: w('Ask a language model (LLM)') }
++
++/** The rows for what stands in the box: { cmd } for a command, { cmd, key } for one with something of its list. null: no list. */
++export function rows(text, { page, off, lang }) {
++    const all = [...mayAsk(page) ? [MODEL_ROW] : [], ...listed(page, off)], low = s => s.toLowerCase(), m = /^\/([a-z.]*)(\s+)?(.*)$/i.exec(text); if (!m) return null
++    const [, name, gap, rest] = m, t = all.find(t => t.cmd === low(name) || t.name === low(name))
++    if (gap === undefined) { if (rest) return null; const n = low(name), fits = all.filter(t => t.cmd.startsWith(n) || t.name?.startsWith(n)); return fits.map(t => ({ cmd: t.cmd, code: `/${t.cmd}`, says: t.does[lang], tool: t })) }
++    const list = t?.input && offers(t, page, lang); if (!list) return null
++    const r = low(rest.trim()), at = o => o.key === r ? 0 : low(o.says).startsWith(r) ? 1 : 2
++    return list.filter(o => low(o.key).includes(r) || low(o.says).includes(r)).sort((a, b) => at(a) - at(b)).map(o => ({ cmd: t.cmd, key: o.key, code: o.key, says: o.says, tool: t }))
++}
++
++/** The list over the box. about(): { page, off, lang }. take(row): somebody chose it. */
++export function menu(box, { name, about, take }) {
++    const list = Object.assign(document.createElement('ul'), { className: 'menu', id: 'menu', hidden: true }); list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', name)
++    for (const [k, v] of Object.entries({ role: 'combobox', 'aria-autocomplete': 'list', 'aria-controls': 'menu', 'aria-expanded': 'false' })) box.setAttribute(k, v)
++    let now = [], at = 0
++    const mark = i => { at = i; [...list.children].forEach((li, j) => li.setAttribute('aria-selected', j === i)); box.setAttribute('aria-activedescendant', `m${i}`); list.children[i].scrollIntoView({ block: 'nearest' }) }
++    const close = () => { now = []; list.hidden = true; list.replaceChildren(); box.setAttribute('aria-expanded', 'false'); box.removeAttribute('aria-activedescendant') }
++    const open = () => {
++        now = rows(box.value, about()) ?? []; if (!now.length) return close()
++        list.replaceChildren(...now.map((r, i) => { const li = document.createElement('li'), code = Object.assign(document.createElement('code'), { textContent: r.code }); li.id = `m${i}`; li.setAttribute('role', 'option'); li.append(code, Object.assign(document.createElement('span'), { textContent: r.says })); li.onpointerdown = e => e.preventDefault(); li.onclick = () => { close(); take(r) }; return li }))
++        list.hidden = false; box.setAttribute('aria-expanded', 'true'); mark(0)
++    }
++    /** true: the key was for the list. */
++    const key = e => {
++        if (!now.length || e.isComposing) return false
++        const move = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (move) mark((at + move + now.length) % now.length)
++        else if (e.key === 'Enter' || e.key === 'Tab' && !e.shiftKey) { const r = now[at]; close(); take(r) } else if (e.key === 'Escape') { close(); e.stopPropagation() } else return false
++        e.preventDefault(); return true
++    }
++    box.addEventListener('input', open); box.addEventListener('blur', close)
++    return { list, open, close, key }
++}
+diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
+index 5921cb54b..43b7c4d4a 100644
+--- a/website/assets/ask/model.mjs
++++ b/website/assets/ask/model.mjs
+@@ -13,19 +13,19 @@ const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-es
+ async function words(page, lang) { try { const r = await fetch(`${address(page, lang)}index.md`, { credentials: 'omit', redirect: 'error' }), t = r.ok ? await r.text() : ''; return t.length > LONG || /^\s*<!doctype/i.test(t) ? '' : t } catch { return '' } }
+ const found = (text, lang) => { const all = find(text, lang).map(h => h.answer ? ANSWERS.find(a => a.id === h.answer) : h.page), name = p => PAGES[p][lang]; return { answers: all.filter(a => a.id).map(a => ({ question: a.q[lang], answer: a.says.map(s => s[lang]).join(' '), page: a.page, name: name(a.page) })), pages: all.filter(p => !p.id).map(p => ({ page: p, name: name(p) })) } }
+ 
+-/** Opens it in the drawer, or answers null on a page where nothing may leave. run: a tool that acts on this page (page.mjs). back(late): to the ready answers; late: that address did not answer. */
+-export function openModel({ pane, page, lang, theme, title, run, back, close }) {
++/** Opens it in the drawer, or answers null on a page where nothing may leave. off(): the tools that are switched off. run: a tool that acts on this page (page.mjs). here(): it answered, and can be shown. back(late): to the ready answers; late: that address did not answer. */
++export function openModel({ pane, page, lang, theme, title, off, run, here: shown, back, close }) {
+     if (!mayAsk(page)) return null
+-    const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX)
+-    let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, slow = setTimeout(() => { if (!here) { end(); back(true) } }, 10000)
++    const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX); frame.allow = 'language-model'          // that address may use the model that is in the browser itself, which sends nothing out; no other right is given on
++    let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, late = () => { if (!here) { end(); back(true) } }; let slow = setTimeout(late, 10000)
+     async function told({ data: m }) {
+-        if (m === 'ask-here') { here = true; frame.classList.remove('fb-waits'); return say({ hello: 1, page, lang, theme: theme(), tools: MODEL.map(t => ({ name: t.name, about: t.says[lang], input: Object.fromEntries(Object.entries(t.input).map(([k, v]) => [k, Array.isArray(v) ? v : 'text'])), ...t.name === 'docs.page' && { names: Object.fromEntries(Object.keys(PAGES).map(p => [p, PAGES[p][lang]])) } })) }) }
++        if (m === 'ask-here') { here = true; clearTimeout(slow); frame.classList.remove('fb-waits'); shown(); return say({ hello: 1, page, lang, theme: theme(), tools: MODEL.filter(t => !off().includes(t.name)).map(t => ({ name: t.name, about: t.says[lang], input: Object.fromEntries(Object.entries(t.input).map(([k, v]) => [k, Array.isArray(v) ? v : 'text'])), ...t.name === 'docs.page' && { names: Object.fromEntries(Object.keys(PAGES).map(p => [p, PAGES[p][lang]])) } })) }) }
+         if (!here || !m || typeof m !== 'object') return
+         if (m.close) return close(); if (m.back) { end(); return back() } if (!m.call || !Number.isInteger(m.id)) return
+-        const go = m.call.name === 'page.go' && m.pressed === true, { no } = go ? may(m.call, { page }) : may(m.call, { page, tools: MODEL }); if (no) return say({ id: m.id, no })
++        const go = m.call.name === 'page.go' && m.pressed === true, { no } = go ? may(m.call, { page }) : may(m.call, { page, off: off(), tools: MODEL }); if (no) return say({ id: m.id, no })
+         if (m.call.name === 'docs.page') { const p = m.call.input.page, text = await words(p, lang); return say({ kind: 'page-text', path: p, text: part(text, m.call.input.about, lang) }) }          // of a long page only the parts that the question is about: it costs less, and less goes out (cl-2.send.conductor, #951, part 9)
+         if (m.call.name === 'docs.search') return say({ id: m.id, came: found(m.call.input.words, lang) }); say({ id: m.id, ...run({ name: m.call.name, input: m.call.input, pressed: go, leave: m.leave === true }) })
+     }
+-    frame.addEventListener('load', () => { if (port) { end(); return back() } const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', AT, [c.port2]) }); frame.src = `${AT}/`; pane.append(frame)          // a second load means that it went somewhere: it is taken away
++    frame.addEventListener('load', () => { if (port) { end(); return back() } const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', AT, [c.port2]); clearTimeout(slow); slow = setTimeout(late, 3000) }); frame.src = `${AT}/`; pane.append(frame)          // a second load means that it went somewhere: it is taken away. An address that is not there loads too, as a page of the browser: so after that it has three seconds, and not ten
+     return { frame, say, end }
+ }
+diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
+index ad74cab33..9d6a256af 100644
+--- a/website/assets/ask/page.mjs
++++ b/website/assets/ask/page.mjs
+@@ -62,7 +62,8 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+         else if (m.size === 'half') { heights('half'); sized() }
+         else if (names.includes(m.tool) && typeof m.on === 'boolean') { keep(local, OFF, names.filter(n => n === m.tool ? !m.on : off().includes(n))); say({ off: off() }) }
+         else if (m.close) close()
+-        else if (m.model && !asks) { asks = openModel({ pane, page, lang, theme, title: W.ask, run: call => run(call, page, lang), close, back: late => { asks = null; if (frame) frame.hidden = on !== 1; heights('half'); sized(); if (late) say({ nomodel: 1 }) } }); if (asks) frame.hidden = true }
++        else if (m.model && !asks) { asks = openModel({ pane, page, lang, theme, title: W.ask, off, run: call => run(call, page, lang), close, here: () => { say({ model: 1 }); frame.hidden = true }, back: late => { asks = null; if (frame) frame.hidden = on !== 1; heights('half'); sized(); if (late) say({ nomodel: 1 }) } }); if (!asks) say({ nomodel: 1 }) }
++        else if (m.nomodel && asks && !frame.hidden) { asks.end(); asks = null }          // Stop, while it was still opening
+     }
+     const open = () => {
+         if (frame) return
+@@ -72,7 +73,7 @@ export function beside({ pane, messages, close, tab: first, keep: remember }) {
+     let on = 0
+     const pick = (i, quiet) => {
+         on = i; tabs.forEach((b, j) => { b.setAttribute('aria-selected', i === j); b.tabIndex = i === j ? 0 : -1 }); for (const x of messages) x.hidden = i === 1; wait.hidden = i === 1; pane.setAttribute('aria-label', i ? W.ask : W.messages)
+-        if (i) open(); if (frame) frame.hidden = !i || !!asks; if (asks) asks.frame.hidden = !i; if (!i) unring(); heights('half'); sized(); remember(i ? 'ask' : 'messages'); if (!quiet) tabs[i].focus()
++        if (i) open(); if (frame) frame.hidden = !i || !!asks && !asks.frame.classList.contains('fb-waits'); if (asks) asks.frame.hidden = !i; if (!i) unring(); heights('half'); sized(); remember(i ? 'ask' : 'messages'); if (!quiet) tabs[i].focus()
+     }
+     tabs.forEach((b, i) => { b.onclick = () => pick(i); b.onkeydown = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); pick(1 - i) } } })
+     pick(first === 'ask' ? 1 : 0, true)
+diff --git a/website/assets/ask/panel.css b/website/assets/ask/panel.css
+index 43c08d5f9..a71ae8d76 100644
+--- a/website/assets/ask/panel.css
++++ b/website/assets/ask/panel.css
+@@ -42,3 +42,11 @@ summary { cursor: pointer; min-height: 28px; padding: 3px 0; }
+ /* beside Search, for the keyboard: it is seen when it has the focus */
+ .ask { position: relative; }
+ .read:not(:focus) { clip-path: inset(50%); height: 1px; min-height: 0; overflow: hidden; padding: 0; position: absolute; width: 1px; }
++/* the list of commands, over the box */
++.menu { border: 1px solid var(--sg-control-border); border-radius: 12px; list-style: none; max-height: 40vh; overflow: auto; padding: 4px; }
++.menu li { align-items: baseline; border-radius: 9px; cursor: pointer; display: flex; flex-wrap: wrap; gap: 2px 12px; min-height: 44px; padding: 9px 10px; }
++.menu li:hover { background: var(--sg-tint); }
++.menu li[aria-selected=true] { background: var(--sg-tint); box-shadow: inset 3px 0 0 var(--sg-accent); }
++.menu code { color: var(--sg-text-heading); font-weight: 650; min-width: 5.5em; overflow-wrap: anywhere; }
++.menu span { flex: 1 1 9em; }
++.all { background: none; border: 0; color: var(--sg-link, var(--sg-accent)); cursor: pointer; justify-self: start; min-height: 32px; padding: 0; text-decoration: underline; }
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index c08126f5a..8a7bbcd70 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -3,25 +3,26 @@
+  * It can read nothing of the page beside it, and its policy lets it reach nothing. What acts on the page goes through the channel to page.mjs, which asks may() again and answers with words of our lists.
+  * What is shown is built of nodes, never of HTML. The steps are shown as they are: a tick stands there when the answer came, and nothing waits to look busy. */
+ import { ANSWERS, offered, said } from './answers.mjs'
+-import { PAGES, PLACES, DID, TOOLS, may, mayAsk, listed, typed } from './tools.mjs'
++import { PAGES, PLACES, DID, TOOLS, may, mayAsk, listed, offers, typed } from './tools.mjs'
++import { menu } from './menu.mjs'
+ import { find, clear } from './find.mjs'
+ import { w } from './words.mjs'
+ const WORDS = {
+-    title: w('What do you want to know?'), lead: w('Press a question, or search the pages of Send. Nothing leaves your browser.'), box: w('Ask or search'), boxes: w('Ask or search the pages of Send'),
++    title: w('What do you want to know?'), lead: w('Press a question, or search the pages of Send. Nothing leaves your browser.'), all: w('All commands'), model: w('Ask a language model (LLM)'), opening: w('Opening Ask Send with a model'), box: w('Ask or search'), boxes: w('Ask or search the pages of Send'),
+     search: w('Search'), stop: w('Stop'), open: w('Open {}'), closed: w('That page is closed: it reaches no server, and so I cannot come along. Read this first.'),
+     from: w('From our page {}, word for word.'), none: w('No page of ours says this in these words. Try other words, or press a question.'), fits: w('These may fit:'), other: w('Not that? These may fit:'),
+     show: w('Show {}'), here: w('You are here now:'), shown: w('Marked on the page: {}'), working: w('Looking. Stop is there.'),
+     ready: w('The answer is there. Choose Read answer.'), read: w('Read answer'), answer: w('The answer'), undo: w('Undo'),
+     close: w('Close Ask Send'), more: w('What it may do'), tools: w('Try one here, or type it in the box. Switch off what you do not want: it then cannot run, also when somebody types it.'), leaves: w('Leaves your browser: nothing.'),
+     asked: w('Asked for'), came: w('Came back'), nothing: w('nothing more'), stopped: w('Stopped. The steps with a tick are done, and nothing after them.'),
+-    try_: w('Try'), nomodel: w('Ask Send with a model does not answer at the moment. Here are the ready answers again.'),
++    try_: w('Try'), nomodel: w('Ask Send with a model does not answer: its address, ask.send.sgit.ai, is not there at the moment. The ready answers, the search and the commands work without it.'),
+     late: w('The page did not answer.'), anyway: w('Something on this page is not sent yet. If you go, it may be lost.'), leave: w('Go all the same'), stay: w('Stay here'),
+-    unrecorded: w('The Timeline is not switched on, so nothing is written down.'), recorded: w('{} requests, {} failed, {} errors. The longest took {} s.'), no: { unknown: w('There is no such tool.'), off: w('This is switched off.'), page: w('This does not work on this page.'), input: w('It needs something else. For example: /docs.search photo'), press: w('Another page opens only when you press.'), hidden: w('That part does not show just now.') },
++    unrecorded: w('The Timeline is not switched on, so nothing is written down.'), recorded: w('{} requests, {} failed, {} errors. The longest took {} s.'), no: { unknown: w('There is no such command. Type / to see them all.'), off: w('This is switched off.'), page: w('This does not work on this page.'), input: w('It needs something else. For example: /search photo'), press: w('Another page opens only when you press.'), hidden: w('That part does not show just now.') },
+ }
+ /** The words of one language. One with places, {}, is a function that fills them. */
+ const speak = lang => { const one = x => { if (!('en' in x)) return Object.fromEntries(Object.entries(x).map(([k, y]) => [k, one(y)])); const t = x[lang]; return t.includes('{}') ? (...v) => { let i = 0; return t.replace(/\{\}/g, () => v[i++]) } : t }; return one(WORDS) }
+ const el = (tag, more = {}, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside.filter(x => x != null)); return e }, button = (className, textContent, onclick) => el('button', { type: 'button', className, textContent, onclick })
+-let port, page = '/', lang = 'en', off = [], size = 'beside', T = speak('en'), run = 0, busy = false, line = '', undo = false, n = 0
++let port, page = '/', lang = 'en', off = [], size = 'beside', T = speak('en'), run = 0, busy = false, line = '', undo = false, n = 0, list, opening = null
+ const waiting = new Map(), log = el('div', { className: 'log', tabIndex: 0 }), foot = el('div', { className: 'foot' }), short = el('div', { className: 'line', hidden: true }), live = el('p', { className: 'vh' }); log.setAttribute('role', 'group'); live.setAttribute('role', 'status')
+ const say = t => { live.textContent = t }
+ 
+@@ -76,31 +77,45 @@ async function tool(call, q) {
+     const b = begin(q ?? T.show(place(call.input.place))), r = await step(b.steps, call, { me: b.me })
+     if (r.no === 'unsent') return done(b, el('p', { textContent: T.anyway }), way(call.input.page)); if (call.name === 'page.show' && r.came) { line = T.shown(place(call.input.place)); undo = true; draw() } done(b, el('p', { textContent: r.text ?? '' }))
+ }
+-const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; if (q === '/model') return mayAsk(page) ? port.postMessage({ model: 1 }) : log.append(el('p', { className: 'low', textContent: T.no.page })); const call = typed(q); call ? tool(call, q) : search(q) }
+-const stop = () => { run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
++const send = box => { const q = box.value.trim(); if (!q) return box.focus(); box.value = ''; if (/^\/(help|\?)?$/.test(q)) return commands(); if (q === '/model') return model(); const call = typed(q); call ? tool(call, q) : search(q) }
++/** Ask Send with a model stands at an address of its own. Until that has answered, one sees here that it opens, and can stop it. */
++function model() {
++    if (!mayAsk(page)) { log.append(el('p', { className: 'low', textContent: T.no.page })); return log.lastChild.scrollIntoView() }
++    const b = begin(T.model), li = el('li', {}, `${T.opening}\u2026`); b.steps.append(li); opening = { b, li }; b.asked.scrollIntoView({ block: 'start' }); say(T.opening); port.postMessage({ model: 1 })
++}
++/** It came (the panel is hidden then), or it did not. */
++const opened = ok => { if (!opening) return; const { b, li } = opening; opening = null; if (b.me !== run) return; li.className = ok ? 'ok' : 'no'; done(b, ...ok ? [] : [el('p', { textContent: T.nomodel }), el('div', { className: 'row choices' }, button('pick', T.all, commands))]); if (!ok) say(T.nomodel) }
++/** The list of commands, open over the box. */
++const commands = () => { const box = foot.querySelector('.ask input'); box.value = '/'; box.focus(); list.open() }
++const stop = () => { if (opening) { opening = null; port.postMessage({ nomodel: 1 }) } run++; busy = false; log.append(el('p', { className: 'low', textContent: T.stopped })); draw(); say(T.stopped) }
+ 
+-/** A tool that needs nothing runs at once. One that needs something stands in the box with an example, which is marked, so that one can type over it. */
+-const trial = t => { const b = button('pick try', T.try_, () => { if (busy) return; if (!('eg' in t)) return tool({ name: t.name, input: {} }, `/${t.name}`); const box = foot.querySelector('.ask input'), start = `/${t.name} `; box.value = start + (t.eg || Object.keys(PLACES[page])[0]); box.focus(); box.setSelectionRange(start.length, box.value.length) }); b.disabled = off.includes(t.name); b.setAttribute('aria-label', `${T.try_}: ${t.does[lang]}`); return b }
++/** What somebody chose from the list of commands. A tool that needs nothing runs at once; one with a list of its own shows it; one that needs words stands in the box with an example, which is marked, so that one can type over it. */
++function take({ cmd, key, tool: t }) {
++    const box = foot.querySelector('.ask input'), start = `/${cmd} `; if (busy) return; if (cmd === 'model') { box.value = ''; return model() }
++    if (key || !Object.keys(t.input).length) { box.value = ''; const k = Object.keys(t.input)[0]; return tool({ name: t.name, input: k ? { [k]: key } : {} }, start + (key ?? '')) }
++    box.value = start + (offers(t, page, lang) ? '' : t.eg); box.focus(); box.setSelectionRange(start.length, box.value.length); list.open()
++}
++const trial = t => { const b = button('pick try', T.try_, () => take({ cmd: t.cmd, tool: t })); b.disabled = off.includes(t.name); b.setAttribute('aria-label', `${T.try_}: ${t.does[lang]}`); return b }
+ 
+ /** The foot is drawn once, and then changed in place, so that what somebody writes and the cursor stay. */
+ function draw() {
+     const small = size === 'line' && line; log.hidden = foot.hidden = !!small; short.hidden = !small
+     if (small) short.replaceChildren(el('p', { textContent: line }), ...undo ? [button('pick', T.undo, back)] : [], button('go', T.answer, () => port.postMessage({ size: 'half' })))
+     if (!foot.firstChild) {
+-        const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.boxes); box.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
++        const box = el('input', { type: 'text', placeholder: T.box, autocomplete: 'off', maxLength: 300, enterKeyHint: 'search' }); box.setAttribute('aria-label', T.boxes); list = menu(box, { name: T.all, about: () => ({ page, off, lang }), take }); box.onkeydown = e => { if (!busy && list.key(e)) return; if (e.key === 'Enter' && !e.isComposing && !busy) { e.preventDefault(); send(box) } }
+         const act = button('go act', T.search, () => busy ? stop() : send(box))
+-        foot.append(el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true })), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
++        foot.append(list.list, el('div', { className: 'ask' }, box, act, Object.assign(button('go read', T.read), { hidden: true })), Object.assign(button('all', '', commands), { textContent: `/ ${T.all}` }), el('details', { className: 'what' }, el('summary', { textContent: T.more }), el('p', { className: 'low', textContent: `${T.tools} ${T.leaves}` }), el('div', { className: 'switches' })))
+     }
+     foot.querySelector('.act').textContent = busy ? T.stop : T.search
+-    const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('div', { className: 'tool' }, el('label', { className: 'tick' }, i, el('span', {}, t.does[lang], ' ', el('code', { className: 'low', textContent: '/' + t.name }))), trial(t)) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
++    const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('div', { className: 'tool' }, el('label', { className: 'tick' }, i, el('span', {}, t.does[lang], ' ', el('code', { className: 'low', textContent: '/' + t.cmd }))), trial(t)) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+ }
+ const back = () => { undo = false; port.postMessage({ undo: 1 }) }
+-function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question))) }
++function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question), mayAsk(page) && button('pick', T.model, model) || null)) }
+ 
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+     if (m.hello && !log.isConnected) { page = m.page; lang = m.lang === 'pt' ? 'pt' : 'en'; T = speak(lang); off = m.off; document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en-GB'; document.body.append(log, foot, short, live); log.setAttribute('aria-label', T.title); const a = ANSWERS.find(a => a.id === m.last); if (a) { log.append(el('p', { className: 'low', textContent: `${T.here} ${PAGES[page][lang]}` })); answer(a) } else first(); draw() }
+-    if (m.nomodel) { log.append(el('p', { className: 'low', textContent: T.nomodel })); log.lastChild.scrollIntoView(); say(T.nomodel) }
++    if (m.nomodel) opened(false); if (m.model) opened(true)
+     if (m.theme) document.documentElement.dataset.theme = m.theme; if (m.off) off = m.off; if (m.size) { size = m.size; if (size !== 'line') line = '' }
+     if (log.isConnected) draw()
+ }
+diff --git a/website/assets/ask/tools.mjs b/website/assets/ask/tools.mjs
+index 2921ce032..a2fe79933 100644
+--- a/website/assets/ask/tools.mjs
++++ b/website/assets/ask/tools.mjs
+@@ -47,14 +47,14 @@ export const PLACES = {
+ export const DID = { nothing: w('Nothing was made on this page yet'), unsent: w('Something here is not sent yet') }
+ 
+ const NONE = w('nothing')
+-/** does: what the tool is, in the list where one tries it; says: the step, when it was done. eg: an example for what it needs; page.show takes the first place of the page. */
++/** cmd: its short name, that one types after a "/"; the long one works too. does: what the tool is, in the list where one tries it; says: the step, when it was done. eg: an example of the words it needs; the others have a list to choose from. */
+ export const TOOLS = [
+-    { name: 'docs.search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: w('Looked in the pages of Send'), does: w('Look in the pages of Send'), eg: 'photo' },
+-    { name: 'docs.read', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: w('Read what our page says'), does: w('Read a ready answer'), eg: 'price' },
+-    { name: 'page.look', kind: 'read', input: {}, leaves: NONE, says: w('Looked at this page'), does: w('Look at this page') },
+-    { name: 'page.show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: w('Showed where it is'), does: w('Show where something is'), eg: '' },
+-    { name: 'page.go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page'), does: w('Open another page'), eg: '/sent/' },
+-    { name: 'debug.read', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down'), does: w('See what the Timeline wrote down') },
++    { name: 'docs.search', cmd: 'search', kind: 'read', input: { words: 'text' }, leaves: NONE, says: w('Looked in the pages of Send'), does: w('Look in the pages of Send'), eg: 'photo' },
++    { name: 'docs.read', cmd: 'answer', kind: 'read', input: { answer: ANSWERS.map(a => a.id) }, leaves: NONE, says: w('Read what our page says'), does: w('Read a ready answer') },
++    { name: 'page.look', cmd: 'look', kind: 'read', input: {}, leaves: NONE, says: w('Looked at this page'), does: w('Look at this page') },
++    { name: 'page.show', cmd: 'show', kind: 'undo', input: { place: 'place' }, pages: Object.keys(PLACES), leaves: NONE, says: w('Showed where it is'), does: w('Show where something is') },
++    { name: 'page.go', cmd: 'go', kind: 'undo', input: { page: Object.keys(PAGES) }, leaves: NONE, says: w('Opened another page'), does: w('Open another page') },
++    { name: 'debug.read', cmd: 'timeline', kind: 'read', input: {}, leaves: NONE, says: w('Read what the Timeline wrote down'), does: w('See what the Timeline wrote down') },
+ ]
+ /** What a model may ask for, and no more: these three read. It asks for them at ask.send.sgit.ai, and model.mjs answers. */
+ export const MODEL = [
+@@ -80,11 +80,13 @@ export function may(call, { page, off = [], pressed = false, reaches = REACHES,
+ export const mayAsk = page => own(PAGES, page) && !PAGES[page].closed && !PAGES[page].never
+ /** What this page offers, for the panel, and later for a model: a tool that is off is not in it at all. */
+ export const listed = (page, off = [], reaches = REACHES) => none(page, reaches) ? [] : TOOLS.filter(t => !off.includes(t.name) && (!t.pages || t.pages.includes(page)))
+-/** "/docs.search photo" as a call, or null when it is a question. A tool with one input takes the rest of the line. */
++/** "/search photo", or "/docs.search photo", as a call, or null when it is a question. A tool with one input takes the rest of the line. */
+ export function typed(text) {
+-    const m = /^\/([a-z]+\.[a-z]+)(?:\s+([^]*))?$/.exec(text.trim()); if (!m) return null
+-    const tool = TOOLS.find(t => t.name === m[1]), key = tool && Object.keys(tool.input)[0], rest = (m[2] ?? '').trim(); return { name: m[1], input: key ? { [key]: rest } : rest ? { rest } : {} }
++    const m = /^\/([a-z]+(?:\.[a-z]+)?)(?:\s+([^]*))?$/.exec(text.trim()); if (!m) return null
++    const tool = TOOLS.find(t => t.name === m[1] || t.cmd === m[1]), key = tool && Object.keys(tool.input)[0], rest = (m[2] ?? '').trim(); return { name: tool?.name ?? m[1], input: key ? { [key]: rest } : rest ? { rest } : {} }
+ }
++/** What a tool that has a list of its own to choose from offers: [{ key, says }], or null when it takes words, or nothing. */
++export const offers = (tool, page, lang) => { const k = Object.keys(tool.input)[0], rule = tool.input[k]; return !k || rule === 'text' ? null : rule === 'place' ? Object.entries(PLACES[page] ?? {}).map(([key, x]) => ({ key, says: x[lang] })) : rule.map(key => ({ key, says: PAGES[key]?.[lang] ?? ANSWERS.find(a => a.id === key).q[lang] })) }
+ /** The path that a browser is on, as a page of the list, or null: "/pt/sent/" is "/sent/". */
+ export const pageOf = (path, reaches = REACHES) => { const p = path.replace(/^\/pt(?=\/)/, '').replace(/index\.html$/, ''); return none(p, reaches) ? null : p }
+ /** The address of a page in a language. */
+diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
+index 7d9fd75ee..b04b32767 100644
+--- a/website/lang/pt/ask.json
++++ b/website/lang/pt/ask.json
+@@ -1,10 +1,12 @@
+ {
+  "A licence for an AI chat": "Uma licença para um chat de IA",
+  "A secret as a picture": "Um segredo como imagem",
++ "All commands": "Todos os comandos",
+  "An icon on your phone": "Um ícone no teu telemóvel",
+  "Another page opens only when you press.": "Outra página só abre quando carregas.",
+  "Ask Send": "Pergunta ao Send",
+- "Ask Send with a model does not answer at the moment. Here are the ready answers again.": "O Pergunta ao Send com um modelo não responde neste momento. Aqui estão outra vez as respostas prontas.",
++ "Ask Send with a model does not answer: its address, ask.send.sgit.ai, is not there at the moment. The ready answers, the search and the commands work without it.": "O Pergunta ao Send com um modelo não responde: o seu endereço, ask.send.sgit.ai, não está disponível neste momento. As respostas prontas, a procura e os comandos funcionam sem ele.",
++ "Ask a language model (LLM)": "Perguntar a um modelo de linguagem (LLM)",
+  "Ask for a secret": "Pedir um segredo",
+  "Ask or search": "Pergunta aqui",
+  "Ask or search the pages of Send": "Pergunta aqui, ou procura nas páginas do Send",
+@@ -31,7 +33,7 @@
+  "I made my key on the phone. How do I use it on my computer?": "Fiz a minha chave no telemóvel. Como a uso no computador?",
+  "I sent it to the wrong person. Can I take it back?": "Enviei à pessoa errada. Posso voltar atrás?",
+  "I share this computer. Can others see what I sent?": "Partilho este computador. Os outros conseguem ver o que enviei?",
+- "It needs something else. For example: /docs.search photo": "Precisa de outra coisa. Por exemplo: /docs.search fotografia",
++ "It needs something else. For example: /search photo": "Precisa de outra coisa. Por exemplo: /search fotografia",
+  "It says \"Not signed\". What does that mean?": "Diz \"Não assinado\". O que quer dizer?",
+  "It says £5.00 at the top. Do I have to pay?": "Diz £5.00 lá em cima. Tenho de pagar?",
+  "Keys": "Chaves",
+@@ -52,6 +54,7 @@
+  "Open another page": "Abrir outra página",
+  "Open {}": "Abrir {}",
+  "Opened another page": "Abriu outra página",
++ "Opening Ask Send with a model": "A abrir o Pergunta ao Send com um modelo",
+  "Password safety in messages": "Enviar uma palavra-passe em segurança por mensagem",
+  "People who work with AI agents": "Quem trabalha com agentes de IA",
+  "Photos without losing quality": "Fotografias sem perder qualidade",
+@@ -90,7 +93,7 @@
+  "The answer is there. Choose Read answer.": "A resposta está aí. Escolhe Ler resposta.",
+  "The number at the top": "O número no topo",
+  "The page did not answer.": "A página não respondeu.",
+- "There is no such tool.": "Essa ferramenta não existe.",
++ "There is no such command. Type / to see them all.": "Esse comando não existe. Escreve / para os veres todos.",
+  "These may fit:": "Talvez sirvam:",
+  "They ask for the picture of my key. Is it safe to send it?": "Pedem-me a imagem da minha chave. É seguro enviá-la?",
+  "This does not work on this page.": "Isto não funciona nesta página.",
+-- 
+2.43.0
+

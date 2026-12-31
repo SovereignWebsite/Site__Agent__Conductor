@@ -1,0 +1,25 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 59fa5555d..e7a056de9 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -118,6 +118,20 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         // and what a person takes away here stays away
+         await page.locator('.fb-message', { hasText: 'Plum, the second' }).locator('button:text("Details")').click(); await page.locator('.fb-message', { hasText: 'Plum, the second' }).locator('button:text("Forget it here")').click(); await page.waitForFunction(() => document.querySelectorAll('.fb-message').length === 2); await page.waitForTimeout(300); await old(); await again(); assert.deepEqual(await words(), ['Plum, the first', 'Plum, the third'])
+     })
++    test('a history that v0.2.73 closed with a key for one exchange is closed again with one that stays as soon as it is looked at, and not only when something is written (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v; await v.context.route(LANE, r => r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' })); await setUp(page)
++        const again = async () => { await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }) }, words = () => page.locator('.fb-words').allInnerTexts()
++        await page.fill('#fb-text', 'Fig, the first'); await page.click('#fb-send'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); await page.waitForTimeout(300)
++        // the newest key is for one exchange, and the pages up to v0.2.73 closed the history with it
++        await page.evaluate(async () => {
++            const { myKeys } = await import('/assets/app/keystore.js'), [k] = await myKeys.list(), send = await (await import('/assets/app/api.js')).loadApi(), { current } = await import('/assets/app/accounts.mjs'), pair = await send.keys.makeKeyPair(), KEPT = 'send.sgit.ai.feedback-kept', s = current().storage
++            const { text } = await send.secret.open(send.secret.fromText(s.getItem(KEPT)), { privateKey: k.privateKey }); s.setItem(KEPT, send.secret.toText(await send.secret.seal({ text, endsAt: null, opens: 'person', to: pair.publicKey })))
++            await myKeys.put({ ...k, fingerprint: await send.keys.fingerprint(pair.publicKey), publicText: await send.keys.publicKeyText(pair.publicKey), privateKey: pair.privateKey, created: new Date(Date.now() + 1000).toISOString(), card: undefined, signingKey: undefined, until: Date.now() + 86400e3 })
++        })
++        await again(); assert.deepEqual(await words(), ['Fig, the first'], 'while the key is there'); await page.waitForTimeout(500)          // only looked at: nothing is written
++        await page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'); for (const k of await myKeys.list()) if (k.until) await myKeys.remove(k.fingerprint) })          // its day is over
++        await again(); assert.deepEqual(await words(), ['Fig, the first'], 'and after its end'); assert.deepEqual(v.faults, [])
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })

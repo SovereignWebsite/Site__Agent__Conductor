@@ -42,5 +42,11 @@
     "https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/send.usage",
     "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG"
   ],
-  "updated_at": "2026-12-29T15:11Z"
+  "updated_at": "2026-12-31T11:28Z",
+  "answers": {
+    "1": "a) yes: event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 2026-12-31T11:26:32Z, in cl-1.maestro's session",
+    "2": "b) no change before a narrower control key: the same event",
+    "3": "open",
+    "4": "open; the most is set: 10 keys, 20 uses, 30 days, each on his word in this session"
+  }
 }

@@ -112,14 +112,14 @@
  "wake": "none",
  "licence": {
   "file": "licence/licence.json",
-  "commit": "2419c92 (Site__Agent__Maestro__Claude__1)",
-  "state": "licensed with conditions: made-up people and Dinis's own accounts only, until P1 to P5 are met"
+  "commit": "0d1b146 (Site__Agent__Maestro__Claude__1)",
+  "state": "licensed with conditions: CM1 is met; made-up people and Dinis's own accounts only, until P1 to P5 are met"
  },
  "secrets_incidents": [],
  "key_exposures": [],
  "private_repositories": "never: I make no private repository and make none private",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-28T15:00Z",
+ "updated_at": "2026-12-31T11:31Z",
  "lane_basis": {
   "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
   "where": "cl-1.send.conductor@dinis's session",
@@ -159,7 +159,13 @@
  ],
  "lane_confirmed": {
   "by": "Dinis Cruz",
-  "where": "this session",
-  "state": "asked on 28 December 2026 (CM1)"
+  "condition": "CM1",
+  "words": "I confirm all eight",
+  "question": "Do you confirm all eight agents and their jobs? (cl-1.send.crm: Send's contacts in one private vault, a daily list for him, and drafts that only he sends)",
+  "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+  "when": "2026-12-31T11:26:32Z",
+  "event": "f8ad78ee-e58e-45cb-b7f3-ffd965f5f696",
+  "seen": "read at source by this session, with the question before it",
+  "covers": "the lane only: real people wait for P1 to P5 and his yes, and nothing is written to anybody outside"
  }
 }

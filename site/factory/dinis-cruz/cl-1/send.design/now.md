@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:33Z
+- **Compaction** between 10:49Z and 11:03Z; about 745,000 tokens in use after it (get_session), before it not read.
+- **Side panel:** the page side-panel/ lists everything that Dinis asked for, with its state. 1040 is new. Answer 10 (what Dinis wrote, and what came of it) is in the vault; the new picture for answers went to Dinis here.
+- **Tools in the menu (676):** Dinis, about 11:10Z here: "can you add tools (with the main ones also shown as a drop down) to the top level menu?" Built on send-design-tools-menu, on send-274-join 83606e75. In the yes for v0.2.74 if ready in time (words with cl-1.send.conductor).
+- **Next:** the two faults for v0.2.75 (Messages after "A new persona"; the page beside the open panel), the debug pane (655, drawing), the links to the side panel page from /admin/ and the panel, my key card in send-card/ with the rule of 30 days.
+
 ## 2026-12-31T10:26Z
 - **977:** the viewer in my drawing is live at images.tool.sovereignweb.site/v0.2.0/, tried by me. Dinis said yes to it for riskmandate.ai ("Yes on 1 and 2", 31 Dec 10:21:07Z, event 55c4eb75, session of cl-1.rm.conductor, read at the source). The page on send.sgit.ai is question 1 of debrief 11, not answered yet.
 

@@ -1,0 +1,23 @@
+# Browsers that live on
+
+Made-up people at https://send.sgit.ai, each with a browser profile that is kept in a folder outside every repository. Nothing they write reaches a server: our server, the lane of Messages with a made-up reader, and the counting are answered on this machine, and every other address is refused (keep.mjs).
+
+| Who | What is special |
+|---|---|
+| anna | one persona with one key, Messages, two contacts, two files sent |
+| bruno | another key came in from a backup after the first messages; a tab with Messages stays open |
+| cleo | the newest key was for one exchange, and ended |
+| dario | a persona that came in from the file of anna |
+| edda | two tabs that stay open through a release, with a message begun in one |
+| finn | as anna, on a phone |
+| gil | as anna, in Portuguese |
+
+- **keep.mjs** holds the browsers open. The file `version` in their folder says what they get at that address: `live`, or the www/ of a branch.
+- **first.mjs** makes the first day of each again. **does.mjs** has the presses.
+- **renewed.mjs** is for after a release: first the pages that stood open, then what was kept.
+- **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
+- **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
+
+**Made by hand:** the key of cleo gets its end by a line of code, because a persona asks for no such key any more.
+
+Needs: Playwright for the whole machine, a checkout of the site (SITE) and of its API (SEND_API), a folder (HOME_OF).

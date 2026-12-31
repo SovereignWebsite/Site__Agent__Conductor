@@ -443,6 +443,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.crm/agent.json"
         },
         {
+          "agent": "cl-1.send.qa@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: tested by people who come back",
+          "path": "/factory/dinis-cruz/cl-1/send.qa/agent.json"
+        },
+        {
           "agent": "cl-1.send.dev-ops@dinis",
           "account": "cl-1",
           "project": "SGit Send: tests, builds and going live",

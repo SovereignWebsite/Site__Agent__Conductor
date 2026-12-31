@@ -1,0 +1,54 @@
+From 0db2c432d2a0e1f6f490ac0642ced19349716ebf Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:35:49 +0000
+Subject: [PATCH] A key file of our team counts only on dev of its repository
+
+tools/people.py asked for one of our repositories, and not for the branch.
+tools/people-cards.mjs asks for both (cl-1.security.semgrep).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_contacts.mjs | 2 +-
+ tools/people.py         | 4 ++--
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
+index 9301b5d35..418a226f0 100644
+--- a/tests/test_contacts.mjs
++++ b/tests/test_contacts.mjs
+@@ -377,7 +377,7 @@ describe('contacts', { concurrency: 3 }, () => {
+             ['a private key as a key', l => { l[0].key = maren.short }, /a private key, sha256:/], ['a private key in the words', l => { l[1].line += maren.privatePem }, /a private key, sha256:/], ['the private key of a test agent', l => { l[1].line = crumb.privateKey }, /a private key, sha256:/],
+             ['a wrong fingerprint', l => { l[0].fingerprint = maren.print }, /the fingerprint is/], ['the key of somebody else', l => { l[0].key = maren.text }, /the fingerprint is/], ['a cut key', l => { l[0].key = l[0].key.slice(0, 500) }, /not a whole public key/], ['a key for signing', l => { l[0].key = 'to.' + spki }, /not a whole public key/],
+             ['the same twice', l => { l.push(structuredClone(l[0])) }, /the same key as send-conductor/], ['the same name', l => { l[1].name = l[0].name.toUpperCase() }, /the same name as/], ['the name of a test agent', l => { l[0].name = 'LAMP' }, /the same name as the test agent Lamp/], ['a test agent', l => { l[0].key = lamp.publicKey; l[0].fingerprint = lamp.fingerprint }, /the same key as the test agent Lamp/],
+-            ['a fingerprint with no key', l => { l[last(l)].fingerprint = maren.print }, /the fields are not/], ['nobody says for what it waits', l => { delete l[last(l)].waits }, /the fields are not/], ['our team from somewhere else', l => { l[0].published.repository = 'somebody/else' }, /the team Send is ours/], ['our team in other letters', l => { l[0].team = 'SEND' }, /the team Send is ours/],
++            ['a fingerprint with no key', l => { l[last(l)].fingerprint = maren.print }, /the fields are not/], ['nobody says for what it waits', l => { delete l[last(l)].waits }, /the fields are not/], ['our team from somewhere else', l => { l[0].published.repository = 'somebody/else' }, /the team Send is ours/], ['our team from another branch', l => { l[0].published.branch = 'mine' }, /the team Send is ours/], ['our team in other letters', l => { l[0].team = 'SEND' }, /the team Send is ours/],
+             ['no kind', l => { delete l[0].kind }, /the fields are not/], ['another kind', l => { l[0].kind = 'robot' }, /kind is not/], ['no team', l => { l[0].team = '' }, /an empty field/], ['a number as a team', l => { l[0].team = 7 }, /an empty field/], ['a long name', l => { l[0].name = 'x'.repeat(61) }, /longer than 60/], ['a character that nobody sees', l => { l[0].name = 'Ot\u202eis' }, /that nobody sees/],
+             ['an email address', l => { l[0].line = 'Write to otis@example.com' }, /an address or a telephone number in the line/], ['a telephone number', l => { l[0].line = 'Call +44 (0)20 7946 0000' }, /an address or a telephone number in the line/], ['a link', l => { l[0].team = 'https://example.com' }, /an address or a telephone number in the team/],
+             ['a repository that is an option', l => { l[0].published.repository = '--upload-pack=x/y' }, /owner\/name/], ['a branch that is an option', l => { l[0].published.branch = '--x' }, /does not name a branch/], ['a path that climbs', l => { l[0].published.path = 'a/../b.json' }, /does not name a file/], ['no commit', l => { delete l[0].published.commit }, /does not name the commit/], ['a short commit', l => { l[0].published.commit = '5194d6f' }, /does not name the commit/],
+diff --git a/tools/people.py b/tools/people.py
+index e788a5a49..29a0f176c 100644
+--- a/tools/people.py
++++ b/tools/people.py
+@@ -42,7 +42,7 @@ DATA, AGENTS = ROOT / 'website' / 'data' / 'people.json', ROOT / 'website' / 'da
+ READY = {'id', 'name', 'kind', 'team', 'line', 'published', 'fingerprint', 'key'}                    # and agent, for a key file
+ WAITS = {'id', 'name', 'key', 'waits'}
+ BITS = 4096                                                    # what the pages make and lock for
+-OURS = 'Send'                                                 # nobody else can be in our team, and its keys are in one of these, the same as HOMES in tools/people-cards.mjs
++OURS = 'Send'                                                 # nobody else can be in our team, and its keys are on dev of one of these, the same as HOMES in tools/people-cards.mjs
+ HOMES = ('SovereignWebsite/Site__Agent__Conductor', 'SovereignWebsite/Site__Agent__Dev', 'SovereignWebsite/Site__Agent__Outreach', 'SovereignWebsite/Site__Platform__Semgrep')
+ LONGEST = {'name': 60, 'team': 60, 'line': 200}                # a contact keeps 60 characters of a name
+ LARGEST = 100_000                                              # bytes of a published file
+@@ -103,7 +103,7 @@ def place_wrong(p):
+     if not re.fullmatch(r'\w[\w./-]*', at['branch'], re.A) or '..' in at['branch']: return 'published does not name a branch'
+     if not all(re.fullmatch(r'[\w.@+ -]+', part, re.A) and part not in ('.', '..') for part in at['path'].split('/')): return 'published does not name a file'
+     if at['path'].endswith('.json') != ('agent' in p): return 'a key file (.json) needs the field agent, the name in that file, and plain text has none'
+-    if p.get('team') == OURS and at['repository'] not in HOMES: return f'the team {OURS} is ours, and this key is published somewhere else'
++    if p.get('team') == OURS and (at['repository'] not in HOMES or at['branch'] != 'dev'): return f'the team {OURS} is ours, and this key is published somewhere else'          # the same rule as in tools/people-cards.mjs
+     return None
+ 
+ 
+-- 
+2.43.0
+

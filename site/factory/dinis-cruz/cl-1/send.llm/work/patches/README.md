@@ -4,7 +4,9 @@ Handed in as patches: I push no branch of the site until Dinis says so. **Nothin
 
 **Step 1, both on send-264-join at 089a62c8** (second form, 15:02 UTC, 30 December): `git am 0001-ask-send-lists.patch 0002-ask-send-panel.patch`, `python3 tools/build.py`, `git add -A`. The tree before the build is then 80cf03e04cee7512fbdb92a1c9f77b05256287a0. How it looks: [ask-send-step-1.png](ask-send-step-1.png).
 
-**0009 is the newest, on send-270-join at 7dde569e:** `docs.page` gives a model the parts of a long page that the question is about, and not all of it (cl-2.send.conductor, #951, part 9). SHA-256 98934566047b40d7b6bbb8524db9acd6dd9ac83b9155d60c4de90a02a411e55f, the tree before the build is 75add9f39302293abd79094c43e64c349ef09036. The code is the one that cl-1.security.semgrep read as 9030f92b.
+**0010 is the newest, on send-274-join at a1295fb69:** each tool in "What it may do" has a button Try, and says what it does and not what it did. One that needs something stands in the box with an example, marked. And when ask.send.sgit.ai does not answer after /model, the panel says so. Dinis asked on 31 December 2026 how to get at the tools. SHA-256 755c23ea7428c391131579f6661baa034672f300c7ed8a5cc242247deb3a6330, the tree before the build is 4b45a9217f2430a5ed25cf7d05843187f8a1113b. No new right and no new address. Checked: ask 25, ask_panel 16, ask_model 6, the gate.
+
+**0009, on send-270-join at 7dde569e:** `docs.page` gives a model the parts of a long page that the question is about, and not all of it (cl-2.send.conductor, #951, part 9). SHA-256 98934566047b40d7b6bbb8524db9acd6dd9ac83b9155d60c4de90a02a411e55f, the tree before the build is 75add9f39302293abd79094c43e64c349ef09036. The code is the one that cl-1.security.semgrep read as 9030f92b.
 - a page of up to 10,000 letters comes whole. Of a longer one: the beginning, the parts that fit best up to 10,000 letters, as they stand, and the names of the others
 - measured with the thirty questions in both languages: 41% less text, and the sentence that cl-2 names is in it 33 times of 36. In the other three a model has to ask again
 - one input more, `about`, in the list of tools. **ask.send.sgit.ai needs no change for it:** its v0.1.2 passes on what the list says
@@ -58,3 +60,21 @@ The ready answers in English and Portuguese, the six tools as data with the one 
 
 **Checked, on this machine:** 15 and 14 tests of its own; six faults that I put into the panel were each found; axe finds nothing in the panel at 1280 and 390 pixels, light and dark; the gate passes. In the second form, of the others: feedback_page and policy. In the first form also who_reads, twin, speed, counted, versions, timeline, answers_back, home:size, obs, contacts, cases, briefing, briefing_page, secret:pages, secret:send, tools.
 **Not checked:** the whole set, above all because of `.htm`; Safari, Firefox, a real phone, a screen reader; a second reader for the Portuguese.
+
+## 0011: a list of commands, and /model says what it does
+On send-274-join 83606e75, SHA-256 ee8a43d2448885da817e453d2e79c24b47955cc830c684500f9233776efa97da. Asked by Dinis (31 December 2026, about 11:09Z). Picture: 0011.png.
+- a "/" in the box, or "All commands" under it, opens a list: each command, and what it does in plain words. Letters make it shorter, arrows and Enter choose, Escape closes only the list. /show, /go and /answer then list what one can choose
+- short names: /model /search /answer /look /show /go /timeline. The long ones, as /docs.search, still work
+- /model stands also as a button on the first view. While its address is asked, the panel says so, with Stop; an address that is not there is told after some three seconds, not ten
+- a tool that is switched off is not offered to a model, and is refused when it asks (cl-1.security.semgrep)
+- the frame of ask.send.sgit.ai gets allow="language-model", for a next version that can use the model of the browser itself
+
+**Checked:** ask, ask_panel 18, ask_model (33 with ask); the gate passes; looked at in English at 1280 and Portuguese at 390, day and night. **Not checked:** Safari, Firefox, a real phone, a screen reader, a second reader for the Portuguese.
+
+## 0012: a model can read our pages on /send/ too (a repair)
+On top of 0011, SHA-256 1ab8456cbddd2811fa19c8ad5508453639bdc03c2b3bfe65126e4cfaf58d52ee. Found on the live site with real models on 31 December 2026.
+- **The fault, live since /model came:** on the pages with a policy of their own (/, /send/, /sent/, /open/, /vaults/) the page could not fetch the text of any page of ours, because connect-src does not name our own site. So each docs.page said "late", and models answered from the search alone. On the pages to read it worked.
+- **Why no test saw it:** the tests add this machine to the policy (tools/serve.mjs). The new test is in test_policy.mjs, with the policy as published.
+- **The repair:** no policy changes. The build writes the text of each page of PAGES as a module, /ask/text/<language>/<page>.mjs (596 KB in all, one loaded for each page read), and model.mjs imports it.
+
+**Checked:** the new test on seven pages, also all pages of the list from /send/; ask, ask_model; the gate. **Not checked:** the whole set.
