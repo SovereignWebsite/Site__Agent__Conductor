@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 16:02Z
+- **v0.2.77, small, closed at 44371283** (work/r80, run 52995715604): two repairs for a persona in Google Drive (cl-1.send.drive 5ffe031b), 0090, 0089 (file.chosen, yes of Dinis 15:59:21Z, event cffb1dc6-d371-80e3-8ab6-733eeb9c621b). Waits for security, QA, the run, the receiving side of cl-1.observability, and the yes of Dinis.
+- **Dinis is offline for a while** (15:59:29Z). Asked at 16:00Z, one answer for all: release v0.2.77 when green; release v0.2.78 when green, with the new home page and billing on for everybody; create the two vaults for the lane.
+- **v0.2.78:** the home page of #1102 (yes of Dinis in the session of cl-1.send.design, send-design-278-home), billing 0003 to 0007, persona 0012 and send-277-whole, #1098 with #1115, 1078, 1079 and 1090 (cl-2), send-276-agent-keys, dev-ops 0086.
+- **Dropbox and other storage** go to cl-2 or cl-8 (Dinis); cl-1.maestro is asked, also for Pollinations and Hugging Face. cl-1.send.drive keeps Google Drive only.
+- **Labs is live:** https://openrouter.platform.sovereignweb.site/labs/
+
 ## 2026-12-31 15:47Z
 - **Files are the centre of Send** (Dinis, 15:44:31Z, event ae9fac7d-96c1-8c4f-b5d6-8d22f680ce63, in the session of cl-1.send.openrouter): Issues__Send 1118, 1119, 1120, with 508 and 842. Asked of Dinis: does cl-1.send.drive lead it, with Dropbox.
 - **v0.2.76 is whole:** verify-live was red because GitHub answered 429 to our own check; cl-1.send.dev-ops asked for all 4,342 files again, all are there. Repair 0090 for v0.2.77. cl-1.send.qa: the seven kept people lost nothing.
