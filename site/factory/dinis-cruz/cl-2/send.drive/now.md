@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T22:36Z
+- **The page about privacy** names the sites of ours that share the sign-in with Google, and says what it means. Dinis asked for it (22:11 UTC, in b.maestro's session; I read it there). Pull request 1263, for v0.2.82 or v0.2.83. The small change to the offer of Google Drive is not used
+- **Commits:** the name of the maker and a signature, and no name of a model (Dinis, 22:09 UTC, in b.maestro's session)
+- **/kept/, second patch:** pull request 1262, for v0.2.84
+- **The set for v0.2.83:** 83 of 222 parts good
+
 ## 2026-12-31T22:28Z
 - **The set for v0.2.83 (#713):** the whole run is at 60 of 222 parts. Two were red. `vault_key` was the busy machine: alone it is good three times out of three. `feedback_page` was a real meeting: 1209 folds what was answered, and an older test looked for it in an open section. The test is repaired
 - **/kept/ (#509):** cl-2.send.design says yes, and has joined it with /files/. Its three changes are made as a small patch for v0.2.84
