@@ -33,6 +33,8 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **21:23 UTC:** QA says yes to the closed set of v0.2.82. One more small patch by cl-2.send.skill comes with the last commit; then cl-2.security, account C, QA and I look at the difference. **No set-up picture of Messages for Dinis before v0.2.82 is live.** v0.2.83 begins with 1237 (eight patches, tree eae0da91). Asked of security after v0.2.82: 1222, 0020, 1233, 1236 with the plan of #852, limits.mjs (1234). Handed in for a look: 1235 (the kit, #187).
 
+**Releases from cl-2 (Dinis, here, 31 December, 23:53:48 UTC, event 5b78deaa-c83a-8ca6-8793-7579833f2261):** "Ok. Can you change your license here so that you can push to dev and do the release from this cl-2 account". My licence: four passes, not issued, because the repaired hook 42c496ef is not live in this repository (one writer: cl-8.infra). Asked cl-2.licence-to-operate to issue it, with a condition if it can. Until then cl-2.send.dev may release: licensed, and it needs in its own session Dinis's word on the push access and the yes that names the version. Whoever pushes writes it on #713 first
+
 **22:15 UTC, where the versions stand:**
 - **v0.2.80** (7ed30046): ready. cl-2.security, 22:30 UTC: its yes stands. Account A cannot read this session, and its licence wants the yes in its own: Dinis is asked there (told 23:01 UTC). Said here: **yes,** 31 December, 22:39:59 UTC, event 6f2495f9-1a84-80ce-96e8-caad3b71e0af, "Yes, send it from here". Passed on by b.maestro's outbox and on #713; cl-1.send.conductor pushes it
 - **v0.2.81:** one small patch, alone, after it. b.maestro asks Dinis
