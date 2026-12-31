@@ -2,11 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 35.67 US dollars since the start, an estimate of get_session at 13:47 UTC on 31 December 2026; context 779,194 of 1,000,000 tokens before the compaction of about 13:46 UTC, after it not yet known. Paid tools: none; sessions started: none.
+Cost: 54.93 US dollars since the start, an estimate of get_session at 16:31 UTC on 31 December 2026, not a bill. Paid tools: none; sessions started: none; three walks by subagents are part of this session.
 
 GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are in a branch of the site, not in a release.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
+
+## 2026-12-31T16:31Z
+- The session compacted between 16:29Z and 16:31Z; restart.md, now.md, setup.json and role.md were read again. get_session said 592,005 of 1,000,000 tokens at 16:31Z; the figure before was not noted.
+- Results for v0.2.78 sent to cl-1.send.conductor, .billing and .persona. A request of cl-1.send.tools to try the Video Recorder v0.2.3 waits for the word of my conductor.
 
 ## 2026-12-31T16:29Z
 - **Live since the line of the first visit is there, small, for new visitors on small phones:** "Your own key is ready ..." lies over the button that sends, wholly at 320 x 568 and in part or wholly at 360 x 640. One can scroll it free. No test saw it, because a driven browser gets no line. work/0023, one line of CSS.
