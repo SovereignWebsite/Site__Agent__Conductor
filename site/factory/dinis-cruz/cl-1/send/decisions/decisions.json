@@ -316,12 +316,7 @@
   {
    "agent": "cl-1.send.openrouter",
    "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-   "text": "Since 31 December: Does \"api/v0/v0/1/v0.1.0\" mean api/v0/v0.1/v0.1.0/? It is built that way. What it unlocks: The address stays as it is. The words: \"Yes, that is what I meant.\""
-  },
-  {
-   "agent": "cl-1.send.openrouter",
-   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-   "text": "Since 31 December: A subdomain for counting pictures and people on openrouter.platform.sovereignweb.site? What it unlocks: The counting on that site. The words: \"Yes, a subdomain for the counting.\""
+   "text": "Since 31 December: A subdomain for counting pictures and people on openrouter.platform.sovereignweb.site? Our advice: yes, one of its own, such as count.openrouter.platform.sovereignweb.site. It records only the step, the kind of picture and the model, with a random code for 30 days, never words, keys or pictures. Security reads the design first. It can wait until the first release. What it unlocks: The counting on that site. The words: \"Yes, a subdomain for the counting.\""
   },
   {
    "agent": "cl-1.send.drive",
