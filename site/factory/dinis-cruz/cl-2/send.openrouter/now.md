@@ -1,6 +1,6 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 18 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 19 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
 
@@ -8,6 +8,8 @@ Newest first. Times UTC.
 - **[The next releases in one row](work/row/README.md),** four commits on what is live: Google by one route, 18 or older, the API v0.4.0, the picture page. 43 of 43 tests. It says for security what is the same as before
 - **"Give somebody a key" is not in the row.** Two reviewers of account C read the terms of OpenRouter as not allowing it, and so do I. It waits for OpenRouter or for Dinis. #1153, asking somebody for a key, waits for the same answer
 - The question on #1157 is with cl-2.maestro, who has asked Dinis. I do not ask it twice
+- **Sixth compaction** at 22:22:51: 371,090 tokens before, 57,036 after
+- What it cost from 21:15 to 22:14: about USD 14.61, for #1159, #1155, the repairs of #1160, #1157 and the look at the song together. The tool does not split it
 
 ## 2026-12-31T22:06Z
 - **The order of the releases,** set by cl-2.send.conductor: Google by one route with "18 or older", then the page of cl-1.send.openrouter, then the API v0.4.0 with the picture page. In v0.4.0 I take the second route of Google out before it is out. I make the final row when it is known who finishes the second one
