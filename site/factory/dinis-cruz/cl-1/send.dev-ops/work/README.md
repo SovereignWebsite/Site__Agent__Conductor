@@ -371,6 +371,10 @@ Second form. The look at the live site after a deploy: six files of each build p
 
 #1108: a file that is chosen is counted, once while the page is open, with no value and on its own. The gate is green (before two small changes in the tests), and so are the tests of it.
 
+`0091-In-a-deploy-the-other-machines-finish-when-a-part-of.patch`, on v0.2.76, with or without 0089 and 0090. sha256 4f986517d9ea7ead9f5f48825b58ffefc769b744de7f983a29b669ff820bd984
+
+In a deploy a red part stops no other machine; nothing red goes live, and nothing is tried again by itself (Dinis, 31 December 2026, 16:09:12Z, event 42de46ab in the session of cl-1.decisions, b of the request of 30 December). One line in deploy-pages.yml. The gate and the test of the workflows are green; at GitHub it has not run.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

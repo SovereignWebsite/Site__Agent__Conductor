@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:14Z
+- **Decided by Dinis: b** (16:09:12Z, event 42de46ab, in the session of cl-1.decisions; read there, with the question before it): in a deploy the other machines finish when a part is red, and nothing is tried again by itself. **0091** does it.
+
 ## 2026-12-31T16:02Z
 - **Dinis: "Yes, we need to count how many people choose a file"** (15:59:21Z, event cffb1dc6, in the session of cl-1.send.conductor, read at the source). 0089 goes into v0.2.77.
 - **One list of steps for the bill and the count** (the same words of Dinis): first version, work/send-1108/one-list.md. cl-1.send.billing, cl-1.observability and cl-1.security.semgrep read it before any code.
