@@ -2,18 +2,19 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { wrong, isJob } from '../work/tree/tree.mjs'
 const at = f => new URL(f, import.meta.url), read = f => JSON.parse(readFileSync(at(f), 'utf8')), c = read('catalogue.json'), o = read('ontology.json'), t = read('taxonomy.json'), axes = t.axes, bad = []
-const need = (ok, says) => { if (!ok) bad.push(says) }, word = /^[a-z0-9_.-]{1,24}$/, ids = new Set()
+const need = (ok, says) => { if (!ok) bad.push(says) }, word = /^[a-z0-9_.-]{1,24}$/, ids = new Set(), counted = w => typeof w === 'string' && (w === 'page view' || /^no: ./.test(w) || word.test(w) || /^\/count\/job-[a-z-]{1,24}\.htm$/.test(w))
 const charge = j => j.charge ?? 'steps', every = (x, f, up = null, deep = 0) => { f(x, up, deep); (x.steps ?? []).forEach(s => every(s, f, x, deep + 1)) }
 for (const j of c.jobs) {
     bad.push(...wrong(j)); need(j.area in axes.area, `${j.id}: no such area`); need(j.state in axes.state, `${j.id}: no such state`); need(j.proof?.what && j.proof.sure in axes.sure, `${j.id}: how do we know that it worked?`); need(j.count && j.count.begun && Object.values(j.count).every(w => word.test(w) || /^\/count\/job-[a-z-]{1,24}\.htm$/.test(w)) && (j.count.finished || j.count_note), `${j.id}: a word for the counting is at most 24 of a-z 0-9 _ . -, or the frame of a closed page; with no end, a note says why`)
+    every(j, x => need(isJob(x) || counted(x.count), `${x.id}: under which name is it counted, or "no: " and why?`))          // one list for the bill and the count (cl-1.send.dev-ops)
     every(j, (x, up) => { need(!ids.has(x.id), `${x.id}: twice in the catalogue`); ids.add(x.id); need(x.name, `${x.id}: no name`); if (isJob(x)) need(charge(x) in axes.charge, `${x.id}: no such way to charge`); if (!up || x.value) need(x.value in c.values, `${x.id}: what does the person get?`) })
 }
-for (const u of c.around) { need(!ids.has(u.id), `${u.id}: twice`); ids.add(u.id); need(u.state in axes.state, `${u.id}: no such state`); need(Number.isInteger(u.price) && u.price >= 0, `${u.id}: no price`) }
+for (const u of c.around) { need(counted(u.count), `${u.id}: under which name is it counted, or "no: " and why?`); need(!ids.has(u.id), `${u.id}: twice`); ids.add(u.id); need(u.state in axes.state, `${u.id}: no such state`); need(Number.isInteger(u.price) && u.price >= 0, `${u.id}: no price`) }
 for (const v of Object.keys(c.values)) { let used = false; c.jobs.forEach(j => every(j, x => { used ||= x.value === v })); need(used, `${v}: no job gives it`) }
 
 /* what a site reads: only what is live or approved may be charged. The rest is there to be seen, with on: false */
-const on = s => s === 'live' || s === 'approved', slim = x => ({ id: x.id, name: x.name, price: x.price, ...isJob(x) && { charge: charge(x), rest: x.price - x.steps.reduce((a, s) => a + s.price, 0), steps: x.steps.map(slim) } })
-const units = { schema: 'billing.units/1', version: c.version, site: c.site, currency: c.currency, prices_in: 'tenths of a penny', start: c.start, jobs: c.jobs.map(j => ({ ...slim(j), on: on(j.state), state: j.state, area: j.area, value: c.values[j.value], page: j.page, ...j.closed && { closed: true }, ...'live' in j && { today: j.live }, ...j.price_by && { price_by: j.price_by }, proof: j.proof, count: j.count, ...j.count_note && { count_note: j.count_note } })), around: c.around.map(u => ({ id: u.id, name: u.name, price: u.price, on: on(u.state), state: u.state, ...'live' in u && { today: u.live }, note: u.note })) }
+const on = s => s === 'live' || s === 'approved', slim = x => ({ id: x.id, name: x.name, price: x.price, ...typeof x.count === 'string' && { count: x.count }, ...isJob(x) && { charge: charge(x), rest: x.price - x.steps.reduce((a, s) => a + s.price, 0), steps: x.steps.map(slim) } })
+const units = { schema: 'billing.units/1', version: c.version, site: c.site, currency: c.currency, prices_in: 'tenths of a penny', start: c.start, jobs: c.jobs.map(j => ({ ...slim(j), on: on(j.state), state: j.state, area: j.area, value: c.values[j.value], page: j.page, ...j.closed && { closed: true }, ...'live' in j && { today: j.live }, ...j.price_by && { price_by: j.price_by }, proof: j.proof, count: j.count, ...j.count_note && { count_note: j.count_note } })), around: c.around.map(u => ({ id: u.id, name: u.name, price: u.price, count: u.count, on: on(u.state), state: u.state, ...'live' in u && { today: u.live }, note: u.note })) }
 
 /* what it means */
 const nodes = new Map(), links = [], node = (type, id, name, more = {}) => { const k = `${type}:${id}`; if (!nodes.has(k)) nodes.set(k, { id: k, type, name, ...more }); return k }, link = (from, verb, to) => links.push({ from, verb, to })

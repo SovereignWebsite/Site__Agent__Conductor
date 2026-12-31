@@ -1,0 +1,279 @@
+From 200ab115a6913a12a10b7d2de6e58af6d6252424 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:44:33 +0000
+Subject: [PATCH 11/12] Usage: each step says under which name it is counted
+ (Issues__Send #82, #1108)
+
+Catalogue 0.1.3 of cl-1.send.billing: the field "count", a name or "no: " and why, as in the one list of cl-1.send.dev-ops that
+cl-1.security.semgrep read. No price changed. Nothing is counted by it yet.
+
+Agent: cl-1.send.billing@dinis
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ website/data/usage-units.json   | 83 ++++++++++++++++++++++-----------
+ website/data/usage-units.sha256 |  2 +-
+ 2 files changed, 58 insertions(+), 27 deletions(-)
+
+diff --git a/website/data/usage-units.json b/website/data/usage-units.json
+index f6dbba682..062994e35 100644
+--- a/website/data/usage-units.json
++++ b/website/data/usage-units.json
+@@ -1,6 +1,6 @@
+ {
+  "schema": "billing.units/1",
+- "version": "0.1.2",
++ "version": "0.1.3",
+  "site": "send.sgit.ai",
+  "currency": "GBP",
+  "prices_in": "tenths of a penny",
+@@ -16,27 +16,32 @@
+     {
+      "id": "send-a-file.open",
+      "name": "Open Send",
+-     "price": 5
++     "price": 5,
++     "count": "page view"
+     },
+     {
+      "id": "send-a-file.choose",
+      "name": "Choose the file",
+-     "price": 5
++     "price": 5,
++     "count": "file.chosen"
+     },
+     {
+      "id": "send-a-file.way",
+      "name": "Choose the way: in a picture, or through Google Drive",
+-     "price": 5
++     "price": 5,
++     "count": "file.way"
+     },
+     {
+      "id": "send-a-file.encrypt",
+      "name": "Encrypt it",
+-     "price": 5
++     "price": 5,
++     "count": "no: it is part of the sending"
+     },
+     {
+      "id": "send-a-file.hand-over",
+      "name": "Hand it over: copy, share or save",
+-     "price": 5
++     "price": 5,
++     "count": "file.sent"
+     }
+    ],
+    "on": false,
+@@ -52,7 +57,9 @@
+    },
+    "count": {
+     "begun": "send-a-file",
+-    "finished": "file.sent"
++    "finished": "file.sent",
++    "failed": "send-a-file.failed",
++    "stopped": "send-a-file.stopped"
+    }
+   },
+   {
+@@ -65,17 +72,20 @@
+     {
+      "id": "pass-a-password.type",
+      "name": "Type it",
+-     "price": 5
++     "price": 5,
++     "count": "pass-a-password.type"
+     },
+     {
+      "id": "pass-a-password.picture",
+      "name": "Put it in a picture",
+-     "price": 5
++     "price": 5,
++     "count": "no: it is made while one types"
+     },
+     {
+      "id": "pass-a-password.hand-over",
+      "name": "Hand it over: copy, share or save",
+-     "price": 5
++     "price": 5,
++     "count": "secret.made"
+     }
+    ],
+    "on": false,
+@@ -90,7 +100,9 @@
+    },
+    "count": {
+     "begun": "pass-a-password",
+-    "finished": "secret.made"
++    "finished": "secret.made",
++    "failed": "pass-a-password.failed",
++    "stopped": "pass-a-password.stopped"
+    }
+   },
+   {
+@@ -103,17 +115,20 @@
+     {
+      "id": "make-a-card.choose",
+      "name": "Choose a card",
+-     "price": 5
++     "price": 5,
++     "count": "no: a closed page"
+     },
+     {
+      "id": "make-a-card.write",
+      "name": "Write on it",
+-     "price": 5
++     "price": 5,
++     "count": "no: a closed page"
+     },
+     {
+      "id": "make-a-card.hand-over",
+      "name": "Hand it over: copy, share or save",
+-     "price": 5
++     "price": 5,
++     "count": "/count/job-make-a-card.htm"
+     }
+    ],
+    "on": false,
+@@ -148,12 +163,14 @@
+       {
+        "id": "swap-cards.mine",
+        "name": "Give them the picture of my card",
+-       "price": 10
++       "price": 10,
++       "count": "no: a closed page"
+       },
+       {
+        "id": "swap-cards.theirs",
+        "name": "Take in theirs",
+-       "price": 10
++       "price": 10,
++       "count": "no: a closed page"
+       },
+       {
+        "id": "compare-a-number",
+@@ -165,12 +182,14 @@
+         {
+          "id": "compare-a-number.read",
+          "name": "Read it out",
+-         "price": 5
++         "price": 5,
++         "count": "no: a closed page"
+         },
+         {
+          "id": "compare-a-number.same",
+          "name": "Say that it is the same",
+-         "price": 5
++         "price": 5,
++         "count": "no: a closed page"
+         }
+        ]
+       }
+@@ -186,17 +205,20 @@
+       {
+        "id": "write-a-letter.who",
+        "name": "Choose who it is for",
+-       "price": 5
++       "price": 5,
++       "count": "no: a closed page"
+       },
+       {
+        "id": "write-a-letter.write",
+        "name": "Write it",
+-       "price": 10
++       "price": 10,
++       "count": "no: a closed page"
+       },
+       {
+        "id": "write-a-letter.hand-over",
+        "name": "Hand it over",
+-       "price": 5
++       "price": 5,
++       "count": "no: a closed page"
+       }
+      ]
+     }
+@@ -226,17 +248,20 @@
+     {
+      "id": "ask-for-a-secret.key",
+      "name": "Make my public key",
+-     "price": 10
++     "price": 10,
++     "count": "no: a closed page"
+     },
+     {
+      "id": "ask-for-a-secret.give",
+      "name": "Give it to them",
+-     "price": 10
++     "price": 10,
++     "count": "no: a closed page"
+     },
+     {
+      "id": "ask-for-a-secret.open",
+      "name": "Open what they sent back",
+-     "price": 10
++     "price": 10,
++     "count": "no: a secret that is opened does not say if somebody asked for it"
+     }
+    ],
+    "on": false,
+@@ -264,12 +289,14 @@
+     {
+      "id": "clean-a-photo.choose",
+      "name": "Choose the photo",
+-     "price": 2
++     "price": 2,
++     "count": "no: a closed page"
+     },
+     {
+      "id": "clean-a-photo.save",
+      "name": "Save it without the place",
+-     "price": 3
++     "price": 3,
++     "count": "/count/job-clean-a-photo.htm"
+     }
+    ],
+    "on": false,
+@@ -293,6 +320,7 @@
+    "id": "page",
+    "name": "A page opened, or opened again",
+    "price": 10,
++   "count": "page view",
+    "on": false,
+    "state": "proposed",
+    "note": "Each time. Not when it is a step of a job"
+@@ -301,6 +329,7 @@
+    "id": "press",
+    "name": "A press",
+    "price": 1,
++   "count": "no: a step says more than a press",
+    "on": false,
+    "state": "proposed",
+    "note": "Not when it is a step of a job"
+@@ -309,6 +338,7 @@
+    "id": "ask-send",
+    "name": "A question to Ask Send",
+    "price": 10,
++   "count": "no: what one asks there is not counted",
+    "on": false,
+    "state": "idea",
+    "note": "The model is paid by the person, at OpenRouter"
+@@ -317,6 +347,7 @@
+    "id": "open-what-was-sent",
+    "name": "Something opened that somebody sent you",
+    "price": 10,
++   "count": "share.opened",
+    "on": false,
+    "state": "proposed",
+    "today": 0,
+diff --git a/website/data/usage-units.sha256 b/website/data/usage-units.sha256
+index 206ea2b57..e66b012bb 100644
+--- a/website/data/usage-units.sha256
++++ b/website/data/usage-units.sha256
+@@ -1 +1 @@
+-1d29e8322b46fa6a342f865ff9bd85628599fb167807dd92870c1964b1b25c1b
++92acd9e42916efef82ac5e0a79fe328d5b70f2f56155c81a07e3dd1b0fee127f
+-- 
+2.43.0
+

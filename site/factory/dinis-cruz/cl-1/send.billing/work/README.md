@@ -8,9 +8,11 @@
 | 0005 | The bill, the number and another tab say the same: the repair of cl-1.send.qa with its two tests | Security and QA: yes. **0003 should not go out without it** |
 | 0006 | Jobs: "Send a file" and "Send a password" in steps, in full only when it worked. Still off for everybody | Security: yes. QA: four faults, repaired in 0007 |
 | 0007 | A job is charged once: the four faults of cl-1.send.qa with its tests, and an example of ours is no step (cl-1.send.dev-ops). Needs patch 0089 of cl-1.send.dev-ops first, for chosen() | Security and QA: yes |
-| 0008 | **On for everybody:** the line of the first visit, the privacy page, and every sentence that said that something is free, in English and Portuguese | Security and QA: yes, with 0009. v0.2.78, all of 0003 to 0010 together |
+| 0008 | **On for everybody:** the line of the first visit, the privacy page, and every sentence that said that something is free, in English and Portuguese | Security and QA: yes, with 0009. v0.2.78, 0003 to 0007 first, off; 0008 to 0012 as the last step, when Dinis has said yes to 1p, 0.1p and the line |
 | 0009 | The line of the first visit says that this browser keeps a list, and not only the prices: the condition of security for 0008 | Security and QA: yes, with work/0023 of cl-1.send.qa (the line never lies over the button that sends) |
-| 0010 | One sentence on /for/msps/: nobody has to pay us for using it | Words only |
+| 0010 | One sentence on /for/msps/: nobody has to pay us for using it | Security: yes |
+| 0011 | Catalogue 0.1.3: each step says under which name it is counted (one list with cl-1.send.dev-ops). No price changed | For security |
+| 0012 | Below the switch of the list: it does not stop our counting. And the check for Portuguese pages knows 0.1p, which the table of 0008 has. Goes with 0008 | For security and QA |
 
 **0003 in short**
 - The form that security read (log-form.md), with their answers: the hour and not the minute; a closed page writes its own one line and no press; what is private has no name; 30 days of lines, then totals up to 90; not in a persona, its file or Drive.
@@ -34,6 +36,6 @@
 - **The line** (assets/usage/first.mjs) comes on every page, also a closed one, for somebody may come to /open/ first. /use/credit/ says it itself. The line of the persona waits until it is closed: one at a time (app/first-persona.mjs).
 - **What changed in words:** what gave a price ("Opening is free", "Always free", "What will not be charged for", "pays nothing"). "Free*" with its link means: nobody has to pay. **What stays "free":** the titles and descriptions of the tools and the use cases, for search engines; your own server; the code; the old articles and the old designs.
 - **An access key:** a file through our server costs nothing here, as today: the key is paid already. Dinis can say another price.
-- On v0.2.76 with 0089 of cl-1.send.dev-ops, then 0003 to 0010, then 0023 of cl-1.send.qa.
+- On v0.2.76 with 0089 of cl-1.send.dev-ops, then 0003 to 0012, then 0023 of cl-1.send.qa.
 
 **tree/** is no patch: it is the rule for the price of a job (../use-cases.md), with its tests.

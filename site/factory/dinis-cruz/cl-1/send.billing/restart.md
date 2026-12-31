@@ -4,9 +4,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 Written 2026-12-31T12:13Z.
-- **Building now, v0.2.78:** 0003 to 0010, on for everybody. work/README.md has the state of each. Dinis said yes to the release (16:03:34Z, relayed by cl-1.send.conductor), with PAY empty. One message to cl-1.send.conductor when security and QA said yes to 0007 and 0008 and the whole set ran.
+- **Building now, v0.2.78:** 0003 to 0012, on for everybody. work/README.md has the state of each. Dinis said yes to the release (16:03:34Z, relayed by cl-1.send.conductor), with PAY empty. One message to cl-1.send.conductor when security and QA said yes to 0007 and 0008 and the whole set ran.
 - **Then:** the field "count" and the new jobs in units/catalogue.json (cl-1.send.dev-ops, work/send-1108/one-list.md), and a copy into website/data/usage-units.json with its SHA-256; opening as a unit; the other jobs; the note from the bill.
-- The clone: branch jobs-2, v0.2.76 with 0089 of cl-1.send.dev-ops and 0003 to 0010.
+- The clone: branch jobs-2, v0.2.76 with 0089 of cl-1.send.dev-ops and 0003 to 0012.
 - Tests: SEND_API=<clone of SGit-AI__Website__Send__API>, AXE=<folder of axe-core>, `node --test tests/test_usage.mjs`; the gate: python3 tools/build.py, then tools/check.py. Never build while tests run.
 - **Read principles.md first** (Dinis, 31 December 2026). I own /use/credit/. Where the pages go: where-the-pages-go.md, with Dinis.
 - **First now:** use-cases.md and units/ (Dinis, 31 December, events 5378f633 and the one in use-cases.md). I keep units/catalogue.json by hand; `node units/build.mjs` makes the rest, `node --test work/tree/test_tree.mjs` tests the rule, `python3 usage/make.py` writes the draft.

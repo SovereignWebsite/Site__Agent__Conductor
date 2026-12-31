@@ -1,6 +1,6 @@
 {
  "schema": "billing.catalogue/1",
- "version": "0.1.2",
+ "version": "0.1.3",
  "about": "What one can be charged for on SGit Send, as jobs made of steps, and the small things around them. Written by hand by cl-1.send.billing@dinis; units/build.mjs checks it and makes everything else. Prices are in tenths of a penny. Only Dinis Cruz sets a price: what is not live is a proposal.",
  "site": "send.sgit.ai",
  "currency": "GBP",
@@ -16,38 +16,38 @@
  },
  "jobs": [
   {"id": "send-a-file", "name": "Send a file", "area": "send", "value": "it-arrived-private", "price": 50, "live": 50, "price_by": "Dinis Cruz, 31 December 2026, 13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5: \"Keep it at 5p\"", "state": "proposed", "page": "/send/",
-   "proof": {"what": "The picture or the link was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "send-a-file", "finished": "file.sent"},
+   "proof": {"what": "The picture or the link was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "send-a-file", "finished": "file.sent", "failed": "send-a-file.failed", "stopped": "send-a-file.stopped"},
    "steps": [
-    {"id": "send-a-file.open", "name": "Open Send", "price": 5}, {"id": "send-a-file.choose", "name": "Choose the file", "price": 5}, {"id": "send-a-file.way", "name": "Choose the way: in a picture, or through Google Drive", "price": 5}, {"id": "send-a-file.encrypt", "name": "Encrypt it", "price": 5}, {"id": "send-a-file.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
+    {"id": "send-a-file.open", "name": "Open Send", "price": 5, "count": "page view"}, {"id": "send-a-file.choose", "name": "Choose the file", "price": 5, "count": "file.chosen"}, {"id": "send-a-file.way", "name": "Choose the way: in a picture, or through Google Drive", "price": 5, "count": "file.way"}, {"id": "send-a-file.encrypt", "name": "Encrypt it", "price": 5, "count": "no: it is part of the sending"}, {"id": "send-a-file.hand-over", "name": "Hand it over: copy, share or save", "price": 5, "count": "file.sent"}]},
   {"id": "pass-a-password", "name": "Send a password", "area": "send", "value": "a-secret-passed", "price": 20, "live": 20, "state": "proposed", "page": "/send/",
-   "proof": {"what": "The picture was copied, shared, saved or dragged", "sure": "left-here"}, "count": {"begun": "pass-a-password", "finished": "secret.made"},
+   "proof": {"what": "The picture was copied, shared, saved or dragged", "sure": "left-here"}, "count": {"begun": "pass-a-password", "finished": "secret.made", "failed": "pass-a-password.failed", "stopped": "pass-a-password.stopped"},
    "steps": [
-    {"id": "pass-a-password.type", "name": "Type it", "price": 5}, {"id": "pass-a-password.picture", "name": "Put it in a picture", "price": 5}, {"id": "pass-a-password.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
+    {"id": "pass-a-password.type", "name": "Type it", "price": 5, "count": "pass-a-password.type"}, {"id": "pass-a-password.picture", "name": "Put it in a picture", "price": 5, "count": "no: it is made while one types"}, {"id": "pass-a-password.hand-over", "name": "Hand it over: copy, share or save", "price": 5, "count": "secret.made"}]},
   {"id": "make-a-card", "name": "Make a card with a message inside", "area": "send", "value": "something-nice", "price": 20, "state": "proposed", "page": "/tools/cards/", "closed": true,
    "proof": {"what": "The card was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "make-a-card", "finished": "/count/job-make-a-card.htm"},
    "steps": [
-    {"id": "make-a-card.choose", "name": "Choose a card", "price": 5}, {"id": "make-a-card.write", "name": "Write on it", "price": 5}, {"id": "make-a-card.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
+    {"id": "make-a-card.choose", "name": "Choose a card", "price": 5, "count": "no: a closed page"}, {"id": "make-a-card.write", "name": "Write on it", "price": 5, "count": "no: a closed page"}, {"id": "make-a-card.hand-over", "name": "Hand it over: copy, share or save", "price": 5, "count": "/count/job-make-a-card.htm"}]},
   {"id": "write-to-each-other", "name": "Write to each other, in private", "area": "people", "value": "we-can-write", "price": 100, "state": "proposed", "page": "/use-cases/write-to-each-other/", "closed": true,
    "proof": {"what": "A letter was handed over, and the number was compared", "sure": "person-says"}, "count": {"begun": "write-to-each-other", "finished": "/count/job-write-to-each-other.htm"},
    "steps": [
     {"id": "swap-cards", "name": "Swap cards, once", "price": 40, "value": "i-know-it-is-you", "page": "/contacts/", "closed": true, "steps": [
-      {"id": "swap-cards.mine", "name": "Give them the picture of my card", "price": 10}, {"id": "swap-cards.theirs", "name": "Take in theirs", "price": 10},
-      {"id": "compare-a-number", "name": "Compare a number on a call", "price": 15, "steps": [{"id": "compare-a-number.read", "name": "Read it out", "price": 5}, {"id": "compare-a-number.same", "name": "Say that it is the same", "price": 5}]}]},
+      {"id": "swap-cards.mine", "name": "Give them the picture of my card", "price": 10, "count": "no: a closed page"}, {"id": "swap-cards.theirs", "name": "Take in theirs", "price": 10, "count": "no: a closed page"},
+      {"id": "compare-a-number", "name": "Compare a number on a call", "price": 15, "steps": [{"id": "compare-a-number.read", "name": "Read it out", "price": 5, "count": "no: a closed page"}, {"id": "compare-a-number.same", "name": "Say that it is the same", "price": 5, "count": "no: a closed page"}]}]},
     {"id": "write-a-letter", "name": "Write a letter", "price": 30, "steps": [
-      {"id": "write-a-letter.who", "name": "Choose who it is for", "price": 5}, {"id": "write-a-letter.write", "name": "Write it", "price": 10}, {"id": "write-a-letter.hand-over", "name": "Hand it over", "price": 5}]}]},
+      {"id": "write-a-letter.who", "name": "Choose who it is for", "price": 5, "count": "no: a closed page"}, {"id": "write-a-letter.write", "name": "Write it", "price": 10, "count": "no: a closed page"}, {"id": "write-a-letter.hand-over", "name": "Hand it over", "price": 5, "count": "no: a closed page"}]}]},
   {"id": "ask-for-a-secret", "name": "Ask somebody for a password", "area": "people", "value": "somebody-can-answer", "price": 40, "charge": "whole", "state": "idea", "page": "/use-cases/ask-for-a-secret/", "closed": true,
    "proof": {"what": "Their answer was opened here", "sure": "seen-here"}, "count": {"begun": "ask-for-a-secret"}, "count_note": "No end is counted yet: secret.opened counts every secret that is opened, also one that nobody asked for",
    "steps": [
-    {"id": "ask-for-a-secret.key", "name": "Make my public key", "price": 10}, {"id": "ask-for-a-secret.give", "name": "Give it to them", "price": 10}, {"id": "ask-for-a-secret.open", "name": "Open what they sent back", "price": 10}]},
+    {"id": "ask-for-a-secret.key", "name": "Make my public key", "price": 10, "count": "no: a closed page"}, {"id": "ask-for-a-secret.give", "name": "Give it to them", "price": 10, "count": "no: a closed page"}, {"id": "ask-for-a-secret.open", "name": "Open what they sent back", "price": 10, "count": "no: a secret that is opened does not say if somebody asked for it"}]},
   {"id": "clean-a-photo", "name": "Take the place out of a photo", "area": "protect", "value": "nothing-extra", "price": 10, "state": "proposed", "page": "/tools/photo-data/", "closed": true,
    "proof": {"what": "The clean photo was saved", "sure": "seen-here"}, "count": {"begun": "clean-a-photo", "finished": "/count/job-clean-a-photo.htm"},
    "steps": [
-    {"id": "clean-a-photo.choose", "name": "Choose the photo", "price": 2}, {"id": "clean-a-photo.save", "name": "Save it without the place", "price": 3}]}
+    {"id": "clean-a-photo.choose", "name": "Choose the photo", "price": 2, "count": "no: a closed page"}, {"id": "clean-a-photo.save", "name": "Save it without the place", "price": 3, "count": "/count/job-clean-a-photo.htm"}]}
  ],
  "around": [
-  {"id": "page", "name": "A page opened, or opened again", "price": 10, "state": "proposed", "note": "Each time. Not when it is a step of a job"},
-  {"id": "press", "name": "A press", "price": 1, "state": "proposed", "note": "Not when it is a step of a job"},
-  {"id": "ask-send", "name": "A question to Ask Send", "price": 10, "state": "idea", "note": "The model is paid by the person, at OpenRouter"},
-  {"id": "open-what-was-sent", "name": "Something opened that somebody sent you", "price": 10, "live": 0, "state": "proposed", "note": "Dinis, 31 December 2026: it costs something too. The 1p is a proposal, and the words on the site change on the same day"}
+  {"id": "page", "name": "A page opened, or opened again", "price": 10, "count": "page view", "state": "proposed", "note": "Each time. Not when it is a step of a job"},
+  {"id": "press", "name": "A press", "price": 1, "count": "no: a step says more than a press", "state": "proposed", "note": "Not when it is a step of a job"},
+  {"id": "ask-send", "name": "A question to Ask Send", "price": 10, "count": "no: what one asks there is not counted", "state": "idea", "note": "The model is paid by the person, at OpenRouter"},
+  {"id": "open-what-was-sent", "name": "Something opened that somebody sent you", "price": 10, "count": "share.opened", "live": 0, "state": "proposed", "note": "Dinis, 31 December 2026: it costs something too. The 1p is a proposal, and the words on the site change on the same day"}
  ]
 }
