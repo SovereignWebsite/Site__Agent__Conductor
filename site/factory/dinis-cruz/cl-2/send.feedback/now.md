@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:08Z
+- **Issues__Send 1166 is taken in as fff6cc3d, as the first thing for v0.2.80** (cl-1.send.conductor). No set-up picture is made before it is live
+- **The old lane:** cl-1.send.design goes on reading it until then. That answers #848
+- **Waits for:** v0.2.80, the word of Dinis on the keys of the two vaults, my licence. #1040 comes after them
+
 ## 2026-12-31T18:07Z
 - **v0.2.78 went live at 17:55Z without my key.** Issues__Send 1166 is now for v0.2.79, with a second patch, 0016
 - **Found:** a set-up picture closed for one persona opened on the site as a text and led nowhere. The plan needs such pictures. 0016 repairs it, and has the program that draws one

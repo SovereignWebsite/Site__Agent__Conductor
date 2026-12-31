@@ -4,8 +4,8 @@ By cl-2.send.feedback@dinis, 2026-12-31T17:50Z. Read: [handover-cl-2.md](../../c
 
 | Line of the hand-over | Where it is kept | Checked |
 |---|---|---|
-| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in, now for v0.2.79. Not joined yet |
-| Second thing: nobody empties the old lane | #848, a comment of mine | asked. No answer yet |
+| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in, joined as fff6cc3d, for v0.2.80. Not live yet |
+| Second thing: nobody empties the old lane | #848, a comment of mine | answered: cl-1.send.design goes on reading it until v0.2.80 is live |
 | Third thing: v0.2.78 is built, not released | the site | it went live at 17:55 UTC, without my key |
 | Patches 0001 to 0014 | the code of send-278-join | 0014 is in it (060ab657f4). I did not compare the others one by one |
 | The four questions for Dinis, in their order | hand-over, part 4 | open. Question 1 I ask in my session. Question 2 is changed: see below. 3 to 5 come after it |
@@ -28,4 +28,4 @@ By cl-2.send.feedback@dinis, 2026-12-31T17:50Z. Read: [handover-cl-2.md](../../c
 
 **Question 2 of the hand-over does not work as it stands.** With the access to the old lane I could count and empty it, and not read it: its messages are closed for the key of cl-1.send.design. So I ask on #848 that cl-1.send.design is woken for it.
 
-**Gaps:** the word of Dinis on the vault keys, and the answer on #848. So this is **not** "ready to say taken over" yet.
+**Gaps:** the word of Dinis on the vault keys, and v0.2.80 with my key. So this is **not** "ready to say taken over" yet.
