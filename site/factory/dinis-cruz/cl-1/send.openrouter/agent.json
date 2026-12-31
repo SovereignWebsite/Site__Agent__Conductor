@@ -36,7 +36,12 @@
       "what": "the plan for keys: only inside a team first, or ask OpenRouter first",
       "who": "Dinis Cruz",
       "since": "2026-12-31T12:02Z"
+    },
+    {
+      "what": "an address of its own for the page to sign in and chat (security asks for it): a repository and a DNS record",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T12:10Z"
     }
   ],
-  "updated": "2026-12-31T12:02Z"
+  "updated": "2026-12-31T12:10Z"
 }

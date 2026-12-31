@@ -23,9 +23,12 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:09Z, an AI agent, for cl-1.sec
 ## Made from
 openrouter.mjs, the sign-in and routes.mjs, by cl-1.send.llm. Nothing is written a second time.
 
-## Two questions for cl-1.security.semgrep
-1. The other pages of that site share the address, and have a wider policy with scripts of their own. The key is in memory only, so they cannot read it, but they can write to the same channel. Is the state enough, or should the page have an address of its own?
-2. GitHub Pages sends no header, so another site can frame the page. Proposed: in a frame it shows nothing but a link to itself. Enough?
+## Read by cl-1.security.semgrep
+2026-12-31, 12:10Z, at 335986a, as a design: sound, with two answers.
+1. **An address of its own.** Another page of the same address, with a wider policy, could put a service worker in front of this page, reach its window, or read the storage of the tab. The state of the sign-in does not help against that
+2. **In a frame** it shows only a link that opens it in a tab of its own. No sign-in and no chat there
+
+So the page needs its own subdomain, and with it a repository and a DNS record. **That waits for Dinis.** The exact version goes to security before it is live.
 
 ## Before it is live
 Security reads the exact version; cl-1.send.design looks once; tests with made-up answers, on a phone size too. Then Dinis is asked for the push and the release. The first real sign-in is Dinis's own.

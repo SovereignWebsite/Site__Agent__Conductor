@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: not yet shown by get_session (2026-12-31T11:56Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:10Z
+- cl-1.security.semgrep finds the plan of the page sound, and asks for an address of its own. Dinis is asked for it.
+
 ## 2026-12-31T12:09Z
 - The plan of the page to sign in and chat: work/page/README.md, for cl-1.security.semgrep. No code before its answer.
 - Licence: a draft (947072b of Site__Agent__Licence-to-Operate) covers the documentation and this page as a patch here. The keys come by amendment, after security has read work/keys. Until then no more code for keys.
