@@ -41,7 +41,7 @@ For the lane, a new picture is needed at step 8 in any case, because the page wr
 
 - **"To" off again:** an empty `AGENTS`, a release. Messages that were sent already stay readable for their agents
 - **An agent is gone or has a new key:** take it off the list. What is on its way for the old key is said to Dinis as "This agent is gone", with "Write it again"
-- **A key got out:** a new token and a new picture for Dinis, or a new reading key of the vault. What is in the lane and in the vault stays closed, because each message is closed for one key alone
+- **A key got out:** a new lane, or a new vault of answers, and a new picture for Dinis, as in "Why new vaults". Never only a new key in the old one. What is in the lane and in the vault stays closed, because each message is closed for one key alone
 - **A browser of Dinis is lost:** Dinis says so, with the first letters of the lost one as Messages shows them. Said in a session, it counts at once. Said from another browser on the list, cl-1.send.conductor first asks Dinis in a session: a stolen browser is still on the list, and could name a good one. Then its fingerprint goes off the list, with a release, and what comes from it after that is refused
 - **An answer that counted was acted on wrongly:** `counts` becomes `will_count` again in decisions.json, for all questions, and answers.md says "Not yet" again. The agent who acted says to Dinis what was done, and undoes what can be undone
 
