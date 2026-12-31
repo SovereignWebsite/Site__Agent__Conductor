@@ -1,4 +1,4 @@
-From b3a4d777739b197785d050dbadfaa82c48bfdc6a Mon Sep 17 00:00:00 2001
+From 33d6de77a4fef838505e803b2434bdf0e83b216e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:56:11 +0000
 Subject: [PATCH] Ask Send: a model may open a page and show a place, and it is
@@ -78,7 +78,7 @@ index 46867e753..1f89cc957 100644
          const a = await opened(); await a.heard(1); await a.frame().evaluate(() => port.postMessage({ back: 1 })); await a.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); assert.ok(await a.page.isVisible(PANEL)); await a.v.context.close()
          const b = await opened(); await b.heard(1); await b.frame().evaluate(() => { location.href = 'https://ask.send.sgit.ai/again' }); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await b.v.context.close(); const c = await opened('/send/', { site: '<!doctype html>silent' }); await c.page.waitForSelector(MODEL, { state: 'detached', timeout: 20000 }); await c.panel.locator('.log', { hasText: 'ask.send.sgit.ai, is not there' }).waitFor({ timeout: WAIT }); assert.ok(await c.page.isVisible(PANEL)); await c.v.context.close()
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index 8fa38e18e..911181b54 100644
+index efd1c9a56..563f07ac7 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
 @@ -905,7 +905,7 @@ class Site:
@@ -166,7 +166,7 @@ index 9d6a256af..621f738eb 100644
      }
      const open = () => {
 diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
-index 8a7bbcd70..a0851595b 100644
+index 4a69ecb98..51bf06590 100644
 --- a/website/assets/ask/panel.mjs
 +++ b/website/assets/ask/panel.mjs
 @@ -115,7 +115,7 @@ function first() { log.append(el('div', { className: 'box first choices' }, el('
@@ -206,10 +206,10 @@ index a2fe79933..a025d5e92 100644
  export const listed = (page, off = [], reaches = REACHES) => none(page, reaches) ? [] : TOOLS.filter(t => !off.includes(t.name) && (!t.pages || t.pages.includes(page)))
  /** "/search photo", or "/docs.search photo", as a call, or null when it is a question. A tool with one input takes the rest of the line. */
 diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
-index b04b32767..3b9113114 100644
+index efc368425..da7e7f269 100644
 --- a/website/lang/pt/ask.json
 +++ b/website/lang/pt/ask.json
-@@ -62,6 +62,7 @@
+@@ -63,6 +63,7 @@
   "Prices": "Preços",
   "Put a message in a card": "Pôr uma mensagem num cartão",
   "QR codes and friendly tokens": "Códigos QR e códigos fáceis de dizer",
