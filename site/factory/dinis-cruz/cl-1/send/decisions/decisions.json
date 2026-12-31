@@ -24,7 +24,8 @@
     844,
     967
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.billing",
@@ -70,7 +71,8 @@
     510,
     842
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
@@ -90,7 +92,8 @@
     896,
     897
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
@@ -110,7 +113,8 @@
     936,
     749
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.drive",
@@ -131,7 +135,8 @@
     605,
     866
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.drive",
@@ -150,7 +155,8 @@
     74,
     605
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
@@ -168,7 +174,8 @@
    "issues": [
     951
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.skill",
@@ -227,7 +234,8 @@
    "issues": [
     844
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.design",
@@ -244,7 +252,8 @@
    "issues": [
     848
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
@@ -262,7 +271,8 @@
    "issues": [
     291
    ],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.billing",
@@ -317,7 +327,8 @@
    "issues": [],
    "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
    "also": [],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.billing",
@@ -334,7 +345,8 @@
    ],
    "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "also": [],
-   "counts": true
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.ambassador",
