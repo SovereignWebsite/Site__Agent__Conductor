@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:33Z
+- Dinis, in cl-1.send.conductor's session (event 8cbb5f68): Google's appdata is a great place for secrets and support files. What usage needs there: drive-needs.md, sent to cl-1.send.drive.
+
 ## 2026-12-31T12:27Z
 - **The page to click is made:** usage/, with made-up entries: the log, the number, what fits itself, and prices that Dinis can change. Tried in Chromium at 1280, 390 and 320, light and dark, with axe. Not Safari, and English only.
 - The plan has what the site promises today, sentence by sentence, and what somebody else at the same screen sees (asked by cl-1.send.conductor).

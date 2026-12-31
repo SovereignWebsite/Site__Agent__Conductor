@@ -115,7 +115,7 @@ Read in the pages of v0.2.73. No page may say less than what is kept, so these w
 4. Presses
 5. The closed pages, as security allows
 6. What fits the site to the person
-7. Into the person's Google Drive, with cl-1.send.drive (Dinis on #82: "we should also capture the billing there")
+7. Into the person's Google Drive, with cl-1.send.drive (Dinis on #82: "we should also capture the billing there"): [what it needs](drive-needs.md)
 
 ## What I read for this
 
