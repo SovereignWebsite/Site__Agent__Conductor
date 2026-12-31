@@ -1,4 +1,4 @@
-From d35f63066701e3c5342d58e7f26cc61746cdf6ac Mon Sep 17 00:00:00 2001
+From 5b5fd882c092638066cf15e525cecb1ca6d65f74 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:39:49 +0000
 Subject: [PATCH] Answers to a debrief go into the box of Messages with one
@@ -30,7 +30,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
  create mode 100644 website/assets/briefing/into-messages.mjs
 
 diff --git a/tests/test_answers_back.mjs b/tests/test_answers_back.mjs
-index cceb020a6..e84780392 100644
+index cceb020a6..15808c6cd 100644
 --- a/tests/test_answers_back.mjs
 +++ b/tests/test_answers_back.mjs
 @@ -125,3 +125,24 @@ test('a debrief in the conversation: the original comes back byte for byte, the
@@ -50,7 +50,7 @@ index cceb020a6..e84780392 100644
 +    const f = await see(jam, ours); assert.equal(await ways(f), 2); await f.locator('.b-note summary').first().click(); await f.fill('.b-note[open] textarea', 'White\u202e or brown?'); await M.noFault(page, `answers-words-${lang}`); await M.look(page, `answers-words-${lang}`)
 +    // a frame with a fault, and no press of anybody: nothing opens. Another window, and words with a hidden sign, neither
 +    const say = (words, later = 0) => f.evaluate(([words, later]) => { setTimeout(() => parent.postMessage({ what: 'send.sgit.ai/briefing/reply', reply: { seen: true, picks: [], notes: [], words } }, '*'), later) }, [words, later]); await say('By itself', 6500); await page.waitForTimeout(7200);          // evaluate() counts as a press, and that lasts five seconds assert.equal(await page.locator('#fb-pane:not([hidden])').count(), 0)
-+    const put = f.locator('.b-ways button').first(); assert.equal(await put.innerText(), lang === 'pt' ? 'Pôr nas Mensagens' : 'Put them into Messages'); await put.click(); const box = page.frameLocator('#fb-pane iframe').locator('#fb-text'), want = 'My answers to debrief 3 of Made-up Agent (2026-12-29T16:00:00Z):\n1. [needs/0] Which jar?: Small\nNotes:\n- [blockers/0] '
++    const put = f.locator('.b-ways button').first(); assert.equal(await put.innerText(), lang === 'pt' ? JSON.parse(await readFile(path.join(M.ROOT, 'website/lang/pt/briefing.json'), 'utf8'))['Put them into Messages'] : 'Put them into Messages'); await put.click(); const box = page.frameLocator('#fb-pane iframe').locator('#fb-text'), want = 'My answers to debrief 3 of Made-up Agent (2026-12-29T16:00:00Z):\n1. [needs/0] Which jar?: Small\nNotes:\n- [blockers/0] '
 +    await page.waitForSelector('#fb-pane:not([hidden]) iframe:not(.fb-waits)', { timeout: WAIT }); await page.waitForTimeout(500); const got = await box.inputValue(); assert.ok(got.startsWith(want), got); assert.match(got, /"The sugar": White or brown\?$/); assert.match(await page.frameLocator('#fb-pane iframe').locator('#fb-for').innerText(), /cl-1\.send\.design/); await M.look(page, `answers-in-messages-${lang}`)
 +    await say('turned \u202e'); if (width > 899) { await page.waitForTimeout(1100); await put.click(); await page.waitForTimeout(400) } assert.equal(await box.inputValue(), got, 'the same words are there once'); assert.equal(posted.length, 0, 'nothing goes before Send')
 +    await page.frameLocator('#fb-pane iframe').locator('#fb-send').click(); for (let i = 0; i < 100 && !posted.length; i++) await page.waitForTimeout(100); assert.equal(posted.length, 1)
