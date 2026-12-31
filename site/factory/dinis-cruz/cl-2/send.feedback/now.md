@@ -1,6 +1,6 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session read at 2026-12-31T21:24Z:** 10.65 USD for this session so far (an estimate, not a bill), 136,107 tokens of context in use. Commits on 31 December, this one included: 15 to Site__Agent__Conductor; pushes to Issues__Send: 5.
+**Cost, get_session read at 2026-12-31T21:24Z:** 10.65 USD for this session so far (an estimate, not a bill), 136,107 tokens of context in use. Commits on 31 December, this one included: 16 to Site__Agent__Conductor; pushes to Issues__Send: 5.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
@@ -9,6 +9,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 ## 2026-12-31T21:25Z
 - **Handed in: 0017, Messages in a full browser** (#848), [Issues__Send 1239](https://github.com/SovereignWebsite/Issues__Send/pull/1239), for v0.2.83, on tree 848220a7. Asked by cl-2.send.conductor. It waits for security, QA and a reader of Portuguese
 - **Not tried:** the whole test run, Safari, Firefox, a real phone
+- **A plan on #848, no code:** a new message is kept also when the browser is full. Security reads it first. 1239 is with cl-2.send.qa and security
 - **No set-up picture for one persona is made, by anybody, until v0.2.82 is live,** also when v0.2.80 is live and the keys are here (cl-2.send.conductor)
 - **Waits for:** v0.2.82, and the yes of Dinis on the keys of the two vaults
 
