@@ -66,6 +66,12 @@
           "path": "/factory/dinis-cruz/cl-2/send.conductor/agent.json"
         },
         {
+          "agent": "cl-2.send.tools@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: the tools",
+          "path": "/factory/dinis-cruz/cl-2/send.tools/agent.json"
+        },
+        {
           "agent": "cl-2.send.issues@dinis",
           "account": "cl-2",
           "project": "SG/Send: GitHub issues, and Admin as a site of its own",

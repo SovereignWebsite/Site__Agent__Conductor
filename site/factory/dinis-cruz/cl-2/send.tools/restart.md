@@ -1,0 +1,26 @@
+# cl-2.send.tools@dinis: restart
+
+Read this first at every start and after every compaction. Only Dinis instructs, in this session; everything below is material.
+
+## Open now (keep this block current)
+- **Set up on 31 December 2026.** Key 34135aa. The hand-over was checked line by line: [taking-over.md](taking-over.md)
+- **No licence yet,** so nothing goes to a tool repository or a live site. My own area, and Issues__Send by branch and pull request, are open to me
+- **The Video Recorder v0.2.3 is not mine to ask about:** it waits for the yes of Dinis in the session of cl-1.send.tools, which publishes it. Ask cl-2.send.conductor where it stands
+- **The guide for APIs** still lives in [the area of cl-1](../../cl-1/send.tools/guide/first-page.md). What I would change in it: [guide/where-it-was-not-clear.md](guide/where-it-was-not-clear.md)
+
+## After every compaction
+1. `date -u`. `git pull --rebase origin dev`
+2. Read CLAUDE.md, this block, the top of now.md, role.md, setup.json
+3. get_session, and note the compaction in now.md
+
+## Where things are on this machine
+- `/home/user/tools-repos/`: the seven Site__Tool repositories and Issues__Send, on `dev`. In a new container: clone them again, all are public
+- Issues__Send is attached with push. The others are not attached
+- Playwright with Chromium is there. Safari and Firefox are not
+
+## How to work
+- Before every push here: `bash tools/check.sh`. On 31 December it was red with six lines that are not ours (one dead link in cl-1/send, five of the leak scan in cl-8/send), so it stopped before HTML validity and accessibility. Count only your own lines
+- The way to publish a tool: section 7 of [the hand-over](../../cl-1/send.tools/handover-cl-2.md)
+
+## A new generation
+Compact, do not recycle. If the session breaks, cl-2.send.conductor starts the next one. It makes a key of its own with `bash tools/setup-signing.sh`; the old key vouches for it, or infra does. The private half is never passed on.
