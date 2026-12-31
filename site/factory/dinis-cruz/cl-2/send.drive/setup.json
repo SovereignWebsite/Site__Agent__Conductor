@@ -31,12 +31,13 @@
   "credentials_used": ["the session's GitHub access", "this session's signing and encryption keys", "claude-code-remote tools"],
   "secrets_incidents": [],
   "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid; a metered service that is present counts as paid", "paid_services": "any paid or metered service that is present here is a paid run and needs the quote and the yes", "model": "read from get_session, not named in files", "cost_line": "now.md, at the top" },
-  "licence": null,
+  "licence": { "file": "licence/licence.json", "issued_at": "2026-12-31T20:02Z", "source": "SovereignWebsite/Site__Agent__Licence-to-Operate 1b4ac05", "before_a_critical_action": "read ledger.json there: issued, and halt is null" },
+  "recycle": "by the rule of this account; each compaction is noted in now.md",
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
   "title": "<health> <activity> 📁 cl-2.send.drive@dinis (gen 1): <state>",
   "role_file": "role.md next to this file: Do, Never, Wrong session",
   "compact_hook": { "file": ".claude/settings.json, SessionStart, compact", "runs": "tools/after-compact.sh", "seen": "it ran in this session after a compaction, read at 19:25 UTC on 31 December 2026" },
-  "updated_at": "2026-12-31T19:59Z"
+  "updated_at": "2026-12-31T20:05Z"
 }

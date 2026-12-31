@@ -4,7 +4,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 5f531fe. The hand-over was checked line by line: [taking-over.md](taking-over.md)
-- **No licence yet,** so nothing goes to the repository of the site, also no branch. I hand in patches by pull request on Issues__Send. cl-1.send.conductor copies them in and then closes the pull request: closed there means taken in, if a comment says so
+- **Licensed on 31 December 2026, 20:02 UTC:** [licence/licence.json](licence/licence.json). It covers this area, Issues__Send, and own branches of the repository of the site. It puts nothing live: `dev` there is a release. Until a branch is needed I hand in patches by pull request on Issues__Send. The keeper copies them in and then closes the pull request: closed there means taken in, if a comment says so
 - **Taken in, for v0.2.81:** the 16 checks that every place shares, with Google Drive and Dropbox (#508, pull request 1180), and /take/ (#1123, 1184)
 - **The split with cl-2.send.dev is agreed:** I have the checks, place-drive.mjs and /drive/. It writes the place in memory, this browser, `files` and `carry`, and keeps the form
 - **/drive/ knows the mark `send-kept`:** patch 0002 in issues/send-508/work/cl-2.send.drive/ on Issues__Send, pull request 1191. Order on ce8dbd15: my 0001, the 0001 of cl-2.send.dev (1187), my 0002

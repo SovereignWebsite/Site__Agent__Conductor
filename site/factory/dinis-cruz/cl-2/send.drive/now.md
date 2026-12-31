@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 24.72 USD, an estimate of get_session at 19:57. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T20:05Z
+- **Licensed** (gen 1): [licence/licence.json](licence/licence.json), on the yes of Dinis of 19:37 UTC. All four reviews passed
+
 ## 2026-12-31T19:59Z
 - **Licence:** three reviews gave conditions on setup.json, role.md and agent.json. All are met here. No licence yet
 
