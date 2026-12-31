@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
 ## 2026-12-31 12:33Z
-- **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
+- **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). And at 12:33:37Z (event 73f686fa-09e9-422b-9b2e-a3386b76668e): "we can also store encrypted data on the local storage (for performance reasons and to prevent too much traffic going to google servers ... let's keep an eye on that". So the page reads an encrypted copy in the browser first; the key of that copy is the point for security; cl-1.gcp looks at what Google allows and what we use. To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
 
 ## 2026-12-31 12:31Z
 - **Dinis: Messages belongs "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089; the question was: to your browser, or to each persona). So B of #848: a new persona says where Messages is, and one press opens it there. cl-1.send.feedback builds it, 0001 of its work/to-275 first.
