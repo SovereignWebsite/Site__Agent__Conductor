@@ -19,6 +19,6 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Wakes:** the router wakes only me, hourly (b.maestro, 31 December, 17:41 UTC). I wake the others, when there is a task or an answer for them.
 
-**To do at a set time:** 1 January 2027, my wake at 06:09 UTC: wake cl-2.send.pm for its first pass. From 3 January: its one question to Dinis on closing #525, #882, #831, #676 and #658.
+**To do at a set time:** 1 January 2027, my wake at 06:09 UTC: wake cl-2.send.pm for its first pass. And as soon as its key stands in rules/roles.json.
 
 **Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.
