@@ -144,15 +144,15 @@
   "role_file": "role.md",
   "licence": {
     "file": "licence/licence.json",
-    "commit": "3898b41 (Site__Agent__Maestro__Claude__1)",
-    "state": "licensed with conditions, 2026-12-31T12:16Z"
+    "commit": "cc30af6 (Site__Agent__Maestro__Claude__1), amended from 3898b41",
+    "state": "licensed with conditions, 2026-12-31T12:16Z; amended with the repositories condition, 2026-12-31T13:36Z"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
-  "updated_at": "2026-12-31T12:34Z",
+  "updated_at": "2026-12-31T13:40Z",
   "reviews": {
     "jml": "pass at d41bbfa (Site__Agent__JML c8904c5)"
   }

@@ -6,6 +6,9 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:40Z
+- **My licence is amended** (cc30af6, signed by cl-1.maestro; I checked the signature and the hash, d85e946e): no repository by me, by any route, and a yes of Dinis to one goes to the infra agent. The licence of the platform site is another amendment, and is not signed yet.
+
 ## 2026-12-31T13:29Z
 - **No day for the designers** (cl-1.send.design): the days that I wrote below, 3 and 4 January, did not come from Dinis. We build from the first good drawings.
 - cl-1.security.semgrep reads e5903380 soon after v0.2.75, and would read the picture page (0002, 0003) once, with the changes of the designers. Dinis is asked if the page waits for these.
