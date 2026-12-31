@@ -1,0 +1,48 @@
+# Taking over the RiskMandate cell from account A
+
+By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **Not yet "taken over".** Account A still holds the push to riskmandate.ai.
+
+**Basis:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, event 1d22b373-390b-4541-84d2-ac9a6a956868 in b.maestro's session, read at source: "Take over all work from account cl-1 except send.*, starting now." The hand-over: [cl-1/rm/handover](../../cl-1/rm/handover/README.md), e719a73.
+
+## The three releases, built again by me
+
+| Release | Tree that I get | Security's yes, read in its now.md | npm run check |
+|---|---|---|---|
+| 1.41.33 | 5126f4640d85affc0f4acb69bfd574ba494c5e21, the same | 10:41 UTC | green |
+| 1.41.34 | a5133ae47de0586e2554640223c7bf9d3f89605e, the same | 12:29 UTC | green |
+| 1.41.35 | a75994a36e57275125095ef5ae7c44fdd632970c, the same | 12:29 UTC | green |
+
+On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked in my session.
+
+## The agents
+
+| Agent | Session | Its own "ready" |
+|---|---|---|
+| cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | not yet |
+| cl-2.rm.picture | https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo | not yet |
+| cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet |
+| cl-2.rm.evidence | https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu | not yet |
+
+## [Issue 161](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-161/), line by line
+
+| Line | State |
+|---|---|
+| "Taken over" is written | no: see the gaps |
+| The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. It waits for the licence and for account A's word that it has stopped |
+| Site, pictures, evidence: keeper, licence, key | started, licences open |
+| The private lane | last. The page gets the new key before Dinis makes his |
+| The vault | no vault yet. Its keeper asks Dinis |
+| The two live pages, just-a-chat/ and see-inside/ | stay where they are |
+| Who pushes to dev of Issues__RiskMandate | still account A alone, see gap 1 |
+| The issues with an owner on account A | after "taken over" |
+
+## Is every open task in an issue or a hand-over?
+
+I read the hand-overs of the five agents and the issues 161 to 168. The questions for Dinis are in 162, and what comes after the releases in 165 to 168. **Six gaps:**
+
+1. **The push to dev of Issues__RiskMandate.** Dinis's words name four sites, and this is not one of them. Without it nobody can take in a pull request after account A stops. It needs his word, the licence, and my key in rules/roles.json
+2. **AgileCell__Product__RiskMandate,** the charter, the decisions, the team and the board of the cell. The hand-over does not name it. Who keeps it?
+3. **What Dinis gave to cl-1.rm.conductor in private** lives only in that session. It moves only with his word
+4. **A legal check of the visitor number:** agent.json of cl-1.rm.conductor waits on Dinis for "is the privacy page enough for the visitor number, or a legal check first" since 30 December. The counting is live since, on his word. Is the question answered with that?
+5. **Two hand-overs say different things** about the runs of Lena and Omar: one says that they wait for a new yes. Settled: security said yes at 13:17 UTC, in its now.md
+6. **Claude Code's Auto checks change on 16 February 2027.** Only the hand-over of the pictures says so. Its successor puts it in its own list

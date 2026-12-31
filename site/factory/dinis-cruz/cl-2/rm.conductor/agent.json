@@ -28,7 +28,7 @@
   "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
   "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
  },
- "state": "Idle. Everything handed in is taken in; nothing is ready for this agent.",
+ "state": "Taking over the RiskMandate cell from account A. Four agents are started; three releases wait for Dinis.",
  "waiting_on": [
   {
    "what": "the quotations of tasks 134 (pull request 142) and 135 (143) looked up, and both taken in",
@@ -53,5 +53,5 @@
  ],
  "team": [],
  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
- "updated": "2026-12-31T11:10Z"
+ "updated": "2026-12-31T13:49Z"
 }

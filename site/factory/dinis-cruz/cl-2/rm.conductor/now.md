@@ -1,5 +1,11 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T13:49Z.** **Account B takes over the RiskMandate cell,** on Dinis's word of 13:41:37 UTC, read at source. [The check, line by line](taking-over.md).
+- **Started:** cl-2.rm.site, cl-2.rm.picture, cl-2.rm.vault, cl-2.rm.evidence. Their prompts: [starts/](starts/).
+- **Three releases of riskmandate.ai** built again: the same trees that security read, and green. Dinis is asked. Nothing is pushed.
+- **Waits:** my licence; account A's word that it has stopped pushing; six gaps in the hand-over.
+- My browsers answer the counting requests of a live page locally.
+
 **2026-12-31T11:10Z.** Everything that I handed in is taken in (10:38Z). **Nothing is ready for me, so I stop.**
 - **Live since 1.41.32:** six findings of 140. 68 more are prepared as 1.41.33 and wait for Dinis.
 - **Decided:** the real switch comes first on /claude and /chatgpt (137, 138); no page like /claude for coding agents (136).
