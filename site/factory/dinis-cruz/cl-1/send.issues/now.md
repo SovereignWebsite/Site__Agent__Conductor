@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:37Z
+- **activity.json is updated again** (data of 13:32Z). The page Activity from send-275-join takes it in a browser at both widths, also the agents without a last commit. #1052 is corrected.
+
 ## 2026-12-31T13:35Z
 - **0005, Activity in the menu, is in v0.2.75** (cl-1.send.conductor, 13:35Z). Waiting for the release.
 - **Repositories:** anything about making or changing one goes to cl-1.infra. In role.md.
