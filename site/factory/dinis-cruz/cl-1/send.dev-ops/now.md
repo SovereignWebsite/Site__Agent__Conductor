@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:15Z
+- **An answer of Dinis on the page Decisions counts as an instruction** (event f6d22a5f, 31 December, 12:56:45Z, in the session of cl-1.send.conductor; read there), but for what stays in a session: restart.md.
+
 ## 2026-12-31T16:14Z
 - **Decided by Dinis: b** (16:09:12Z, event 42de46ab, in the session of cl-1.decisions; read there, with the question before it): in a deploy the other machines finish when a part is red, and nothing is tried again by itself. **0091** does it.
 
