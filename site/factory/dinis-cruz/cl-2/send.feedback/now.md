@@ -8,6 +8,7 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 - Both tried on send-279-join c2628a2dcc: the gate and the tests of Messages, "To" and Open. Not the whole run
 - **No new set-up picture for Dinis** before both are live and I hold the keys of the two vaults
 - **Next:** "it arrived" for the browser (#1040), as a patch
+- **On my list, no question for now:** the names on the envelope of a letter, shown or hidden. The advice is hidden, as today (cl-2.send.conductor)
 
 ## 2026-12-31T17:50Z
 - **Set up.** Key 4b24243. The word of Dinis is read at its source (event 057cbe42)
