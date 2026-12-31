@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T18:00Z.** **Write access to riskmandate.ai works** (attached, dry run of a push at 17:45 UTC, nothing sent). The four releases wait only for Dinis's yes in my session.
+- **The debrief of cl-1.rm.conductor** is compared, all nine points: [taking-over.md](taking-over.md). What was in no issue is now in a comment on [162](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/162).
+- **AgileCell__Product__RiskMandate:** my key and the new lead are on dev (68a529f).
+- **Repositories without a check of signatures:** riskmandate.ai has none that I found (one workflow, dev not protected). The other three have one.
+
 **2026-12-31T17:40Z.** Dinis, 17:39:23 UTC, event 29cca4ab-7616-852d-aa1b-60029e2b926f in b.maestro's session, read at source: "And I'm now authorising you and cl-2 agents to push to dev". Read narrowly: pushes to dev within each licence. It names no release, so the four still wait for Dinis's yes in my session, and for the write access.
 
 **2026-12-31T17:39Z.** **Blocked: I can not push to riskmandate.ai yet.** GitHub refused to attach the repository with push, because the GitHub user of account B has no write access there. Dinis is asked, with b.maestro told. Nothing goes round it. The four releases wait for that access, and for Dinis's yes in my session. The two task lists, Issues__RiskMandate and AgileCell__Product__RiskMandate, can be pushed to.
