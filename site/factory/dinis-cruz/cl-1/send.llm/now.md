@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T13:35Z
+- **A site for trials, try.ask.send.sgit.ai,** is made on the word of Dinis: a private repository, first version on the branch `first`, with security. Then its Pages settings and a DNS record, by the hand of Dinis.
+- **Texts that give orders, four models:** none did what a text ordered (work/try/README.md).
+
 ## 2026-12-31T13:24Z
 - **v0.1.4 of Ask Send is live**, and Send v0.2.74 with the commands and the reading of our pages.
 - **Dinis wants ask.send.sgit.ai as a site of its own,** where new things are tried first. The plan is in work/ask-model/plan-own-site.md; nothing is built.
