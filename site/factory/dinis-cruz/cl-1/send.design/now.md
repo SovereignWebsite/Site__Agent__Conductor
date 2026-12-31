@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T17:38Z
+- **Dinis moves the makers to cl-2:** finish, debrief, pause (17:25:54Z, event 6d0c4972, session of cl-1.maestro, read at the source). **The debrief: handover-cl-2.md.**
+- **Finished:** the home page is joined for v0.2.78 (send-design-278-key f6eae553). One repair has to go with it: send-design-278-speed e8743adf. The count of a card: send-design-278-count 4fc395fd, with the patch of cl-1.send.dev-ops only.
+- **New issues for what is open:** 1164 (somebody in a hurry), 1165 (small pieces).
+- **Left before the pause is whole:** the last test runs, one more look into the old lane when v0.2.78 is live, then my copy of its keys is deleted.
+
 ## 2026-12-31T16:47Z
 - **The home page is at send-design-278-key eacaa991:** the place of the key keeps its height in every state (found by cl-1.send.qa). 1128 comes at about 17:30Z, 0022 and 0023 from cl-1.send.persona.
 - **Side by side, with advice** (Issues__Send 6c795b2e): 1103 (four drawings) and 1119 (two). The way of account B for 1103; the phone of the second ChatGPT account for 1119. Words that open an answer are ruled out (522).

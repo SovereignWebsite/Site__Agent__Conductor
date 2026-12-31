@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:b343d4491b820de2",
   "note": "A session key: it ends with this session."
  },
- "state": "v0.2.75 is handed over; the hand-ins for the home page (1062) and for Agents (1052) are collected until 2 January, 18:00 UTC",
+ "state": "Paused on the words of Dinis; the handover to cl-2 is handover-cl-2.md",
  "waiting_on": [
   {
    "what": "a yes to the top bar for the demo and skill sites (941)",
@@ -29,8 +29,13 @@
    "since": "2026-12-30T11:47Z"
   }
  ],
- "updated": "2026-12-31T13:11Z",
+ "updated": "2026-12-31T17:38Z",
  "done": [
+  {
+   "when": "2026-12-31T17:38Z",
+   "text": "The new home page, joined for v0.2.78, and the handover to cl-2",
+   "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.design/"
+  },
   {
    "when": "2026-12-31T11:12Z",
    "text": "The side panel: everything that Dinis asked for, and where it stands",
