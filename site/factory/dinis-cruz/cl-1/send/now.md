@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 15:47Z
+- **Files are the centre of Send** (Dinis, 15:44:31Z, event ae9fac7d-96c1-8c4f-b5d6-8d22f680ce63, in the session of cl-1.send.openrouter): Issues__Send 1118, 1119, 1120, with 508 and 842. Asked of Dinis: does cl-1.send.drive lead it, with Dropbox.
+- **v0.2.76 is whole:** verify-live was red because GitHub answered 429 to our own check; cl-1.send.dev-ops asked for all 4,342 files again, all are there. Repair 0090 for v0.2.77. cl-1.send.qa: the seven kept people lost nothing.
+- **First for v0.2.77:** cl-1.send.drive's repair (a file in Drive with no key gets it at "Bring it in step now"). Dinis is told. Then billing 0003 and 0004 (yes of security, QA asked), persona 0012, #1098 with #1115.
+- **Still open for Dinis:** the two vaults for the lane (asked since 14:32Z).
+
 ## 2026-12-31 15:36Z
 - **v0.2.76 is live since about 15:35Z:** dev 2f809ff7 (the same files as d5b7696b), full run 52989179281, deploy 52991270898, security rounds 374 and 375, yes of cl-1.send.qa. Looked at live: 20 pages on a computer, 12 in Portuguese on a phone. cl-1.send.qa looks at the kept people now.
 - **send-277-join 9627c8c9** (work/r80) begins v0.2.77; the standing note on #175 names it. To come: persona 0012 (yes of security), 1078, 1079, 1090 (cl-2 joins them), send-276-agent-keys, /check/ (#1098), the accounts through cl-1.send.dev, file.chosen when Dinis says yes, a first part of billing behind a switch.
