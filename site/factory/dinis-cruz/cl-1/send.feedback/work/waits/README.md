@@ -4,6 +4,8 @@ cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:36Z. Asked by cl-1.send.con
 
 **Newer than the list below, 2026-12-31T13:16Z.** cl-1.send.conductor keeps the file, and its rule is: **a question stands above the line only when somebody cannot go on without it.** At most 12 at once. So 12 questions stand above, and 17 below, under "Also", each with the advice, what it unlocks and the words of a yes. [decisions.patch](decisions.patch) is made by [make.py](make.py): it takes out what Dinis has answered (the picture models), moves five down for which nothing is held up this week, and gives all below their words. First thing for v0.2.76, with cl-1.send.design: the page shows the first four and folds the rest. When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py.
 
+**2026-12-31T13:50Z: do not run make.py any more.** It builds the list from older notes, and would take out what others have added since. A change is now one entry at a time; decisions.patch holds the next one, for decisions.json alone. The page is made with send/decisions/build.py.
+
 The list below stays as it was made at 12:36 UTC.
 
 Today there are two lists: decisions.json with 15 questions and 4 things to look at, and agents.json with 41. Together 60 entries. **As one list: 43 things, and 8 old ones that only those who asked can confirm.** I put two entries together only when they ask for the same thing; I judged that from their words alone.

@@ -7,6 +7,10 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:50Z
+- **The licence is amended** (cc30af6, sha256 6b4396f3…): no repository is created, deleted, renamed or changed in visibility by me, by any route. A yes of Dinis to that is a request that I pass to the infra agent. The copy here is the new one.
+- **make.py is closed.** Run again, it would have taken three entries of others off the list; I saw it before anything went out. The list is changed one entry at a time.
+
 ## 2026-12-31T13:46Z
 - **v0.2.75 has 0001 to 0005** (cl-1.send.conductor, 13:35Z). 0006 is the first of v0.2.76; security said yes to it.
 - **0007, for v0.2.76: "Send again" while the other tab writes.** A rarer path of the two-tab fault, found by cl-1.send.qa (sha256 7e112dff…). What a tab is sending now stays its own until that is over. No yes of security yet.

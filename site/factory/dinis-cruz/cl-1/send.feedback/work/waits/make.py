@@ -2,6 +2,7 @@
 """make.py: the next decisions.json, from the one of today: the day of each question, sorted by what it unlocks, and what does not say so below the line ("Also").
 Use, from the root of the repository: python3 <this> [--write]. It says what it would do; --write changes send/decisions/decisions.json, which is cl-1.send.conductor's."""
 import json, subprocess, sys
+sys.exit('Not to be used any more, 2026-12-31T13:50Z: it builds the list from older notes, and would take out what others have added since. Change the entry itself.')
 P = 'site/factory/dinis-cruz/cl-1/send/decisions/decisions.json'; S = {a['name']: a.get('session') for c in json.load(open('site/factory/dinis-cruz/cl-1/send/agents/agents.json'))['accounts'] for a in c['agents']}
 d = json.load(open(P)); NAMES = {'01': 'January', '12': 'December'}; day = lambda t: f"{int(t[8:10])} {NAMES[t[5:7]]}"
 def firsts():
