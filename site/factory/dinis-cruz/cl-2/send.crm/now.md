@@ -2,9 +2,16 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 8.45 USD by the estimate of get_session at 20:08Z, 31 December, for this whole session; 330k tokens of context; 9 pushes today, with this one; paid tools: none.
+Cost: about 9.36 USD by the last figure of get_session, 31 December, which was not refreshed since 21:09Z, so the work on Issues__Send 536 is mostly not in it; 10 pushes today to this repository, with this one, and one to Issues__Send; paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only)
+
+## 2026-12-31 22:14Z
+- **Issues__Send 536 is handed in: pull request 1256.** A vault key for one person is sent as one, and its vault opens on /open/ or in a new window. A patch on the closed set of 1221, with 14 new tests. Nothing is live. Security reads it before it is joined.
+- Made-up vaults only, in the memory of the tests. No access token was used, and no real vault was opened.
+- Open on the issue: does Dinis also want the button to the vault's own site; may /open/ talk to both of our servers (security).
+- The context was compacted at about 21:08Z. Everything was read again, and nothing was lost.
+- The private vault with made-up people still waits for Dinis's yes to the access token.
 
 ## 2026-12-31 20:08Z
 - **Licensed.** The copy here is the signed file of Site__Agent__Licence-to-Operate 3e79553, byte for byte; the signature of its commit is checked.
