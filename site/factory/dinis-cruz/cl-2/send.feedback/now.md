@@ -1,10 +1,15 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 22 to Site__Agent__Conductor; pushes to Issues__Send: 6.
+**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 23 to Site__Agent__Conductor; pushes to Issues__Send: 6.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T23:43Z
+- **cl-2.security says yes to file 3,** for v0.2.82. File 5, for v0.2.83, is read after it
+- **A question of account A is answered** by message (b.maestro, cl-2.send.conductor)
+- **The two vault keys:** Dinis is asked once more on account A, which cannot use a yes given in another session. I wait for that, and for my licence amendment
 
 ## 2026-12-31T22:58Z
 - **File 5 replaces file 4,** sealed, for the same four readers ([sealed/](sealed/)): one line of a test, found by cl-2.send.persona, who says yes to the rest
