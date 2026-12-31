@@ -20,9 +20,9 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.76, fd0dcb27: yes. Waits for the release, then looks at it with the kept people",
+  "state": "v0.2.76, d5b7696b: yes. Waits for the release, then looks at it with the kept people",
   "waiting_on": [
     { "what": "the release of v0.2.76", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T14:17Z" }
   ],
-  "updated": "2026-12-31T15:19Z"
+  "updated": "2026-12-31T15:21Z"
 }

@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:21Z
+- **v0.2.76, the last closed head d5b7696b: yes.** One line differs from fd0dcb27 (when the page may say that no key is lost); that place tried again, 9 of 9 in test_lives_drive.
+
 ## 2026-12-31T15:19Z
 - **v0.2.76, send-276-join fd0dcb27: yes from me.** The round was on be4bfb88, the last two changed lines again on fd0dcb27. www/ is what the source builds. The full run at GitHub is not mine to see.
 
