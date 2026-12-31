@@ -1,0 +1,56 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 39a0f987..653a1e25 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -146,6 +146,12 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'); for (const k of await myKeys.list()) if (k.until) await myKeys.remove(k.fingerprint) })          // its day is over
+         await again(); assert.deepEqual(await words(), ['Fig, the first'], 'and after its end'); assert.deepEqual(v.faults, [])
+     })
++    test('"Write to them" in a persona without Messages: it says so, where Messages is, and that nothing was written; the same when it is pressed again (Dinis, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1280, height: 900 } }), { page } = v; await setUp(page); await page.evaluate(async () => { const { start, current, rename } = await import('/assets/app/accounts.mjs'); rename(current().id, 'Quince'); const a = start('never', { name: 'Medlar' }); rename(a.id, 'Medlar') })
++        await go(page, '/'); await page.waitForSelector('#fb-button', { timeout: WAIT }); const press = () => page.evaluate(() => document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail: { to: 'cl-1.made.conductor' } }))), f = page.frameLocator('#fb-pane iframe')
++        await press(); await f.locator('#fb-not-taken').filter({ hasText: 'Nothing was written to cl-1.made.conductor.' }).waitFor({ timeout: WAIT }); assert.match(await f.locator('#feedback').innerText(), /not set up in Medlar[\s\S]*with your persona Quince/); assert.equal(await f.locator('#fb-choose-persona').getAttribute('target'), '_top')
++        await page.locator('#fb-button').focus(); await press(); await page.waitForTimeout(400); assert.equal(await f.locator('#fb-not-taken').evaluate(e => document.activeElement === e), true, 'a second press is answered too'); assert.deepEqual(v.faults, [])
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 40ad4418..bfbaab6b 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -5,7 +5,7 @@
+ import { drawer } from './framed.mjs'          // first: in a frame of another site nothing after it runs
+ import { loadApi } from '../app/api.js'
+ import { $, h, button, copy, status } from '../app/ui.js'
+-import { current, start } from '../app/accounts.mjs'
++import { current, start, list, prefix } from '../app/accounts.mjs'
+ import { myKeys } from '../app/keystore.js'
+ import { firstKey } from '../app/mykey.js'
+ import { takeNote } from '../secret/pass-on.mjs'
+@@ -177,9 +177,17 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
+  *  { id, at, on, to, text, thumbs, sent, state: 'sending' | 'failed' | 'server', why, steps: [[words, at, more]] }; sent: how many of its parts the server has; went: how many of its pictures.
+  *  The lane takes one picture with each message, so each one after the first goes in a part of its own. */
+ const STATE = { sending: 'Sending\u2026', failed: 'Not sent. It is still here', server: 'On the server' }, ANSWERED = { read: 'Read', working: 'Working on it', needs: 'Needs you', done: 'Done', no: 'Not planned' }, ISSUES = 'https://github.com/SovereignWebsite/Issues__Send/issues/', EVERY = 20_000
++/** This persona has no Messages (#848). The button "Messages", and "Write to them" in Admin, stand in every persona of a browser where one has it; so say where it is, and that nothing was taken:
++ *  a press that seems to do nothing is worse than a no (Dinis, 31 December 2026, in a persona in Google Drive). */
++function notHere(account) {
++    const has = list().filter(a => a.id !== account?.id && (() => { try { return !!localStorage.getItem(prefix(a.id) + U.KEY) } catch { return false } })()), names = has.map(a => a.name || 'a persona with no name'), pressed = h('p', { id: 'fb-not-taken', role: 'alert', tabindex: '-1' })
++    box.replaceChildren(h('p', { id: 'fb-not-here' }, 'Messages is not set up in ', account?.name ? [h('strong', {}, account.name), ', the persona that is on now.'] : 'the persona that is on now.'),
++        names.length ? h('p', {}, `It is with your persona ${names.join(', or ')}. Choose that one, and write there.`) : h('p', {}, 'It needs the picture that sets it up.'), names.length ? h('p', {}, h('a', { class: 'btn', href: '/login/', target: '_top', id: 'fb-choose-persona' }, 'Choose a persona')) : '', pressed)
++    if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin || e.data?.fb !== 'about') return; const to = /^[a-z0-9][a-z0-9.@-]{0,79}$/.test(e.data.to ?? '') ? ` to ${e.data.to}` : ''; pressed.textContent = ''; requestAnimationFrame(() => { pressed.textContent = `Nothing was written${to}.`; pressed.focus() }); if ('picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }) })
++}
+ async function write(account) {
+     const kept = keptOf(account), me = kept && await signer(account)
+-    if (!kept || !me) return box.replaceChildren(h('p', {}, 'Feedback is not set up on this device. It needs the picture that sets it up.'))
++    if (!kept || !me) return notHere(account)
+     let setup, who; try { setup = await U.read(U.text({ ...kept, bundle: { ...kept.to } })); who = await readerOf(setup) } catch (e) {          // a device that was set up for somebody else, or whose set-up was changed
+         const other = kept.to?.fingerprint && !READERS.some(r => r.key.startsWith(kept.to.fingerprint))
+         return box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong', role: 'alert' }, other ? `${ONLY}, and this device is set up for another reader: ${kept.to.fingerprint}. So it sends nothing. Give the picture from ${READERS[0].name} again to change it.` : `What this device keeps to write to ${READERS[0].name} is damaged or was changed, so it sends nothing. Give the picture again.`), h('p', {}, 'What you wrote before is still kept in this browser.'))
+@@ -402,5 +410,5 @@ async function write(account) {
+ 
+ const note = drawer ? null : takeNote(['feedback'])          // the drawer shares the notes of this tab with the page beside it: one that is there is for that page
+ if (note) { try { await offer(await U.read(note.sealed)) } catch (e) { box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong' }, e.message)) } }
+-else { const account = current(); if (account) await write(account); else box.replaceChildren(h('p', {}, 'Feedback is not set up on this device. It needs the picture that sets it up.')) }
++else { const account = current(); if (account) await write(account); else notHere(null) }
+ if (drawer) tell('fb-ready')

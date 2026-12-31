@@ -2,9 +2,13 @@
 
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:23Z. For #963 and #1040. **Joined to nothing, tried on no real server, no real key.**
 
-[0001-to-one-of-our-agents.patch](0001-to-one-of-our-agents.patch) holds everything, also the envelope and the tool of [work/lane-v3](../lane-v3/README.md). Made on send-274-panel-2 (32fa17b46) with send-design-303 (2d95372a) joined into it on this machine. www/ is not in it: run `python3 tools/build.py`.
+**Two patches, in this order. The first stands alone:**
+1. [0001-messages-not-in-this-persona.patch](0001-messages-not-in-this-persona.patch), a repair for everybody (#848). "Write to them" on /admin/agents/ seemed to do nothing in a persona without Messages; Dinis met it on 31 December. Admin asks whether the browser has Messages, and Messages asks whether the persona has it. Now Messages says: not set up in this persona, with which persona it is, and "Nothing was written to (name)", also at a second press. It applies to send-274-panel-2 (32fa17b46) alone too
+2. [0002-to-one-of-our-agents.patch](0002-to-one-of-our-agents.patch), "To". It holds the rest, also the envelope and the tool of [work/lane-v3](../lane-v3/README.md).
 
-**It is off as it is built.** The list of agents in `to.mjs` is empty, as `reachable.mjs` was: then there is no "To", and Messages writes to its one reader as before. What is new for everybody then is one button: "Copy the whole number" of this browser.
+Made on send-274-panel-2 (32fa17b46) with send-design-303 (2d95372a) joined into it on this machine. www/ is not in it: run `python3 tools/build.py`.
+
+**It is off as it is built.** The list of agents in `to.mjs` is empty, as `reachable.mjs` was: then there is no "To", and Messages writes to its one reader as before. What is new for everybody then, with the second patch, is one button: "Copy the whole number" of this browser.
 
 ## What works, from end to end, with made-up people
 
@@ -40,4 +44,4 @@ cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:23Z. For #963 and #1040. **
 
 ## Checked
 
-New: `test_to` (6) and `test_lane` (23). Still right: `test_feedback` (16), `test_feedback_page` (19), `test_answers` (6), `test_answers_back` (7), `test_review` (2), and the gate. Looked at on 390 and 1280 pixels, light. **Not checked:** dark, double text, the keyboard alone, the small window, Safari and Firefox, a real phone. `test_feedback_page` ran before the last change, which is one line under "What goes along"
+New: `test_to` (6) and `test_lane` (23). Still right: `test_feedback` (16), `test_feedback_page` (19, and 1 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. Looked at on 390 and 1280 pixels, light. **Not checked:** dark, double text, the keyboard alone, the small window, Safari and Firefox, a real phone.

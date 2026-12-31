@@ -3,14 +3,15 @@
 Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
+2026-12-31T12:28Z: get_session at 12:24Z said 14.83 USD for this session so far (an estimate, not a bill), and 411,467 tokens in use.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
 ## 2026-12-31T12:25Z
 - **Licensed, with conditions** (cl-1.maestro, 12:16Z). It covers patches in my area, and the lane once its key is here. Not a push to the site's repository.
 - **The closed copy of the reading key is not made yet:** the session of cl-1.send.design was refused that step, and design asks Dinis. The 48 hours have not begun.
-- **Before regular looks:** what one look and one day cost, measured (C3).
-- **A fault that Dinis met today, mine to repair** (#848): "Write to them" on /admin/agents/ does nothing in a persona without Messages.
+- **Before regular looks:** what one look and one day cost, measured (C3). Not measured yet, as there is no key. What is known: a look that wakes this session reads its whole context again, more than 411,000 tokens now; so 24 or more looks a day by waking are likely more than a few USD. **So I propose that a program looks,** each ten minutes, in this container, and wakes me only when something new is there: a quiet look then costs no tokens. To be tried and measured before it begins.
+- **A fault that Dinis met today is repaired as a patch** (#848): "Write to them" on /admin/agents/ in a persona without Messages. work/to-275, patch 0001, stands alone.
 
 ## 2026-12-31T12:23Z
 - **"To" works from end to end in the made-up lane:** a line for the conductor, only the conductor opens it, and the signed answer stands in Messages. Patch and pictures: work/to-275, on send-274-panel-2 with send-design-303. It is off as it is built.
