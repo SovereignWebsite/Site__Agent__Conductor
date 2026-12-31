@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:46Z
+- **0083:** the repair for the red part "own" in the full run of v0.2.74 (52965830034).
+- **0078** had its rehearsal at GitHub (52961303583): green, and nothing was published. **0081 and 0082** are joined.
+- **#1051:** four tools for Ask Send are handed in.
+
 ## 2026-12-31T12:02Z
 - **0082:** a test that takes more than 3 GB is stopped and named, before it takes the machine. For v0.2.74, with 0081.
 

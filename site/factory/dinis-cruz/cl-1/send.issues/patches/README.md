@@ -3,7 +3,7 @@
 | File | For | State |
 |---|---|---|
 | rules-work-for-the-site.patch | Issues__Send | live, 59b72156 |
-| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | third form, 5c8a63f. cl-1.security.semgrep: yes. Dinis: yes, "please put it live when ready" (about 12:38Z). Fits f3b8d69ed too |
+| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | third form, 5c8a63f. cl-1.security.semgrep: yes. Dinis: yes, "please put it live when ready" (12:38:23Z, event 55e47d7e). Fits f3b8d69ed too |
 | 0002-admin-activity.patch | the same, after 0001 | 1765901. cl-1.security.semgrep: yes (12:35Z). Dinis: the same yes. Waits for the live file |
 
 ## 0001: Issues in the admin, /admin/issues/

@@ -23,456 +23,27 @@ index 8ff3c5ce..8c4085fb 100644
 +export const writeTo = (context, agents, owner) => context.route('**/assets/feedback/to.mjs', r => { const code = readFileSync(path.join(CODE, 'feedback/to.mjs'), 'utf8'), A = /^export const AGENTS = \[.*\]$/m, O = /^export const OWNER = .*$/m, sum = t => `sha256:${createHash('sha256').update(Buffer.from(t, 'base64')).digest('hex')}`; if (!A.test(code) || !O.test(code)) throw new Error('to.mjs names its agents in another way now: change reader.mjs')
 +    return r.fulfill({ contentType: 'text/javascript', body: code.replace(A, () => `export const AGENTS = ${JSON.stringify(agents.map(a => ({ key: sum(a.encrypt), signs: sum(a.sign), ...a })))}`).replace(O, () => `export const OWNER = ${JSON.stringify(owner)}`) }) })
  export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign) })))}`) }))
-diff --git a/tests/test_lane.mjs b/tests/test_lane.mjs
-new file mode 100644
-index 00000000..1d75c54a
---- /dev/null
-+++ b/tests/test_lane.mjs
-@@ -0,0 +1,175 @@
-+/* test_lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963), lane.mjs, in Node: what stands outside, who can open it, and all that is refused.
-+ * Every key, page and word is made up, and no server is asked.
-+ *
-+ *   SEND_API=<checkout> node --test tests/test_lane.mjs */
-+import { describe, test, before } from 'node:test'
-+import assert from 'node:assert/strict'
-+import { readFile } from 'node:fs/promises'
-+import path from 'node:path'
-+const ROOT = path.resolve(import.meta.dirname, '..'), pin = JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8'))
-+const send = await import(path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases', pin.release, 'send/send-api.js'))
-+const L = await import(path.join(ROOT, 'website/assets/feedback/lane.mjs')), E = await import(path.join(ROOT, 'website/assets/feedback/envelope.mjs'))
-+const RSA = { name: 'RSA-OAEP', modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, DAY = 86_400_000
-+const fails = (p, code) => assert.rejects(p, e => e instanceof L.LaneError && e.code === code && !/tulip/.test(JSON.stringify(e) + e.message), code)
-+
-+let conductor, designer, answers, browser, stranger, ids, pinned, team
-+before(async () => {
-+    [conductor, designer, answers] = await Promise.all([1, 2, 3].map(() => crypto.subtle.generateKey(RSA, false, ['encrypt', 'decrypt']))); [browser, stranger] = await Promise.all([E.makeSigner(), E.makeSigner()])
-+    ids = { conductor: await L.wholeOf(conductor.publicKey), designer: await L.wholeOf(designer.publicKey), browser: await L.wholeOf(browser.publicKey), stranger: await L.wholeOf(stranger.publicKey) }
-+    pinned = new Set([ids.browser]); team = new Map([[ids.conductor, 'The made-up conductor'], [ids.designer, 'The made-up designer']])
-+})
-+const made = (over = {}) => L.record({ to: ids.conductor, from: ids.browser, on: '/send/', version: 'v0.2.75', w: 1280, h: 800, text: 'The made-up tulip is too dark.', ...over })
-+const sealed = (r = made(), signer = browser, to = conductor) => L.seal({ send, record: r, signer, to: to.publicKey })
-+const opened = (payload, more = {}) => L.open({ send, payload, privateKey: conductor.privateKey, me: conductor.publicKey, pinned, ...more })
-+const bytes = p => Buffer.from(p, 'base64'), flip = (p, at) => { const b = bytes(p); b[at < 0 ? b.length + at : at] ^= 1; return b.toString('base64') }
-+
-+/** A message made without seal(), as anybody with the token could make one: body is text, and everything around it is right, but for what over says. */
-+async function forged(body, { signer = browser, to = conductor, tail = 0, over = body.length, sign = body, head: tag = to } = {}) {
-+    const head = E.join(Uint8Array.of(3), await send.crypto.fingerprintBytes(tag.publicKey)), sig = new Uint8Array(await crypto.subtle.sign(E.SIGN, signer.privateKey, E.join(E.encode(L.DOMAIN), head, E.encode(sign))))
-+    const inner = new Uint8Array(2048 - 9 - send.crypto.WRAPPED_BYTES - send.crypto.OVERHEAD); inner.set(sig); inner.set(new Uint8Array(await crypto.subtle.exportKey('raw', signer.publicKey)), 64)
-+    new DataView(inner.buffer).setUint32(129, over); inner.set(E.encode(body), 133); if (tail) inner[inner.length - 1] = tail
-+    const key = await send.crypto.generateKey(), raw = send.crypto.base64urlToBytes(await send.crypto.exportKey(key))
-+    return E.b64(E.join(head, await send.crypto.wrapBytes(to.publicKey, raw), await send.crypto.encryptBytes(key, inner, E.join(E.encode(L.DOMAIN), head))))
-+}
-+
-+describe('the common lane: one message for one agent', () => {
-+    test('the agent that it is for opens it, the same; no other agent can, and neither can who empties the lane', async () => {
-+        const r = made({ step: 'password/2', answers: Buffer.from(await crypto.subtle.exportKey('spki', answers.publicKey)).toString('base64'), re: { title: 'A made-up question?', seen: 'ab'.repeat(32), item: 'waiting 3' } }), p = await sealed(r)
-+        assert.deepEqual(await opened(p), r)
-+        await fails(opened(p, { privateKey: designer.privateKey, me: designer.publicKey }), 'forOther')
-+        const b = bytes(p); (await send.crypto.fingerprintBytes(designer.publicKey)).forEach((x, i) => { b[1 + i] = x }); await fails(opened(b.toString('base64'), { privateKey: designer.privateKey, me: designer.publicKey }), 'damaged')          // its tag changed to another agent
-+    })
-+    test('outside stands the version and the tag of the agent, and the size is a power of two: nothing of the words, the page, the browser or the time', async () => {
-+        const p = await sealed(), o = await L.outside(p), raw = bytes(p).toString('latin1')
-+        assert.deepEqual(Object.keys(o), ['v', 'tag', 'size', 'sum']); assert.equal(o.tag, ids.conductor.slice(7, 23)); assert.equal(o.v, 3)
-+        for (const s of ['tulip', '/send/', 'v0.2.75', 'sha256:', ids.browser.slice(7, 23)]) assert.ok(!raw.includes(s), s)
-+        for (const n of [1, 40, 700, 3000, 20_000]) { const { size } = await L.outside(await sealed(made({ text: 'x'.repeat(n) }))); assert.equal(Math.log2(size) % 1, 0, `${n} letters: ${size}`) }
-+        assert.equal((await L.outside(await sealed(made({ text: 'a'.repeat(300) })))).size, (await L.outside(await sealed(made({ text: 'a'.repeat(900) })))).size, 'a short and a longer line look the same')
-+    })
-+    test('a line with the key for the answer fits what is handed on by message; the longest words are said to be too large, and not cut', async () => {
-+        const key = Buffer.from(await crypto.subtle.exportKey('spki', answers.publicKey)).toString('base64')
-+        assert.ok((await L.outside(await sealed(made({ answers: key })))).size <= L.HAND); assert.ok((await L.outside(await sealed(made({ answers: key, text: 'x'.repeat(5000) })))).size <= L.HAND)
-+        assert.equal((await L.outside(await sealed(made({ answers: key, text: 'x'.repeat(20_000) })))).size, 32_768); await sealed(made({ text: '\u6f22'.repeat(20_000) })); await fails(sealed(made({ text: '\u0001'.repeat(20_000) })), 'big')
-+    })
-+    test('sort() needs no key: each agent gets its own, byte for byte; what is for nobody or damaged is named with the reason alone', async () => {
-+        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], c = flip(a, 2), s = await L.sort([a, b, c, 'no message', flip(a, 0)], team)
-+        assert.deepEqual(s.forAgent.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.deepEqual(s.nobody.map(x => x.why), ['forNobody', 'damaged', 'older']); assert.ok(!s.nobody.some(x => 'payload' in x))
-+        await assert.rejects(L.sort([], new Map([[ids.conductor, 'A'], [ids.conductor.slice(0, 23) + '0'.repeat(48), 'B']])), /one tag/); await assert.rejects(L.sort([], new Map([[ids.conductor.slice(0, 23), 'A']])), TypeError)
-+    })
-+    test('one wrong letter in what was handed on is found by its sum, before anything is opened', async () => {
-+        const p = await sealed(), { sum } = await L.outside(p); await opened(p, { sum })
-+        const at = 700, other = p.slice(0, at) + (p[at] === 'A' ? 'B' : 'A') + p.slice(at + 1); await fails(opened(other, { sum, privateKey: null }), 'copied')
-+        await fails(opened(p.slice(0, -4), { sum }), 'copied'); await fails(opened(p + '\n'), 'damaged')
-+    })
-+})
-+
-+describe('the common lane: what is refused, and an error never carries a word of the message', () => {
-+    test('a browser that is not pinned: its fingerprint, and nothing else', async () => {
-+        const e = await opened(await sealed(made({ from: ids.stranger }), stranger)).catch(x => x); assert.equal(e.code, 'unknown'); assert.deepEqual({ ...e }, { name: 'LaneError', code: 'unknown', signer: ids.stranger })
-+    })
-+    test('a stranger who says "from" a pinned browser, and a signature for other words', async () => {
-+        const body = E.canonical(made()); assert.deepEqual(await opened(await forged(body)), JSON.parse(body), 'the forger makes a right one, so what follows fails for its own reason')
-+        await fails(opened(await forged(body, { signer: stranger })), 'unknown'); await fails(opened(await forged(body, { signer: stranger }), { pinned: new Set([ids.browser, ids.stranger]) }), 'damaged')
-+        await fails(opened(await forged(body, { sign: body + ' ' })), 'unsigned')
-+    })
-+    test('a message for the designer, passed on to the conductor by somebody who could open it', async () => {
-+        await fails(opened(await forged(E.canonical(made({ to: ids.designer })))), 'forOther')
-+        const body = E.canonical(made()), one = await forged(body, { head: designer }); await fails(opened(one), 'forOther')          // signed for the outside of another agent
-+    })
-+    test('the same message a second time; one that was refused does not count as seen', async () => {
-+        const seen = new Set(), r = made(), p = await sealed(r); await fails(opened(p, { seen, pinned: new Set() }), 'unknown'); assert.equal(seen.size, 0)
-+        await opened(p, { seen }); await fails(opened(p, { seen }), 'again'); await fails(opened(await sealed(r), { seen }), 'again')          // sealed anew, the same id
-+    })
-+    test('too old, or from the future', async () => {
-+        await fails(opened(await sealed(made({ now: Date.now() - 9 * DAY }))), 'time'); await fails(opened(await sealed(made({ now: Date.now() + 3 * DAY }))), 'time'); await opened(await sealed(made({ now: Date.now() - 7 * DAY })))
-+    })
-+    test('one byte changed anywhere; another size; too large, before it is read', async () => {
-+        const p = await sealed(); for (const at of [0, 1, 8, 9, 300, 520, 521, 540, -1]) await assert.rejects(opened(flip(p, at)), L.LaneError, 'byte ' + at)
-+        await fails(opened(Buffer.concat([bytes(p), Buffer.alloc(1)]).toString('base64')), 'damaged'); await fails(opened('A'.repeat(90_000)), 'big'); await fails(opened(''), 'damaged'); await fails(opened(null), 'damaged')
-+        const b = bytes(p); b[0] = 4; await fails(opened(b.toString('base64')), 'newer')
-+    })
-+    test('a record of another form, also when it is signed by a pinned browser: a field more, a link, a page with a key in it, spaces, words after the end', async () => {
-+        const r = made(), as = (x, o) => forged(typeof x === 'string' ? x : E.canonical(x), o)
-+        for (const bad of [{ ...r, more: 1 }, { ...r, on: 'https://example.com/' }, { ...r, on: '/open/#k' }, { ...r, text: '' }, { ...r, v: 2 }, { ...r, id: 'x' }, { ...r, at: '1' }, { ...r, re: { title: 'x', seen: 'y', item: 'waiting 1' } }, { ...r, re: { title: 'x', seen: 'ab'.repeat(32), item: 'waiting 1', more: 1 } }, { ...r, answers: 'x' }, { ...r, step: 'tulip <b>' }, { ...r, step: '../x/1' }, { ...r, step: 'password/0' }, [], 'null', '{', JSON.stringify(r, null, 1), '\ufeff' + E.canonical(r)]) await fails(opened(await as(bad)), 'damaged')
-+        await fails(opened(await as(r, { tail: 7 })), 'damaged'); await fails(opened(await as(r, { over: 60_000 })), 'damaged')
-+    })
-+    test('the page cannot make one that the agent would refuse', async () => {
-+        for (const over of [{ on: '/x/?a=1' }, { text: '  ' }, { text: 'x'.repeat(20_001) }, { to: 'sha256:abcd' }, { from: undefined }, { w: NaN }, { re: { title: 'x' } }]) assert.throws(() => made(over), TypeError, JSON.stringify(over))
-+        await assert.rejects(sealed(made(), stranger), TypeError); await assert.rejects(sealed(made(), browser, designer), TypeError)
-+    })
-+    test('the reader of today refuses it as newer, and this one refuses a message of today', async () => {
-+        await assert.rejects(E.open({ send, payload: await sealed(), privateKey: conductor.privateKey, me: conductor.publicKey, signers: new Map() }), e => e.code === 'newer')
-+        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }); await fails(opened(old), 'older')
-+    })
-+})
-+
-+describe('the common lane: the small signed notes, and the tool of who empties it', () => {
-+    const at = 1_798_718_400_000, sums = ['a', 'b'].map(x => x.repeat(64)); let T, lane, dir, F, agents, posts
-+    before(async () => { T = await import(path.join(ROOT, 'tools/lane.mjs')); F = await import('node:fs/promises'); dir = await F.mkdtemp(path.join((await import('node:os')).tmpdir(), 'lane-')); agents = team })
-+    /** The made-up lane, with the calls of the real one: list by pages of two, fetch, mark-processed. */
-+    const make = files => { posts = []; const waiting = new Map(Object.entries(files)); lane = { waiting, taken: [] }
-+        return async (url, { body, headers }) => { const what = url.split('/').at(-2), b = JSON.parse(body); posts.push(what); assert.equal(headers['x-sgraph-vault-enum-key'], 'made-up-read'); assert.equal(b.inbox, 'made-up-token'); const ids = [...waiting.keys()].sort()
-+            const j = what === 'list' ? (() => { const i = b.after_file_id ? ids.indexOf(b.after_file_id) + 1 : 0; return { entries: ids.slice(i, i + 2).map(file_id => ({ file_id, inbox: 'made-up-token' })), truncated: i + 2 < ids.length } })()
-+                : what === 'fetch' ? { files: b.file_ids.map(file_id => ({ file_id, content: waiting.get(file_id) })) } : (b.file_ids.forEach(f => { lane.taken.push(f); waiting.delete(f) }), { status: 'ok' })
-+            return { ok: true, json: async () => j } } }
-+    const look = (fetchImpl, state, more = {}) => T.look({ endpoint: 'https://lane.example', vault: 'madeuplane01', token: 'made-up-token', readKey: 'made-up-read', team: agents, state, now: at, fetchImpl, ...more })
-+
-+    test('a note is believed only from its signer, for its kind, in its one form', async () => {
-+        const b = { v: 1, at, next: at + 600_000, messages: [{ sum: sums[0], stands: 'here' }, { sum: sums[1], stands: 'opened' }] }, t = await L.say({ kind: 'arrived', body: b, privateKey: browser.privateKey })
-+        assert.deepEqual(await L.hear({ kind: 'arrived', text: t, signKey: browser.publicKey }), b); await fails(L.hear({ kind: 'arrived', text: t, signKey: stranger.publicKey }), 'unsigned'); await fails(L.hear({ kind: 'receipt', text: t, signKey: browser.publicKey }), 'unsigned'); await fails(L.hear({ kind: 'arrived', text: t + 'x', signKey: browser.publicKey }), 'damaged')
-+        for (const bad of [{ ...b, at: at + 1 }, { ...b, next: at }, { ...b, words: 'x' }, { ...b, messages: [{ sum: sums[0], stands: 'maybe' }] }, { ...b, messages: [b.messages[0], b.messages[0]] }]) await assert.rejects(L.say({ kind: 'arrived', body: bad, privateKey: browser.privateKey }), TypeError)
-+    })
-+    test('a look: each agent gets its own, closed and byte for byte, once; nothing is taken away; messages of the earlier kinds are left alone', async () => {
-+        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } })
-+        const f = make({ f1: a, f2: b, f3: old, f4: 'no message' }), state = {}, r = await look(f, state)
-+        assert.deepEqual(r.fresh.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.equal(r.older, 1); assert.deepEqual(lane.taken, []); assert.ok(!posts.includes('mark-processed'))
-+        const kept = JSON.stringify(state); assert.ok(!kept.includes(a.slice(0, 60)) && !kept.includes('tulip'), 'no message is in the state'); assert.equal((await look(f, state)).fresh.length, 0, 'told once')
-+    })
-+    test('taken away: what its agent has a receipt for, what is for nobody or damaged, and what is past its time. Never an earlier kind, whatever its age', async () => {
-+        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], gone = await crypto.subtle.generateKey(RSA, false, ['encrypt', 'decrypt']), c = await L.seal({ send, record: made({ to: await L.wholeOf(gone.publicKey) }), signer: browser, to: gone.publicKey })
-+        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }), f = make({ f1: a, f2: b, f3: c, f4: old, f5: 'no message' }), state = {}
-+        const say = (sum, by = browser) => L.say({ kind: 'receipt', body: { v: 1, sum, found: 'opened', at }, privateKey: by.privateKey }), mine = (await L.outside(a)).sum
-+        await look(f, state); await fails(T.receive(state, 'The made-up conductor', await say(mine, stranger), browser.publicKey), 'unsigned'); await assert.rejects(T.receive(state, 'The made-up conductor', { v: 1, sum: mine, found: 'opened', at }, browser.publicKey), L.LaneError); assert.ok(Object.values(state).every(x => x.stands !== 'opened'), 'only a signed one counts')
-+        await T.receive(state, 'The made-up conductor', await say(mine), browser.publicKey); await assert.rejects(T.receive(state, 'The made-up conductor', await say('c'.repeat(64)), browser.publicKey), /no such/)
-+        await assert.rejects(T.receive(state, 'The made-up conductor', await say(Object.values(state).find(x => x.agent === 'The made-up designer').sum), browser.publicKey), /is for/)          // one agent cannot have away what is for another
-+        await look(f, state, { take: true }); assert.deepEqual(lane.taken.sort(), ['f1', 'f3', 'f5']); await look(f, state, { take: true, now: at + 7 * DAY - 1 }); assert.equal(lane.taken.length, 3)
-+        await look(f, state, { take: true, now: at + 7 * DAY }); assert.deepEqual(lane.taken.sort(), ['f1', 'f2', 'f3', 'f5']); assert.deepEqual([...lane.waiting.keys()], ['f4'])
-+        const n = T.arrived(state, { now: at + 5, next: at + 600_000 }); assert.deepEqual(n.messages.map(m => m.stands).sort(), ['nobody', 'opened', 'over']); await L.say({ kind: 'arrived', body: n, privateKey: browser.privateKey })
-+    })
-+    test('a call that fails says the call and the number, and never the token, the key or what the server said', async () => {
-+        const f = async () => ({ ok: false, status: 401, json: async () => ({ inbox: 'made-up-token' }) }); await assert.rejects(look(f, {}), e => /401/.test(e.message) && !/made-up/.test(e.message))
-+    })
-+    test('half full: said', async () => { const r = await look(make(Object.fromEntries(Array.from({ length: 4 }, (_, i) => ['f' + i, 'x']))), {}, { most: 8 }); assert.equal(r.waiting, 4); assert.equal(r.full, true) })
-+    test('the same message after a restart is refused, as its id is kept in a file; a list that cannot be read opens nothing', async () => {
-+        const file = path.join(dir, 'seen.json'), p = await sealed(), once = (more = {}) => T.openOnce({ file, send, payload: p, privateKey: conductor.privateKey, me: conductor.publicKey, pinned, ...more })
-+        await fails(once({ pinned: new Set() }), 'unknown'); await assert.rejects(F.readFile(file), { code: 'ENOENT' }); assert.equal((await once()).text, 'The made-up tulip is too dark.'); await fails(once(), 'again'); assert.ok(!(await F.readFile(file, 'utf8')).includes('tulip')); assert.equal((await F.stat(file)).mode & 0o77, 0)
-+        for (const bad of ['', '{}', '["x"]']) { await F.writeFile(file, bad); await assert.rejects(once(), /nothing was opened/) }
-+        const p2 = await sealed(); await assert.rejects(T.openOnce({ file: path.join(dir, 'no-folder', 'seen.json'), send, payload: p2, privateKey: conductor.privateKey, me: conductor.publicKey, pinned }), { code: 'ENOENT' })
-+    })
-+    test('a closed text in short lines: together again in any order; a wrong or missing line is named, and only that one is asked for', async () => {
-+        const p = await sealed(), l = T.split(p).split('\n'), n = l.length - 1; assert.ok(l.every(x => x.length <= 90)); assert.deepEqual(T.gather([...l].reverse().join('\n')), { payload: p }); assert.deepEqual(T.gather(`words before\n${l.join('\r\n')}\nand after`), { payload: p })
-+        const one = [...l], i = 4, at = one[i].indexOf(' ') + 5; one[i] = one[i].slice(0, at) + (one[i][at] === 'A' ? 'B' : 'A') + one[i].slice(at + 1); assert.deepEqual(T.gather(one.join('\n')), { again: [i + 1] }); assert.deepEqual(T.gather([...one, l[i]].join('\n')), { payload: p })
-+        assert.deepEqual(T.gather(l.filter((_, j) => j !== 2 && j !== n - 1).join('\n')), { again: [3, n] }); assert.deepEqual(T.gather(l.slice(0, -1).join('\n')), { again: ['sha256'] }); assert.deepEqual(T.gather('nothing'), { again: ['all'] })
-+        assert.throws(() => T.gather(T.split(p) + '\n' + T.split(p.slice(0, 640))), /more than one/); assert.throws(() => T.split('not base64!'), TypeError)
-+    })
-+    test('closed messages in a folder: byte for byte, under names that say nothing', async () => {
-+        const a = await sealed(), { forAgent } = await L.sort([a], team), names = await T.place(path.join(dir, 'for'), forAgent); assert.match(names[0], /^[0-9a-f]{32}\.txt$/); assert.equal(await F.readFile(path.join(dir, 'for', names[0]), 'utf8'), a); assert.ok(!names[0].includes(forAgent[0].tag) && !forAgent[0].sum.startsWith(names[0].slice(0, 8)))
-+        await assert.rejects(T.place(path.join(dir, 'for'), [{ payload: 'words' }]), L.LaneError)
-+    })
-+})
-+
-+test('to.mjs: each agent that a message can be for is one of the team in people.json, with the same key; none yet, until security and a release say so (#963)', async () => {
-+    const { AGENTS, keysOf } = await import(path.join(ROOT, 'website/assets/feedback/to.mjs')), team = JSON.parse(await readFile(path.join(ROOT, 'website/data/people.json'), 'utf8')).people
-+    for (const a of AGENTS) { const p = team.find(p => p.id === a.id); assert.ok(p?.key, a.id); assert.deepEqual([a.name, a.agent], [p.name, p.agent]); await keysOf(a); assert.equal(await L.wholeOf((await send.keys.readPublicKey(p.key)).publicKey), a.key) }
-+    assert.deepEqual(AGENTS, [])
-+})
-+
-+test('lane-watch.mjs: asks for the list alone, ends when something is new, waits longer after a failure, and says nothing of what is there', async () => {
-+    const W = await import(path.join(ROOT, 'tools/lane-watch.mjs')), F = await import('node:fs/promises'), dir = await F.mkdtemp(path.join((await import('node:os')).tmpdir(), 'watch-')), state = path.join(dir, 's.json'), log = path.join(dir, 'log'), lane = { endpoint: 'https://lane.example', vault: 'madeuplane01', append_token: 'made-up-token', read_key: 'made-up-read' }
-+    let files = ['tulip-1', 'tulip-2', 'tulip-3'], down = 0; const calls = [], naps = [], fetchImpl = async (url, { body }) => { const what = url.split('/').at(-2), b = JSON.parse(body); calls.push(what); if (down) { down--; return { ok: false, status: 503, json: async () => ({}) } } const i = b.after_file_id ? files.indexOf(b.after_file_id) + 1 : 0; return { ok: true, json: async () => ({ entries: files.slice(i, i + 2).map(file_id => ({ file_id, inbox: 'made-up-token' })), truncated: i + 2 < files.length }) } }
-+    const go = (more = {}) => W.watch({ lane, state, log, fetchImpl, clock: () => 1_798_718_400_000, sleep: async s => { naps.push(s); if (naps.length === 4) files = [...files, 'tulip-4'] }, ...more })
-+    assert.deepEqual(await go({ once: true }), { fresh: 3, waiting: 3 }); assert.equal(await go({ once: true }), null); down = 2; assert.deepEqual(await go(), { fresh: 1, waiting: 4 }); assert.deepEqual(naps, [7200, 14400, 3600, 3600]); assert.deepEqual([...new Set(calls)], ['list'])
-+    assert.equal(W.pause({ every: 5, slow: 9, until: 10, now: 1, failed: 0 }), 600, 'never more often than each ten minutes'); assert.equal(W.pause({ every: 600, slow: 3600, until: 0, now: 1, failed: 9 }), 21_600)
-+    const kept = await F.readFile(state, 'utf8') + await F.readFile(log, 'utf8'); assert.ok(!/tulip|made-up|lane\.example/.test(kept)); assert.match(await F.readFile(log, 'utf8'), /^2026-12-31T\d\d:\d\d:\d\dZ waiting 3 new 3\n[\s\S]*failed 503\n[\s\S]*waiting 4 new 1\n$/)
-+    await F.writeFile(state, 'broken'); await assert.rejects(go({ once: true }), /cannot be read/)
-+})
-diff --git a/tests/test_to.mjs b/tests/test_to.mjs
-new file mode 100644
-index 00000000..86791f71
---- /dev/null
-+++ b/tests/test_to.mjs
-@@ -0,0 +1,109 @@
-+/* test_to.mjs: a message for one of our agents, from the page to its answer (Issues__Send #963, #1040), in Chromium. Every key, agent and word is made up; the lane is a route in the browser, and the
-+ * vault of answers is one in memory. The page has no "To" while the list of to.mjs is empty, as it is built.
-+ *   SEND_API=<checkout> node --test tests/test_to.mjs */
-+import { describe, test, before, after } from 'node:test'
-+import assert from 'node:assert/strict'
-+import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises'
-+import { tmpdir } from 'node:os'
-+import path from 'node:path'
-+import * as M from './browser.mjs'
-+import { readBy, writeTo } from './reader.mjs'
-+const { go, WAIT, send } = M, load = f => import(path.join(M.ROOT, f)), A = await load('website/assets/feedback/answers.mjs'), E = await load('website/assets/feedback/envelope.mjs'), U = await load('website/assets/feedback/setup.mjs'), L = await load('website/assets/feedback/lane.mjs'), T = await load('tools/feedback.mjs'), W = await load('tools/answers.mjs'), Q = await load('tools/lane.mjs')
-+const HOST = 'https://dev.send.sgraph.ai', LANE = `${HOST}/api/vault/append/write/lryfuxhaazw6`, READ = `${HOST}/api/vault/read/${A.VAULT}/`, RSA = { name: 'RSA-OAEP', modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, EC = { name: 'ECDSA', namedCurve: 'P-256' }
-+const spki = async key => Buffer.from(await crypto.subtle.exportKey('spki', key)).toString('base64'), pem = async key => `-----BEGIN PUBLIC KEY-----\n${(await spki(key)).match(/.{1,64}/g).join('\n')}\n-----END PUBLIC KEY-----\n`, fp = async key => (await L.wholeOf(key)).slice(0, 23)
-+let reader, picture, bundle, conductor, tester, keeper, agents, folder
-+const pair = async (id, agent, name) => { const [e, s] = await Promise.all([crypto.subtle.generateKey(RSA, true, ['encrypt', 'decrypt']), crypto.subtle.generateKey(EC, true, ['sign', 'verify'])]); return { e, s, name, list: { id, agent, name, encrypt: await spki(e.publicKey), sign: await spki(s.publicKey) } } }
-+before(async () => {
-+    await M.start(); [reader, conductor, tester, keeper] = await Promise.all([pair('r', 'r', 'Made-up Reader'), pair('made-conductor', 'cl-1.made.conductor', 'The made-up conductor'), pair('made-tester', 'cl-1.made.tester', 'The made-up tester'), pair('made-keeper', 'cl-1.made.keeper', 'The made-up keeper')]); agents = [conductor, tester, keeper].map(a => a.list)
-+    bundle = { label: reader.name, encrypt: await pem(reader.e.publicKey), sign: await pem(reader.s.publicKey), fingerprint: await fp(reader.e.publicKey), signing_fingerprint: await fp(reader.s.publicKey) }
-+    picture = await T.drawSetup(U.text({ endpoint: HOST, vault: 'lryfuxhaazw6', token: 'made-up-append-token-0123456789abcdef', bundle }), M.WWW)
-+    const lib = path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(M.ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases', M.pin.release, 'tests/_lib.mjs'); (await import(lib)).loadVaultLibrary(); await send.vault.ready(); folder = await mkdtemp(path.join(tmpdir(), 'to-'))
-+})
-+after(async () => { if (folder) await rm(folder, { recursive: true, force: true }); await M.end() })
-+/** A visitor with Messages set up. list: the agents that the page may write to, or null for the page as it is built. */
-+async function visitor(list = agents, width = 1280) {
-+    const v = await M.visitor({ viewport: { width, height: 900 } }), { page } = v; v.posted = []; v.down = false; await readBy(v.context, bundle); if (list) await writeTo(v.context, list, 'made-keeper')
-+    await v.context.route(LANE, async r => { if (v.down) return r.fulfill({ status: 503, headers: { 'access-control-allow-origin': '*' }, body: '{}' }); v.posted.push(JSON.parse(r.request().postData()).payload); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
-+    await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
-+    v.write = async (words, to) => { if (to !== undefined) await page.selectOption('#fb-dest', to); const n = v.posted.length; await page.fill('#fb-text', words); await page.click('#fb-send'); for (let i = 0; i < 200 && v.posted.length === n; i++) await page.waitForTimeout(50); assert.equal(v.posted.length, n + 1); return v.posted.at(-1) }
-+    v.state = words => page.locator('.fb-message', { hasText: words }).locator('.fb-state strong').first().innerText()
-+    return v
-+}
-+const openAs = (a, payload, pinned, more = {}) => L.open({ send, payload, privateKey: a.e.privateKey, me: a.e.publicKey, pinned: new Set(pinned), ...more })
-+
-+test('as it is built there is no "To": the page writes to its one reader, and to nobody else', async () => {
-+    const v = await visitor(null); assert.ok(await v.page.locator('#fb-dest').isHidden()); const p = await v.write('Quince, made up'); assert.equal(Buffer.from(p, 'base64')[0], 1); assert.deepEqual((await load('website/assets/feedback/to.mjs')).AGENTS, []); assert.deepEqual(v.faults, []); await v.context.close?.()
-+})
-+
-+test('one line for the conductor: only the conductor opens it, and the answer, signed by the conductor, stands in Messages', async () => {
-+    const v = await visitor(), { page } = v, vault = await send.vault.createVault(send.vault.client({ endpoint: M.api.base, accessToken: M.api.token }), { name: 'made up' })
-+    // the way back, as it is today: the reader gives the read key of the vault, in a picture for this browser
-+    const first = await v.write('Quince, for the reader', ''); let old; try { await E.open({ send, payload: first, privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map() }) } catch (e) { old = await E.open({ send, payload: first, privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map([[e.signer, await crypto.subtle.importKey('spki', e.card, EC, true, ['verify'])]]) }) }
-+    const hex = vault.readKey.match(/[0-9a-f]{64}/)[0], C = globalThis.SGVaultCrypto ?? globalThis.window?.SGVaultCrypto, ref = async id => (await C.deriveReadOnlyCreds(id, hex)).refFileId, [mine, theirs] = await Promise.all([ref(A.VAULT), ref(vault.vaultId)])
-+    await v.context.route(u => u.href.startsWith(READ), async r => { const got = await fetch(`${M.api.base}/api/vault/read/${vault.vaultId}/${r.request().url().slice(READ.length).replace(mine, theirs)}`); await r.fulfill({ status: got.status, contentType: got.headers.get('content-type') ?? 'application/octet-stream', headers: { 'access-control-allow-origin': '*' }, body: Buffer.from(await got.arrayBuffer()) }) })
-+    await page.setInputFiles('#fb-gift', { name: 'answers.png', mimeType: 'image/png', buffer: await W.gift({ message: old, read: `${hex}:${A.VAULT}`, by: bundle.fingerprint }) }); await page.waitForSelector('#fb-refresh', { timeout: WAIT })
-+
-+    const payload = await v.write('The made-up quince is too dark', 'made-conductor'), o = await L.outside(payload), device = await page.evaluate(async () => { const { current } = await import('/assets/app/accounts.mjs'), d = await new Promise(ok => { const r = indexedDB.open(current().keys + '.feedback', 1); r.onsuccess = () => ok(r.result) }), k = await new Promise(ok => { const r = d.transaction('feedback').objectStore('feedback').get('signer'); r.onsuccess = () => ok(r.result) }), b = new Uint8Array(await crypto.subtle.digest('SHA-256', await crypto.subtle.exportKey('spki', k.publicKey))); return 'sha256:' + [...b].map(x => x.toString(16).padStart(2, '0')).join('') })
-+    assert.equal(o.tag, (await L.wholeOf(conductor.e.publicKey)).slice(7, 23)); assert.ok(!Buffer.from(payload, 'base64').toString('latin1').includes('quince')); assert.ok(o.size <= 4096)
-+    for (const other of [reader, tester, keeper]) await assert.rejects(openAs(other, payload, [device]), e => e.code === 'forOther')
-+    const r = await openAs(conductor, payload, [device]); assert.equal(r.text, 'The made-up quince is too dark'); assert.match(r.on, /^\/[^?#]*$/); assert.ok(r.answers); assert.equal(await v.state('too dark'), 'On the server')
-+
-+    // the keeper looks, and says that it arrived; the conductor answers; the tester tries to answer for the conductor
-+    const put = async files => { await send.vault.writeFiles(vault.vault, files); await send.vault.publish(vault.vault).catch(() => {}); await page.click('#fb-refresh'); await page.waitForFunction(() => !/Looking/.test(document.querySelector('#fb-way-says').textContent), null, { timeout: WAIT }) }, text = t => new TextEncoder().encode(t), name = () => crypto.randomUUID().replaceAll('-', '') + '.txt'
-+    const state = { f1: { sum: o.sum, agent: 'The made-up conductor', first: Date.now(), stands: 'here' } }, note = async (at, by = keeper) => ({ folder: A.AGENTS, name: A.ARRIVED, data: text(await L.say({ kind: 'arrived', body: Q.arrived(state, { now: at, next: at + 600_000 }), privateKey: by.s.privateKey })) }), now = Date.now()
-+    await put([await note(now)]); assert.equal(await v.state('too dark'), 'Arrived'); assert.match(await page.innerText('#fb-looks'), /are looked at again at about \d\d:\d\d/)
-+    await Q.receive(state, 'The made-up conductor', await L.say({ kind: 'receipt', body: { v: 1, sum: o.sum, found: 'opened', at: now }, privateKey: conductor.s.privateKey }), conductor.s.publicKey); await put([await note(now + 60_000)]); assert.equal(await v.state('too dark'), 'Opened by the made-up conductor')
-+    const answer = async (by, more = {}) => ({ folder: A.AGENTS, name: name(), data: text(await A.seal({ send, privateKey: by.s.privateKey, to: await A.publicFrom(r.answers), body: { v: 1, n: 1, at: Date.now(), to: device.slice(0, 23), re: [r.id], state: 'done', text: `Lighter now, says ${by.name}. <b>Look</b>`, ...more } })) })
-+    await put([await answer(tester)]); assert.equal(await page.locator('.fb-answer').count(), 0, 'one agent does not answer for another'); assert.match(await page.innerText('#fb-way-says'), /not shown/)
-+    const right = await answer(conductor); await put([right]); const said = page.locator('.fb-answer'); await said.waitFor({ timeout: WAIT }); assert.match(await said.innerText(), /The made-up conductor[\s\S]*Lighter now, says The made-up conductor\. <b>Look<\/b>[\s\S]*Done/); assert.equal(await v.state('too dark'), 'Done')
-+    await put([{ ...right, name: name() }]); assert.equal(await said.count(), 1, 'the same answer again counts once')
-+    // a second line, to an agent that does not know this browser: it says so, and the words come back with one press
-+    const two = await L.outside(await v.write('Medlar, made up', 'made-tester')); state.f2 = { sum: two.sum, agent: 'The made-up tester', first: now, stands: 'here' }; await Q.receive(state, 'The made-up tester', await L.say({ kind: 'receipt', body: { v: 1, sum: two.sum, found: 'unknown', at: now }, privateKey: tester.s.privateKey }), tester.s.publicKey)
-+    await put([await note(now + 120_000, tester)]); assert.equal(await v.state('Medlar'), 'On the server', 'a note counts only from the keeper'); await put([await note(now + 120_000)]); assert.equal(await v.state('Medlar'), 'The made-up tester does not know this browser yet')
-+    await page.selectOption('#fb-dest', ''); await page.click('.fb-anew'); assert.equal(await page.inputValue('#fb-text'), 'Medlar, made up'); assert.equal(await page.inputValue('#fb-dest'), 'made-tester')
-+    state.f1.stands = 'over'; await put([await note(now - 600_000)]); await go(page, '/feedback/'); await page.waitForSelector('.fb-answer', { timeout: WAIT }); assert.equal(await v.state('too dark'), 'Done'); assert.deepEqual(v.faults, [])
-+})
-+
-+test('the server does not take it: said, and sent again to the same agent with one press', async () => {
-+    const v = await visitor(), { page } = v; v.down = true; await page.selectOption('#fb-dest', 'made-tester'); await page.fill('#fb-text', 'Medlar, the second'); await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.match(await page.innerText('[data-state=failed]'), /did not take it \(503\)/); v.down = false
-+    await page.click('.fb-again'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); assert.equal(v.posted.length, 1); assert.equal((await L.outside(v.posted[0])).tag, (await L.wholeOf(tester.e.publicKey)).slice(7, 23))
-+})
-+
-+test('a picture does not go to an agent yet: said before anything is sent, and the choice stays from page to page', async () => {
-+    const v = await visitor(), { page } = v; await page.selectOption('#fb-dest', 'made-conductor'); assert.equal(await page.innerText('#fb-hint'), 'Only the made-up conductor can open it.'); await page.click('#fb-about summary'); assert.equal(await page.innerText('#fb-goes-to'), 'the made-up conductor'); assert.ok(await page.isHidden('#fb-add')); await page.selectOption('#fb-dest', ''); assert.equal(await page.innerText('#fb-goes-to'), 'Made-up Reader'); assert.ok(await page.isVisible('#fb-add'))
-+    const shot = Buffer.from(await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 64; c.height = 40; return c.toDataURL().split(',')[1] }), 'base64'); await page.setInputFiles('#fb-picture', { name: 'x.png', mimeType: 'image/png', buffer: shot }); await page.waitForSelector('#fb-pictures img', { timeout: WAIT }); await page.selectOption('#fb-dest', 'made-conductor'); assert.equal(await page.locator('#fb-pictures img').count(), 1, 'the picture that is there stays')
-+    await page.fill('#fb-text', 'Sorb, made up'); await page.click('#fb-send'); await M.says(page, '#fb-says', /Pictures cannot go to the made-up conductor yet\. To Made-up Reader they can\. Take it out/); assert.equal(v.posted.length, 0); assert.equal(await page.inputValue('#fb-text'), 'Sorb, made up')
-+    await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await page.inputValue('#fb-dest'), 'made-conductor'); assert.equal(await page.inputValue('#fb-text'), 'Sorb, made up'); assert.deepEqual(v.faults, [])
-+})
-+
-+test('a key in the list that is not the one of its fingerprint: nothing is sent', async () => {
-+    const v = await visitor([{ ...agents[0], key: 'sha256:' + '0'.repeat(64) }, agents[2]]), { page } = v; await page.selectOption('#fb-dest', 'made-conductor'); await page.fill('#fb-text', 'Bullace'); await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.match(await page.innerText('[data-state=failed]'), /is not the one that it has published/); assert.equal(v.posted.length, 0)
-+})
-+
-+test('the whole number of this browser is copied with one press', async () => {
-+    const v = await visitor(null), { page } = v; await v.context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {}); await page.click('#fb-about summary'); const short = await page.innerText('#fb-device'); await page.click('#fb-copy-device'); await page.waitForTimeout(300); const got = await page.evaluate(() => navigator.clipboard.readText()); assert.match(got, /^sha256:[0-9a-f]{64}$/); assert.ok(got.startsWith(short))
-+})
-+
-+const KEY = 'send.sgit.ai.review', review = page => page.evaluate(k => JSON.parse(localStorage.getItem(k)), KEY), at = (page, step, more = {}) => page.evaluate(([k, v]) => localStorage.setItem(k, JSON.stringify(v)), [KEY, { step, at: Date.now(), ...more }])
-+test('the band of a review: the step, what is begun stays with its step, "Good as it is", and "You said something" only once the server has it; as it is built the reader gets it, with the step and the agent', async () => {
-+    const v = await visitor(null), { page } = v; assert.ok(await page.isHidden('#fb-review')); await page.fill('#fb-text', 'Damson, of no step'); await at(page, 'file/1'); await go(page, '/feedback/?on=/send/'); await page.waitForSelector('#fb-review:not([hidden])', { timeout: WAIT })
-+    assert.match(await page.innerText('#fb-review'), /Review: Send a file\. Step 1 of 3[\s\S]*Choose the file[\s\S]*Read by Made-up Reader, who tells the Send developer\./); assert.ok(await page.isDisabled('#fb-step-back')); assert.equal(await page.locator('#fb-step-go').count(), 0); assert.equal(await page.inputValue('#fb-text'), '', 'the words of before wait outside of the review')
-+    await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], 'fine'); assert.equal(await page.getAttribute('#fb-step-fine', 'aria-pressed'), 'true'); await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], undefined)
-+    await page.fill('#fb-text', 'Damson, begun at one'); await page.click('#fb-step-next'); await page.waitForFunction(() => /Step 2 of 3/.test(document.querySelector('#fb-review').textContent)); assert.equal(await page.inputValue('#fb-text'), ''); await page.click('#fb-step-back'); assert.equal(await page.inputValue('#fb-text'), 'Damson, begun at one')
-+    v.down = true; await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.equal((await review(page)).said?.['file/1'], undefined, 'not said before the server has it'); v.down = false; await page.click('.fb-again'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); assert.equal((await review(page)).said['file/1'], 'said')
-+    let r; try { await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map() }) } catch (e) { r = await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map([[e.signer, await crypto.subtle.importKey('spki', e.card, EC, true, ['verify'])]]) }) }
-+    assert.equal(r.record.text, 'For: cl-1.send.dev\nReview: file/1 (Send a file: Choose the file)\n\nDamson, begun at one'); assert.match(await page.innerText('.fb-on'), /Review: Send a file, step 1\./)
-+    await page.click('#fb-review [aria-label="End the review"]'); assert.ok(await page.isHidden('#fb-review')); assert.equal(await page.inputValue('#fb-text'), 'Damson, of no step'); assert.equal((await review(page)).said['file/1'], 'said', 'what was said stays for the page Review'); assert.deepEqual(v.faults.filter(f => !/503/.test(f)), [])
-+})
-+test('a step that is not ours, broken, or from more than an hour ago shows no band', async () => {
-+    const v = await visitor(null), { page } = v
-+    for (const bad of [{ step: 'file/9' }, { step: '__proto__' }, { step: '<b>x</b>' }, { step: 'file/1', at: Date.now() - 3_700_000 }, { step: 'file/1', at: Date.now() + 9e6 }, { step: 'file/1', at: 'x' }]) { await page.evaluate(([k, b]) => localStorage.setItem(k, JSON.stringify({ at: Date.now(), ...b })), [KEY, bad]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), JSON.stringify(bad)) }
-+    for (const raw of ['{broken', '[]', 'null', '7']) { await page.evaluate(([k, b]) => localStorage.setItem(k, b), [KEY, raw]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), raw) } assert.deepEqual(v.faults, [])
-+})
-+test('beside a page: the next step on another page goes there, with the panel; with our agents to choose from, the one of the step is chosen, and gets the step as a field', async () => {
-+    const list = [{ ...conductor.list, id: 'send-developer', name: 'The Send developer' }, { ...tester.list, id: 'send-design', name: 'The Send designer' }, keeper.list], v = await visitor(list), { page } = v; await at(page, 'password/3'); await page.evaluate(() => localStorage.setItem('send.sgit.ai.messages-look', '{"open":true}')); await go(page, '/open/')
-+    const f = page.frameLocator('#fb-pane iframe'); await f.locator('#fb-review').waitFor({ timeout: WAIT }); assert.equal(await f.locator('#fb-dest').inputValue(), 'send-developer'); assert.match(await f.locator('#fb-step-who').innerText(), /Chosen for you/); assert.equal(await f.locator('.fb-who').count(), 0); for (const height of [900, 640]) { await page.setViewportSize({ width: 1280, height }); assert.ok(await f.locator('#fb-hint').evaluate(e => e.getBoundingClientRect().bottom <= document.getElementById('fb-about').getBoundingClientRect().top), `nothing lies over another at ${height}`) }
-+    await f.locator('#fb-dest').selectOption('send-design'); assert.equal(await f.locator('#fb-step-who').innerText(), 'You chose the Send designer. This part is made by the Send developer.'); await f.locator('#fb-dest').selectOption('send-developer')
-+    await f.locator('#fb-text').fill('Greengage, made up'); await f.locator('#fb-send').click(); for (let i = 0; i < 200 && !v.posted.length; i++) await page.waitForTimeout(50); const own = JSON.parse(await (async () => { const seen = await openAs(conductor, v.posted[0], []).catch(e => e.signer); return JSON.stringify(await openAs(conductor, v.posted[0], [seen])) })()); assert.equal(own.step, 'password/3'); assert.equal(own.text, 'Greengage, made up'); assert.equal(own.on, '/open/')
-+    await f.locator('#fb-step-next').click(); await page.waitForURL('**/secret/', { timeout: WAIT }); assert.equal((await review(page)).step, 'password/4'); assert.deepEqual(v.faults, [])
-+})
-diff --git a/tools/lane-watch.mjs b/tools/lane-watch.mjs
-new file mode 100644
-index 00000000..8d481fc4
---- /dev/null
-+++ b/tools/lane-watch.mjs
-@@ -0,0 +1,41 @@
-+#!/usr/bin/env node
-+/* lane-watch.mjs: is something new in the lane? (Issues__Send #963, #1040). It asks for the list, and for nothing else: it fetches, opens, moves and writes no message. It ends when something new
-+ * is there, which wakes the agent who started it; a quiet look costs that agent nothing.
-+ *
-+ *   node tools/lane-watch.mjs --state <file> --log <file> [--every 600] [--slow 3600] [--until <time in ms>] [--once]  < the lane as JSON { endpoint, vault, append_token, read_key }
-+ *
-+ * The lane comes on the standard input, from a pipe: never as an argument, never into a file, never printed. state: the SHA-256 of the names of the files that were there. log: one line for each look:
-+ * the time, how many wait, how many are new; or that it failed, with the number alone. The last line says when it last looked, so that a program that died is noticed.
-+ * --every: seconds between two looks until --until (while Dinis is active), --slow: after it. After a failure it waits twice as long each time, up to six hours. */
-+import { readFile, writeFile, appendFile, rename } from 'node:fs/promises'
-+import { createHash } from 'node:crypto'
-+import path from 'node:path'
-+const { call } = await import(path.join(import.meta.dirname, 'feedback.mjs')), LEAST = 600, MOST = 6 * 3600
-+const sha = t => createHash('sha256').update(t).digest('hex'), stamp = n => new Date(n).toISOString().slice(0, 19) + 'Z'
-+
-+/** One look. known: a Set of the SHA-256 of names. Gives { waiting, fresh, all }. */
-+export async function ask({ lane, known, fetchImpl = fetch }) {
-+    const all = []; let after = null
-+    for (let page = 0; page < 100; page++) { const r = await call(lane.endpoint, 'list', lane.vault, lane.read_key, { inbox: lane.append_token, limit: 100, folder: 'pending', ...(after ? { after_file_id: after } : {}) }, fetchImpl); for (const e of r.entries ?? []) all.push(sha(String(e.file_id))); if (!r.truncated || !r.entries?.length) break; after = r.entries.at(-1).file_id }
-+    return { waiting: all.length, fresh: all.filter(x => !known.has(x)).length, all }
-+}
-+/** How long to wait, in seconds: never less than ten minutes, whatever is asked. */
-+export const pause = ({ every, slow, until, now, failed }) => { const n = Math.max(LEAST, now < until ? every : slow); return failed ? Math.min(MOST, n * 2 ** Math.min(failed, 10)) : n }
-+/** Looks until something is new (or once). Gives { fresh, waiting }, or null after --once with nothing new. */
-+export async function watch({ lane, state, log, every = 600, slow = 3600, until = 0, once = false, fetchImpl = fetch, sleep = s => new Promise(ok => setTimeout(ok, s * 1000)), clock = Date.now }) {
-+    let known; try { known = new Set(JSON.parse(await readFile(state, 'utf8'))) } catch (e) { if (e.code !== 'ENOENT') throw new Error('the state cannot be read'); known = new Set() }
-+    for (let failed = 0; ;) {
-+        let r = null; try { r = await ask({ lane, known, fetchImpl }); failed = 0; await appendFile(log, `${stamp(clock())} waiting ${r.waiting} new ${r.fresh}\n`, { mode: 0o600 }) }
-+        catch (e) { failed++; await appendFile(log, `${stamp(clock())} failed ${/answered (\d{3})/.exec(e.message)?.[1] ?? 'no answer'}\n`, { mode: 0o600 }) }
-+        if (r) { await writeFile(state + '.new', JSON.stringify(r.all) + '\n', { mode: 0o600 }); await rename(state + '.new', state); if (r.fresh) return { fresh: r.fresh, waiting: r.waiting } }
-+        if (once) return null; await sleep(pause({ every, slow, until, now: clock(), failed }))
-+    }
-+}
-+if (import.meta.url === `file://${process.argv[1]}`) {
-+    const a = process.argv.slice(2), of = k => { const i = a.indexOf('--' + k); return i < 0 ? undefined : a[i + 1] }
-+    try {
-+        let raw = ''; for await (const c of process.stdin) raw += c; let lane; try { lane = JSON.parse(raw) } catch { throw new Error('the lane has to come on the standard input') } raw = ''
-+        if (!/^https:\/\//.test(lane?.endpoint) || !lane.vault || !lane.append_token || !lane.read_key || !of('state') || !of('log')) throw new Error('something is missing: see the top of this file')
-+        const r = await watch({ lane, state: of('state'), log: of('log'), every: Number(of('every')) || 600, slow: Number(of('slow')) || 3600, until: Number(of('until')) || 0, once: a.includes('--once') }); console.log(r ? `${r.fresh} new, ${r.waiting} waiting` : 'nothing new')
-+    } catch (e) { console.error(/^the |^something /.test(e.message) ? e.message : 'it stopped'); process.exit(1) }          // never the text of another error: it could repeat what the server said
-+}
-diff --git a/tools/lane.mjs b/tools/lane.mjs
-new file mode 100644
-index 00000000..e451b5d0
---- /dev/null
-+++ b/tools/lane.mjs
-@@ -0,0 +1,80 @@
-+#!/usr/bin/env node
-+/* lane.mjs: the tool for the common lane (Issues__Send #963): one agent empties it, and each other agent opens what is for it. The format is website/assets/feedback/lane.mjs.
-+ * It never prints a token, a key, a word of a message or an answer of the server. Messages of the earlier kinds (envelope.mjs) are counted and never touched.
-+ *
-+ *   look(...)                -> one look: { fresh, waiting, older, full }. fresh: closed messages that were not here at the last look, each for its agent, byte for byte
-+ *        take: true          moves to "processed" what has a receipt of its agent, what is for nobody, what is damaged, and what is here for 7 days. Without it nothing moves
-+ *   receive(state, agent, text, signKey) -> a receipt as it came, checked here with the published key of that agent. Only for a message that is for that agent
-+ *   arrived(state, { now, next })  -> the body of the note for the browser: how each message stands
-+ *
-+ *   openOnce({ file, ...open() })  -> for the agent: opens one message, and keeps its id in a file, so that the same one is refused also after a restart. Without the file on disk a replay passes
-+ *   split(payload) / gather(text)  -> a closed text as short lines, each with a check of its own, and back. gather() says which lines to ask for again; the whole SHA-256 comes last
-+ *   place(folder, fresh)           -> closed messages into a folder, each under a random name that says nothing
-+ *
-+ * state: { <file of the lane>: { sum, agent?, why?, size, first, stands, taken? } }: what stands outside, and nothing else. The caller keeps it between two looks.
-+ * There is no command line yet: how a closed message goes to its agent is not decided (the plan of #963). */
-+import path from 'node:path'
-+import { readFile, writeFile, rename, mkdir } from 'node:fs/promises'
-+import { createHash, randomBytes } from 'node:crypto'
-+const ROOT = path.resolve(import.meta.dirname, '..'), L = await import(path.join(ROOT, 'website/assets/feedback/lane.mjs')), { call } = await import(path.join(ROOT, 'tools/feedback.mjs'))
-+export const KEEP = 7 * 86_400_000, MOST = 1000
-+const minute = n => Math.floor(n / 60_000) * 60_000
-+
-+/** team: Map of whole fingerprint -> name. most: how many the lane holds; full is said at half of it (security). */
-+export async function look({ endpoint, vault, token, readKey, team, state, take = false, most = MOST, now = Date.now(), fetchImpl = fetch }) {
-+    const ids = [], ask = (what, body) => call(endpoint, what, vault, readKey, { inbox: token, ...body }, fetchImpl); let after = null
-+    for (let page = 0; page < 100; page++) { const r = await ask('list', { limit: 100, folder: 'pending', ...(after ? { after_file_id: after } : {}) }); for (const e of r.entries ?? []) ids.push(e.file_id); if (!r.truncated || !r.entries?.length) break; after = r.entries.at(-1).file_id }
-+    const fresh = []; let todo = ids.filter(f => !Object.hasOwn(state, f))
-+    for (let round = 0; round < 4 && todo.length; round++) {
-+        const later = []
-+        for (let i = 0; i < todo.length; i += 100) {
-+            const r = await ask('fetch', { file_ids: todo.slice(i, i + 100) }); later.push(...(r.deferred ?? []))
-+            for (const { file_id, content } of r.files ?? []) {
-+                const { forAgent: [one], nobody: [none] } = await L.sort([content], team)
-+                state[file_id] = one ? { sum: one.sum, agent: one.agent, size: one.size, first: now, stands: 'here' } : { ...none, first: now, stands: none.why === 'forNobody' ? 'nobody' : 'damaged' }
-+                if (one) fresh.push({ file: file_id, ...one })
-+            }
-+        }
-+        todo = later
-+    }
-+    if (take) {
-+        const done = ids.filter(f => { const s = state[f]; return s && s.why !== 'older' && s.why !== 'newer' && (s.stands !== 'here' || now - s.first >= KEEP) })
-+        for (let i = 0; i < done.length; i += 100) { const some = done.slice(i, i + 100); await ask('mark-processed', { file_ids: some }); for (const f of some) { state[f].taken = now; if (state[f].stands === 'here') state[f].stands = 'over' } }
-+    }
-+    return { fresh, waiting: ids.length, older: ids.filter(f => state[f]?.why === 'older').length, full: ids.length * 2 >= most }
-+}
-+export async function receive(state, agent, text, signKey) {
-+    const { sum, found } = await L.hear({ kind: 'receipt', text, signKey })
-+    const s = Object.values(state).find(s => s.sum === sum && s.agent); if (!s) throw new Error('no such message is here'); if (s.agent !== agent) throw new Error(`this message is for ${s.agent}`)
-+    s.stands = found === 'opened' || found === 'again' ? 'opened' : found === 'unknown' ? 'unknown' : 'damaged'
-+}
-+export const arrived = (state, { now, next }) => ({ v: 1, at: minute(now), next: minute(next), messages: [...new Map(Object.values(state).filter(s => s.sum).map(s => [s.sum, { sum: s.sum, stands: s.stands }])).values()].slice(-1000) })
-+
-+/** The ids are written before the message is given back: if the file cannot be kept, nothing is shown. A file that is there and cannot be read stops it, and is never begun anew. */
-+export async function openOnce({ file, ...rest }) {
-+    let ids = []; try { ids = JSON.parse(await readFile(file, 'utf8')) } catch (e) { if (e.code !== 'ENOENT') throw new Error('the list of messages seen before cannot be read: nothing was opened') }
-+    if (!Array.isArray(ids) || !ids.every(x => /^[0-9a-f]{32}$/.test(x))) throw new Error('the list of messages seen before is not in order: nothing was opened')
-+    const seen = new Set(ids), r = await L.open({ ...rest, seen }); await writeFile(file + '.new', JSON.stringify([...seen]) + '\n', { mode: 0o600 }); await rename(file + '.new', file)
-+    return r
-+}
-+
-+const WIDE = 64, sha = t => createHash('sha256').update(t).digest('hex'), LINE = /^(\d{1,4})\/(\d{1,4}) ([A-Za-z0-9+/=]{1,64}) ([0-9a-f]{8})$/
-+/** "3/43 <up to 64 letters> <8 hex>": the check covers the number, how many there are, and the letters. The last line is "sha256 <64 hex>" of the whole. */
-+export function split(payload) {
-+    if (typeof payload !== 'string' || !/^[A-Za-z0-9+/]+={0,2}$/.test(payload)) throw new TypeError('base64 only')
-+    const parts = payload.match(new RegExp(`.{1,${WIDE}}`, 'g')), n = parts.length; return [...parts.map((p, i) => `${i + 1}/${n} ${p} ${sha(`${i + 1}/${n} ${p}`).slice(0, 8)}`), `sha256 ${sha(payload)}`].join('\n')
-+}
-+/** text: all that came, also in several messages, in any order and with a line twice. Gives { payload }, or { again: [numbers] }, or { again: ['sha256'] }. */
-+export function gather(text) {
-+    const good = new Map(), sums = new Set(), counts = new Set()
-+    for (const raw of text.split('\n')) { const l = raw.trim(), m = LINE.exec(l), s = /^sha256 ([0-9a-f]{64})$/.exec(l); if (s) sums.add(s[1]); else if (m && sha(`${m[1]}/${m[2]} ${m[3]}`).startsWith(m[4])) { counts.add(+m[2]); good.set(+m[1], m[3]) } }
-+    if (counts.size > 1) throw new Error('lines of more than one closed text'); const n = [...counts][0]; if (!n) return { again: ['all'] }
-+    const again = Array.from({ length: n }, (_, i) => i + 1).filter(i => !good.has(i)); if (again.length) return { again }
-+    const payload = Array.from({ length: n }, (_, i) => good.get(i + 1)).join(''); return sums.has(sha(payload)) ? { payload } : { again: ['sha256'] }
-+}
-+
-+export async function place(folder, fresh) {
-+    await mkdir(folder, { recursive: true }); const names = []
-+    for (const { payload } of fresh) { await L.outside(payload); const name = `${randomBytes(16).toString('hex')}.txt`; await writeFile(path.join(folder, name), payload, { flag: 'wx' }); names.push(name) }
-+    return names
-+}
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index db50f965..0f34a4ee 100644
+index 55a24b27..91b57338 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
-@@ -301,6 +301,7 @@ class Site:
-             if page['meta'].get('agents'): return self.agents_page(page), []
+@@ -302,6 +302,7 @@ class Site:
              if page['meta'].get('prompt'): return self.prompt_page(page), []
              if page['meta'].get('people'): self.people_module(page)
+             if page['meta'].get('names'): self.names_module(page)
 +            if page['meta'].get('steps'): self.steps_module(page)
              if '<!-- designs -->' in page['body']: self.designs_page(page)
              if '<!-- prices -->' in page['body']: page['body'] = page['body'].replace('<!-- prices -->', self.prices_html())
              if '<!-- media -->' in page['body']: page['body'] = page['body'].replace('<!-- media -->', media.page(*media.load(self.root)))          # website/data/media.json (Issues__Send #501)
-@@ -380,6 +381,12 @@ class Site:
-         page['files'] = {'assets/app/people-to-add.js': '/* Made by tools/sitekit.py from website/data/people.json and agents.json: who /contacts/ offers. Public keys only. */\n'
-             f"export const PEOPLE = {json.dumps(people.shown(read('people.json')), indent=1, ensure_ascii=False)}\nexport const TESTS = {json.dumps(tests, indent=1, ensure_ascii=False)}\n"}
+@@ -386,6 +387,12 @@ class Site:
+         who = [p for p in json.loads((self.root / 'website' / 'data' / 'people.json').read_text(encoding='utf-8'))['people'] if p.get('agent')]
+         page['files'] = {'assets/feedback/names.js': '/* Made by tools/sitekit.py from website/data/people.json: the names of our agents, for Messages. */\n' f"export const NAMES = {json.dumps({p['agent'].split('@')[0]: p['name'] for p in who}, indent=1, ensure_ascii=False)}\n"}
  
 +    def steps_module(self, page):
 +        """The steps of /admin/review/ for Messages, as a module, because /feedback/ may reach only the lane and the answers (Issues__Send #1045). From review.json and people.json."""
 +        read = lambda name: json.loads((self.root / 'website' / 'data' / name).read_text(encoding='utf-8')); who = {p['id']: p for p in read('people.json')['people']}
 +        steps = {f"{w['id']}/{n}": {'workflow': w['title'], 'title': s['title'], 'page': s['page'], 'n': n, 'of': len(w['steps']), 'id': s['agent'], 'agent': who[s['agent']]['agent'].split('@')[0], 'name': who[s['agent']]['name']} for w in read('review.json')['workflows'] for n, s in enumerate(w['steps'], 1)}
-+        page['files'] = {'assets/feedback/review-steps.js': '/* Made by tools/sitekit.py from website/data/review.json and people.json: the steps of a review, for Messages. */\n' f"export const STEPS = {json.dumps(steps, indent=1, ensure_ascii=False)}\n"}
++        page['files'] = {**page.get('files', {}), 'assets/feedback/review-steps.js': '/* Made by tools/sitekit.py from website/data/review.json and people.json: the steps of a review, for Messages. */\n' f"export const STEPS = {json.dumps(steps, indent=1, ensure_ascii=False)}\n"}
 +
      def designs(self):
          """website/data/designs.json: the designs of the home page. One entry there is one design, everywhere."""
@@ -543,141 +114,11 @@ index 7dc73761..78b08ed5 100644
 +#feedback .btn[hidden] { display: none; }
 +/* where one chooses for whom, the head is left out beside a page: one row less */
 +.fb-in-drawer #feedback.fb-chat:not(:has(> .fb-who)) { grid-template-rows: auto minmax(9rem, 1fr) auto auto; }
-diff --git a/website/assets/feedback/lane.mjs b/website/assets/feedback/lane.mjs
-new file mode 100644
-index 00000000..0c929362
---- /dev/null
-+++ b/website/assets/feedback/lane.mjs
-@@ -0,0 +1,124 @@
-+/* lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963, #1045). Version 3 of envelope.mjs, and a file of its own: 1 and 2 stay as they are, and
-+ * an older reader says "made by a newer Send" to this one. Outside stands for which agent it is, as a tag of its key, and nothing else that we write. Everything else is
-+ * encrypted for that agent and signed by the browser. Whoever empties the lane needs outside() and no key.
-+ *
-+ *   record({ to, from, on, version, w, h, text, re, step, answers }) -> the record, with a fresh id and the time. to, from: the whole fingerprints (wholeOf)
-+ *   seal({ send, record, signer, to })                          -> the payload for the lane: base64 text. to: the agent's public RSA key
-+ *   outside(payload)                                            -> { v, tag, size, sum }: all that can be seen without a key. sum: the SHA-256 of the payload
-+ *   sort(payloads, team)                                        -> { forAgent: [{ agent, tag, size, sum, payload }], nobody: [{ why, tag?, size?, sum? }] }
-+ *   open({ send, payload, sum, privateKey, me, pinned, seen })  -> the record after every check, or a LaneError. Only then may anything of it be shown
-+ *   say({ kind, body, privateKey }) / hear({ kind, text, signKey }) -> a small signed note about a message, with none of its words: 'receipt', from the agent to who empties the lane;
-+ *                                                                  'arrived', from who empties the lane to the browser (#1040)
-+ *
-+ * Bytes: [3][8 tag][512 wrapped key][AES-GCM of: 64 signature, 65 public key of the signer, 4 length, the record as canonical JSON, zeros]. The whole is a power of two,
-+ * 1 KB to 64 KB, so its size says little of what is in it. The signature: ECDSA P-256 with SHA-256 over DOMAIN, the 9 bytes outside and the record's bytes.
-+ * The key of the signer comes along, and counts for nothing by itself: only its whole fingerprint in the list of pinned browsers does (security). */
-+import { EnvelopeError, SIGN, SAY, b64, unb64, canonical, encode, join, same } from './envelope.mjs'
-+export const V = 3, DOMAIN = 'send.sgit.ai lane v3\n', LEAST = 1024, MOST = 65_536, HAND = 8192          // HAND: the most that is handed on as a message to the session of an agent (security)
-+export const TIMES = { future: 2 * 86_400_000, past: 8 * 86_400_000 }          // the lane keeps a message for 7 days, and a day for the way
-+const P256 = { name: 'ECDSA', namedCurve: 'P-256' }, SIG = 64, POINT = 65, HEAD = 9, WHOLE = /^sha256:[0-9a-f]{64}$/, ID = /^[0-9a-f]{32}$/, TEXT = 20_000
-+const subtle = () => globalThis.crypto.subtle, hex = bytes => [...bytes].map(b => b.toString(16).padStart(2, '0')).join('')
-+const sha256 = async bytes => hex(new Uint8Array(await subtle().digest('SHA-256', bytes)))
-+const LINES = { ...SAY, older: 'This message is of an earlier kind: envelope.mjs opens it.', again: 'This message was here before.', copied: 'This is not the message that was handed on: a letter of it is wrong. Ask for it again.' }
-+export class LaneError extends EnvelopeError { constructor(code, more = {}) { super(code); this.message = LINES[code] ?? code; this.name = 'LaneError'; Object.assign(this, more) } }
-+const no = (code, more) => { throw new LaneError(code, more) }
-+
-+/** The whole fingerprint of a public key, of either kind: sha256: and the 64 hex of the SHA-256 of its SPKI. The tag is its first 16. */
-+export const wholeOf = async key => `sha256:${await sha256(await subtle().exportKey('spki', key))}`
-+export const tagOf = whole => whole.slice(7, 23)
-+
-+const line = (x, most) => typeof x === 'string' && x.length <= most && !/[\p{Cc}\p{Cf}\p{Co}\p{Cs}\u2028\u2029]/u.test(x), size = n => Number.isSafeInteger(n) && n >= 0 && n < 100_000
-+/** re: the question that this answers: { title, seen, item }, seen the SHA-256 of the file that stood on the page. The same check where it is made and where it is read. */
-+const about = re => !!re && typeof re === 'object' && !Array.isArray(re) && Object.keys(re).every(k => ['title', 'seen', 'item'].includes(k)) && line(re.title, 300) && !!re.title.trim() && /^[0-9a-f]{64}$/.test(re.seen) && /^(waiting|review) \d{1,3}$/.test(re.item)
-+/** step: the step of a workflow that is reviewed (#1045): its id in review.json and the number of the step, never free text from an address (security). */
-+const STEP = /^[a-z][a-z0-9-]{0,30}\/[1-9]\d?$/, FIELDS = ['v', 'id', 'at', 'for', 'from', 'on', 'version', 'w', 'h', 'text', 're', 'step', 'answers']
-+const good = r => !!r && typeof r === 'object' && !Array.isArray(r) && Object.keys(r).every(k => FIELDS.includes(k)) && r.v === V && ID.test(r.id) && Number.isSafeInteger(r.at) && WHOLE.test(r.for) && WHOLE.test(r.from)
-+    && line(r.on, 300) && r.on.startsWith('/') && !/[?#]/.test(r.on) && line(r.version, 40) && size(r.w) && size(r.h) && typeof r.text === 'string' && !!r.text.trim() && r.text.length <= TEXT
-+    && (!('re' in r) || about(r.re)) && (!('step' in r) || typeof r.step === 'string' && STEP.test(r.step)) && (!('answers' in r) || typeof r.answers === 'string' && /^[A-Za-z0-9+/]{700,800}={0,2}$/.test(r.answers))
-+
-+export function record({ to, from, on, version = '', w = 0, h = 0, text, re = null, step = null, answers = null, now = Date.now(), id = hex(globalThis.crypto.getRandomValues(new Uint8Array(16))) }) {
-+    const r = { v: V, id, at: Math.floor(now), for: to, from, on, version: String(version), w: Math.round(w), h: Math.round(h), text, ...(re ? { re } : {}), ...(step ? { step } : {}), ...(answers ? { answers } : {}) }
-+    if (!good(r)) throw new TypeError('record: a field is missing, too long or of another form')
-+    return r
-+}
-+
-+/** signer: { privateKey, publicKey } of this browser. The record has to be from that key and for that agent: a mistake of the page is found here, and not by the agent. */
-+export async function seal({ send, record: r, signer, to }) {
-+    if (!good(r)) throw new TypeError('record: not one of record()')
-+    if (r.from !== await wholeOf(signer.publicKey) || r.for !== await wholeOf(to)) throw new TypeError('record: from another key, or for another agent')
-+    const head = join(Uint8Array.of(V), await send.crypto.fingerprintBytes(to)), body = encode(canonical(r))
-+    const sig = new Uint8Array(await subtle().sign(SIGN, signer.privateKey, join(encode(DOMAIN), head, body))), point = new Uint8Array(await subtle().exportKey('raw', signer.publicKey))
-+    const around = HEAD + send.crypto.WRAPPED_BYTES + send.crypto.OVERHEAD, used = SIG + POINT + 4 + body.length; let step = LEAST; while (step < around + used) step *= 2
-+    if (step > MOST) no('big')
-+    const inner = new Uint8Array(step - around); inner.set(sig); inner.set(point, SIG); new DataView(inner.buffer).setUint32(SIG + POINT, body.length); inner.set(body, SIG + POINT + 4)
-+    const key = await send.crypto.generateKey(), raw = send.crypto.base64urlToBytes(await send.crypto.exportKey(key))
-+    return b64(join(head, await send.crypto.wrapBytes(to, raw), await send.crypto.encryptBytes(key, inner, join(encode(DOMAIN), head))))
-+}
-+
-+/** The bytes, once the size is right: looked at before anything is taken apart or opened. */
-+function bytesOf(payload) {
-+    if (typeof payload !== 'string') no('damaged'); if (payload.length > Math.ceil(MOST / 3) * 4) no('big')
-+    let bytes; try { bytes = unb64(payload) } catch { no('damaged') }
-+    if (!bytes.length) no('damaged')
-+    if (bytes[0] !== V) no(bytes[0] === 1 || bytes[0] === 2 ? 'older' : bytes[0] > V && bytes[0] < 32 ? 'newer' : 'damaged')
-+    if (bytes.length < LEAST || bytes.length > MOST || bytes.length & bytes.length - 1 || b64(bytes) !== payload) no('damaged')          // the last: one way to write one message, so that its sum is its name
-+    return bytes
-+}
-+export async function outside(payload) { const bytes = bytesOf(payload); return { v: V, tag: hex(bytes.subarray(1, HEAD)), size: bytes.length, sum: await sha256(encode(payload)) } }
-+
-+/** team: Map of the whole fingerprint of an agent's key -> its name, from the list that comes with the site. Two agents with one tag stop it: then nobody can say for whom a message is. */
-+export async function sort(payloads, team) {
-+    const tags = new Map(), forAgent = [], nobody = []
-+    for (const [whole, agent] of team) { if (!WHOLE.test(whole)) throw new TypeError(`${agent}: not a whole fingerprint`); const tag = tagOf(whole); if (tags.has(tag)) throw new Error(`${agent} and ${tags.get(tag)} have one tag`); tags.set(tag, agent) }
-+    for (const payload of payloads) {
-+        try { const o = await outside(payload), agent = tags.get(o.tag); if (agent) forAgent.push({ agent, tag: o.tag, size: o.size, sum: o.sum, payload }); else nobody.push({ why: 'forNobody', tag: o.tag, size: o.size, sum: o.sum }) }
-+        catch (e) { if (!(e instanceof LaneError)) throw e; nobody.push({ why: e.code }) }
-+    }
-+    return { forAgent, nobody }
-+}
-+
-+/** sum: what came beside the message when it was handed on; checked first. me: the agent's own public key. pinned: a Set of the whole fingerprints of the browsers that count.
-+ *  seen: a Set of the ids that were here before; the id is added only when all is right. An error carries the signer at most, never a word of the message. */
-+export async function open({ send, payload, sum = null, privateKey, me, pinned, seen = new Set(), now = Date.now() }) {
-+    if (sum !== null && typeof payload === 'string' && payload.length <= Math.ceil(MOST / 3) * 4 && await sha256(encode(payload)) !== sum) no('copied')
-+    const bytes = bytesOf(payload), W = send.crypto.WRAPPED_BYTES, head = bytes.subarray(0, HEAD)
-+    if (!same(head.subarray(1), await send.crypto.fingerprintBytes(me))) no('forOther')
-+    let inner; try {
-+        const raw = await send.crypto.unwrapBytes(privateKey, bytes.subarray(HEAD, HEAD + W)), key = await send.crypto.importKey(send.crypto.bytesToBase64url(raw), ['decrypt'], { extractable: false })
-+        inner = new Uint8Array(await send.crypto.decryptBytes(key, bytes.subarray(HEAD + W), join(encode(DOMAIN), head)))
-+    } catch { no('damaged') }
-+    const at = SIG + POINT + 4, long = new DataView(inner.buffer, inner.byteOffset, inner.byteLength).getUint32(SIG + POINT); if (long > inner.length - at || inner.subarray(at + long).some(x => x)) no('damaged')
-+    const body = inner.subarray(at, at + long), key = await subtle().importKey('raw', inner.subarray(SIG, SIG + POINT), P256, true, ['verify']).catch(() => no('unsigned')), signer = await wholeOf(key)
-+    if (!await subtle().verify(SIGN, key, inner.subarray(0, SIG), join(encode(DOMAIN), head, body)).catch(() => false)) no('unsigned')
-+    if (!pinned.has(signer)) no('unknown', { signer })
-+    let r, text; try { text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(body); r = JSON.parse(text) } catch { no('damaged', { signer }) }
-+    if (!good(r) || canonical(r) !== text || r.from !== signer) no('damaged', { signer })
-+    if (r.for !== await wholeOf(me)) no('forOther', { signer })
-+    if (r.at > now + TIMES.future || r.at < now - TIMES.past) no('time', { signer })
-+    if (seen.has(r.id)) no('again', { signer }); seen.add(r.id)
-+    return r
-+}
-+
-+const SUM = /^[0-9a-f]{64}$/, when = n => Number.isSafeInteger(n) && n > 0, only = (o, ...names) => !!o && typeof o === 'object' && !Array.isArray(o) && Object.keys(o).sort().join() === names.sort().join()
-+/** receipt: what the agent found: opened, or why not. arrived: at, and the next look, to the minute; each message by its sum, so the browser finds its own and nobody else learns a word:
-+ *  here (waits for its agent), opened, unknown (its agent does not know this browser), damaged, nobody (no such agent), over (nobody opened it in time). */
-+export const FOUND = ['opened', 'unknown', 'unsigned', 'damaged', 'forOther', 'time', 'again'], STANDS = ['here', 'opened', 'unknown', 'damaged', 'nobody', 'over']
-+const NOTES = {
-+    receipt: b => only(b, 'v', 'sum', 'found', 'at') && b.v === 1 && SUM.test(b.sum) && FOUND.includes(b.found) && when(b.at),
-+    arrived: b => only(b, 'v', 'at', 'next', 'messages') && b.v === 1 && when(b.at) && when(b.next) && b.at % 60_000 === 0 && b.next % 60_000 === 0 && b.next > b.at && Array.isArray(b.messages) && b.messages.length <= 1000
-+        && b.messages.every(m => only(m, 'sum', 'stands') && SUM.test(m.sum) && STANDS.includes(m.stands)) && new Set(b.messages.map(m => m.sum)).size === b.messages.length,
-+}
-+const noted = (kind, bytes) => join(encode(`send.sgit.ai lane note ${kind} v1\n`), bytes)
-+export async function say({ kind, body, privateKey }) {
-+    if (!Object.hasOwn(NOTES, kind) || !NOTES[kind](body)) throw new TypeError(`${kind}: not in its form`)
-+    const bytes = encode(canonical(body)); return `${b64(bytes)}.${b64(new Uint8Array(await subtle().sign(SIGN, privateKey, noted(kind, bytes))))}`
-+}
-+export async function hear({ kind, text, signKey }) {
-+    if (!Object.hasOwn(NOTES, kind)) throw new TypeError(kind); if (typeof text !== 'string' || text.length > 200_000) no('damaged')
-+    const parts = text.split('.'); if (parts.length !== 2) no('damaged')
-+    let bytes, sig; try { [bytes, sig] = parts.map(unb64) } catch { no('damaged') }
-+    if (!await subtle().verify(SIGN, signKey, sig, noted(kind, bytes)).catch(() => false)) no('unsigned')
-+    let b, plain; try { plain = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes); b = JSON.parse(plain) } catch { no('damaged') }
-+    if (!NOTES[kind](b) || canonical(b) !== plain) no('damaged')
-+    return b
-+}
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index b87f4a40..20df9ee0 100644
+index 4e07d94b..912c9772 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
-@@ -14,6 +14,8 @@ import * as U from './setup.mjs'
+@@ -15,6 +15,8 @@ import * as U from './setup.mjs'
  import * as E from './envelope.mjs'
  import { reachable } from './reachable.mjs'
  import * as A from './answers.mjs'
@@ -686,7 +127,7 @@ index b87f4a40..20df9ee0 100644
  import { asksForm, briefCard, saidWords } from './asks.mjs'
  
  const tell = what => window.parent.postMessage(what, location.origin)
-@@ -83,6 +85,8 @@ function pictureFor(d) {
+@@ -84,6 +86,8 @@ function pictureFor(d) {
  const plainly = e => /dynamically imported module|Importing a module script failed|error loading dynamically/i.test(e?.message ?? '') ? 'Send was renewed while this page was open. Load the page again: your words stay here.' : e.message
  /** What stands before the words, so that the signature covers it: for whom, to which question, and which file that question was read from. */
  const headOf = re => re ? [`For: ${re.to}`, re.title && `Answer to: ${re.title}`, re.seen && `In decisions.json with the SHA-256 ${re.seen}${re.item ? `, ${re.item}` : ''}`].filter(Boolean).join('\n') + '\n\n' : ''
@@ -695,7 +136,7 @@ index b87f4a40..20df9ee0 100644
  const forWords = re => `For ${re.to}${re.title ? `. Answer to: ${re.title}` : ''}`
  const keptOf = account => { try { return JSON.parse(account.storage.getItem(U.KEY)) } catch { return null } }
  
-@@ -145,7 +149,7 @@ async function memory(account) {
+@@ -146,7 +150,7 @@ async function memory(account) {
              const new_ = await opened(e.newValue)
              if (mine(OLD)) { const draft = has.draft; has = Object.assign(has, join(has, { sent: [], ...new_ }), { draft }); keepOld = false; memoryChanged(); save({}); return }
              const gone = new Set([...has.gone ?? [], ...new_.gone ?? []]), going = has.sent.filter(m => m.state === 'sending' && !new_.sent.some(x => x.id === m.id) && !gone.has(m.id)); has.sent = [...going, ...new_.sent.map(m => has.sent.find(x => x.id === m.id && x.state === 'sending') ?? m)]; has.gone = [...gone].slice(-GONE)
@@ -704,7 +145,7 @@ index b87f4a40..20df9ee0 100644
              has.picked = { ...has.picked, ...new_.picked }; has.said = { ...has.said, ...new_.said }; memoryChanged() } catch { /* of another key */ }
      })
      if (moved || ends) save({})          // joined from the old name, or opened with a key that ends: kept at once under the new name with one that stays, also when nobody writes (cl-1.send.qa)
-@@ -179,7 +183,11 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
+@@ -180,7 +184,11 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
  /** The conversation with the one who reads (issue 654): what one sent, each with what is known of it, and the box to write in. A message is
   *  { id, at, on, to, text, thumbs, sent, state: 'sending' | 'failed' | 'server', why, steps: [[words, at, more]] }; sent: how many of its parts the server has; went: how many of its pictures.
   *  The lane takes one picture with each message, so each one after the first goes in a part of its own. */
@@ -713,10 +154,10 @@ index b87f4a40..20df9ee0 100644
  const STATE = { sending: 'Sending\u2026', failed: 'Not sent. It is still here', server: 'On the server' }, ANSWERED = { read: 'Read', working: 'Working on it', needs: 'Needs you', done: 'Done', no: 'Not planned' }, ISSUES = 'https://github.com/SovereignWebsite/Issues__Send/issues/', EVERY = 20_000
 +/** How a message for one of our agents stands, as the one who empties the lane signed it (#1040). Never "Read": that a machine opened it is all that is known. */
 +const STANDS = { here: () => 'Arrived', opened: n => `Opened by ${n}`, unknown: (n, N) => `${N} does not know this browser yet`, damaged: () => 'It arrived damaged', nobody: () => 'This agent is gone', over: () => 'Nobody opened it in 7 days' }
- /** This persona has no Messages (#848). The button "Messages", and "Write to them" in Admin, stand in every persona of a browser where one has it; so say where it is, and that nothing was taken:
-  *  a press that seems to do nothing is worse than a no (Dinis, 31 December 2026, in a persona in Google Drive). */
- function notHere(account) {
-@@ -195,7 +203,7 @@ async function write(account) {
+ /** This persona has no Messages, and each persona has its own (#848; Dinis, 31 December 2026: "To each persona"). The button "Messages", and "Write to them" in Admin, stand in every persona of a browser
+  *  where one has it; so say with which one it is, and open it with one press. The words are of cl-1.send.design.
+  *  Beside a page it opens in a window of its own, as that persona: the page and its persona stay as they are. A window with nothing but this page changes over in place, but never from a persona that lives
+@@ -213,7 +221,7 @@ async function write(account) {
          const other = kept.to?.fingerprint && !READERS.some(r => r.key.startsWith(kept.to.fingerprint))
          return box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong', role: 'alert' }, other ? `${ONLY}, and this device is set up for another reader: ${kept.to.fingerprint}. So it sends nothing. Give the picture from ${READERS[0].name} again to change it.` : `What this device keeps to write to ${READERS[0].name} is damaged or was changed, so it sends nothing. Give the picture again.`), h('p', {}, 'What you wrote before is still kept in this browser.'))
      }
@@ -725,12 +166,13 @@ index b87f4a40..20df9ee0 100644
      const text = h('textarea', { id: 'fb-text', rows: '3', maxlength: String(E.LIMITS.text - 2500), placeholder: 'Write, or paste a picture', 'aria-label': 'Your message' }), says = h('p', { class: 'progress', role: 'status', id: 'fb-says' })
      const log = h('div', { id: 'fb-log', class: 'fb-log', role: 'log', 'aria-label': `What you wrote to ${who}`, tabindex: '0' }), whole = new Map(), shown = new Map()          // whole: the pictures of what is not sent yet, in this page only; shown: which details are open
      text.value = mem.has.draft; let soon = 0
-@@ -204,7 +212,26 @@ async function write(account) {
+@@ -222,8 +230,27 @@ async function write(account) {
      const draft = () => { clearTimeout(soon); return mem.save({ draft: text.value, pages: text.value || pictures.length ? pagesNow() : [] }) }
      const chip = h('p', { class: 'fb-for', id: 'fb-for', hidden: true })
      const drawFor = () => { const re = mem.has.re; chip.hidden = !re; chip.replaceChildren(...re ? [h('span', {}, forWords(re)), button('\u2715', () => { mem.save({ re: null }); drawFor(); text.focus() }, 'fb-link', { 'aria-label': `Not for ${re.to}` })] : []) }
--    if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } if (a.agent) return toAgent(a); if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; draft(); drawFor(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } })
-+    if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } if (a.agent) return toAgent(a); if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } })
+-    const forThem = a => { if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; draft(); drawFor(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } }
++    const forThem = a => { if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } }
+     if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } a.agent ? toAgent(a) : forThem(a) })
 +    /** For whom the next message is (#963): the one who reads, as always, or one of our agents, and then only that one can open it. Not there while the list of to.mjs is empty. */
 +    const chosen = () => agentOf(mem.has.dest), nameOf = m => agentOf(m.dest)?.name ?? m.name ?? 'This agent', toWhom = h('select', { id: 'fb-dest', onchange: () => { mem.save({ dest: toWhom.value || null }); drawTo() } }, h('option', { value: '' }, who), AGENTS.map(a => h('option', { value: a.id }, a.name)))
 +    const goesTo = h('strong', { id: 'fb-goes-to' }, who), hint = h('p', { class: 'muted', id: 'fb-hint' }), toRow = h('p', { class: 'fb-to', hidden: !AGENTS.length }, h('label', { for: 'fb-dest' }, 'To'), toWhom), cannot = a => `Pictures cannot go to ${inside(a.name)} yet. To ${who} they can.`
@@ -753,7 +195,7 @@ index b87f4a40..20df9ee0 100644
      text.addEventListener('input', () => { clearTimeout(soon); soon = setTimeout(draft, 300) }); addEventListener('visibilitychange', () => { if (document.hidden && text.value !== mem.has.draft) draft() })
      text.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); go.click() } })
      for (const m of mem.has.sent) if (m.state === 'sending') { m.state = 'failed'; m.why = 'The page was closed while it was on its way.' }
-@@ -217,7 +244,7 @@ async function write(account) {
+@@ -236,7 +263,7 @@ async function write(account) {
      /** One after another, and said at once: a large picture takes a moment, and a press that seems to do nothing is pressed again (Dinis, 29 December, #848). The same picture twice in a row is one picture. */
      let taking = Promise.resolve(), waiting = 0
      const wait = () => { let li = thumbs.querySelector('.fb-adding'); if (!waiting) return li?.remove(); if (!li) thumbs.append(li = h('li', { class: 'fb-adding', role: 'status' })); li.textContent = waiting === 1 ? 'Adding your picture\u2026' : `Adding ${waiting} pictures\u2026` }
@@ -762,7 +204,7 @@ index b87f4a40..20df9ee0 100644
      async function takeNow(files) {
          for (const f of files) {
              try {
-@@ -251,13 +278,13 @@ async function write(account) {
+@@ -270,13 +297,13 @@ async function write(account) {
      /** What happened to it, as it happened: the steps, or with "Everything" how each was done. Only what is known. */
      function details(m) {
          const deep = shown.get(m.id) === 'all', pick = (words, value) => h('button', { type: 'button', class: 'fb-pick', 'aria-pressed': String(shown.get(m.id) === value), onclick: () => { shown.set(m.id, value); draw(m.id) } }, words)
@@ -779,7 +221,7 @@ index b87f4a40..20df9ee0 100644
                  h('button', { type: 'button', class: 'fb-link', 'aria-expanded': String(open), onclick: () => { open ? shown.delete(m.id) : shown.set(m.id, 'steps'); draw(m.id) } }, open ? 'Hide details' : 'Details')),
              m.state === 'failed' && m.why ? h('p', { class: 'fb-why' }, m.why) : '',
              open ? [details(m), h('p', { class: 'fb-state' }, copyIt, m.state === 'sending' ? '' : button('Forget it here', () => { whole.delete(m.id); store?.drop(m.id); mem.save({ sent: mem.has.sent.filter(x => x !== m), gone: [...mem.has.gone ?? [], m.id].slice(-GONE) }); draw() }, 'fb-link'))] : '')
-@@ -278,10 +305,24 @@ async function write(account) {
+@@ -297,10 +324,24 @@ async function write(account) {
          const sealed = step(`Signing it with the key of this device, and encrypting it for ${who}`)
          const payload = await E.seal({ send, record: r, signer: me, to: setup.to, card: first ? new Uint8Array(await crypto.subtle.exportKey('spki', me.publicKey)) : null })          // the first message brings this device's key; the reader pins it after comparing
          done(sealed, `Signed: ECDSA P-256, SHA-256, ${device}. Encrypted: AES-256-GCM, its key with RSA-OAEP for ${setup.to.fingerprint}. ${Math.ceil(payload.length / 1024)} KB`)
@@ -805,7 +247,7 @@ index b87f4a40..20df9ee0 100644
      }
      /** A picture for one of our agents, from the box (#963): one message in the conversation, sent at once, the picture as it came (no fit()). One at a time. */
      let carrying = false
-@@ -298,10 +339,10 @@ async function write(account) {
+@@ -317,10 +358,10 @@ async function write(account) {
      async function post(m) {
          const images = whole.get(m.id) ?? (await Promise.all((m.thumbs ?? []).map((_, i) => store?.get(`${m.id}-${i}`).catch(() => null)))).filter(Boolean); m.state = 'sending'; m.why = ''; m.steps = (m.steps ?? []).filter(s => !s[3]); draw(); await mem.save({})
          try {
@@ -819,7 +261,7 @@ index b87f4a40..20df9ee0 100644
          } catch (e) { m.state = 'failed'; m.why = `${plainly(e)}${m.sent ? ' The words are there, and not all of the pictures.' : ''}`; const s = m.steps.at(-1); if (s && !s[1]) { s[1] = Date.now(); s[3] = true } }
          await mem.save({}); draw(shown.has(m.id) ? m.id : undefined)
      }
-@@ -310,7 +351,7 @@ async function write(account) {
+@@ -329,7 +370,7 @@ async function write(account) {
      /** One answer. All of it is text of the agent, shown as text; the page makes the links itself, and the words of a state are its own. */
      function reply(a) {
          const picked = mem.has.picked?.[a.ask?.id], tasks = a.tasks?.length ? h('ul', { class: 'fb-tasks' }, a.tasks.map(t => h('li', { 'data-state': t.state }, h('span', {}, t.text), ' ', h('small', {}, ANSWERED[t.state], t.issue ? [', ', h('a', { href: ISSUES + t.issue, target: '_blank', rel: 'noopener noreferrer' }, `#${t.issue}`)] : '', t.version ? `, ${t.version}` : '')))) : ''
@@ -828,7 +270,7 @@ index b87f4a40..20df9ee0 100644
              a.pictures?.length ? h('div', { class: 'fb-thumbs' }, a.pictures.map((p, i) => p.thumb ? seen(shownFrom('log', p.thumb), p.alt || `Picture ${i + 1} from ${who}`, () => store?.get(`answer-${a.n}-${i}`) ?? null) : h('p', { class: 'muted' }, 'A picture that did not come.'))) : '',
              a.ask ? h('fieldset', { class: 'fb-ask' }, h('legend', {}, a.ask.text), picked !== undefined ? h('p', {}, 'You chose: ', h('strong', {}, a.ask.choices[picked]), '.') : h('p', { class: 'row-actions' }, a.ask.choices.map((c, i) => button(c, () => choose(a, i), i ? 'secondary' : '')))) : '',
              a.brief ? briefCard(a.brief, a.brief.thumb && seen(shownFrom('log', a.brief.thumb), `Debrief ${a.brief.number}`, () => original(a)), () => original(a), at => view(a, at)) : '', a.asks || a.brief ? form(a) : ''),
-@@ -368,7 +409,7 @@ async function write(account) {
+@@ -387,7 +428,7 @@ async function write(account) {
      const cameBack = mem.has.sent.length > 0; let unfolded = false
      function drawWay() {
          const has = mem.has, asked = has.sent.some(m => m.wantsAnswers), looked = has.looked
@@ -837,7 +279,7 @@ index b87f4a40..20df9ee0 100644
          const inside = [h('p', {}, asked ? `You asked ${who} for answers. They give you a picture that opens only in this browser. Paste it or choose it here.` : `Answers can come here too. Ask ${who}, and you get a picture that opens only in this browser.`),
              h('p', { class: 'row-actions' }, asked ? '' : button('Ask for answers', async () => { const m = { id: newId(), at: Date.now(), on, pages: [on], to: setup.to.fingerprint, text: 'Please send your answers here.', wantsAnswers: true, thumbs: [], sent: 0, state: 'sending', steps: [] }; await mem.save({ sent: [m, ...mem.has.sent] }); drawWay(); post(m) }, '', { id: 'fb-ask-answers' }),
                  navigator.clipboard?.read ? button('Paste the picture', async () => { try { const got = await (await import('../app/clip.js')).copied(); got.files[0] ? takeGift(got.files[0]) : status(waySays, 'There is no picture to paste.', 'error') } catch { status(waySays, 'This browser did not let the page read what you copied. Choose the picture.', 'error') } }, 'secondary', { id: 'fb-paste-gift' }) : '', button('Choose the picture', () => gift.click(), 'secondary', { id: 'fb-choose-gift' })), gift, waySays]
-@@ -390,24 +431,49 @@ async function write(account) {
+@@ -409,24 +450,49 @@ async function write(account) {
                  const pictures = a.pictures && await Promise.all(a.pictures.map(async (p, i) => { try { const image = await A.openPicture(p, new Uint8Array(await send.vault.readFile(v, A.PICTURES, p.name + '.bin'))); await store?.put(`answer-${n}-${i}`, image); return { alt: p.alt, thumb: await small(image) } } catch { return { alt: p.alt } } }))
                  await mem.save({ ...more, answers: [...(mem.has.answers ?? []), { n, at: a.at, re, state: a.state, text: a.text, tasks: a.tasks, ask: a.ask, asks: a.asks, brief: a.brief && { ...a.brief, thumb: await original(a, v).then(small).catch(() => null) }, pictures }].slice(-200) }); fresh_++
              }
@@ -890,58 +332,17 @@ index b87f4a40..20df9ee0 100644
 -    memoryChanged = () => { draw(); drawWay() }; about(); drawFor(); drawPictures(); drawWay(); draw()
 +    addEventListener('storage', e => { if (e.key === R.KEY) atStep() }); addEventListener('pageshow', () => atStep())
 +    memoryChanged = () => { draw(); drawWay() }; about(); drawFor(); atStep(); drawPictures(); drawWay(); draw()
+     if (!drawer && NONCE.test(params.get('for') ?? '')) { const nonce = params.get('for'), line = new BroadcastChannel(CHANNEL); line.onmessage = e => { if (e.data?.answer !== nonce) return; line.close(); const a = e.data.about && asked(e.data.about); if (a && !a.agent) forThem(a) }; line.postMessage({ ask: nonce }); setTimeout(() => line.close(), 20_000); history.replaceState(null, '', `/feedback/?on=${encodeURIComponent(on)}`) }          // opened by notHere() of another persona: for whom, once
      check(true); setInterval(check, EVERY); addEventListener('visibilitychange', () => { if (!document.hidden) check() })
  }
- 
-diff --git a/website/assets/feedback/review.mjs b/website/assets/feedback/review.mjs
-new file mode 100644
-index 00000000..86b2b690
---- /dev/null
-+++ b/website/assets/feedback/review.mjs
-@@ -0,0 +1,15 @@
-+/* review.mjs: the band of Messages while somebody walks a workflow of /admin/review/ (Issues__Send #1045, drawn by cl-1.send.design). The page Review keeps { step, at, said } under KEY, and no word:
-+ * which step it is comes from there, and only by its id; title, page and agent come from review-steps.js, which the build makes from review.json. Here `said` is written: 'fine', or 'said' once the
-+ * server has a message. A step is good for an hour after the last thing that was done with it. */
-+import { STEPS } from './review-steps.js'
-+export const KEY = 'send.sgit.ai.review', HOUR = 3_600_000
-+const read = () => { try { const r = JSON.parse(localStorage.getItem(KEY)); return r && typeof r === 'object' && !Array.isArray(r) ? r : {} } catch { return {} } }, write = r => { try { localStorage.setItem(KEY, JSON.stringify(r)) } catch { /* the band goes, and the words stay */ } }
-+export const stepOf = id => typeof id === 'string' && Object.hasOwn(STEPS, id) ? { ...STEPS[id], step: id } : null
-+export const pathOf = s => s.page.split(/[?#]/)[0]
-+/** The step that is on now, or null. */
-+export const now = () => { const { step, at } = read(), s = stepOf(step); return s && at <= Date.now() + 60_000 && at > Date.now() - HOUR ? s : null }
-+export const how = id => { const s = read().said; return s && Object.hasOwn(s, id) ? s[id] : null }
-+export const say = (id, what) => { const r = read(), said = { ...r.said }; if (what) said[id] = what; else delete said[id]; write({ ...r, said, ...r.step === id ? { at: Date.now() } : {} }) }
-+export const to = id => write({ ...read(), step: id, at: Date.now() })
-+export const end = () => { const { step, at, ...r } = read(); write(r) }
-+export const beside = (s, by) => stepOf(`${s.step.split('/')[0]}/${s.n + by}`)
-diff --git a/website/assets/feedback/to.mjs b/website/assets/feedback/to.mjs
-new file mode 100644
-index 00000000..75b87180
---- /dev/null
-+++ b/website/assets/feedback/to.mjs
-@@ -0,0 +1,14 @@
-+/* to.mjs: our agents that a message can be for in the common lane (Issues__Send #963). Each stands here with both of its public keys and the whole SHA-256 of each, from the file that it has published
-+ * (site/keys/), never from the lane or from a picture. Empty until security and a release say so: then the page has no "To", and writes only to its one reader, as before.
-+ *   { id, agent, name, key, signs, encrypt, sign }: id and name as in website/data/people.json; key, signs: sha256: and 64 hex; encrypt, sign: the keys, SPKI in base64
-+ * OWNER: the id of the agent that empties the lane, who says what has arrived. On one line each: the tests put made-up agents in their place (tests/reader.mjs). */
-+export const AGENTS = []
-+export const OWNER = 'send-feedback'
-+export const agentOf = x => x ? AGENTS.find(a => a.id === x || a.agent === x) ?? null : null
-+const RSA = { name: 'RSA-OAEP', hash: 'SHA-256' }, P256 = { name: 'ECDSA', namedCurve: 'P-256' }, bytes = t => Uint8Array.from(atob(t), c => c.charCodeAt(0))
-+const whole = async spki => `sha256:${[...new Uint8Array(await crypto.subtle.digest('SHA-256', spki))].map(b => b.toString(16).padStart(2, '0')).join('')}`
-+/** The two keys, only when each is the one that its fingerprint names. */
-+export async function keysOf(a) {
-+    const [e, s] = [bytes(a.encrypt), bytes(a.sign)]; if (await whole(e) !== a.key || await whole(s) !== a.signs) throw new Error(`The key of ${a.name} is not the one that it has published. Nothing was sent.`)
-+    return { to: await crypto.subtle.importKey('spki', e, RSA, true, ['encrypt']), signKey: await crypto.subtle.importKey('spki', s, P256, true, ['verify']) }
-+}
 diff --git a/website/pages/feedback/index.html b/website/pages/feedback/index.html
-index 93639e99..6a8cce9c 100644
+index d61bbe0b..26a90806 100644
 --- a/website/pages/feedback/index.html
 +++ b/website/pages/feedback/index.html
-@@ -6,6 +6,7 @@ look: product
- policy: [feedback, answers]
+@@ -7,6 +7,7 @@ policy: [feedback, answers]
  api: yes
  pictures: own
+ names: yes
 +steps: yes
  head: <link rel="stylesheet" href="/assets/use-cases.css"><link rel="stylesheet" href="/assets/feedback/feedback.css">
  ---

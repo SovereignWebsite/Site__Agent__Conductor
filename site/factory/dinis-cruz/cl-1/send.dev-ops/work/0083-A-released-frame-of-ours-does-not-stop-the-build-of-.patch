@@ -1,0 +1,51 @@
+From 107aeb1c491fd74e251c820112bccdc194031a0e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:46:12 +0000
+Subject: [PATCH] A released frame of ours does not stop the build of a copy
+ that somebody else runs
+
+The frame of v0.2.74 is kept in website/frames/ already, and the one that is cut from the pages
+of a copy says whose copy it is, so the two are never the same and the build stopped (run
+52965830034, "own"). A copy now takes none of our kept frames along and gives none itself.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_own.mjs | 2 +-
+ tools/own.mjs      | 3 ++-
+ 2 files changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_own.mjs b/tests/test_own.mjs
+index ef20f153e..dd0f20063 100644
+--- a/tests/test_own.mjs
++++ b/tests/test_own.mjs
+@@ -28,7 +28,7 @@ test('it stops before it does anything when something is missing, and never writ
+ })
+ 
+ test('the copy is whole: its own domain, no counting, no Google and no free key of ours; and what we publish is as it was', () => {
+-    assert.ok(made.pages > 100); assert.equal(readFileSync(path.join(to, 'CNAME'), 'utf8').trim(), new URL(site).host); assert.deepEqual(readdirSync(dir), ['site'], 'nothing is left beside it')
++    assert.ok(made.pages > 100); assert.equal(readFileSync(path.join(to, 'CNAME'), 'utf8').trim(), new URL(site).host); assert.deepEqual(readdirSync(dir), ['site'], 'nothing is left beside it'); assert.ok(!existsSync(path.join(to, 'frame')), 'the bar and the foot for our other sites are not given by a copy, and a released one of ours does not stop it (run 52965830034)')
+     const code = readdirSync(path.join(to, 'r'), { recursive: true }).filter(f => /\.m?js$/.test(f)), of = end => code.filter(f => f.endsWith(end)).map(f => readFileSync(path.join(to, 'r', f), 'utf8')); for (const end of ['obs/config.js', 'obs/count-config.js']) { assert.ok(of(end).length, end); for (const t of of(end)) assert.match(t, /"enabled": false/) }
+     for (const t of of('app/prices.mjs')) assert.match(t, /PAY = ''/); for (const t of of('app/google-config.js')) assert.match(t, /clientId: ""[^]*apiKey: ""/); assert.doesNotMatch(readFileSync(path.join(to, 'settings/index.html'), 'utf8').match(/<main[^]*<\/main>/)[0], /send\.sgraph\.ai/); assert.equal(readFileSync(path.join(WWW, 'CNAME'), 'utf8').trim(), 'send.sgit.ai'); assert.ok(!readdirSync(ROOT).some(f => f.startsWith('.own-')))
+ })
+diff --git a/tools/own.mjs b/tools/own.mjs
+index 270d3ec82..25acbdf0f 100644
+--- a/tools/own.mjs
++++ b/tools/own.mjs
+@@ -56,10 +56,11 @@ export async function own({ site, server, to, client = '', key = '' }) {
+         const { qr } = await import(pathToFileURL(path.join(ROOT, 'website/static/api', JSON.parse(readFileSync(path.join(ROOT, 'tools/api.json'), 'utf8')).release, 'send/send-api.js'))), two = codes(site, qr.modules); if (!two) throw new Error(`${site} is too long for the QR code on a picture: at most about 30 letters after https://`)
+         const [open, secret] = two, drawn = at('website/assets/secret/drawn/address.mjs'), one = ({ address, ecc, rows }) => `{ address: '${address}', ecc: '${ecc}', rows: [${rows.join(', ')}] }`; let t = readFileSync(drawn, 'utf8').replace(/open: \{[^}]*\}/, () => `open: ${one(open)}`).replace(/secret: \{[^}]*\}/, () => `secret: ${one(secret)}`); t = t.replace('SIDE = 25, QUIET = 4, CELL = 8', `SIDE = ${open.size}, QUIET = 4, CELL = ${Math.floor(264 / (open.size + 8))}`); if (!t.includes(`SIDE = ${open.size},`)) throw new Error('address.mjs is not as this program knows it'); writeFileSync(drawn, t)
+         const cfg = JSON.parse(readFileSync(at('website/site.json'), 'utf8')); writeFileSync(at('website/site.json'), JSON.stringify({ ...cfg, host: site, cname: host, copy: { tool: TOOL.map(p => p.replace('index.html', '')) } }, null, 2)); writeFileSync(at('tools/release.json'), '{"keep": []}\n')
++        rmSync(at('website/frames'), { recursive: true, force: true })          // the bar and the foot that our other sites take (#941): each released one is kept for good, and those of a copy say whose copy it is, so they are never the same
+         const made = spawnSync('python3', [at('tools/build.py')], { cwd: work, encoding: 'utf8' }); if (made.status !== 0) throw new Error(`the build stopped: ${(made.stderr || made.stdout).trim().split('\n').slice(-3).join(' ')}`)
+         // nothing of the tool may still name our server, or our address where it is one
+         const left = files(at('www/r')).filter(f => /\.m?js$/.test(f) && !/\/(?:vendor|designs|obs|recorder|lang)\//.test(f)).flatMap(f => { const x = readFileSync(f, 'utf8'); return x.includes(SERVER) || moved(x, host) !== x ? [path.relative(at('www'), f)] : [] }); if (left.length) throw new Error(`these still name ours: ${left.slice(0, 5).join(', ')}`)
+-        renameSync(at('www'), to); return { to, site, server, pages: files(to).filter(f => f.endsWith('.html')).length }
++        rmSync(at('www/frame'), { recursive: true, force: true }); renameSync(at('www'), to); return { to, site, server, pages: files(to).filter(f => f.endsWith('.html')).length }
+     } finally { rmSync(work, { recursive: true, force: true }) }
+ }
+ 
+-- 
+2.43.0
+

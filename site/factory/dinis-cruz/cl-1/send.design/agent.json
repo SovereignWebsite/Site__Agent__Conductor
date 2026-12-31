@@ -24,11 +24,6 @@
  "state": "The page Review is drawn and waits for a yes; Messages is read every ten minutes",
  "waiting_on": [
   {
-   "what": "may the reading key of the lane go, encrypted, to cl-1.send.feedback",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T12:22Z"
-  },
-  {
    "what": "a yes to the page Review as drawn (1045)",
    "who": "Dinis Cruz",
    "since": "2026-12-31T11:48Z"
@@ -44,7 +39,7 @@
    "since": "2026-12-30T11:47Z"
   }
  ],
- "updated": "2026-12-31T12:24Z",
+ "updated": "2026-12-31T12:45Z",
  "done": [
   {
    "when": "2026-12-31T11:12Z",

@@ -2,9 +2,13 @@
 
 By cl-1.send.openrouter, account A, 2026-12-31T12:39Z, an AI agent. **A patch. Nothing is live, no real key was used, no model was asked.**
 
-[0001-api-v0.1.0-and-chat.patch](0001-api-v0.1.0-and-chat.patch) is for SovereignWebsite/Site__Platform__Openrouter, dev f5ce2b1. The tree is then f1a46f85bc2bc9ecbece4ddaca59ab40b383adf2, the patch has the SHA-256 dd34528bdf24eaa4082cc5b90c120db1524d15e5745d16d7e1be55c501498788. It takes the place of the chat page as a repository of its own (work/page).
+[0001-api-v0.1.0-and-chat.patch](0001-api-v0.1.0-and-chat.patch) is for SovereignWebsite/Site__Platform__Openrouter, dev f5ce2b1. The tree is then 80a362420a9197b9658b9426ebc3eb53b541010a, the patch has the SHA-256 7004036ed7a9d72da08dacad6682055a6e7e7616324eafe47b27d0e157cdb44f. It takes the place of the chat page as a repository of its own (work/page).
 
 ![Home, the API, and the chat on a computer and on a phone](pages.png)
+
+**2026-12-31T12:45Z, after cl-1.send.design:** clearer words on /chat/, what 100 short questions cost with each model, a fault that one sees with "Ask again", and a failed question that goes when it is asked again. The first form of this patch was dd34528b.
+
+![The models, a fault, and stopped](chat.png)
 
 ## What it brings
 - **/api/v0.1.0/** the modules in one folder, with a manifest of their hashes: the sign-in, the limit of a key, our list of models, asking, the look for secrets. openrouter.mjs and look.mjs are byte for byte those of cl-1.send.llm

@@ -1,4 +1,4 @@
-From 6867acb80d17577c3d28bec9c2c6f4a744733c8a Mon Sep 17 00:00:00 2001
+From 4f14be3f5761cb90027430c399bcba338c4e4052 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:38:22 +0000
 Subject: [PATCH] The API v0.1.0 with its versions, the chat page, and one
@@ -32,8 +32,8 @@ Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
  site/api/v0.1.0/signin.mjs         | 31 ++++++++++
  site/assets/css/a3199d47.css       | 38 ++++++++++++
  site/chat/back/index.html          | 34 ++++++++++
- site/chat/chat.css                 | 13 ++++
- site/chat/chat.mjs                 | 93 ++++++++++++++++++++++++++++
+ site/chat/chat.css                 | 14 +++++
+ site/chat/chat.mjs                 | 95 ++++++++++++++++++++++++++++
  site/chat/index.html               | 37 +++++++++++
  site/index.html                    | 43 +------------
  site/policy/index.html             |  1 +
@@ -41,7 +41,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
  tests/chat.test.mjs                | 94 ++++++++++++++++++++++++++++
  tests/gate.test.mjs                | 41 +++++++++++++
  tools/release.mjs                  | 22 +++++++
- 33 files changed, 739 insertions(+), 160 deletions(-)
+ 33 files changed, 742 insertions(+), 160 deletions(-)
  create mode 100644 package.json
  create mode 100644 site/api/index.html
  create mode 100644 site/api/latest/back.mjs
@@ -753,10 +753,10 @@ index 0000000..57781e6
 +</html>
 diff --git a/site/chat/chat.css b/site/chat/chat.css
 new file mode 100644
-index 0000000..1d1e7c9
+index 0000000..fa43b7d
 --- /dev/null
 +++ b/site/chat/chat.css
-@@ -0,0 +1,13 @@
+@@ -0,0 +1,14 @@
 +:root{color-scheme:light dark;--bg:#fbfaf8;--card:#fff;--fg:#1c1b19;--low:#5b5954;--line:#d9d6cf;--act:#0b5cad;--on:#fff}
 +@media (prefers-color-scheme:dark){:root{--bg:#151514;--card:#1e1e1c;--fg:#eeece7;--low:#aeaba4;--line:#3a3935;--act:#7ab8ff;--on:#10151b}}
 +*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.06rem/1.55 system-ui,sans-serif}main,body>footer{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 1rem}
@@ -770,12 +770,13 @@ index 0000000..1d1e7c9
 +.model{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;margin:0;padding:.6rem 0;border-bottom:1px solid var(--line);cursor:pointer}.model input{width:1.3rem;min-height:1.3rem;flex:none;margin:.15rem 0 0}.model span,.model small{display:block}.model small{color:var(--low);font-size:.9rem}#pick .box{margin:0}
 +#line{margin-bottom:1rem}@media (max-width:30rem){.row:has(>.plain:last-child){flex-wrap:nowrap}.row>p+.plain{flex:none;overflow-wrap:normal;border:0;padding:.4rem 0;text-decoration:underline}.row>p{flex-basis:auto}}
 +h2{font-size:1.15rem;margin:1.4rem 0 .4rem}code{overflow-wrap:anywhere;font-size:.92em}
++article .fault{border-left:4px solid var(--act);padding-left:.7rem}article .fault::before{content:"! ";font-weight:700}
 diff --git a/site/chat/chat.mjs b/site/chat/chat.mjs
 new file mode 100644
-index 0000000..8e7edcd
+index 0000000..432e571
 --- /dev/null
 +++ b/site/chat/chat.mjs
-@@ -0,0 +1,93 @@
+@@ -0,0 +1,95 @@
 +/* chat.mjs: sign in at OpenRouter, choose a model, ask. No server of ours, no storage, no script of others.
 + *
 + * The key is in `key` below and nowhere else: not in an element, an address, a storage or a log. It goes with Disconnect, and with the page.
@@ -807,7 +808,7 @@ index 0000000..8e7edcd
 +        return door.replaceChildren(el('div', { className: 'row' }, el('p', {}, el('strong', { textContent: 'Signed in. ' }), `Left on this key: ${unsure ? 'at most ' : ''}${money(left ?? info.limit)} of ${money(info.limit)}. It ends ${new Date(info.ends).toLocaleString('en-GB', { dateStyle: 'long', timeStyle: 'short' })}.`), button('Disconnect', () => { const at = manage; forget(); drawDoor([gone(at)]); drawFoot(); door.querySelector('button').focus() }, 'plain')))
 +    }
 +    door.replaceChildren(...after, p('You pay, from your own credit at OpenRouter. Nothing is paid to us.'),
-+        p(`OpenRouter makes a key for this page. We ask for a limit of $${LIMIT} and an end after one day. You can change both in their window. A key with no limit or no end is not taken here.`),
++        p(`OpenRouter makes a key for this page. We ask for a limit of $${LIMIT} and an end after one day. You can change both in their window. This page takes only a key that has a limit and an end.`),
 +        el('div', { className: 'row' }, button('Sign in with OpenRouter', enter, 'main')), p('The key stays in the memory of this page. When you close or reload the page it is gone, and you sign in again.', 'small'))
 +}
 +const gone = at => { const b = el('div', { className: 'box' }, p('This page has forgotten the key. It still exists at OpenRouter until it ends.')); if (at) b.append(el('p', {}, away('End it now at OpenRouter', at))); return b }
@@ -824,14 +825,16 @@ index 0000000..8e7edcd
 +
 +// --- the models ------------------------------------------------------------------
 +const same = (a, b) => a.id === b.id && a.at === b.at, prices = o => `${million(o.price.prompt)} in, ${million(o.price.completion)} out`
++/** 100 questions of 100 words with answers of 200, at four tokens for three words. */
++const hundred = o => { const c = 100 * 100 * 4 / 3 * (o.price.prompt + 2 * o.price.completion) * 100; return c < 1 ? 'less than 1 cent' : `about ${c < 10 ? Math.ceil(c) : Math.round(c / 5) * 5} cent${Math.ceil(c) === 1 ? '' : 's'}` }
 +async function load() { list = await offers(); read = Date.now() }
 +/** One line with the model that is chosen, or with `change` all that we offer. */
 +function drawPick(change = false) {
 +    if (!list.length) return pick.replaceChildren(p('None of our models has a provider that keeps nothing just now, by the list of OpenRouter. So no question can be asked.'), button('Read the list again', start))
 +    if (model && !change) return pick.replaceChildren(el('div', { className: 'box row' }, el('p', { id: 'chosen' }, el('strong', { textContent: model.name }), `, run by ${model.who}. ${prices(model)}, for a million tokens.`), button('Change', () => { if (busy) return; drawPick(true); pick.querySelector('input:checked, input').focus() }, 'plain')))
 +    const take = () => { model = list[Number(pick.querySelector('input:checked')?.value ?? 0)]; drawPick(); drawFoot(); (foot.querySelector('textarea') ?? pick.querySelector('button')).focus() }
-+    pick.replaceChildren(el('fieldset', {}, el('legend', { textContent: 'Which model?' }), ...list.map((o, n) => el('label', { className: 'model' }, el('input', { type: 'radio', name: 'model', value: String(n), checked: !!model && same(o, model) }), el('span', {}, el('strong', { textContent: o.name }), el('span', { textContent: o.why }), el('small', { textContent: `Made by ${o.maker}, run by ${o.who} · ${prices(o)}` })))),
-+        p('We chose these. Each is run by a company that keeps nothing of what you ask, by the public list of OpenRouter. Prices are for a million tokens.', 'small'), button('Use this one', take, 'main')))
++    pick.replaceChildren(el('fieldset', {}, el('legend', { textContent: 'Which model?' }), ...list.map((o, n) => el('label', { className: 'model' }, el('input', { type: 'radio', name: 'model', value: String(n), checked: !!model && same(o, model) }), el('span', {}, el('strong', { textContent: o.name }), el('span', { textContent: o.why }), el('span', { textContent: `100 short questions cost ${hundred(o)}.` }), el('small', { textContent: `${o.maker === o.who ? `Made and run by ${o.who}` : `Made by ${o.maker}, run by ${o.who}`} · ${prices(o)}` })))),
++        p('We chose these. Each is run by a company that keeps nothing of what you ask, by the public list of OpenRouter. A short question here has 100 words, and its answer 200. A model that thinks before it answers costs more. The small prices are for a million tokens.', 'small'), button('Use this one', take, 'main')))
 +}
 +async function start() { pick.replaceChildren(p('Reading prices from OpenRouter…')); try { await load(); model = list.find(o => model && same(o, model)) ?? list[0] ?? null; drawPick(); drawFoot() } catch (e) { pick.replaceChildren(p(says(e)), button('Read the list again', start)) } }
 +
@@ -842,7 +845,7 @@ index 0000000..8e7edcd
 +function drawFoot() {
 +    const before = foot.querySelector('textarea')?.value ?? ''; if (!key || !model) return foot.replaceChildren(p(key ? 'Without a model no question can be asked.' : 'Sign in, and then you can ask.', 'small'))
 +    const box = el('textarea', { id: 'ask', rows: 3, value: before, oninput: () => cost(), onkeydown: e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!busy) send() } } }), go = button('Ask', () => busy ? busy.abort() : send(), 'main'), about = p('', 'small'); about.id = 'most'; go.id = 'go'; if (busy) go.textContent = 'Stop'
-+    const cost = () => { about.textContent = `At the most this question costs ${cents(most(box.value))}.${turns.length ? ' The chat above goes along again.' : ''}` }; cost()
++    const cost = () => { about.textContent = `This question costs ${cents(most(box.value))} at most.${turns.length ? ' The chat above is sent again with each question, so a long chat costs more.' : ''}` }; cost()
 +    const line = p(`What you write goes to OpenRouter and to ${model.who}, which runs this model. Never write a password, a key or somebody's private details.`); line.id = 'line'; box.setAttribute('aria-describedby', 'line most')
 +    foot.replaceChildren(line, el('label', { htmlFor: 'ask', textContent: 'Your question' }), box, el('div', { className: 'row' }, go, ...turns.length ? [button('New chat', () => { if (busy) return; turns = []; log.replaceChildren(); drawFoot(); foot.querySelector('textarea').focus() }, 'plain')] : [], about))
 +}
@@ -852,13 +855,13 @@ index 0000000..8e7edcd
 +    busy = new AbortController(); const mine = busy, answer = p('', 'text'), low = p('', 'small'), turn = el('article', {}, p(asked, 'asked'), answer, low); tell('')
 +    let sent = false; try {
 +        if (Date.now() - read > OLD) { await load(); if (!list.some(o => same(o, with_))) { model = list[0] ?? null; drawPick(); return tell(`${with_.who} is not on the list any more as one that keeps nothing. The question was not sent.`) } } if (mine.signal.aborted || !key) return
-+        log.append(turn); box.value = ''; foot.querySelector('#go').textContent = 'Stop'; low.textContent = 'Waiting for the answer…'; turn.scrollIntoView({ block: 'nearest' }); sent = true
++        for (const t of log.querySelectorAll('article')) if (t.dataset.failed === asked) t.remove(); log.append(turn); box.value = ''; foot.querySelector('#go').textContent = 'Stop'; low.textContent = 'Waiting for the answer…'; turn.scrollIntoView({ block: 'nearest' }); sent = true
 +        const a = await chat({ key, model: with_.id, messages: [...history(), { role: 'user', content: asked }], maxTokens: LONG, signal: mine.signal, more: { provider: { only: [with_.at], data_collection: 'deny', zdr: true } }, onText: (_, all) => { answer.textContent = all; low.textContent = '' } })
 +        if (key) { spent += a.cost?.usd ?? 0; unsure ||= !a.cost } const paid = a.cost ? `Cost: ${money(a.cost.usd)}.` : 'What it cost is not known.'
-+        low.textContent = `${with_.name}, ${with_.who}. ${paid}${a.stopped ? ' You stopped it. Some providers go on, and charge for the whole answer.' : a.fault ? ` ${says(a.fault)}` : a.finish === 'length' ? ' It was cut here, because it is long.' : !a.text ? ' No words came.' : ''}`
++        low.textContent = a.stopped ? `You stopped this. ${a.cost ? paid : 'We do not know what it cost: some providers finish the answer and charge for it.'}` : `${with_.name}, ${with_.who}. ${paid}${a.fault ? ` ${says(a.fault)}` : a.finish === 'length' ? ' It was cut here, because it is long.' : !a.text ? ' No words came.' : ''}`
 +        if (a.text) turns.push({ asked, text: a.text })
 +    } catch (e) {
-+        if (key) { spent += e?.cost?.usd ?? 0; if (sent && !e?.cost && ['late', 'cut', 'answer', 'down'].includes(e?.code)) unsure = true } if (sent) { low.textContent = says(e); answer.remove(); box.value ||= asked } else tell(says(e)); if (e?.code === 'key' && key) { const at = manage; forget(); drawDoor([gone(at)]) }
++        if (key) { spent += e?.cost?.usd ?? 0; if (sent && !e?.cost && ['late', 'cut', 'answer', 'down'].includes(e?.code)) unsure = true } if (sent) { low.className = 'fault'; low.textContent = says(e); answer.remove(); turn.dataset.failed = asked; if (e?.code !== 'key') turn.append(button('Ask again', () => { const b = foot.querySelector('textarea'); if (busy || !b) return; b.value = asked; send() }, 'plain')); box.value ||= asked } else tell(says(e)); if (e?.code === 'key' && key) { const at = manage; forget(); drawDoor([gone(at)]) }
 +    } finally { if (busy === mine) busy = null; if (key) drawDoor(); drawFoot(); if (key && sent) foot.querySelector('textarea')?.focus({ preventScroll: true }) }
 +}
 +
@@ -1054,7 +1057,7 @@ index c0ed53c..dd6ea8b 100644
  <a class="skip" href="#main">Skip to content</a>
 diff --git a/tests/chat.test.mjs b/tests/chat.test.mjs
 new file mode 100644
-index 0000000..c4d0025
+index 0000000..3f8478a
 --- /dev/null
 +++ b/tests/chat.test.mjs
 @@ -0,0 +1,94 @@
@@ -1106,7 +1109,7 @@ index 0000000..c4d0025
 +test('sign in, ask, and ask again: what goes out, to whom, and what it cost', async () => {
 +    const v = await open({ answers: [words('Hello.', 0.25), words('Again.', 0.5)] }); await v.ready(); const q = new URL(v.asked.find(a => a.url.includes('/auth?')).url).searchParams
 +    assert.deepEqual([q.get('limit'), q.get('expiration'), q.get('callback_url'), q.get('code_challenge_method')], ['1', '1-day', `${HERE}/chat/back/`, 'S256']); const x = v.asked.find(a => a.url.endsWith('/auth/keys')).body; assert.equal(createHash('sha256').update(x.code_verifier).digest('base64url'), q.get('code_challenge'))
-+    assert.match(await v.page.locator('#line').innerText(), new RegExp(`goes to OpenRouter and to ${ONE.who}, which runs this model\\. Never write a password`)); assert.match(await v.page.locator('#most').innerText(), /^At the most this question costs about 2 cents\./); assert.equal(v.chats().length, 0)
++    assert.match(await v.page.locator('#line').innerText(), new RegExp(`goes to OpenRouter and to ${ONE.who}, which runs this model\\. Never write a password`)); assert.match(await v.page.locator('#most').innerText(), /^This question costs about 2 cents at most\./); assert.equal(v.chats().length, 0)
 +    await v.ask('first?'); await v.done(1); assert.match(await v.text(), new RegExp(`first\\?\\s+Hello\\.\\s+${ONE.name}, ${ONE.who}\\. Cost: \\$0\\.25\\.`)); assert.match(await v.page.locator('#door').innerText(), /\$0\.75 of \$1\.00/); await v.ask('second?'); await v.done(2)
 +    const [a, b] = v.chats().map(c => c.body); assert.deepEqual(a.provider, { only: [ONE.at], data_collection: 'deny', zdr: true }); assert.equal(a.model, ONE.id); assert.equal(a.max_tokens, 4000); assert.deepEqual(a.messages, [{ role: 'user', content: 'first?' }]); assert.deepEqual(b.messages.map(m => m.content), ['first?', 'Hello.', 'second?'])
 +    assert.match(await v.page.locator('#door').innerText(), /\$0\.25 of/); assert.deepEqual([...new Set(v.asked.map(a => new URL(a.url).origin))], ['https://openrouter.ai']); await v.page.getByRole('button', { name: 'New chat' }).click(); await v.ask('third?'); await v.done(1); assert.equal(v.chats()[2].body.messages.length, 1); assert.deepEqual(v.faults, []); await v.end()
@@ -1129,9 +1132,9 @@ index 0000000..c4d0025
 +    assert.deepEqual(await v.page.evaluate(() => [document.querySelectorAll('img, iframe, form, article a, #pick a').length, globalThis.x]), [0, undefined]); assert.deepEqual(v.faults, []); await v.end()
 +})
 +test('Stop, faults, a cut answer and a key that ended are said, and a question that failed is not lost', async () => {
-+    const s = await open({ answers: ['wait'] }); await s.ready(); await s.ask('long?'); await s.page.getByRole('button', { name: 'Stop' }).click(); await s.done(1); assert.match(await s.text(), /What it cost is not known\. You stopped it/); assert.match(await s.page.locator('#door').innerText(), /at most/); await s.end()
++    const s = await open({ answers: ['wait'] }); await s.ready(); await s.ask('long?'); await s.page.getByRole('button', { name: 'Stop' }).click(); await s.done(1); assert.match(await s.text(), /You stopped this\. We do not know what it cost/); assert.match(await s.page.locator('#door').innerText(), /at most/); await s.end()
 +    const c = await open({ answers: [words('half', 0.01, 'length'), 429, 402, 401] }); await c.ready(); await c.ask('a?'); await c.done(1); assert.match(await c.text(), /It was cut here/)
-+    await c.ask('b?'); await c.done(2); assert.match(await c.text(), /Too many questions/); assert.equal(await c.page.locator('#ask').inputValue(), 'b?'); await c.ask('c?'); await c.done(3); assert.match(await c.text(), /limit of this key is used/); assert.deepEqual(c.chats()[2].body.messages.map(m => m.content), ['a?', 'half', 'c?'])
++    await c.ask('b?'); await c.done(2); assert.match(await c.text(), /Too many questions/); assert.equal(await c.page.locator('#ask').inputValue(), 'b?'); await c.page.getByRole('button', { name: 'Ask again' }).click(); await c.page.getByText('limit of this key is used').waitFor(); await c.done(2); assert.ok(!(await c.text()).includes('Too many')); await c.page.locator('#ask').fill(''); assert.deepEqual(c.chats()[2].body.messages.map(m => m.content), ['a?', 'half', 'b?'])
 +    await c.ask('d?'); await c.page.getByText('This page has forgotten the key').waitFor(); assert.ok(!(await everywhere(c.page)).includes(KEY)); assert.deepEqual(c.faults, []); await c.end()
 +})
 +test('an old list is read again before a question, and a provider that is gone gets none', async () => {
@@ -1143,7 +1146,7 @@ index 0000000..c4d0025
 +    for (const scheme of ['light', 'dark']) for (const width of [320, 390]) { const v = await open({ width, scheme, answers: [words('w'.repeat(300))] }); await v.ready(); await v.ask('x?'); await v.done(1); for (const size of ['', '200%']) { await v.page.evaluate(s => { document.documentElement.style.setProperty('font-size', s) }, size); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${scheme} ${width} ${size}`); if (!size) assert.ok(await v.page.evaluate(() => [...document.querySelectorAll('button')].every(b => b.getBoundingClientRect().height < 50)), 'no button breaks its word') } await v.end() }
 +})
 +test('another model: who gets the question changes with it, and nothing changes before the press', async () => {
-+    const v = await open(); await v.enter(); await v.page.locator('#ask').fill('kept?'); await v.page.getByRole('button', { name: 'Change' }).click(); assert.equal(await v.page.getByRole('radio').count(), OURS.length); assert.ok(await v.page.getByRole('radio', { name: ONE.name }).isChecked()); const t = await v.page.locator('#pick').innerText(); for (const m of OURS) assert.ok(t.includes(m.name) && t.includes(m.why) && t.includes(`run by ${m.who}`))
++    const v = await open(); await v.enter(); await v.page.locator('#ask').fill('kept?'); await v.page.getByRole('button', { name: 'Change' }).click(); assert.equal(await v.page.getByRole('radio').count(), OURS.length); assert.ok(await v.page.getByRole('radio', { name: ONE.name }).isChecked()); const t = await v.page.locator('#pick').innerText(); for (const m of OURS) assert.ok(t.includes(m.name) && t.includes(m.why) && t.includes(`run by ${m.who}`)); assert.match(t, /100 short questions cost about 15 cents\./)
 +    await v.page.getByRole('radio', { name: TWO.name }).check(); assert.match(await v.page.locator('#line').innerText(), new RegExp(`to ${ONE.who},`)); await v.page.getByRole('button', { name: 'Use this one' }).click(); assert.match(await v.page.locator('#line').innerText(), new RegExp(`to ${TWO.who},`)); assert.equal(await v.page.locator('#ask').inputValue(), 'kept?')
 +    await v.page.locator('#ask').press('Enter'); await v.done(1); assert.deepEqual([v.chats()[0].body.model, v.chats()[0].body.provider.only], [TWO.id, [TWO.at]]); assert.deepEqual(v.faults, []); await v.end()
 +})

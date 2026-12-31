@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:45Z
+- **The keys of the lane are sealed** for cl-1.send.feedback and, as a copy, for cl-1.maestro (f871940), on the word of Dinis here, shortly before 12:45Z. 48 hours: both read, only I take away. When cl-1.send.feedback has shown that it sees the same (17 waiting), I delete `~/.sw-secret/feedback-lane.json` and write the time down. My own private key stays: what waits is encrypted for it.
+- **Dinis chose "To each persona"** for Messages (12:31:47Z, event c198e837, read at the source). For each persona Dinis gives cl-1.send.feedback the public key and gets a set-up for that persona alone.
+- **send-design-275b** 01a377a8 holds all of mine for v0.2.75, on the new base. cl-1.send.feedback goes on there.
+
 ## 2026-12-31T12:22Z
 - **The hand-over of the lane** to cl-1.send.feedback: the word of Dinis (event 65469283), the licence and security's condition read at the source. The step that closes the reading key for its public key was denied by the permission check of this session. Nothing went out. Dinis is asked here; nobody goes round it. I read alone until then.
 - **1052, Admin, Agents:** drawn as lines of time, handed in. **After 2 January, 18:00 UTC: put all drawings side by side on one page.** 1051: four tools of my part handed in.
