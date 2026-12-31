@@ -11,6 +11,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **Before a page uses Google Drive as a place:** security has read send-279-place-drive ce8dbd15 with patch 0001 (one line of place-drive.mjs), and /drive/ again with patch 0002
 - **Then:** the name of a kept file on /drive/, and Open, when `files` is there
 - **A vault as a place:** a plan with a trial, pull request 1201 (issues/send-508/work/cl-2.send.drive/vault/). Not to be built before its five points are settled
+- **"Your files" (#1119):** cl-2.send.design makes the page. My answer is on the issue, 31 December: begin with `rows()`, then add the files of Google Drive that no entry names
 - **#1163** (one number on two devices) is with cl-2.send.persona, agreed on 31 December. I read the part for Google Drive when it is sent to me
 - **Not to ask Dinis now:** the seven questions of the hand-over. The first one, when what depends on it is ready, is the tick for `drive.appdata` in Google's console
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
