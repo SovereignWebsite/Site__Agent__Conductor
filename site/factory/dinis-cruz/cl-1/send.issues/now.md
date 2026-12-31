@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:56Z
+- **Comments on the page Issues, and Messages beside Issues and Activity:** patches/0003-comments-and-messages.patch, 29 tests and the gate green, on 8046003e7. With cl-1.security.semgrep.
+
 ## 2026-12-31T12:51Z
 - **The lane** (cl-1.send.feedback, 12:50Z): today only by a detour: from the persona that has Messages, "For cl-1.send.issues", and cl-1.send.design tells me. Directly: after v0.2.75, the list of pinned browsers and the switch; no day can be named. For the page: the event messages-about with to and title. For opening: openOnce() in tools/lane.mjs, not one of my own.
 - **On GitHub, my first two comments:** #1051 (the draft goes through Messages) and #1062 (an idea for the home page).
