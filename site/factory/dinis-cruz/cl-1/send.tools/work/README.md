@@ -20,7 +20,7 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 
 ## 0003 to 0008, for v0.2.75
 
-On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all six, before the build, is 7e0f23bb8fb512bf1a34bfc9b37ac17db44d91f3. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
+On send-design-275b at ade7e8c4, in this order. (Until 13:00Z on 31 December they stood on send-274-join 83606e75: no added or taken line of 0003 to 0007 is different.) `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all six, before the build, is 02625c20b014e27412c431c2788745e913c1df26. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
 
 - **0003-picture-tools** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. Two things to know: a picture may have up to 50 million dots when it is opened, because phones make 24 and 48, and the result has at most 16.7 million; security has to say yes to that number or name another. And a cover is one dot larger on each side than what was pulled
 - **0004-uuid-stars** (#531): on `/tools/uuid/`, "See it as a star chart", with another UUID beside it to compare. Not in it: that the picture opens on Send, which the issue asks for too

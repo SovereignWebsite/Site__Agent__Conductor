@@ -1,7 +1,7 @@
-From 0685c8fe8a095911b14412b44494a6a00a874348 Mon Sep 17 00:00:00 2001
+From 0819939909d5204ea903cc183ca17b91c6cb93aa Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:59:53 +0000
-Subject: [PATCH 5/5] What is inside says what it is: a vault key opens as a
+Subject: [PATCH 5/6] What is inside says what it is: a vault key opens as a
  card (Issues__Send #538)
 
 Steps 2, 3 and 4a by cl-3.send.conductor@dinis (account C; Issues__Send pull requests 742,
@@ -36,7 +36,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  create mode 100644 website/assets/secret/vault-card.mjs
 
 diff --git a/README.md b/README.md
-index 7c85e4f79c05e556fbb4682481e46e841291b93d..ebd56a519120888a94c8f077a0c4854a0fb2639e 100644
+index dbd78b9718231a9d1bc26de725b45b8f1963a0c0..702d305fc5ed0f9703a05bcb63c71c51510b27b5 100644
 --- a/README.md
 +++ b/README.md
 @@ -99,6 +99,8 @@ node --test tests/test_bounty.mjs      # the bug bounty page, who found what, an
@@ -49,10 +49,10 @@ index 7c85e4f79c05e556fbb4682481e46e841291b93d..ebd56a519120888a94c8f077a0c4854a
  node tools/home-pictures.mjs           # draw the pictures of the home page again, after a change of a drawing; then the preview
  node tools/preview.mjs                 # draw the preview picture again, after a change of the drawing on the home page
 diff --git a/tests/parts.json b/tests/parts.json
-index 14a2ca68482f36df1be57a2febeca8fa4aadd8ea..dee7af796e199d9879c0884c93a8bfa806b36e6b 100644
+index 6de66c234ec3b46904fc3c82d609ac08b1bdc05e..a5e151e371932c2699c26e493f46460b304ea13b 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
-@@ -178,6 +178,8 @@
+@@ -182,6 +182,8 @@
    {"file": "words", "part": "all", "seconds": 15, "about": "words and files in one zip for one person: the words first, by security's rules; hostile zips give none (Issues__Send #844)"},
    {"file": "first_persona", "part": "all", "seconds": 40, "about": "a persona with a key from the first visit, in memory and kept only at the first act; nothing stored or sent before; none for robots or things from before; one for two tabs (Issues__Send #843)"},
    {"file": "counted", "part": "all", "seconds": 1, "about": "a new feature that does not say what is counted stops the gate, and so does a step that the page about the counting does not say (Issues__Send #855)"},
@@ -1061,7 +1061,7 @@ index 0000000000000000000000000000000000000000..6f855ecd92ce7382b4a26a21eb054326
 +    return card
 +}
 diff --git a/website/data/features.json b/website/data/features.json
-index 955c2a65c8a8ffec0afd0bc4a749f65857a34ec8..50a7fbc4fb7d3316d2e83cdfa4f66d6073f5f354 100644
+index e32a8f8ae632d644e8acf159d86297139ce85e1b..23007e07e0b1755470fea30dbc6ac88f7f2963ca 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
 @@ -887,6 +887,14 @@

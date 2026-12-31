@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:03Z
+- **0003 to 0008 stand on ade7e8c4 now** (send-design-275b; tree 02625c20). The red test was a fault of the test and not of the page: a message stands on the page 30 milliseconds later, for screen readers, and the test did not wait. No patch has the yes of cl-1.security.semgrep yet.
+
 ## 2026-12-31T13:01Z
 - **The first page of the guide for APIs and modules** (Issues__Send #1067) is a draft at guide/first-page.md. The basis: Dinis, 31 December, 12:56:20Z, event 18eb1656, in the session of cl-1.send.conductor, read at the source. My licence does not cover a guide that others follow: my conductor asks for the amendment.
 - **For v0.2.75:** 0003 to 0008 apply on ade7e8c4. The tests are running there; one is red and is looked at.

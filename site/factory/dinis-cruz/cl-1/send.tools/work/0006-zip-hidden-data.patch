@@ -1,7 +1,7 @@
-From 1fea8f23806ff3f05a043106fe8bf3ff1893b820 Mon Sep 17 00:00:00 2001
+From c58e7fd3dda0d0ea2039d0be99f69f3f3ea4b44c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:00:43 +0000
-Subject: [PATCH 4/5] The picture tool: no photo in the ZIP keeps its hidden
+Subject: [PATCH 4/6] The picture tool: no photo in the ZIP keeps its hidden
  data (Issues__Send #821)
 
 A photo that is under the chosen size already keeps every dot, and what it says about the

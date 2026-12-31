@@ -1,7 +1,7 @@
-From c6256fb90968e23beebac003f588e15fe7294072 Mon Sep 17 00:00:00 2001
+From 5ab0da544bc49d29509d0e8785216c44b670455a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:00:16 +0000
-Subject: [PATCH 3/5] A picture for the links to the three picture tools
+Subject: [PATCH 3/6] A picture for the links to the three picture tools
  (Issues__Send #821, #224)
 
 Agent: cl-1.send.tools@dinis
@@ -6747,10 +6747,10 @@ index 48382a680143858e6be264b8b3a77c033584595b..05db47ee68632201d17311ad34710baa
 + "{}, small already. It stays as it is.": "{}, já é pequena. Fica como está."
  }
 diff --git a/website/site.json b/website/site.json
-index 4e61d00d1554604f633cb86a4af7f9e07150f10d..e61193266222ad4b8d56b87cfb023ef0117b1c9c 100644
+index e133cf73b676ee4d75ee464e91745c69c3942282..f7b22e1c46ef23b323821796bfa20d50ac075966 100644
 --- a/website/site.json
 +++ b/website/site.json
-@@ -204,6 +204,9 @@
+@@ -234,6 +234,9 @@
    "previews": [
      {"pages": ["/answers/"], "image": "/assets/preview-answer-index.jpg", "local": {"pt": "/assets/preview-answer-index-pt.jpg"}, "width": 1200, "height": 630, "alt": "Short answers about sending things safely"},
      {"pages": ["/answers/password-on-whatsapp/"], "image": "/assets/preview-answer-password.jpg", "local": {"pt": "/assets/preview-answer-password-pt.jpg"}, "width": 1200, "height": 630, "alt": "Is it safe to send a password on WhatsApp?"},
