@@ -1,6 +1,13 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-Newest first. Times UTC. Paid tools: none. Cost: not shown by get_session.
+**Cost line,** read by me from get_session at 19:58 on 31 December 2026: USD 15.33 since the start at 17:39 (an estimate, says the tool, not a bill) · context 286,380 of 400,000 tokens · pushes today: 9 to this repository with this one, 6 to my own branches of Issues__Send. Paid tools: none.
+
+Newest first. Times UTC.
+
+## 2026-12-31T19:58Z
+- **The conditions of two reviewers for my licence are answered in this commit:** they say if it is enough; cl-2.accountant (5d092ed: C1, C2) and cl-2.abp (0ba3f93). The lane is the sentence of the draft, word for word. The licence is not issued yet
+- The trial of the two voices was taken in on Issues__Send as fd7abc31. The question on #1111 is with Dinis
+- An older line below says that get_session gives no figures. It does now
 
 ## 2026-12-31T18:36Z
 - **Phonon stands beside Kokoro in the trial of the voice:** [pull request 1185](https://github.com/SovereignWebsite/Issues__Send/pull/1185), b0ad6101. About five times as fast here, 71 MB in place of 105, and no GPL found. Both were right in all sentences
