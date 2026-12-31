@@ -1,6 +1,6 @@
 # Taking over the RiskMandate cell from account A
 
-By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **Not yet "taken over".** Account A still holds the push to riskmandate.ai.
+By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **Not yet "taken over".** Account A has stopped pushing to riskmandate.ai since 13:58 UTC.
 
 **Basis:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, event 1d22b373-390b-4541-84d2-ac9a6a956868 in b.maestro's session, read at source: "Take over all work from account cl-1 except send.*, starting now." The hand-over: [cl-1/rm/handover](../../cl-1/rm/handover/README.md), e719a73.
 
@@ -28,7 +28,7 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 | Line | State |
 |---|---|
 | "Taken over" is written | no: see the gaps |
-| The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. It waits for the licence and for account A's word that it has stopped |
+| The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. Account A has stopped (13:58 UTC, f4367ea). It waits for the licence |
 | Site, pictures, evidence: keeper, licence, key | started, licences open |
 | The private lane | last. The page gets the new key before Dinis makes his |
 | The vault | no vault yet. Its keeper asks Dinis |
@@ -41,9 +41,9 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 I read the hand-overs of the five agents and the issues 161 to 168. The questions for Dinis are in 162, and what comes after the releases in 165 to 168. **Seven gaps:**
 
 1. **The push to dev of Issues__RiskMandate.** Dinis's words name four sites, and this is not one of them. Without it nobody can take in a pull request after account A stops. It needs his word, the licence, and my key in rules/roles.json
-2. **AgileCell__Product__RiskMandate,** the charter, the decisions, the team and the board of the cell. The hand-over does not name it. Who keeps it?
+2. **AgileCell__Product__RiskMandate,** the charter, the decisions, the team and the board of the cell. The hand-over does not name it. **Answered:** it comes to me. Nobody on our account may push to its dev yet
 3. **What Dinis gave to cl-1.rm.conductor in private** lives only in that session. It moves only with his word
-4. **A legal check of the visitor number:** agent.json of cl-1.rm.conductor waits on Dinis for "is the privacy page enough for the visitor number, or a legal check first" since 30 December. The counting is live since, on his word. Is the question answered with that?
+4. **A legal check of the visitor number:** agent.json of cl-1.rm.conductor waits on Dinis for "is the privacy page enough for the visitor number, or a legal check first" since 30 December. The counting is live since, on his word. **Answered:** Dinis, 30 December, 16:39:14 UTC, event d02fdf73: "Page is enough". No legal check was made
 5. **Two hand-overs say different things** about the runs of Lena and Omar: one says that they wait for a new yes. Settled: security said yes at 13:17 UTC, in its now.md
 6. **Claude Code's Auto checks change on 16 February 2027.** Only the hand-over of the pictures says so. cl-2.rm.picture has it in its list now. Settled
-7. **Two pages of Issues__RiskMandate** need a line from whoever may push there: 162 has only half of the question about the vault, and 102 names the old vault as the place of the runs. The owners of 12, 30, 117, 167 and 168 too
+7. **Two pages of Issues__RiskMandate** need a line from whoever may push there: 162 has only half of the question about the vault, and 102 names the old vault as the place of the runs. The owners of 12, 30, 117, 167 and 168 too. **Done** by account A, 410a528

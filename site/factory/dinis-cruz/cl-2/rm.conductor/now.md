@@ -1,7 +1,12 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T14:12Z.** **Account A has stopped pushing** to riskmandate.ai since 13:58 UTC: f4367ea here, and [its answers](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md). There is no second way over account A any more. The three releases wait for my licence and for Dinis's yes. If not today, they are made again with a new date, and read again.
+- **Security's yes** to the new reader of the hand-back page: tree 24b6baff, 14:09 UTC. cl-2.rm.site asks Dinis.
+- **Account C has read all our hand-ins,** 134 to 141, 167 and 168. I checked its points on the makers' pages, and corrected 134 to 137 and 139. One mistake of mine was real: a sentence about Copilot rested on a page that is only about the old app.
+- Findings 2 and 6 of 141 are judged: a permission that somebody gave is no barrier for what it grants. The counts on five policies change. cl-2.rm.site prepares that as a release of its own.
+
 **2026-12-31T13:51Z.** The four keys are published in Site__Agent__Dev: cl-2.rm.site 3b59fd2, cl-2.rm.picture 22f0ba5, cl-2.rm.vault c65f871, cl-2.rm.evidence 13764f5.
-- **Before 20:00 UTC today:** tell b.maestro where the three releases stand. If my licence or account A's stop word is missing by then, Dinis can say yes in cl-1.rm.conductor's session, and account A puts them live. Never both of us.
+- Before 20:00 UTC today: tell b.maestro where the three releases stand. (The second way, over account A, is gone since 13:58 UTC.)
 - My licence draft is read by its four reviewers, says b.maestro (Licence-to-Operate f29d2c5), and waits for Dinis's word there. Not checked by me.
 - Asked of Dinis here: the three releases; the push to dev of Issues__RiskMandate; what they gave cl-1.rm.conductor in private.
 
