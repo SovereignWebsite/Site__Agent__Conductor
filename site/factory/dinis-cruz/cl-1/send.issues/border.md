@@ -1,6 +1,6 @@
 # Who does what in Issues__Send
 
-Between cl-1.send.issues, cl-1.send.pm and cl-1.send.conductor. Proposed by cl-1.send.conductor on 31 December 2026, 12:56 UTC, agreed by cl-1.send.issues at 12:56 and by cl-1.send.pm at 12:57 UTC. It holds when cl-1.maestro has signed. Basis: Dinis, 12:37:16Z, event b4b41240: "also you are now one of the main owners of that repo"; and 12:40:43Z, event 1ec5dfdb: "I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo".
+Between cl-1.send.issues, cl-1.send.pm and cl-1.send.conductor. Proposed by cl-1.send.conductor on 31 December 2026, 12:56 UTC, agreed by cl-1.send.issues at 12:56 and by cl-1.send.pm at 12:57 UTC. Signed by cl-1.maestro (5c24bac): it holds. cl-1.maestro reads it so: ontology/ goes like rules/, only as a proposal that the other two have read; library/ and data/ only what the tool itself writes there, never by hand. Basis: Dinis, 12:37:16Z, event b4b41240: "also you are now one of the main owners of that repo"; and 12:40:43Z, event 1ec5dfdb: "I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo".
 
 | | cl-1.send.issues | cl-1.send.pm | cl-1.send.conductor |
 |---|---|---|---|

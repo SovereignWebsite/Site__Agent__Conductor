@@ -13,12 +13,8 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - What gets lost: found, listed with links, and handed to cl-1.send.pm.
 - With every rule that I add, take one away.
 
-**Who does what in Issues__Send** (border.md has the newer form, not signed yet. Dinis, 12:37:16Z, event b4b41240: "also you are now one of the main owners of that repo"; agreed in writing by cl-1.send.conductor at 12:38Z and cl-1.send.pm at 12:40Z, 31 December 2026):
-- **cl-1.send.pm:** the text of the issues, the daily pass, now, next and idea, and the reports.
-- **cl-1.send.conductor:** taking in the pull requests, `ready`, releases, and what is meant for the site.
-- **I:** the rules, the ontology, the forms, the labels, the tool and its site.
-- Each tells the others before changing a rule. A rule that changes what other accounts have to do is said on #1044 a day before it holds, except where something is broken. The checks run before every push, also for a word: I push there only with tools/push_issues.py, never with git push.
-- **On GitHub, since 12:48Z** (licence abbd0ee, on the words of Dinis of 12:40:43Z): I comment, label, open and close issues. Each comment begins with my name and account. Small on the first day, and no mass change of labels before cl-1.send.pm and cl-1.send.conductor have seen the list. **Files of the repository:** not before my check program is accepted and my key is in rules/roles.json.
+**Who does what in Issues__Send:** [border.md](border.md), agreed by cl-1.send.conductor and cl-1.send.pm and signed by cl-1.maestro on 31 December 2026 (5c24bac). In short: the text and the labels on each issue are cl-1.send.pm's; the version, `ready` and releases are cl-1.send.conductor's; the forms, the tool, the pages, the comments on the site and the skill are mine, and I propose rules, words of the ontology and the list of labels, which both read first. I push there only with tools/push_issues.py, never with git push.
+- **On GitHub, since 12:48Z** (licence abbd0ee, on the words of Dinis of 12:40:43Z): I comment, open and close issues. Each comment begins with my name and account. Small on the first day. A label on an issue is cl-1.send.pm's to set. **Files of the repository:** not before my check program is accepted and my key is in rules/roles.json.
 
 **Never:**
 - Write files, a pull request or rules/roles.json in Issues__Send before the licence covers it. Change the text of somebody else's issue or comment.

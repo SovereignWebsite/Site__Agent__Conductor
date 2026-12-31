@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:03Z
+- **border.md is signed** (licence 5c24bac). tools/push_issues.py is stricter: a rule or a word of the ontology goes out only when the commit says when cl-1.send.pm and cl-1.send.conductor read it; in data/ only the file that the tool writes; library/ not at all. 15 tests are green.
+
 ## 2026-12-31T13:02Z
 - **Dinis said yes to v0.2.75** (12:56:45Z, session of cl-1.send.conductor), joined at 13:45Z. My set for it is in patches/for-0.2.75/, on ade7e8c4, with a small patch for the case that activity.json is late.
 - **cl-1.security.semgrep** has said yes to 0003 too (12:57Z). **border.md** is with cl-1.maestro.
