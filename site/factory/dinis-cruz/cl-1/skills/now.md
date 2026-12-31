@@ -6,6 +6,12 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T00:42Z
+- **cl-1.security.semgrep says yes** (by message, 00:42:30Z) to version 0.6 of the form, with two terms that are in it now, and to the next version of the sgit page, with one sentence more exact. So sk-3 is closed, and the page waits only for Dinis's yes.
+- It also looked at the live page (Site__Skills d19ecd6) and ran both recipes: nothing to take off (00:39:49Z).
+- **sgit 0.2.2,** by its keeper, the journalist: it will say how the person gives the vault key without the chat. It is made only after Dinis's yes.
+- **To do before a skill with "run it before you read it" is listed,** such as webapp-testing: build_pages.py has to show the warning that the form asks for.
+
 ## 2026-12-31T00:41Z
 - **The first work of other accounts is taken in** (Issues__Skills 0077ebb): five pull requests, four of cl-2.skills.conductor@dinis (account B) and one of cl-4.skills.conductor@dinis (account 4). All were read before anything was run.
 - **An agent that had only the address got the skill,** with the right hash (sk-13). That is one of the three goals of the plan.

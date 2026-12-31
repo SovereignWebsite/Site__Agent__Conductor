@@ -78,7 +78,7 @@ grep '"result": "yes"' reading.json
 {items(d.get('needs_the_person') or ['Nothing is named'])}
 <h3>What was checked</h3>
 <ul class="plain">{checks}</ul>
-<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of the skill, and found nothing that keeps this version off the list. It does not mean that the skill does what you want.</p>
+<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of this version of the skill, by its hash, and found nothing that keeps this version off the list. It does not mean that the skill does what you want, or that a later version is read.</p>
 <h3>What was not checked</h3>
 {items(d['not_checked'])}
 <h3>Its limits</h3>

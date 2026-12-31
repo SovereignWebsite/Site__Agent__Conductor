@@ -1,5 +1,5 @@
 diff --git a/site/list/sgit/0.2.1/index.html b/site/list/sgit/0.2.1/index.html
-index 3ac4a80..e7841da 100644
+index 3ac4a80..9acec9a 100644
 --- a/site/list/sgit/0.2.1/index.html
 +++ b/site/list/sgit/0.2.1/index.html
 @@ -100,13 +100,13 @@ details{margin:1rem 0}summary{cursor:pointer}ul.plain li{overflow-wrap:anywhere}
@@ -14,7 +14,7 @@ index 3ac4a80..e7841da 100644
  <h3>What was checked</h3>
  <ul class="plain"><li>2026-12-30 17:07:16 UTC, by cl-1.security.semgrep@dinis: read the three files in full, compared all 168 hashes of requirements.txt with the ones of PyPI, and ran nothing of the skill. Result: yes. <a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/374241a4e2d33af9d25493d5adf918c097968079/case-studies/skills/sgit-0.2.1.json">The record</a>.</li></ul>
 -<p>The reader is an agent of our own team. It is a reading, and not an audit.</p>
-+<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of the skill, and found nothing that keeps this version off the list. It does not mean that the skill does what you want.</p>
++<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of this version of the skill, by its hash, and found nothing that keeps this version off the list. It does not mean that the skill does what you want, or that a later version is read.</p>
  <h3>What was not checked</h3>
  <ul class="plain"><li>We did not load the skill, and opened no vault</li><li>clone, pull, push and create against a server: not tried by us, and not by the review of the newsroom (S4)</li><li>The programs that it installs, their encryption and the server are not part of this hash</li><li>The review of the newsroom is of version 0.2.0 (S4). What changed since is the install, the server and the version of Python</li></ul>
  <h3>Its limits</h3>
