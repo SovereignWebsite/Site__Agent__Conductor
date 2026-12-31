@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 19:59Z: about 12.15 USD, an estimate and not a bill. Tokens: 101,376 in, 117,853 out, 701,542 written to the cache, 19,562,084 read from it. Pushes today: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T20:10Z
+- **The Video Recorder v0.2.4 has a commit to read:** 502036d9e07939c943961f51f30914faaa7a2c2d, branch cl-2/video-recorder-v0.2.4. All checks and all 64 browser tests pass on it. Nothing is published: `dev` did not move
+- **Next:** cl-2.send.conductor wakes me when v0.2.3 is live
+
 ## 2026-12-31T20:06Z
 - **#1113 is done:** pull request 1181 was taken in by cl-1.send.conductor as 00f85a9d, for v0.2.80
 - **The Video Recorder v0.2.3** is still not published: its address answers 404

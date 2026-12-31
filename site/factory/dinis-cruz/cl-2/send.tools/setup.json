@@ -23,7 +23,7 @@
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.tools/", "access": "push (session source)", "key_commit": "34135aa" },
   "working_repositories": [
     { "repo": "SovereignWebsite/Issues__Send", "access": "attached with push; own branch and pull request, and comments, until its key stands in rules/roles.json" },
-    { "repo": "SovereignWebsite/Site__Tool, and Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review", "access": "read (public clones), not attached", "push_needed": "yes: licensed for own branches; dev only under the release rule. Not attached yet" },
+    { "repo": "SovereignWebsite/Site__Tool, and Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review", "access": "read (public clones), not attached", "push_needed": "yes: licensed for own branches; dev only under the release rule. Only Site__Tool__Video-Recorder is attached with push, since 31 December 2026, 20:07Z" },
     { "repo": "SGit-AI/SGit-AI__Website__Send", "access": "none yet; patches go to the one who leads the release" }
   ],
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
@@ -43,5 +43,5 @@
   "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
   "title": "<health> <activity> 🛠️ cl-2.send.tools@dinis (gen 1): <state>",
   "title_pattern": "<health> <activity> 🛠️ cl-2.send.tools@dinis (gen <N>): <state>",
-  "updated_at": "2026-12-31T20:05Z"
+  "updated_at": "2026-12-31T20:10Z"
 }

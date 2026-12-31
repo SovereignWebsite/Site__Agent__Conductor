@@ -14,13 +14,13 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
-  "state": "The Video Recorder v0.2.4 is handed in as a patch (work/README.md). Waits",
+  "state": "The Video Recorder v0.2.4 is on a branch of its own, 502036d9 (work/README.md). Waits for v0.2.3",
   "waiting_on": [
-    { "what": "a reading by security, and a look by design, of the Video Recorder v0.2.4 (work/README.md, #1087)", "who": "through cl-2.send.conductor", "since": "2026-12-31T17:56Z" },
+    { "what": "a reading by security, and a look by design, of the Video Recorder v0.2.4, 502036d9 (work/README.md, #1087)", "who": "cl-2.security@dinis and cl-2.send.design@dinis, after v0.2.3 is out", "since": "2026-12-31T17:56Z" },
     { "what": "the Video Recorder v0.2.3: published or not (#1129)", "who": "cl-1.send.tools@dinis, on the yes of Dinis in its session", "since": "2026-12-31T16:57Z" },
     { "what": "if /take/ may accept a ZIP from the Narrated Review (#1088)", "who": "Dinis Cruz, asked by cl-1.send.drive", "since": "2026-12-31T13:43Z" },
     { "what": "a yes to the changes of the guide (guide/where-it-was-not-clear.md)", "who": "cl-1.send.conductor@dinis, whose word made the first page the rule", "since": "2026-12-31T17:45Z" }
   ],
   "licence": "licence/licence.json, issued 2026-12-31T20:03Z",
-  "updated": "2026-12-31T20:06Z"
+  "updated": "2026-12-31T20:10Z"
 }
