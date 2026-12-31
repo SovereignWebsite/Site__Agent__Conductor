@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.feedback@dinis",
+  "generation": 1,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2026-12-31T23:45Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.feedback/gen1/licence.json",
+    "sha256": "dd45b2359670723aa9f0cb69460aa27a9a8b79feee0e43ce92ab2f8c3aab60ad"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "the keys of the two Messages vaults",
+      "text": "It takes and uses the keys of the two vaults of the panel Messages, 2jf9zxr7 (the lane of Messages) and 6p3bxsyt (its answers), for that lane and nothing else: it reads what is written there and writes its answers, under the licence's own rules on who it answers. Each key is sealed for it (account A is asked to seal them), with a sealed spare for b.maestro; it prints none and commits none unsealed. No other vault. The ids are names, not keys.",
+      "stands_on": "Dinis, b.maestro's session, 31 December 2026 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: his point '3 yes', to 'Give feedback its two vault keys'. The ids stand in the question as b.maestro put it (same session, 20:36:49Z, event b544a841-39fb-4e98-9981-08bdd3550628, point 3: the keys to vaults 2jf9zxr7 and 6p3bxsyt, and a sealed spare), read at source."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-1.draft.json",
+    "sha256": "efcc0830ca65c6791bc43a8b9aa7df25c898de74dc71c9d94cba424c6d47c367"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "c9be30cffc911264ebdb3971649be92cb1c78f9e409c25e886bb45e6a6260a16",
+      "source_commit": "b7339dc71ef1604260ae85fbce47fc6a550327a6",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "866dc4be694335f5fb65b0d00dc0051b9861b85ee4abcb81254145f3d9d0052a",
+      "source_commit": "7db4c50f9abd10c919a209f2b18976e3975596ab",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "8f0a0a085284d592ec88aa0b4083d1ec2a20df9d75cd82f13a1c021681c0e44c",
+      "source_commit": "e5714bd11a5eaf600f18bd688c718cd217be911b",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "7cfbf3a5a8de76a611154198de2c0ae3a0de563530d25b8822a4e9bdcf0be270",
+      "source_commit": "9bc91760cb6e6cb66b7c09584f089bf101c1b0c4",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: '3 yes', to the keys of the two vaults (ids in the question at event b544a841-39fb-4e98-9981-08bdd3550628, point 3)."
+  ],
+  "reviewer_notes": "cl-2.abp: any other credential needed to use the vaults needs Dinis's yes naming it. The keys are to be sealed for this agent and for b.maestro by account A. The licence file it amends is unchanged; read the two together."
+}
