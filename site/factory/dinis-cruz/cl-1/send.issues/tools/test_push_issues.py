@@ -31,7 +31,7 @@ class T(unittest.TestCase):
         s.change()
         with mock.patch.object(p, "published", return_value=("failure", "x")): s.assertEqual(p.main(s.mine, s.tools, True), 1)
     def test_files_that_are_not_mine(s):
-        for f in ("issues/send-1/README.md", "rules/roles.json", "rules/exceptions.json", ".github/workflows/site.yml", "settings.json", "releases/x/README.md", "README.md"):
+        for f in ("issues/send-1/README.md", "rules/roles.json", "rules/exceptions.json", ".github/workflows/site.yml", "settings.json", "releases/x/README.md", "README.md", "skills/x/SKILL.md"):
             with s.subTest(f): s.change(f, "changed\n"); s.no("not mine"); s.git(s.mine, "reset", "-q", "--hard", "origin/dev")
     def test_moving_a_file_away_from_somebody(s): s.git(s.mine, "mv", "issues/send-1/README.md", "rules/b.md"); s.commit(s.mine, "m" + OK); s.no("not mine")
     def test_nothing_is_deleted(s): s.git(s.mine, "rm", "-q", "rules/a.md"); s.commit(s.mine, "m" + OK); s.no("deleted")

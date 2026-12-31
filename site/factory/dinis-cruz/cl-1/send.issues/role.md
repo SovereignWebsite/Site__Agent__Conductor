@@ -13,7 +13,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - What gets lost: found, listed with links, and handed to cl-1.send.pm.
 - With every rule that I add, take one away.
 
-**Who does what in Issues__Send** (Dinis, 12:37:16Z, event b4b41240: "also you are now one of the main owners of that repo"; agreed in writing by cl-1.send.conductor at 12:38Z and cl-1.send.pm at 12:40Z, 31 December 2026):
+**Who does what in Issues__Send** (border.md has the newer form, not signed yet. Dinis, 12:37:16Z, event b4b41240: "also you are now one of the main owners of that repo"; agreed in writing by cl-1.send.conductor at 12:38Z and cl-1.send.pm at 12:40Z, 31 December 2026):
 - **cl-1.send.pm:** the text of the issues, the daily pass, now, next and idea, and the reports.
 - **cl-1.send.conductor:** taking in the pull requests, `ready`, releases, and what is meant for the site.
 - **I:** the rules, the ontology, the forms, the labels, the tool and its site.

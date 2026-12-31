@@ -9,7 +9,7 @@ one of the checks of the deploy fails, on a clean copy of the commit and with th
 import json, os, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 AGENT, REPO, SITE = "cl-1.send.issues@dinis", "SovereignWebsite/Issues__Send", "https://sovereignwebsite.github.io/Issues__Send/"
-MINE = re.compile(r"^(rules/(?!roles\.json$|exceptions\.json$)|ontology/|library/|data/|skills/|\.github/ISSUE_TEMPLATE/)")
+MINE = re.compile(r"^(rules/(?!roles\.json$|exceptions\.json$)|ontology/|library/|data/|\.github/ISSUE_TEMPLATE/)")
 def run(*a, cwd=None): return subprocess.run(a, cwd=cwd, capture_output=True, text=True)
 class No(Exception): pass
 def git(at, *a):
