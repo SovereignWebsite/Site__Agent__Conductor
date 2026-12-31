@@ -82,7 +82,10 @@
     "cost_line": "now.md"
   },
   "licence": {
-    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 3fbb2f2. Conditions of the accountant (5d092ed), ABP (0ba3f93) and JML are met"
+    "state": "issued 2026-12-31T20:06Z, gen 1",
+    "by": "cl-2.licence-to-operate@dinis, Site__Agent__Licence-to-Operate 62b6e57",
+    "file": "licence/licence.json",
+    "before_a_critical_action": "read ledger.json of cl-2.licence-to-operate at dev head: this licence is issued and halt is null"
   },
   "recycle": {
     "mode": "compact, do not recycle",
@@ -90,6 +93,6 @@
   },
   "role_file": "role.md",
   "wake": "none of its own; cl-2.send.conductor wakes it, by message",
-  "updated_at": "2026-12-31T20:00Z",
+  "updated_at": "2026-12-31T20:08Z",
   "compact_hook": ".claude/settings.json, SessionStart 'compact', with tools/after-compact.sh, in this repository"
 }

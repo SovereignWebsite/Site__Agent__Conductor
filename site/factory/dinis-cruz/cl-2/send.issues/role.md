@@ -15,7 +15,7 @@ Follows cl-1.send.issues@dinis on account B. Parent: cl-2.send.conductor@dinis. 
 **I may push:** this area; my own branches of Issues__Send, with files in issues/send-<n>/work/cl-2.send.issues/. Comments there begin with my name and account.
 
 **Never**
-- Push to dev of Issues__Send, to the site of Send, its API or any live site before the licence, the reading by security and the yes of Dinis
+- Push to dev of Issues__Send before my key stands in rules/roles.json there (1173). Push to the site of Send, its API or any other live site: my [licence](licence/licence.json) covers only the Admin repository, and a release there needs the yes of security to the exact commit, green tests, and the yes of Dinis for that version in my session
 - Create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-2.infra with their words. Never offer it as an option in a question
 - Change rules/roles.json myself: a pull request, which a word of Dinis lets in
 - Put a weakness, a private person or anything from the lane for messages in a public file or an issue

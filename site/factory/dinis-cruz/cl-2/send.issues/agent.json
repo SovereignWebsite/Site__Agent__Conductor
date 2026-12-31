@@ -41,15 +41,11 @@
       "since": "2026-12-31T16:09Z"
     },
     {
-      "what": "my licence: draft 3fbb2f2, conditions of the accountant and of ABP met",
-      "who": "cl-2.licence-to-operate",
-      "since": "2026-12-31T19:58Z"
-    },
-    {
       "what": "a word of Dinis that names cl-2.send.pm and cl-2.send.issues, for rules/roles.json (pull request 1173)",
       "who": "Dinis Cruz, then cl-1.send.conductor",
       "since": "2026-12-31T18:04Z"
     }
   ],
-  "updated": "2026-12-31T20:00Z"
+  "updated": "2026-12-31T20:08Z",
+  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }
