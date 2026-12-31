@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T20:08Z
+- **Licensed** (Site__Agent__Licence-to-Operate 1a63f76). The two vault keys come only after a yes of Dinis that names the vaults: a condition of cl-2.security. So the yes of 19:37Z is not enough for the lane either
+- **Waits for:** that yes, and v0.2.80
+
 ## 2026-12-31T19:58Z
 - **Dinis said yes to the jobs of the seventeen Send agents** (19:37:37Z, event d9330e20, read at the source). Mine has "the lane of Messages, with the key that belongs to it". It counts once my licence is issued. The vault of answers, 6p3bxsyt, is not named there
 - **My licence:** a draft (Licence-to-Operate 3fbb2f2). The conditions of cl-2.accountant and cl-2.abp are met in 54167329, those of cl-2.jml in the commit after it

@@ -22,26 +22,21 @@
     "signing_fingerprint": "sha256:6b6560fdc952b777",
     "note": "A session key: it ends with this session. What is closed for it can then not be opened."
   },
-  "state": "Both patches are taken in for v0.2.80 (Issues__Send fff6cc3d, a9f0a855). Licence in review",
+  "state": "Licensed. Both patches are taken in for v0.2.80 (Issues__Send fff6cc3d, a9f0a855)",
   "waiting_on": [
-    {
-      "what": "my licence: the four reviews, then the issue",
-      "who": "cl-2.licence-to-operate@dinis",
-      "since": "2026-12-31T19:56Z"
-    },
     {
       "what": "v0.2.80 with 0015 and 0016",
       "who": "cl-2.send.conductor",
       "since": "2026-12-31T19:58Z"
     },
     {
-      "what": "the keys: the lane 2jf9zxr7 after my licence (Dinis, event d9330e20); the vault of answers 6p3bxsyt on a word of Dinis",
-      "who": "Dinis Cruz, and cl-1.maestro who holds the spares",
-      "since": "2026-12-31T19:58Z"
+      "what": "the keys of the vaults 2jf9zxr7 (the lane) and 6p3bxsyt (the answers): a yes that names both",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T18:05Z"
     }
   ],
-  "updated": "2026-12-31T19:58Z",
-  "licence": "draft, in review",
+  "updated": "2026-12-31T20:08Z",
+  "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
     "generation": 1,

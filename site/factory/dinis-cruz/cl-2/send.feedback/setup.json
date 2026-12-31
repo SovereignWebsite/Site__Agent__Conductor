@@ -74,8 +74,12 @@
     "cost_line": "now.md, at the top, from get_session"
   },
   "licence": {
-    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 3fbb2f2, in review",
-    "basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; read at source by this session, with the page it names (2f7602d6)"
+    "state": "licensed, gen 1, 2026-12-31T20:06Z",
+    "file": "licence/licence.json",
+    "source": "Site__Agent__Licence-to-Operate 1a63f76",
+    "sha256": "dd45b2359670723aa9f0cb69460aa27a9a8b79feee0e43ce92ab2f8c3aab60ad",
+    "basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; read at source by this session, with the page it names (2f7602d6)",
+    "note": "the two vault keys only after a yes of Dinis that names the vaults (condition C2 of cl-2.security)"
   },
   "recycle": {
     "mode": "compact, do not recycle",
@@ -84,9 +88,9 @@
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
-  "updated_at": "2026-12-31T19:58Z",
+  "updated_at": "2026-12-31T20:08Z",
   "secrets_incidents": [],
   "lane_note": "Dinis writes on any page of send.sgit.ai, in the panel Messages; the code of that part, as patches. The files and the owners of the rest are in role.md",
-  "title": "🟢 ⏸️ 📬 cl-2.send.feedback@dinis (gen 1): waits for v0.2.80 and the licence",
+  "title": "🟢 ⏸️ 📬 🪪 cl-2.send.feedback@dinis (gen 1): waits for v0.2.80 and the vault keys",
   "compact_hook": "tools/after-compact.sh, by .claude/settings.json at the root of this repository (SessionStart, compact); kept by infra"
 }
