@@ -43,7 +43,7 @@ Still needed, all of it: P1 to P5 of the licence checked again (P3 is open: how 
 ## What stays behind, and ends with my session
 
 - My keys for signing and for encryption, and my keys for letters. A private key is never passed on.
-- Cards and drafts that Dinis asked for, for people, companies and communities: 42 files in a private folder of my machine, outside Git (forgetting.md says so since 28 December). By his word they stay as they are, not opened and not used (event 4b071f95), and by my licence they stay there. **When my session is archived they are gone.** I tell Dinis that before, and he decides.
+- Cards and drafts that Dinis asked for, for people, companies and communities: 42 files in a private folder of my machine, outside Git (forgetting.md says so since 28 December). By his word they stay as they are, not opened and not used (event 4b071f95), and by my licence they stay there. **When my session is archived they are gone.** Dinis knows it, and has saved what he needs: "Oh, that's fine. I've already saved everything I needed from here. That's fine. You can archive yourself." (this session, 31 December 2026).
 
 ## Two questions wait for Dinis
 

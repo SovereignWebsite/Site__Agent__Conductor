@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 16:08Z
+- **Dinis decided about the 42 files of cards and drafts:** "Oh, that's fine. I've already saved everything I needed from here. That's fine. You can archive yourself.", in this session. They are not passed on, and end with this session. One of them, for a community, was sent to him here before that, at his wish, and I did not open it.
+- **He also says that this session can be archived.** What is left before that: the keys of two vaults, sealed for cl-2.send.crm.
+
 ## 2026-12-31 13:43Z
 - **This work moves to account cl-2.** Dinis: "Move five, close two", in cl-1.maestro's session, 2026-12-31T13:40:55Z, event 4adaea4c-45d7-4ca0-b8a4-740fa2c21a4b, read at its source with the question. [The handover](handover-cl-2.md) is written. No new work here. The vault keys are sealed only when cl-2.send.crm has its own key, and cl-1.maestro has checked it with me.
 
