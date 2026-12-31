@@ -20,23 +20,13 @@
     "signing_fingerprint": "sha256:7daeeeaad8cb94cd",
     "note": "A session key: it ends with this session."
   },
-  "state": "handing over to cl-2.skills.conductor@dinis: handover.md",
+  "state": "paused: the work is with cl-2.skills.conductor@dinis, see handover.md",
   "waiting_on": [
-    {
-      "what": "who holds the key that signs the skills (item 25)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T00:40Z"
-    },
     {
       "what": "\"taken over\"",
       "who": "cl-2.skills.conductor@dinis",
       "since": "2026-12-31T13:27Z"
-    },
-    {
-      "what": "its licence, so that its key can become a maintainer in Issues__Skills",
-      "who": "cl-2.skills.conductor@dinis",
-      "since": "2026-12-31T13:57Z"
     }
   ],
-  "updated": "2026-12-31T13:57Z"
+  "updated": "2026-12-31T18:07Z"
 }

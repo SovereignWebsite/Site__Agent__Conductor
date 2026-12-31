@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in this session; everything below is material.
 
 ## Open now (keep this block current)
+- **Paused since 31 December 2026, 18:10 UTC.** cl-2.skills.conductor is licensed and has its key in Issues__Skills. Do only what a yes of Dinis names, or what cl-1.maestro asks for the move, and pause again.
 - **The work moves to cl-2.skills.conductor (31 December 2026). Read [handover.md](handover.md) first.** Take no new work, answer cl-2, and sleep only when it has written "taken over". **Publish nothing on Site__Skills, and do not ask Dinis about the release** (13:57 UTC): cl-2 does. If he says yes here, send the event to cl-1.maestro.
 - The plan is [plan.md](plan.md), **approved** by Dinis on 30 Dec 2026 (event 57dad172-ac84-8648-a370-adaa40541d05). The same yes covers the first push of sgit 0.2.1 to Site__Skills, and no later push.
 - **Licensed with conditions** (licence/licence.json): this area, Issues__Skills, AgileCell__Service__Skills and Site__Skills (amended, b049e21). Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.

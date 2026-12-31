@@ -6,6 +6,10 @@ Cost, get_session at 13:27 UTC on 31 Dec: cost_usd 74.76, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T18:07Z
+- **Paused.** cl-2.skills.conductor is licensed, and its key is a maintainer in Issues__Skills (e0980dd). I compared the licence with its original first. Pull request 39 is taken in, and none is open.
+- [The hand-over](handover.md) has the nine points that cl-1.maestro asked for.
+
 ## 2026-12-31T14:10Z
 - Pull requests 37 and 38 of account B are read and taken in (Issues__Skills 23c4e54): a picture for link previews (sk-34), and a proposal for each of our five other skills (sk-36). Who keeps those five is not known.
 
