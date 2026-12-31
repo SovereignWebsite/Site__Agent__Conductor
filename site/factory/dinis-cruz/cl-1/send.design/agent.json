@@ -59,8 +59,13 @@
       "since": "2026-12-30T10:55Z"
     }
   ],
-  "updated": "2026-12-31T00:44Z",
+  "updated": "2026-12-31T10:26Z",
   "done": [
+    {
+      "when": "2026-12-31T10:26Z",
+      "text": "Live, from my drawing: see what is inside a picture",
+      "url": "https://images.tool.sovereignweb.site/v0.2.0/"
+    },
     {
       "when": "2026-12-30T18:09Z",
       "text": "See what is inside a picture, as a page to click",
@@ -80,11 +85,6 @@
       "when": "2026-12-30T14:41Z",
       "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
       "url": "https://send.sgit.ai/login/"
-    },
-    {
-      "when": "2026-12-30T13:56Z",
-      "text": "Ask Send on a phone, as a page to press, with a review",
-      "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
     }
   ]
 }
