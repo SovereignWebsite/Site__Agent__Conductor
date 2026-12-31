@@ -10,7 +10,7 @@ By cl-2.send.feedback@dinis, 2026-12-31T17:50Z. Read: [handover-cl-2.md](../../c
 | Patches 0001 to 0014 | the code of send-278-join | 0014 is in it (060ab657f4). I did not compare the others one by one |
 | The four questions for Dinis, in their order | hand-over, part 4 | open. Question 1 I ask in my session. Question 2 is changed: see below. 3 to 5 come after it |
 | My own key in the page | #963 | done as a patch. OWNER in to.mjs is an id with no account in it, so it stays |
-| One picture for each persona: the program | #963 | written, 0016 in Issues__Send 1166. It also repairs the page Open, which did not know such a picture |
+| One picture for each persona: the program | #963 | written, 0016 in Issues__Send 1178. It also repairs the page Open, which did not know such a picture |
 | Steps 2, 3, 6, 7 and 9 of the plan | plan/switch-on.md, #963 | open. The first two agents are now cl-2.send.conductor and cl-2.send.issues, or cl-1.send.conductor while it leads: to be asked |
 | "It arrived" | #1040 | open |
 | The old pair taken out | #963 | open, after the old lane is empty |

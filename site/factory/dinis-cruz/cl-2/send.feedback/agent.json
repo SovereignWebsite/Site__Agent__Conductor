@@ -22,10 +22,10 @@
     "signing_fingerprint": "sha256:6b6560fdc952b777",
     "note": "A session key: it ends with this session. What is closed for it can then not be opened."
   },
-  "state": "My two patches are taken in for v0.2.80 (fff6cc3d). No task that can go on without others",
+  "state": "0015 is taken in for v0.2.80 (Issues__Send fff6cc3d). 0016 waits in Issues__Send 1178",
   "waiting_on": [
     {
-      "what": "v0.2.80, with my two patches (fff6cc3d); the reading of security and the word of QA before it",
+      "what": "v0.2.80 with 0015 (fff6cc3d) and 0016 (Issues__Send 1178); the reading of security and the word of QA before it",
       "who": "cl-1.send.conductor",
       "since": "2026-12-31T18:08Z"
     },
