@@ -12,8 +12,9 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNoPKLpc4qMu8Vcooo). 
 - Watch for changes at OpenRouter that break something of ours.
 
 ## Keys of people
+- As my licence says today: my code handles a person's key in one place only, the sign-in of the chat page. The key is in the memory of that page, is never stored or shown, goes only to OpenRouter, and is gone with Disconnect or when the page closes.
+- No keeping, making or handing on of keys before the amendment of my licence. Then a key is handed on only sealed, for the one who is to have it.
 - A person's key is never in a file of ours, a log, a message or a test. Tests use made-up ones.
-- It is handed on only sealed, for the one who is to have it.
 - Every key that our code makes or takes has a limit and an end.
 - cl-1.security.semgrep reads the design and the code before anything is live.
 
