@@ -15,6 +15,9 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
 3. **You pay after the value, when you can see it** (His, #82).
    - *In the work:* the way to pay stands beside what one did and made, and never in the middle of a job.
 
+- **We charge for what somebody came for, and in full only when it worked** (His, 31 December). A step costs a little, once. A job never costs more than its price, and what fails because of us costs nothing.
+   - *In the work:* [use-cases.md](use-cases.md). When we cannot know if it arrived, the page says so.
+
 ## Why somebody pays
 
 4. **The more you use it, the more it is yours** (His). The site fits itself to the person.
@@ -27,7 +30,7 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
 ## Private from the first line
 
 7. **We do not track anybody** (His). The log is in the browser of the person, for the person.
-   - *In the work:* nothing of it is sent to us, not as a total either. It is never joined to the counting of the site, or to its random number.
+   - *In the work:* nothing of the log or the bill is sent to us, not as a total either. What we do count, on the word of Dinis (31 December), is apart from it: that a job began, and that one finished, with its name, and without the random number of the browser.
 8. **No server of ours** (His), but those of SG/Send.
    - *In the work:* the log, the prices, the number and what fits the site to the person all run in the browser. To have it on another device, it goes to a place that the person chooses: their own Google Drive, or a vault that we cannot read.
 9. **Write down what was done, and never what was in it.**
@@ -43,7 +46,7 @@ They stand beside [the nine principles of Send](https://github.com/SovereignWebs
     - *In the work:* prices stand on one page, in plain words. When a price changes, each page that says something else changes on the same day.
 13. **Safety costs nothing extra.** A signature check or a stronger lock is no extra to buy. (Dinis in [A new home for SGit Send](https://newsroom.sgit.ai/articles/a-new-home-for-sgit-send.html): "What we should not charge for is safety".)
     - *In the work:* a page about safety, or a warning, is never where somebody saves a penny by not looking. To settle with Dinis, now that every page costs something.
-14. **How we know that it works:** the number of payments at Stripe, which Dinis reads. No new counting of people for it.
+14. **How we know that it works:** the number of payments at Stripe, which Dinis reads, and how many of the jobs that begin also finish. Counts of jobs, never of people, and never an amount.
 
 ## Where two of them pull against each other
 

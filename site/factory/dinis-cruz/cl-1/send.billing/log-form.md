@@ -13,6 +13,8 @@ In localStorage of send.sgit.ai, beside the entry of today (`send.sgit.ai.credit
 
 **One line:** `{ t, u, p, w?, c }`
 
+A job is one line too: `{ t, j, s, e, c }`: the id of a job in the catalogue, the ids of its steps that were done, how it ended (going, done, stopped, failed), and the price. All from the lists of units.json. ([use-cases.md](use-cases.md), new on 31 December at 13:14Z.)
+
 | Field | Allowed | Everything else |
 |---|---|---|
 | `t` | Minutes since the day began, 0 to 1439. **No seconds** | the line is dropped |
@@ -31,7 +33,7 @@ So there is **no field in which free text could stand.** What is read back goes 
 
 - One small module writes, and only that. A page can only say `used('press', 'copy')`.
 - Read by the number at the top (the total alone) and by the page about usage. Later by what fits the site to the person.
-- **Nothing of it leaves the browser:** not with the counting (../obs/), not with Ask Send. **One exception, at a press:** on the bill somebody can write why an item was worth more or less, and press Send. Then that item, what was chosen and those words go through the feedback lane (/feedback/). The words are not kept in the log. The recorder of Admin stays apart.
+- **Nothing of it leaves the browser:** not with the counting (../obs/), which on the word of Dinis gets job.begun and job.finished with one word each, apart from this log and without a price, not with Ask Send. **One exception, at a press:** on the bill somebody can write why an item was worth more or less, and press Send. Then that item, what was chosen and those words go through the feedback lane (/feedback/). The words are not kept in the log. The recorder of Admin stays apart.
 - Room: at most 1 MB for all. When it is full, the oldest days become totals.
 - A press on "Clear" empties the days. "Remove everything" in Settings takes all of it.
 

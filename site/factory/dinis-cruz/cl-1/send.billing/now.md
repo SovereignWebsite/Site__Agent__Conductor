@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:20Z
+- **Licensed** (Site__Agent__Maestro__Claude__1 0181a95). Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+- **Dinis, twice in this session** (13:14:30Z, event 5378f633; 13:16:45Z, event 28dd0e8e-c169-4ce0-ac19-762f22231d2a): jobs made of steps, as deep as one likes, charged in full only when they worked; a semantic graph; an admin page; one JSON that the site reads; then to the journalist, for an article. First pass done: use-cases.md, units/, work/tree/, and one job step by step in usage/.
+- cl-1.observability agrees to job.begun and job.finished, apart, never a price. Security decides.
+- **work/0002** takes "Do not count this" off the live page (Dinis, 13:13:07Z). It waits for security and a release.
+
 ## 2026-12-31T13:08Z
 - **The meter is the newsroom's, and stays there** (Dinis, passed on by its journalist). My advice for Send: no fork. Send has its own small core already; the log is written so that the newsroom could take it over later. For Dinis, when security has answered.
 

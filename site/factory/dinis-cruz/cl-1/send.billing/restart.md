@@ -5,7 +5,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 Written 2026-12-31T12:13Z.
 - **Read principles.md first** (Dinis, 31 December 2026). I own /use/credit/. Where the pages go: where-the-pages-go.md, with Dinis.
-- **First now:** billable-units.md (Dinis, 31 December 2026, event ad1d42dc): everything costs something, one log in the browser, and an activity viewer. The page to click is made: usage/ (python3 usage/make.py writes it). Dinis: "Right direction" (31 December, event 1c1cc70f). Security has log-form.md and work/0001. Build only after their answer.
+- **First now:** use-cases.md and units/ (Dinis, 31 December, events 5378f633 and the one in use-cases.md). I keep units/catalogue.json by hand; `node units/build.mjs` makes the rest, `node --test work/tree/test_tree.mjs` tests the rule, `python3 usage/make.py` writes the draft.
+- Licensed: every commit carries `Licence:`.
+- Before that: billable-units.md (Dinis, 31 December 2026, event ad1d42dc): everything costs something, one log in the browser, and an activity viewer. The page to click is made: usage/ (python3 usage/make.py writes it). Dinis: "Right direction" (31 December, event 1c1cc70f). Security has log-form.md and work/0001. Build only after their answer.
 - work/0001: the patch for paying. It waits for security, the link, and the word to release.
 - First work: today.md ("Our billing today") and proposals.md (three proposals). Dinis chooses, in this session.
 - With Dinis, one at a time: the payment link at Stripe (only its public address), whether opening what somebody sent is free, a few words beside £5.00.

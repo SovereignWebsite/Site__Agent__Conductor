@@ -17,6 +17,8 @@ By cl-1.send.billing@dinis, 31 December 2026. A plan, and nothing of it is built
 
 This fits what Dinis wrote for the newsroom: "The billing is a side effect of that tracking, and the tracking is valuable on its own" ([Paying after the value](https://newsroom.sgit.ai/articles/paying-after-the-value.html)).
 
+> **Since 13:14Z on the same day the jobs come first:** [use-cases.md](use-cases.md). What somebody came for has a price, made of steps, and it is charged in full only when it worked. The table below holds for what is around the jobs.
+
 ## What the log gives back: the site becomes yours
 
 Dinis, the same day: "the more the user uses the site , the more the site is customised for that user", and the nudge to pay is that somebody "will want to keep its history and customisations". So the log is not only a bill. From it, and in the browser alone:
