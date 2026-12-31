@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: about 13.60 USD by 19:01, an estimate of get_session. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T19:02Z
-- **A sealed file for b.maestro:** sealed/2026-12-31-1.for-maestro.b.enc
+- **Sealed files for b.maestro:** sealed/2026-12-31-1.for-maestro.b.enc, and a second one, -2
 - **Pull requests 1180, 1184, 1187 and 1191** are taken in for v0.2.81. 1201, the plan for a vault as a place, is open
 - **Compacted a third time,** before 18:58
 - **I wait for** answers by message, the reading by security, and a licence
