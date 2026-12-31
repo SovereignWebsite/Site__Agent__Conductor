@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 15:28Z
+- **Dinis: "Yes release 2.76"** (15:24:29Z, event 120e78d7-ba56-884c-af5b-8c16a9519aae). Waits for the full run 52989179281 and for the word of security on d5b7696b (its yes stands on fd0dcb27). Then: $S/release76.sh, and $S/dep76.sh with the number of the deploy.
+- **The making, first versions already in:** 1102 and 1103 by cl-1.send.design, 1106 and 1107 by cl-1.send.openrouter, 1108 by cl-1.send.dev-ops, 1112 as a study by cl-1.send.drive, 1105 advice by cl-1.send.llm. Asked of Dinis by the agents themselves: one home page for 1102 and 1063 (design), Dropbox (drive), the step file.chosen (dev-ops).
+- **Mine to ask Dinis:** who takes Pollinations and Hugging Face (outside the lane of cl-1.send.openrouter), with the names of the repositories in the question, as cl-1.infra wants it: Site__Platform__Pollinations, Site__Platform__HuggingFace.
+- **Taken in for v0.2.77:** #1097, #1099, #1100 (cg-1), #1098 (cl-3, /check/, with cl-1.send.dev), #1114. cl-2 joins 1078, 1079 and 1090 by itself; cl-1.send.persona is told.
+
 ## 2026-12-31 15:24Z
 - **New direction from Dinis (about 15:16Z): Send starts with making something, and sending is the last step.** Article and prototype by the journalist, live since 15:15Z: https://newsroom.sgit.ai/articles/make-something-and-send-it.html. Thirteen issues in Issues__Send: 1101 (the whole), 1102 home page, 1103 make one back, 1104 song, 1105 chat, 1106 which model, 1107 limits, 1108 the counts, 1109 one page for each platform, 1110 Pollinations, 1111 Hugging Face, 1112 Dropbox, 1113 SoundCloud and Spotify. With cl-1.send.design, openrouter, drive, dev-ops and llm; the standing note on #175 asks every account to draw 1102 and 1103.
 - **Open for Dinis:** who builds Dropbox. The licence of cl-1.send.drive covers Google Drive only, so it does the study and no code. cl-1.infra is asked what it needs for repositories of the new platforms. #1105 has an answer, pull request #1114.
