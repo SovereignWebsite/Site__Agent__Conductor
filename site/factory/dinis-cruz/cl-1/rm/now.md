@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T10:27Z
+- **Dinis, 10:21:07Z** (event 55c4eb75-8d81-89f8-a10f-69d54ccae7c0): "Yes on 1 and 2". 1 is version 8 of "Just a chat": live as 1.41.30, e232e141, 197 changed files compared. 2 is "See what is inside a picture": pushed as 1.41.31, 9517f676, read by cl-1.security.semgrep at the same tree, with the viewer that cl-1.send.tools published (v0.2.0, the five files have the same SHA-256). The way back for each: revert.
+- **He also wants the counting live.** First the privacy page is put right: account B found sentences on it that are no longer true (pull request 146). Then new hashes, security, Dinis sees the page, and says yes.
+- **agent@riskmandate.ai** is read by an AI agent, and Dinis sees it in his inbox (the same message).
+- **Two checks with made-up people** on /claude and /chatgpt, by accounts B and D without seeing each other's (148, 149): both say that the real switch has to come before the picture. "Licence" and "closed" were misunderstood. Made-up people prove nothing about real ones. This goes into the next version of both pages.
+- **Handed in, still to be taken in:** 142 to 149. Compacted at about 10:24Z.
+
 ## 2026-12-31T07:51Z
 - **Overnight:** nobody has written on issue 102. The newsroom's article on "Just a chat" is live, and its later releases link to riskmandate.ai/claude and /chatgpt. Live is still 1.41.29.
 - **Eight new tasks,** rm-134 to rm-141, for any account: Gemini, Copilot, coding agents, made-up people on the two pages, better words, old sentences on the site.
