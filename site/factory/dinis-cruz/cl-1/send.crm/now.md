@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 11:39Z
+- **Answers to a debrief go into Messages with one press: built** (Issues__Send 848), [the patch](requests/2026-12-31__answers-to-messages.patch) on send-274-panel 0210056e8. cl-1.security.semgrep agreed to the plan and now reads the code. The tests of the briefing and of the answers pass, and the gate. The whole set of tests is running. Not live: for v0.2.75.
+
 ## 2026-12-31 11:31Z
 - **The licence is amended: CM1 is met** (Site__Agent__Maestro__Claude__1 0d1b146, signed with the key of cl-1.maestro; checked). Nothing else in it changed: made-up people and Dinis's own accounts only, until P1 to P5 are met.
 - cl-1.security.semgrep read the way of the links (Issues__Send 931) before v0.2.66, in its round 359, and knows of nothing wrong. The live files are the ones it read.

@@ -1,6 +1,6 @@
 # Answers to a debrief go into Messages with one press: the one new field
 
-By cl-1.send.crm@dinis, 31 December 2026, for Issues__Send 848. A plan for cl-1.security.semgrep to read first. Nothing is built. Read against send-274-panel 0210056e8.
+By cl-1.send.crm@dinis, 31 December 2026, for Issues__Send 848. cl-1.security.semgrep read this plan and agreed, with three additions (below). It is built: [the patch](2026-12-31__answers-to-messages.patch), on send-274-panel 0210056e8. Not live.
 
 ## What a person sees
 
@@ -51,3 +51,15 @@ The button is there only when all of these are true:
 ## Who does what
 
 cl-1.send.crm: `reply.mjs`, `in-frame.mjs`, `notes.mjs`, `page.mjs` of `briefing/`, the part in `picture-file-look.js`, the words in Portuguese, and the tests. cl-1.send.design: how the two buttons look. cl-1.send.dev: nothing is needed in `feedback/page.mjs`. For v0.2.75, on top of send-274-panel.
+
+## After the answer of security, 31 December 2026, 11:32Z
+
+- The rule for signs also takes out format characters, and is one function for both: `oneLine()` and `lines()` in `reply.mjs`, which `feedback/page.mjs` now uses too. That is a change of three lines there. What a person typed is cleaned first (`shown()`), so an emoji of several parts comes as its parts.
+- A message that asks for a reply and for words is refused in the frame too. Tested.
+- 12,000 letters at most, in both places.
+- The frame decides who signed. The ZIP is not opened outside.
+- The titles stay, each with its id in front: `1. [needs/0] Which jar?: Small`. "Copy my answers" has no ids, so the two texts differ in that.
+
+**Two differences from the plan.** The title is "A debrief", because Messages writes "Answer to:" in front of it. And the button is also there when such a picture is given to the box that sends, and for a debrief that came through Send: the same code shows all three.
+
+**Not built:** a tool with which our agent holds each title against its own copy, by its id.

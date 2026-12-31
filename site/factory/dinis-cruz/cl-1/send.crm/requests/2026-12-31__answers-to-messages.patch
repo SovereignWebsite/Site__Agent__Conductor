@@ -1,0 +1,395 @@
+From d35f63066701e3c5342d58e7f26cc61746cdf6ac Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:39:49 +0000
+Subject: [PATCH] Answers to a debrief go into the box of Messages with one
+ press (Issues__Send #848)
+
+On /open/ and in the box that sends, below a debrief that one of ours signed, where this browser has Messages.
+reply.mjs takes one more field, words, only for a page that asks for it; the rule for hidden signs is one
+function for the frame and for Messages. Nothing goes before the person presses Send.
+
+Agent: cl-1.send.crm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
+---
+ tests/test_answers_back.mjs               | 21 +++++++++++++++++++++
+ tests/test_briefing.mjs                   |  8 +++++++-
+ tests/test_briefing_page.mjs              |  5 +++++
+ website/assets/app/picture-file-look.js   |  8 +++++---
+ website/assets/briefing/briefing.css      |  8 ++++++--
+ website/assets/briefing/in-frame.mjs      |  9 +++++----
+ website/assets/briefing/into-messages.mjs | 19 +++++++++++++++++++
+ website/assets/briefing/notes.mjs         | 19 +++++++++++--------
+ website/assets/briefing/page.mjs          |  8 ++++----
+ website/assets/briefing/reply.mjs         | 18 +++++++++++++-----
+ website/assets/briefing/view.mjs          |  4 ++--
+ website/assets/feedback/page.mjs          |  4 ++--
+ website/lang/pt/briefing.json             |  2 ++
+ website/lang/pt/open-briefing.json        |  1 +
+ 14 files changed, 103 insertions(+), 31 deletions(-)
+ create mode 100644 website/assets/briefing/into-messages.mjs
+
+diff --git a/tests/test_answers_back.mjs b/tests/test_answers_back.mjs
+index cceb020a6..e84780392 100644
+--- a/tests/test_answers_back.mjs
++++ b/tests/test_answers_back.mjs
+@@ -125,3 +125,24 @@ test('a debrief in the conversation: the original comes back byte for byte, the
+     for (const p of [page, other]) { await p.waitForFunction(() => document.querySelector('.fb-said')?.textContent === 'You answered.' && !document.querySelector('.fb-asks'), null, { timeout: WAIT }); assert.match(await p.innerText('#fb-log'), /I have seen debrief 3\.\s+1\. Which jam\?: <b>Fig<\/b>\s+2\. What else\?: Honey\s+Question 1 in the debrief: choice 2\s+Note on blockers\/0: Tell me more/) }
+     await v.context.close(); await rm(at, { recursive: true, force: true })
+ })
++
++for (const [lang, width] of [['en', 1280], ['pt', 390]]) test(`#848, ${lang}, ${width} px: on /open/ the answers to a debrief of ours go into the box of Messages with one press, and nothing goes before Send; a stranger's picture, and a browser with no Messages, have the copy alone`, async () => {
++    const v = await visitor({ viewport: { width, height: 900 }, locale: lang === 'pt' ? 'pt-PT' : 'en-GB' }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
++    const ours = await crypto.subtle.generateKey(EC, true, ['sign', 'verify']), { x, y } = await crypto.subtle.exportKey('jwk', ours.publicKey), code = await readFile(path.join(M.ROOT, 'website/assets/briefing/signers.mjs'), 'utf8'), first = 'export const SIGNERS = ['; assert.ok(code.includes(first))
++    await v.context.route('**/assets/briefing/signers.mjs*', r => r.fulfill({ contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' }, body: code.replace(first, `${first} { name: 'Made-up Agent', x: '${x}', y: '${y}' },`) }))
++    const jam = { format: 'debrief/1', from: 'Made-up Agent', number: 3, at: '2026-12-29T16:00:00Z', headline: 'Jam', needs: [{ title: 'Which jar?', options: ['Large', 'Small'] }], blockers: [{ what: 'The sugar', who: 'the shop' }] }
++    const see = async (d, keys) => { await go(page, '/open/'); await page.setInputFiles('#open-picture', { name: 'd.png', mimeType: 'image/png', buffer: Buffer.from(await parcel({ 'debrief.json': JSON.stringify(d) }, { keys })) }); const f = await (await page.waitForSelector('.briefing-frame', { timeout: WAIT })).contentFrame(); await f.waitForSelector('#b-view h1', { timeout: WAIT }); await f.locator('.b-choices button').nth(1).click(); return f }, ways = f => f.locator('.b-answers button:visible').count()
++    assert.equal(await ways(await see(jam, ours)), 1, 'no Messages here yet')
++    await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.click('#fb-yes', { timeout: WAIT }); await page.waitForSelector('#fb-text', { timeout: WAIT })
++    assert.equal(await ways(await see({ ...jam, from: 'Quiet Heron' })), 1, 'a stranger'); assert.equal(await ways(await see(jam)), 1, 'our name with a strange key')
++    const f = await see(jam, ours); assert.equal(await ways(f), 2); await f.locator('.b-note summary').first().click(); await f.fill('.b-note[open] textarea', 'White\u202e or brown?'); await M.noFault(page, `answers-words-${lang}`); await M.look(page, `answers-words-${lang}`)
++    // a frame with a fault, and no press of anybody: nothing opens. Another window, and words with a hidden sign, neither
++    const say = (words, later = 0) => f.evaluate(([words, later]) => { setTimeout(() => parent.postMessage({ what: 'send.sgit.ai/briefing/reply', reply: { seen: true, picks: [], notes: [], words } }, '*'), later) }, [words, later]); await say('By itself', 6500); await page.waitForTimeout(7200);          // evaluate() counts as a press, and that lasts five seconds assert.equal(await page.locator('#fb-pane:not([hidden])').count(), 0)
++    const put = f.locator('.b-ways button').first(); assert.equal(await put.innerText(), lang === 'pt' ? 'Pôr nas Mensagens' : 'Put them into Messages'); await put.click(); const box = page.frameLocator('#fb-pane iframe').locator('#fb-text'), want = 'My answers to debrief 3 of Made-up Agent (2026-12-29T16:00:00Z):\n1. [needs/0] Which jar?: Small\nNotes:\n- [blockers/0] '
++    await page.waitForSelector('#fb-pane:not([hidden]) iframe:not(.fb-waits)', { timeout: WAIT }); await page.waitForTimeout(500); const got = await box.inputValue(); assert.ok(got.startsWith(want), got); assert.match(got, /"The sugar": White or brown\?$/); assert.match(await page.frameLocator('#fb-pane iframe').locator('#fb-for').innerText(), /cl-1\.send\.design/); await M.look(page, `answers-in-messages-${lang}`)
++    await say('turned \u202e'); if (width > 899) { await page.waitForTimeout(1100); await put.click(); await page.waitForTimeout(400) } assert.equal(await box.inputValue(), got, 'the same words are there once'); assert.equal(posted.length, 0, 'nothing goes before Send')
++    await page.frameLocator('#fb-pane iframe').locator('#fb-send').click(); for (let i = 0; i < 100 && !posted.length; i++) await page.waitForTimeout(100); assert.equal(posted.length, 1)
++    // who asks for both ways gets none, also in the frame itself
++    assert.equal(await page.evaluate(async () => { const src = [...document.querySelectorAll('script[type=module]')].map(s => s.getAttribute('src')).find(s => s?.includes('/assets/')) ?? '', m = await import(`${src.replace(/\/assets\/.*/, '')}/assets/briefing/in-frame.mjs`); return m.inFrame(document.createElement('div'), new Blob(['x']), { onReply() {}, onWords() {} }).then(() => 'in', e => e.name) }), 'TypeError')
++    assert.deepEqual(v.faults, []); await v.context.close()
++})
+diff --git a/tests/test_briefing.mjs b/tests/test_briefing.mjs
+index a2024cd24..878b053db 100644
+--- a/tests/test_briefing.mjs
++++ b/tests/test_briefing.mjs
+@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
+ import { deflateRawSync } from 'node:zlib'
+ import { read, mayBe, LIMITS } from '../website/assets/briefing/read.mjs'
+ import { strip } from '../website/assets/secret/photo-data.mjs'
+-import { check, idOf, MOST } from '../website/assets/briefing/reply.mjs'
++import { check, idOf, MOST, lines, oneLine, shown } from '../website/assets/briefing/reply.mjs'
+ import { signerOf, numberOf, pretends, SIGNERS } from '../website/assets/briefing/signers.mjs'
+ import { linkOf } from '../website/assets/briefing/links.mjs'
+ import { crc32 } from '../website/assets/app/zip.js'
+@@ -95,3 +95,9 @@ test('an address of a briefing (#931): https alone, and the site as the browser
+     for (const x of ['https://send.sgit.ai.example.com/', 'https://xsend.sgit.ai/', 'https://s\u0435nd.sgit.ai/']) assert.equal(linkOf(x).ours, false, x); assert.match(linkOf('https://s\u0435nd.sgit.ai/').host, /^xn--/)
+     for (const x of ['https://send.sgit.ai/open/#1a2B3c4D5e6F7g8H9i0J1k2L', 'https://example.com/?token=abcdef123', 'https://example.com/x?a=1&api_key=abcdef']) assert.equal(linkOf(x).key, true, x)
+ })
++test('the answers as text (#848): only for a page that asks, with no hidden sign, and never longer than the box of Messages', () => {
++    const r = words => ({ seen: true, picks: [{ id: 'needs/0', pick: 1 }], notes: [], words }), yes = { words: true }
++    assert.equal(check(r('My answers')), null, 'nobody asked for them'); assert.deepEqual(check(r('One\n1. [needs/0] Two: é 🙂'), yes), r('One\n1. [needs/0] Two: é 🙂')); assert.equal('words' in check({ seen: true, picks: [], notes: [] }, yes), false)
++    for (const bad of ['', null, 7, ['a'], { a: 1 }, 'x'.repeat(MOST.words + 1), 'a\u202eb', 'a\u200bb', 'a\u2066b', 'a\ufeffb', 'a\u0000b', 'a\rb', 'a\tb', 'a\u2028b', 'a\ue000b']) assert.equal(check(r(bad), yes), null, JSON.stringify(bad)?.slice(0, 30))
++    assert.ok(check(r('x'.repeat(MOST.words)), yes)); assert.ok(!oneLine('a\nb', 9)); assert.ok(lines('a\nb', 9)); assert.equal(shown('a\r\nb\tc\u202ed\u200be\u2028f'), 'a\nb cde\nf'); assert.ok(lines(shown('👨\u200d👩\u200d👧 \ue000')))
++})
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index c838d891e..9b22cd16d 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -140,6 +140,11 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await page.evaluate(() => postMessage({ what: 'send.sgit.ai/briefing/reply', reply: { seen: true, picks: [], notes: [] } }, '*')); await page.waitForTimeout(300)
+         assert.deepEqual(await page.evaluate(() => window.got), [{ seen: true, picks: [], notes: [] }, { seen: true, picks: [{ id: 'needs/0', pick: 1 }], notes: [{ on: 'blockers/0', asks: [1], text: 'Which key?' }] }]); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('a message that asks the frame for a reply and for words is refused there: it opens nothing (#848)', async () => {
++        const v = await visitor(), { page } = v; await go(page, '/open/'); const b = [...await made(page)]
++        const ask = more => page.evaluate(async ([b, more]) => { const f = document.createElement('iframe'); f.setAttribute('sandbox', 'allow-scripts'); f.src = '/briefing/?lang=en'; f.className = 'briefing-frame'; document.querySelector('.briefing-frame')?.remove(); const here = new Promise(ok => addEventListener('message', function on(e) { if (e.source === f.contentWindow && e.data === 'send.sgit.ai/briefing/here') { removeEventListener('message', on); ok() } })); document.body.append(f); await here; f.contentWindow.postMessage({ what: 'send.sgit.ai/briefing/take', bytes: Uint8Array.from(b).buffer, ...more }, '*') }, [b, more])
++        await ask({ reply: true, words: true }); await page.waitForTimeout(1500); assert.ok(await (await (await page.$('.briefing-frame')).contentFrame()).isHidden('#b-view')); await ask({ words: true }); const f = await inside(page); await f.click('text=Choose 2'); assert.equal(await f.locator('.b-answers button:visible').count(), 1, 'a strange key gets the copy alone'); await v.context.close()
++    })
+     test('on the home page it can still be sent on as a file', async () => {
+         const v = await visitor({ viewport: { width: 1280, height: 844 } }), { page } = v; await go(page, '/'); await page.waitForLoadState('networkidle'); await drop(page, '#drop', await made(page)); await inside(page); await page.waitForTimeout(800); assert.ok(!(await page.locator('#photo-data').count()) || await page.isHidden('#photo-data'), 'not said to who only opens it'); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); assert.equal(await page.locator('.briefing-frame').count(), 0); assert.match(await page.innerText('#picked'), /seven\.png/)
+         await page.waitForFunction(() => /signed files in it, so it goes as it is/.test(document.querySelector('#send-form').innerText), null, { timeout: WAIT }); assert.doesNotMatch(await page.innerText('#send-form'), /Notes removed/); await v.context.close()
+diff --git a/website/assets/app/picture-file-look.js b/website/assets/app/picture-file-look.js
+index 68deeb7c6..1c36667b6 100644
+--- a/website/assets/app/picture-file-look.js
++++ b/website/assets/app/picture-file-look.js
+@@ -98,6 +98,8 @@ const looks = () => styles ??= Promise.all(['/assets/viewers.css', '/assets/open
+ const latin = async (f, n) => new TextDecoder('latin1').decode(await f.slice(-n).arrayBuffer().catch(() => new ArrayBuffer(0)))
+ /** Several signed files in one picture (#857): behind it stands the list of a ZIP that names parcel/1.json. Told by the end of the file, with nothing loaded. */
+ export const hasBriefing = async f => f?.size > 500 && /PK\x05\x06[^]{18}$/.test(await latin(f, 22)) && (await latin(f, 65536)).includes('parcel/1.json')
++/** The way of the answers into Messages (#848), where this browser has it; else the frame only copies them. */
++const toMessages = place => import('../briefing/into-messages.mjs').then(m => m.way(place)).catch(() => ({}))
+ /** On /open/ (#857): true when it was such a picture. It is shown by /briefing/, in a frame that can talk to nobody. Here and not in open.js, so that /open/ weighs no more. */
+ export async function onOpen(file, { box, prog }, current, showGiven) {
+     if (!await hasBriefing(file)) return false
+@@ -107,7 +109,7 @@ export async function onOpen(file, { box, prog }, current, showGiven) {
+         const m = await import('../briefing/in-frame.mjs'); if (!current()) return true
+         showGiven(); prog.textContent = ''; prog.classList.remove('going', 'error'); document.documentElement.classList.add('o-link')
+         title.textContent = 'A picture with several files in it'; words.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; words.hidden = false
+-        const f = await m.inFrame(box, file); if (!current()) return true
++        const f = await m.inFrame(box, file, await toMessages(box)); if (!current()) return true
+         at('another').hidden = false; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true })
+     } catch (e) { if (current()) { prog.classList.remove('going'); prog.classList.add('error'); prog.textContent = e.message } }
+     return true
+@@ -115,7 +117,7 @@ export async function onOpen(file, { box, prog }, current, showGiven) {
+ async function briefing({ file, current, under, place, hold, back }) {
+     const [m, { ask }] = await Promise.all([import('../briefing/in-frame.mjs'), import('./picture.js')]); if (!current()) return true
+     hold(); under.replaceChildren(); place.classList.remove('hidden')
+-    try { const f = await m.inFrame(place, file); if (!current()) return true; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.focus({ preventScroll: true }) } catch (e) { if (!current()) return true; place.replaceChildren(e.message) }
++    try { const f = await m.inFrame(place, file, await toMessages(place)); if (!current()) return true; import('../obs/count.js').then(m => m.count('secret.read'), () => {}); f.focus({ preventScroll: true }) } catch (e) { if (!current()) return true; place.replaceChildren(e.message) }
+     ask(under, 'Somebody sent you this picture, or do you want to send it on?', [['Send it on as a file', () => { place.replaceChildren(); place.classList.add('hidden'); under.replaceChildren(); back() }]])
+     return true
+ }
+@@ -125,7 +127,7 @@ export function offer(blob, row, box) {
+     const make = (tag, more) => Object.assign(document.createElement(tag), more), says = make('p', { id: 'inside-says', textContent: 'This picture has several signed files in it.' }), go = make('button', { type: 'button', className: 'btn', id: 'show-inside', textContent: 'Show what is in it' }), place = make('div', { id: 'inside' }); says.setAttribute('role', 'status')
+     go.addEventListener('click', async () => {
+         go.disabled = true
+-        try { const f = await (await import('../briefing/in-frame.mjs')).inFrame(place, blob); go.remove(); says.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }) }
++        try { const f = await (await import('../briefing/in-frame.mjs')).inFrame(place, blob, await toMessages(place)); go.remove(); says.textContent = 'They are signed, and not encrypted. They are shown on a page that can talk to nobody.'; f.scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }) }
+         catch (e) { go.disabled = false; says.textContent = e instanceof TypeError ? 'The page that shows a briefing did not come. Check the connection, and give the picture again.' : e.message }
+     })
+     row.before(says); row.prepend(go); row.querySelector('#save-file')?.classList.add('secondary'); box.append(place)
+diff --git a/website/assets/briefing/briefing.css b/website/assets/briefing/briefing.css
+index 2ba0a7642..3dbe61cec 100644
+--- a/website/assets/briefing/briefing.css
++++ b/website/assets/briefing/briefing.css
+@@ -118,7 +118,11 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
+ .b-answers details[open] { flex-basis: 100%; }
+ .b-answers summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+ .b-answers pre { max-height: 32vh; }
+-.b-answers > button { font-size: 1.05rem; min-height: 50px; }
++.b-answers > button, .b-ways > button { font-size: 1.05rem; min-height: 50px; }
++/* two ways for the answers: into Messages, and copied (#848) */
++.b-answers > .b-ways { display: flex; flex: 0 1 auto; flex-wrap: wrap; gap: 8px; margin: 0; }
++.b-answers > .b-long { flex-basis: 100%; margin: 0; order: -1; }
++.b-answers > .b-long:empty { display: none; }
+ @container deb (min-width: 820px) {
+     .b-main[data-two=yes] { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
+     .b-asks-you:not([data-under]) { display: none; }
+@@ -136,6 +140,6 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
+     .b-arrow span { display: none; }
+     .b-answers { column-gap: 10px; padding: 6px 6px 6px 12px; }
+     .b-answers > :is(p, details) { flex-basis: 90px; font-size: .92rem; line-height: 1.3; }
+-    .b-page .b-answers > .btn { font-size: 1rem; min-height: 46px; padding: 6px 14px; }
++    .b-page .b-answers > .btn, .b-page .b-ways > .btn { font-size: 1rem; min-height: 46px; padding: 6px 14px; }
+ }
+ @media (max-width: 480px) { .b-framed .b-page { padding: 8px 4px 12px; } }
+diff --git a/website/assets/briefing/in-frame.mjs b/website/assets/briefing/in-frame.mjs
+index 9256c37e7..3525d712f 100644
+--- a/website/assets/briefing/in-frame.mjs
++++ b/website/assets/briefing/in-frame.mjs
+@@ -7,17 +7,18 @@ export { mayBe } from './read.mjs'
+  *  (cl-1.security.semgrep, 29 December 2026). So it is known by its window and by the origin "null", and what goes in has no address: frame-src allows only our page there.
+  *  allow-downloads is for "Save it", which a person presses.
+  *  place: where the frame goes. onReply: for a page that can send a reply (Messages). It is called with the checked reply of reply.mjs at each press; without it the button in
+- *  the frame copies the text. Gives the frame once the bytes are handed over; it throws when the page did not come. */
+-export async function inFrame(place, file, { onReply = null } = {}) {
++ *  the frame copies the text. onWords: for a page that can open Messages beside it (into-messages.mjs, #848): it is called with the answers as text. Never both. Gives the frame once the bytes are handed over; it throws when the page did not come. */
++export async function inFrame(place, file, { onReply = null, onWords = null } = {}) {
++    if (onReply && onWords) throw new TypeError('onReply or onWords, not both')
+     const bytes = await file.arrayBuffer(), f = document.createElement('iframe'), from = e => e.source === f.contentWindow && e.origin === 'null'
+     f.setAttribute('sandbox', 'allow-scripts allow-downloads'); f.setAttribute('allow', 'clipboard-write; fullscreen'); f.title = 'The briefing in the picture'; f.className = 'briefing-frame'; f.src = `/briefing/?lang=${document.documentElement.lang.slice(0, 2)}`
+     if (!document.querySelector('link[href^="/assets/briefing/frame.css"]')) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: '/assets/briefing/frame.css' }))
+     await new Promise((ok, no) => {
+         const end = setTimeout(() => { removeEventListener('message', here); f.remove(); no(new Error('The page that shows a briefing did not come. Check the connection, and give the picture again.')) }, 20000)
+-        const here = e => { if (!from(e) || e.data !== HERE) return; clearTimeout(end); removeEventListener('message', here); f.contentWindow.postMessage({ what: TAKE, bytes, reply: !!onReply, theme: document.documentElement.dataset.theme }, '*', [bytes]); ok() }
++        const here = e => { if (!from(e) || e.data !== HERE) return; clearTimeout(end); removeEventListener('message', here); f.contentWindow.postMessage({ what: TAKE, bytes, reply: !!onReply, words: !!onWords, theme: document.documentElement.dataset.theme }, '*', [bytes]); ok() }
+         addEventListener('message', here); place.replaceChildren(f)
+     })
+-    if (onReply) { const heard = e => { if (!f.isConnected) return removeEventListener('message', heard); if (!from(e) || e.data?.what !== REPLY) return; const r = check(e.data.reply); if (r) onReply(r) }; addEventListener('message', heard) }
++    if (onReply || onWords) { const heard = e => { if (!f.isConnected) return removeEventListener('message', heard); if (!from(e) || e.data?.what !== REPLY) return; const r = check(e.data.reply, { words: !!onWords }); if (r) onReply ? onReply(r) : r.words && onWords(r.words) }; addEventListener('message', heard) }
+     const pressed = e => { if (!f.isConnected) return removeEventListener('message', pressed); if (from(e) && e.data?.what === LINK && typeof e.data.url === 'string') import('./leave.mjs').then(m => f.isConnected && m.ask(e.data.url, f)).catch(() => {}) }; addEventListener('message', pressed)          // a link of the briefing: this page looks at it again, and asks (#931)
+     return f
+ }
+diff --git a/website/assets/briefing/into-messages.mjs b/website/assets/briefing/into-messages.mjs
+new file mode 100644
+index 000000000..ed486208a
+--- /dev/null
++++ b/website/assets/briefing/into-messages.mjs
+@@ -0,0 +1,19 @@
++/* into-messages.mjs: "Put them into Messages" below a debrief (Issues__Send #848; read by cl-1.security.semgrep, 31 December 2026). The answers come out of the frame as checked text (reply.mjs)
++ * and go into the box of Messages beside the page, by the event of feedback/button.mjs. The person reads them there and presses Send: nothing goes by itself.
++ * For whom and the title are ours, never the frame's or the picture's. That one of ours signed the picture is said by the frame alone, so it decides about the button and about nothing else here. */
++import { loadApi, accountNow } from '../app/api.js'
++import { h } from '../app/ui.js'
++const TO = 'cl-1.send.design', TITLE = 'A debrief'
++/** place: the box with the frame. Gives { onWords } for inFrame(), or {} where this persona has no Messages, this page may not show it, or the browser does not say whether somebody just pressed. */
++export async function way(place) {
++    const rule = document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content
++    if (window.top !== window || !navigator.userActivation || rule && !/frame-src[^;]*\/feedback\/(?=[\s;]|$)/.test(rule) || !localStorage.getItem('send.sgit.ai.feedback-on')) return {}
++    await loadApi(); if (!accountNow()?.storage.getItem('send.sgit.ai.feedback')) return {}
++    let last = '', when = -Infinity
++    return { async onWords(words) {
++        if (!navigator.userActivation.isActive || performance.now() - when < 1000) return; when = performance.now()          // only after a press, and once a second
++        const text = words === last ? '' : words          // the same words a second time: Messages opens, and its box stays as it is
++        await import('/assets/feedback/button.mjs').catch(() => {}); place.querySelector('.into-messages')?.remove()
++        if (document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail: { to: TO, title: TITLE, text } }))) place.append(h('p', { class: 'into-messages progress error', role: 'status' }, 'Messages did not open. Copy your answers instead.')); else last = words
++    } }
++}
+diff --git a/website/assets/briefing/notes.mjs b/website/assets/briefing/notes.mjs
+index 3390e0e9a..b349e12dd 100644
+--- a/website/assets/briefing/notes.mjs
++++ b/website/assets/briefing/notes.mjs
+@@ -1,7 +1,7 @@
+ /* notes.mjs: what the reader says to a briefing (Issues__Send #857): a choice, words, or a note on any item. It makes one text to copy; or, where the page around it takes a reply (Messages), it gives it the reply of reply.mjs. It sends nothing itself. A choice of the
+  * sender is shown as text beside a number, so that every word on a button is ours. A module of its own, so that it can go or change without the viewer. */
+ import { h, button, flash } from '../app/ui.js'
+-import { MOST, check } from './reply.mjs'
++import { MOST, check, shown } from './reply.mjs'
+ const ASKS = ['Give me the link', 'Tell me more']
+ /** In a frame with an origin of its own a browser may refuse the clipboard. Then the text is marked and copied in the older way, which needs only the press. */
+ async function copyFrom(pre, whole, b) {
+@@ -9,16 +9,19 @@ async function copyFrom(pre, whole, b) {
+     const was = whole.open; whole.open = true; getSelection().selectAllChildren(pre); let done = false; try { done = document.execCommand('copy') } catch { /* by hand */ }
+     if (done) { getSelection().removeAllRanges(); whole.open = was } flash(b, done ? 'Copied' : 'Select and copy')
+ }
+-/** give: takes a checked reply, or null, and then the button copies the text. */
+-export function notes({ from, number, at, title = '', give = null }) {
+-    const said = [], pre = h('pre', { tabindex: '0' }), count = h('summary', {}), whole = h('details', {}, count, pre), idle = h('p', { class: 'muted' }, 'This says that you have seen it, and not that you agree.'), go = button(give ? 'I have seen it' : 'Copy my answers', () => { if (!give) return copyFrom(pre, whole, go); const r = reply(); if (r) give(r) }, ''), bar = h('div', { class: 'b-answers', role: 'region', 'aria-label': 'Your answers', hidden: !give }, whole, give && idle, go); let n = 0; whole.hidden = true
++/** give: takes a checked reply, or null, and then the button copies the text. put: takes one with the answers as text, for the box of Messages (#848), or null: only for what one of ours signed. There each answer
++ *  has its id in front, [needs/0], so that the agent can hold the title against its own. */
++export function notes({ from, number, at, title = '', give = null, put = null }) {
++    const said = [], pre = h('pre', { tabindex: '0' }), count = h('summary', {}), whole = h('details', {}, count, pre), idle = h('p', { class: 'muted' }, 'This says that you have seen it, and not that you agree.'), go = button(give ? 'I have seen it' : 'Copy my answers', () => { if (!give) return copyFrom(pre, whole, go); const r = reply(); if (r) give(r) }, put ? 'secondary' : ''), long = h('p', { class: 'b-long', role: 'status' }), into = put && button('Put them into Messages', () => { const r = reply(true); long.textContent = r ? '' : 'This is too long for Messages. Copy your answers instead.'; if (r) put(r) }, ''), bar = h('div', { class: 'b-answers', role: 'region', 'aria-label': 'Your answers', hidden: !give }, whole, give && idle, put && long, put ? h('p', { class: 'b-ways' }, into, go) : go); let n = 0; whole.hidden = true
++    const parts = () => { const has = said.filter(a => a.picks.size || a.text); return [has.filter(a => a.need), has.filter(a => !a.need), a => [...a.picks, a.text].filter(Boolean).join('. ')] }
+     const write = () => {
+-        const has = said.filter(a => a.picks.size || a.text), A = has.filter(a => a.need), M = has.filter(a => !a.need), words = a => [...a.picks, a.text].filter(Boolean).join('. '), many = (k, w) => k && `${k} ${w}${k > 1 ? 's' : ''}`
++        const [A, M, words] = parts(), has = [...A, ...M], many = (k, w) => k && `${k} ${w}${k > 1 ? 's' : ''}`
+         if (give) go.textContent = has.length ? 'Send my answers' : 'I have seen it'; bar.hidden = !has.length && !give; whole.hidden = !has.length; idle.hidden = !!has.length; for (const a of said) a.mark?.(a.picks.size || a.text); count.textContent = [many(A.length, 'answer'), many(M.length, 'note')].filter(Boolean).join(', ')
+-        pre.textContent = [`My answers to ${number ? `debrief ${number}` : title ? `"${title}"` : 'the picture'} of ${from} (${at}):`, ...A.map(a => `${a.need}. ${a.title}: ${words(a)}`), ...(M.length ? ['Notes:'] : []), ...M.map(a => `- ${a.where}, "${a.title}": ${words(a)}`)].join('\n')
++        long.textContent = ''; pre.textContent = text(A, M, words)
+     }
+-    const reply = () => check({ seen: true, picks: said.filter(a => a.need && (a.picks.size || a.text)).slice(0, MOST.picks).map(a => ({ id: a.id, ...(a.picks.size ? { pick: a.choices.indexOf([...a.picks][0]) } : {}), ...(a.text ? { text: a.text } : {}) })),
+-        notes: said.filter(a => !a.need && (a.picks.size || a.text)).slice(0, MOST.notes).map(a => ({ on: a.id, asks: ASKS.flatMap((x, i) => a.picks.has(x) ? [i] : []), ...(a.text ? { text: a.text } : {}) })) })
++    const text = (A, M, words, id = () => '') => [`My answers to ${number ? `debrief ${number}` : title ? `"${title}"` : 'the picture'} of ${from} (${at}):`, ...A.map(a => `${a.need}. ${id(a)}${a.title}: ${words(a)}`), ...(M.length ? ['Notes:'] : []), ...M.map(a => `- ${id(a)}${a.where}, "${a.title}": ${words(a)}`)].join('\n')
++    const reply = (asked = false) => check({ seen: true, picks: said.filter(a => a.need && (a.picks.size || a.text)).slice(0, MOST.picks).map(a => ({ id: a.id, ...(a.picks.size ? { pick: a.choices.indexOf([...a.picks][0]) } : {}), ...(a.text ? { text: a.text } : {}) })),
++        notes: said.filter(a => !a.need && (a.picks.size || a.text)).slice(0, MOST.notes).map(a => ({ on: a.id, asks: ASKS.flatMap((x, i) => a.picks.has(x) ? [i] : []), ...(a.text ? { text: a.text } : {}) })), ...(asked ? { words: shown(text(...parts(), a => `[${a.id}] `)) } : {}) }, { words: asked })
+     const field = (about, choices, label, one) => {
+         const a = { ...about, choices, picks: new Set(), text: '' }, id = `b-say-${n++}`, all = []; said.push(a)
+         const press = o => () => { const was = a.picks.has(o); if (one) a.picks.clear(); if (was) a.picks.delete(o); else a.picks.add(o); for (const [b, x] of all) b.setAttribute('aria-pressed', String(a.picks.has(x))); write() }
+diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
+index 3ee8448bd..30b286108 100644
+--- a/website/assets/briefing/page.mjs
++++ b/website/assets/briefing/page.mjs
+@@ -14,18 +14,18 @@ if (/^\w\w$/.test(lang) && document.querySelector(`[data-lang][lang="${lang}"]`)
+ 
+ const $ = id => document.getElementById(id), says = $('b-says'), framed = window !== window.top
+ let round = 0
+-async function open(bytes, give = null) {
++async function open(bytes, give = null, put = null) {
+     const mine = ++round; says.classList.remove('error'); says.textContent = 'Checking the picture, in this browser…'; $('b-view').hidden = true
+     try {
+         const got = await read(bytes), name = signerOf(got.key), number = name ? '' : await numberOf(got.key); if (mine !== round) return
+-        await show($('b-view'), got, { name, number, give, leave: framed ? url => window.parent.postMessage({ what: LINK, url }, location.origin) : null }); if (mine !== round) return
++        await show($('b-view'), got, { name, number, give, put, leave: framed ? url => window.parent.postMessage({ what: LINK, url }, location.origin) : null }); if (mine !== round) return
+         says.textContent = ''; $('b-door').hidden = true; $('b-view').hidden = false;          // the page around it puts the focus on this frame
+     } catch (e) { if (mine !== round) return; says.classList.add('error'); says.textContent = e instanceof BriefingError ? e.message : 'This picture could not be shown.' }
+ }
+ // Only in a frame, and only from the page of ours around it. By itself this page opens nothing: there it would have the origin of the site, with its storage
+ if (framed) {
+     document.documentElement.classList.add('b-framed'); $('b-door').hidden = true
+-    addEventListener('message', e => { if (e.source === window.parent && e.origin === location.origin && e.data?.what === TAKE && e.data.bytes instanceof ArrayBuffer) { if (['night', 'day'].includes(e.data.theme)) document.documentElement.dataset.theme = e.data.theme          // it cannot read the choice that this browser keeps
+-        open(new Uint8Array(e.data.bytes), e.data.reply === true ? reply => window.parent.postMessage({ what: REPLY, reply }, location.origin) : null) } })
++    addEventListener('message', e => { if (e.source === window.parent && e.origin === location.origin && e.data?.what === TAKE && e.data.bytes instanceof ArrayBuffer && !(e.data.reply === true && e.data.words === true)) { if (['night', 'day'].includes(e.data.theme)) document.documentElement.dataset.theme = e.data.theme          // it cannot read the choice that this browser keeps
++        const out = reply => window.parent.postMessage({ what: REPLY, reply }, location.origin); open(new Uint8Array(e.data.bytes), e.data.reply === true ? out : null, e.data.words === true ? out : null) } })
+     window.parent.postMessage(HERE, location.origin)
+ }
+diff --git a/website/assets/briefing/reply.mjs b/website/assets/briefing/reply.mjs
+index 3d5c3c9a0..f7474d9fa 100644
+--- a/website/assets/briefing/reply.mjs
++++ b/website/assets/briefing/reply.mjs
+@@ -1,17 +1,25 @@
+ /* reply.mjs: what comes back out of /briefing/ (Issues__Send #857, plan of cl-1.send.design, allowed by cl-1.security.semgrep). Exactly this, and nothing beside it:
+  *   { seen: true, picks: [{ id, pick?, text? }], notes: [{ on, asks: [0|1], text? }] }
+  * pick: the place of the choice in the list of the briefing, from 0. asks: 0 is "Give me the link", 1 is "Tell me more". Both sides use check(): the page in the frame before
+- * it gives a reply, and the page around it before it believes one. Seen is not agreed, and a note is a question. */
+-export const MOST = { picks: 12, notes: 40, text: 2000, choices: 5 }
++ * it gives a reply, and the page around it before it believes one. Seen is not agreed, and a note is a question.
++ * words: the answers as text, for the box of Messages (#848, cl-1.security.semgrep, 31 December 2026). Only for a page that asks for them, with { words: true }; without that a reply with words is refused. */
++export const MOST = { picks: 12, notes: 40, text: 2000, choices: 5, words: 12000 }
++/** One line of words, with no hidden sign in it: no control or format character (what turns the direction of a text, what has no width), and none of private use. feedback/page.mjs uses the same two. */
++const HIDDEN = /[\p{Cc}\p{Cf}\p{Co}\p{Cs}\u2028\u2029]/u
++export const oneLine = (x, most) => typeof x === 'string' && x.length <= most && !HIDDEN.test(x)
++/** The same for a text with line breaks. */
++export const lines = (x, most = MOST.words) => typeof x === 'string' && x.length <= most && oneLine(x.replaceAll('\n', ''), most)
++/** What somebody wrote, without the signs that lines() refuses: an emoji of several parts falls into its parts, and a tab is a space. */
++export const shown = x => x.replace(/\r\n?|[\u2028\u2029]/g, '\n').replaceAll('\t', ' ').replace(new RegExp(HIDDEN.source, 'gu'), c => c === '\n' ? c : '')
+ const ID = /^[A-Za-z0-9_/-]{1,64}$/, whole = (n, most) => Number.isInteger(n) && n >= 0 && n < most
+ /** An id that may go out: the one of the briefing when it has the right letters, else its place. */
+ export const idOf = (id, place) => typeof id === 'string' && ID.test(id) ? id : place
+ /** Gives a new object with these fields alone, or null when anything is not in the form. */
+-export function check(r) {
++export function check(r, { words: asked = false } = {}) {
+     const only = (o, ...names) => !!o && typeof o === 'object' && !Array.isArray(o) && Object.keys(o).every(k => names.includes(k)), words = t => t === undefined || typeof t === 'string' && t.length > 0 && t.length <= MOST.text
+-    if (!only(r, 'seen', 'picks', 'notes') || r.seen !== true || !Array.isArray(r.picks) || r.picks.length > MOST.picks || !Array.isArray(r.notes) || r.notes.length > MOST.notes) return null
++    if (!only(r, 'seen', 'picks', 'notes', ...asked ? ['words'] : []) || r.words !== undefined && !(r.words && lines(r.words)) || r.seen !== true || !Array.isArray(r.picks) || r.picks.length > MOST.picks || !Array.isArray(r.notes) || r.notes.length > MOST.notes) return null
+     const good = r.picks.every(p => only(p, 'id', 'pick', 'text') && ID.test(p.id) && typeof p.id === 'string' && (p.pick === undefined || whole(p.pick, MOST.choices)) && words(p.text) && (p.pick !== undefined || p.text !== undefined))
+         && r.notes.every(n => only(n, 'on', 'asks', 'text') && typeof n.on === 'string' && ID.test(n.on) && Array.isArray(n.asks) && n.asks.length <= 2 && new Set(n.asks).size === n.asks.length && n.asks.every(a => whole(a, 2)) && words(n.text) && (n.asks.length > 0 || n.text !== undefined))
+     if (!good || new Set(r.picks.map(p => p.id)).size !== r.picks.length || new Set(r.notes.map(n => n.on)).size !== r.notes.length) return null
+-    return { seen: true, picks: r.picks.map(({ id, pick, text }) => ({ id, ...(pick === undefined ? {} : { pick }), ...(text === undefined ? {} : { text }) })), notes: r.notes.map(({ on, asks, text }) => ({ on, asks: [...asks], ...(text === undefined ? {} : { text }) })) }
++    return { seen: true, picks: r.picks.map(({ id, pick, text }) => ({ id, ...(pick === undefined ? {} : { pick }), ...(text === undefined ? {} : { text }) })), notes: r.notes.map(({ on, asks, text }) => ({ on, asks: [...asks], ...(text === undefined ? {} : { text }) })), ...(r.words === undefined ? {} : { words: r.words }) }
+ }
+diff --git a/website/assets/briefing/view.mjs b/website/assets/briefing/view.mjs
+index ebda14d53..5589a95ad 100644
+--- a/website/assets/briefing/view.mjs
++++ b/website/assets/briefing/view.mjs
+@@ -25,11 +25,11 @@ let urls = []
+ const url = (bytes, type) => { const u = URL.createObjectURL(new Blob([bytes], { type })); urls.push(u); return u }
+ 
+ /** One page, with no tabs (the look that Dinis chose, 29 December 2026): who, the slides beside what is needed, one list with the blocked things first, and the rest folded away at the end. */
+-export async function show(place, { says, cover, files }, { name, number, give = null, leave = null }) {
++export async function show(place, { says, cover, files }, { name, number, give = null, put = null, leave = null }) {
+     for (const u of urls) URL.revokeObjectURL(u); urls = []; keys = null
+     let D = null; try { D = files.has('debrief.json') ? JSON.parse(new TextDecoder().decode(files.get('debrief.json'))) : null } catch { D = null } if (D?.format !== 'debrief/1' || Array.isArray(D)) D = null
+     const from = str(D?.from ?? says.by, 60), title = str(D?.headline, 160) || str(says.title, 90), raw = x => typeof x === 'string' ? x.slice(0, 400) : '',
+-        lies = pretends(name, [D?.from, says.by].map(raw), [D?.headline, says.title, D?.status_says, D?.class_says, ...['needs', 'blockers', 'work', 'next'].flatMap(k => list(D?.[k]).map(x => x.who)), ...files.keys()].map(raw)), N = D && notes({ from: lies?.maker ? 'somebody whose key we do not know' : from, number: str(D.number, 6), at: str(D.at, 20), title, give }), when = new Date(D?.at ?? says.at), type = pictureType(cover)
++        lies = pretends(name, [D?.from, says.by].map(raw), [D?.headline, says.title, D?.status_says, D?.class_says, ...['needs', 'blockers', 'work', 'next'].flatMap(k => list(D?.[k]).map(x => x.who)), ...files.keys()].map(raw)), N = D && notes({ from: lies?.maker ? 'somebody whose key we do not know' : from, number: str(D.number, 6), at: str(D.at, 20), title, give, put: name && !lies ? put : null }), when = new Date(D?.at ?? says.at), type = pictureType(cover)
+     const inside = all(files), stage = D && slides(D, files, { see: inside.see, has: name => files.has(name), leave: lies ? null : leave }), needs = D && needed(D, N, stage), rows = D && stands(D, N), log = D && since(D, N), count = list(D?.needs, 12).length
+     const left = stage || type && h('div', { class: 'b-coverbox' }, h('img', { class: 'b-cover', src: url(cover, type), alt: 'The picture that you got' })), first = !stage && !needs && !rows, asks = [...stage ? stage.querySelectorAll('.b-under article') : [], ...needs ? [needs] : []]
+     /** To the question, and to the slide that it stands under. */
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index de92c370f..c9c022a8f 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -15,6 +15,7 @@ import * as E from './envelope.mjs'
+ import { reachable } from './reachable.mjs'
+ import * as A from './answers.mjs'
+ import { asksForm, briefCard, saidWords } from './asks.mjs'
++import { oneLine, lines } from '../briefing/reply.mjs'          // one rule for the words that come from another page, there and here (#848)
+ 
+ const tell = what => window.parent.postMessage(what, location.origin)
+ if (drawer) addEventListener('keydown', e => { if (e.key === 'Escape') tell('fb-close') })
+@@ -65,11 +66,10 @@ async function pictureStore(account) {
+     }
+ }
+ /** For whom a message is, and to what question: what a page of Admin asked for (button.mjs). Words only, each with a limit, on one line; null when it has another form. */
+-const oneLine = (x, most) => typeof x === 'string' && x.length <= most && !/[\p{Cc}\p{Cf}\p{Co}\p{Cs}\u2028\u2029]/u.test(x)
+ function asked(d) {
+     if (d?.fb === 'about' && 'picture' in d) return pictureFor(d)
+     if (d?.fb !== 'about' || !/^[a-z0-9][a-z0-9.@-]{0,79}$/.test(d.to ?? '') || !oneLine(d.title ?? '', 300) || !/^([0-9a-f]{64})?$/.test(d.seen ?? '') || !/^((waiting|review) \d{1,3})?$/.test(d.item ?? '')) return null
+-    const text = typeof d.text === 'string' && d.text.length <= 12000 && oneLine(d.text.replaceAll('\n', ''), 12000) ? d.text : ''; return { re: { to: d.to, ...d.title && { title: d.title }, ...d.seen && { seen: d.seen }, ...d.item && { item: d.item } }, text }
++    const text = lines(d.text) ? d.text : ''; return { re: { to: d.to, ...d.title && { title: d.title }, ...d.seen && { seen: d.seen }, ...d.item && { item: d.item } }, text }
+ }
+ /** A picture closed for one of our agents, from the box that sends (#963). Only from a real press; the picture whole, as envelope.mjs
+  *  checks it where it is read; the agent only from reachable.mjs, by the whole fingerprint, and its name from there (security). Else null. */
+diff --git a/website/lang/pt/briefing.json b/website/lang/pt/briefing.json
+index 9c050c1ec..8153febeb 100644
+--- a/website/lang/pt/briefing.json
++++ b/website/lang/pt/briefing.json
+@@ -34,6 +34,7 @@
+  "Number {}, version {}.": "Número {!}, versão {!}.",
+  "Number {}.": "Número {!}.",
+  "One file inside": "Um ficheiro lá dentro",
++ "Put them into Messages": "Pôr nas Mensagens",
+  "Save it: {}": "Guardar: {!}",
+  "Send my answers": "Enviar as minhas respostas",
+  "Signed by {}: the key is in our own list. Nothing was changed.": "Assinada por {!}: a chave está na nossa própria lista. Nada foi alterado.",
+@@ -52,6 +53,7 @@
+  "The slides. The arrow keys go on and back": "Os diapositivos. As teclas das setas andam para a frente e para trás",
+  "This file is not in the picture.": "Este ficheiro não está na imagem.",
+  "This is the beginning. Save it to read the rest.": "Isto é o começo. Guarda-o para ler o resto.",
++ "This is too long for Messages. Copy your answers instead.": "É demasiado longo para as Mensagens. Copia antes as tuas respostas.",
+  "This page needs JavaScript, because it reads the picture in your browser. Switch it on and load the page again.": "Esta página precisa de JavaScript, porque lê a imagem no teu navegador. Liga-o e carrega a página outra vez.",
+  "This picture could not be shown.": "Não foi possível mostrar esta imagem.",
+  "This picture has a part that this page does not know yet. Nothing was opened.": "Esta imagem tem uma parte que esta página ainda não conhece. Nada foi aberto.",
+diff --git a/website/lang/pt/open-briefing.json b/website/lang/pt/open-briefing.json
+index 1987aaf20..871ed2b33 100644
+--- a/website/lang/pt/open-briefing.json
++++ b/website/lang/pt/open-briefing.json
+@@ -1,5 +1,6 @@
+ {
+  "A picture with several files in it": "Uma imagem com vários ficheiros lá dentro",
++ "Messages did not open. Copy your answers instead.": "As Mensagens não abriram. Copia antes as tuas respostas.",
+  "Send it on as a file": "Enviar como ficheiro",
+  "Show what is in it": "Mostrar o que está lá dentro",
+  "Somebody sent you this picture, or do you want to send it on?": "Enviaram-te esta imagem, ou queres enviá-la a alguém?",
+-- 
+2.43.0
+
