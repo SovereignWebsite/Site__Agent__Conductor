@@ -8,6 +8,10 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T12:52Z
+- **0001 of cl-1.send.feedback at b1377f4a** (Messages belongs to each persona, v0.2.75): works, also with two personas that have Messages. Open: a blocked window is said to have opened. work/0008 has a second form.
+- **v0.2.74:** yes also for a4182f61, whose www/ is the same. Not live yet at 12:52 UTC.
+
 ## 2026-12-31T12:44Z
 - **The reviews of account C:** behaviour, pass. Security and accountant, conditions; QA3 is open. My pictures of the walks lay in the temporary folder of this session, outside every repository; they are deleted, and new ones go into the folder of the browsers.
 
