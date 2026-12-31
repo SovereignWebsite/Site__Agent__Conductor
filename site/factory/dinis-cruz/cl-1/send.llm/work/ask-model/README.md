@@ -114,3 +114,7 @@ Patch 0006-v0.1.4-chats-settings-pages.patch, on 26592015, tree aae88d7536178715
 - **settings:** the connection, the key (used, left, end), the model, the tokens and the cost of this chat, what the model may do, what is kept
 - **a model may open a page or show a place,** when Send offers those tools (0013)
 - **repairs:** the button "Open ..." under an answer did not work in v0.1.3, because the frame did not say that a person had pressed; and the next question now carries the tools of the one before, so that a model does not deny what it did
+
+**v0.1.4 is live** since 31 December 2026, about 13:22Z, commit 950e7ba1, with the yes of Dinis at about 13:20Z. Tried from the live Send v0.2.74 with a made-up OpenRouter: the button opens the page, the chat goes on there, and the settings show the key and the tokens.
+
+**Next:** [a site of its own](plan-own-site.md), a plan.

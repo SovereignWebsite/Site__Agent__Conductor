@@ -103,3 +103,6 @@ On 0014, SHA-256 b7ea89f2ed5ae0f6188e88917a508bef7a631780f6270a343fccd2a394abbe9
 
 ## 0017: who gets the question, above the button (for v0.2.75)
 On 0016, SHA-256 269096f94efcbcc33f28040e716f45a11383b8c53f340ea4055468bab98dcfc9. Found by cl-1.send.qa: on a phone the line lay below the edge. The same words, one place higher. **Checked:** ask_panel 20, the gate; looked at on a phone's size in Portuguese.
+
+## 0018: the privacy page, on kept chats (for v0.2.75)
+On v0.2.74 with 0013, 0014, 0016 and 0017, SHA-256 79b8b4f802ae4b15e9beac0c28c8fdd2e3be0042dc6114ed808848f7d6d55b6e. One point on /about/privacy/, true since v0.1.4 of ask.send.sgit.ai is live. **Checked:** the gate.
