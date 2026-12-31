@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T17:39Z
+- **Paused.** The work moves to cl-2 (Dinis, 31 December, 17:25:54Z, event 6d0c4972, in the session of cl-1.maestro). Everything is in [handover-cl-2.md](handover-cl-2.md).
+- **The patches for v0.2.78 are handed in and tested together:** work/on-278/, the gate and 16 of 16 parts green. cl-1.security.semgrep reads the newest ones.
+- Found while writing the handover: five sealed pieces of 29 December are not live. cl-1.send.conductor knows.
+
 ## 2026-12-31T17:20Z
 - **0093 in a second form, 0094 and 0095 are handed in for v0.2.78.** Found on the way: a pasted password was never "begun", neither in the count nor in the list of the browser; and one sending of 15 files used up the notes of a page.
 - 0086 is joined. The receiving side of cl-1.observability has the new names.

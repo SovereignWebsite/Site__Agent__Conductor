@@ -2,6 +2,9 @@
 
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
+## Paused, 2026-12-31T17:32Z
+**This work moves to cl-2** (Dinis, 31 December 2026, 17:25:54Z, event 6d0c4972, in the session of cl-1.maestro). [handover-cl-2.md](handover-cl-2.md) has everything, and it is newer than the block below. Take nothing new. A yes of Dinis that comes here: do what it names, and pause again. Not archived; the key is retired when cl-2 has written "taken over".
+
 ## Open now (keep this block current)
 Written 2026-12-29T01:40Z, for the next compaction.
 - **How the work goes:** a patch in work/ (work/README.md says what each one does), joined by cl-1.send.conductor. No branch is pushed to the site. A patch that touches .github/ is read by cl-1.security.semgrep first, and so is one that reads pictures of strangers.

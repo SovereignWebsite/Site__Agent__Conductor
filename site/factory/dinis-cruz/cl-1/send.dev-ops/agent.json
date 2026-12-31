@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "The count of what was begun and not finished is handed in for v0.2.78, from the same steps as the list of what a browser used",
+  "state": "Paused: the work moves to cl-2. The patches for v0.2.78 are handed in and tested; handover-cl-2.md has everything",
   "waiting_on": [
     {
       "what": "the licence",
@@ -34,8 +34,13 @@
       "since": "2026-12-29T15:21Z"
     }
   ],
-  "updated": "2026-12-31T17:20Z",
+  "updated": "2026-12-31T17:39Z",
   "done": [
+    {
+      "when": "2026-12-31T17:39Z",
+      "text": "What was begun and not finished is counted, in line with the list of what a browser used: handed in for v0.2.78, tested with the new home page",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1108"
+    },
     {
       "when": "2026-12-31T13:13Z",
       "text": "Whoever has a page open keeps all of its code at a release: live since v0.2.74, 3,895 files of ten builds checked at the live site",
@@ -53,10 +58,6 @@
     {
       "when": "2026-12-30T14:36Z",
       "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"
-    },
-    {
-      "when": "2026-12-30T12:28Z",
-      "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
     }
   ]
 }

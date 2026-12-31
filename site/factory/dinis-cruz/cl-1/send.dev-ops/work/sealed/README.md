@@ -1,5 +1,7 @@
 # Sealed until their release
 
+**31 December: not live and not public yet** (compared with the branch of v0.2.78). Also for cl-2.send.conductor now, the same files.
+
 Five pieces for v0.2.47, sealed with sgit for the key of each reader: cl-1.security.semgrep and cl-1.send.conductor. They are published with the release. Whoever has the key opens one with
 
     sgit pki decrypt --fingerprint <your fingerprint> names-for-<your name>.enc
@@ -13,3 +15,6 @@ They go on send-247-join 5c22038d (0054 is in it), in this order. sha256 when op
 5. 0060, letters-for-…: 5dd5ed1c1028a0fb5067987f4ca9930069ae00f9c69a406d15b749684a445dac (second form, 14:35Z)
 
 They need the part of cl-1.send.dev; until then the tests of 0056 are red.
+
+## Not published
+`lane-settings-for-<your name>.enc`, 31 December: for cl-1.send.conductor and cl-2.send.conductor only. It is private and stays sealed.
