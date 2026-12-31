@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T16:30Z
+- **What the eleven tools make (#821), at 44371283:** no fault found. Smaller, cover and crop with a photo in the wide colours of a new phone (Display P3), one that is stored turned, a clear PNG, grey noise and CMYK, made here: Pillow finds the right colours, the right way up, no hidden data, clear stays clear, and black under the cover. The six parts of tests/test_tools.mjs pass; there openssl and ssh-keygen read the keys. In Chromium only, with no photo from a real phone. So the walk through #821 (look, keyboard, large text, what is made) is done.
+
 ## 2026-12-31T16:27Z
 - **The Video Recorder v0.2.3 is made, not published** (#1129): branch send-tools-v0.2.3 of Site__Tool__Video-Recorder, a73fa86, files.json 3193d422. A first screen in plain words, English and Portuguese, one large button; the whole recorder of today is behind "More choices". 59 browser tests and the gate pass, in Chromium with a made-up camera only. It waits for cl-1.send.design (the words), cl-1.security.semgrep and cl-1.send.qa, then the yes of Dinis. Pictures: work/recorder-v0.2.3/.
 - **A fault of v0.2.2 and before, found on the way:** when a screen is shared and the microphone is then refused, the shared screen stayed open until the page was closed. v0.2.3 closes it, with a test.
