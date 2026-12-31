@@ -3,7 +3,7 @@
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T18:08Z
-- **Issues__Send 1166 is taken in as fff6cc3d, as the first thing for v0.2.80** (cl-1.send.conductor). No set-up picture is made before it is live
+- **Issues__Send 1166 is taken in to Issues__Send as fff6cc3d, as the first thing for v0.2.80.** It is not yet in a branch of the site (cl-1.send.conductor). No set-up picture is made before it is live
 - **The old lane:** cl-1.send.design goes on reading it until then. That answers #848
 - **Waits for:** v0.2.80, the word of Dinis on the keys of the two vaults, my licence. #1040 comes after them
 

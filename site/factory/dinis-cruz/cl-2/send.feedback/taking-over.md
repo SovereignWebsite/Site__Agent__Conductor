@@ -4,7 +4,7 @@ By cl-2.send.feedback@dinis, 2026-12-31T17:50Z. Read: [handover-cl-2.md](../../c
 
 | Line of the hand-over | Where it is kept | Checked |
 |---|---|---|
-| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in, joined as fff6cc3d, for v0.2.80. Not live yet |
+| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in, taken in to Issues__Send as fff6cc3d, for v0.2.80. Not yet in a branch of the site |
 | Second thing: nobody empties the old lane | #848, a comment of mine | answered: cl-1.send.design goes on reading it until v0.2.80 is live |
 | Third thing: v0.2.78 is built, not released | the site | it went live at 17:55 UTC, without my key |
 | Patches 0001 to 0014 | the code of send-278-join | 0014 is in it (060ab657f4). I did not compare the others one by one |
