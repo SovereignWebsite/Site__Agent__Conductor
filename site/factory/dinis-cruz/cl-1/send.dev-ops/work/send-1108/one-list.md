@@ -26,7 +26,7 @@ The count does not read the bill, and the bill does not read the count. No numbe
 | **Send a file** · open Send | the page view of /send/ | live |
 | · choose the file | `file.chosen` | v0.2.77 |
 | · choose the way | `file.way`, at the end | live |
-| · encrypt it | no: nobody presses it, and it ends at once | |
+| · encrypt it | no: nobody presses it, it is part of the sending | |
 | · hand it over | `file.sent` | live |
 | · it failed because of us | `send-a-file.failed` | to build |
 | · somebody pressed Cancel | `send-a-file.stopped` | to build |
@@ -49,7 +49,7 @@ The count does not read the bill, and the bill does not read the count. No numbe
 | Pages opened | page views | live |
 | Each press | no, see below | |
 
-**The names.** A new one is the job, a full stop and the step, as in the catalogue. The seven that are live keep their names, or the lines of the past would end; the list says which step each of them is. My five names of this afternoon (make.begun, make.done, make.sent, back.pressed, back.sent) are not used: this list has them.
+**The names.** A new one is the job, a full stop and the step, as in the catalogue. The six that are live keep their names, or the lines of the past would end; the list says which step each of them is. My five names of this afternoon (make.begun, make.done, make.sent, back.pressed, back.sent) are not used: this list has them.
 
 **The three questions of #1108 in it**
 1. Begins to make: `make-a-card.write`, `write-a-letter.write`, `record-something.arrived`, of the openings of the home page.
