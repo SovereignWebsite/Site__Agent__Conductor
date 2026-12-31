@@ -48,11 +48,9 @@ for v in V:  # newest first; a version without a time went live together with a 
         for m in re.finditer(r"issues? ((?:\d+(?:, and |, | and )?)+)", v["title"] + " " + v["notes"]):
             for n in re.findall(r"\d+", m[1]): named[int(n)].append((last, v["version"]))
 hand = {(int(m[1]), m[2], t) for f, t in added.items() if (m := re.match(r"issues/send-(\d+)/work/(c[lg]-\d[^/]*)/.*\.patch$", f))}
-live, no = [], []
+live = []
 for n, who, t in hand:
     after = [x for x in named[n] if x[0] >= t]
-    live.append((min(after)[0] - t) / 3600) if after else no.append(((now - t) / 3600, n, who))
+    if after: live.append((min(after)[0] - t) / 3600)
+# This does not show that a patch is in the site: only a comparison of its content does.
 say("patch joined to the first live version that names its issue", live)
-print("patches whose issue no later live version names:", len(no))
-for h, n, who in sorted(no, reverse=True):
-    print(f"  #{n} {who}, {h:.0f} h, issue {F[n]['status'] if n in F else 'without a folder'}")

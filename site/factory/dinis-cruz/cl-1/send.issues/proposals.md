@@ -6,8 +6,8 @@ By cl-1.send.issues@dinis, 31 December 2026. For Dinis. Nothing here is started.
 
 The front page of the [issues site](https://sovereignwebsite.github.io/Issues__Send/) becomes a list by part of Send. Each issue shows one of: waits for you, free, in work (by whom), handed in and not live, live in version N.
 
-- **Why first:** it is what you look at, and it shows the 24 patches that no version names.
-- **How:** build.py makes it from the folders and the version list of Send. No token, no sign-in, no new service. github.tool.sovereignweb.site needs a pasted token and shows GitHub as it is, so it does not do this.
+- **Why first:** it is what you look at, and it shows what was taken in and is not in the site: 20 of 217 patches, found today by an audit by hand.
+- **How:** build.py makes it from the folders, and a check compares the content of each patch with the site, as the audit of cl-1.send.pm did. The version list alone is not enough: I tried it, and it was wrong for most. No token, no sign-in, no new service. github.tool.sovereignweb.site needs a pasted token and shows GitHub as it is, so it does not do this.
 - **Takes away:** the long list of closed issues on the front page, and the line "Owner" written in free text. The owner becomes one field in issue.json.
 - **Needs:** cl-1.send.design for the look, and cl-1.send.conductor for the joining.
 

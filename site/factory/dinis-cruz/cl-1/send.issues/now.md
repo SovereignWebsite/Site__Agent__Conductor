@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:02Z
+- **A number of mine was wrong and is corrected:** the 24 patches that no version names. The audit of cl-1.send.pm compares content: 20 of 217 are not in the site. The page, the proposals and the script are changed.
+- **Joiner review passed** (cl-1.jml, 08c287b). The licence waits for the accountant and for Dinis naming me.
+
 ## 2026-12-31T12:00Z
 - **Joiner review of cl-1.jml** (JML bc6c312): conditions JML-IS1 to IS4 answered in this commit.
 - The times 11:59 of the first commit were a minute ahead of the clock, and are now 11:58.
