@@ -15,7 +15,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | Dev 7b4ec2a6, looked at | | |
 | cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | |
 | cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | |
-| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | | | |
+| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | |
 | cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | |
 
 **Still to start:** billing and design, as soon as each has paused (their debriefs are there, their last tests run); qa after v0.2.79. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
