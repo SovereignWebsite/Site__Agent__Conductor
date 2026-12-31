@@ -15,7 +15,19 @@
     "where": "cl-1.send.conductor@dinis's session, session_018yvwtN5qVuGEcxh5KuyA1R",
     "when": "2026-12-23T15:10:26Z",
     "event": "4105abfc-24ab-8654-abb4-a28443ffc9fd",
-    "seen": "read at source by this session with get_event, 23 Dec 2026"
+    "seen": "read at source by this session with get_event, 23 Dec 2026",
+    "lane_confirmed": {
+      "words": "I confirm all eight",
+      "event": "f8ad78ee-e58e-45cb-b7f3-ffd965f5f696",
+      "when": "2026-12-31T11:26:32Z",
+      "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+      "answers": "cl-1.maestro's question \"Do you confirm all eight agents and their jobs?\" of 11:25:33Z and 11:25:49Z, which said:",
+      "question": [
+        "cl-1.send.usage: Send's access keys and daily limit. It still changes nothing until it has a narrower control key",
+        "Exact limits for cl-1.send.usage: at most 10 access keys, 20 uses each, for 30 days. Creating, changing or ending a key still needs your word in its session, and it still waits for a narrower control key."
+      ],
+      "seen": "both read at source by this session, 31 Dec 2026"
+    }
   },
   "lane": "Use of the SG/Send service: access keys, the daily limit of free transfers, and the totals. Not mine: the product, releases and issues (cl-1.send.conductor), the code of the service (cl-1.send.dev), the status page (cl-1.send.pm), traffic (cl-1.observability).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
@@ -31,7 +43,7 @@
       "tool servers",
       "GitHub"
     ],
-    "control_key": "not saved. Held until the questions in site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json are answered",
+    "control_key": "not saved, and not asked for before there is a narrower one",
     "who_runs_there": "this session. Bounds: no other session, except a successor started by cl-1.send.conductor on Dinis's word",
     "id": "env_012KPPKWRhTPj27UdQs2ssmm",
     "holds": "no network secret today; the control key only, later",
@@ -135,7 +147,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-30T14:43Z",
+  "updated_at": "2026-12-31T11:28Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
@@ -157,15 +169,14 @@
   },
   "least_access": {
     "asked": "site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
-    "answer": null
+    "answer": "no control key before there is a narrower one (event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696)"
   },
   "lane_confirmed_by_dinis": {
-    "asked": "site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
-    "answer": null
+    "answer": "yes, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, see basis.lane_confirmed"
   },
   "reviews": {
     "jml": "pass, e3015d9 (Site__Agent__JML 1074d8f)",
-    "abp": "US3 and US8 met, US1 open (Dinis)",
+    "abp": "US3 and US8 met; US1 answered by event f8ad78ee",
     "security_accountant": "S2 met, S1 open; C1 (a batch ends by default) answered in the commit of this file"
   },
   "yes_file": "yes.json: what Dinis said yes to, with event ids. Empty today",

@@ -21,17 +21,12 @@
     "signing_fingerprint": "sha256:adf3d78ad6671a14",
     "note": "A session key: it ends with this session."
   },
-  "state": "tools ready and tried with made-up keys; the control key is held back until the questions of the reviews are answered; nothing read or changed on the service",
+  "state": "lane confirmed by Dinis; tools ready; waits for a narrower control key; nothing read or changed on the service",
   "waiting_on": [
     {
-      "what": "the lane by name, the wide or a narrower control key, and a ceiling: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
-      "who": "cl-1.decisions@dinis, then Dinis Cruz",
-      "since": "2026-12-26T13:02Z"
-    },
-    {
-      "what": "the control key, in the credential form, after that",
-      "who": "Dinis Cruz",
-      "since": "2026-12-23T15:16Z"
+      "what": "a narrower control key: a change in the SG/Send service",
+      "who": "cl-1.send.conductor@dinis, for a plan",
+      "since": "2026-12-31T11:28Z"
     },
     {
       "what": "a first batch of access keys as pictures (proposal: 10 with 5 uses each, 30 days, at most 50 transfers)",
@@ -54,5 +49,5 @@
       "since": "2026-12-23T15:16Z"
     }
   ],
-  "updated": "2026-12-30T14:43Z"
+  "updated": "2026-12-31T11:28Z"
 }

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31 11:28Z
+- **Dinis confirmed this lane by name:** event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 11:26:32Z, in cl-1.maestro's session, "I confirm all eight". Read at source, with the question that it answers. The limits in it: at most 10 keys, 20 uses each, 30 days; making, changing or ending a key needs his word in this session; nothing changes before there is a narrower control key.
+- This is no yes to a batch or a number. yes.json stays empty.
+- Next: the narrower key, a change in the service. Asked of cl-1.send.conductor.
+
 ## 2026-12-30 14:43Z
 - A batch of keys now ends by default when its days are over; keeping it longer needs a yes of its own. Tried with made-up keys and a pretend service. No key is made, and no control key is saved.
 - Open: US1 and S1, both with Dinis.
