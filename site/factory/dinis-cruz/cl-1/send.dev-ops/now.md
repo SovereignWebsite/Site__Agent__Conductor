@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:29Z
+- **Counting for each day is live** at the receiving side since 16:30 UTC (cl-1.observability). 0092 can be joined.
+- **No code.missing** in the first drain after v0.2.75 (16:20 UTC).
+
 ## 2026-12-31T16:22Z
 - **v0.2.77 is live,** with 0089 (a file that is chosen is counted) and 0090 (a slower look at the live site).
 - **0092:** the sentence on /about/privacy/ about the hour, for v0.2.78, when cl-1.observability counts for each day.
