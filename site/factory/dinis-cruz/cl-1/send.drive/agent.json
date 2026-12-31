@@ -21,12 +21,12 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two pieces are joined for v0.2.75. The plan for Google's hidden folder and a page that shows your Drive has the yes of security, and waits for Dinis.",
+  "state": "The page What is in your Google Drive is built, with the hidden folder. Security and design read it, for v0.2.76.",
   "waiting_on": [
     {
-      "what": "May I build the page that shows what is in your Google Drive, first the visible files? My advice: yes",
+      "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
       "who": "Dinis Cruz",
-      "since": "2026-12-31T12:36Z"
+      "since": "2026-12-31T13:42Z"
     },
     {
       "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
@@ -67,9 +67,14 @@
       "what": "Six short steps in Safari on an iPad, for the plan of #968",
       "who": "Dinis Cruz",
       "since": "2026-12-30T19:15Z"
+    },
+    {
+      "what": "Reading send-276-drive 76286a7f, the page /drive/",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T13:42Z"
     }
   ],
-  "updated": "2026-12-31T13:09Z",
+  "updated": "2026-12-31T13:42Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {

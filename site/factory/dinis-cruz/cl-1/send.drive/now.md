@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T13:42Z
+- **Dinis, in this session:** "Build the Drive viewer", and "on Before any secret goes into appdata, lets build it and use our UX to see (and manage) what is already there, since it won't be worse that what is currently happening". That is the word for drive.appdata, to see and to manage. No secret goes in yet.
+- **Built:** /drive/, send-276-drive 76286a7f, on send-275-join bfc5b0d1, for v0.2.76. With security and design. The hidden folder has a sign-in of its own (google-hidden.mjs), and nothing is written there.
+- **Needs Dinis:** drive.appdata under Data Access in Google's console.
+- **Not tried:** a real Google account, Safari.
+
 ## 2026-12-31T13:09Z
 - **v0.2.74 is live. v0.2.75:** send-275-join c1bb7d05 has the language of a persona and /sent/used/. send-275-drive is not needed.
 - **The plan for the hidden folder:** security says yes, as a plan for Dinis to decide. Their six points are in it.
