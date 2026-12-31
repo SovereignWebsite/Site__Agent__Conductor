@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:06Z
+- **Five patches for v0.2.75 are in work/ (0003 to 0007),** not handed in yet: a longer round of tests with all five together is still running. New since the last note: the pictures for the links, no hidden data in the ZIP, and the vault key card of cl-3.send.conductor (#538), which was taken in on 29 December and never reached the site.
+- **Next:** the hand-in; the form of a login for #538, to security before any code; the page See inside.
+
 ## 2026-12-31T11:48Z
 - **Two patches for v0.2.75** (work/0003 and 0004, on send-274-join 83606e75): the picture tools of #821, smaller, cover, crop and turn; and the star chart of #531. They wait for the reading of cl-1.security.semgrep and for cl-1.send.conductor. The basis: Dinis, 31 December, 11:19:32Z, event 8ca3a5d9, in the session of cl-1.send.conductor, read at the source: make as much as we can until 3 January.
 - **Learned:** two tests of the engine were red because of the test pictures: a JPEG gives a little of its colour to the dot beside it. So a cover is one dot larger on each side now.
