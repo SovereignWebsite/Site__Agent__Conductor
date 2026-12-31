@@ -7,7 +7,7 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
 ## 2026-12-31T20:08Z
-- **Licensed** (Site__Agent__Licence-to-Operate 1a63f76). The two vault keys come only after a yes of Dinis that names the vaults: a condition of cl-2.security. So the yes of 19:37Z is not enough for the lane either
+- **Licensed** (Site__Agent__Licence-to-Operate 1a63f76). The two vault keys come only after a yes of Dinis that names the vaults: a condition of cl-2.security. Then the licence has to name them too, and the keys have to be sealed for the maestro as well. So the yes of 19:37Z is not enough for the lane either
 - **Waits for:** that yes, and v0.2.80
 
 ## 2026-12-31T19:58Z
