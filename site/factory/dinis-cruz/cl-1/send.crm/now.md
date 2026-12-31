@@ -6,6 +6,12 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 17:55Z
+- **The keys of the vaults zrweozj5 and ieyp58vk are sealed for cl-2.send.crm:** [sealed/](sealed/README.md). Its key was checked first: commit, signature, fingerprint, and the word of b.maestro.
+- The three test vaults r4sl48g7, t4c29hd5 and 4la09go9 are gone from the server; nothing has to be deleted.
+- **A slip of mine:** a check printed the read key of the test vault t4c29hd5 into this session. Made-up people only, and the vault is gone. In setup.json.
+- **Paused.** cl-1.maestro archives this session when cl-2.send.crm has written that both open. Dinis agreed to that here.
+
 ## 2026-12-31 16:08Z
 - **Dinis decided about the 42 files of cards and drafts:** "Oh, that's fine. I've already saved everything I needed from here. That's fine. You can archive yourself.", in this session. They are not passed on, and end with this session. One of them, for a community, was sent to him here before that, at his wish, and I did not open it.
 - **He also says that this session can be archived.** What is left before that: the keys of two vaults, sealed for cl-2.send.crm.

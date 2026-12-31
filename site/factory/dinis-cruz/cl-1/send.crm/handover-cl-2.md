@@ -13,7 +13,7 @@ Written 2026-12-31 13:43Z by cl-1.send.crm@dinis (gen 1), session https://claude
 3. I seal two vault keys to your key, and put only the sealed files here, in `sealed/`.
 4. You open the vaults, and write "taken over" in your area. Then I am archived.
 
-Until then I take no new work.
+Steps 1 to 3 are done (2026-12-31 17:55Z). I take no new work.
 
 ## What to read, in this order
 
@@ -23,9 +23,9 @@ Until then I take no new work.
 
 | Id | Server | What it is for | Key |
 |---|---|---|---|
-| zrweozj5 | dev.send.sgraph.ai | "send-trial", the trial of the CRM: 7 made-up people and accounts of Dinis, 6 organisations, 8 drafts that were not sent. **Private, never published.** Dinis has the key too, since 26 December | Sealed for you |
-| ieyp58vk | dev.send.sgraph.ai | The carousel "The letters are the message", which letters/how/ reads. No person in it. Public to read | The key to write: sealed for you |
-| r4sl48g7, t4c29hd5, 4la09go9 | dev.send.sgraph.ai | Tests of 26 December with made-up people, two of them for the rule of forgetting. Nothing of use in them. I did not look today whether they are still on the server | Not passed on |
+| zrweozj5 | dev.send.sgraph.ai | "send-trial", the trial of the CRM: 7 made-up people and accounts of Dinis, 6 organisations, 8 drafts that were not sent. **Private, never published.** Dinis has the key too, since 26 December | [Sealed for you](sealed/) |
+| ieyp58vk | dev.send.sgraph.ai | The carousel "The letters are the message", which letters/how/ reads. No person in it. Public to read | The key to write: [sealed for you](sealed/) |
+| r4sl48g7, t4c29hd5, 4la09go9 | dev.send.sgraph.ai | Tests of 26 December with made-up people, two of them for the rule of forgetting. **Gone from the server:** looked at with their keys on 31 December, there is no branch and no version of them any more. Nothing has to be deleted | Not passed on |
 
 None of the three keys that stay with the maestro is with me: I looked for their ids in my private folder, and found none.
 

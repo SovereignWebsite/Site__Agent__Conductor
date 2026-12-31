@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "Moves to account cl-2 (cl-2.send.crm), by Dinis on 31 December. The handover is written; the vault keys wait for the new agent's own key. No new work here",
+ "state": "Paused: the work is with cl-2.send.crm. The two vault keys are sealed for it",
  "done": [
   {
    "when": "2026-12-31T11:29Z",
@@ -72,9 +72,9 @@
    "since": "2026-12-29"
   },
   {
-   "what": "the key file of cl-2.send.crm, and b.maestro's word that its session is the right one; then I seal two vault keys to it",
-   "who": "cl-1.maestro@dinis",
-   "since": "2026-12-31T13:43Z"
+   "what": "cl-2.send.crm writes that both vaults open; then cl-1.maestro archives this session",
+   "who": "cl-2.send.crm@dinis",
+   "since": "2026-12-31T17:55Z"
   }
  ],
  "pages": [
@@ -91,5 +91,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-31T13:43Z"
+ "updated": "2026-12-31T17:55Z"
 }

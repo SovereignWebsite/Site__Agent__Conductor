@@ -116,10 +116,18 @@
   "state": "licensed with conditions: CM1 is met; made-up people and Dinis's own accounts only, until P1 to P5 are met"
  },
  "secrets_incidents": [],
- "key_exposures": [],
+ "key_exposures": [
+  {
+   "when": "2026-12-31T17:55Z",
+   "what": "the read key of the test vault t4c29hd5 came into the output of this session, by a check of mine that did not hide it",
+   "holds": "made-up people only",
+   "state": "the vault is gone from the server, so the key opens nothing",
+   "in_git": false
+  }
+ ],
  "private_repositories": "never: I make no private repository and make none private",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-31T13:40Z",
+ "updated_at": "2026-12-31T17:55Z",
  "lane_basis": {
   "words": "all the outreach, all the Sherpa, all that work that we want to do goes to the CRM",
   "where": "cl-1.send.conductor@dinis's session",
