@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:b343d4491b820de2",
   "note": "A session key: it ends with this session."
  },
- "state": "The page Review is drawn and waits for a yes; Messages is read every ten minutes",
+ "state": "A home page that knows the user is drawn (1062), and every account is asked for ideas",
  "waiting_on": [
   {
    "what": "a yes to the page Review as drawn (1045)",
@@ -39,7 +39,7 @@
    "since": "2026-12-30T11:47Z"
   }
  ],
- "updated": "2026-12-31T12:45Z",
+ "updated": "2026-12-31T12:54Z",
  "done": [
   {
    "when": "2026-12-31T11:12Z",
