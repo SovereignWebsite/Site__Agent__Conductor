@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:24Z
+- **The layout for many parts is another one** (guide/first-page.md): area, name, then versions of its own, as in SGraph-AI__Tools. Dinis said no to api/v0/v0.1/<component>/v0.1.0/: 31 December, 13:19:34Z, event a20a2798, and 13:20:15Z, event 3da74679, in the session of cl-1.send.conductor, read at the source. Next: guide.md and the two programs.
+
 ## 2026-12-31T13:23Z
 - **0009 for v0.2.75:** the page See inside knows a file in a picture that Send made. Found by cl-1.send.qa. With cl-1.security.semgrep.
 - The six patches are in the shared head bfc5b0d1. The long tests on them are green, but for one line of somebody else's test, repaired there already.

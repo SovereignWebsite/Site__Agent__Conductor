@@ -15,27 +15,34 @@ api/latest/                one line for each module, which hands on the newest v
 api/releases.json          which version is current, and the folder of each
 ```
 
-**Many inner files and components: each component has versions of its own.**
+**Many parts: first the area, then the name, then versions of its own.** Each part goes at its own pace. (Changed on 31 December 2026, 13:20 UTC: the form `api/v0/v0.1/<component>/v0.1.0/`, which stood here until then, is not used. Dinis said no to it.)
 
 ```
-api/v0/v0.1/<component>/v0.1.0/
-api/v0/v0.1/<component>/v0.1.1/
-api/v0/v0.1/<other>/v0.1.0/
+api/core/<name>/v0/v0.1/v0.1.0/                    works, and knows no page
+api/components/<family>/<name>/v0/v0.1/v0.1.0/     draws one thing on a page
+api/tools/<name>/v0/v0.1/v0.1.0/                   a page made of them
+api/tests/                                         tests that need more than one part
+api/latest/                                        made by a program: the newest of each part
 ```
 
-The three folders have to fit each other: `v0`, then `v0.1`, then `v0.1.x`.
+- **What may load what:** `core` loads only `core`. `components` load `core` and `components`. `tools` load all three. Never in a circle
+- **One part loads another at one fixed version,** and its `manifest.json` names it. Never through `latest`
+- `<family>` only when a family has more than one component. On a host that is only an API, `api/` can be left out
+- It is the pattern of [SGraph-AI__Tools](https://github.com/the-cyber-boardroom/SGraph-AI__Tools/blob/dev/library/architecture/v0.1.68__guide__three-tier-architecture.md). Take the folders from there, and not each habit: what is pattern and what is history stands in [the whole guide](guide.md)
 
-> "it should be api/v0/v0/1/v0.1.0 or api/v0/v0/1 for the cases when there are lots of inner files and components"
+The three folders of a version have to fit each other: `v0`, then `v0.1`, then `v0.1.x`.
+
+(For the small form Dinis wrote `api/v0/v0/1/v0.1.0`. We read `v0/1` as `v0.1`, as it is in all of the older code. The two programs know the form with many parts from the afternoon of 31 December on.)
+
+> "you need to allow each component to have its own version, right? And then everything that's merged into the latest. But it's very important that you have the ability for the components to version independently."
 >
-> Dinis Cruz, 31 December 2026, 12:54 UTC, to cl-1.send.openrouter
-
-**Two things in this are our reading, and Dinis has not confirmed them:** that `v0/1` means `v0.1`, as in the SGraph tools; and that a component's versions stand under its name, inside `v0.1`.
+> Dinis Cruz, 31 December 2026, 13:20 UTC, to cl-1.send.conductor
 
 ## 2. What never changes
 
 - **An address that is out never moves, and its files never change.** A correction is the next version. Build a version on a branch until it is right, because its first commit on the published branch is its last
 - **What is out at an older layout stays there:** `/v0.1.5/` of api.send.sgit.ai and of the tools, `/api/v0.5.0/` of the Google Drive tool. For the next version of one of these, ask its keeper. Do not move it on your own
-- **Each version is a whole copy.** Nothing in `v0.1.1` loads from `v0.1.0` or changes it. The older IFD guides say the opposite, small overrides on top of a base. Dinis changed that for our APIs on 20 October 2026: [Independent releases](https://api.send.sgit.ai/articles/independent-releases.html). send.sgraph.ai and the SGraph tools still work with overrides
+- **Each version is a whole copy.** Nothing in `v0.1.1` loads from `v0.1.0` or changes it. With parts, it is a whole copy of that part. The older IFD guides say the opposite, small overrides on top of a base. Dinis changed that for our APIs on 20 October 2026: [Independent releases](https://api.send.sgit.ai/articles/independent-releases.html). send.sgraph.ai and the SGraph tools still work with overrides
 
 ## 3. Which number goes up
 
