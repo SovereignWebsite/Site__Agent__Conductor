@@ -62,14 +62,10 @@
     "cost_line": "now.md, at the top"
   },
   "wake": {
-    "by": "cl-2.router, :09 UTC; no schedule of its own",
-    "words": [
-      "event dfc49e3a",
-      "event 471d4fdf",
-      "event a2e2d46b",
-      "event d3117947"
-    ],
-    "until": "the faster pace ends 2027-01-03T09:00Z, then every two hours",
+    "by": "cl-2.router, every two hours, at every odd hour, :09 UTC; no schedule of its own",
+    "words": "Dinis here, 2026-12-23T13:22:30Z, event dfc49e3a-7c79-4c4d-b963-eccd6da574ff",
+    "hourly": "asked back to two hours on 2026-12-31T19:53Z, because the licence allows two hours only",
+    "price_put_to_dinis": "2026-12-31T19:50Z, in the closing message; no answer yet",
     "figures": "now.md, at the top"
   },
   "credentials_used": [

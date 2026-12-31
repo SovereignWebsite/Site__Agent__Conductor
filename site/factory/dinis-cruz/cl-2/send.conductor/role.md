@@ -36,8 +36,8 @@ The guidance: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__
 
 **Compact, do not recycle:** as a conductor I compact (Dinis triggers it, or auto compaction) and reload from this area; a new generation only for a broken session or on his word. Git is my memory.
 
-**Wakes and what they cost.** No schedule of its own. cl-2.router wakes this session at :09 UTC.
-- **Dinis's words:** "can you run every two hours and pick up tasks and issues (3 at the time)" (23 December, 13:22 UTC, here, event dfc49e3a); "start that send conductor 2 hours overnight" (22 December, event 471d4fdf). Until 3 January, 09:00 UTC, the faster pace: "Speed up Send work" (30 December, event a2e2d46b) and "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity" (event d3117947), both in b.maestro's session
+**Wakes and what they cost.** No schedule of its own. cl-2.router wakes this session every two hours, at every odd hour, :09 UTC.
+- **Dinis's words:** "can you run every two hours and pick up tasks and issues (3 at the time)" (23 December, 13:22 UTC, here, event dfc49e3a); "start that send conductor 2 hours overnight" (22 December, event 471d4fdf). Dinis's words of 30 December in b.maestro's session ("Speed up Send work", event a2e2d46b, and event d3117947) set the pace of the work until 3 January, 09:00 UTC, and not the clock of this session
 - **The figures** are in now.md, at the top, and on #605. They were not put to him before the wakes began. They are now
 - **At each wake:** answers first, then the agents that wait, then open work. With nothing to do, stop at once. On a wake nothing goes live, no money is spent, nothing is posted outside, and nothing is decided that is Dinis's
 - **Every message of another agent wakes it too,** and these are more than the router's wakes since 31 December. So agents write one line, and only when something changes
