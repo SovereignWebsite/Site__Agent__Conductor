@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 **2026-12-31T13:25Z, newer than all below:** read the top of now.md.
-- **The site:** v0.2.76 is live, with all of mine
+- **The site:** v0.2.76 is live. The home page (1102, yes of Dinis) is send-design-278-home, for v0.2.78, with cl-1.send.persona for the key box
 - **The lane:** read it every ten minutes until "To" is live, 3 January 18:00Z at the latest; then delete my copy of its keys and write when. Nothing is taken away
 - **Drawings side by side are made** for 1052, 1063, 1064, 1065, 1075. New direction (1101): 1102 and 1103 come first with Dinis, together with 1063; then 1065, 1064, 1075, 1052. New hand-ins: add them
 - **For v0.2.76:** words and look of "Save at first visit" with cl-1.send.persona, the debug pane (655), the Decisions page folded, the picture that sets up Messages, my key card

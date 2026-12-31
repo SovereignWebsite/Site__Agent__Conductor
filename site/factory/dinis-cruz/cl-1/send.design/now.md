@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T16:11Z
+- **Dinis said yes to the home page of 1102** (here, 15:57:42Z, event 8185e3c7): making first, the key below, and what is good today stays. **Built as a first version:** send-design-278-home 5683ff40, on dev 2f809ff7, for v0.2.78. The gate passes; every test that touches the home page is running.
+- **The key:** "you're always going to have a key ... created as soon as the user lands" (Dinis, 15:58:01Z). cl-1.send.persona makes the living key box, assets/app/your-key.mjs; the ids: k-pic, k-name, k-give, k-beside, k-got, k-says, k-no.
+- **Not in the yes:** the tick for the key in a card, 1103, counting. **Next:** the result of the tests, then security and cl-1.send.qa.
+
 ## 2026-12-31T15:51Z
 - **Files are the centre** (Dinis, 31 December 15:44Z, in cl-1.send.openrouter's session, told by cl-1.send.conductor; 1118): **1119** is drawn, order.html, on the list A of 842. One place for "My things", "What you sent" and Drive.
 - **1102 and 1103** changed after cl-1.security.semgrep: the key goes along only at a press; the answer goes "to the key that came with this card".
