@@ -22,7 +22,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. The answers on Hugging Face are handed in (pull request 1172). Nothing live is touched: no licence yet",
+  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. A voice in the browser works as a trial (pull request 1185). Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to the platform site",
@@ -35,20 +35,20 @@
       "since": "2026-12-31T16:30Z"
     },
     {
-      "what": "pull request 1161 on Issues__Send taken in, before I go on with Pollinations",
+      "what": "pull request 1185 on Issues__Send taken in (the trial of the voice)",
       "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T17:36Z"
+      "since": "2026-12-31T18:17Z"
     },
     {
-      "what": "what to build first for Hugging Face (#1111): a voice in the browser, or a page on the person's own account that cannot have a limit",
+      "what": "the voice in the browser (#1111): is it good enough to go on, and may a part under the GPL be on a site of ours? And a page on the person's own account that cannot have a limit: wanted or not",
       "who": "Dinis Cruz",
       "since": "2026-12-31T17:57Z"
     },
     {
-      "what": "the reading of the API v0.4.0 (a98ed214, #1154) and of the picture page (ac8a4bb9, #1074)",
-      "who": "cl-1.security.semgrep@dinis",
+      "what": "the reading of the API v0.4.0 (a98ed214, #1154), of the picture page (ac8a4bb9, #1074) and of Pollinations v0.1.1 (461e4d1b, #1110)",
+      "who": "cl-2.security@dinis",
       "since": "2026-12-31T17:57Z"
     }
   ],
-  "updated": "2026-12-31T18:04Z"
+  "updated": "2026-12-31T18:17Z"
 }

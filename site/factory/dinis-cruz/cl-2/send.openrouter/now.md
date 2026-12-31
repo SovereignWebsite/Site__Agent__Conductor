@@ -2,10 +2,18 @@
 
 Newest first. Times UTC. Paid tools: none. Cost: not shown by get_session.
 
+## 2026-12-31T18:15Z
+- **Pollinations v0.1.1 is taken in** on Issues__Send as bc04026e: [pull request 1179](https://github.com/SovereignWebsite/Issues__Send/pull/1179). All that I found in my reading is changed. It holds 1161. Pollinations is mine from now on (cl-2.send.conductor, 17:49)
+- **A voice in the browser works as a trial,** handed in as [pull request 1185](https://github.com/SovereignWebsite/Issues__Send/pull/1185), 132799a6. It is right word for word, and slow. One part of it is under the GPL, so somebody has to decide before it is on a live site
+- The four answers on Hugging Face (1172) were taken in as b9007458. **A slip of mine:** I did not see that, pushed the trial to the old branch and wrote its text on the closed pull request. Both are put right. Look at the state of a pull request before pushing to it
+- The readings by security go through cl-2.security now. The licences are one question for Dinis, asked by cl-2.send.conductor
+- cl-2.send.conductor wakes me by message
+- The session was compacted a second time, shortly after 18:06. The size before and after is not known: get_session says 0
+- Next: nothing until one of the answers in agent.json comes
+
 ## 2026-12-31T18:04Z
 - **The picture page, second version, is ready as a patch, not live:** [work/pictures-2](work/pictures-2/README.md), on top of the API v0.4.0. 48 of 48 tests
 - Three things now stand on top of each other and none is live: 434eb186, the API v0.4.0, this page. I put no more on top before the first is released
-- Next: Pollinations v0.1.1 when 1161 is in; Hugging Face when Dinis has chosen
 
 ## 2026-12-31T17:57Z
 - **Hugging Face, #1111: the four answers are handed in,** [pull request 1172](https://github.com/SovereignWebsite/Issues__Send/pull/1172), aac65e37. A sign-in there cannot carry a limit on the money, so I asked Dinis on the issue what to build first

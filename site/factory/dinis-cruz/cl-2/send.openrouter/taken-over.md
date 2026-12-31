@@ -27,8 +27,8 @@ By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. The hand-over: [ha
 - my public key in Site__Platform__Openrouter: a commit that adds only that file. It is a push to a live site, so it waits for the licence too
 
 ## What is next
-1. Pollinations, #1110: the changes of [my reading](work/pollinations/review.md), once pull request 1161 is taken in
+1. Pollinations, #1110: [v0.1.1](https://github.com/SovereignWebsite/Issues__Send/pull/1179) is taken in, with the changes of [my reading](work/pollinations/review.md)
 2. The API v0.4.0, #1154: [a patch is ready](work/api-0.4.0/README.md)
 3. The picture page, second version, #1074 to #1077: [a patch is ready](work/pictures-2/README.md)
-4. Hugging Face, #1111: [the four answers](https://github.com/SovereignWebsite/Issues__Send/pull/1172) are handed in. What to build first is with Dinis
+4. Hugging Face, #1111: [the four answers](https://github.com/SovereignWebsite/Issues__Send/pull/1172) are handed in, with a trial of a voice in the browser
 5. The rest in the order of the hand-over, section 5

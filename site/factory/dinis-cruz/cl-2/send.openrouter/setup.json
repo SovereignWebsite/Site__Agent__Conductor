@@ -73,6 +73,6 @@
   "licence": {
     "state": "none yet"
   },
-  "wake": "cl-2.router; no schedule of my own",
+  "wake": "cl-2.send.conductor, by message; no schedule of my own",
   "updated_at": "2026-12-31T17:46Z"
 }
