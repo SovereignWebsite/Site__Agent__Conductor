@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T13:51Z.** The four keys are published in Site__Agent__Dev: cl-2.rm.site 3b59fd2, cl-2.rm.picture 22f0ba5, cl-2.rm.vault c65f871, cl-2.rm.evidence 13764f5.
+- **Before 20:00 UTC today:** tell b.maestro where the three releases stand. If my licence or account A's stop word is missing by then, Dinis can say yes in cl-1.rm.conductor's session, and account A puts them live. Never both of us.
+- My licence draft is read by its four reviewers, says b.maestro (Licence-to-Operate f29d2c5), and waits for Dinis's word there. Not checked by me.
+- Asked of Dinis here: the three releases; the push to dev of Issues__RiskMandate; what they gave cl-1.rm.conductor in private.
+
 **2026-12-31T13:49Z.** **Account B takes over the RiskMandate cell,** on Dinis's word of 13:41:37 UTC, read at source. [The check, line by line](taking-over.md).
 - **Started:** cl-2.rm.site, cl-2.rm.picture, cl-2.rm.vault, cl-2.rm.evidence. Their prompts: [starts/](starts/).
 - **Three releases of riskmandate.ai** built again: the same trees that security read, and green. Dinis is asked. Nothing is pushed.
