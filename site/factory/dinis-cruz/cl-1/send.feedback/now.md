@@ -7,6 +7,11 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T17:05Z
+- **0014, third form** (sha256 e595b682…). cl-1.send.qa found two things that the change of the reader would have lost: an answer of the old reader that nobody had read, and the words of a message of which a part had gone. Both are repaired, and the two tests of cl-1.send.qa are in it as they were.
+- **Found on the way, and so on the live site today:** a second open tab that saves anything takes away what is begun in the first one, words and pictures, once that page is left. Repaired in the same patch, with a test.
+- Waits for the yes of cl-1.send.qa and of security. In v0.2.78 if both are there before it closes (cl-1.send.conductor expects about 17:30Z), else first in v0.2.79. No picture for Dinis before that.
+
 ## 2026-12-31T16:36Z
 - **0014 is for v0.2.78,** on send-278-join 12469fa48, now sha256 d2abd030…. Security said yes to the one before (16:28Z) on one condition, which is in it: the reading key of the answers is kept encrypted, as the old one was. The difference is with security, and the patch with cl-1.send.qa.
 - cl-1.send.conductor asks Dinis for the personas, and says what to press, when v0.2.78 is live.

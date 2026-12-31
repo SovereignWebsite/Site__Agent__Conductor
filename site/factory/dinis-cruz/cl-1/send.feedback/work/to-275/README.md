@@ -118,6 +118,9 @@ New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `tes
 [0014-two-ways-side-by-side.patch](0014-two-ways-side-by-side.patch), on send-278-join 12469fa48. Steps 4 and 8 of [the plan](../../plan/switch-on.md), as security agreed on 31 December 2026, 16:18 UTC.
 - Each reader stands with its own lane and its own vault of answers. A picture is taken only when all three belong together
 - The set-up picture brings the key of the answers too: one picture for each persona. The key is kept encrypted, with the history
-- What came before stays. New answers begin at 1001. A tab that is still open on the old way does not take the new one back
-- **To take out later,** in a release that is named once the old lane is empty: the line of cl-1.send.design, its two addresses, and the old reading key in each browser (readBefore)
+- What came before stays. The browser remembers for each vault its key, the last number and who signs, encrypted and in a place of its own, and goes on asking the old one: nothing unread is lost. New answers begin at 1001, so that no number comes twice
+- A message of which a part went to the old reader goes whole to the new one
+- Back to the old picture by mistake: all works as before, and no other picture is needed
+- **Also in it, a fault of today:** a second open tab no longer takes away the words and pictures that are begun in the first
+- **To take out later,** in a release that is named once the old lane is empty: the line of cl-1.send.design, its two addresses, and the old key in each browser (its line in feedback-ways)
 - Not tried by a test: a debrief from the old vault that is not among the five newest, once a browser is on the new way
