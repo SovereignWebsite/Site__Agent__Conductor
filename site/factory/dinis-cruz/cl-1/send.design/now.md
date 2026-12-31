@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T15:27Z
+- **New direction from Dinis** (his article, "You don't have a file to send today", 31 December; issue 1101): Send starts with making something. **1102** (home page, with the key of 1063 on the same page) and **1103** (make one back) are drawn, first versions.
+- **My advice on 1063 has changed by it:** making is the first thing on the home page, the key the second, and the key goes along with a card. Asked here in place of the question on 1063 alone.
+
 ## 2026-12-31T14:51Z
 - **The drawings of the accounts stand side by side, with my advice:** 1052 and 1063 (three.html), 1064, 1065 and 1075 (side-by-side.html), each in Issues__Send, work/cl-1.send.design. **One at a time to Dinis:** 1063 is asked here; then 1065, 1064, 1075, 1052.
 - **My two repairs for v0.2.76** are in send-276-join.

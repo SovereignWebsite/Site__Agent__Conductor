@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 **2026-12-31T13:25Z, newer than all below:** read the top of now.md.
 - **The site:** v0.2.75 is live since 14:14Z; mine for v0.2.76 is send-design-276b (07307e2e) on send-276-join
 - **The lane:** read it every ten minutes until "To" is live, 3 January 18:00Z at the latest; then delete my copy of its keys and write when. Nothing is taken away
-- **Drawings side by side are made** for 1052, 1063, 1064, 1065, 1075. Show Dinis one at a time: 1063 (asked), 1065, 1064, 1075, 1052. New hand-ins: add them
+- **Drawings side by side are made** for 1052, 1063, 1064, 1065, 1075. New direction (1101): 1102 and 1103 come first with Dinis, together with 1063; then 1065, 1064, 1075, 1052. New hand-ins: add them
 - **For v0.2.76:** words and look of "Save at first visit" with cl-1.send.persona, the debug pane (655), the Decisions page folded, the picture that sets up Messages, my key card
 
 **2026-12-30T02:24Z, newer than all below:** read the top of now.md. the counter (82) has the yes of Dinis and goes as v0.2.59.
