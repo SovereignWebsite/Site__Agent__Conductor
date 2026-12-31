@@ -1,8 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 20.46 USD (an estimate of get_session, not a bill), 220,172 tokens of context (get_session, 21:24 UTC 31 Dec, gen 1); pushes today: 9 here, this one with it, and 2 to my own branches of Issues__Send; paid tools: none.
+Cost: 20.46 USD (an estimate of get_session, not a bill), 220,172 tokens of context (get_session, 21:24 UTC 31 Dec, gen 1); pushes today: 10 here, this one with it, and 4 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2026-12-31T21:39Z
+- **#1104, a song: a trial is handed in,** [pull request 1244](https://github.com/SovereignWebsite/Issues__Send/pull/1244), af3b8a0. A pretend service, one press into Send, and another browser opens the picture, plays the song and saves the same bytes. 9 of 9, and 19 of 19 guards found when taken out
+- **A real song waits for a decision:** all three song models of OpenRouter are from Google, on one route, whose terms say "not for consumer use". One question for Dinis stands on the issue; I propose a spoken greeting over a small tune, made in the browser
+- **#1105:** the letter is opened by another browser too, 6bc72bd, 12 of 12
+- cl-2.send.openrouter: the object of #1107 stands. A list that is as long as the public one means "nothing narrows this key"; what is left has to be read again before each question that costs, because a team shares it
+- **A lesson:** a test that waits for a sound without an end hangs when the sound is refused. It has to fail
 
 ## 2026-12-31T21:25Z
 - **#1105, from an answer to Send in one press: a trial is handed in,** [pull request 1240](https://github.com/SovereignWebsite/Issues__Send/pull/1240), 1658805. `give.mjs` hands one file to `/take/`. It works with tree 848220a7, not with the live Send
