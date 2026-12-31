@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 /* check-api.mjs: says what in a repository does not follow the guide for APIs and modules (Issues__Send #1067). A draft by cl-1.send.tools@dinis. Apache 2.0.
  *
- *   node check-api.mjs [folder of the repository] [--live https://api.example.org --root site] [--json]
+ *   node check-api.mjs [folder of the repository] [--live https://api.example.org --root site] [--published origin/dev] [--json]
  *
  * It looks for folders with the name of a version, v0.1.0, and reads. It changes nothing, and without --live it asks nothing of any address.
- * FAULT: against the guide, and the program ends with 1. LOOK: a person has to look. NOT KNOWN: it could not be checked here, which is not the same as good.
+ * FAULT: against the guide, and the program ends with 1. NOT CLOSED: a version that is still being made, which is no fault. LOOK: a person has to look. NOT KNOWN: it could not be checked here, which is not the same as good.
  * With many parts, api/core/zip/v0/v0.1/v0.1.0/, it also looks at who loads whom: an area only what stands before it, never in a circle, each part named in the manifest with its version.
+ * A version is out from its first commit on the published branch: --published, or else origin/dev, origin/main, and with neither of them the commits that are here. What you commit on a branch of your own is not out.
  * An API at an older layout, /v0.1.5/ or /api/v0.5.0/, stays where it is: that is said once and is no fault. A NEW API at one is a fault. */
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { readFileSync, readdirSync, existsSync, lstatSync } from 'node:fs'
 import path from 'node:path'
 
+export const VERSION = 'v0.2.0'          // of this program and of cut-api.mjs, which go together
 export const SINCE = '2026-12-31T12:54:45Z'          // the word of Dinis on the layout
 /** The areas of an API with many parts, and their order: a part loads from its own area and from those before it (Dinis, 31 December 2026, 13:20 UTC; the pattern of SGraph-AI__Tools). */
 export const AREAS = ['core', 'components', 'tools', 'sites']
@@ -37,6 +39,15 @@ export function layout(folder) {
     if (/^v\d+(\.\d+)?$/.test(up ?? '')) return { kind: 'broken', home: at(-1), name: folder }
     return { kind: 'older', home: at(-1), name: at(-1) || '.' }
 }
+/** The published branch, as this clone knows it: the one that is given, origin/dev or origin/main, or HEAD when there is none of them. null: no git here, or no commit. */
+export function publishedAt(dir, given = null) {
+    if (given && !/^\w[\w./-]*$/.test(given)) throw new Error('--published takes the name of a branch, such as origin/dev')
+    const there = r => { try { execFileSync('git', ['-C', dir, 'rev-parse', '--verify', '--quiet', `${r}^{commit}`], { stdio: 'ignore' }); return true } catch { return false } }
+    if (given) { if (!there(given)) throw new Error(`there is no branch ${given} here`); return given } return ['origin/dev', 'origin/main', 'HEAD'].find(there) ?? null
+}
+/** Is this file on the published branch? */
+export const isOut = (dir, file, branch) => { if (!branch) return false; try { execFileSync('git', ['-C', dir, 'cat-file', '-e', `${branch}:./${file}`], { stdio: 'ignore' }); return true } catch { return false } }
+
 /** The hashes that a manifest names, in each of the three forms that are in use: { file: sha256 }. null: a form that is not known. */
 export function named(list) {
     if (list?.entries && !Array.isArray(list.entries)) return Object.fromEntries(Object.entries(list.entries).map(([f, e]) => [f, e?.sha256]))
@@ -50,39 +61,48 @@ export function loads(code) {
     return [...new Set(out)]
 }
 
-export function check(root, { since = SINCE } = {}) {
+export function check(root, { since = SINCE, published = null } = {}) {
     root = path.resolve(root); const said = [], say = (kind, where, what) => said.push({ kind, where, what }), git = (...a) => execFileSync('git', ['-C', root, ...a], { stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 }).toString().trim()
     let history = null; try { git('rev-parse', 'HEAD'); history = git('rev-parse', '--is-shallow-repository') === 'true' ? 'cut' : 'whole' } catch { /* no git here, or no commit */ }
+    const branch = publishedAt(root, published)
     if (history !== 'whole') say('NOT KNOWN', '.', history ? 'the history of git is cut short here, so nobody can say if a version has changed. In CI: fetch the whole history (fetch-depth: 0)' : 'no history of git here, so nobody can say if a version has changed')
     const folders = versionFolders(root), groups = new Map(), older = new Set()
     if (!folders.length) say('NOT KNOWN', '.', 'no folder with the name of a version, such as v0.1.0, so nothing was checked')
     // the version folder that an address leads to: from the module that loads it, or from the root of the site, wherever that is in the repository
     const leads = (folder, f, a) => { if (a.startsWith('.')) { const full = path.posix.join(folder, path.posix.dirname(f), a); const d = folders.find(d => full.startsWith(d + '/')); return d && { d, file: full.slice(d.length + 1) } }
         let best = null; for (const d of folders) for (let q = d.split('/'); q.length > 3; q.shift()) if (a.startsWith(`/${q.join('/')}/`) && (!best || q.length > best.n)) best = { d, n: q.length, file: a.slice(q.join('/').length + 2) }; return best }
-    const newestOf = home => folders.filter(d => layout(d).home === home).map(d => path.basename(d)).sort(order).at(-1), edges = new Map()
+    // a version that is still being made has no manifest of its own: it is not the newest one for latest and for the others
+    const listOf = d => LISTS.find(f => is(path.join(root, d, f), 'isFile')), ownList = d => { try { const m = JSON.parse(readFileSync(path.join(root, d, listOf(d)), 'utf8')), v = m.release ?? m.version; return !FULL.test(v ?? '') || v === path.basename(d) } catch { return !!listOf(d) } }
+    const newestOf = home => { const all = folders.filter(d => layout(d).home === home), closed = all.filter(ownList); return (closed.length ? closed : all).map(d => path.basename(d)).sort(order).at(-1) }, edges = new Map()
     for (const folder of folders) {
         const l = layout(folder), v = path.basename(folder), dir = path.join(root, folder), links = [], files = walk(dir, dir, [], links), list = LISTS.find(f => files.includes(f)); if (l.kind !== 'broken') groups.set(l.home, [...groups.get(l.home) ?? [], v])
         // when it first came into the history: the first commit that has its list, or else any file of it
-        let first = null, born = null; if (history === 'whole') { first = git('log', '--diff-filter=A', '--reverse', '--format=%H', '--', list ? `${folder}/${list}` : folder).split('\n')[0] || null; born = first && git('log', '-1', '--format=%cI', first) }
+        let first = null, born = null; const added = (at, p) => git('log', at, '--diff-filter=A', '--reverse', '--format=%H %cI', '--', p).split('\n')[0].split(' ')
+        const out = files.some(f => isOut(dir, f, branch)) || !files.length; if (history === 'whole') { born = added('HEAD', folder)[1] ?? null; if (out) first = (list && added(branch, `${folder}/${list}`)[0]) || added(branch, folder)[0] || null }
         if (l.kind === 'broken') say('FAULT', folder, 'the folders do not fit each other: v0, then v0.1, then v0.1.0')
         if (l.kind === 'older') older.add(l.home)
 
         for (const f of links) say('FAULT', `${folder}/${f}`, 'a link: not allowed in a version. It was not read')
 
         // the list and its hashes
-        const old = born && Date.parse(born) <= Date.parse(since), fresh = history === 'whole' ? 'FAULT' : 'NOT KNOWN', tail = history === 'whole' ? '' : ' (if this is new: the history does not say)'; let raw = null; if (!list) say(l.kind === 'older' || old ? 'LOOK' : fresh, folder, `no manifest.json with the SHA-256 of each file${tail}`)
+        const old = born && Date.parse(born) <= Date.parse(since), fresh = history === 'whole' ? 'FAULT' : 'NOT KNOWN', tail = history === 'whole' ? '' : ' (if this is new: the history does not say)'; let raw = null
+        // on no published branch: it is still being made
+        const open = !out && branch !== null; if (!list && open) say('NOT CLOSED', folder, 'it is still being made: it has no manifest.json yet, and latest does not know it. When it is right: cut-api.mjs')
+        else if (!list) say(l.kind === 'older' || old ? 'LOOK' : fresh, folder, `no manifest.json with the SHA-256 of each file${tail}`)
         else {
             let m = null; try { m = named(raw = JSON.parse(readFileSync(path.join(dir, list), 'utf8'))) } catch { /* said below */ }
             if (!m) say('FAULT', `${folder}/${list}`, 'it does not read as a list of hashes')
             else {
-                const have = files.filter(f => f !== list); for (const f of have) if (!Object.hasOwn(m, f)) say('FAULT', `${folder}/${f}`, `it is not in ${list}`); else if (sha(readFileSync(path.join(dir, f))) !== m[f]) say('FAULT', `${folder}/${f}`, `its hash is not the one in ${list}`)
-                for (const f of Object.keys(m)) if (!have.includes(f)) say('FAULT', `${folder}/${f}`, `${list} names it, and it is not there`)
+                const rv = raw.release ?? raw.version, wrong = FULL.test(rv ?? '') && rv !== v, have = files.filter(f => f !== list), stale = wrong || have.some(f => !Object.hasOwn(m, f) || sha(readFileSync(path.join(dir, f))) !== m[f]) || Object.keys(m).some(f => !have.includes(f))
+                if (open && stale) say('NOT CLOSED', folder, wrong ? `its ${list} is the one of ${rv}. When it is right: cut-api.mjs, which makes a new one` : `it changed after its ${list} was made. Run cut-api.mjs again`)
+                else { if (wrong) say('FAULT', `${folder}/${list}`, `it is the list of ${rv}`); for (const f of have) if (!Object.hasOwn(m, f)) say('FAULT', `${folder}/${f}`, `it is not in ${list}`); else if (sha(readFileSync(path.join(dir, f))) !== m[f]) say('FAULT', `${folder}/${f}`, `its hash is not the one in ${list}`)
+                for (const f of Object.keys(m)) if (!have.includes(f)) say('FAULT', `${folder}/${f}`, `${list} names it, and it is not there`) }
             }
         }
         if (!old && l.kind === 'middle') say(fresh, folder, `the name stands inside the numbers. With many parts it is the area, the name, and then the versions: api/core/<name>/v0/v0.1/v0.1.0/${tail}`)
         if (!old && l.kind === 'named') say(fresh, folder, `no area before the name. The areas: ${AREAS.join(', ')}${tail}`)
         if (!old && l.kind === 'chain') say(fresh, folder, `one row of versions for all of ${l.area}. Each part has its own: ${l.area}/<name>/v0/v0.1/v0.1.0/${tail}`)
-        if (first) { const now = git('diff', '--name-only', first, '--', folder).split('\n').filter(Boolean); for (const f of now) say('FAULT', f, `it changed after the first commit of this version (${first.slice(0, 8)}). A change is the next version`) }
+        if (first) { const now = git('diff', '--name-only', first, '--', folder).split('\n').filter(Boolean); for (const f of now) say('FAULT', f, `it changed after the first commit of this version on ${branch === 'HEAD' ? 'this branch' : branch} (${first.slice(0, 8)}). A change is the next version`) }
         if (!files.some(f => f === 'README.md' || f === 'SKILL.md')) say('LOOK', folder, 'no README.md or SKILL.md: what goes in, what comes out, what can go wrong, what was not tried')
 
         // what the code loads, and what it does with words
@@ -108,7 +128,7 @@ export function check(root, { since = SINCE } = {}) {
             const text = code.replace(/\/\*[^]*?\*\//g, '').replace(/(^|\s)\/\/[^\n]*/g, '$1'), risky = [[/\.(inner|outer)HTML\s*[+]?=(?!=)|insertAdjacentHTML\s*\(|document\.write\s*\(/, 'it writes markup from text. Words of a file, a person or a model go on the page with textContent'], [/\beval\s*\(|\bnew Function\s*\(/, 'it runs text as code']]
             for (const [r, what] of risky) if (r.test(text)) say('LOOK', where, what)
         }
-        if (l.kind === 'part' && raw) { const says = raw.dependencies ?? {}; for (const [n, tv] of Object.entries(uses)) if (says[n] !== tv) say('FAULT', `${folder}/${list}`, says[n] ? `it names ${n} ${says[n]}, and the code loads ${tv}` : `the code loads ${n} ${tv}, and it is not under "dependencies"`); for (const n of Object.keys(says)) if (!uses[n]) say('LOOK', `${folder}/${list}`, `it names ${n}, and no module here loads it`) }
+        if (l.kind === 'part' && raw && !(open && !ownList(folder))) { const says = raw.dependencies ?? {}; for (const [n, tv] of Object.entries(uses)) if (says[n] !== tv) say('FAULT', `${folder}/${list}`, says[n] ? `it names ${n} ${says[n]}, and the code loads ${tv}` : `the code loads ${n} ${tv}, and it is not under "dependencies"`); for (const n of Object.keys(says)) if (!uses[n]) say('LOOK', `${folder}/${list}`, `it names ${n}, and no module here loads it`) }
     }
     for (const home of older) {
         const all = groups.get(home); let born = null; if (history === 'whole') born = git('log', '--diff-filter=A', '--reverse', '--format=%cI', '--', home || '.').split('\n')[0]
@@ -133,7 +153,7 @@ export function check(root, { since = SINCE } = {}) {
     // beside the versions: latest, releases.json, and files that are in no version
     for (const [home, all] of groups) {
         const kind = layout(`${home ? home + '/' : ''}${kindOf(home, all[0])}`).kind; if (kind !== 'whole') continue
-        const newest = all.sort(order).at(-1), base = path.join(root, home), at = v => { const [a, b] = numbers(v); return `v${a}/v${a}.${b}/${v}` }
+        const newest = newestOf(home), base = path.join(root, home), at = v => { const [a, b] = numbers(v); return `v${a}/v${a}.${b}/${v}` }
         const beside = f => /^(latest\/|(releases\.json|index\.html|README\.md)$)/.test(f), isApi = path.basename(home) === 'api'
         if (isApi) for (const f of walk(base)) if (!beside(f) && !inArea(f) && !f.startsWith('tests/') && !all.some(v => f.startsWith(at(v) + '/')) && !folders.some(d => path.join(home, f).startsWith(d + '/'))) say('FAULT', path.join(home, f), 'a file under api/ that is in no version')
         const latest = path.join(base, 'latest'); if (is(latest, 'isDirectory')) for (const f of walk(latest).filter(f => CODE.test(f) && !inArea(f))) {
@@ -158,8 +178,9 @@ export async function live(repo, host, served, get = fetch) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === new URL(import.meta.url).pathname) {
-    const args = process.argv.slice(2), take = n => { const i = args.indexOf(n); return i < 0 ? null : args.splice(i, 2)[1] }, host = take('--live'), served = take('--root') ?? 'site', json = args.includes('--json'), repo = args.find(a => !a.startsWith('--')) ?? '.'
-    const r = check(repo); if (host) { const l = await live(repo, host, served); r.live = l.count; r.said.push(...l.said) }
-    if (json) console.log(JSON.stringify(r, null, 1)); else { for (const kind of ['FAULT', 'NOT KNOWN', 'LOOK']) for (const s of r.said.filter(s => s.kind === kind)) console.log(`${kind}  ${s.where}: ${s.what}`); const n = k => r.said.filter(s => s.kind === k).length; console.log(`${r.versions.length} versions${host ? `, ${r.live} files asked at ${host}` : ''}. Faults: ${n('FAULT')}. Not known: ${n('NOT KNOWN')}. To look at: ${n('LOOK')}.`) }
+    const args = process.argv.slice(2), take = n => { const i = args.indexOf(n); return i < 0 ? null : args.splice(i, 2)[1] }, host = take('--live'), served = take('--root') ?? 'site', published = take('--published'), json = args.includes('--json'), repo = args.find(a => !a.startsWith('--')) ?? '.'
+    if (args.includes('--version')) { console.log(`check-api.mjs ${VERSION}`); process.exit(0) }
+    let r; try { r = check(repo, { published }) } catch (e) { console.error(e.message); process.exit(2) } if (host) { const l = await live(repo, host, served); r.live = l.count; r.said.push(...l.said) }
+    if (json) console.log(JSON.stringify(r, null, 1)); else { for (const kind of ['FAULT', 'NOT KNOWN', 'NOT CLOSED', 'LOOK']) for (const s of r.said.filter(s => s.kind === kind)) console.log(`${kind}  ${s.where}: ${s.what}`); const n = k => r.said.filter(s => s.kind === k).length; console.log(`${r.versions.length} versions${host ? `, ${r.live} files asked at ${host}` : ''}. Faults: ${n('FAULT')}. Not known: ${n('NOT KNOWN')}.${n('NOT CLOSED') ? ` Not closed yet: ${n('NOT CLOSED')}.` : ''} To look at: ${n('LOOK')}.`) }
     process.exitCode = r.said.some(s => s.kind === 'FAULT') ? 1 : 0
 }

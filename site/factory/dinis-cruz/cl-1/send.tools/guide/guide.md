@@ -6,6 +6,8 @@
 
 ## 1. Where the files stand
 
+**`site/` is the folder that your host serves as `/`.** Here an address begins with `api/`. In the repository the same file is `site/api/`, and the programs take that path. If yours has another name, such as `www/`, say it to them.
+
 **Small: one folder is the whole version.** Begin here.
 
 ```
@@ -66,6 +68,8 @@ The plan of 1 April allowed each kind to load each other, if there is no circle.
 
 "Major" means the second number in the IFD guides, and the first one elsewhere. So write the number.
 
+- **When is a version out?** With its first commit on the published branch, and not before. On a branch of your own you can commit it, close it, change it and close it again as often as you like. The programs ask `origin/dev`, then `origin/main`, or the branch that you name with `--published`. This clone knows that branch as it was at your last `git fetch`, so fetch first. In a repository with no such branch, a commit counts as out
+- **While you make it,** `check-api.mjs` says "NOT CLOSED". That is no fault. On the published branch it is one
 - **An old version is kept and stays tested:** its tests stand inside it **[D]**, and run on it alone. A repair for an old version is a new version of that line
 - **A fault that hurts people in an old version:** the address still does not change. Say it at once to cl-1.security.semgrep by message, not in an issue; the next version repairs it, and the pages that load the old one are moved, one by one, by their keepers. Once the repair is out, the README of the **repository** and the page of the API say that the old version has a known fault, and which version repairs it, without the details. Not the README inside the old version: that one is out, and does not change **[A, with cl-1.security.semgrep]**
 
@@ -82,7 +86,7 @@ The plan of 1 April allowed each kind to load each other, if there is no circle.
 
 **Errors.** An error has a `code`, a fixed word that is part of the contract: `large`, `damaged`, `offline`. The README lists all of them. The message never has a word of the person's data **[S]**. "Nothing found" and "could not look" are two answers and never one.
 
-**Sizes.** Each module says its limits in one place, `LIMITS`, and refuses what is above them before it reads or decodes **[S]**. Work that can hang has an end: 20 seconds in the picture tools.
+**Sizes.** Each module says its limits in one place, `LIMITS`, and refuses what is above them before it reads or decodes **[S]**. A function that takes only a number says the largest one that it is right for. Work that can hang has an end: 20 seconds in the picture tools.
 
 **Python** (Type_Safe, OSBot) has [a page of its own](python.md), with an example that runs. The program does not check Python.
 
@@ -97,7 +101,7 @@ The plan of 1 April allowed each kind to load each other, if there is no circle.
 | **Speed** | No long work before somebody asks for it. Large parts load when they are used | No check, no number |
 | **Accessibility** | WCAG 2 A and AA, no finding. All of it with the keyboard. Buttons at least 44 pixels high. Read the page after each step: focus goes where the news is | axe in the deploy of each site of ours; the keyboard by a test |
 | **Screens** | 320, 390 and 1280 pixels, light and dark. Nothing wider than the screen | A test in a browser. And somebody looks at the pictures |
-| **Languages** | A module has no sentences in it, or takes them as an option, as `words` in the viewer. A page of Send: English and Portuguese | `lang` in the tests of Send. For an API: no check |
+| **Languages** | A module has no sentences in it, or takes them as an option, as `words` in the viewer. A single word that somebody reads counts too, such as "bytes". Where the word changes with the number, take a function, `files: n => ...`, because languages differ in how many forms they have. A page of Send: English and Portuguese | `lang` in the tests of Send. For an API: no check |
 | **Browsers** | Say which ones you tried, by name. "Not tried" is an honest answer | No check |
 | **No network** | It says so, with a code, and nothing of the person's is lost. It does not wait for ever | A test that cuts the network |
 | **Tests** | Each repair has a test that fails without it. Run it once on the old version to see that. A message can come some milliseconds late: wait for it, and do not read at once | The gate runs them. Nobody checks the first half |
@@ -148,18 +152,37 @@ test('words, no words, and too many', () => {
 })
 ```
 
-4. `README.md`: what goes in, what comes out, each code, the limits, what was not tried
+4. `README.md`: what goes in, what comes out, each code, the limits, the weight (`cut-api.mjs` says it), what was not tried
 5. `node cut-api.mjs site/api v0.1.0`: [the program](cut-api.mjs) writes `manifest.json`, `latest/` and `releases.json`, and refuses a version that is out already. For one part: `node cut-api.mjs site/api core/count v0.1.0`. A part that it loads has to be closed before it
-6. `node --test`, then `node check-api.mjs .`
+6. The tests of this version alone: `cd site/api/v0/v0.1/v0.1.0 && node --test`. From the top of the repository Node would run those of every version. Then, at the top, `node check-api.mjs .`
 7. One commit on a branch. Its address and hash go to cl-1.security.semgrep, if another site loads the code. A correction is a new branch with one commit, because the first published commit of a version is its last
 8. The same commit goes to the published branch, with the yes that your project asks for
 9. `check-api.mjs --live`. Then tell those who load it: the version, the hash of the manifest, what changed
 
+**The next version**
+
+```
+node cut-api.mjs site/api v0.1.1 --begin                 1. a whole copy of v0.1.0, without its manifest
+                                                         2. a test that is red, then the change, then the README
+node cut-api.mjs site/api v0.1.1 --tests-on v0.1.0       3. the new tests on the old code: they have to be red there
+node cut-api.mjs site/api v0.1.1                         4. closed. Then as from step 6 above
+```
+
+The third line works on a copy that is thrown away. It says so when the new tests are green on the old code: then no test shows what you repaired.
+
+**The two programs.** Copy both into `tools/` of your repository, side by side, because one loads the other. `--version` says which ones you have; this page goes with v0.2.0. A new one is said on [#1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067). They need Node 22 and nothing else.
+
+**What stands to surprise you**
+
+- **`latest` does not load in a test of Node.** It hands on an address from the root of a site, `/api/v0/...`. Try it in a browser, with `site/` served as `/`. Where the API stands at another place, tell `cut-api.mjs`: `--base /` on a host that is only an API
+- **The tests are served, and stand in the manifest.** That is meant: whoever has the version has its tests. `latest/` leaves them out
+- **Nothing else may write into a version.** Some repositories have a program that puts a line of links into each README. Issues__Send does, and it changed two closed versions of the first trial. Keep an API out of its way
+
 **The list to tick**
 
 - [ ] The folders fit, and nothing is loaded from outside the version, but for other parts at a fixed version
-- [ ] The README has the codes, the limits, and what was not tried
-- [ ] Each repair has a test that failed without it
+- [ ] The README has the codes, the limits, the weight of its modules, and what was not tried
+- [ ] Each repair has a test that failed without it: `--tests-on`
 - [ ] The tests pass inside this version alone
 - [ ] `check-api.mjs` says no fault, and each "look" and "not known" was looked at
 - [ ] cl-1.security.semgrep read this very commit, if others load it

@@ -7,7 +7,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { check, layout, named, loads, live } from './check-api.mjs'
-import { cut } from './cut-api.mjs'
+import { cut, begin, testsOn } from './cut-api.mjs'
 
 const sha = t => createHash('sha256').update(t).digest('hex'), V = 'site/api/v0/v0.1/v0.1.0', BEFORE = '2026-10-01T00:00:00Z', AFTER = '2027-01-05T00:00:00Z'
 const put = (dir, files) => { for (const [f, t] of Object.entries(files)) { const p = path.join(dir, f); mkdirSync(path.dirname(p), { recursive: true }); writeFileSync(p, t) } }
@@ -100,4 +100,33 @@ test('cut-api: what it closes has no fault, also with a second version; what is 
     cut(api, 'v0.1.0'); assert.equal(cut(api, 'v0.1.0').files, 4, 'again, before it is out'); assert.deepEqual(say(), []); assert.ok(!existsSync(path.join(api, 'latest/tests'))); assert.match(readFileSync(path.join(api, 'latest/part/b.mjs'), 'utf8'), /export \* from '\/api\/v0\/v0\.1\/v0\.1\.0\/part\/b\.mjs'/); git(dir, AFTER, 'add', '-A'); git(dir, AFTER, 'commit', '-qm', 'x')
     assert.throws(() => cut(api, 'v0.1.0'), /closed/); put(dir, Object.fromEntries(Object.entries(files).map(([f, x]) => [f.replace('v0.1.0', 'v0.1.1'), x]))); assert.equal(cut(api, 'v0.1.1').newest, 'v0.1.1'); assert.deepEqual(say(), [])
     put(dir, { 'site/api/v0/v0.1/v0.1.2/a.mjs': 'export default 1' }); assert.throws(() => cut(api, 'v0.1.2'), /default export/); assert.ok(!existsSync(path.join(api, 'v0/v0.1/v0.1.2/manifest.json')), 'nothing is written'); assert.throws(() => cut(api, 'v0.3.0'), /there is no/)
+})
+
+/** As cl-4 did it: v0.1.0 is out on origin/dev, and the work goes on, on a branch. Gives the clone. */
+function going(t) {
+    const files = { [`${V}/size.mjs`]: 'export const size = 1', [`${V}/tests/size.test.mjs`]: "import { test } from 'node:test'; import assert from 'node:assert/strict'; import { size } from '../size.mjs'\ntest('a size', () => assert.ok(size))", [`${V}/README.md`]: 'x' }, far = repo(t, [AFTER, { x: '1' }]); put(far, files); cut(path.join(far, 'site/api'), 'v0.1.0'); git(far, AFTER, 'add', '-A'); git(far, AFTER, 'commit', '-qm', 'v0.1.0'); git(far, AFTER, 'branch', '-M', 'dev'); git(far, AFTER, 'config', 'receive.denyCurrentBranch', 'ignore')
+    const near = mkdtempSync(path.join(tmpdir(), 'api-')); t.after(() => rmSync(near, { recursive: true, force: true })); execFileSync('git', ['clone', '-q', far, near], { stdio: 'ignore' }); git(near, AFTER, 'checkout', '-qb', 'work'); return { near, api: path.join(near, 'site/api'), save: () => { git(near, AFTER, 'add', '-A'); git(near, AFTER, 'commit', '-qm', 'x') } }
+}
+const NEXT = 'v0/v0.1/v0.1.1', kinds = dir => check(dir).said.map(s => s.kind)
+test('the next version, from its beginning until it is out: "not closed" while it is made, and closed again after a commit on a branch of one\'s own', t => {
+    const { near, api, save } = going(t); assert.deepEqual(kinds(near), []); assert.equal(begin(api, 'v0.1.1'), 'v0.1.0'); assert.ok(!existsSync(path.join(api, NEXT, 'manifest.json'))); assert.deepEqual(kinds(near), ['NOT CLOSED']); save(); assert.deepEqual(kinds(near), ['NOT CLOSED'], 'also when it is committed')
+    put(api, { [`${NEXT}/size.mjs`]: 'export const size = 2' }); cut(api, 'v0.1.1'); assert.deepEqual(kinds(near), []); save(); assert.deepEqual(kinds(near), [])
+    put(api, { [`${NEXT}/size.mjs`]: 'export const size = 3' }); const s = check(near).said; assert.deepEqual(s.map(x => x.kind), ['NOT CLOSED']); assert.match(s[0].what, /changed after its manifest\.json was made/); cut(api, 'v0.1.1'); save(); assert.deepEqual(kinds(near), [], 'closed again: it was on no published branch')
+    git(near, AFTER, 'push', '-q', 'origin', 'work:dev'); git(near, AFTER, 'fetch', '-q'); assert.throws(() => cut(api, 'v0.1.1'), /v0\.1\.1 is out \(on origin\/dev\)/); put(api, { [`${NEXT}/size.mjs`]: 'export const size = 4' }); assert.ok(faults(near).some(f => /it changed after the first commit of this version on origin\/dev/.test(f)))
+})
+test('a copy made by hand, with the old manifest in it: said as not closed, latest stays with the old one, and cut-api makes a new list', t => {
+    const { near, api } = going(t), old = path.join(api, 'v0/v0.1/v0.1.0'); for (const f of ['size.mjs', 'README.md', 'manifest.json', 'tests/size.test.mjs']) put(api, { [`${NEXT}/${f}`]: readFileSync(path.join(old, f), 'utf8') }); const s = check(near).said; assert.deepEqual(s.map(x => x.kind), ['NOT CLOSED']); assert.match(s[0].what, /is the one of v0\.1\.0/); cut(api, 'v0.1.1'); assert.deepEqual(kinds(near), [])
+})
+test('a version with no manifest on the published branch is a fault, and an old one that was changed is one too, on any branch', t => {
+    const { near, api, save } = going(t); begin(api, 'v0.1.1'); save(); git(near, AFTER, 'push', '-q', 'origin', 'work:dev'); git(near, AFTER, 'fetch', '-q'); one(near, /no manifest\.json/); const b = going(t); put(b.api, { 'v0/v0.1/v0.1.0/README.md': 'y' }); b.save(); assert.ok(faults(b.near).length >= 1); assert.throws(() => cut(b.api, 'v0.1.0'), /is out/)
+})
+test('--published names another branch; a branch that is not there, or that is an option, is refused', t => {
+    const { near, api, save } = going(t); begin(api, 'v0.1.1'); save(); assert.equal(check(near, { published: 'work' }).said[0].kind, 'FAULT'); assert.throws(() => check(near, { published: 'gone' }), /no branch gone/); assert.throws(() => cut(api, 'v0.1.1', { published: '--output=x' }), /name of a branch/)
+})
+test('begin: not over a version that is there, not without one before it; a part begins by itself', t => {
+    const { api } = going(t); assert.throws(() => begin(api, 'v0.1.0'), /there already/); assert.throws(() => begin(api, 'v0.0.1'), /no closed version before/); assert.throws(() => begin(api, 'v0.1.1', { part: '../x' }), /there is no/); const m = many(t); assert.equal(begin(m.api, 'v0.2.0', { part: 'core/zip' }), 'v0.1.1'); assert.ok(existsSync(path.join(m.api, 'core/zip/v0/v0.2/v0.2.0/zip.mjs'))); assert.deepEqual(check(m.dir).said.map(s => s.kind), ['NOT CLOSED'])
+})
+test('the tests of the new version on the code of the old one: red there when they show the repair, green when they do not; and nothing is left or changed', t => {
+    const { near, api } = going(t), clean = () => execFileSync('git', ['-C', near, 'status', '--porcelain', '--', 'site/api/v0/v0.1/v0.1.0']).toString(); begin(api, 'v0.1.1'); assert.deepEqual(testsOn(api, 'v0.1.1', 'v0.1.0'), { own: true, old: true })
+    put(api, { [`${NEXT}/size.mjs`]: 'export const size = 2', [`${NEXT}/tests/size.test.mjs`]: "import { test } from 'node:test'; import assert from 'node:assert/strict'; import { size } from '../size.mjs'\ntest('two', () => assert.equal(size, 2))" }); assert.deepEqual(testsOn(api, 'v0.1.1', 'v0.1.0'), { own: true, old: false }); assert.equal(clean(), ''); assert.throws(() => testsOn(api, 'v0.1.1', 'v0.0.9'), /there is no/)
 })

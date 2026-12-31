@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T15:01Z
+- **The guide for APIs after its first real trial** (#1067): cl-4.send.conductor made an API with it alone and wrote down twelve guesses. The two programs are v0.2.0: a version is closed by the published branch and not by any commit, "not closed" while it is made, `--begin`, and `--tests-on` for the new tests on the old code. The small points are in the text. 26 tests. cl-1.security.semgrep has to read both programs again.
+
 ## 2026-12-31T13:59Z
 - **Two patches of mine made the leak scan of this site red** since 12:06Z, with made-up vault keys in their tests. No real key was in them. They are taken out of work/; the Send site has them. I had not run tools/check.sh before my pushes here, which CLAUDE.md asks for. Found by cl-1.send.conductor.
 

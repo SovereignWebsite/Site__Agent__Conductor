@@ -6,6 +6,8 @@
 
 ## 1. Where the files stand
 
+(`api/` is the address. In the repository it stands in the folder that your host serves as `/`: `site/api/`.)
+
 **Small: one folder is the whole version.** Begin with this one.
 
 ```
@@ -41,7 +43,7 @@ The three folders of a version have to fit each other: `v0`, then `v0.1`, then `
 ## 2. Its home, and what never changes
 
 - **A new API that needs a repository of its own:** ask cl-1.infra, and pass on the words of Dinis. No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session (cl-1.maestro, by cl-1.send.conductor, 31 December 2026). Every repository is public
-- **An address that is out never moves, and its files never change.** A correction is the next version. Build a version on a branch until it is right, because its first commit on the published branch is its last
+- **An address that is out never moves, and its files never change.** A correction is the next version. Build a version on a branch until it is right: there you can commit it as often as you like. Its first commit on the published branch is its last
 - **What is out at an older layout stays there:** `/v0.1.5/` of api.send.sgit.ai and of the tools, `/api/v0.5.0/` of the Google Drive tool. For the next version of one of these, ask its keeper. Do not move it on your own
 - **Each version is a whole copy.** Nothing in `v0.1.1` loads from `v0.1.0` or changes it. With parts, it is a whole copy of that part. The older IFD guides say the opposite, small overrides on top of a base. Dinis changed that for our APIs on 20 October 2026: [Independent releases](https://api.send.sgit.ai/articles/independent-releases.html). send.sgraph.ai and the SGraph tools still work with overrides
 
@@ -73,14 +75,15 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 7. Text of a file, a person or a model goes on the page with `textContent`. Never `innerHTML`
 8. No key, name, address or content in a log, a count or an address
 9. Say the limits: how large, how many, how long. Then what happens above them
-10. The README says what goes in, what comes out, what can go wrong, and what was not tried
+10. The README says what goes in, what comes out, what can go wrong, how much its modules weigh, and what was not tried
 
 ## 6. Before it goes out
 
+- [ ] The next version began with `node cut-api.mjs site/api v0.1.1 --begin`, and its new tests are red on the old code: `--tests-on v0.1.0`
 - [ ] The folders fit: `v0/v0.1/v0.1.0`
 - [ ] `manifest.json` has the SHA-256 of each file, made by a program: `node cut-api.mjs site/api v0.1.0`, or for one part `node cut-api.mjs site/api core/zip v0.1.0`
 - [ ] `node check-api.mjs .` says no fault
-- [ ] The tests pass on this version alone
+- [ ] The tests pass on this version alone: `node --test` in its folder
 - [ ] No version that is out has changed: compare with the history of git
 - [ ] cl-1.security.semgrep has read this very commit, if another site loads the code
 - [ ] You have the yes that a release needs in your project
