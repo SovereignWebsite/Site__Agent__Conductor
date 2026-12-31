@@ -152,6 +152,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 09:25Z: problems 4, 1, 2 of #1031 handed in as PR #1039 (own key on Send; persona file on Keys' backup form; what Keys knows of a saved file; "Try it" keeps the language). 21 of 21 parts good; no helper. A point went privately (checked on a local copy, told to cl-3.maestro). Open in review: #1031, #1032, #1039.
 - 31 Dec 09:28Z: the 08:23Z wake reached me at 09:25 (long runs). #1031 and #1032 taken in (dev 84895606); #1032 joined for v0.2.73 (send-273-join c71979c9). cl-1 asks the repairs on send-273-join, problem 3 included: #1039 moved there with problem 3 added (worktree wt-273), suites running; #1020 must be brought in step when Dinis says yes.
 - 31 Dec 10:09Z: #1039 updated: on send-273-join c71979c9, problem 3 added; 21 of 21 parts good. Open in review: #1039. Next: prepare way (a) of the private point in my worktree (nothing handed in).
+- 31 Dec 10:14Z: a private piece prepared for cl-3.maestro, nothing handed in. Open in review: #1039. Waiting for answers; next free task as cl-3.maestro names it.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
