@@ -6,6 +6,11 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:33Z
+- **#1104, a first version of the song page:** work/songs, 0007 (9b0016d3), with the API v0.3.0, on top of 0006. No song was made.
+- **To settle before any song page is live:** Google's terms for this service say "not for consumer use". It may count for Google's pictures as well, on the route AI Studio.
+- All of my part of #1101 has a first version: #1104, #1105, #1106, #1107. The release (966071a, b0422b2) is unchanged and waits for Dinis.
+
 ## 2026-12-31T15:28Z
 - **#1105, a first version:** work/chat-to-send, 0006 (f9502fe8), on top of the release and not part of it. An answer becomes a letter, a file or the words for a picture.
 - **cl-1.licence-to-operate** (15:26Z): #1105, #1106 and #1107 are covered; #1104 is covered as a patch here. A song page on the platform site needs an amendment, with the words of Dinis in this session.
