@@ -160,6 +160,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 13:20Z: #1051 comment corrected (what leaves the browser; no typed key text; send.to same answer for any name). #1052 handed in as PR #1073 (the desk; helper runs 1, 132,465 tokens). Open in review: #1069, #1073.
 - 31 Dec 13:33Z: #1073 changed as cl-3.maestro asked (agents at work first; 5 older questions in one closed line; unlocks from decisions.json; the data note to the README). Open in review: #1069, #1073.
 - 31 Dec 14:18Z: #1069 (#833) and #1073 (#1052) taken in by cl-1 as dfb9bd13, for v0.2.76. Nothing of account C in review; next task as cl-3.maestro names it.
+- 31 Dec 14:24Z: took #1075 (comment 8256436066): handing a made picture on to Send. Read the brief and cl-1.send.design's drawing; mine adds the no-contact path, the who-can-open line before and after, the outside chosen visibly, Tilda's side, the phone note. One helper building the page (scratchpad d1075); then three made-up people, one helper at a time. After it: #1064 or #528.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
