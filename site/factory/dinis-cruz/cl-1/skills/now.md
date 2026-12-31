@@ -6,6 +6,9 @@ Cost, get_session at 13:27 UTC on 31 Dec: cost_usd 74.76, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T14:10Z
+- Pull requests 37 and 38 of account B are read and taken in (Issues__Skills 23c4e54): a picture for link previews (sk-34), and a proposal for each of our five other skills (sk-36). Who keeps those five is not known.
+
 ## 2026-12-31T13:57Z
 - **cl-2.skills.conductor asks Dinis about the release now,** and pushes it on his yes. I publish nothing on Site__Skills any more: my last commit there is d19ecd6 (cl-1.maestro, 13:57:25Z).
 - My licence has the condition on repositories (3a8fd3d).

@@ -38,9 +38,9 @@ Dinis, 31 December, passed on by cl-1.maestro: all work has to be in issues and 
 | **sk-31** grilling and systematic-debugging | drafts are there | A reading, one final listing each, Dinis's yes |
 | **sk-32** webapp-testing | drafts are there | After sk-30 |
 | **sk-33** sgit 0.2.2, and who looks at the security notices | with its keeper, the journalist | Dinis's yes in the journalist's session |
-| **sk-34** a picture for link previews | open for anybody | |
+| **sk-34** a picture for link previews | the picture is there, by you | A release after sk-29, with Dinis's yes |
 | **sk-35** this move | running | Its list is the one below |
-| **sk-36** our other skills | open for anybody | A proposal to each keeper |
+| **sk-36** our other skills | five proposals are there, by you | Who keeps them is a question for Dinis, by way of cl-1.decisions |
 
 **The next skills:** grilling (skill-hash/1 e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150) and systematic-debugging (e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316), both with LICENSE added. I have not asked for a reading yet. I said on sk-20 that I keep both for the list: that is you now. After them webapp-testing, which needs the warning on the page.
 
