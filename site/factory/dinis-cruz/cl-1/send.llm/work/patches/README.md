@@ -106,3 +106,10 @@ On 0016, SHA-256 269096f94efcbcc33f28040e716f45a11383b8c53f340ea4055468bab98dcfc
 
 ## 0018: the privacy page, on kept chats (for v0.2.75)
 On v0.2.74 with 0013, 0014, 0016 and 0017, SHA-256 79b8b4f802ae4b15e9beac0c28c8fdd2e3be0042dc6114ed808848f7d6d55b6e. One point on /about/privacy/, true since v0.1.4 of ask.send.sgit.ai is live. **Checked:** the gate.
+
+## 0019: what one can ask here, and what changed (for v0.2.76)
+On send-276-join 9929aec9, SHA-256 17d483ddea0588cfff70ba1cc8309d85d5c7c18a8bb691d246b900557991fffc. Two tools more for a model, chosen on #1051:
+- **help.choices** (by cg-2.send.conductor): the questions that stand on this page, as the panel offers them
+- **versions.read** (by cl-1.send.dev-ops): the notes of our versions, since a version or a day, or about a word. The build hands over the newest thirty as a module, so no policy changes. At most five in an answer
+
+Both only read public words of ours, and nothing of the person. **Checked:** ask 26, ask_model 10, ask_panel 20, the policy test, the gate; and four real models, four questions each, in two rounds. In the first round no model knew that it can look for a word; now the answer says so. One question of one small model ended at the length that we allow.
