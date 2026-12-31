@@ -1,4 +1,4 @@
-From de771ce7b5d230114fc0e9cd8d70c3f1d5c9abcd Mon Sep 17 00:00:00 2001
+From b3a4d777739b197785d050dbadfaa82c48bfdc6a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:56:11 +0000
 Subject: [PATCH] Ask Send: a model may open a page and show a place, and it is
@@ -11,12 +11,12 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  tests/test_ask.mjs           |  4 ++--
  tests/test_ask_model.mjs     | 15 ++++++++++-----
  tools/sitekit.py             |  2 +-
- website/assets/ask/model.mjs |  8 ++++----
+ website/assets/ask/model.mjs | 10 +++++-----
  website/assets/ask/page.mjs  | 10 +++++-----
  website/assets/ask/panel.mjs |  2 +-
  website/assets/ask/tools.mjs |  8 ++++++--
  website/lang/pt/ask.json     |  1 +
- 8 files changed, 30 insertions(+), 20 deletions(-)
+ 8 files changed, 31 insertions(+), 21 deletions(-)
 
 diff --git a/tests/test_ask.mjs b/tests/test_ask.mjs
 index 39c413dfb..82a58bfab 100644
@@ -41,7 +41,7 @@ index 39c413dfb..82a58bfab 100644
          assert.ok(REACHES || !reaches(built), 'something can leave the browser now: set REACHES in tools.mjs, and read what cl-1.security.semgrep asked for')
          for (const [name, how] of Object.entries({ 'a policy with an address': { panel: PANEL.replace("style-src 'self'", "style-src 'self'; connect-src https://openrouter.ai") }, 'no policy': { panel: '' }, 'a frame from elsewhere': { page: built.page.replace("'/ask/panel.htm'", "'https://ask.send.sgit.ai/'") }, 'a wider sandbox': { page: built.page.replace("'allow-scripts'", "'allow-scripts allow-same-origin'") }, 'a second frame': { page: built.page + "make('iframe')" }, 'the page asks for it': { page: built.page + "fetch('/x')" }, 'a tool that sends': { tools: [{ leaves: { en: 'your question' } }] } })) assert.ok(reaches({ ...built, ...how }), name)
 diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
-index 46867e753..a13757d66 100644
+index 46867e753..1f89cc957 100644
 --- a/tests/test_ask_model.mjs
 +++ b/tests/test_ask_model.mjs
 @@ -18,8 +18,8 @@ async function opened(at = '/send/', { site = SITE } = {}) {
@@ -70,7 +70,7 @@ index 46867e753..a13757d66 100644
          const { v, page, call } = await opened(); await page.evaluate(() => localStorage.setItem('send.sgit.ai.ask-off', '["docs.search"]')); assert.equal((await call('docs.search', { words: 'file' })).no, 'off'); await v.context.close()
      })
 +    test('a model shows a place and opens a page by itself, not while something is unsent, and Ask Send with a model is open again on that page, until one goes back', async () => {
-+        const { v, page, call } = await opened(); assert.deepEqual((await call('page.show', { place: 'type-a-secret' })).came, { place: 'type-a-secret' }); assert.ok(await page.locator('.ask-ring').isVisible()); await page.setInputFiles('#file', { name: 'a.txt', mimeType: 'text/plain', buffer: Buffer.from('a') }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT }); assert.equal((await call('page.go', { page: '/sent/' })).no, 'unsent'); assert.equal(new URL(page.url()).pathname, '/send/'); await v.context.close()
++        const { v, page, call } = await opened(); assert.deepEqual((await call('page.show', { place: 'type-a-secret' })).came, { place: 'type-a-secret' }); assert.ok(await page.locator('.ask-ring').isVisible()); await page.setInputFiles('#file', { name: 'a.txt', mimeType: 'text/plain', buffer: Buffer.from('a') }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT }); for (const more of [{}, { leave: true }]) assert.equal((await call('page.go', { page: '/sent/' }, more)).no, 'unsent', 'leave counts only with a press'); await page.waitForTimeout(400); assert.equal(new URL(page.url()).pathname, '/send/'); await v.context.close()
 +        const b = await opened('/sent/'); assert.deepEqual((await b.call('page.go', { page: '/learn/' })).came, { page: '/learn/' }); await b.page.waitForURL(M.origin + '/learn/', { timeout: WAIT }); await b.page.waitForSelector(`${MODEL}:not(.fb-waits)`, { timeout: WAIT }); assert.equal((await b.heard(1))[0].page, '/learn/'); await go(b.page, '/keys/'); await b.page.waitForSelector(PANEL, { timeout: WAIT }); await b.page.waitForTimeout(400); assert.equal(await b.page.locator(MODEL).count(), 0, 'never on Keys')
 +        await go(b.page, '/sent/'); await b.page.waitForSelector(`${MODEL}:not(.fb-waits)`, { timeout: WAIT }); await b.heard(1); await b.frame().evaluate(() => port.postMessage({ back: 1 })); await b.page.waitForSelector(MODEL, { state: 'detached', timeout: WAIT }); await go(b.page, '/learn/'); await b.page.waitForSelector(PANEL, { timeout: WAIT }); await b.page.waitForTimeout(400); assert.equal(await b.page.locator(MODEL).count(), 0); assert.deepEqual(b.v.faults, []); await b.v.context.close()
 +    })
@@ -91,7 +91,7 @@ index 8fa38e18e..911181b54 100644
  
      def other_twins(self, out, made):
 diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
-index cd8611180..b331b8169 100644
+index cd8611180..b42ea8096 100644
 --- a/website/assets/ask/model.mjs
 +++ b/website/assets/ask/model.mjs
 @@ -1,10 +1,10 @@
@@ -107,7 +107,7 @@ index cd8611180..b331b8169 100644
  import { find, part } from './find.mjs'
  const AT = 'https://ask.send.sgit.ai', LONG = 200000
  const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox'          // another address, so it reads nothing here; the window is for the sign-in
-@@ -19,10 +19,10 @@ export function openModel({ pane, page, lang, theme, title, off, run, here: show
+@@ -19,12 +19,12 @@ export function openModel({ pane, page, lang, theme, title, off, run, here: show
      const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX); frame.allow = 'language-model'          // that address may use the model that is in the browser itself, which sends nothing out; no other right is given on
      let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, late = () => { if (!here) { end(); back(true) } }; let slow = setTimeout(late, 10000)
      async function told({ data: m }) {
@@ -118,8 +118,11 @@ index cd8611180..b331b8169 100644
 -        const go = m.call.name === 'page.go' && m.pressed === true, { no } = go ? may(m.call, { page }) : may(m.call, { page, off: off(), tools: MODEL }); if (no) return say({ id: m.id, no })
 +        const go = m.call.name === 'page.go' && m.pressed === true, { no } = go ? may(m.call, { page }) : modelMay(m.call, { page, off: off() }); if (no) return say({ id: m.id, no })
          if (m.call.name === 'docs.page') { const p = m.call.input.page, text = await words(p, lang); return say({ kind: 'page-text', path: p, text: part(text, m.call.input.about, lang) }) }          // of a long page only the parts that the question is about: it costs less, and less goes out (cl-2.send.conductor, #951, part 9)
-         if (m.call.name === 'docs.search') return say({ id: m.id, came: found(m.call.input.words, lang) }); say({ id: m.id, ...run({ name: m.call.name, input: m.call.input, pressed: go, leave: m.leave === true }) })
+-        if (m.call.name === 'docs.search') return say({ id: m.id, came: found(m.call.input.words, lang) }); say({ id: m.id, ...run({ name: m.call.name, input: m.call.input, pressed: go, leave: m.leave === true }) })
++        if (m.call.name === 'docs.search') return say({ id: m.id, came: found(m.call.input.words, lang) }); say({ id: m.id, ...run({ name: m.call.name, input: m.call.input, pressed: go, leave: go && m.leave === true }) })
      }
+     frame.addEventListener('load', () => { if (port) { end(); return back() } const c = new MessageChannel(); port = c.port1; port.onmessage = told; frame.contentWindow.postMessage('ask-port', AT, [c.port2]); clearTimeout(slow); slow = setTimeout(late, 3000) }); frame.src = `${AT}/`; pane.append(frame)          // a second load means that it went somewhere: it is taken away. An address that is not there loads too, as a page of the browser: so after that it has three seconds, and not ten
+     return { frame, say, end }
 diff --git a/website/assets/ask/page.mjs b/website/assets/ask/page.mjs
 index 9d6a256af..621f738eb 100644
 --- a/website/assets/ask/page.mjs

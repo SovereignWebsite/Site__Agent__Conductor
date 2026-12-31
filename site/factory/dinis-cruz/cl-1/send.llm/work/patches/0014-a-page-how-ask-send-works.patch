@@ -1,8 +1,10 @@
-From 05c9ff6324e80d3918a76f8de7878d0c8fde654b Mon Sep 17 00:00:00 2001
+From e0c7d2722ae83e1ee20e87dc88bede55b2d3ac6a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:58:38 +0000
 Subject: [PATCH] A page that explains how Ask Send works, in English and
  Portuguese (#951)
+
+It describes v0.1.4 of ask.send.sgit.ai: it goes live with that version or after it, never before.
 
 Agent: cl-1.send.llm@dinis
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
@@ -85,7 +87,7 @@ index 3b9113114..774654bf0 100644
   "How do I send a password?": "Como envio uma palavra-passe?",
 diff --git a/website/lang/pt/learn-ask.json b/website/lang/pt/learn-ask.json
 new file mode 100644
-index 000000000..8e391ddf5
+index 000000000..4a518de69
 --- /dev/null
 +++ b/website/lang/pt/learn-ask.json
 @@ -0,0 +1,42 @@
@@ -107,7 +109,7 @@ index 000000000..8e391ddf5
 + "No server of ours is part of it. The method is called OAuth with PKCE, and": "Nenhum servidor nosso participa. O método chama-se OAuth com PKCE, e",
 + "OpenRouter explains it for developers": "o OpenRouter explica-o a quem programa (em inglês)",
 + "OpenRouter sends a code back to your browser, which works once": "O OpenRouter envia ao teu navegador um código, que só serve uma vez",
-+ "OpenRouter takes the price from your credit there. With a small model, a usual question costs far less than a cent. Under each answer you see what it cost and how many tokens it took. A token is a piece of a word: models count what they read and write in tokens. The settings show the sum for the chat, and what is left on your key.": "O OpenRouter tira o preço do teu saldo lá. Com um modelo pequeno, uma pergunta normal custa muito menos do que um cêntimo. Por baixo de cada resposta vês quanto custou e quantos tokens usou. Um token é um pedaço de uma palavra: os modelos contam em tokens o que leem e o que escrevem. As definições mostram a soma da conversa, e quanto resta na tua chave.",
++ "OpenRouter takes the price from your credit there. When we tried it on 31 December 2026, a usual question cost less than half a cent with the smaller models, and one to two cents with the largest. Under each answer you see what it cost and how many tokens it took. A token is a piece of a word: models count what they read and write in tokens. The settings show the sum for the chat, and what is left on your key.": "O OpenRouter tira o preço do teu saldo lá. Quando experimentámos, a 31 de dezembro de 2026, uma pergunta normal custou menos de meio cêntimo com os modelos mais pequenos, e um a dois cêntimos com o maior. Por baixo de cada resposta vês quanto custou e quantos tokens usou. Um token é um pedaço de uma palavra: os modelos contam em tokens o que leem e o que escrevem. As definições mostram a soma da conversa, e quanto resta na tua chave.",
 + "Ready answers and search.": "Respostas prontas e procura.",
 + "The commands": "Os comandos",
 + "The key waits in that tab. It goes when you close the tab or sign out": "A chave fica nesse separador. Desaparece quando o fechas ou sais",
@@ -133,7 +135,7 @@ index 000000000..8e391ddf5
 +}
 diff --git a/website/pages/learn/ask-send/index.md b/website/pages/learn/ask-send/index.md
 new file mode 100644
-index 000000000..37242480e
+index 000000000..703987294
 --- /dev/null
 +++ b/website/pages/learn/ask-send/index.md
 @@ -0,0 +1,60 @@
@@ -188,7 +190,7 @@ index 000000000..37242480e
 +
 +## What it costs
 +
-+OpenRouter takes the price from your credit there. With a small model, a usual question costs far less than a cent. Under each answer you see what it cost and how many tokens it took. A token is a piece of a word: models count what they read and write in tokens. The settings show the sum for the chat, and what is left on your key.
++OpenRouter takes the price from your credit there. When we tried it on 31 December 2026, a usual question cost less than half a cent with the smaller models, and one to two cents with the largest. Under each answer you see what it cost and how many tokens it took. A token is a piece of a word: models count what they read and write in tokens. The settings show the sum for the chat, and what is left on your key.
 +
 +## Your chats
 +
