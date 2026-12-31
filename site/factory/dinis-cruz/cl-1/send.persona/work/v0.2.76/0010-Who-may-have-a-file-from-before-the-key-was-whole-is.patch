@@ -1,0 +1,96 @@
+From be208e1b512aff58c36832ba0dfe5ca424970c04 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:01:07 +0000
+Subject: [PATCH 10/10] Who may have a file from before the key was whole is
+ told, on the page of the persona and when it is brought in
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_login.mjs            |  9 +++++++++
+ website/assets/app/login.js     | 11 ++++++++---
+ website/lang/pt/login-area.json |  2 ++
+ 3 files changed, 19 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_login.mjs b/tests/test_login.mjs
+index 102f3c45..1a61a58f 100644
+--- a/tests/test_login.mjs
++++ b/tests/test_login.mjs
+@@ -181,6 +181,15 @@ test('a file saved before the first card was given out brings the same card back
+     assert.deepEqual(await number(w.page), given); assert.equal(given[0], 1); clean(v); clean(w); await v.context.close(); await w.context.close()
+ })
+ 
++test('a file from before its key was whole says so to who brings it in, and who may have one is told until a file is saved again', async () => {
++    const v = await visitor(), w = await visitor(), P = v.page, Q = w.page, text = page => page.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(), F = await import('/assets/app/identity-file.mjs'), I = await import('/assets/app/identity-store.mjs'), a = (await import('/assets/app/accounts.mjs')).current(); return F.asText(await F.write({ send, account: a, keys: await I.keysIn(a.keys), contacts: [], ring: { entries: [] } })) })
++    const bring = async (page, body) => { await go(page, '/login/?new=file'); await page.setInputFiles('#from-file-input', { name: 'made-up.txt', mimeType: 'text/plain', buffer: Buffer.from(body) }) }, made = (page, day) => page.evaluate(day => { const k = 'send.sgit.ai.accts'; localStorage.setItem(k, JSON.stringify(JSON.parse(localStorage.getItem(k)).map(a => ({ ...a, made: day })))) }, day), area = async page => { await go(page, '/login/'); await page.waitForSelector('#take-file', { timeout: WAIT }) }
++    await go(P, '/login/'); await P.click('#start'); await P.waitForSelector('#take-file', { timeout: WAIT }); const half = await text(P); await made(P, '2026-12-30T10:00:00.000Z'); await area(P); assert.match(await P.innerText('#take-again'), /^Did you save this file before January 2027\? Save it once more/)
++    const whole = String((await M.saved(P, () => P.click('#take-file'))).body); await area(P); assert.equal(await P.locator('#take-again').count(), 0, 'saved once more: not said again')
++    await bring(Q, half); await says(Q, '#progress', /This file was saved before its key was whole, so people see another number for you here/); await bring(Q, whole); await says(Q, '#progress', /If it is your backup, keep it safe\./); assert.doesNotMatch(await Q.innerText('#progress'), /before its key was whole/)
++    await made(Q, '2027-01-02T10:00:00.000Z'); await area(Q); assert.equal(await Q.locator('#take-again').count(), 0, 'made after the repair: nothing to say'); clean(v); clean(w); await v.context.close(); await w.context.close()
++})
++
+ for (const lang of ['', '/pt']) test(`${lang || 'English'}, 390 px: Keys says what it knows of the file of the persona; the backup form there sends a persona file to the user area and keeps nothing; "Try it" to one's own key says it is one's own (#1031, problems 1, 2, 3, 4)`, async () => {
+     const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, say = (t, ...x) => lang ? pt(t, ...x) : x.reduce((a, y) => a.replace('{}', y), t), backup = () => page.locator('#about-my-key [data-backup]').innerText()
+     await go(page, `${lang}/keys/`); await page.click('#make-key', { timeout: WAIT }); await page.waitForSelector('#about-my-key', { timeout: WAIT }); await page.click('#about-my-key summary')
+diff --git a/website/assets/app/login.js b/website/assets/app/login.js
+index d45833db..0e8e82ab 100644
+--- a/website/assets/app/login.js
++++ b/website/assets/app/login.js
+@@ -13,7 +13,7 @@ import { browserPlace } from './places.mjs'
+ import { personasInDrive } from './personas-in-drive.mjs'
+ import { isOn, isAhead, lastStep } from './in-step.mjs'
+ import { askAhead } from './google-ahead.mjs'
+-import { current, start as startAccount, end, endedBefore, sweptBefore, bringIn, RING, list, use, leave, rename, setLook } from './accounts.mjs'
++import { current, start as startAccount, end, endedBefore, sweptBefore, bringIn, RING, list, use, leave, rename, setLook, SAVED_AT } from './accounts.mjs'
+ import { rows, checked } from './sent-list.mjs'
+ import { mayOffer, nothingBefore } from './first-persona.mjs'          // #843: small, and named in the head of the page
+ 
+@@ -239,7 +239,7 @@ async function area({ fresh = false, said = '' } = {}) {
+                 h('details', { id: 'key-more' }, h('summary', {}, 'How your key is kept'), h('p', {}, LEAVES, ' ', CODE)))),
+         h('section', { 'aria-labelledby': 'h-where', id: 'where' }, h('h3', { id: 'h-where', tabindex: '-1' }, 'Where this is kept'),
+             h('p', { id: 'line' }, `In this browser, ${until}. Made on ${day(account.made)}.`), more,
+-            [h('p', { class: 'row-actions' }, button('Take it with you', take, 'secondary', { id: 'take-file' })), h('p', { class: 'muted', id: 'take-file-says' }, 'This file is not encrypted. Whoever has it is you, with your contacts and any access keys kept here. Keep it like a house key for as long as it is your backup. If you saved it only to move to another browser, delete it when the move is done.'), h('p', { class: 'progress', role: 'status', id: 'take-file-status' })],
++            [h('p', { class: 'row-actions' }, button('Take it with you', take, 'secondary', { id: 'take-file' })), h('p', { class: 'muted', id: 'take-file-says' }, 'This file is not encrypted. Whoever has it is you, with your contacts and any access keys kept here. Keep it like a house key for as long as it is your backup. If you saved it only to move to another browser, delete it when the move is done.'), againOnce(account) ? h('p', { class: 'sg-note', id: 'take-again' }, 'Did you save this file before January 2027? Save it once more: an older file can lack the half of your key that signs, and then people see another number.') : '', h('p', { class: 'progress', role: 'status', id: 'take-file-status' })],
+             drive || [h('p', {}, 'Keep this persona in your Google Drive, on every device where you sign in. Not ready yet.'), button('Keep this persona in my Google Drive', () => {}, 'secondary', { id: 'to-google', disabled: true })],
+             keyBefore ? h('p', { class: 'muted', id: 'before-not-in' }, 'The key from before is not in this file, nor in Google Drive. Keep using this browser to open what was sent to it.') : '',          // beside both ways out, while there is one (cl-2, 30 Dec; cl-1.send.design's words)
+             h('p', {}, 'If you delete this persona, everything in it goes too. What this browser kept before your persona, if you left it out, stays. You can take it with you first.'), h('p', {}, button('Delete this persona', ending, 'danger', { id: 'remove' }))),          // once, here
+@@ -292,9 +292,14 @@ async function bringText(text, tell, { drive = null } = {}) {
+     const got = await F.read({ send: await loadApi(), text }), twice = await alreadyHere(got.keys.map(k => k.fingerprint))
+     if (twice && !sure(`A key in this file is already in this browser, in ${twice}. Keep a second copy of it, in a new persona?`)) return tell('Nothing was kept.', 'ok')
+     const kept = await keepNew(got, { drive }); looks(kept, got.identity.look)
+-    await area({ said: [{ name: got.identity.name }, ' ', ...(drive ? ['is here, from your Google Drive:', ' ', ...whatCame(got), 'It stays in step with Drive when you press Bring it in step now.'] : ['is here, from its file:', ' ', ...whatCame(got), 'If the file was only for this move, delete it now. If it is your backup, keep it safe.'])] })
++    await area({ said: [{ name: got.identity.name }, ' ', ...(drive ? ['is here, from your Google Drive:', ' ', ...whatCame(got), 'It stays in step with Drive when you press Bring it in step now.'] : ['is here, from its file:', ' ', ...whatCame(got), got.keys.some(k => !k.signingKey) ? HALF : 'If the file was only for this move, delete it now. If it is your backup, keep it safe.'])] })
+ }
+ 
++/** Until v0.2.76 a file saved right after Start had only the half of the key that encrypts. This browser cannot know which file somebody has, so who may have one from then is told, until a file is saved from here. */
++const WHOLE = '2027-01-01T00:00:00.000Z', againOnce = account => { try { return account.made < WHOLE && !account.storage.getItem(SAVED_AT) } catch { return false } }
++/** A file from then says so by itself, to the person who brings it in. */
++const HALF = 'This file was saved before its key was whole, so people see another number for you here. If you still have your persona in the other browser, save the file there once more, and bring in that one.'
++
+ async function endNow() {
+     box.querySelector('#end-now').disabled = true
+     const left = current().drive ? ['Deleted. What was in your persona is gone from this browser. What it kept before your persona, if you left it out, is still here.', ' ', 'It is still in your Google Drive.'] : null
+diff --git a/website/lang/pt/login-area.json b/website/lang/pt/login-area.json
+index 4979fdd5..c0fab2ac 100644
+--- a/website/lang/pt/login-area.json
++++ b/website/lang/pt/login-area.json
+@@ -4,6 +4,7 @@
+  "After the day it is removed at your next visit to Send, before anything is shown. Until then it stays on this device, unseen.": "Depois desse dia é apagada na tua próxima visita ao Send, antes de se mostrar alguma coisa. Até lá fica neste aparelho, sem se ver.",
+  "Ask this browser to keep it": "Pedir a este navegador que a guarde",
+  "Delete this persona": "Apagar esta persona",
++ "Did you save this file before January 2027? Save it once more: an older file can lack the half of your key that signs, and then people see another number.": "Guardaste este ficheiro antes de janeiro de 2027? Guarda-o mais uma vez: a um ficheiro mais antigo pode faltar a metade da tua chave que assina, e então as pessoas veem outro número.",
+  "End it": "Acabar com ela",
+  "Google Drive": "Google Drive",
+  "Google Drive: bring it in step, or keep it only here": "Google Drive: pô-la a par, ou guardá-la só aqui",
+@@ -40,6 +41,7 @@
+  "This browser said no, or did not answer. It decides by itself, often by how much this site is used.": "Este navegador disse que não, ou não respondeu. Decide sozinho, muitas vezes conforme o uso que se dá a este site.",
+  "This browser said yes: it keeps your persona until you clear it.": "Este navegador disse que sim: guarda a tua persona até a limpares.",
+  "This file is not encrypted. Whoever has it is you, with your contacts and any access keys kept here. Keep it like a house key for as long as it is your backup. If you saved it only to move to another browser, delete it when the move is done.": "Este ficheiro não está encriptado. Quem o tiver passa por ti, com os teus contactos e as chaves de acesso guardadas aqui. Guarda-o como a chave de casa enquanto for a tua cópia de segurança. Se o guardaste só para mudar para outro navegador, apaga-o quando a mudança estiver feita.",
++ "This file was saved before its key was whole, so people see another number for you here. If you still have your persona in the other browser, save the file there once more, and bring in that one.": "Este ficheiro foi guardado antes de a chave estar completa, e por isso as pessoas veem aqui outro número teu. Se ainda tens a tua persona no outro navegador, guarda lá o ficheiro mais uma vez, e traz esse.",
+  "To anybody, encrypted in this browser": "Para qualquer pessoa, encriptado neste navegador",
+  "What you can do now": "O que podes fazer agora",
+  "What you have": "O que tens",
+-- 
+2.43.0
+

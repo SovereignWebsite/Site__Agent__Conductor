@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T15:01Z
+- **0008 is withdrawn.** It moved a stray key by itself. cl-1.send.qa found that Messages closes its history for the newest key, so the older persona lost it. My rule looked only at who had been given the key, and not at what it had closed here. Before any change to a key: list everything that is closed with it.
+- **For v0.2.76, handed in:** 0009 (with QA's 0017: no key never goes over one in Drive; the page says when a press loses no key) and 0010 (who may have a half file is told). On send-276-join 01497710.
+- **For v0.2.77:** 0006 and 0007 of cl-2.send.conductor on the new head (0007 meets a change in signed.js mineOf(): both stay); completeKeys() for cl-1.send.drive (written, tried, in work/v0.2.77/); a way that a person presses for a stray key. Then 1063.
+
 ## 2026-12-31T14:45Z
 - **For v0.2.76, on the word of cl-1.send.conductor:** 1071, 1079 and 1078 (all by cl-2.send.conductor) read, tried and handed in as 0005, 0006, 0007; 0008 is mine. The table: work/v0.2.76/README.md. I do not push to the site: cl-1.send.conductor or cl-1.send.dev joins them.
 - **0008:** the key that "Continue with Google" put into the wrong persona goes home, only when nobody ever had it, by security's rules. Everybody else gets a word in the notes.

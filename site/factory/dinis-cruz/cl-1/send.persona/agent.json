@@ -20,7 +20,7 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "Six patches for v0.2.76 handed in; next completeKeys() for Drive, then the key on the home page (1063)",
+ "state": "0009 and 0010 for v0.2.76 are with security; 0008 is withdrawn",
  "waiting_on": [
   {
    "what": "the reading of first-visit/plan.md",
@@ -33,12 +33,12 @@
    "since": "2026-12-31T13:29Z"
   },
   {
-   "what": "the reading of work/v0.2.76/0006 to 0008",
+   "what": "the reading of work/v0.2.76/0009 and 0010",
    "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T14:45Z"
+   "since": "2026-12-31T15:01Z"
   }
  ],
- "updated": "2026-12-31T14:45Z",
+ "updated": "2026-12-31T15:01Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",
