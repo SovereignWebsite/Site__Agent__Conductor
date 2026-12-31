@@ -8,6 +8,19 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T18:02Z
+- **v0.2.78 is live and looked at, 17:59 to 18:02Z,** with all seven kept people, bruno and edda first, in tabs of v0.2.77. Nothing is lost; the home page shows each their own key, and a look changes none.
+- A stranger on a phone, live: a card is made and saved, Back keeps its words, and it opens on /open/. The key that a first visitor gets cannot be seen with ?via=synthetic-checks, on purpose of the site; seen on this machine with the same files: named, given, and there after a reload.
+- **v0.2.79, send-279-join 56218c8e: yes,** and c2628a2d differs in a test only.
+
+| The list is on for everybody | |
+|---|---|
+| Somebody from before | Told on the first page, then 1p a page |
+| "Stop", and the x of the line | Hold in all tabs |
+| A friend opens a card | Opens; nobody is asked for money |
+| Three new steps that are counted | Each once, no word of the person, no visitor number |
+| The line on a small phone | A fifth of the screen until closed; over the main button of /drive/, /open/, /login/ and half of "Choose a file" at home. One can scroll or close it |
+
 ## 2026-12-31T17:39Z
 - **v0.2.78, send-278-join 5107d1d5: yes.** Not live yet when this was written.
 

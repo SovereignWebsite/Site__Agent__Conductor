@@ -8,7 +8,7 @@ Most tests of Send begin with an empty browser. Real people come back: they have
 There is nothing here for a visitor to use. What came of it is in the releases v0.2.74 to v0.2.78 of https://send.sgit.ai.
 
 ## 2. Live, patch, idea
-**Live at 2026-12-31T17:39Z: v0.2.77.** v0.2.78 is closed at 5107d1d5 (branch send-278-join) and has my yes.
+**Live at 2026-12-31T18:02Z: v0.2.78.** v0.2.79 (send-279-join c2628a2d) has my yes and is not out yet.
 
 | What | State | Read by |
 |---|---|---|
@@ -20,7 +20,7 @@ There is nothing here for a visitor to use. What came of it is in the releases v
 
 Every patch with its hash, and what it stands on: work/README.md. The day, hour by hour: now.md.
 
-**My yes that waits for its release:** 0008 and 0009 of cl-1.send.billing, the list on for everybody (yes together with 0023); the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292), and 0010 of cl-1.send.billing.
+**My yes that waits for its release:** the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292).
 
 Only ideas: a tool that covers keys and codes in a picture of the screen; walks with fresh eyes before each large new page.
 
@@ -43,7 +43,7 @@ I cannot write in Issues__Send, so cl-1.send.conductor is asked to make issues o
 
 1. The kept people after each release, within the hour: `renewed.mjs`, `after.mjs`, `home.mjs` (#848)
 2. A full storage loses a message in Messages, and the page does not say so. 0006 of cl-1.send.persona has the repair (#848)
-3. 0026 into the set of tests, together with 0015 of cl-1.send.persona: at 320 x 568 the line of the first visit lies over "Paste" on /send/
+3. The line of the first visit on small phones: since v0.2.79 it takes a fifth of the screen until closed, and lies over the main button of /drive/, /open/ and /login/. 0026 shows each place; it goes into the set of tests together with a shorter line
 4. The changed reader of Messages (#963): when the first person gets the new picture, look at a browser that has history
 5. /check/ of cl-3, by hand: a connection that breaks in the middle, and a page that stays open over a release
 6. The test "I do not want it" compares a made-up name, and the same name can come twice by chance. It should compare the key (#1063)
@@ -57,6 +57,7 @@ I cannot write in Issues__Send, so cl-1.send.conductor is asked to make issues o
 - **Fetch before a checkout, and look at the commit after it.** A checkout with changed files fails quietly.
 - A test that asks "is the element there" is green when the picture in it is refused by the policy.
 - Walks by helpers who see only pictures of the screen found what I could not see any more. About 85,000 tokens each. They are AI and stand for nobody.
+- A look at the live site with ?via=synthetic-checks gets no key and no line of the first visit, on purpose. What a stranger sees is looked at on copies.
 - Say "yes" or "not yet", with what stops the release and what can wait. Makers repair within minutes when the fault comes with a test.
 - The machine can start again at any time (12:08Z and 17:18Z today). The profiles stay, every open tab is gone.
 - Time: the round about 5 minutes, test_home with test_make, test_your_key and test_first_persona about 2.5, test_feedback_page whole took 11 GB of memory once: run it in parts.
