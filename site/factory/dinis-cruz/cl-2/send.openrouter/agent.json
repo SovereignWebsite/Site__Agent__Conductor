@@ -22,7 +22,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. The hand-over is checked; nothing live is touched: no licence yet",
+  "state": "The hand-over is checked. The API v0.4.0 is ready as a patch. Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to the platform site",
@@ -40,5 +40,5 @@
       "since": "2026-12-31T17:36Z"
     }
   ],
-  "updated": "2026-12-31T17:46Z"
+  "updated": "2026-12-31T17:53Z"
 }

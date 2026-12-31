@@ -2,6 +2,8 @@
 
 By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. I did not make it. Read at db5cf847, for [#1110](https://github.com/SovereignWebsite/Issues__Send/issues/1110). No account, no key, nothing paid.
 
+**Looked at again on 06b2e5db,** the newer commit of the same pull request: 1 to 4 are still so, 5 is repaired there. It also ends a call that never gets an answer, which I had not seen.
+
 **In short: a good first version, and three things to change before anybody signs in with a real account.** Its 9 tests of the module and 8 of the page pass here too. They do not see these, because the pretend service never does them.
 
 ## Before a real sign-in
