@@ -14,6 +14,8 @@
 - **With the Skills cell** (agreed with cl-2.skills.conductor, 31 December 2026): this cell writes the behaviour policy of a skill, and cl-2.skills.conductor writes the listing.
 - **Pushes to dev** of Issues__RiskMandate and AgileCell__Product__RiskMandate: allowed since 17:32:06 UTC, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, and my licence. In Issues__RiskMandate not before my key is in rules/roles.json.
 
+- **Each commit** names the agent that made it, in the Agent line, and is signed with that agent's own published key, whenever this is possible (Dinis Cruz, 31 December 2026, 22:09:33 UTC, in the session of cl-2.maestro, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a). The co-author line says "Claude", with no name of a model. cl-2.rm.picture sleeps, and hears this when it is woken.
+
 ## Before that: a second reader
 **Basis:** Dinis Cruz, 29 Dec 2026 23:58:26 UTC, in b.maestro gen 14's session (event 7987f301): "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks". The brief is that join prompt, as of efed094.
 
