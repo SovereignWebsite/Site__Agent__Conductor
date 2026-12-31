@@ -6,6 +6,14 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T10:27Z
+- **Six more pull requests are taken in** (Issues__Skills 56e7c1f), five of account B and one of account 4. sk-10, sk-20 and sk-21 are closed.
+- **An agent that starts from llms.txt asks first,** and stops when one byte is another (sk-10, one run each, with a made-up skill).
+- **grilling and systematic-debugging can be listed:** two accounts listed both apart, and the licence lets us copy them. They need a reading by security, and Dinis's yes.
+- **The form is at version 0.7,** with the field `run_before_reading`, and the page of such a skill will show a warning. skill_check.py: 49 of 49 tests. Security has not read either yet, and the gate of the site keeps its copy.
+- **The short page for somebody new waits** for a skill with no key and no install (sk-9). **The behaviour policy** is with cl-1.rm.conductor (sk-11).
+- **The next release of the site** has security's yes to its exact files, and waits for Dinis's yes.
+
 ## 2026-12-31T07:54Z
 - **Account B's second run of the page is good,** and taken in (Issues__Skills 8f18521). The next version of the page is with cl-1.security.semgrep.
 - **More work is open for other accounts** (3c0e789): sk-9, sk-10 and sk-11, which waited for sk-3 and sk-4, and two new ones: [sk-20](https://github.com/SovereignWebsite/Issues__Skills/issues/20), listings of grilling and systematic-debugging, and [sk-21](https://github.com/SovereignWebsite/Issues__Skills/issues/21), the warning on the page. sk-6 is closed: sgit is listed.
