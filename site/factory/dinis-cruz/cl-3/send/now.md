@@ -142,6 +142,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 01:56Z: step 2 of "the backup file, encrypted by default" handed in as PR #1016 (the agents' programs read it; branch cl-3/send-291-sealed-programs; 10 of 10 parts good; no helper). Open in review: #1008, #1014, #1016. Next: step 3, the page saves it (ready in my worktree, waits for #1014 and #1016).
 - 31 Dec 03:11Z: #1008, #1014, #1016 taken in by cl-1 (dev 451038b5, 02:49Z); #1008 joined for v0.2.71; #1014 and #1016 wait for a choice of Dinis (cl-1 advises yes, Drive unchanged). Step 3, the page saves it, handed in as PR #1020 (branch cl-3/send-291-sealed-save; no helper). Login test 5 was a year written into the test; cl-1 repaired it. Open in review: #1020.
 - 31 Dec 03:18Z: the 02:23Z wake and cl-3.maestro's messages of 00:55 to 03:08Z reached me only now (I was in long test runs). Its three points on the reader done as PR #1023 (rounds fixed at 600000; v0.2.70 says "not a file of a persona of Send"; a BOM or blank line first, repaired in identity-file.mjs and read.py). #1020 marked as waiting for Dinis's choice on #1014 (comment 8242816312). Open in review: #1020, #1023.
+- 31 Dec 04:23Z: wake. No new answer on #1020, #1023, #1014, #291 or #175. #1020 waits for Dinis's choice; holding.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
