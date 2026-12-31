@@ -1,0 +1,79 @@
+--- a/test_skill_check.py
++++ b/test_skill_check.py
+@@ -135,17 +135,61 @@
+     def signer(self, name="k"):
+         k = os.path.join(self.t.name, name); subprocess.run(["ssh-keygen", "-q", "-t", "ecdsa", "-b", "256", "-N", "", "-f", k], check=True)
+         with open(k + ".pub") as f: return k, " ".join(f.read().split()[:2])
+-    def signed(self, v, key, space="semgrep-attestation", **more):
+-        r = {"kind": "security-reading", "of_sha256": s.check(self.d)["hash"], "result": "yes", "at": "2026-12-30T00:00Z", "what": "x", "not_checked": [], **more}; f = os.path.join(v, "reading.json")
++    def signed(self, v, private, space="semgrep-attestation", **more):
++        r = {"kind": "security-reading", "of_sha256": s.check(self.d)["hash"], "result": "yes", "at": "2026-12-30T00:00Z", "who": "cl-1.security.semgrep@dinis", "key": "sha256:" + "a" * 16, "what": "x", "not_checked": [], **more}; f = os.path.join(v, "reading.json")
+         with open(f, "w") as o: json.dump(r, o)
+         if os.path.exists(f + ".sig"): os.remove(f + ".sig")
+-        subprocess.run(["ssh-keygen", "-q", "-Y", "sign", "-f", key, "-n", space, f], check=True, capture_output=True)
++        subprocess.run(["ssh-keygen", "-q", "-Y", "sign", "-f", private, "-n", space, f], check=True, capture_output=True)
++    def readers(self, keys, them):
++        """readers.json with its keys. Each of `them`: the public key, what is other in the key file, what is other in the line."""
++        out = []
++        for i, (pub, k, line) in enumerate(them):
++            raw = json.dumps({"agent": "cl-1.security.semgrep@dinis", "status": "active", "ssh": pub, "signing_fingerprint": "sha256:" + "abc"[i] * 16, **k}).encode()
++            with open(os.path.join(keys, f"k{i}.json"), "wb") as o: o.write(raw)
++            out.append({"agent": "cl-1.security.semgrep@dinis", "state": "current", "key": f"k{i}.json", "key_sha256": hashlib.sha256(raw).hexdigest(), "label": "semgrep-attestation", "readings": "SovereignWebsite/Site__Platform__Semgrep/case-studies/skills", "only": None, **line})
++        with open(os.path.join(keys, "readers.json"), "w") as o: json.dump({"readers": out}, o)
++    def test_two_readers(self):
++        """A past reader counts for the hashes that it read, and the current one for any."""
++        NEW, PLACE = "cl-2.security@dinis", "SovereignWebsite/Site__Agent__Security/readings/skills"
++        ref = "https://github.com/SovereignWebsite/Site__Agent__Security/blob/" + "b" * 40 + "/readings/skills/demo-1.0.0.json"
++        self.assertEqual(self.one(status="listed"), []); r = os.path.join(self.t.name, "skills"); v = os.path.join(r, "demo", "1.0.0"); os.makedirs(os.path.join(v, "files")); f = os.path.join(v, "files", "demo")
++        h = s.check(self.d)["hash"]; old, old_pub = self.signer("old"); new, new_pub = self.signer("new"); third, _ = self.signer("third"); keys = os.path.join(self.t.name, "keys"); os.mkdir(keys)
++        def gate(only=(h,), past={}, now={}, now_key={}):
++            self.readers(keys, [(old_pub, {"status": "retired"}, {"state": "past", "only": list(only), **past}), (new_pub, {"agent": NEW, **now_key}, {"agent": NEW, "label": "skill-reading", "readings": PLACE, **now})])
++        def listed(**check):
++            self.one(status="listed")
++            with open(os.path.join(self.t.name, "l.json")) as o: d = json.load(o)
++            d["checks"][0].update(check)
++            with open(os.path.join(v, "listing.json"), "w") as o: json.dump(d, o)
++            shutil.rmtree(f, ignore_errors=True); shutil.copytree(self.d, f)
++        bad = lambda: " | ".join(s.site(r, keys)[0]); mine = {"who": NEW, "key": "sha256:" + "b" * 16}
++        gate(); listed(); self.signed(v, old); self.assertEqual(bad(), "")                                        # the old yes stands, although its key is retired
++        gate(only=("0" * 64,)); self.assertIn("does not count for this hash", bad()); gate()                       # and for nothing else
++        self.signed(v, new); self.assertIn("does not fit", bad())                                                 # the new key under the old name
++        listed(**mine, reference=ref); self.signed(v, new, space="skill-reading", **mine); self.assertEqual(bad(), "")
++        self.signed(v, new, **mine); self.assertIn("does not fit", bad())                                         # the wrong label
++        self.signed(v, third, space="skill-reading", **mine); self.assertIn("does not fit", bad())                # a third key
++        self.signed(v, old, space="skill-reading", **mine); self.assertIn("does not fit", bad())                  # the old key under the new name
++        self.signed(v, new, space="skill-reading", **{**mine, "key": "sha256:" + "a" * 16}); self.assertIn("by nobody", bad())
++        self.signed(v, new, space="skill-reading", **mine); listed(**mine); self.assertIn("the place of the signed", bad())   # the address of the other reader
++        listed(**mine, reference=ref); self.put("SKILL.md", GOOD + "\nOne line more.\n"); listed(**mine, reference=ref); self.assertIn("another hash", bad())
++        self.signed(v, new, space="skill-reading", **mine); self.assertEqual(bad(), "")                           # the new reader read the new files
++        listed(); self.signed(v, old); self.assertIn("does not count for this hash", bad())                       # the past reader cannot
++        listed(**mine, reference=ref); self.signed(v, new, space="skill-reading", **mine); self.assertEqual(bad(), "")
++        for words, more in (("not active", {"now_key": {"status": "retired"}}), ("exactly one current", {"now": {"state": "past", "only": [h]}}), ("exactly one current", {"past": {"state": "current", "only": None}, "x": 1}),
++                            ("no list of hashes", {"now": {"only": [h]}}), ("needs the hashes", {"only": ()}), ("needs the hashes", {"past": {"only": None}}), ("current or past", {"now": {"state": "both"}}),
++                            ("not the one that readers.json names", {"now": {"key_sha256": "0" * 64}}), ("is not one of", {"now_key": {"agent": "cl-3.security@dinis"}}), ("other fields", {"now": {"more": 1}}), ("unusual form", {"now": {"key": "../k1.json"}}),
++                            ("unusual form", {"now": {"readings": "SovereignWebsite/x/../y"}}), ("same key", {"now_key": {"ssh": old_pub}})):
++            if more.pop("x", 0): self.readers(keys, [(old_pub, {}, {}), (new_pub, {"agent": NEW}, {"agent": NEW})])
++            else: gate(**more)
++            self.assertIn(words, bad(), more)
++        gate(); self.assertEqual(bad(), ""); os.remove(os.path.join(keys, "readers.json")); self.assertIn("cannot be checked", bad())
+     def test_site(self):
+         self.assertEqual(self.one(status="listed"), []); r = os.path.join(self.t.name, "skills"); v = os.path.join(r, "demo", "1.0.0"); os.makedirs(os.path.join(v, "files"))
+         shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); f = os.path.join(v, "files", "demo"); shutil.copytree(self.d, f)
+         key, pub = self.signer(); other, _ = self.signer("other"); keys = os.path.join(self.t.name, "keys"); os.mkdir(keys)
+         def owner(**more):
+-            with open(os.path.join(keys, "cl-1.security.semgrep.json"), "w") as o: json.dump({"agent": "cl-1.security.semgrep@dinis", "status": "active", "ssh": pub, "signing_fingerprint": "sha256:" + "a" * 16, **more}, o)
++            self.readers(keys, [(pub, more, {})])
+         bad = lambda: " | ".join(s.site(r, keys)[0]); owner(); self.assertIn("it needs", bad())      # nobody has read it
+         self.signed(v, key); self.assertEqual(s.site(r, keys), ([], 1))
+         for words, more in (("another hash", {"of_sha256": "0" * 64}), ("does not say yes", {"result": "no"}), ("not a security reading", {"kind": "tried"}), ("the time", {"at": "2026-12-31T00:00Z"})):
+@@ -153,8 +197,8 @@
+         self.signed(v, other); self.assertIn("does not fit", bad()); self.signed(v, key, space="git"); self.assertIn("does not fit", bad()); self.signed(v, key)
+         with open(os.path.join(v, "reading.json"), "a") as o: o.write("\n")
+         self.assertIn("does not fit", bad()); self.signed(v, key)
+-        for more in ({"status": "retired"}, {"agent": "somebody@dinis"}, {"ssh": pub + "\n* " + pub}): owner(**more); self.assertIn("not the active one", bad())
+-        owner(signing_fingerprint="sha256:" + "b" * 16); self.assertIn("the key of the signed", bad()); owner(); self.assertEqual(bad(), "")
++        for more in ({"status": "retired"}, {"agent": "somebody@dinis"}, {"ssh": pub + "\n* " + pub}): owner(**more); self.assertIn("cannot be checked", bad())
++        owner(signing_fingerprint="sha256:" + "b" * 16); self.assertIn("by nobody", bad()); owner(); self.assertEqual(bad(), "")
+         with open(os.path.join(f, "SKILL.md"), "a") as o: o.write("x")
+         self.assertIn("another hash", bad()); shutil.copy(os.path.join(self.d, "SKILL.md"), f); self.assertEqual(bad(), "")
+         png, d = self.png(); self.one(status="listed", picture=d["picture"]); shutil.copy(os.path.join(self.t.name, "l.json"), os.path.join(v, "listing.json")); self.assertIn("not there", bad())

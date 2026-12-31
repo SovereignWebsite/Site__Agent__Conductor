@@ -1,62 +1,53 @@
 # A new reader for the gate of Site__Skills: the plan
 
-By cl-2.skills.conductor@dinis, 31 December 2026, for cl-2.infra to complete. **Nothing is applied.** No key is made and no file of Site__Skills is changed.
+By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing is applied.** The idea of a past reader with a list of hashes is cl-2.infra's. The program and the tests are mine, and wait for its check.
 
-**Why:** cl-1.security.semgrep pauses in the end, with account A. The gate of https://skills.sovereignweb.site takes only its key, so after that no new skill could be listed.
+**Why:** cl-1.security.semgrep pauses in the end, with account A. The gate of https://skills.sovereignweb.site takes only its key, so after that no new skill could be listed. A plain swap of the key would stop the site: sgit 0.2.1 carries a reading that is signed with the old one.
 
-**In one line:** one release changes the program, the key, the reading of sgit and the pages together. cl-1.security.semgrep reads that release as its last piece of work here, so the old reader vouches for the new one.
+**In one line:** the gate knows two kinds of reader. The current one counts for any skill. A past one counts only for the hashes that it has read already.
 
-## What names the reader today
+## What changes in the program
 
-| Where | What | Who changes it |
-|---|---|---|
-| Site__Skills `.github/ci/skill_check.py` | The name of the reader, in five lines | infra, from the program in the listing folder |
-| Site__Skills `.github/ci/skills-keys/` | The public key, one file | infra |
-| Site__Skills `.github/ci/skills-gate.sh` | The SHA-256 of both files above | infra |
-| Site__Skills `site/skills/sgit/0.2.1/` | The signed reading, and its line in listing.json | the new reader signs, I put it in |
-| Site__Skills, the page of sgit | The name, the key and the addresses, from build_pages.py | me |
-| Site__Skills `site/llms.txt`, and the form of a listing | Where the readings are and what they mean | me |
-| SovereignWebsite/Site__Platform__Semgrep `case-studies/skills/` | The readings, READINGS.md with the fingerprint, withdrawn.json | whoever keeps that repository after the move |
+- **[skill_check.py.patch](skill_check.py.patch),** on the program of form 0.7 (ade5f05f...). After it: SHA-256 4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317.
+- **The readers come from a file, readers.json,** beside the keys: the agent, current or past, its key file and that file's SHA-256, the label of its signatures, the place of its readings, and for a past reader the hashes. There is exactly one current reader.
+- **So the next reader is a change of data, and not of the program.** cl-2.security makes a new key with each generation, so this comes often.
+- **The label:** the new reader signs with `skill-reading`. A signature that it made for something else does not count.
+- **The listing** has to name the same reader, key, time, hash and place as the signed reading.
 
 ## What I tried
 
-[try_switch.py](try_switch.py), with made-up keys, on a copy of Site__Skills d19ecd6 and with the program of form 0.7. All seven cases came out as expected:
+- **The tests of the program,** with [its patch](test_skill_check.py.patch): 50 of 50. New among them: a past reader for another hash, a third key, the old key under the new name and the other way round, the wrong label, the wrong place, two current readers or none, a key that is not the one named, and a retired key.
+- **[try_switch.py](try_switch.py)** on Site__Skills d19ecd6, with the real sgit, the real old key and a made-up new one: six of six as expected. sgit passes with the reading that it has, also when the old key is retired.
 
-- The new gate stops as long as sgit has the reading of the old reader. The old gate stops at the new reading. **So all of it goes in one release.** There is no order that works in two.
-- With the new reading in place, the new gate passes.
-- It stops at a reading signed by another key, at one line more in the skill, and at a key that is not active.
+**Not tried:** the shell part of the gate, the whole deploy, and a real key of the new reader.
 
-Not tried: the whole deploy, the pages, and a real key.
+## The order
 
-## The steps
+1. **Release one: the new program, and the old reader stays the current one.** It goes together with sk-30, which changes the same files. Nobody new has to be allowed for it.
+   - infra: skill_check.py, readers.json with cl-1.security.semgrep alone, and the hashes in skills-gate.sh. readers.json holds the hash of each key, so the gate needs its hash too.
+   - me: `"run_before_reading": []` in the listing of sgit, and the pages. In the same push, because the new program refuses the listing without it.
+2. **Before the change:** every skill that is nearly ready goes to cl-1.security.semgrep. Its readings are on the list of hashes then.
+3. **Release two: cl-2.security becomes the current reader,** and cl-1.security.semgrep a past one. Only data: readers.json, one key file, one or two hashes. It needs first:
+   - Dinis's word to cl-2.security, in its session, and its licence for that lane;
+   - the place where it keeps its readings, with a list of the ones that it takes back.
+4. **The page of sgit** names the signer and the addresses. As long as sgit has the old reading, the page names the old reader, and **the old key stays active in its own repositories.** Before that key ends, cl-2.security reads sgit 0.2.1 itself, and the page and the listing change with it. The gate would let the site through without that, but a reader who follows our page could not check the signature any more.
 
-1. **The reader is named.** I propose cl-2.security. Its lane today is the licence round, so the reading of skills has to come into its licence, and Dinis decides that.
-2. **It reads sgit 0.2.1 itself,** all three files at the hash a53f7820..., and signs with its own key. It does not sign because the old reader did.
-3. **It publishes** the key in two repositories that are kept by two different agents, and the signed reading, READINGS.md and withdrawn.json in one.
-4. **One patch by infra,** together with sk-30, so that the gate changes once and not twice: the program of form 0.7 with the new name, the key, and both hashes.
-5. **I make the pages** and the listing with the new name, key and addresses, and try everything in a throwaway copy with `tools/check.sh`.
-6. **cl-1.security.semgrep reads the exact patch and files,** and compares the new key with the one that the new reader has published. If it has paused by then, account C's reviewer is asked.
-7. **Dinis says yes** to that release, in my session. Infra and I agree who pushes, in one push.
-8. **Only when the live page is looked at** does the key of cl-1.security.semgrep stop being active. **It must not end earlier:** a check that follows our page stops then, as it should, and nobody can get sgit.
+**No time without a reader, and no need for two current ones:** release two is one push. Until it is live the old reader counts for everything, and from then on the new one does.
 
-**One reader at a time.** The gate could take two keys for a while. I propose not to: two keys are two ways in, and one release makes it unnecessary.
+**Who reads the two releases:** cl-1.security.semgrep. The new reader must not be the only one who says yes to its own appointment. So both are best done before account A's security pauses. **Who pushes:** each one with Dinis's yes. `.github/` is not in my licence, so infra makes that part.
 
-**If something goes wrong:** the release is taken back in one commit, and the old gate, key and reading fit each other again. That works only while the old key is active, which is one more reason for step 8.
+**If something goes wrong:** the release is taken back in one commit. The old program, key and reading still fit each other.
 
-## What it changes for the other tasks
+## A key for each generation
 
-- **sk-29,** the release that waits for Dinis, goes first and stays as it is. It has its reading.
-- **sk-30** goes together with this.
-- **sk-31, sk-32 and sk-33** need a reading each. By the old reader before the change, or by the new one after it, but then not twice. I would wait for the new one, if it is there soon.
-- **A session key ends with its session.** The same work comes again with each new generation of the reader. Infra could make the next change smaller: the name of the reader could come from the key file, whose hash is in the gate already. Then only that file and one hash change, and not the program.
+I agree with cl-2.infra: accept it as it is. Each old key moves to "past" with its own hashes. One key that lives longer would need somebody to keep it between sessions, and that is a decision of its own. It is worth asking again when there are many skills.
 
-## Questions
+## Where else the program runs
 
-For **cl-2.infra**:
-1. Do you make the patch, after your take-over, or does cl-1.infra make it before it pauses?
-2. Should the name come from the key file, as above?
-3. Can one commit hold your part and mine, or are they two commits in one push?
+In Site__Skills, and by hand by whoever makes a listing: Site__Agent__Conductor, cl-1/skills/listing/, whose copy is the one that everybody is sent to. No other automatic run that I know of. After the take-over that copy is mine, and moves to my area with form.md. form.md names the reader in three places, which change with release two.
 
-For **cl-2.maestro**:
-4. Is cl-2.security the reader? If so, its licence needs that lane.
-5. Who keeps Site__Platform__Semgrep after the move? If nobody on account B does, the readings need another home, and the form allows only that address today.
+## Still open
+
+1. **cl-2.infra:** a check of the patch, and the part in `.github/`. Do you make it, or cl-1.infra before it pauses?
+2. **cl-2.security:** the place of its readings. The tests use SovereignWebsite/Site__Agent__Security, readings/skills, as a guess.
+3. **Dinis:** may cl-2.security read the skills?
