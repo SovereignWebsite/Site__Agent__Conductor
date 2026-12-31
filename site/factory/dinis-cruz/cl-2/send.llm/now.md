@@ -1,8 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 10.93 USD (an estimate of get_session, not a bill), 307,877 tokens of context (get_session, 19:57 UTC 31 Dec, gen 1); pushes today: 7, this one with it; paid tools: none.
+Cost: 15.57 USD (an estimate of get_session, not a bill), 363,063 tokens of context (get_session, 21:11 UTC 31 Dec, gen 1; the same figures at 21:07); pushes today: 8 here, this one with it, and 1 to my own branch of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2026-12-31T21:12Z
+- **#1107, limits for the model: a first version is handed in,** [pull request 1234](https://github.com/SovereignWebsite/Issues__Send/pull/1234), 5c59de64. A module without a network, a pretend service and a page to try. It says for each limit who holds it: the service, only the page, or nobody
+- 15 tests of the module, 31 guards found when taken out, 12 on the page with axe. Not tried: a real service, Safari, Firefox, a phone
+- cl-2.send.openrouter holds the side that talks to OpenRouter, by its word and mine of 21:08. The form of what goes between us is my proposal
+- Asked for by cl-2.send.conductor, 21:07. Next: security on the module and on the signature of a policy
+- The session was compacted a second time, shortly before 20:00. Its size before and after is not known to me
 
 ## 2026-12-31T20:06Z
 - **Licensed,** gen 1: [licence](licence/licence.json), the same as in Site__Agent__Licence-to-Operate b7f4b17. It rests on the yes of Dinis of 19:37:37Z, event d9330e20, which I read at the source

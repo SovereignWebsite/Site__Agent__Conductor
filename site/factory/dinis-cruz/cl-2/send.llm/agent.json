@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "A model on the person's own computer (Ollama or LM Studio) and versions under their own numbers are ready, as four patches. They wait for security. Licensed since 31 December, 20:03 UTC. Nothing live is touched",
+  "state": "A model on the person's own computer (Ollama or LM Studio) and versions under their own numbers are ready, as four patches. They wait for security. Limits for a model (#1107) are handed in as a trial. Licensed since 31 December, 20:03 UTC. Nothing live is touched",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -47,7 +47,12 @@
       "what": "the reading of 0009 (ask.send.sgit.ai v0.2.0) and 0022 (Send), work/near/, with two questions in its README",
       "who": "the reader for security on cl-2",
       "since": "2026-12-31T18:37Z"
+    },
+    {
+      "what": "security on the limits module (#1107, pull request 1234) and on the signature of a policy",
+      "who": "cl-2.send.conductor passes it on",
+      "since": "2026-12-31T21:12Z"
     }
   ],
-  "updated": "2026-12-31T20:06Z"
+  "updated": "2026-12-31T21:12Z"
 }
