@@ -1,0 +1,389 @@
+From 04b6ebd40083633df4f5e348553a069810d8de67 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:53:50 +0000
+Subject: [PATCH 6/6] Usage: a job is charged in steps, and in full only when
+ it worked (Issues__Send #82), still off for everybody
+
+Dinis Cruz, 31 December 2026: "we have a billing item for an end-to-end workflow, but we only charge that if the end-to-end
+workflow actually works, which means that we don't do double billing".
+
+"Send a file" (5p) and "Send a password" (2p), the prices of today. Each step costs a little, once; the rest comes when it
+worked; half way costs only the steps; what failed costs nothing. The page and the presses that belong to a job are not charged
+beside it. send.js only says which step is done, with an event that nobody hears while the list is off. Jobs, steps and prices
+come from website/data/usage-units.json. The built pages are not in this change.
+
+Agent: cl-1.send.billing@dinis
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ tests/test_usage.mjs                 | 15 ++++++---
+ tools/lang.py                        |  2 +-
+ tools/usage.py                       |  9 ++++--
+ website/assets/app/send.js           |  8 +++--
+ website/assets/credit.css            |  2 ++
+ website/assets/usage/log.mjs         | 46 +++++++++++++++++++---------
+ website/assets/usage/page.mjs        | 13 +++++---
+ website/lang/pt/every-page.json      |  1 +
+ website/lang/pt/shared-examples.json |  1 -
+ website/lang/pt/use-credit.json      | 11 +++++++
+ 10 files changed, 79 insertions(+), 29 deletions(-)
+
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index 8e9a6dddf..626c22573 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -37,13 +37,20 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+     test('a password that is sent: one line at its price and not a press beside it, no word of it anywhere, and nothing of the log in a request or in what the site counts', async () => {
+         const v = await visitor({ acceptDownloads: true }), { page } = v, asked = []; await on(v.context); page.on('request', r => asked.push(r.url() + ' ' + (r.postData() ?? ''))); await countSteps(v.context); await go(page, '/?made=up#tulip-hash'); await wait(page, 1)
+         await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT }); await page.click('#start-text'); await page.keyboard.type('tulip ladder 42'); await page.waitForSelector('#live-card[data-state=ready]', { timeout: WAIT }); await page.click('#go'); await page.waitForSelector('#result:not(.hidden)', { timeout: WAIT }); if (await page.isVisible('#save-picture')) await page.click('#save-picture')
+-        await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.u === 'secret'), PRE + await today(page), { timeout: WAIT }); const l = await lines(page), kept = JSON.stringify(await all(page)); assert.deepEqual(l.filter(x => x.u === 'secret').map(x => [x.p, x.c]), [['/', 20]]); assert.doesNotMatch(kept, /tulip|ladder|made|hash|go"|save/)
+-        const cost = l.filter(x => x.u !== 'secret').reduce((a, x) => a + x.c, 0) + 20; assert.equal(await top(page), `£${((5000 - cost) / 1000).toFixed(2)}`)
++        await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.j === 'pass-a-password'), PRE + await today(page), { timeout: WAIT }); const l = await lines(page), kept = JSON.stringify(await all(page)); const i = l.findIndex(x => x.j), { t, ...job } = l[i]; assert.deepEqual(job, { j: 'pass-a-password', s: ['type', 'picture', 'hand-over'], e: 'done', c: 20 }); assert.equal(i, 0, 'the page and the presses are in the job'); assert.ok(l.slice(1).every(x => x.u === 'press'), 'a press after it is a press'); assert.doesNotMatch(kept, /tulip|ladder|made|hash|go"|save"/)
++        assert.equal(await top(page), '£4.98')
+         await page.waitForTimeout(400); assert.ok(!asked.some(a => /ai\.used|"u":"(page|press)"/.test(a))); assert.deepEqual((await page.evaluate(() => window.__steps ?? [])).flat(9).filter(x => /press|used|"c"/.test(String(x))), []); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('a file, from start to end: its steps count on the way, 5p in all when it worked, half way only the steps, and nothing when it failed', async () => {
++        const v = await visitor({ acceptDownloads: true }), { page } = v, file = { name: 'made-up-name.txt', mimeType: 'text/plain', buffer: Buffer.from('made up') }, pick = async () => { await page.setInputFiles('#file', file); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }) }, jobs = async () => (await lines(page)).filter(x => x.j).map(({ t, ...x }) => x)
++        await on(v.context); await go(page, '/send/'); await wait(page, 1); await pick(); await page.waitForFunction(() => window.sendUsed === 20, null, { timeout: WAIT }); assert.deepEqual(await jobs(), [], 'it is written down when it ends'); await go(page, '/learn/'); await page.waitForFunction(() => window.sendUsed === 20, null, { timeout: WAIT }); assert.deepEqual((await jobs())[0], { j: 'send-a-file', s: ['open', 'choose'], e: 'stopped', c: 10 }); assert.ok(!(await lines(page)).some(x => x.p === '/send/'), 'the page is in the job')
++        await go(page, '/send/'); await pick(); await page.check('input[name=via][value=picture]'); await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).filter(x => x.j).length === 2, PRE + await today(page), { timeout: WAIT }); assert.deepEqual((await jobs())[1], { j: 'send-a-file', s: ['open', 'choose', 'way', 'encrypt', 'hand-over'], e: 'done', c: 50 })
++        assert.equal(await page.evaluate(() => window.sendUsed), 20, 'one step job that stopped, and one page: the 5p went off the other entry'); assert.equal(await top(page), '£4.93')
++        await go(page, '/learn/'); await page.waitForFunction(() => window.sendUsed === 30, null, { timeout: WAIT }); await page.evaluate(async () => { const f = x => document.dispatchEvent(new CustomEvent('send-job', { detail: x })); f(['send-a-file', 'choose']); f(['send-a-file', 'choose']); f(['send-a-file', 'nothing']); f(['toString', 'open']); f(null); f([null, 'failed']) }); assert.deepEqual((await jobs())[2], { j: 'send-a-file', s: ['open', 'choose'], e: 'failed', c: 0 }); assert.doesNotMatch(JSON.stringify(await all(page)), /made-up/); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('what stands in the storage is not trusted: only what is in the form is counted and shown, as text', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/use/credit/?try=usage'); const d = await today(page), good = { t: 9, u: 'page', p: '/learn/', c: 10 }
+-        const bad = [null, 7, 'x', { ...good, t: 24 }, { ...good, t: 9.5 }, { ...good, u: '<b>x</b>' }, { ...good, u: 'constructor' }, { ...good, p: '<img src=x onerror=alert(1)>' }, { ...good, p: '/not/ours/' }, { ...good, p: 'toString' }, { ...good, c: -5 }, { ...good, c: 1001 }, { ...good, c: '10' }]
++        const bad = [null, 7, 'x', { ...good, t: 24 }, { ...good, t: 9.5 }, { ...good, u: '<b>x</b>' }, { ...good, u: 'constructor' }, { ...good, p: '<img src=x onerror=alert(1)>' }, { ...good, p: '/not/ours/' }, { ...good, p: 'toString' }, { ...good, c: -5 }, { ...good, c: 1001 }, { ...good, c: '10' }, { ...good, u: 'send-a-file' }, { t: 9, j: 'toString', s: [], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['<b>'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['open', 'open'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: [], e: 'x', c: 5 }]
+         await page.evaluate(([on, pre, d, list]) => { localStorage.setItem(on, 'yes'); localStorage.setItem(pre + d, JSON.stringify(list)); localStorage.setItem(pre + 'days', '{"v":1,"before":"1e9","days":{"2026-01-01":{"page":["x",1]},"<b>":{}}}'); localStorage.setItem(pre + 'worth', '{"page /learn/":7,"<b>":0,"press":2}') }, [ON, PRE, d, [...bad, { ...good, name: 'holiday.jpg' }]])
+         await page.reload(); await page.waitForSelector('.used-box li'); await wait(page, 2); assert.equal(await page.locator('.used-box li').count(), 2); assert.equal(await top(page), '£4.98'); assert.doesNotMatch(JSON.stringify(await lines(page)), /holiday|<|ours/); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+@@ -72,7 +79,7 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+     })
+     test('the page at 1280, 390 and 320, light and dark, English and Portuguese: no sideways scroll, axe', async () => {
+         for (const lang of ['', '/pt']) for (const [width, colorScheme] of [[1280, 'light'], [390, 'dark'], [320, 'light']]) {
+-            const v = await visitor({ viewport: { width, height: 800 }, colorScheme }), { page } = v; await go(page, `${lang}/use/credit/?try=usage`); const d = await today(page); await page.evaluate(([on, pre, d]) => { localStorage.setItem(on, 'yes'); localStorage.setItem(pre + d, JSON.stringify([['page', '/', 10], ['press', '/', 1], ['press', '/', 1], ['secret', '/', 20], ['page', 'private', 10], ['page', '/use-cases/write-to-each-other/', 10]].map(([u, p, c]) => ({ t: 9, u, p, c })))) }, [ON, PRE, d]); await page.reload(); await page.waitForSelector('.used-box li'); await wait(page, 7)
++            const v = await visitor({ viewport: { width, height: 800 }, colorScheme }), { page } = v; await go(page, `${lang}/use/credit/?try=usage`); const d = await today(page); await page.evaluate(([on, pre, d]) => { localStorage.setItem(on, 'yes'); localStorage.setItem(pre + d, JSON.stringify([['page', '/', 10], ['press', '/', 1], ['press', '/', 1], ['secret', '/', 20], ['page', 'private', 10], ['page', '/use-cases/write-to-each-other/', 10]].map(([u, p, c]) => ({ t: 9, u, p, c })).concat([{ t: 9, j: 'send-a-file', s: ['open', 'choose', 'way', 'encrypt', 'hand-over'], e: 'done', c: 50 }, { t: 9, j: 'send-a-file', s: ['open'], e: 'failed', c: 0 }]))) }, [ON, PRE, d]); await page.reload(); await page.waitForSelector('.used-box li'); await wait(page, 9); await page.evaluate(() => document.querySelectorAll('.used-box details').forEach(d => { d.open = true }))
+             await look(page, `usage-did${lang.replace('/', '-')}-${width}-${colorScheme}`); await page.locator('.used-tab').nth(1).click(); await page.locator('#used-list p button').click(); await page.locator('.used-box tbody button').first().click(); await look(page, `usage-bill${lang.replace('/', '-')}-${width}-${colorScheme}`); if (lang) assert.doesNotMatch(await page.innerText('.used-box'), /\b(the|you|your|and|page|press|nothing|price)\b/i); assert.deepEqual(v.faults, []); await v.context.close()
+         }
+     })
+diff --git a/tools/lang.py b/tools/lang.py
+index 1557e3567..d46e6a62b 100644
+--- a/tools/lang.py
++++ b/tools/lang.py
+@@ -336,7 +336,7 @@ MADE = re.compile(r'^(Place|Time|Phone|Notes|Its own numbers|A small preview|A s
+ 
+ def unused(code, root=ROOT):
+     """The sentences that stand nowhere in the site any more: they are gone, or their English has changed."""
+-    at = [f for d in ('pages', 'parts', 'assets') for f in (root / 'website' / d).rglob('*') if f.suffix in ('.html', '.js', '.mjs', '.json')] + [root / 'website/site.json', *(root / 'website/data').glob('agents*.json'), *(root / 'website/data').glob('people*.json'), *(root / 'website/static/api').rglob('send/*.js'), *(root / 'tools').glob('*.py'), *(root / 'www' / u.strip('/') / 'index.html' for u in pages(root))]
++    at = [f for d in ('pages', 'parts', 'assets') for f in (root / 'website' / d).rglob('*') if f.suffix in ('.html', '.js', '.mjs', '.json')] + [root / 'website/site.json', *(root / 'website/data').glob('agents*.json'), root / 'website/data/usage-units.json', *(root / 'website/data').glob('people*.json'), *(root / 'website/static/api').rglob('send/*.js'), *(root / 'tools').glob('*.py'), *(root / 'www' / u.strip('/') / 'index.html' for u in pages(root))]
+     clean = lambda s: tidy(re.sub(r'\\([\'"`])', r'\1', s).replace('&#8230;', '…').replace('&amp;', '&').replace('<wbr>', '')); all_ = clean('\n'.join(f.read_text(encoding='utf-8') for f in at if f.name != 'lang.py'))
+     def put(x):          # "This ${what} is encrypted": most of its runs of three words are there. The names of kinds of files are made of two words
+         w = x.split(' '); runs = [' '.join(w[i:i + 3]) for i in range(len(w) - 2)]
+diff --git a/tools/usage.py b/tools/usage.py
+index 265dff542..bb438c4af 100644
+--- a/tools/usage.py
++++ b/tools/usage.py
+@@ -6,7 +6,8 @@ import re
+ 
+ # what stands in the log as "a private page", with the price and no name (cl-1.security.semgrep, 31 December 2026)
+ PRIVATE = ('/secret/', '/open/', '/tools/read-a-key/', '/keys/', '/login/', '/contacts/')
+-UNITS = ('page', 'press')          # of the units that stand around the jobs, the ones that are written down today. The jobs come later
++UNITS = ('page', 'press')          # of the units that stand around the jobs, the ones that are written down today
++JOBS = ('send-a-file', 'pass-a-password')          # the jobs whose steps the pages tell (app/send.js). The others in the file are not built yet
+ 
+ 
+ def wrong(root):
+@@ -21,9 +22,13 @@ def write(out, site):
+     around = {u['id']: u['price'] for u in json.loads((site.root / 'website/data/usage-units.json').read_text(encoding='utf-8'))['around']}
+     prices = {u: around[u] for u in UNITS}
+     if not all(isinstance(p, int) and 0 <= p <= 1000 for p in prices.values()): raise SystemExit('usage-units.json: a price is 0 to 1000 tenths of a penny')
++    every, jobs = {j['id']: j for j in json.loads((site.root / 'website/data/usage-units.json').read_text(encoding='utf-8'))['jobs']}, {}
++    for j in (every[i] for i in JOBS):
++        if sum(s['price'] for s in j['steps']) > j['price']: raise SystemExit(f"usage-units.json: the steps of {j['id']} cost more than the job")
++        jobs[j['id']] = {'name': j['name'], 'price': j['price'], 'steps': [[s['id'].split('.')[-1], s['name'], s['price']] for s in j['steps']]}
+     pages = {}
+     for p in site.pages:
+         url = p['url']
+         if url in site.SILENT or not re.fullmatch(r'/(?:[a-z0-9._-]+/)*', url): continue
+         pages[url] = 'private' if url.startswith(PRIVATE) else 'closed' if site.closed(p) or not site.counted(p) else ''
+-    (out / 'assets/usage/units.mjs').write_text('/* Made by the build (tools/usage.py). Prices in tenths of a penny. */\n' f'export const PRICE = {json.dumps(prices)}\nexport const PAGES = {json.dumps(pages, separators=(",", ":"))}\n', encoding='utf-8')
++    (out / 'assets/usage/units.mjs').write_text('/* Made by the build (tools/usage.py). Prices in tenths of a penny. */\n' f'export const PRICE = {json.dumps(prices)}\nexport const JOBS = {json.dumps(jobs)}\nexport const PAGES = {json.dumps(pages, separators=(",", ":"))}\n', encoding='utf-8')
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index 89ecd0b77..c4f34d013 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -201,6 +201,7 @@ async function lookAt(file, mine, before) {
+ }
+ 
+ function list(picked) {
++    if (picked.length) tell('send-a-file', 'choose')
+     files = picked
+     el.picked.replaceChildren(...files.map(f => h('li', {}, h('span', { class: 'mono' }, f.name), ' ', h('span', { class: 'muted' }, bundle ? bundle.label : bytesLabel(f.size)))))
+     el.picked.classList.toggle('hidden', !files.length); $('#example-note').classList.toggle('hidden', !examples.has(files[0])); if (wayBefore && files.length && !examples.has(files[0])) { if (!viaChosen) { wayBefore.checked = true; byDefault(); draw() } wayBefore = null } showLook()
+@@ -426,7 +427,7 @@ function count() {
+     el.secretSays.dataset.long = over > 0 ? 'yes' : 'no'
+     return over
+ }
+-el.secret.addEventListener('input', () => { wakeUp(); count(); feed() })
++el.secret.addEventListener('input', () => { wakeUp(); count(); feed(); if (el.secret.value) tell('pass-a-password', 'type') })
+ 
+ // ---------- the picture is the message, all the time while somebody types (issue 406) ----------
+ const canCopy = !!(navigator.clipboard?.write && window.ClipboardItem), canShare = matchMedia('(pointer: coarse)').matches && !!navigator.canShare?.({ files: [new File([], 'send-secret.png', { type: 'image/png' })] })
+@@ -448,6 +449,8 @@ if (job.what) for (const ev of ['focusin', 'input']) el.form.addEventListener(ev
+ /** A secret counts once, when it goes out for the first time: copied, shared, saved or dragged. Never a draft. */
+ let taken = false          // did the picture that stands there leave this page, copied, shared, saved or dragged?
+ const out = () => { taken = true; if (!counted) { counted = true; tally('secret.made'); used('secret') } }
++/** For the list of what was used, usage/log.mjs, where somebody switched it on: a step of a job is done, or it stopped or failed (#82). Nobody listens otherwise. */
++function tell(...detail) { document.dispatchEvent(new CustomEvent('send-job', { detail })) }
+ /** The number at the top (#82). */
+ const used = kind => { import('./credit.mjs').then(m => m.note(kind)).catch(() => {}) }
+ /** What starts in the press itself, because some browsers only allow it there. The picture may still be on its way: then a promise goes in. */
+@@ -479,7 +482,7 @@ el.form.addEventListener('submit', async e => {
+     if (!askFirstForWhom()) return                                                          // from one person to everybody: never without a question that names them (Issues__Send #844)
+     const secretNow = what() === 'secret' && who.now(), gone = secretNow && secretNow.words !== '' && secretNow.person !== null && !both() && start(to)
+     if (what() === 'file' && google.radio.checked && !google.signedIn()) { google.signIn().then(() => { if (google.signedIn()) el.form.requestSubmit() }, () => {}); return }      // the window opens in this press; then it goes on by itself
+-    busy = true; begun = usedFree = false; draw(); newBadges(); let view = null
++    busy = true; begun = usedFree = false; draw(); newBadges(); let view = null; if (what() === 'secret' && !both()) tell('pass-a-password', 'picture'); else tell('send-a-file', 'encrypt')
+     el.result.classList.add('hidden')
+     status(el.prog, '')
+     try {
+@@ -509,6 +512,7 @@ el.form.addEventListener('submit', async e => {
+         if (!job.what) noteIt(secret, how)                       // a page for one job keeps no badges
+     } catch (err) {
+         const ours = what() === 'file' && !google.radio.checked        // Google has words of its own
++        tell(null, view?.signal.aborted ? 'stopped' : 'failed')
+         if (view?.signal.aborted) status(el.prog, err.why === 'stopped' ? err.message : 'Stopped. Nothing was sent.')          // Cancel. The file is still chosen
+         else if (usedFree && err.code === 'EAUTH') {
+             status(el.prog, '', 'error'); el.prog.append(...noneLeft(begun ? 'The sending was not finished, so there is no link. ' : 'Nothing was sent. '))
+diff --git a/website/assets/credit.css b/website/assets/credit.css
+index e6ef1da27..f899e5d11 100644
+--- a/website/assets/credit.css
++++ b/website/assets/credit.css
+@@ -49,3 +49,5 @@
+ .used-tab[aria-pressed=true] { background: var(--sg-accent); border-color: var(--sg-accent); color: var(--sg-on-accent); font-weight: 700; }
+ .used-edit td { background: var(--sg-bg-secondary); }
+ .used-edit select { min-height: 44px; }
++.used-steps li { grid-template-columns: minmax(0, 1fr) auto; min-height: 0; }
++.used-box summary { cursor: pointer; }
+diff --git a/website/assets/usage/log.mjs b/website/assets/usage/log.mjs
+index 8bd3364fa..78fcdbb0c 100644
+--- a/website/assets/usage/log.mjs
++++ b/website/assets/usage/log.mjs
+@@ -2,21 +2,24 @@
+  * at /use/credit/?try=usage. It sends nothing, and the counting of the site (../obs/), Ask Send, a persona, its file and Google Drive never get it. The form was read by cl-1.security.semgrep (31 December 2026).
+  *
+  *   send.sgit.ai.used.<day>    the lines of one day: [{ t, u, p, c }]. t: the hour, 0 to 23, and never the minute. u: a unit. p: a page of the list that the build makes, 'private', or 'other'. c: tenths of a penny.
++ *                              A job (use-cases.md of cl-1.send.billing) is one line: { t, j, s, e, c }. j: its id. s: which steps were done. e: done, stopped or failed. Each step costs a little, once; the rest comes when it worked;
++ *                              what failed because of us costs nothing. The page and the presses that belong to it are not charged beside it.
+  *   send.sgit.ai.used.days     { v: 1, before, days: { <day>: { <unit>: [how many, how much] } } }: days older than KEEP, with no page and no hour. before: what is older still, or was cleared, as one number.
+  *   send.sgit.ai.used.worth    { '<unit> <page>': 0, 0.5 or 2 }: what the person changed on the bill
+  *
+  * There is no field in which free text could stand: what is not in the form is dropped, when it is written and when it is read. Never what somebody types, a name, a key, the words of a button, or an address. */
+-import { PRICE, PAGES } from './units.mjs'
++import { PRICE, PAGES, JOBS } from './units.mjs'
+ export const ON = 'send.sgit.ai.used-on', KEPT = 'send.sgit.ai.used.', OLD = `${KEPT}days`, WORTH = `${KEPT}worth`, KEEP = 30, LAST = 90, ROOM = 1000000, MOST = 5000
+ /** Of the number at the top these are taken off by app/credit.mjs already: here they are only written down. */
+-const COUNTED = ['file', 'drive', 'secret'], KINDS = [...Object.keys(PRICE), ...COUNTED], DAY = /^\d{4}-\d\d-\d\d$/, whole = (n, most) => Number.isInteger(n) && n >= 0 && n <= most
++const COUNTED = ['file', 'drive', 'secret'], JOB = { file: 'send-a-file', drive: 'send-a-file', secret: 'pass-a-password' }, ENDS = ['done', 'stopped', 'failed'], KINDS = [...Object.keys(PRICE), ...COUNTED, ...Object.keys(JOBS)], DAY = /^\d{4}-\d\d-\d\d$/, whole = (n, most) => Number.isInteger(n) && n >= 0 && n <= most
+ const store = () => globalThis.localStorage, get = k => { try { return JSON.parse(store().getItem(k)) } catch { return null } }, put = (k, x) => { try { store().setItem(k, JSON.stringify(x)); return true } catch { return false } }
+ export const isOn = () => { try { return store().getItem(ON) === 'yes' } catch { return false } }
+ const two = n => String(n).padStart(2, '0'), dayOf = d => `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`, back = n => { const d = new Date(); d.setDate(d.getDate() - n); return dayOf(d) }
+ /** The page that stands here, from the list of the build and never as the address says it: { p, open }. */
+ export function here(path = location.pathname) { const at = path.replace(/^\/[a-z]{2}(?=\/)/, x => x === '/pt' ? '' : x), kind = Object.hasOwn(PAGES, at) ? PAGES[at] : null; return { p: kind === null ? 'other' : kind === 'private' ? 'private' : at, open: kind === '' } }
+ const knows = p => p === 'private' || p === 'other' || Object.hasOwn(PAGES, p)
+-const line = x => x && whole(x.t, 23) && KINDS.includes(x.u) && knows(x.p) && whole(x.c, 1000) ? { t: x.t, u: x.u, p: x.p, c: x.c } : null
++const jobLine = x => { const steps = Object.hasOwn(JOBS, x.j) && JOBS[x.j].steps.map(s => s[0]); return steps && whole(x.t, 23) && whole(x.c, 1000) && ENDS.includes(x.e) && Array.isArray(x.s) && x.s.every(s => steps.includes(s)) && new Set(x.s).size === x.s.length ? { t: x.t, j: x.j, s: x.s, e: x.e, c: x.c } : null }
++const line = x => x && typeof x === 'object' && 'j' in x ? jobLine(x) : x && !Object.hasOwn(JOBS, x.u) && whole(x.t, 23) && KINDS.includes(x.u) && knows(x.p) && whole(x.c, 1000) ? { t: x.t, u: x.u, p: x.p, c: x.c } : null
+ /** The days that have lines, the newest first, and the lines of one, in the order in which they came. */
+ export const days = () => { try { return Object.keys(store()).filter(k => k.startsWith(KEPT) && DAY.test(k.slice(KEPT.length))).map(k => k.slice(KEPT.length)).sort().reverse() } catch { return [] } }
+ export const lines = day => { const l = get(KEPT + day); return Array.isArray(l) ? l.slice(0, MOST).map(line).filter(Boolean) : [] }
+@@ -27,15 +30,15 @@ export function older() {
+     for (const [d, units] of Object.entries(o.days ?? {})) if (DAY.test(d) && units && typeof units === 'object') { const ok = Object.entries(units).filter(([u, v]) => KINDS.includes(u) && Array.isArray(v) && whole(v[0], 1e6) && whole(v[1], 1e8)); if (ok.length) out.days[d] = Object.fromEntries(ok.map(([u, v]) => [u, [v[0], v[1]]])) }
+     return out
+ }
+-export const WORTHS = [0, .5, 1, 2], item = x => x.u === 'press' ? 'press' : `${x.u} ${x.p}`
+-export const worths = () => Object.fromEntries(Object.entries(get(WORTH) ?? {}).filter(([k, v]) => WORTHS.includes(v) && (k === 'press' || KINDS.includes(k.split(' ')[0]) && knows(k.slice(k.indexOf(' ') + 1)))))
++export const WORTHS = [0, .5, 1, 2], item = x => x.j ? x.j : x.u === 'press' ? 'press' : `${x.u} ${x.p}`
++export const worths = () => Object.fromEntries(Object.entries(get(WORTH) ?? {}).filter(([k, v]) => WORTHS.includes(v) && (k === 'press' || Object.hasOwn(JOBS, k) || KINDS.includes(k.split(' ')[0]) && knows(k.slice(k.indexOf(' ') + 1)))))
+ export function setWorth(k, v) { const w = worths(); if (v === 1) delete w[k]; else if (WORTHS.includes(v)) w[k] = v; put(WORTH, w); show() }
+ /** What a line costs with what the person changed, and what of it the number at the top has to lose here. */
+-export const cost = (x, w) => x.c * (w[item(x)] ?? 1), off = (x, w) => cost(x, w) - (COUNTED.includes(x.u) ? x.c : 0)
++export const cost = (x, w) => x.c * (w[item(x)] ?? 1), off = (x, w) => cost(x, w) - (COUNTED.includes(x.u) || x.e === 'done' ? x.c : 0)
+ /** All that is to be taken off the number, in tenths of a penny. */
+ export function spent() { const w = worths(), o = older(); return o.before + days().reduce((a, d) => a + lines(d).reduce((b, x) => b + off(x, w), 0), 0) }
+ /** One day becomes a total: the money goes into before, and how many of what stays for a while. */
+-function fold(day, o, w) { const sum = {}; for (const x of lines(day)) { const s = sum[x.u] ??= [0, 0]; s[0]++; s[1] += cost(x, w); o.before += off(x, w) } o.before = Math.round(o.before); for (const s of Object.values(sum)) s[1] = Math.round(s[1]); o.days[day] = sum; store().removeItem(KEPT + day) }
++function fold(day, o, w) { const sum = {}; for (const x of lines(day)) { const s = sum[x.j ?? x.u] ??= [0, 0]; s[0]++; s[1] += cost(x, w); o.before += off(x, w) } o.before = Math.round(o.before); for (const s of Object.values(sum)) s[1] = Math.round(s[1]); o.days[day] = sum; store().removeItem(KEPT + day) }
+ /** Days older than KEEP become totals, totals older than LAST go, and the oldest days go first when all of it is too large. */
+ export function tidy() {
+     const w = worths(), o = older(), was = JSON.stringify(o), list = days(), edge = back(KEEP), last = back(LAST); let room = list.reduce((n, d) => n + (store().getItem(KEPT + d)?.length ?? 0), 0)
+@@ -43,13 +46,27 @@ export function tidy() {
+     for (const d of Object.keys(o.days)) if (d < last) delete o.days[d]
+     if (JSON.stringify(o) !== was) put(OLD, { v: 1, ...o })
+ }
+-const show = () => { globalThis.sendUsed = isOn() ? spent() : 0; globalThis.sendCredit?.(); globalThis.dispatchEvent?.(new Event('send-used')) }
+-/** Something was done. u: a unit. price: only for what app/credit.mjs has taken off already. */
++/** The job that goes on, on this page only: { j, s, paid, presses }. It is written down when it ends. */
++let now = null, came = false
++const show = () => { globalThis.sendUsed = isOn() ? spent() + (now?.paid ?? 0) : 0; globalThis.sendCredit?.(); globalThis.dispatchEvent?.(new Event('send-used')) }
++/** One more line today; without: takes lines out before it. */
++function add(x, without = l => l) { const at = new Date(), day = dayOf(at), list = lines(day), ok = line({ t: at.getHours(), ...x }); if (!ok || list.length >= MOST) return; const l = without(list); l.push(ok); put(KEPT + day, l); show() }
++/** Takes the newest of these out: a press, or the page, that belongs to what comes now. One thing, one price. */
++const without = (list, u, n) => { for (const { p } = here(); n > 0; n--) { const i = list.findLastIndex(y => y.u === u && y.p === p); if (i < 0) break; list.splice(i, 1) } return list }
++/** Something was done. u: a unit. price: only for what app/credit.mjs has taken off already: then its job is finished. */
+ export function used(u, price) {
+-    if (!isOn() || !KINDS.includes(u)) return; const { p, open } = here(); if (u === 'press' && !open) return
+-    const now = new Date(), day = dayOf(now), list = lines(day), x = line({ t: now.getHours(), u, p, c: COUNTED.includes(u) ? price : PRICE[u] }); if (!x || list.length >= MOST) return
+-    if (COUNTED.includes(u)) { const i = list.findLastIndex(y => y.u === 'press' && y.p === p); if (i >= 0) list.splice(i, 1) }          // one thing, one price: the press that sent it is in the price of what was sent
+-    list.push(x); put(KEPT + day, list); show()
++    if (!isOn() || !KINDS.includes(u)) return; if (JOB[u]) return end('done', JOB[u], price); const { p, open } = here(); if (u === 'press' && !open) return
++    if (u === 'page') came = true; else if (now) now.presses++; add({ u, p, c: PRICE[u] })
++}
++/** A step of a job is done: charged once, however often somebody goes back. Another job on the same page ends the one before. */
++export function step(j, s) {
++    if (!isOn() || !Object.hasOwn(JOBS, j)) return; const all = JOBS[j].steps, i = all.findIndex(x => x[0] === s); if (i < 0) return; if (now && now.j !== j) end('stopped')
++    now ??= { j, s: [], paid: 0, presses: 0 }; for (const [id, , c] of all.slice(0, i + 1)) if (!now.s.includes(id)) { now.s.push(id); now.paid += c } show()
++}
++/** The job is over. done: all of its price, which app/credit.mjs took off already. stopped: its steps. failed: nothing, because it was us. */
++export function end(e, j = now?.j, price = JOBS[j]?.price) {
++    if (!isOn() || !j || e !== 'done' && !now) return; if (now && now.j !== j) end('stopped'); const was = now?.j === j ? now : { s: [], paid: 0, presses: 1 }, page = came ? 1 : 0; now = null; came = false
++    add({ j, s: e === 'done' ? JOBS[j].steps.map(x => x[0]) : was.s, e, c: e === 'done' ? price : e === 'failed' ? 0 : was.paid }, l => without(without(l, 'press', was.presses), 'page', page))
+ }
+ /** The lines go, and the number stays. */
+ export function clear() { const w = worths(), o = older(); for (const d of days()) fold(d, o, w); put(OLD, { v: 1, before: o.before, days: {} }); try { store().removeItem(WORTH) } catch { /* none */ } show() }
+@@ -59,6 +76,7 @@ let going = false
+ /** Each page that is opened, also again and also with Back, and each press of a person. nav.js calls it, on every page but the one after a payment. */
+ export function begin() {
+     if (!isOn()) return; if (!going) { going = true; tidy(); addEventListener('pageshow', e => { if (e.persisted) used('page') }); addEventListener('storage', e => { if (e.key === null || e.key.startsWith('send.sgit.ai.used')) show() })
+-        document.addEventListener('click', e => { if (e.isTrusted && e.target?.closest?.('a[href], button, summary, select, input:is([type=checkbox], [type=radio], [type=file]), [role=button]')) used('press') }, { capture: true, passive: true }) }
++        document.addEventListener('click', e => { if (e.isTrusted && e.target?.closest?.('a[href], button, summary, select, input:is([type=checkbox], [type=radio], [type=file]), [role=button]')) used('press') }, { capture: true, passive: true })
++        document.addEventListener('send-job', e => { const [j, s] = Array.isArray(e.detail) ? e.detail : []; if (s === 'stopped' || s === 'failed') end(s); else step(j, s) }); addEventListener('pagehide', () => end('stopped')) }
+     used('page')
+ }
+diff --git a/website/assets/usage/page.mjs b/website/assets/usage/page.mjs
+index f2a9d380c..889a39db4 100644
+--- a/website/assets/usage/page.mjs
++++ b/website/assets/usage/page.mjs
+@@ -2,23 +2,26 @@
+  * The list has no buttons on its lines. The bill is where somebody can change something, and only when they ask for it. */
+ import { h, button } from '../app/ui.js'
+ import { read, money } from '../app/credit.mjs'
+-import { PRICE } from './units.mjs'
++import { PRICE, JOBS } from './units.mjs'
+ import { isOn, turn, days, lines, older, worths, setWorth, cost, item, clear, spent, WORTHS } from './log.mjs'
+ const SAYS = { page: 'A page opened', press: 'A press', file: 'A file, sent in a picture', drive: 'A file through your Google Drive', secret: 'A password or a short text' }, WORTH = { 0: 'Nothing at all', 0.5: 'Half', 1: 'The price', 2: 'Double' }
+ const pt = () => document.documentElement.lang.startsWith('pt'), pence = t => `${Math.round(t) / 10}p`, date = d => new Date(`${d}T12:00:00`).toLocaleDateString(pt() ? 'pt-PT' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' })
+ const page = p => p === 'private' ? 'a private page' : p === 'other' ? 'another page' : p === '/' ? 'send.sgit.ai' : p, hour = t => `${String(t).padStart(2, '0')}:00`
+-const name = x => x.u === 'press' ? [SAYS.press] : [SAYS[x.u], ' ', h('small', {}, page(x.p))]
++const ENDS = { done: 'done', stopped: 'not finished', failed: 'failed because of us' }, jobName = x => [JOBS[x.j].name, ...x.e ? [' ', h('small', {}, ENDS[x.e])] : []]
++/** What a job is made of, as it was charged. */
++const parts = x => { const steps = JOBS[x.j].steps.filter(s => x.s.includes(s[0])), sum = steps.reduce((a, s) => a + s[2], 0); return h('details', {}, h('summary', {}, ...jobName(x)), h('ul', { class: 'used-steps' }, ...steps.map(s => h('li', {}, h('span', {}, s[1]), h('b', {}, pence(s[2])))), ...x.e === 'done' ? [h('li', {}, h('span', {}, 'It worked: the rest'), h('b', {}, pence(x.c - sum)))] : x.e === 'failed' ? [h('li', {}, h('span', {}, 'Given back'), h('b', {}, pence(-sum)))] : [])) }
++const name = x => x.j ? jobName(x) : x.u === 'press' ? [SAYS.press] : [SAYS[x.u], ' ', h('small', {}, page(x.p))]
+ let view = 'did', changing = false, edit = ''
+ 
+ function did(w) {
+     const list = days().map(d => {
+         const rows = []; for (const x of lines(d).reverse()) { const l = rows.at(-1); if (x.u === 'press' && l?.u === 'press' && l.p === x.p && l.t === x.t) { l.n++; l.sum += cost(x, w) } else rows.push({ ...x, n: 1, sum: cost(x, w) }) }
+-        return h('section', { class: 'used-day' }, h('h3', {}, date(d), ' ', h('small', {}, pence(rows.reduce((a, x) => a + x.sum, 0)))), h('ul', {}, ...rows.map(x => h('li', {}, h('time', {}, hour(x.t)), h('span', {}, ...x.u === 'press' ? [x.n === 1 ? SAYS.press : `${x.n} presses`, ' ', h('small', {}, page(x.p))] : name(x)), h('b', {}, pence(x.sum))))))
++        return h('section', { class: 'used-day' }, h('h3', {}, date(d), ' ', h('small', {}, pence(rows.reduce((a, x) => a + x.sum, 0)))), h('ul', {}, ...rows.map(x => h('li', {}, h('time', {}, hour(x.t)), h('span', {}, ...x.j ? [parts(x)] : x.u === 'press' ? [x.n === 1 ? SAYS.press : `${x.n} presses`, ' ', h('small', {}, page(x.p))] : name(x)), h('b', {}, pence(x.sum))))))
+     }), old = Object.entries(older().days).sort().reverse()
+-    return [...list.length ? list : [h('p', {}, 'Nothing yet.')], ...old.length ? [h('details', {}, h('summary', {}, 'Older days, as totals'), h('ul', {}, ...old.map(([d, u]) => h('li', {}, h('time', {}, d.slice(5)), h('span', {}, ...Object.entries(u).flatMap(([k, v], i) => [i ? ', ' : '', SAYS[k], ` × ${v[0]}`])), h('b', {}, pence(Object.values(u).reduce((a, v) => a + v[1], 0)))))))] : []]
++    return [...list.length ? list : [h('p', {}, 'Nothing yet.')], ...old.length ? [h('details', {}, h('summary', {}, 'Older days, as totals'), h('ul', {}, ...old.map(([d, u]) => h('li', {}, h('time', {}, d.slice(5)), h('span', {}, ...Object.entries(u).flatMap(([k, v], i) => [i ? ', ' : '', JOBS[k]?.name ?? SAYS[k], ` × ${v[0]}`])), h('b', {}, pence(Object.values(u).reduce((a, v) => a + v[1], 0)))))))] : []]
+ }
+ function bill(w) {
+-    const items = new Map(); for (const d of days()) for (const x of lines(d)) { const k = item(x), i = items.get(k) ?? { ...x, k, n: 0, full: 0 }; i.n++; i.full += x.c; items.set(k, i) }
++    const items = new Map(); for (const d of days()) for (const x of lines(d)) { const k = item(x), i = items.get(k) ?? { ...x, k, n: 0, full: 0 }; i.n++; i.full += x.c; if (x.j && i.e !== x.e) i.e = ''; items.set(k, i) }
+     const all = [...items.values()].sort((a, b) => b.full - a.full); if (!all.length) return [h('p', {}, 'Nothing yet.')]
+     const row = x => {
+         const v = w[x.k] ?? 1, id = `worth-${all.indexOf(x)}`, open = changing && edit === x.k
+diff --git a/website/lang/pt/every-page.json b/website/lang/pt/every-page.json
+index 22043f268..97d46e0bf 100644
+--- a/website/lang/pt/every-page.json
++++ b/website/lang/pt/every-page.json
+@@ -69,6 +69,7 @@
+  "Send": "Enviar",
+  "Send a file": "Enviar um ficheiro",
+  "Send a file or a secret": "Enviar um ficheiro ou um segredo",
++ "Send a password": "Enviar uma palavra-passe",
+  "Settings": "Definições",
+  "Short answers": "Respostas curtas",
+  "Show": "Mostrar",
+diff --git a/website/lang/pt/shared-examples.json b/website/lang/pt/shared-examples.json
+index a3c9b3db3..6dd56852b 100644
+--- a/website/lang/pt/shared-examples.json
++++ b/website/lang/pt/shared-examples.json
+@@ -10,7 +10,6 @@
+  "Saturn": "Saturno",
+  "Send a file that only one person can open": "Enviar um ficheiro que só uma pessoa consegue abrir",
+  "Send a film": "Enviar um filme",
+- "Send a password": "Enviar uma palavra-passe",
+  "Send several files together": "Enviar vários ficheiros juntos",
+  "Send something to read": "Enviar algo para ler",
+  "Sign out on the page of your persona, and open it again. Nothing is lost.": "Sai da persona, na página dela, e abre outra vez. Nada se perdeu.",
+diff --git a/website/lang/pt/use-credit.json b/website/lang/pt/use-credit.json
+index 34972a413..7ade50a1e 100644
+--- a/website/lang/pt/use-credit.json
++++ b/website/lang/pt/use-credit.json
+@@ -10,17 +10,22 @@
+  "Always free": "Sempre grátis",
+  "An access key for our server is something else: a £5 pack, once.": "Uma chave de acesso ao nosso servidor é outra coisa: um pacote de £5, uma vez.",
+  "Cards, letters and tools: they run in your browser alone": "Cartões, cartas e ferramentas: correm só no teu navegador",
++ "Choose the way: in a picture, or through Google Drive": "Escolher a forma: numa imagem, ou pelo Google Drive",
+  "Clear this list": "Limpar esta lista",
+  "Double": "O dobro",
++ "Encrypt it": "Encriptar",
+  "Find send.sgit.ai, and delete it.": "Procura send.sgit.ai, e apaga.",
+  "For £5": "Por £5",
++ "Given back": "Devolvido",
+  "Half": "Metade",
++ "Hand it over: copy, share or save": "Entregar: copiar, partilhar ou guardar",
+  "How to get an access key for our server": "Como obter uma chave de acesso ao nosso servidor",
+  "How to start again": "Como recomeçar",
+  "In all": "No total",
+  "In this browser only. We do not see it, and we do not know what you used.": "Só neste navegador. Nós não o vemos, e não sabemos o que usaste.",
+  "It came back as it should, and it adds nothing.": "Voltou como devia, e não junta nada.",
+  "It does not go along with a persona: not in its file, and not to Google Drive.": "Não vai com uma persona: nem no ficheiro dela, nem para o Google Drive.",
++ "It worked: the rest": "Funcionou: o resto",
+  "Load the page again. The number says £5.00.": "Carrega a página outra vez. O número diz £5.00.",
+  "Make changes": "Fazer alterações",
+  "No more changes": "Não fazer mais alterações",
+@@ -30,6 +35,7 @@
+  "Older days, as totals": "Dias mais antigos, só totais",
+  "On this browser, for whoever uses it: what was sent, and the day. Never a name, and never to whom.": "Neste navegador, para quem o usar: o que foi enviado, e o dia. Nunca um nome, e nunca para quem.",
+  "On trial. Each page that you open costs {}, also when you open it again, and each press {}. Nothing stops below zero, and nobody has to pay.": "Em teste. Cada página que abres custa {}, também quando a abres outra vez, e cada toque {}. Nada para abaixo de zero, e ninguém tem de pagar.",
++ "Open Send": "Abrir o Send",
+  "Open the settings of your browser, and look for \"site data\" or \"cookies and site data\".": "Abre as definições do navegador, e procura \"dados de sites\" ou \"cookies e dados de sites\".",
+  "Opening what somebody sent you. You did not choose this site": "Abrir o que alguém te enviou. Não foste tu que escolheste este site",
+  "Pay £5": "Pagar £5",
+@@ -37,6 +43,7 @@
+  "Paying is not open yet. Nothing waits for it: everything works.": "Ainda não se pode pagar. Nada fica à espera disso: tudo funciona.",
+  "Press an item, and say what it was worth to you. Nobody checks it.": "Toca num item, e diz quanto valeu para ti. Ninguém confirma.",
+  "Price": "Preço",
++ "Put it in a picture": "Pôr numa imagem",
+  "Reading, and your keys and contacts": "Ler, e as tuas chaves e contactos",
+  "See the number and the list": "Ver o número e a lista",
+  "So you can change it. That is all right: it is an honesty box, and nobody checks it.": "Por isso podes mudá-lo. Não faz mal: é uma caixa de honestidade, e ninguém a verifica.",
+@@ -57,6 +64,7 @@
+  "This was a test payment": "Foi um pagamento de teste",
+  "Times": "Vezes",
+  "Together": "Tudo junto",
++ "Type it": "Escrever",
+  "Use Send for free. If it is worth something to you, pay for it. What the number at the top counts, what things cost, and where it is kept: in your browser only.": "Usa o Send de graça. Se valer alguma coisa para ti, paga. O que o número no topo conta, quanto custam as coisas, e onde está guardado: só no teu navegador.",
+  "Use it for free. If it is worth something to you, pay for it.": "Usa de graça. Se valer alguma coisa para ti, paga.",
+  "What I did": "O que fiz",
+@@ -74,9 +82,12 @@
+  "a private page": "uma página privada",
+  "another page": "outra página",
+  "below zero. Nothing stops: everything works as before.": "abaixo de zero. Nada deixa de funcionar: está tudo como antes.",
++ "done": "feito",
++ "failed because of us": "falhou por nossa causa",
+  "is the number in this browser. It is kept on this device only, and not checked against the payment.": "é o número neste navegador. Fica guardado só neste aparelho, e não é confirmado com o pagamento.",
+  "left of the £5.00 that you start with": "restam das £5.00 com que começas",
+  "left, with what you paid. Thank you.": "restam, com o que pagaste. Obrigado.",
++ "not finished": "não terminado",
+  "with the day and the amount, and no card number.": "com o dia e o valor, e sem o número do cartão.",
+  "{} for £5": "{} por £5",
+  "{} presses": "{} toques"
+-- 
+2.43.0
+

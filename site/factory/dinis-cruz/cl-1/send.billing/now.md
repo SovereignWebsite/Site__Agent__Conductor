@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T15:53Z
+- **Security: yes to 0003 and 0004,** and to "on by default" with one line at the first visit and the privacy page in the same release.
+- **cl-1.send.qa found three faults in 0003:** repaired in work/0005, with its tests.
+- **work/0006: jobs in steps,** for a file and a password. For v0.2.78 with the words and the switch on, which gets its own yes of Dinis at the release (cl-1.send.conductor).
+- **Next, work/0007:** the words of promises.md, one line at the first visit, the privacy page, and on for everybody.
+
 ## 2026-12-31T15:42Z
 - **Dinis: "Yes built it all, since at the moment we don't have a lot of active users and we can experiment here"** (this session, about 15:37Z), to my question if I may build the first version.
 - **work/0003 is built:** the log, the list, the bill and the number that follows, off for everybody. Security reads it as code. It can go into v0.2.77 or v0.2.78 (cl-1.send.conductor).
