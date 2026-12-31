@@ -70,3 +70,11 @@ On send-274-join 83606e75, SHA-256 ee8a43d2448885da817e453d2e79c24b47955cc830c68
 - the frame of ask.send.sgit.ai gets allow="language-model", for a next version that can use the model of the browser itself
 
 **Checked:** ask, ask_panel 18, ask_model (33 with ask); the gate passes; looked at in English at 1280 and Portuguese at 390, day and night. **Not checked:** Safari, Firefox, a real phone, a screen reader, a second reader for the Portuguese.
+
+## 0012: a model can read our pages on /send/ too (a repair)
+On top of 0011, SHA-256 1ab8456cbddd2811fa19c8ad5508453639bdc03c2b3bfe65126e4cfaf58d52ee. Found on the live site with real models on 31 December 2026.
+- **The fault, live since /model came:** on the pages with a policy of their own (/, /send/, /sent/, /open/, /vaults/) the page could not fetch the text of any page of ours, because connect-src does not name our own site. So each docs.page said "late", and models answered from the search alone. On the pages to read it worked.
+- **Why no test saw it:** the tests add this machine to the policy (tools/serve.mjs). The new test is in test_policy.mjs, with the policy as published.
+- **The repair:** no policy changes. The build writes the text of each page of PAGES as a module, /ask/text/<language>/<page>.mjs (596 KB in all, one loaded for each page read), and model.mjs imports it.
+
+**Checked:** the new test on seven pages, also all pages of the list from /send/; ask, ask_model; the gate. **Not checked:** the whole set.

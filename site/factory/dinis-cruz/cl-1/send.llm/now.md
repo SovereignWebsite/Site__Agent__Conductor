@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T11:28Z
+- **A fault on the live site, found with real models:** on /send/ and four other app pages a model could not read our pages. Patch 0012 repairs it, with a test under the policy as published.
+- **v0.1.3 of Ask Send is ready** (work/ask-model/0005): the model of the browser itself beside OpenRouter. Both are with security; the release needs the yes of Dinis.
+- Security says yes to 0011.
+
 ## 2026-12-31T11:19Z
 - **https://ask.send.sgit.ai is live**, v0.1.2, every file as released, and /model opens it from the live Send. Not tried by me: the sign-in and a question, which need an account of a person.
 - **0011 is ready** (work/patches): a list of commands with "/", and /model says that it opens. To security.

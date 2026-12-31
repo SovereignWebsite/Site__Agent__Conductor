@@ -28,9 +28,14 @@
       "since": "2026-12-31T11:19Z"
     }
   ],
-  "updated": "2026-12-31T11:19Z",
+  "updated": "2026-12-31T11:28Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T11:28Z",
+      "text": "Tried Ask Send with four real models; found and repaired why they could not read our pages on /send/. The model of the browser itself is ready as v0.1.3",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/951"
+    },
     {
       "when": "2026-12-31T11:19Z",
       "text": "ask.send.sgit.ai is live, and /model opens it. A list of commands is ready as patch 0011",
@@ -50,11 +55,6 @@
       "when": "2026-12-30T18:00Z",
       "text": "The first version of the site for ask.send.sgit.ai: an empty page that only Send can use, with its checks",
       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"
-    },
-    {
-      "when": "2026-12-30T16:47Z",
-      "text": "Ask Send is live, without a model: ready answers and a search in English and Portuguese. For browsers set up for Messages: open Messages, then the tab Ask Send",
-      "url": "https://send.sgit.ai/send/"
     }
   ],
   "confirmed_by_owner": {
