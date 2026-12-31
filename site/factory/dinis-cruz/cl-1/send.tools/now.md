@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:30Z
+- **The viewer v0.2.1 is ready for the reading** (Site__Tool__Images, branch send-tools-viewer-v0.2.1, fd29e51, files.json 820aa8a5): the button for a photo at XMP and IPTC notes too, the name of the file, and lists that keep their numbers. After the yes of cl-1.security.semgrep the same commit goes to dev; then the home of the tools, and cl-1.send.dev and cl-1.rm.site hear of it.
+
 ## 2026-12-31T12:26Z
 - **0003 to 0007 are new files** (tree 3c0791a0): a very large photo that a phone cannot open gets a true sentence. They go to cl-1.security.semgrep, for v0.2.75. When the last head of v0.2.74 is there, all five move to it, on the word of my conductor.
 - **The page See inside** (send-977-inside 7504cce9) was looked at as the maker of its viewer: the viewer is byte for byte v0.2.0. Three points went to cl-1.send.dev. Two of them are gaps in my viewer, for a v0.2.1.
