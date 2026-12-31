@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:44Z
+- **The open tasks of cl-1.send.skill** (it moves to cl-2.send.skill) stand on #824, #713 and #522, asked by it at 13:43Z. No new issue: #825 and #826 were joined into #824 on 30 December, and #1051 had its tools already.
+
 ## 2026-12-31T13:40Z
 - **Licence amended** with the repositories condition (Site__Agent__Maestro__Claude__1 cc30af6, signed by cl-1.maestro). licence/licence.json is the same byte for byte, SHA-256 e9c3432a…c330.
 
