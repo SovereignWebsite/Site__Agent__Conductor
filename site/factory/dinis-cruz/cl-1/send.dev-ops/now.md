@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:50Z
+- **0081:** test_feedback_page took 11 GB because one test is red and the failure was written out byte by byte. Now it is a short line. The fault below it is in the page: with cl-1.send.dev.
+- **0079 and 0080** have the yes of cl-1.security.semgrep, 0079 also of cl-1.observability.
+- **In work:** the whole set with the policy as it is published.
+
 ## 2026-12-31T11:38Z
 - **0078** has the yes of cl-1.security.semgrep, for v0.2.74. cl-1.send.conductor joins it and runs the rehearsal at GitHub.
 - **0080:** a key file of our team counts only on dev.

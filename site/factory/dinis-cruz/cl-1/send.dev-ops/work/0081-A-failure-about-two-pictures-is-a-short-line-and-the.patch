@@ -1,0 +1,101 @@
+From 6007ef732651c5e72e1a6acc6b34b2023143dec3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:50:33 +0000
+Subject: [PATCH] A failure about two pictures is a short line, and the test of
+ the credit does not find 377 by chance
+
+- tests/short.mjs: node:assert wrote out the difference of two pictures value by value, took more
+  than ten gigabytes, and the machine ended the run. So nobody saw which test was red
+  (cl-1.send.qa). What is equal and what is not stays exactly as it was.
+- test_credit: 377 is looked for as a number, and not inside the letters of a random key.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs     |  1 +
+ tests/parts.json      |  1 +
+ tests/short.mjs       | 14 ++++++++++++++
+ tests/test_credit.mjs |  2 +-
+ tests/test_short.mjs  | 11 +++++++++++
+ 5 files changed, 28 insertions(+), 1 deletion(-)
+ create mode 100644 tests/short.mjs
+ create mode 100644 tests/test_short.mjs
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 227680052..caf4b6388 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -6,6 +6,7 @@ import http from 'node:http'
+ import { readFile } from 'node:fs/promises'
+ import { existsSync, readdirSync, statSync } from 'node:fs'
+ import path from 'node:path'
++import './short.mjs'
+ import { page as local } from '../tools/serve.mjs'
+ import { stop } from './stop.mjs'
+ import { launch } from './chromium.mjs'
+diff --git a/tests/parts.json b/tests/parts.json
+index 751d00dfe..fe6d75d4e 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -48,6 +48,7 @@
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
+   {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
++  {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/short.mjs b/tests/short.mjs
+new file mode 100644
+index 000000000..e33632b85
+--- /dev/null
++++ b/tests/short.mjs
+@@ -0,0 +1,14 @@
++/* short.mjs: two long runs of bytes that differ make a short failure. node:assert writes out the difference of the two, value by value: for two pictures of 200 KB
++ * that takes more than ten gigabytes, the machine ends the process, and nobody sees which test was red (cl-1.send.qa, 31 December 2026). What is equal and what is not stays exactly as it was. */
++import assert from 'node:assert/strict'
++const LONG = 4096, bytes = x => x instanceof Uint8Array && x.length > LONG
++for (const how of ['deepEqual', 'deepStrictEqual']) {
++    const was = assert[how]
++    assert[how] = function (a, b, message) {
++        if (!bytes(a) || !bytes(b)) return was.call(this, a, b, message)
++        const x = Buffer.from(a.buffer, a.byteOffset, a.length), y = Buffer.from(b.buffer, b.byteOffset, b.length); if (x.equals(y)) return was.call(this, a, b, message)
++        if (message instanceof Error) throw message
++        let i = 0; while (x[i] === y[i]) i++
++        throw new assert.AssertionError({ message: `${message ? message + ': ' : ''}${a.length} and ${b.length} bytes, and they differ from byte ${i} on`, operator: 'the same bytes', stackStartFn: assert[how] })
++    }
++}
+diff --git a/tests/test_credit.mjs b/tests/test_credit.mjs
+index 838bbbcd0..508dbb3b9 100644
+--- a/tests/test_credit.mjs
++++ b/tests/test_credit.mjs
+@@ -76,7 +76,7 @@ describe('the number at the top (#82)', { concurrency: 2 }, () => {
+         const v = await visitor({ acceptDownloads: true }), { page } = v; await go(page, '/use/credit/'); assert.match(await page.innerText('main'), /It does not go along with a persona: not in its file, and not to Google Drive\./); await put(page, { v: 1, left: 377, list: [{ kind: 'file', pence: 123, at: '2026-12-30' }] })
+         await page.evaluate(async () => { const A = await import('/assets/app/accounts.mjs'); A.start('never', { name: 'Made Up' }); const { loadApi } = await import('/assets/app/api.js'), send = await loadApi(); await (await import('/assets/app/mykey.js')).firstKey(send) })
+         await go(page, '/login/'); await page.waitForSelector('#take-file', { timeout: WAIT }); assert.equal(await top(page), '£3.77'); const [d] = await Promise.all([page.waitForEvent('download', { timeout: WAIT }), page.click('#take-file')]), body = await readFile(await d.path(), 'utf8')
+-        assert.match(body, /Made Up/); assert.doesNotMatch(body, /credit|pence|377|"left"/); assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => k.includes('credit')).join()), KEY, 'one entry, and none inside a persona'); await v.context.close()
++        assert.match(body, /Made Up/); assert.doesNotMatch(body, /credit|pence|"left"|(?<![\w+/-])377(?![\w+/-])/); assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => k.includes('credit')).join()), KEY, 'one entry, and none inside a persona'); await v.context.close()
+     })
+     test('nothing breaks with no JavaScript, nor where the browser gives no storage: the bar says £5.00, and a secret goes as before', async () => {
+         const n = await visitor({ javaScriptEnabled: false }); await go(n.page, '/use/credit/'); assert.equal(await n.page.innerText('.row > .cr'), '£5.00'); assert.match(await n.page.textContent('main noscript'), /needs JavaScript/); await n.context.close()
+diff --git a/tests/test_short.mjs b/tests/test_short.mjs
+new file mode 100644
+index 000000000..2c26a6e25
+--- /dev/null
++++ b/tests/test_short.mjs
+@@ -0,0 +1,11 @@
++/* test_short.mjs: a failure about two long runs of bytes is short (short.mjs).   node --test tests/test_short.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import './short.mjs'
++
++test('two pictures that differ: a short line at once, with the words of the test; what is equal passes, and another type is still another', () => {
++    const a = Buffer.alloc(200000, 7), b = Buffer.from(a), from = performance.now(); b[1234] = 8
++    for (const how of ['deepEqual', 'deepStrictEqual']) { assert.throws(() => assert[how](a, b, 'the picture'), e => e.code === 'ERR_ASSERTION' && e.message === 'the picture: 200000 and 200000 bytes, and they differ from byte 1234 on'); assert[how](a, Buffer.from(a)) }
++    assert.throws(() => assert.deepEqual(a, a.subarray(1)), /200000 and 199999 bytes, and they differ from byte 199999 on/); assert.throws(() => assert.deepEqual(a, new Uint8Array(a)), { code: 'ERR_ASSERTION' }); assert.throws(() => assert.deepEqual([1], [2]), /\+ actual - expected/); assert.throws(() => assert.deepEqual(a, b, new TypeError('own')), TypeError)
++    assert.ok(performance.now() - from < 5000)
++})
+-- 
+2.43.0
+

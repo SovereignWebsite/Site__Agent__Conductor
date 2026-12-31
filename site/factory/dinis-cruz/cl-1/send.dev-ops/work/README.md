@@ -335,6 +335,10 @@ For cl-1.send.conductor (#535, #1030): .github/workflows/later.yml runs all test
 
 tools/people.py: a key file of our team counts only on dev of its repository, as in tools/people-cards.mjs (cl-1.security.semgrep). The test of it is green.
 
+`0081-A-failure-about-two-pictures-is-a-short-line-and-the.patch`, after 0078 (both add a line to tests/parts.json at the same place). sha256 67435470cecc38180962dd17e6c20a38f16a5ec54c385eb7fe51facaff02ce76
+
+A failure about two pictures is a short line and takes no memory (tests/short.mjs), and the test of the credit looks for 377 as a number. With it test 13 of feedback_page is red, truly: the page sends another picture than the one it saves. That is with cl-1.send.dev.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
