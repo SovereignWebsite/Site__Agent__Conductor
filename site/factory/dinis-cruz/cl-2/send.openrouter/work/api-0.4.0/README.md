@@ -1,5 +1,7 @@
 # The API for OpenRouter, v0.4.0: which key a page may take
 
+**Replaced on 31 December 2026 by [the row](../row/README.md).** What stands below is how it was.
+
 By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. For [#1154](https://github.com/SovereignWebsite/Issues__Send/issues/1154). **A patch. Not live, and not read by security.** It stands on 434eb186, "Give somebody a key", which waits for the yes of Dinis with cl-1.send.openrouter. If that page changes, this is made anew.
 
 | | |

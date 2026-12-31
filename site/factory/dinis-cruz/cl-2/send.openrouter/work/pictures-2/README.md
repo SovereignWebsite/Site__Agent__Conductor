@@ -1,5 +1,7 @@
 # The picture page, second version
 
+**Replaced on 31 December 2026 by [the row](../row/README.md).** What stands below is how it was.
+
 By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. For [#1074](https://github.com/SovereignWebsite/Issues__Send/issues/1074), #1076 and #1077. **A patch. Not live, and not read by security.** It stands on [the API v0.4.0](../api-0.4.0/README.md), which stands on 434eb186. If one of them changes, this is made anew.
 
 [On a phone, after the window was closed](phone-closed.webp) · [on a computer, with a picture made](computer-made.webp). OpenRouter is made up in both, and the picture is an old example.

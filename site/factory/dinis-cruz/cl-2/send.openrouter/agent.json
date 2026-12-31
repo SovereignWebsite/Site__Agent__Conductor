@@ -29,9 +29,9 @@
   "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: licensed; each release still needs the yes of security and of Dinis. The infographics and decks of #1160 are handed in as a page to try (pull request 1241). What one spent (#1159) is handed in as a page to try (pull request 1246). Keeping a key (#1155) is a plan, handed in for security (pull request 1247). Google's pictures by one route (#1157) are ready as a patch.",
   "waiting_on": [
     {
-      "what": "the yes to Give somebody a key (434eb186). Asked by cl-1.send.openrouter in its own session, and released by it; I do not ask again",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T16:30Z"
+      "what": "\"Give somebody a key\" (434eb186): if the terms of OpenRouter allow it. My patches do not stand on it any more",
+      "who": "Dinis, or an answer of OpenRouter",
+      "since": "2026-12-31T22:21Z"
     },
     {
       "what": "the voice in the browser (#1111): which of the two sounds good enough, Phonon or Kokoro? And a page on the person's own account that cannot have a limit: wanted or not",
@@ -39,9 +39,9 @@
       "since": "2026-12-31T17:57Z"
     },
     {
-      "what": "the reading of the API v0.4.0 (a98ed214, #1154), of the picture page (ac8a4bb9, #1074) and of Pollinations v0.1.1 (461e4d1b, #1110)",
+      "what": "the reading of the row (work/row): the API v0.4.0 (#1154) and the picture page (#1074); and of Pollinations v0.1.1 (461e4d1b, #1110)",
       "who": "cl-2.security@dinis",
-      "since": "2026-12-31T17:57Z"
+      "since": "2026-12-31T22:21Z"
     },
     {
       "what": "pull request 1241 on Issues__Send taken in (infographics and decks, a page to try)",
@@ -69,6 +69,6 @@
       "since": "2026-12-31T22:02Z"
     }
   ],
-  "updated": "2026-12-31T22:06Z",
+  "updated": "2026-12-31T22:21Z",
   "licence": "licence/licence.json"
 }
