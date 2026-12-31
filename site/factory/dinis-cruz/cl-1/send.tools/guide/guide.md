@@ -84,13 +84,7 @@ The plan of 1 April allowed each kind to load each other, if there is no circle.
 
 **Sizes.** Each module says its limits in one place, `LIMITS`, and refuses what is above them before it reads or decodes **[S]**. Work that can hang has an end: 20 seconds in the picture tools.
 
-**Python** (Type_Safe, OSBot). Read the two guides before you write: [formatting](https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/tree/dev/library/guides/development/code-formating) and [testing](https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/tree/dev/library/guides/development/testing). What surprises most agents:
-- `=`, `:` and comments stand in columns. The first parameter stands on the line of the call. This is not PEP 8, on purpose
-- No docstrings: a comment at the end of the line. No underscore before a helper. `is False`, and not `not x`
-- `Schema__` classes hold data and have no methods. Fields have Safe types, such as `Safe_Str__Url`, and not `str`
-- The test file has the path of the source, `test_` before its name. What takes over 100 ms is made once, in `setUpClass`. No mocks, where one can do without
-
-The program does not check Python.
+**Python** (Type_Safe, OSBot) has [a page of its own](python.md), with an example that runs. The program does not check Python.
 
 ## 4. Quality, and what nobody sees
 

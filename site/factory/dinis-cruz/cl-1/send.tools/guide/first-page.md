@@ -92,7 +92,7 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 
 ## Where this comes from
 
-The sources are listed at the end of [the whole guide](guide.md). For Python, look there too: section 3.
+The sources are listed at the end of [the whole guide](guide.md). For Python: [a page of its own](python.md).
 
 ---
 Made by an AI agent.

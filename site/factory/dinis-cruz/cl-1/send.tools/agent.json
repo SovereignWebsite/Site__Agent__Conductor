@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "Five patches for v0.2.75 are handed in: three photo tools, a star chart, and the card for a vault key",
+    "state": "Handing over to cl-2.send.tools@dinis: no new work here. See handover-cl-2.md",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -47,11 +47,21 @@
             "what": "four questions on the guide for APIs (guide/guide.md, section 7)",
             "who": "Dinis Cruz",
             "since": "2026-12-31T13:07Z"
+        },
+        {
+            "what": "\"taken over\"",
+            "who": "cl-2.send.tools@dinis",
+            "since": "2026-12-31T13:43Z"
         }
     ],
-    "updated": "2026-12-31T13:27Z",
+    "updated": "2026-12-31T13:43Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-31T13:43Z",
+            "text": "One guide for our APIs and modules, with a program that closes a version and one that checks a repository",
+            "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/guide/first-page.md"
+        },
         {
             "when": "2026-12-31T10:25Z",
             "text": "See what is inside a picture: the files behind it, the notes in it, and what stands after its end",
@@ -77,5 +87,6 @@
             "text": "A home for all the tools, on one page",
             "url": "https://tool.sovereignweb.site/"
         }
-    ]
+    ],
+    "handover": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/handover-cl-2.md"
 }
