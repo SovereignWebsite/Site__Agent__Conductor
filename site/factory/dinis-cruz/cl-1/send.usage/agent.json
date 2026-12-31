@@ -21,27 +21,12 @@
     "signing_fingerprint": "sha256:adf3d78ad6671a14",
     "note": "A session key: it ends with this session."
   },
-  "state": "lane confirmed by Dinis; tools ready; waits for a narrower control key; nothing read or changed on the service",
+  "state": "paused by Dinis (event b6868659-888c-4fff-95c4-266cafcbdfe8): the work on live and trial access keys. No control key, no key made, nothing changed on the service",
   "waiting_on": [
     {
-      "what": "Dinis passes the package to the SG/Send team, who own the service; they test and release it, and send back the ten points",
-      "who": "Dinis Cruz, then the SG/Send team",
-      "since": "2026-12-31T12:15Z"
-    },
-    {
-      "what": "a first batch of access keys as pictures (proposal: 10 with 5 uses each, 30 days, at most 50 transfers)",
+      "what": "Dinis's word to take up the paused work again. Nothing is asked of Dinis or anybody until then",
       "who": "Dinis Cruz",
-      "since": "2026-12-23T23:41Z"
-    },
-    {
-      "what": "the number of free transfers for each day",
-      "who": "Dinis Cruz",
-      "since": "2026-12-23T15:14Z"
-    },
-    {
-      "what": "a server and an access token for the private vault",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-26T13:02Z"
+      "since": "2026-12-31T12:16Z"
     },
     {
       "what": "the licence",
@@ -49,5 +34,5 @@
       "since": "2026-12-23T15:16Z"
     }
   ],
-  "updated": "2026-12-31T12:15Z"
+  "updated": "2026-12-31T12:18Z"
 }
