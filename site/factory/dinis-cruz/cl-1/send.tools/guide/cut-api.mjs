@@ -8,7 +8,7 @@
  * It needs check-api.mjs beside it. latest/ is made anew each time: of each part the newest version that is closed. A version that is in the history of git with its manifest is closed for good: it is refused, and a change is the next version. Before that, cut it as often as you like. */
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
-import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync, lstatSync } from 'node:fs'
 import path from 'node:path'
 import { AREAS, loads } from './check-api.mjs'
 
@@ -17,7 +17,7 @@ export const at = v => { const [a, b] = v.split('.'); return `${a}/${a}.${b}/${v
 const inside = (dir, r) => readdirSync(dir, { withFileTypes: true }).filter(e => e.isDirectory() && r.test(e.name)).map(e => e.name)
 /** The whole versions, the newest first. */
 export const versions = api => inside(api, /^v\d+$/).flatMap(a => inside(path.join(api, a), /^v\d+\.\d+$/).flatMap(b => inside(path.join(api, a, b), /^v\d+\.\d+\.\d+$/))).sort((x, y) => { const [a, b] = [x, y].map(v => v.slice(1).split('.').map(Number)); return b[0] - a[0] || b[1] - a[1] || b[2] - a[2] })
-const files = dir => readdirSync(dir, { recursive: true, withFileTypes: true }).filter(e => e.isFile() && e.name !== 'manifest.json').map(e => path.relative(dir, path.join(e.parentPath, e.name)).split(path.sep).join('/')).sort()
+const files = dir => readdirSync(dir, { recursive: true, withFileTypes: true }).filter(e => { if (!e.isFile() && !e.isDirectory()) throw new Error(`${path.join(e.parentPath, e.name)} is a link, and a version may not have one`); return e.isFile() }).filter(e => e.name !== 'manifest.json').map(e => path.relative(dir, path.join(e.parentPath, e.name)).split(path.sep).join('/')).sort()
 
 /** The parts of an API with many of them: ['core/zip', 'components/image/viewer']. */
 export function parts(api) { const out = [], go = (dir, name) => { for (const e of readdirSync(dir, { withFileTypes: true })) if (e.isDirectory()) { if (/^v\d+$/.test(e.name)) { if (name.includes('/')) out.push(name); return } go(path.join(dir, e.name), `${name}/${e.name}`) } }; for (const a of AREAS) if (existsSync(path.join(api, a))) go(path.join(api, a), a); return out.sort() }
@@ -34,6 +34,7 @@ export function merged(api, base, now = {}) {
 
 export function cut(api, v, { part = '', base = '/api/', date = new Date().toISOString().slice(0, 10) } = {}) {
     const home = path.join(api, part), dir = path.join(home, at(v)); if (!/^v\d+\.\d+\.\d+$/.test(v) || part && !parts(api).includes(part) || !existsSync(dir)) throw new Error(`there is no ${dir}`)
+    if (/(^|\/)latest$/.test(path.resolve(api)) || lstatSync(path.join(api, 'latest'), { throwIfNoEntry: false })?.isSymbolicLink()) throw new Error('latest has to be a folder of this API, and no link')
     let out = ''; try { out = execFileSync('git', ['-C', dir, 'log', '--format=%h', '-1', '--', 'manifest.json'], { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() } catch { /* no git, or no commit yet */ }
     if (out) throw new Error(`${part ? part + ' ' : ''}${v} is in the history (${out}), so it is closed. A change is the next version`)
     const entries = {}, dependencies = {}; for (const f of files(dir)) { const b = readFileSync(path.join(dir, f)); entries[f] = { bytes: b.length, sha256: sha(b) } }

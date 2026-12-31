@@ -3,7 +3,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from 'node:fs'
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, symlinkSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { check, layout, named, loads, live } from './check-api.mjs'
@@ -85,6 +85,11 @@ test('the live address: another file, no file, no access from other sites; only 
     const dir = repo(t, [AFTER, { ...GOOD, ...at('site/api/v0/v0.1/v0.1.1', { 'a.mjs': '1', 'b.mjs': '2', 'c.mjs': '3' }) }]), asked = [], answer = (text, status = 200, open = '*') => new Response(text, { status, headers: open ? { 'access-control-allow-origin': open } : {} })
     const r = await live(dir, 'https://api.example.org/', 'site', async a => { asked.push(a); const f = a.split('/').at(-1); return f === 'a.mjs' ? answer('other') : f === 'b.mjs' ? answer('', 404) : f === 'c.mjs' ? answer('3', 200, null) : answer(f === 'README.md' ? 'What it does' : at('x', { 'a.mjs': '1', 'b.mjs': '2', 'c.mjs': '3' })['x/manifest.json']) })
     assert.ok(asked.every(a => a.startsWith('https://api.example.org/api/v0/v0.1/v0.1.1/'))); assert.equal(r.count, 5); assert.deepEqual(r.said.map(s => [s.kind, s.where.split('/').at(-1)]).sort(), [['FAULT', 'a.mjs'], ['FAULT', 'b.mjs'], ['LOOK', 'c.mjs']])
+})
+test('a link in a version is a fault, and is never read, also as the list or as releases.json; cut-api refuses it, and a wrong folder loses nothing', t => {
+    const dir = repo(t, [AFTER, GOOD]), out = path.join(dir, 'outside.json'); writeFileSync(out, '{"current":"SECRET","parts":{}}'); symlinkSync(out, path.join(dir, V, 'far.mjs')); symlinkSync(out, path.join(dir, 'site/api/releases.json')); const said = check(dir).said; assert.match(said.map(s => s.where + s.what).join(), /far\.mjsa link: not allowed/); assert.doesNotMatch(JSON.stringify(said), /SECRET/)
+    const two = repo(t, [AFTER, { x: '1' }]), api = path.join(two, 'site/api'); put(two, { [`${V}/a.mjs`]: '1' }); symlinkSync(out, path.join(two, V, 'far.mjs')); assert.throws(() => cut(api, 'v0.1.0'), /is a link/)
+    put(two, { 'other/latest/keep.txt': 'x' }); assert.throws(() => cut(path.join(two, 'other'), 'v0.1.0'), /there is no/); assert.ok(existsSync(path.join(two, 'other/latest/keep.txt')))
 })
 test('from the command line: 1 with a fault, 0 without', t => {
     const run = d => { try { return [0, execFileSync('node', [new URL('./check-api.mjs', import.meta.url).pathname, d]).toString()] } catch (e) { return [e.status, e.stdout.toString()] } }

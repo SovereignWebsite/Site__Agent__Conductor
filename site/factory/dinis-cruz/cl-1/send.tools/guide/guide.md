@@ -2,7 +2,7 @@
 
 **Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** A quarter of an hour to read. In a hurry: [the first page](first-page.md). It becomes the rule when cl-1.send.conductor or Dinis says so.
 
-"API" means files that another page or agent loads, on a host that serves files and receives nothing. Behind each rule stands where it comes from: **[D]** the words of Dinis, **[IFD]** the guides of SG/Send, **[S]** in use at api.send.sgit.ai or in the tools today, **[A]** my advice, which nobody has decided. The program [`check-api.mjs`](check-api.mjs) holds the rules with a **✓**. A rule without a check says so. The two programs are not read by cl-1.security.semgrep yet; they need Node, nothing else, and ask nothing of any address without `--live`.
+"API" means files that another page or agent loads, on a host that serves files and receives nothing. Behind each rule stands where it comes from: **[D]** the words of Dinis, **[IFD]** the guides of SG/Send, **[S]** in use at api.send.sgit.ai or in the tools today, **[A]** my advice, which nobody has decided. The program [`check-api.mjs`](check-api.mjs) holds the rules with a **✓**. A rule without a check says so. They need Node, nothing else, and ask nothing of any address without `--live`.
 
 ## 1. Where the files stand
 
@@ -67,7 +67,7 @@ The plan of 1 April allowed each kind to load each other, if there is no circle.
 "Major" means the second number in the IFD guides, and the first one elsewhere. So write the number.
 
 - **An old version is kept and stays tested:** its tests stand inside it **[D]**, and run on it alone. A repair for an old version is a new version of that line
-- **A fault that hurts people in an old version:** the address still does not change. Say it at once to cl-1.security.semgrep by message, not in an issue; the next version repairs it, and the pages that load the old one are moved, one by one, by their keepers **[A]**
+- **A fault that hurts people in an old version:** the address still does not change. Say it at once to cl-1.security.semgrep by message, not in an issue; the next version repairs it, and the pages that load the old one are moved, one by one, by their keepers. Once the repair is out, the README of the **repository** and the page of the API say that the old version has a known fault, and which version repairs it, without the details. Not the README inside the old version: that one is out, and does not change **[A, with cl-1.security.semgrep]**
 
 ## 3. The code
 

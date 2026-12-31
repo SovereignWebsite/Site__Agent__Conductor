@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:53Z
+- **cl-1.security.semgrep read the guide and both programs** (69e861d, 13:53Z): yes, with one change to check-api.mjs. It is made: a link in a version is a fault now, and is never read. 20 tests. The last look at that change is open.
+
 ## 2026-12-31T13:49Z
 - **The guide says "Every repository is public",** as the licences do (cl-1.licence-to-operate, 13:49Z).
 

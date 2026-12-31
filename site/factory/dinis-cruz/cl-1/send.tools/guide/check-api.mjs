@@ -9,7 +9,7 @@
  * An API at an older layout, /v0.1.5/ or /api/v0.5.0/, stays where it is: that is said once and is no fault. A NEW API at one is a fault. */
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
-import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
+import { readFileSync, readdirSync, existsSync, lstatSync } from 'node:fs'
 import path from 'node:path'
 
 export const SINCE = '2026-12-31T12:54:45Z'          // the word of Dinis on the layout
@@ -18,8 +18,9 @@ export const AREAS = ['core', 'components', 'tools', 'sites']
 const FULL = /^v(\d+)\.(\d+)\.(\d+)$/, SKIP = new Set(['node_modules', '.git', '_site', '__pycache__']), CODE = /\.(mjs|js)$/, LISTS = ['manifest.json', 'files.json']
 const sha = b => createHash('sha256').update(b).digest('hex'), numbers = v => FULL.exec(v).slice(1).map(Number), order = (a, b) => { const [x, y] = [numbers(a), numbers(b)]; return x[0] - y[0] || x[1] - y[1] || x[2] - y[2] }
 
-/** Every file under a folder, as paths from it. A link is not followed. */
-function walk(dir, base = dir, out = []) { for (const e of readdirSync(dir, { withFileTypes: true })) if (!SKIP.has(e.name)) { const p = path.join(dir, e.name); if (e.isDirectory()) walk(p, base, out); else out.push(path.relative(base, p)) } return out }
+/** Every file under a folder, as paths from it. A link is never followed and never read: it goes into `links`, if somebody asks for them. */
+function walk(dir, base = dir, out = [], links = null) { for (const e of readdirSync(dir, { withFileTypes: true })) if (!SKIP.has(e.name)) { const p = path.join(dir, e.name); if (e.isDirectory()) walk(p, base, out, links); else if (e.isFile()) out.push(path.relative(base, p)); else links?.push(path.relative(base, p)) } return out }
+const is = (p, what) => { try { return lstatSync(p)[what]() } catch { return false } }          // of the thing itself, and not of what a link leads to
 /** Every folder with the name of a whole version. One inside another is a part of it, and not a version. */
 function versionFolders(dir, base = dir, out = []) { for (const e of readdirSync(dir, { withFileTypes: true })) if (e.isDirectory() && !SKIP.has(e.name)) { const p = path.join(dir, e.name); if (FULL.test(e.name)) out.push(path.relative(base, p)); else versionFolders(p, base, out) } return out }
 
@@ -60,11 +61,13 @@ export function check(root, { since = SINCE } = {}) {
         let best = null; for (const d of folders) for (let q = d.split('/'); q.length > 3; q.shift()) if (a.startsWith(`/${q.join('/')}/`) && (!best || q.length > best.n)) best = { d, n: q.length, file: a.slice(q.join('/').length + 2) }; return best }
     const newestOf = home => folders.filter(d => layout(d).home === home).map(d => path.basename(d)).sort(order).at(-1), edges = new Map()
     for (const folder of folders) {
-        const l = layout(folder), v = path.basename(folder), dir = path.join(root, folder), files = walk(dir), list = LISTS.find(f => files.includes(f)); if (l.kind !== 'broken') groups.set(l.home, [...groups.get(l.home) ?? [], v])
+        const l = layout(folder), v = path.basename(folder), dir = path.join(root, folder), links = [], files = walk(dir, dir, [], links), list = LISTS.find(f => files.includes(f)); if (l.kind !== 'broken') groups.set(l.home, [...groups.get(l.home) ?? [], v])
         // when it first came into the history: the first commit that has its list, or else any file of it
         let first = null, born = null; if (history === 'whole') { first = git('log', '--diff-filter=A', '--reverse', '--format=%H', '--', list ? `${folder}/${list}` : folder).split('\n')[0] || null; born = first && git('log', '-1', '--format=%cI', first) }
         if (l.kind === 'broken') say('FAULT', folder, 'the folders do not fit each other: v0, then v0.1, then v0.1.0')
         if (l.kind === 'older') older.add(l.home)
+
+        for (const f of links) say('FAULT', `${folder}/${f}`, 'a link: not allowed in a version. It was not read')
 
         // the list and its hashes
         const old = born && Date.parse(born) <= Date.parse(since), fresh = history === 'whole' ? 'FAULT' : 'NOT KNOWN', tail = history === 'whole' ? '' : ' (if this is new: the history does not say)'; let raw = null; if (!list) say(l.kind === 'older' || old ? 'LOOK' : fresh, folder, `no manifest.json with the SHA-256 of each file${tail}`)
@@ -89,7 +92,7 @@ export function check(root, { since = SINCE } = {}) {
             for (const a of loads(code)) {
                 const to = /^\.{0,2}\//.test(a) && !/\/latest\//.test(a) ? leads(folder, f, a) : null; if (to?.d === folder) continue
                 if (l.kind === 'part' && to) {
-                    const t = layout(to.d), tv = path.basename(to.d); if (!existsSync(path.join(root, to.d, to.file))) say('FAULT', where, `it loads ${a}, and there is no such file`)
+                    const t = layout(to.d), tv = path.basename(to.d); if (!is(path.join(root, to.d, to.file), 'isFile')) say('FAULT', where, `it loads ${a}, and there is no such file`)
                     if (t.home === l.home) { say('FAULT', where, `it loads ${tv} of itself. Each version is a whole copy`); continue }
                     if (t.kind !== 'part') { say('LOOK', where, `it loads ${a}, which is no part`); continue }
                     if (AREAS.indexOf(t.area) > AREAS.indexOf(l.area)) say('FAULT', where, `${l.area} may not load ${t.area}: it loads ${t.name}`)
@@ -119,11 +122,11 @@ export function check(root, { since = SINCE } = {}) {
     const parts = folders.map(layout).filter(l => l.kind === 'part'), inArea = f => AREAS.includes(f.split('/')[0])
     for (const base of new Set(parts.map(l => l.base))) {
         const mine = [...new Map(parts.filter(l => l.base === base).map(l => [l.name, l.home]))], here = path.join(root, base), latest = path.join(here, 'latest')
-        if (existsSync(latest) && statSync(latest).isDirectory()) for (const f of walk(latest).filter(f => CODE.test(f) && inArea(f))) {
+        if (is(latest, 'isDirectory')) for (const f of walk(latest).filter(f => CODE.test(f) && inArea(f))) {
             const [name, home] = mine.filter(([n]) => f.startsWith(n + '/')).sort((x, y) => y[0].length - x[0].length)[0] ?? []; if (!name) { say('FAULT', path.join(base, 'latest', f), 'it belongs to no part'); continue }
             const to = loads(readFileSync(path.join(latest, f), 'utf8')), n = newestOf(home); if (!to.length) say('FAULT', path.join(base, 'latest', f), 'a copy. In latest each file hands on the module of the newest version, in one line'); else if (!to.every(a => a.includes(`/${name}/`) && a.includes(`/${n}/`))) say('FAULT', path.join(base, 'latest', f), `it does not hand on ${name} ${n}, the newest version`)
         }
-        const rel = path.join(here, 'releases.json'); if (existsSync(rel)) { let q = null; try { q = JSON.parse(readFileSync(rel, 'utf8')).parts } catch { /* said below */ } for (const [n, home] of mine) if (q?.[n]?.current !== newestOf(home)) say('FAULT', path.join(base, 'releases.json'), `${n}: it says ${q?.[n]?.current ?? 'nothing'}, and the newest is ${newestOf(home)}`) }
+        const rel = path.join(here, 'releases.json'); if (is(rel, 'isFile')) { let q = null; try { q = JSON.parse(readFileSync(rel, 'utf8')).parts } catch { /* said below */ } for (const [n, home] of mine) if (q?.[n]?.current !== newestOf(home)) say('FAULT', path.join(base, 'releases.json'), `${n}: it says ${q?.[n]?.current ?? 'nothing'}, and the newest is ${newestOf(home)}`) }
         if (path.basename(base) === 'api') for (const f of walk(here)) if (inArea(f) && !folders.some(d => (base ? `${base}/${f}` : f).startsWith(d + '/'))) say('FAULT', path.join(base, f), 'a file that is in no version')
     }
 
@@ -133,10 +136,10 @@ export function check(root, { since = SINCE } = {}) {
         const newest = all.sort(order).at(-1), base = path.join(root, home), at = v => { const [a, b] = numbers(v); return `v${a}/v${a}.${b}/${v}` }
         const beside = f => /^(latest\/|(releases\.json|index\.html|README\.md)$)/.test(f), isApi = path.basename(home) === 'api'
         if (isApi) for (const f of walk(base)) if (!beside(f) && !inArea(f) && !f.startsWith('tests/') && !all.some(v => f.startsWith(at(v) + '/')) && !folders.some(d => path.join(home, f).startsWith(d + '/'))) say('FAULT', path.join(home, f), 'a file under api/ that is in no version')
-        const latest = path.join(base, 'latest'); if (existsSync(latest) && statSync(latest).isDirectory()) for (const f of walk(latest).filter(f => CODE.test(f) && !inArea(f))) {
+        const latest = path.join(base, 'latest'); if (is(latest, 'isDirectory')) for (const f of walk(latest).filter(f => CODE.test(f) && !inArea(f))) {
             const to = loads(readFileSync(path.join(latest, f), 'utf8')); if (!to.length) say('FAULT', path.join(home, 'latest', f), 'a copy. In latest each file hands on the module of the newest version, in one line'); else if (!to.every(a => a.includes(`/${newest}/`))) say('FAULT', path.join(home, 'latest', f), `it does not hand on ${newest}, the newest version`)
         }
-        const rel = path.join(base, 'releases.json'); if (existsSync(rel)) { let r = null; try { r = JSON.parse(readFileSync(rel, 'utf8')) } catch { /* said below */ } const cur = r?.current ?? r?.newest; if (!cur) say('FAULT', path.join(home, 'releases.json'), 'it does not name the current version'); else if (cur !== newest) say('FAULT', path.join(home, 'releases.json'), `it says ${cur}, and the newest is ${newest}`) }
+        const rel = path.join(base, 'releases.json'); if (is(rel, 'isFile')) { let r = null; try { r = JSON.parse(readFileSync(rel, 'utf8')) } catch { /* said below */ } const cur = r?.current ?? r?.newest; if (!cur) say('FAULT', path.join(home, 'releases.json'), 'it does not name the current version'); else if (cur !== newest) say('FAULT', path.join(home, 'releases.json'), `it says ${cur}, and the newest is ${newest}`) }
     }
     return { root, versions: folders, said }
 }
