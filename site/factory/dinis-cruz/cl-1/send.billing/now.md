@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T14:16Z
+- **Live in v0.2.75: no "Do not count this" on /use/credit/.** Looked at on the live page at 390 pixels, English and Portuguese, with a made-up entry; what was taken off before stays off. No error on the page.
+- No change of numbers on units/ and usage/ until the journalist's article is out (v0.15.30 of the newsroom).
+
 ## 2026-12-31T13:50Z
 - **Dinis: "Send a file" stays at 5p in all** (13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5). Catalogue 0.1.1 and the draft say it. The split into five steps of 0.5p is a proposal, and nothing is switched on.
 - work/0002 is in v0.2.75. I look at the live page when it is out.
