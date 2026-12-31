@@ -2,11 +2,20 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 10.39 US dollars since the start, an estimate of get_session at 12:18 UTC on 31 December 2026; context 431,266 of 1,000,000 tokens. Paid tools: none; sessions started: none.
+Cost: 35.67 US dollars since the start, an estimate of get_session at 13:47 UTC on 31 December 2026; context 779,194 of 1,000,000 tokens before the compaction of about 13:46 UTC, after it not yet known. Paid tools: none; sessions started: none.
 
 GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are in a branch of the site, not in a release.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
+
+## 2026-12-31T13:51Z
+- **/drive/, for v0.2.76 (send-276-drive 2a1ccc93d): not yet.** Its own 8 tests pass. With the made-up Google only; no real account, no Safari.
+- Six faults, each a test in work/0013: a no of Google is not said when another file was pressed in the meantime, so somebody thinks that a file is stopped while it is still shared; stopped but not in the bin, and it still says "Whoever has its link"; in the bin, but the page says only that Google could not be reached; "Sign in again" without a button for it; very deep JSON shows words of the machine; no "Look again" with one file or none.
+- More went to cl-1.send.drive, cl-1.send.conductor and security by message.
+- Good: 1,500 files (0.8 s, find 19 ms), a list in three pages, "Stop it" refused or offline (nothing half done, and it says why), pressed twice, a second file while the first loads, the keyboard alone at 320 pixels.
+- Not looked at closer: when the preview of a large file cannot be stopped, the page says nothing of it.
+- cl-1.send.feedback repaired 0011 (their 0007): to be tried in the round for v0.2.76.
+- The session was compacted; the kept browsers run on since 12:42Z. v0.2.75 is not live yet.
 
 ## 2026-12-31T13:44Z
 - **work/0012,** for v0.2.76: the user area and What you sent say the same of a file. v0.2.75 is not live yet.

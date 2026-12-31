@@ -1,0 +1,36 @@
+diff --git a/tests/test_drive_page.mjs b/tests/test_drive_page.mjs
+index afdcd0e7ce..96a527346c 100644
+--- a/tests/test_drive_page.mjs
++++ b/tests/test_drive_page.mjs
+@@ -77,4 +77,31 @@ describe('drive: what is in your Google Drive', { concurrency: 3, skip: parts('a
+             assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width}`); if (at.startsWith('/pt')) assert.equal(await page.innerText('#dv-look'), PT['Look inside']); await look(page, `drive-${width}-${colorScheme}`); assert.deepEqual(v.faults, []); await v.context.close()
+         }
+     })
++    // From the round before v0.2.76 (cl-1.send.qa): what somebody meets when Google says no in the middle, and when a file is odd
++    /** Google answers these requests with a no, after a while: rule(request) -> undefined | { status, wait } */
++    const refuses = (page, g, rule) => page.route(u => u.href.startsWith(g.base), async r => { const x = rule(r.request()); if (!x) return r.continue(); await new Promise(ok => setTimeout(ok, x.wait ?? 0)); return r.fulfill({ status: x.status, headers: { 'access-control-allow-origin': origin, 'content-type': 'application/json' }, body: JSON.stringify({ error: { code: x.status, message: 'no', errors: [{ reason: 'insufficientFilePermissions' }] } }) }) })
++    const mainSays = (page, re) => page.waitForFunction(([s, f]) => new RegExp(s, f).test(document.querySelector('main').innerText), [re.source, re.flags], { timeout: 4000 }).then(() => true, () => false)
++    test('a no of Google is said also when another file was pressed in the meantime: else somebody thinks that the file is stopped', async () => {
++        const { g, v, page } = await visit(); await signIn(page); await refuses(page, g, q => q.method() === 'DELETE' && { status: 403, wait: 700 }); await one(page, 1); await page.click('#dv-away'); await one(page, 2)
++        assert.ok(await mainSays(page, /403/), 'nothing was said, and the file is still shared'); assert.equal(g.files.get(id(1)).permissions.length, 1); await v.context.close()
++    })
++    test('stopped, but not in the bin: the file no longer says that whoever has its link can get it', async () => {
++        const { g, v, page } = await visit(); await signIn(page); await refuses(page, g, q => q.method() === 'PATCH' && { status: 403 }); await one(page, 1); await page.click('#dv-away'); assert.ok(await mainSays(page, /It is stopped, but Google did not put it in the bin/)); assert.equal(g.files.get(id(1)).permissions.length, 0)
++        await page.waitForFunction(() => !/Whoever has its link/.test(document.querySelector('main').innerText), null, { timeout: 4000 }); await v.context.close()
++    })
++    test('it is in the bin, and then the new list does not come: the page says that it is in the bin', async () => {
++        const { g, v, page } = await visit(); await signIn(page); let done = false; await refuses(page, g, q => { if (q.method() === 'PATCH') done = true; return done && q.method() === 'GET' && /files\?/.test(q.url()) && { status: 403 } }); await one(page, 5); await page.click('#dv-away')
++        assert.ok(await mainSays(page, /It is in the bin of your Google Drive/)); assert.equal(g.files.get(id(5)).trashed, true); await v.context.close()
++    })
++    test('the sign-in ended: where the page says "Sign in again" there is a button for it, for the Drive and for the hidden folder', async () => {
++        const a = await visit(); await signIn(a.page); await one(a.page, 1); a.g.tokens.clear(); await a.page.click('#dv-look'); assert.ok(await mainSays(a.page, /Sign in again/)); await a.page.waitForSelector('#dv-sign-in', { timeout: 4000 }); await a.v.context.close()
++        const b = await visit({ hidden: [{ id: id(7), ...NOTE }] }); await inHidden(b.page); await one(b.page, 7); b.g.tokens.clear(); await b.page.click('#dv-look'); assert.ok(await mainSays(b.page, /Sign in again/)); await b.page.waitForSelector('#dv-hidden-in', { timeout: 4000 }); await b.v.context.close()
++    })
++    test('a file that is JSON and very deep: the page says so in its own words, or shows it, and never the words of the machine', async () => {
++        const n = 5000, { v, page } = await visit({ files: [file(5, { name: 'made-up deep.json', appProperties: undefined, mimeType: 'application/json', data: Buffer.from('{"a":'.repeat(n) + '1' + '}'.repeat(n)) })] }); await signIn(page); await one(page, 5); await page.click('#dv-look')
++        await page.waitForFunction(() => !/Getting it/.test(document.querySelector('#dv-one-says').textContent), null, T); const words = await page.innerText('#dv-side'); assert.doesNotMatch(words, /call stack/i); await v.context.close()
++    })
++    test('one file, or none: "Look again" is there too', async () => {
++        for (const files of [[file(2)], []]) { const { v, page } = await visit({ files }); await agree(page, '#dv-sign-in'); await page.waitForFunction(() => /\d|One|nothing/.test(document.querySelector('#dv-count').textContent), null, T); assert.ok(await page.isVisible('#dv-again'), `${files.length}`); await v.context.close() }
++    })
+ })
