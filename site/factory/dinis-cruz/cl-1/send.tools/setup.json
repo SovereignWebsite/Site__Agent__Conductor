@@ -212,5 +212,13 @@
     "abp": "Site__Agent__Maestro f80d42a, conditions TL1 to TL5, none blocking",
     "security_accountant": "Site__Agent__Maestro fca7c0e, T1 to T6 and A1 to A3, none blocking",
     "answered": "2026-12-29T15:24Z"
+  },
+  "lane_confirmed": {
+    "words": "I confirm all eight",
+    "where": "cl-1.maestro@dinis's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+    "when": "2026-12-31T11:26:32Z",
+    "event": "f8ad78ee-e58e-45cb-b7f3-ffd965f5f696",
+    "seen": "read at source by this session with get_event, 31 Dec 2026. The question that it answers is as cl-1.maestro reports it in the licence",
+    "means": "the lane only: a release, spending and writing to people each still need the word of Dinis"
   }
 }
