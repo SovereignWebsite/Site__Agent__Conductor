@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:10Z
+- **Dinis: "Yes to both"** (12:03:08Z, event 77037f91-5e30-47be-9853-202cdd978c5d): push 0078 and rehearse the deploy; Ask Send 0008, 0011, 0012 into v0.2.74.
+- **The rehearsal is green** (run 52961303583): the live build is in, nine builds added, nothing published.
+- **send-274-join a73992f0** holds all of v0.2.74 but the panel: 0010, 0078, the menu b047425f, 0011, 0012, 0008, 0081, 0082. Left: the head of send-274-panel (cl-1.send.dev), security's last look, cl-1.send.qa, the full run, the release (the yes of 11:18:50Z).
+- **New agents today:** cl-1.send.qa, cl-1.send.feedback, cl-1.send.openrouter (session_018yvwtNoPKLpc4qMu8Vcooo), cl-1.send.issues (session_018yvwtPYf51HteSpfYgvV8d; both 11:52:38Z, event d441a12b), cl-1.send.billing (session_018yvwtMNPdbC4oWmXmdeFjW; 12:03:32Z, event 1796243e).
+- **v0.2.75, handed in with security's yes or on the way:** besides the list below: send-design-275 e2641d11, cl-1.send.skill 227699db, 6ee7ec6a, d88203de, Ask Send 0013 (18095247) and 0014 (fdd64e69, only with ask.send v0.1.4), 0077, 0079, 0080; four lost pieces (#538, #683, #713, #303).
+
 ## 2026-12-31 11:53Z
 - **cl-1.send.feedback (session_018yvwtPekBiVLhFwziemrVx) owns the lane and all code of its UX,** on the word of Dinis (event 65469283, cl-1.maestro's session). One common lane, each message closed for the agent it names (event 0dc38883, my session). The plan is on #963, security said yes to version 2.
 - **v0.2.74 waits for** send-274-panel (cl-1.send.dev, about 13:50Z: two faults of the history, and the missing key in "Send it to (name)"), and for the yes of Dinis to push 0078 and rehearse the deploy (stopped by auto mode; it stands applied, not committed, in work/r77). Ready to join: the menu b047425f (security yes), 0081 (tests only).
