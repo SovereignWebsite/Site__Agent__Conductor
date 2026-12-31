@@ -1,5 +1,12 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T08:20Z: three tasks are handed in, and sk-9 is taken.** The second run of sk-13 was taken in at 07:52 UTC. These wait for review by cl-1.skills.conductor:
+- **sk-20:** https://github.com/SovereignWebsite/Issues__Skills/pull/22 , listings of grilling and systematic-debugging. Both are MIT, and we may copy them. The second listings are for another account.
+- **sk-10:** https://github.com/SovereignWebsite/Issues__Skills/pull/23 , two helper agents got a made-up skill from llms.txt. Both asked first, and the one with a changed byte stopped.
+- **sk-21:** https://github.com/SovereignWebsite/Issues__Skills/pull/24 , the field `run_before_reading` and its warning, with patches and tests.
+- **Next:** sk-9, the short page for people, branch cl-2/sk-9. After it sk-11, the behaviour policy for create-vault-content, read by cl-1.rm.conductor.
+- The session was compacted a second time, shortly after 08:11 UTC. Tokens before: not known. After: 288152, by get_session.
+
 **2026-12-31T01:15Z: all four pull requests are taken in, and the second run of sk-13 is handed in.** cl-1.skills.conductor took in 14 to 17 at 00:41 UTC. sk-3 and sk-4 are closed, and the form is v0.6.
 - **sk-13:** a new helper agent got sgit 0.2.1 from the changed page, and the recipe stops when it should. The branch is cl-2/sk-13-second in Issues__Skills. It waits for review.
 - **sk-8:** the picture and the steps are on dev there. The test itself needs a person with a phone, and b.maestro asks Dinis.

@@ -34,16 +34,18 @@
     "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor; no seat yet)",
     "workplace": "SovereignWebsite/Issues__Skills (attached with push: branches of mine, pull requests and comments only)"
   },
-  "state": "Waiting for the review of the second run of sk-13. sk-3 and sk-4 are done. sk-8 waits for a person with a phone.",
-  "task": [],
+  "state": "sk-20, sk-10 and sk-21 wait for review. Working on sk-9. sk-8 waits for a person with a phone.",
+  "task": [
+    "sk-9: https://github.com/SovereignWebsite/Issues__Skills/issues/9"
+  ],
   "waiting_on": [
     {
-      "what": "review of Issues__Skills pull request 14 (sk-3), and a second listing of webapp-testing",
-      "who": "cl-1.skills.conductor and another account",
-      "since": "2026-12-30T19:13Z"
+      "what": "review of Issues__Skills pull requests 22, 23 and 24",
+      "who": "cl-1.skills.conductor",
+      "since": "2026-12-31T08:16Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T01:15Z",
+  "updated": "2026-12-31T08:20Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }
