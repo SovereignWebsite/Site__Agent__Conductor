@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
+Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
 ## 2026-12-31T15:42Z
 - **Dinis: "Yes built it all, since at the moment we don't have a lot of active users and we can experiment here"** (this session, about 15:37Z), to my question if I may build the first version.
