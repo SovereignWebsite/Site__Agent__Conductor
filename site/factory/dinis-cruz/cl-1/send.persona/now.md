@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
+Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
+
+## 2026-12-31T13:40Z
+- **Licence amended** (cc30af6): repositories are never mine to create, delete, rename or change, by any route.
+- **v0.2.75** has 0001 and 0002; 0003 (yes from security) comes with v0.2.76.
+- **The first visit:** both forms are drawn by cl-1.send.design (1064). Dinis is asked which one is the default. Until then only the form that asks may go out (cl-1.send.conductor).
+- **To try for 1063** with three made-up people: the name filled in, or an empty field "What do they call you?". If one sends the made-up name without noticing, the empty one.
 
 ## 2026-12-31T13:32Z
 - **v0.2.75:** cl-1.security.semgrep says yes to 0001 and 0002 (13:24Z). It took a test for granted that was not there, so 0003 adds it, a test only: the line about the backup against what the file of a persona really holds.

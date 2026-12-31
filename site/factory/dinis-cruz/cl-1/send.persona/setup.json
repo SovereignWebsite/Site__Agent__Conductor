@@ -75,9 +75,9 @@
  },
  "licence": {
   "file": "licence/licence.json",
-  "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 0181a95",
-  "commit": "0181a95",
-  "state": "licensed with conditions, issued 2026-12-31T13:15Z"
+  "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 cc30af6",
+  "commit": "cc30af6",
+  "state": "licensed with conditions, issued 2026-12-31T13:15Z, amended with the Repositories condition (cc30af6)"
  },
  "credentials_used": {
   "used": [
@@ -89,7 +89,7 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-31T13:29Z",
+ "updated_at": "2026-12-31T13:40Z",
  "reviews": {
   "jml": "pass at d90ef74, no conditions (Site__Agent__JML 9176d5f)",
   "accountant": "conditions, C2 only (Site__Agent__Accountant 7758d05); repaired in budget"
