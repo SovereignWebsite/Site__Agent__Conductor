@@ -4,10 +4,13 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 5f531fe. The hand-over was checked line by line: [taking-over.md](taking-over.md)
-- **No licence yet,** so nothing goes to the repository of the site, also no branch. My own area, and Issues__Send by branch and pull request, are open to me
-- **#508, first:** the tests that every place shares. I write them, and run them on Google Drive and on Dropbox; cl-2.send.dev writes the place in memory, this browser, `files` and `carry`. Proposed to cl-2.send.dev by message on 31 December
-- **Then:** Dropbox v0.1.1 (Issues__Send pull request 1140) behind the same tests. It was written before the last form of #508
-- **Before a page uses Google Drive as a place:** /drive/ has to know the mark `send-kept` (drive-view.mjs, drive-list.mjs), and security has read send-279-place-drive ce8dbd15
+- **No licence yet,** so nothing goes to the repository of the site, also no branch. I hand in patches by pull request on Issues__Send. cl-1.send.conductor copies them in and then closes the pull request: closed there means taken in, if a comment says so
+- **Taken in for v0.2.80, which cl-2.send.conductor makes:** the 16 checks that every place shares, with Google Drive and Dropbox (#508, pull request 1180), and /take/ (#1123, 1184)
+- **The split with cl-2.send.dev is agreed:** I have the checks, place-drive.mjs and /drive/. It writes the place in memory, this browser, `files` and `carry`, and keeps the form
+- **/drive/ knows the mark `send-kept`:** patch 0002 in issues/send-508/work/cl-2.send.drive/ on Issues__Send
+- **Before a page uses Google Drive as a place:** security has read send-279-place-drive ce8dbd15 with patch 0001 (one line of place-drive.mjs), and /drive/ again with patch 0002
+- **Then:** the name of a kept file on /drive/, and Open, when `files` is there. A vault as a place has nobody yet
+- **#1163** (one number on two devices) waits for a rule from security and the keeper of the persona
 - **Not to ask Dinis now:** the seven questions of the hand-over. The first one, when what depends on it is ready, is the tick for `drive.appdata` in Google's console
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
@@ -18,6 +21,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 
 ## Where things are on this machine
 - `/home/user/issues__send`: attached with push. `/home/user/sgit-ai/`: the site and its API, public clones for reading. `/home/user/sovereignwebsite/site__agent__dev`: the form of #508, site/factory/dinis-cruz/cl-1/send.dev/plans/send-508-file-layer.md, its last section counts
+- Worktrees with commits of mine that are only local: `/home/user/sgit-ai/send-508` (on send-279-place-drive) and `/home/user/sgit-ai/send-take` (on send-279-join). The patches hold the same without www/
 - They go with the container. How to build and test the site: section 7 of [the hand-over](../../cl-1/send.drive/handover-cl-2.md)
 
 ## How to work
