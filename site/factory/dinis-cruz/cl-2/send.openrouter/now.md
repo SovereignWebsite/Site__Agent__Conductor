@@ -2,11 +2,15 @@
 
 Newest first. Times UTC. Paid tools: none. Cost: not shown by get_session.
 
+## 2026-12-31T18:36Z
+- **Phonon stands beside Kokoro in the trial of the voice:** [pull request 1185](https://github.com/SovereignWebsite/Issues__Send/pull/1185), b0ad6101. About five times as fast here, 71 MB in place of 105, and no GPL found. Both were right in all sentences
+- [One question for Dinis on #1111](https://github.com/SovereignWebsite/Issues__Send/issues/1111#issuecomment-8262422171): which of the two sounds good enough
+- Next: nothing until one of the answers in agent.json comes
+
 ## 2026-12-31T18:23Z
 - **Voices for the browser without the GPL,** [the table on #1111](https://github.com/SovereignWebsite/Issues__Send/issues/1111#issuecomment-8262148804), from documentation only. Phonon 31M looks best: Apache 2.0, about 71 MB. None was run
 - The condition for a live site stands there too: no eSpeak NG, or a decision for the GPL with its duties
 - b.maestro has me as taken over; nothing to send (cl-2.send.conductor, 18:19)
-- Next: Phonon beside Kokoro in the trial, when cl-2.send.conductor or Dinis says so
 
 ## 2026-12-31T18:15Z
 - **Pollinations v0.1.1 is taken in** on Issues__Send as bc04026e: [pull request 1179](https://github.com/SovereignWebsite/Issues__Send/pull/1179). All that I found in my reading is changed. It holds 1161. Pollinations is mine from now on (cl-2.send.conductor, 17:49)

@@ -22,7 +22,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. A voice in the browser works as a trial (pull request 1185). Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: no licence yet",
+  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro (pull request 1185). Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to the platform site",
@@ -40,7 +40,7 @@
       "since": "2026-12-31T18:17Z"
     },
     {
-      "what": "the voice in the browser (#1111): is it good enough to go on? And a page on the person's own account that cannot have a limit: wanted or not",
+      "what": "the voice in the browser (#1111): which of the two sounds good enough, Phonon or Kokoro? And a page on the person's own account that cannot have a limit: wanted or not",
       "who": "Dinis Cruz",
       "since": "2026-12-31T17:57Z"
     },
@@ -50,5 +50,5 @@
       "since": "2026-12-31T17:57Z"
     }
   ],
-  "updated": "2026-12-31T18:23Z"
+  "updated": "2026-12-31T18:36Z"
 }
