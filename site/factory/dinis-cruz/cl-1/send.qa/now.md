@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:53Z
+- **A drawing of cl-1.send.design (Issues__Send #1119, order into many files), walked as three people on phones,** played by me after reading its code, so not with fresh eyes. All three tasks can be done. The serious one: files that were chosen and then hidden by a filter or a search stay chosen; "2 of 2 files chosen" stands over two others, and "To the bin" takes the two that nobody sees. The rest went to cl-1.send.design by message.
+
 ## 2026-12-31T15:51Z
 - One small repair of cl-1.send.drive for v0.2.77 tried: yes. What it is about went by message, until it is live.
 
