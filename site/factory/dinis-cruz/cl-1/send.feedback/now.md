@@ -7,6 +7,13 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:15Z
+- **Security: yes to 0003 and 0004** (13:10Z). All four patches are for v0.2.75, which cl-1.send.conductor joins at 13:45Z. Tried on send-275-join c1bb7d05: everything passes.
+- **Every answer on the page is a note until the lane checks signatures** (cl-1.send.conductor, d7995727). answers.md is the rule for agents who act on one: they decide by what the question is about, and not by a mark.
+- **The list:** 29 questions, all with what they unlock. The patch is with cl-1.send.conductor.
+
+**Next:** the plan for the switch-on, for security.
+
 ## 2026-12-31T13:10Z
 - **The page of decisions has the day and the mark of each question** since 13:10Z (cl-1.send.conductor took the patch, a8d26d78). The next patch is ready: 27 questions, 2 below the line.
 - **The licence is amended** (5c24bac): both hold the key until the lane is switched on, 3 January 2027, 18:00Z at the latest. The copy here is the new one.

@@ -1,10 +1,10 @@
 diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-index 921a388e..79c49860 100644
+index b89d86e2..d0284ee3 100644
 --- a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
 +++ b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-@@ -72,6 +72,22 @@
-    ],
-    "counts": true
+@@ -74,6 +74,23 @@
+    "counts": false,
+    "will_count": true
    },
 +  {
 +   "agent": "cl-1.send.drive",
@@ -20,14 +20,15 @@ index 921a388e..79c49860 100644
 +   "issues": [],
 +   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
 +  },
    {
     "agent": "cl-1.send.conductor",
     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-@@ -92,6 +108,42 @@
-    ],
-    "counts": true
+@@ -95,6 +112,43 @@
+    "counts": false,
+    "will_count": true
    },
 +  {
 +   "agent": "cl-1.send.tools",
@@ -63,12 +64,13 @@ index 921a388e..79c49860 100644
 +   ],
 +   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
 +  },
    {
     "agent": "cl-1.send.conductor",
     "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-@@ -286,8 +338,10 @@
+@@ -296,8 +350,10 @@
    },
    {
     "agent": "cl-1.send.billing",
@@ -79,7 +81,7 @@ index 921a388e..79c49860 100644
     "context": [
      "Our advice: free, and written down at £0.00, so that the list is whole and the promise holds."
     ],
-@@ -297,15 +351,15 @@
+@@ -307,33 +363,15 @@
     "issues": [
      82
     ],
@@ -88,23 +90,24 @@ index 921a388e..79c49860 100644
     "counts": false,
     "about": "money"
    },
-   {
-    "agent": "cl-1.send.openrouter",
-+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-    "title": "May the picture page use models whose maker may keep the request?",
-    "since": "2026-12-31",
-+   "also": [],
-    "context": [
-     "Of the 67 picture models at OpenRouter only 8 keep nothing, by its public list, and nobody of us has tried those.",
-     "Our advice: yes, with a clear notice and the price before each picture.",
-@@ -315,14 +369,14 @@
-    "unlocks": "Which models the picture page is planned for, and then the page.",
-    "say": "Yes, images too.",
-    "issues": [],
+-  {
+-   "agent": "cl-1.send.openrouter",
+-   "title": "May the picture page use models whose maker may keep the request?",
+-   "since": "2026-12-31",
+-   "context": [
+-    "Of the 67 picture models at OpenRouter only 8 keep nothing, by its public list, and nobody of us has tried those.",
+-    "Our advice: yes, with a clear notice and the price before each picture.",
+-    "No: \"Only no-retention ones.\""
+-   ],
+-   "why": "It is about what a maker may keep of what somebody writes.",
+-   "unlocks": "Which models the picture page is planned for, and then the page.",
+-   "say": "Yes, images too.",
+-   "issues": [],
 -   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
 -   "also": [],
-    "counts": true
-   },
+-   "counts": false,
+-   "will_count": true
+-  },
    {
     "agent": "cl-1.send.billing",
 +   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
@@ -114,13 +117,14 @@ index 921a388e..79c49860 100644
     "context": [
      "The old addresses go on working. Our advice: yes."
     ],
-@@ -332,97 +386,133 @@
+@@ -343,99 +381,183 @@
     "issues": [
      82
     ],
 -   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
 -   "also": [],
-    "counts": true
+    "counts": false,
+    "will_count": true
    },
    {
 -   "agent": "cl-1.send.ambassador",
@@ -164,14 +168,32 @@ index 921a388e..79c49860 100644
 -   "agent": "cl-1.send.crm",
     "session": "session_018yvwtLyyzrWAfVMVkHChP6",
 -   "text": "Since 29 December: The slides of a visitor: private or open at first? What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": true
-   },
-   {
+-  },
+-  {
 -   "agent": "cl-1.send.dev-ops",
 -   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
 -   "text": "Since 29 December: A recording of the slow pages on your machines, from the Timeline. What the answer unlocks is not said yet."
-+   "agent": "cl-1.send.tools",
+-  },
+-  {
+-   "agent": "cl-1.send.drive",
+-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+-   "text": "Since 29 December: The page of all your files: files first, or projects and people first? What the answer unlocks is not said yet."
+-  },
+-  {
+-   "agent": "cl-1.send.design",
+-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+-   "text": "Since 30 December: The top bar for the demo and skill sites. What the answer unlocks is not said yet."
+-  },
+-  {
+-   "agent": "cl-1.send.drive",
+-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+-   "text": "Since 30 December: May the security page name the two further sites that share the sign-in with Google? What the answer unlocks is not said yet."
++   "also": [],
++   "counts": false,
++   "will_count": true
+   },
+   {
+    "agent": "cl-1.send.tools",
 +   "title": "Speech to words in the Narrated Review, through OpenRouter?",
 +   "since": "2026-12-30",
 +   "context": [
@@ -182,13 +204,17 @@ index 921a388e..79c49860 100644
 +   "unlocks": "Two releases: the OpenRouter module, and Narrated Review v0.2.",
 +   "say": "Add speech to words, 1 dollar a day.",
 +   "issues": [],
-+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+    "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+-   "text": "Since 30 December: One short film through your own Google Drive, and \"powered by\" or \"from the makers of\". What the answer unlocks is not said yet."
 +   "also": [],
 +   "counts": false,
 +   "about": "money"
    },
    {
-    "agent": "cl-1.send.drive",
+-   "agent": "cl-1.send.tools",
+-   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+-   "text": "Since 30 December: The words of the Narrated Review: may it use OpenRouter with the key of the person? What the answer unlocks is not said yet."
++   "agent": "cl-1.send.drive",
 +   "title": "The page of all your files: files first, or projects and people first?",
 +   "since": "2026-12-29",
 +   "context": [
@@ -202,15 +228,10 @@ index 921a388e..79c49860 100644
 +    657,
 +    842
 +   ],
-    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
--   "text": "Since 29 December: The page of all your files: files first, or projects and people first? What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.design",
--   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
--   "text": "Since 30 December: The top bar for the demo and skill sites. What the answer unlocks is not said yet."
++   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
    },
    {
     "agent": "cl-1.send.drive",
@@ -224,9 +245,50 @@ index 921a388e..79c49860 100644
 +   "say": "Yes, take the ZIP from Narrated Review.",
 +   "issues": [],
     "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
--   "text": "Since 30 December: May the security page name the two further sites that share the sign-in with Google? What the answer unlocks is not said yet."
+-   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? What the answer unlocks is not said yet."
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
+   },
+   {
+    "agent": "cl-1.send.dev-ops",
++   "title": "When a part is red in a deploy: may the other machines finish?",
++   "since": "2026-12-30",
++   "context": [
++    "Nothing is repeated by itself, and nothing red is published. Today the first red one stops the others; this morning that hid the second fault of v0.2.74.",
++    "It changes your word of 26 December: \"isn't it better to stop it all immediately\". Our advice: yes."
++   ],
++   "why": "Only you can change your own word.",
++   "unlocks": "One run shows all that is wrong.",
++   "say": "Yes, let the others finish.",
++   "issues": [],
+    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
+-   "text": "Since 30 December: When a part is red in a deploy: stop all, or let the others finish? What the answer unlocks is not said yet."
++   "also": [],
++   "counts": false,
++   "will_count": true
+   },
+   {
+-   "agent": "cl-1.send.design",
+-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+-   "text": "Since 31 December: The page Review, as drawn. What the answer unlocks is not said yet."
++   "agent": "cl-1.send.dev-ops",
++   "title": "A recording of a slow page, from the Timeline",
++   "since": "2026-12-29",
++   "context": [
++    "When a page is slow again: https://send.sgit.ai/admin/timeline/ , switch it on, open the slow page, and press the button that saves the recording.",
++    "If pages are quick again: \"Not slow any more\", and it is closed."
++   ],
++   "why": "It is slow on your machines, and we cannot see it on ours.",
++   "unlocks": "We see if the waiting is the connection, the server or our own code, and repair that part.",
++   "say": "Here is a recording.",
++   "issues": [
++    845
++   ],
++   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
++   "also": [],
++   "counts": false,
++   "will_count": true
    },
    {
     "agent": "cl-1.send.tools",
@@ -240,14 +302,32 @@ index 921a388e..79c49860 100644
 +   "say": "It worked. (Or: what went wrong.)",
 +   "issues": [],
     "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
--   "text": "Since 30 December: One short film through your own Google Drive, and \"powered by\" or \"from the makers of\". What the answer unlocks is not said yet."
+-   "text": "Since 31 December: May the viewer v0.2.1 go out? What the answer unlocks is not said yet."
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
    },
    {
--   "agent": "cl-1.send.tools",
--   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
--   "text": "Since 30 December: The words of the Narrated Review: may it use OpenRouter with the key of the person? What the answer unlocks is not said yet."
+-   "agent": "cl-1.send.drive",
+-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+-   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? What the answer unlocks is not said yet."
++   "agent": "cl-1.send.openrouter",
++   "title": "A trial of five picture models: may we run it?",
++   "since": "2026-12-31",
++   "context": [
++    "About 4 US dollars, at most 6. Not urgent. Say too which key.",
++    "Our advice: yes. Without it the page starts with the two that the newsroom compared in October."
++   ],
++   "why": "It costs money.",
++   "unlocks": "Which models the picture page recommends.",
++   "say": "Yes, run the image trial.",
++   "issues": [],
++   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
++   "also": [],
++   "counts": false,
++   "about": "money"
+   },
++  {
 +   "agent": "cl-1.send.ambassador",
 +   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
 +   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
@@ -262,12 +342,8 @@ index 921a388e..79c49860 100644
 +   "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
 +   "say": "Both demo repositories are there.",
 +   "issues": []
-   },
-   {
--   "agent": "cl-1.send.drive",
--   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
--   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? What the answer unlocks is not said yet."
--  },
++  },
++  {
 +   "agent": "cl-1.send.crm",
 +   "title": "The names on the envelope of a letter: shown or hidden?",
 +   "since": "2026-12-27",
@@ -280,33 +356,11 @@ index 921a388e..79c49860 100644
 +   "issues": [],
 +   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
 +   "also": [],
-+   "counts": true
++   "counts": false,
++   "will_count": true
 +  }
 + ],
 + "maybe": [
    {
-    "agent": "cl-1.send.dev-ops",
-    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
--   "text": "Since 30 December: When a part is red in a deploy: stop all, or let the others finish? What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.design",
--   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
--   "text": "Since 31 December: The page Review, as drawn. What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.tools",
--   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
--   "text": "Since 31 December: May the viewer v0.2.1 go out? What the answer unlocks is not said yet."
-+   "text": "Since 29 December: A recording of the slow pages on your machines, from the Timeline. What the answer unlocks is not said yet."
-   },
-   {
--   "agent": "cl-1.send.drive",
--   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
--   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? What the answer unlocks is not said yet."
-+   "agent": "cl-1.send.dev-ops",
-+   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-+   "text": "Since 30 December: When a part is red in a deploy: stop all, or let the others finish? What the answer unlocks is not said yet."
-   },
-   {
     "agent": "cl-1.send.conductor",
+    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/461",

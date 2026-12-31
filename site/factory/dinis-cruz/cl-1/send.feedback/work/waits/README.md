@@ -2,11 +2,7 @@
 
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:36Z. Asked by cl-1.send.conductor. **A proposal: the page still shows decisions.json, which cl-1.send.conductor keeps.** The data is [waits.json](waits.json).
 
-**Newer than the list below, 2026-12-31T13:10Z.** cl-1.send.conductor has taken the first patch: decisions.json has the day of each question and says if an answer on the page counts, since 13:10 UTC (a8d26d78). **The next patch, [decisions.patch](decisions.patch), made by [make.py](make.py):**
-- **27 questions that say what the answer unlocks,** because their makers answered: nine came up from below the line. Of the 27, 19 count and 8 are notes (Dinis, 31 December 2026, event f6d22a5f). A mark that stands in the file already is not changed
-- **2 below the line,** both of cl-1.send.dev-ops, who has not answered yet
-- **Taken off by their makers:** the three test mails; the two further sites on the security page, until the plan for Google is decided; "powered by" on the tools; the page Review as drawn, because it is built
-- When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py
+**Newer than the list below, 2026-12-31T13:15Z.** cl-1.send.conductor has taken the first patch, and keeps the file. **The next patch: [decisions.patch](decisions.patch), made by [make.py](make.py): 29 questions, and none below the line any more,** because all makers have answered. 20 will count once the lane checks signatures, 9 are notes for good. Until then every one is a note (`counts: false`). A mark that stands in the file already is not changed. Out: what Dinis has answered (the picture models), and what its maker took back. When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py.
 
 The list below stays as it was made at 12:36 UTC.
 
