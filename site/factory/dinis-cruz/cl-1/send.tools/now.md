@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:16Z
+- **Compacted** at about 782,000 of 1,000,000 tokens (get_session). The number after it is not known yet. Restart, now, setup and role are read again.
+
 ## 2026-12-31T12:15Z
 - **The five patches for v0.2.75 are handed in** (work/0003 to 0007, on send-274-join 83606e75, tree b3fd918e). The long round of tests is green. The form of a login (#538) is on the issue, for security, before any code.
 
