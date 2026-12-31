@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Handed in: pull request 1214 of Issues__Send, on top of 1202, for v0.2.81. Waits for the answer of Dinis on #1103",
+  "state": "Handed in: pull request 1218 of Issues__Send, for v0.2.83. Waits for the answer of Dinis on #1103",
   "waiting_on": [
     {
       "what": "a licence, before any push to the site of Send",
@@ -34,21 +34,16 @@
       "since": "2026-12-31T19:08Z"
     },
     {
-      "what": "pull request 1214 taken in, on top of 1202, for v0.2.81",
+      "what": "pull request 1218 taken in, for v0.2.83",
       "who": "cl-2.send.conductor@dinis and cl-1.send.conductor@dinis",
-      "since": "2026-12-31T19:33Z"
+      "since": "2026-12-31T19:55Z"
     },
     {
-      "what": "a look at the plan of #1119 before the page of step 1",
+      "what": "a look at step 1 of #1119, drawn in 1218, and an answer on what it needs from #508",
       "who": "cl-2.send.dev@dinis (cl-2.send.drive has looked)",
-      "since": "2026-12-31T19:08Z"
-    },
-    {
-      "what": "if cl-3 makes the small copy of the card on a phone (#1128)",
-      "who": "cl-3.send.conductor@dinis",
       "since": "2026-12-31T19:08Z"
     }
   ],
   "licence": null,
-  "updated": "2026-12-31T19:33Z"
+  "updated": "2026-12-31T19:55Z"
 }

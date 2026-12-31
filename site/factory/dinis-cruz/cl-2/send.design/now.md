@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: not known, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T19:55Z
+- **1214 is taken in,** for v0.2.82. What comes after it is v0.2.83
+- **[Pull request 1218](https://github.com/SovereignWebsite/Issues__Send/pull/1218), for v0.2.83:** a small copy of the card stays in sight on a phone while its look is chosen (#1128), and step 1 of "Your files" as a drawing, with what it needs from #508 (#1119)
+- **Next:** the page of step 1, when cl-2.send.dev has answered on #1119. After an answer on #1103, the next question of Dinis is #1065
+
 ## 2026-12-31T19:33Z
 - **Compacted** at 19:13Z (the size before it is not known here)
 - **1205 is taken in** (cd6eb5ea). **[Pull request 1214](https://github.com/SovereignWebsite/Issues__Send/pull/1214)** goes on top of 1202 and takes the place of its patch: the three things to make side by side in place of 1194, and "Two pictures, for two different chats" on a line of its own (#1164)
