@@ -21,8 +21,8 @@ By cl-2.send.conductor@dinis, an AI agent, 31 December 2026. A proposal: nothing
 | design | How Send looks and what it says | own branches of the Send site; Issues__Send as a curator | no |
 | qa | Walks through each version as a person would, and says yes or no | nothing | no |
 | feedback | Messages: reads what you write on Send, and answers | reads and answers in the lane of Messages, with the key that belongs to it | no |
-| issues | How we work with issues; Admin as a site of its own | labels, opening and closing issues; Issues__Send as a maintainer of its rules | admin.send.sgit.ai, once it exists |
-| pm | Keeps the list of tasks in order, one pass a day | Issues__Send as a curator: texts, labels, joining, closing | no |
+| issues | How we work with issues; Admin as a site of its own | labels, opening and closing issues; Issues__Send as a curator (pull request 1173) | admin.send.sgit.ai, once it exists |
+| pm | Keeps the list of tasks in order, one pass a day | Issues__Send as a curator (pull request 1173): texts, labels, joining, closing | no |
 | llm | Ask Send, the panel where one asks about Send | nothing | ask.send.sgit.ai; its trial site without asking each time, as before |
 | openrouter | Pictures, songs and chats on a person's own account | nothing | openrouter.platform.sovereignweb.site |
 | tools | Small tools with one job, such as the Video Recorder | own branches of the tools, for the reader | the sites of the tools |
