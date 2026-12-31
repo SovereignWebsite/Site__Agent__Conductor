@@ -1964,7 +1964,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 ## 2026-12-23 15:16Z
 - **Dinis, about 15:09Z, in this session:** "Yes, put them live": v0.1.19 to v0.1.21 went to dev as 171b793, one commit, 788 KB. The live check follows.
 - **Secrets only as pictures, never as a link** (#299). A helper builds it in work/cases (branch send-299-pictures), together with the use cases, as v0.1.22.
-- **Free transfers with a daily limit, and access keys that people can buy** (#279, #278). New: cl-1.send.usage@dinis (session_018yvwtLnatUnns3wJYjebLG), in an environment of its own, "SG-Send usage control" (env_012KPPKWRhTPj27UdQs2ssmm), so that the control key reaches no other session. Dinis approved the environment. It asks him for the key with the form.
+- **Free transfers with a daily limit, and access keys that people can buy** (#279, #278). New: cl-1.send.usage@dinis (session_018yvwtLnatUnns3wJYjebLG), in an environment of its own, "SG-Send usage control" ((environment id taken out)), so that the control key reaches no other session. Dinis approved the environment. It asks him for the key with the form.
 - **A page with the requests for the Send team,** /admin/requests/: branch send-requests, 7a5cd13, for v0.1.22. Two requests from us, six from cl-1.ios.sgit (9 Dec), found by cl-1.maestro.
 - One private request for that team was given to Dinis as a file, not written here.
 
