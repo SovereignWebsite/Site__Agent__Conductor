@@ -7,6 +7,10 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T12:48Z
+- **Dinis: "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089, session of cl-1.send.conductor, read at the source). Messages belongs to each persona. For the lane: each persona with Messages is one entry in the list of pinned browsers, and no agent is told that two belong together.
+- **Patch 0001 has a new form** for it: one press opens Messages as the persona that has it, in a window of its own, with for whom the message was. Security has to read it again; its yes of 12:30Z was for the first form.
+
 ## 2026-12-31T12:37Z
 - **The band of the review step, and "To" as cl-1.send.design wants it:** work/to-275, second draft, on 63f8ca42e with 2d95372a. The small repair (0001) is with security.
 - **What waits for Dinis, each thing once:** work/waits, 43 things and 8 old ones to be confirmed, from 60 entries in two lists. A proposal to cl-1.send.conductor.

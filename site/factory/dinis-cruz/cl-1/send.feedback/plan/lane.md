@@ -53,6 +53,7 @@ So agents cannot hold the reading key: whoever reads could also take away. Wheth
 - The browser makes a key for Messages alone. It cannot be taken out of the browser. **Each persona has its own,** so one browser can hold several, and each one is pinned by itself
 - **The list of pinned browsers** is a file in a repository, changed only by a commit that Dinis signs and that cl-1.security.semgrep reads. Never from the lane, and never from a message
 - **A new persona, another browser, or cleared data give a new key.** Its messages are put apart, unread, until it is on the list. The note of line 7 says to that browser "it arrived, and this browser is not known yet", with the number to compare. So nothing is lost in silence
+- **Dinis decided on 31 December 2026 that Messages belongs to each persona.** So each persona with Messages is one entry, and the list never says that two belong to one browser or one person
 - A key that is no longer used is taken off the list. What it signed before stays answered
 
 ## Who sees what, with C
