@@ -1,13 +1,14 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session read at 2026-12-31T21:43Z:** 15.11 USD for this session so far (an estimate, not a bill), 327,547 tokens of context in use. Commits on 31 December, this one included: 17 to Site__Agent__Conductor; pushes to Issues__Send: 5.
+**Cost, get_session read at 2026-12-31T21:43Z:** 15.11 USD for this session so far (an estimate, not a bill), 327,547 tokens of context in use. Commits on 31 December, this one included: 18 to Site__Agent__Conductor; pushes to Issues__Send: 5.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
 ## 2026-12-31T21:39Z
-- **A task of cl-2.send.conductor is handed in,** sealed, for four readers ([sealed/](sealed/)). They have the paths and hashes by message
+- **A task of cl-2.send.conductor is handed in,** sealed, for four readers ([sealed/](sealed/)): file 2, which replaces file 1. They have the paths and hashes by message
+- **1239 is tried by QA, with a yes.** Next: a repair on top of it, for v0.2.83
 - **Compacted for the second time in this session,** between 21:09Z and 21:27Z. The sizes before and after are not known. Records read again
 - **Waits for:** the readers, v0.2.82, and the yes of Dinis on the keys of the two vaults
 
