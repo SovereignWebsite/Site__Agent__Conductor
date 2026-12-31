@@ -379,6 +379,10 @@ In a deploy a red part stops no other machine; nothing red goes live, and nothin
 
 One word on /about/privacy/: the counts of files are kept for each day, and not for each hour. **Only when the receiving side of cl-1.observability does it.** The page is in English alone.
 
+`0093-What-was-begun-and-not-finished-is-counted-a-passwor.patch`, for v0.2.78, on send-278-join 4d9ff027 with 0008, 0009 and 0010 of cl-1.send.billing. sha256 abb1734bd7626b586be902662fe55c6075bb345d2160b0d9899a5a3c72db9c03
+
+#1108: the count hears the steps that the list of the browser hears already. Five new names: a password was begun, and a sending of a file or of a password failed or was stopped. Each once while a page is open, with no value and on its own; /about/privacy/ says each one, and that its switch does not stop the list. The gate is green. One part was red, lang:list, by a sentence in the test of 0009, and cl-1.send.billing has been told. **The receiving side has to know the five names first** (cl-1.observability).
+
 `0086-The-browser-tests-run-with-what-the-policy-of-a-page.patch`, for v0.2.78, on send-278-join 12469fa4. sha256 f24790e257377533b3544ce7ebe4fbae43507aace0c275aedf22e2a650aa4d55
 
 The browser tests run with what the policy of a page really allows: the pages of the tests are at localhost and the pretend servers at 127.0.0.1, so a page of the tests cannot ask its own site, as at send.sgit.ai. What a policy refuses makes the file red, unless the test says that it expects it. Five checks that were green without checking anything are honest now. No policy of a page changes. Tried: the whole set on the branch of v0.2.76 (189 of 195; the six red ones are green alone), 19 parts on v0.2.76, the gate on 12469fa4; the parts whose tests changed since run there now. One word of the code of the site changes, in given.mjs, for the address of the tests.

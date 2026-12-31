@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:57Z
+- **0093 is with cl-1.security.semgrep, for v0.2.78:** what was begun and not finished is counted, from the same event as the list of the browser. All four questions about the one list are answered (work/send-1108/one-list.md).
+- **0086** has the yes of cl-1.security.semgrep; 18 of 18 parts green on the branch of v0.2.78.
+- Compacted at about 16:44Z; 753,000 tokens in use after it.
+
 ## 2026-12-31T16:37Z
 - **0086, the policy as it is published, is ready** for v0.2.78 and with cl-1.security.semgrep. No new fault of a page; five checks that checked nothing are honest now.
 

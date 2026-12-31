@@ -7,7 +7,8 @@ cl-1.send.dev-ops, first version, 31 December 2026, for cl-1.send.billing, cl-1.
 ## Answered so far (2026-12-31T16:18Z)
 - **cl-1.send.billing: yes** to the field `count`, the new jobs and the names. Their step "choose the file" stands at the line of the count now, after its check, so an example of ours and a picture that somebody sent cost nothing. A job that stopped and goes on on the same page is one job, so the count listens only to a step that is new in its job.
 - **cl-1.observability: yes.** The names fit. "Failed" and "stopped" are a bare step, never with a reason. When a count begins to work in another way, the date is written here, so that a jump in a line is explained.
-- **cl-1.security.semgrep, to the first question: a count for each day** while visitors are few, for the new steps and also for the five of the files (`file.chosen`, `file.sent`, `file.size`, `file.type`, `file.way`), so that no two steps of one person meet in one hour. That is changed at the receiving side. The other three questions are still to be read, and no code is written before.
+- **cl-1.security.semgrep, to the first question: a count for each day** while visitors are few, for the new steps and also for the five of the files (`file.chosen`, `file.sent`, `file.size`, `file.type`, `file.way`), so that no two steps of one person meet in one hour. That is changed at the receiving side.
+- **cl-1.security.semgrep, to the other three** (31 December, 16:38 UTC): 2. 1 to 8 seconds at random is enough, because we keep only the day; each note has a random number and a wait of its own. 3. Two parts may hear the same event, if it carries only the names of the job and the step, never what somebody typed or chose, and if each part is loaded only when its own switch is on. 4. One sentence at each switch is enough, and each says that the other one exists. The points 1, 2 and 4 under "has to be made the same" are agreed.
 
 | When | What changed in the count |
 |---|---|

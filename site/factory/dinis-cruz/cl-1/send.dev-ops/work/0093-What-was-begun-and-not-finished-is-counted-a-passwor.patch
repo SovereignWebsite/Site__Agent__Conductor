@@ -1,0 +1,270 @@
+From f5dce345cc7e1e7de3dec0ceb67635e5964e511e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:56:22 +0000
+Subject: [PATCH] What was begun and not finished is counted: a password that
+ somebody types, a sending that failed or was stopped (Issues__Send #1108)
+
+The count hears the steps that the list of the browser hears already, from the event send-job, and the two never meet: assets/obs/jobs.mjs counts, assets/usage/log.mjs writes the list. Five new names, each once while a page is open, with no value, no visitor and no visit, after a wait at random of its own. Loaded at the first step, and only where the counting is on. /about/privacy/ says each name, and that its switch does not stop the list.
+
+Goes on after 0008, 0009 and 0010 of cl-1.send.billing.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs                      |  4 ++--
+ tests/parts.json                       |  1 +
+ tests/test_cases.mjs                   |  2 +-
+ tests/test_files_count.mjs             |  2 +-
+ tests/test_home.mjs                    |  4 ++--
+ tests/test_jobs.mjs                    | 33 ++++++++++++++++++++++++++
+ tools/sitekit.py                       |  4 ++--
+ website/assets/app/files-count.js      |  3 ++-
+ website/assets/nav.js                  |  2 ++
+ website/assets/obs/jobs.mjs            | 13 ++++++++++
+ website/data/features.json             |  1 +
+ website/lang/pt/every-persona.json     |  2 +-
+ website/pages/about/privacy/index.html | 13 +++++++---
+ 13 files changed, 71 insertions(+), 13 deletions(-)
+ create mode 100644 tests/test_jobs.mjs
+ create mode 100644 website/assets/obs/jobs.mjs
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 769bd02db..5cfa52f47 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -219,8 +219,8 @@ export async function countSteps(context) {
+     await context.route('**/assets/obs/count.js', r => r.fulfill({ contentType: 'text/javascript', body }))
+     // the five file counts of #853 and #1108 (app/files-count.js): the same list, at once and in their order, instead of SGObs.alone() at random moments
+     const files = (await readFile(path.join(CODE, 'app/files-count.js'), 'utf8')).replace('return alone() ? window.SGObs.alone(name, value) : false', 'return (window.__steps ||= []).push(value === undefined ? [name] : [name, value]), true').replace(/export const alone = \(\) => \{[^\n]*\}/, 'export const alone = () => true').replace('setTimeout(() => apart(name, value), WAIT.least + Math.random() * WAIT.spread)', 'apart(name, value)')
+-    const once = files.replace("setTimeout(() => apart('file.chosen'), WAIT.least + Math.random() * WAIT.spread)", "apart('file.chosen')")
+-    if (!files.includes('export const alone = () => true') || once.includes('setTimeout(() => apart')) throw new Error('tests/browser.mjs: files-count.js has changed, and countSteps no longer fits it')
++    const once = files.replace('WAIT = { least: 1000, spread: 7000 }', 'WAIT = { least: 0, spread: 0 }').replace("setTimeout(() => apart('file.chosen'), WAIT.least + Math.random() * WAIT.spread)", "apart('file.chosen')")
++    if (!files.includes('export const alone = () => true') || !once.includes('least: 0') || once.includes('setTimeout(() => apart')) throw new Error('tests/browser.mjs: files-count.js has changed, and countSteps no longer fits it')
+     await context.route('**/assets/app/files-count.js', r => r.fulfill({ contentType: 'text/javascript', body: once }))
+ }
+ /** The steps once there are n of them: the file counts come after the send, with their code. */
+diff --git a/tests/parts.json b/tests/parts.json
+index 6988877df..d91252595 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -193,6 +193,7 @@
+   {"file": "stored", "part": "all", "seconds": 26, "about": "no stored picture and no stored text has an end that is still to come, so that no test runs out in the middle of a release (Issues__Send #534)"},
+   {"file": "files_count", "part": "all", "seconds": 1, "about": "what is counted when files are sent: four events apart, each from a fixed list, each at its own moment; never a name, an ending or a size (Issues__Send #853)"},
+   {"file": "chosen", "part": "all", "seconds": 15, "about": "a file that somebody chooses is counted once while the page is open, also when it is not sent; an example of ours and a picture that somebody sent are not (Issues__Send #1108)"},
++  {"file": "jobs", "part": "all", "seconds": 25, "about": "what was begun and not finished is counted: a password that somebody begins to type, a sending that failed or was stopped; once while a page is open, nothing of it when the counting is paused (Issues__Send #1108)"},
+   {"file": "persona_keys", "part": "all", "seconds": 3, "about": "the keys of a persona made in memory, with nothing stored and nothing sent while they are made (Issues__Send #843)"},
+   {"file": "frame", "part": "all", "seconds": 5, "about": "the bar and the foot of Send for the other sites of Send: the folder that tools/frame.py writes, and frame-put.mjs in made-up sites (Issues__Send #941)"},
+   {"file": "twins_pt", "part": "all", "seconds": 2, "about": "every page in Portuguese has its own text copy beside it, points to it, and stands in /pt/llms.txt (Issues__Send #951)"},
+diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
+index d53486213..2494364f0 100644
+--- a/tests/test_cases.mjs
++++ b/tests/test_cases.mjs
+@@ -503,7 +503,7 @@ test('the home page counts one step for a file and one for a secret, with only a
+     await page.waitForFunction(() => document.querySelector('#send-form').dataset.stage === 'file', null, { timeout: WAIT }); await page.click('#go'); await oldLink(page)
+     assert.deepEqual(await stepsNow(page, 5), [['file.chosen'], ['file.sent'], ['file.size', 'u1m'], ['file.type', 'text'], ['file.way', 'direct']], 'five counts apart (#853, #1108): it was chosen, one file, its size step, its type and its way')
+     await page.click('#again'); await page.fill('#start-text', 'made-up-password-42'); await page.waitForFunction(() => document.querySelector('#send-form').dataset.stage === 'secret'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden) #secret-picture', { timeout: WAIT })
+-    const steps = await stepsNow(page, 6); assert.deepEqual(steps, [...[['file.chosen'], ['file.sent'], ['file.size', 'u1m'], ['file.type', 'text'], ['file.way', 'direct']], ['secret.made']]); assert.ok(!JSON.stringify(steps).includes('made-up'))
++    const steps = await stepsNow(page, 7); assert.deepEqual(steps, [...[['file.chosen'], ['file.sent'], ['file.size', 'u1m'], ['file.type', 'text'], ['file.way', 'direct']], ['pass-a-password.type'], ['secret.made']]); assert.ok(!JSON.stringify(steps).includes('made-up'))
+     await v.context.close()
+ })
+ 
+diff --git a/tests/test_files_count.mjs b/tests/test_files_count.mjs
+index cb0c72182..0d18d5192 100644
+--- a/tests/test_files_count.mjs
++++ b/tests/test_files_count.mjs
+@@ -27,7 +27,7 @@ test('the type is one word of the list, from the kind or the ending; the ending
+     assert.equal(kindOfAll([file('a.jpg'), file('b.png')]), 'image'); assert.equal(kindOfAll([file('a.jpg'), file('b.pdf')]), 'other')
+ })
+ 
+-test('apart() lets only the five names and the words of their lists through', () => {
++test('apart() lets only the names of the list and the words of their lists through', () => {
+     const got = []; globalThis.SGObs = { alone: (n, v) => { got.push([n, v]); return true } }
+     assert.equal(apart('file.sent'), true); assert.equal(apart('file.sent', 'x'), false, 'file.sent has no value')
+     assert.equal(apart('file.size', '4m'), true); assert.equal(apart('file.size', '5000000'), false); assert.equal(apart('file.type', 'pdf'), true); assert.equal(apart('file.type', 'Contract.pdf'), false)
+diff --git a/tests/test_home.mjs b/tests/test_home.mjs
+index 907eb3c76..caa0eafe9 100644
+--- a/tests/test_home.mjs
++++ b/tests/test_home.mjs
+@@ -100,9 +100,9 @@ describe('home: what you give to the home page, and where it sends you', { concu
+             await page.goto(origin + '/'); await page.waitForSelector('#vault-pick option', { state: 'attached', timeout: WAIT }); await page.waitForTimeout(500); assert.ok(!asked.some(u => /live\.mjs/.test(u)), 'not before somebody types'); const state = s => page.waitForSelector(`#live-card[data-state=${s}]`, { timeout: WAIT }), steps = () => page.evaluate(() => window.__steps ?? [])
+             await page.focus('#start-text'); await page.keyboard.type('t'); await page.waitForSelector('#send-form[data-stage=secret]'); await page.keyboard.type('ulip-ladder-42'); await state('ready'); assert.equal(await page.inputValue('#secret-text'), 'tulip-ladder-42'); assert.equal(await page.innerText('#go'), 'Copy the picture'); assert.doesNotMatch(await page.innerText('main'), /made when you press/)
+             const at = s => page.locator(s).boundingBox(), [text, art, go] = [await at('#secret-text'), await at('#live-card'), await at('#go')], where = JSON.stringify({ text, art, go }); if (width > 900) assert.ok(art.x > text.x + text.width && art.y + art.height <= height, where); else assert.ok(art.y > text.y + text.height && go.y > art.y + art.height && go.y + go.height <= height, where)
+-            assert.match(await page.getAttribute('#live-card', 'alt'), /Whoever has this can read it/, 'one picture with its key first (#522 e)'); assert.equal(await page.locator('input[name=who][value=passphrase]').count(), 0, 'no passphrase to send'); assert.match(await page.innerText('#goes'), /Anyone who gets this picture can read it, also after \d+ \w+ \d{4}, when our pages stop opening it\. Send it only where the right person alone will see it\./); assert.ok(await page.locator('#words-line').isHidden()); assert.deepEqual(await steps(), [], 'a draft does not count')
++            assert.match(await page.getAttribute('#live-card', 'alt'), /Whoever has this can read it/, 'one picture with its key first (#522 e)'); assert.equal(await page.locator('input[name=who][value=passphrase]').count(), 0, 'no passphrase to send'); assert.match(await page.innerText('#goes'), /Anyone who gets this picture can read it, also after \d+ \w+ \d{4}, when our pages stop opening it\. Send it only where the right person alone will see it\./); assert.ok(await page.locator('#words-line').isHidden()); assert.deepEqual(await steps(), [['pass-a-password.type']], 'a draft was begun, once (#1108), and is no secret that was made')
+             await page.fill('#secret-text', ''); await state('example'); assert.match(await page.getAttribute('#live-card', 'alt'), /^An example, with no message/); await page.click('#go'); assert.match(await page.innerText('#secret-says'), /Type or paste your secret first/); await page.fill('#secret-text', 'the last text'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden)', { timeout: WAIT })
+-            assert.equal(await page.innerText('#picture-says'), 'Picture copied. Paste it in the chat.'); assert.equal(await page.innerText('#result h2'), 'Now paste it in your chat'); assert.deepEqual(await page.$$eval('.give-steps > li', l => l.map(e => e.className)), ['done', 'now', '']); assert.equal(await page.locator('#result .words').count(), 0); assert.deepEqual(await steps(), [['secret.made']]); if (!await page.isVisible('#save-picture')) await page.click('#step-1 .step-title'); await page.click('#save-picture'); if (!await page.isVisible('#copy-picture')) await page.click('#step-1 .step-title'); await page.click('#copy-picture'); await page.waitForTimeout(200); assert.deepEqual(await steps(), [['secret.made']], 'once')
++            assert.equal(await page.innerText('#picture-says'), 'Picture copied. Paste it in the chat.'); assert.equal(await page.innerText('#result h2'), 'Now paste it in your chat'); assert.deepEqual(await page.$$eval('.give-steps > li', l => l.map(e => e.className)), ['done', 'now', '']); assert.equal(await page.locator('#result .words').count(), 0); assert.deepEqual(await steps(), [['pass-a-password.type'], ['secret.made']]); if (!await page.isVisible('#save-picture')) await page.click('#step-1 .step-title'); await page.click('#save-picture'); if (!await page.isVisible('#copy-picture')) await page.click('#step-1 .step-title'); await page.click('#copy-picture'); await page.waitForTimeout(200); assert.deepEqual(await steps(), [['pass-a-password.type'], ['secret.made']], 'once')
+             const png = (await onClipboard(page)).png, o = await visitor(); await o.page.goto(origin + '/secret/'); await o.page.waitForSelector('#open:not([hidden])', { timeout: WAIT }); await o.page.setInputFiles('#file', { name: 'x.png', mimeType: 'image/png', buffer: png }); await o.page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); assert.equal(await o.page.textContent('#read-text'), 'the last text')
+             assert.ok(!(await page.content()).includes('the last text')); await page.click('#again'); assert.equal(await page.getAttribute('#send-form', 'data-stage'), 'start'); assert.ok(await page.isHidden('#live')); await v.context.close(); await o.context.close()
+         }
+diff --git a/tests/test_jobs.mjs b/tests/test_jobs.mjs
+new file mode 100644
+index 000000000..cbcba03b8
+--- /dev/null
++++ b/tests/test_jobs.mjs
+@@ -0,0 +1,33 @@
++/* test_jobs.mjs (Issues__Send #1108): the steps of a job that are counted (website/assets/obs/jobs.mjs), in Node and in Chromium, with a note book in the place of the counter.
++ *   node --test tests/test_jobs.mjs */
++import { test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { WAIT, start, end, visitor, go, countSteps, asSecret, api } from './browser.mjs'
++
++before(() => start(), { timeout: WAIT }); after(end)
++const steps = page => page.evaluate(() => (window.__steps ?? []).map(s => s.join(':'))), plan = { name: 'plan.txt', mimeType: 'text/plain', buffer: Buffer.from('made up') }
++const until = (page, step) => page.waitForFunction(s => window.__steps?.some(x => x[0] === s), step, { timeout: WAIT })
++async function at(address, options = {}, before = null) { const v = await visitor({ token: true, ...options }); await countSteps(v.context); if (before) await v.context.addInitScript(before); await go(v.page, address); await v.page.waitForLoadState('networkidle'); return v }
++
++test('only a step of the list goes, once, with no value and on its own, never at once; one that failed belongs to the job before it; anything else that the page says goes nowhere', async () => {
++    const was = [globalThis.window, globalThis.SGObs]; globalThis.window = globalThis; const got = []; globalThis.SGObs = { alone: (...a) => { got.push(a.filter(x => x !== undefined).join(':')); return true }, event: () => assert.fail('never event(): it carries the visit') }
++    try {
++        const { heard } = await import('../website/assets/obs/jobs.mjs'), { WAIT: wait } = await import('../website/assets/app/files-count.js'), kept = { ...wait }; Object.assign(wait, { least: 5, spread: 10 })
++        for (const bad of [undefined, null, 'x', [], [null, 'failed'], ['send-a-file'], ['pass-a-password', 'the made-up door code'], ['__proto__', 'type'], ['file', 'sent'], ['file', 'name'], [{}, 'type']]) assert.equal(heard(bad), false, JSON.stringify(bad))
++        assert.equal(heard(['pass-a-password', 'type']), true); assert.equal(heard(['pass-a-password', 'type']), false, 'once'); assert.deepEqual(got, [], 'not at once'); assert.equal(heard([null, 'failed']), true); assert.equal(heard(['send-a-file', 'encrypt']), false, 'not counted'); assert.equal(heard([null, 'failed']), true); assert.equal(heard([null, 'own-key']), false)
++        await new Promise(ok => setTimeout(ok, 60)); assert.deepEqual(got.sort(), ['pass-a-password.failed', 'pass-a-password.type', 'send-a-file.failed']); Object.assign(wait, kept)
++        delete globalThis.SGObs; assert.equal(heard(['send-a-file', 'stopped']), false, 'nothing without alone()')
++    } finally { [globalThis.window, globalThis.SGObs] = was }
++})
++test('a password that somebody begins to type is one note, however long it gets, and has nothing of it', async () => {
++    const v = await at('/send/'), { page } = v; await asSecret(page); assert.ok(!(await steps(page)).includes('pass-a-password.type'), 'nothing before a letter'); await page.locator('#secret-text').pressSequentially('tulip ladder 42'); await until(page, 'pass-a-password.type'); await page.waitForTimeout(500)
++    const all = await steps(page); assert.equal(all.filter(s => s === 'pass-a-password.type').length, 1); assert.ok(!/tulip|ladder|42/.test(JSON.stringify(all))); assert.deepEqual(v.faults, []); await v.context.close()
++})
++test('a file whose sending does not work is one note, also when it does not work twice; and one that is stopped', async () => {
++    const v = await at('/send/', { lost: true }), { page } = v; await v.context.route(api.base + '/api/transfers/**', r => r.abort()); await page.setInputFiles('#file', plan); await page.click('#go:enabled', { timeout: WAIT }); await until(page, 'send-a-file.failed')
++    await page.click('#go:enabled', { timeout: WAIT }); await page.waitForTimeout(1500); assert.deepEqual((await steps(page)).filter(s => /^send-a-file/.test(s)), ['send-a-file.failed']); assert.ok(!(await steps(page)).includes('file.sent')); await v.context.close()
++    const w = await at('/send/', { lost: true }); await w.context.route(api.base + '/api/transfers/**', async r => { await new Promise(ok => setTimeout(ok, 3000)); await r.continue().catch(() => {}) }); await w.page.setInputFiles('#file', plan); await w.page.click('#go:enabled', { timeout: WAIT }); await w.page.click('#send-cancel', { timeout: WAIT }); await until(w.page, 'send-a-file.stopped'); assert.ok(!(await steps(w.page)).includes('send-a-file.failed')); await w.context.close()
++})
++test('where the counting is paused on this device, its code is not even loaded', async () => {
++    const v = await at('/send/', {}, () => { try { localStorage.setItem('sg.obs.off', '1') } catch { /* a frame with no storage */ } }), { page } = v; await asSecret(page); await page.fill('#secret-text', 'made up'); await page.waitForTimeout(1500); assert.ok(!v.sent.some(s => /obs\/jobs\.mjs/.test(s))); assert.ok(!(await steps(page)).includes('pass-a-password.type')); await v.context.close()
++})
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index f7d6a8371..e5ac55887 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -734,7 +734,7 @@ class Site:
+         styles = '/assets/themes.css', f'/assets/designs/{design}.css' if design else '/assets/site.css'
+         counting = ('<script src="/assets/obs/config.js" defer></script>\n<script src="/assets/obs/sg-obs.js" defer></script>\n' if self.counted(page) else
+                     f'<script src="/assets/obs/frame.js" data-count="/count/{self.closed(page)}.htm" data-host="{self.cfg["host"].split("//")[1]}" defer></script>\n' if self.closed(page) else '')
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files chosen and sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files chosen and sent, what was begun and not finished, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         wide = '\n<script src="/assets/wide.js" defer></script>' if re.search(r'<(table|pre)[ >]', body_html) and not page['url'].startswith(('/open/', '/secret/')) else ''          # a table or some code that is wider than the screen, with the keyboard. On those two what they have fits, and tests/test_pages.mjs says when it does not
+@@ -779,7 +779,7 @@ class Site:
+ 
+     def frame(self, page, main, twin):
+         """The top, the main part and the foot of every page that is not a design of its own."""
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files chosen and sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files chosen and sent, what was begun and not finished, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         c, v = self.cfg, self.version
+diff --git a/website/assets/app/files-count.js b/website/assets/app/files-count.js
+index 9d9d2be63..8dc66e9bb 100644
+--- a/website/assets/app/files-count.js
++++ b/website/assets/app/files-count.js
+@@ -8,7 +8,8 @@
+ export const SIZES = ['u1m', '1m', '2m', '4m', '8m', '16m', '32m', '64m', '128m', '256m', '512m', '1g']          // the lower end of a step that doubles; 1g is 1 GB and more
+ export const TYPES = ['image', 'video', 'audio', 'pdf', 'text', 'doc', 'sheet', 'slides', 'archive', 'code', 'other']
+ export const WAYS = ['direct', 'parts', 'drive', 'picture', 'several']
+-export const APART = { 'file.chosen': null, 'file.sent': null, 'file.size': SIZES, 'file.type': TYPES, 'file.way': WAYS }
++export const APART = { 'file.chosen': null, 'file.sent': null, 'file.size': SIZES, 'file.type': TYPES, 'file.way': WAYS,
++    'send-a-file.failed': null, 'send-a-file.stopped': null, 'pass-a-password.type': null, 'pass-a-password.failed': null, 'pass-a-password.stopped': null }          // the steps of a job, a full stop between the two: ../obs/jobs.mjs (#1108)
+ 
+ /** The step of a size that doubles: u1m under 1 MB, then 1m, 2m, 4m … 512m, and 1g from 1 GB on. Never the size itself. */
+ export function sizeStep(bytes) {
+diff --git a/website/assets/nav.js b/website/assets/nav.js
+index dd76a6270..cdca45319 100644
+--- a/website/assets/nav.js
++++ b/website/assets/nav.js
+@@ -109,6 +109,8 @@ record(); addEventListener('storage', record)
+ // what somebody did here, and what it cost: for everybody, unless switched off (#82). Not in a driven browser, nor on the page after a payment
+ try { var usedOn = localStorage.getItem('send.sgit.ai.used-on'); if ((usedOn === 'yes' || usedOn !== 'no' && !navigator.webdriver) && !document.querySelector('script[src$="/credit-back.js"]')) import('/assets/usage/log.mjs').then(function (m) { m.begin() }).catch(function () {}) } catch (e) { /* no storage */ }
+ addEventListener('load', function () { if ((window.SG_OBS_CONFIG || {}).enabled) import('/assets/obs/missing.js').catch(function () {}) })
++// #1108: a step of a job is counted (obs/jobs.mjs), where the counting is on. The list of what this person uses hears the same event below, and the two never meet
++document.addEventListener('send-job', function (e) { try { if (!(window.SG_OBS_CONFIG || {}).enabled || localStorage.getItem('sg.obs.off') === '1') return } catch (x) { /* no storage: nothing is paused */ } var d = e.detail; import('/assets/obs/jobs.mjs').then(function (m) { m.heard(d) }).catch(function () {}) })
+ /* #605, #665: the bar names the persona of this tab (accounts.mjs), and the press opens the menu (app/persona-switch.mjs). */
+ try {
+     var idTab = JSON.parse(sessionStorage.getItem('send.sgit.ai.acct.tab') || 'null'), idChosen = sessionStorage.getItem('send.sgit.ai.acct.chosen') || (sessionStorage.getItem('send.sgit.ai.acct.out') ? null : localStorage.getItem('send.sgit.ai.acct.here'))
+diff --git a/website/assets/obs/jobs.mjs b/website/assets/obs/jobs.mjs
+new file mode 100644
+index 000000000..3888649c4
+--- /dev/null
++++ b/website/assets/obs/jobs.mjs
+@@ -0,0 +1,13 @@
++/* jobs.mjs (Issues__Send #1108): the steps of a job that we count, as "a password was typed" or "a sending failed". The page says each step once, in one place: the event send-job with the job and the step,
++ * both from the catalogue of cl-1.send.billing (../../data/usage-units.json). Two parts of ours may hear it and never meet: ../usage/log.mjs writes the list of this person in this browser, with prices, and nothing
++ * of it leaves; this one counts for everybody. It hears no price and no total, and nothing that was typed or chosen.
++ * Each step goes once while a page is open, with no value, on its own through apart() (no visitor, no visit, a number at random), after a wait at random of its own (cl-1.security.semgrep, 31 December 2026).
++ * The counts of files (file.…) are said by app/files-count.js alone, and never by this event. nav.js loads this at the first step, and only where the counting is on. A name that is not in APART goes nowhere, and /about/privacy/ says each one that is (tools/counted.py). */
++import { APART, WAIT, alone, apart } from '../app/files-count.js'
++const said = new Set(); let job = null
++/** What the page said: [job, step]. A sending that failed or stopped comes with no job, and belongs to the one before. */
++export function heard(detail) {
++    const [j, s] = Array.isArray(detail) ? detail : []; if (typeof j === 'string') job = j
++    const name = `${job}.${s}`; if (name.startsWith('file.') || !Object.hasOwn(APART, name) || said.has(name) || !alone()) return false
++    said.add(name); setTimeout(() => apart(name), WAIT.least + Math.random() * WAIT.spread); return true
++}
+diff --git a/website/data/features.json b/website/data/features.json
+index 18d7f3a15..b137652a7 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -1390,6 +1390,7 @@
+         {"feature": "Admin, since v0.2.61: a question that waits is answered in Messages beside the page, for the agent who asked, and one can write to an agent by name", "status": "trial", "since": "v0.2.61", "counted": "no: it shows only in a browser that is set up for Messages, and there are few of them", "evidence": "`website/assets/app/admin.js`, `website/assets/feedback/page.mjs`, `tests/test_feedback_page.mjs` (Issues__Send #228)"},
+         {"feature": "Your own Send, since v0.2.62: one command builds these pages for an address and a server of your own, and a page says how to run both", "status": "trial", "since": "v0.2.62", "counted": "no: a copy of one's own counts nothing, and we do not hear of it", "evidence": "`tools/own.mjs`, `/use/your-own/`, `tests/test_own.mjs` (Issues__Send #882)"},
+         {"feature": "Review in Admin, since v0.2.75: three workflows step by step on the real pages, with Messages beside each page, and each page in its narrow look while Messages stands beside it", "status": "trial", "since": "v0.2.75", "counted": "no: only the maintainer has it; what is said goes through Messages, and the browser alone keeps which step was answered", "evidence": "`website/data/review.json`, `assets/app/review.mjs`, `assets/feedback/narrow.mjs`, `tests/test_review.mjs` (Issues__Send #1045, #848)"},
++        {"feature": "What was begun and not finished is counted, since v0.2.78: a password that somebody began to type, and a sending that failed or was stopped; once while a page is open, and never why or what", "status": "trial", "since": "v0.2.78", "counted": "pass-a-password.type, send-a-file.failed, send-a-file.stopped, pass-a-password.failed, pass-a-password.stopped", "evidence": "`website/assets/obs/jobs.mjs`, `/about/privacy/`, `tests/test_jobs.mjs` (Issues__Send #1108)"},
+         {"feature": "A file that is chosen is counted, since v0.2.77, also when it is not sent: once while a page is open, and nothing about the file", "status": "trial", "since": "v0.2.77", "counted": "file.chosen", "evidence": "`website/assets/app/files-count.js`, `/about/privacy/`, `tests/test_files_count.mjs`, `tests/test_file.mjs` (Issues__Send #1108)"},
+         {"feature": "When a part of our own code does not load, since v0.2.75: one note says so, and if the page was of the live version or an older one", "status": "trial", "since": "v0.2.75", "counted": "code.missing", "evidence": "`website/assets/obs/missing.js`, `/about/privacy/`, `tests/test_missing.mjs` (Issues__Send #528)"},
+         {"feature": "The timeline in Admin, since v0.2.61: every visit on one line, and each press with what came of it, the slow things first", "status": "trial", "since": "v0.2.61", "counted": "no: it is for whoever builds Send, and it promises that nothing leaves the browser", "evidence": "`website/assets/recorder/`, `tests/test_timeline.mjs` (Issues__Send #655)"}
+diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
+index 2436032d7..7f29bf140 100644
+--- a/website/lang/pt/every-persona.json
++++ b/website/lang/pt/every-persona.json
+@@ -69,7 +69,7 @@
+  "They can read it too.": "Também conseguem lê-lo.",
+  "This is my message: move it": "É a minha mensagem: passá-la para lá",
+  "This makes a new persona, kept in your Google Drive. If one is there already, you choose.": "Isto faz uma persona nova, guardada no teu Google Drive. Se já lá está uma, escolhes tu.",
+- "This site counts page views, six steps, the files chosen and sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos, os ficheiros escolhidos e enviados e quando o seu próprio código não carrega, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
++ "This site counts page views, six steps, the files chosen and sent, what was begun and not finished, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos, os ficheiros escolhidos e enviados, o que foi começado e não acabado, e quando o seu próprio código não carrega, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
+  "Violet": "Violeta",
+  "What is in your Google Drive": "O que está no teu Google Drive",
+  "What you used, and what is left": "O que usaste, e o que resta",
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index 81c0636b3..d9a61dbaf 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -1,6 +1,6 @@
+ ---
+ title: What this site counts
+-description: send.sgit.ai counts page views, six steps, five counts of the files chosen and sent, and when its own code does not load, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
++description: send.sgit.ai counts page views, six steps, five counts of the files chosen and sent, what was begun and not finished, and when its own code does not load, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
+ ---
+ <h1>What this site counts</h1>
+ <p>This site counts how its pages are used, without cookies and without knowing who you are. A random number in this browser joins your visits together. It never counts what you send: not a file, its name, a secret, a link or a key.</p>
+@@ -34,7 +34,14 @@ description: send.sgit.ai counts page views, six steps, five counts of the files
+ <li data-step="file.chosen"><strong>A file was chosen</strong>, once while a page is open, also when you do not send it. Nothing about the file: not its name, its size or its type. An example of ours is not counted, nor a picture that somebody sent you and that you open here.</li>
+ <li data-step="file.sent file.size file.type file.way"><strong>A file was sent</strong>: one note for each file, at most 15 for one send. <strong>The size</strong> of what was sent, all together, as one of twelve steps that double: under 1 MB (<code>u1m</code>), from 1 MB (<code>1m</code>), 2 MB (<code>2m</code>), 4 MB (<code>4m</code>), 8 MB (<code>8m</code>), 16 MB (<code>16m</code>), 32 MB (<code>32m</code>), 64 MB (<code>64m</code>), 128 MB (<code>128m</code>), 256 MB (<code>256m</code>), 512 MB (<code>512m</code>), and 1 GB and more (<code>1g</code>). Never the size itself. <strong>The type</strong>, as one of these words: <code>image</code>, <code>video</code>, <code>audio</code>, <code>pdf</code>, <code>text</code>, <code>doc</code>, <code>sheet</code>, <code>slides</code>, <code>archive</code>, <code>code</code> or <code>other</code>. Your browser works it out from the file, and only the word leaves: never the name, nor its ending. <strong>How it went</strong>, as one of these words: <code>direct</code> (through our server at once), <code>parts</code> (through our server in parts), <code>drive</code> (into your own Google Drive), <code>picture</code> (in a picture) or <code>several</code> (several files together).</li>
+ </ul>
+-<p>We keep these five only as counts for each day, never as notes, and never next to a visitor number. A public page shows any count under 5 as "fewer than 5"; our private vault keeps the exact small counts. Until 29 December 2026 a file that was sent was one step of the notes, with its size in one of five bands; those stay as they were.</p>
++<h2 id="jobs">What was begun and not finished</h2>
++<p>To see where sending is hard, we count five more steps. Each goes on its own in the same way as the notes about files: with no random number of this browser, at its own moment, and once at most while a page is open.</p>
++<ul>
++<li data-step="pass-a-password.type"><strong>A password or a text was begun</strong> in the box for a secret. Never what was typed, or how long it was.</li>
++<li data-step="send-a-file.failed pass-a-password.failed"><strong>A sending did not work</strong>: of a file, or of a password. Never why, and no words of the error.</li>
++<li data-step="send-a-file.stopped pass-a-password.stopped"><strong>Somebody pressed Cancel</strong> while it was on its way: a file, or a password.</li>
++</ul>
++<p>We keep these and the five about files only as counts for each day, never as notes, and never next to a visitor number. A public page shows any count under 5 as "fewer than 5"; our private vault keeps the exact small counts. Until 29 December 2026 a file that was sent was one step of the notes, with its size in one of five bands; those stay as they were.</p>
+ <h2>What is not in the notes</h2>
+ <p>No name, email, account or internet address. A second random number, new each time a page is opened, links the notes of that visit to the page. Your browser does not keep it, but it stays with the notes in our vault. No place, beyond the two letters of a country. No file names, links, keys, tokens or anything you typed.</p>
+ <h2>Where the notes go</h2>
+@@ -66,5 +73,5 @@ description: send.sgit.ai counts page views, six steps, five counts of the files
+ </ul>
+ <h2>See it, or switch it off</h2>
+ <p>To see every note a page has sent, exactly as it was before it was sealed, press <span data-sg-obs-panel></span> (it lists them for that page only and keeps nothing). The notes of the sealed frame of a closed page are not in that list: the frame cannot show anything.</p>
+-<p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this device: <span data-sg-obs-switch></span></p>
++<p>If your browser sends Do Not Track or Global Privacy Control, nothing is sent. You can also pause it on this device: <span data-sg-obs-switch></span> This stops our count, and not the list of what you do here that your own browser keeps. That has a switch of its own, on <a href="/use/credit/">the number at the top</a>.</p>
+ <p><a href="https://github.com/SovereignWebsite/Site__Template__Observability">How it works, and its code</a>.</p>
+-- 
+2.43.0
+

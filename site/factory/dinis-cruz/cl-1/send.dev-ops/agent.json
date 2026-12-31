@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "One list of steps, for the bill of a person and for our count: first version, read by billing, observability and security",
+  "state": "The count of what was begun and not finished is handed in for v0.2.78, from the same steps as the list of what a browser used",
   "waiting_on": [
     {
       "what": "the licence",
@@ -34,7 +34,7 @@
       "since": "2026-12-29T15:21Z"
     }
   ],
-  "updated": "2026-12-31T16:15Z",
+  "updated": "2026-12-31T16:57Z",
   "done": [
     {
       "when": "2026-12-31T13:13Z",
