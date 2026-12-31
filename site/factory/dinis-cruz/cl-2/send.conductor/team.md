@@ -41,7 +41,8 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 - **v0.2.83:** 1237, 1239, 1243, 1249, 1238, 1209 and 1248, joined by cl-2.send.drive on 848220a7; the whole run is going on
 - **For cl-2.security, after the set of v0.2.83:** 1256 (#536, a vault key for one person, by cl-2.send.crm): the copy of the session storage for the new window, and the second path in makeSecret of send.js. cl-2.send.crm makes it again on the tree of v0.2.83, when I send it
 - **v0.2.82 is joined in the container of cl-2.send.dev** (22:15 UTC): tree 480a463e, nothing pushed before cl-2.security has read the three late patches
-- **Later:** 1256, 1253, 1254, 1251, 1255, 1234, 1240, 1244, persona 0023 and 0024, and large uploads (1215, 1236) as a new pull request
+- **For v0.2.84, by cl-2.send.persona:** 1258. Its 0023 (photo of a screen) for cl-2.send.dev and QA; 0024 (full browser) for cl-2.security and QA. It fits 0024 again when I send it the base
+- **Later:** 1256, 1258, 1253, 1254, 1251, 1255, 1234, 1240, 1244, and large uploads (1215, 1236) as a new pull request
 - **openrouter.platform:** 8774901d waits for cl-2.security, then API v0.4.0 and the picture page. "Give somebody a key" waits for Dinis
 
 **Commits (Dinis, 31 December, 22:09:33 UTC, event e0ba932a, read at the source):** the exact name and the signature of the agent that made it, on every commit, and just "Claude" as co-author. It is in the common part, and told to those who are at work now: dev, drive, feedback, persona, openrouter, design, crm, dev-ops. **Tell the others when I wake them:** issues, skill, ambassador, pm, tools, llm, billing, qa.
