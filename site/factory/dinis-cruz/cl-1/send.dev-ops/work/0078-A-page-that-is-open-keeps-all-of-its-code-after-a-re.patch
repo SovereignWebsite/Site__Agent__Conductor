@@ -1,37 +1,96 @@
-From c2eaf644d58c87f14e082b8211ba5d10ab673adb Mon Sep 17 00:00:00 2001
+From 354e76bae7b6e1e8fd1a15b2b45365ffedee5e05 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Thu, 31 Dec 2026 11:12:58 +0000
+Date: Thu, 31 Dec 2026 11:25:23 +0000
 Subject: [PATCH] A page that is open keeps all of its code after a release, by
- itself
+ itself (Issues__Send #528)
 
-A page loads its code from the folder of its build, and some of it only at a press. The build
-before was kept only when somebody ran a command before each release, and from v0.2.64 on
-nobody did: the code of five builds was gone, and Dinis Cruz met it on 31 December 2026.
-
-Now the deploy puts the builds that were live in the last day beside the new one, at least
-five, from the tags of their versions. It asks the live site which build it shows, and
-publishes nothing when that one is missing. After it, each file of each of these builds is
-asked for at the live site. "drop" in tools/release.json takes out a build that has to go.
-
-Issues__Send #528.
+The deploy puts the builds that were live in the last day beside the new one, from the tags
+of their versions, and publishes nothing when the build that is live now is missing. After it,
+every file of every build is asked for at the live site.
+- A tag counts only when its commit is in the history of dev (security).
+- A build with a weakness: its id in tools/dropped.json, and a deploy at once.
+- To repair a broken site, or to go back by force: deploy-pages by hand, with "without_live".
+- deploy-pages by hand on another branch than dev is a rehearsal. It has the right to read, and
+  it tags and publishes nothing.
 
 Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
- .github/workflows/deploy-pages.yml |  14 ++++
+ .github/workflows/deploy-pages.yml |  46 +++++++++++-
+ README.md                          |   6 +-
  tests/parts.json                   |   1 +
- tests/test_open_tabs.mjs           |  42 ++++++++++++
- tools/open_tabs.py                 | 105 +++++++++++++++++++++++++++++
- 4 files changed, 162 insertions(+)
+ tests/test_green.mjs               |   2 +-
+ tests/test_open_tabs.mjs           |  54 ++++++++++++++
+ tools/dropped.json                 |   1 +
+ tools/open_tabs.py                 | 116 +++++++++++++++++++++++++++++
+ 7 files changed, 223 insertions(+), 3 deletions(-)
  create mode 100644 tests/test_open_tabs.mjs
+ create mode 100644 tools/dropped.json
  create mode 100644 tools/open_tabs.py
 
 diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
-index 431470c43..d8263621d 100644
+index 431470c43..c127f572b 100644
 --- a/.github/workflows/deploy-pages.yml
 +++ b/.github/workflows/deploy-pages.yml
-@@ -59,6 +59,12 @@ jobs:
+@@ -12,21 +12,47 @@ on:
+         description: Run all tests, also when exactly these files were tested already
+         type: boolean
+         default: true
++      without_live:
++        description: Publish also when the build that is live now is not in it (to repair a broken site; open pages lose their code)
++        type: boolean
++        default: false
+ permissions:
+   contents: write
+   pages: write
+   id-token: write
+ concurrency:
+-  group: pages
++  group: ${{ github.ref == 'refs/heads/dev' && 'pages' || format('rehearsal-{0}', github.run_id) }}
+   cancel-in-progress: false
+ jobs:
++  # Started by hand on another branch than dev: the steps before publishing, and nothing is tagged or published. It has the right to read, and no other.
++  rehearsal:
++    if: github.ref != 'refs/heads/dev'
++    runs-on: ubuntu-latest
++    timeout-minutes: 10
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++        with:
++          fetch-depth: 0
++          fetch-tags: true
++      - name: The code of the pages that are open now
++        run: python3 tools/open_tabs.py --add --live https://send.sgit.ai --history origin/dev          # the releases are commits of dev, and this branch may not have them
++      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
++        with:
++          name: rehearsal-${{ github.run_attempt }}          # another name than the one that is published, and nothing takes it
++          path: www
++      - name: What of it is at the live site now (this says it, and is no fault)
++        run: python3 tools/open_tabs.py --look https://send.sgit.ai --say
+   gate:
++    if: github.ref == 'refs/heads/dev'
+     uses: ./.github/workflows/ci.yml
+     with:
+       known: ${{ !inputs.full }}          # a push asks. By hand the switch says, and it is on. "[full tests]" in the message of a commit does the same for a push (tools/green.py)
+     permissions:
+       contents: read
+   tag:
++    if: github.ref == 'refs/heads/dev'
+     needs: gate
+     runs-on: ubuntu-latest
+     permissions:
+@@ -52,6 +78,7 @@ jobs:
+             git tag -a "$v" -m "send.sgit.ai $v" -m "$tests" && git push origin "$v"
+           fi
+   deploy:
++    if: github.ref == 'refs/heads/dev'
+     needs: [gate, tag]
+     runs-on: ubuntu-latest
+     environment:
+@@ -59,6 +86,14 @@ jobs:
        url: ${{ steps.deployment.outputs.page_url }}
      steps:
        - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
@@ -40,11 +99,18 @@ index 431470c43..d8263621d 100644
 +          fetch-tags: true
 +      # Whoever has a page open keeps all of its code: the builds that were live in the last day go along, from their tags. Without the one that is live now nothing is published (Issues__Send #528, tools/open_tabs.py)
 +      - name: The code of the pages that are open now
-+        run: python3 tools/open_tabs.py --add --live https://send.sgit.ai
++        env:
++          ANYWAY: ${{ inputs.without_live && '--anyway' || '' }}
++        run: python3 tools/open_tabs.py --add --live https://send.sgit.ai $ANYWAY
        - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b   # v5.0.0
        - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
          with:
-@@ -73,6 +79,9 @@ jobs:
+@@ -69,10 +104,14 @@ jobs:
+         with:
+           artifact_name: github-pages-${{ github.run_attempt }}
+   verify-live:
++    if: github.ref == 'refs/heads/dev'
+     needs: deploy
      runs-on: ubuntu-latest
      steps:
        - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
@@ -54,7 +120,7 @@ index 431470c43..d8263621d 100644
        - name: The live site serves the version
          run: |
            set -euo pipefail
-@@ -83,3 +92,8 @@ jobs:
+@@ -83,3 +122,8 @@ jobs:
              echo "live says $live, waiting for $v"; sleep 20
            done
            echo "::error::the live site never served $v"; exit 1
@@ -63,6 +129,21 @@ index 431470c43..d8263621d 100644
 +          set -euo pipefail
 +          python3 tools/open_tabs.py --add
 +          python3 tools/open_tabs.py --look https://send.sgit.ai
+diff --git a/README.md b/README.md
+index 7c85e4f79..dbd78b971 100644
+--- a/README.md
++++ b/README.md
+@@ -111,5 +111,9 @@ polls the live site for the version. Code Apache-2.0 (see [LICENSE](LICENSE)); c
+ 
+ ## Before a release
+ 
+-1. `python3 tools/versions.py --keep-live`: the folder of the build that is live now (www/r/<id>/) stays in the next one, so that a page that is still open finds its own code. The build stops if a kept folder is missing.
++1. Nothing to do for the pages that are open: the deploy puts the builds that were live in the last day beside the new one, by itself (`tools/open_tabs.py`), and publishes nothing when the live one is missing. `python3 tools/versions.py --keep-live` keeps some in the repository too.
++   - **A build with a weakness:** write its id into the list in `tools/dropped.json`, for example `["0123456789"]`, **and deploy at once**. Before that deploy it stays where it is.
++   - **The live site is broken, or you go back by force:** when the live site does not answer, or shows no build, the deploy goes on. When it stops because the live build is missing, start deploy-pages by hand on dev with `without_live`.
++   - **To go back to an older version:** revert on dev, with a new version number. A tag of a version after that is still in the history, so its tabs keep their code.
++   - **A rehearsal that publishes nothing:** start deploy-pages by hand on any other branch.
+ 2. Look at the CI run of the commit for the warning "api.send.sgit.ai did not answer". The copy of the API is then compared only with the API's repository. Before releasing, compare it with the live site by hand: `curl -s https://send.sgit.ai/api/v0.1.3/manifest.json | cmp - <(curl -s https://api.send.sgit.ai/v0.1.3/manifest.json)` (after the release, or against www/api/v0.1.3/manifest.json before it).
 diff --git a/tests/parts.json b/tests/parts.json
 index 0b7d591b4..751d00dfe 100644
 --- a/tests/parts.json
@@ -75,12 +156,24 @@ index 0b7d591b4..751d00dfe 100644
    {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
    {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
    {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_green.mjs b/tests/test_green.mjs
+index 1b94a2889..d2bb2e57c 100644
+--- a/tests/test_green.mjs
++++ b/tests/test_green.mjs
+@@ -53,6 +53,6 @@ test('the workflows: only the deploy asks, only the tests in the browser can be
+     assert.doesNotMatch(read('tools/green.py'), /headers=\{[^}]*Authorization/, 'the token does not go along to another host')
+ })
+ test('a second try of the deploy publishes what it uploaded itself: both steps name it by the number of the try (run 52828697466)', () => {
+-    const name = 'github-pages-${{ github.run_attempt }}', after = uses => deploy.split(`uses: actions/${uses}@`)[1]?.split(/\n      - |\n  [a-z-]+:\n/)[0] ?? ''
++    const name = 'github-pages-${{ github.run_attempt }}', publishes = deploy.split('\n  deploy:\n')[1], after = uses => publishes.split(`uses: actions/${uses}@`)[1]?.split(/\n      - |\n  [a-z-]+:\n/)[0] ?? ''
+     assert.ok(after('upload-pages-artifact').includes(`\n          name: ${name}`)); assert.ok(after('deploy-pages').includes(`\n          artifact_name: ${name}`))
+ })
 diff --git a/tests/test_open_tabs.mjs b/tests/test_open_tabs.mjs
 new file mode 100644
-index 000000000..5416b600f
+index 000000000..8ec09c306
 --- /dev/null
 +++ b/tests/test_open_tabs.mjs
-@@ -0,0 +1,42 @@
+@@ -0,0 +1,54 @@
 +/* test_open_tabs.mjs: a page that is open keeps its code after a release (tools/open_tabs.py, Issues__Send #528): in a made-up repository with made-up versions, and a server on this machine as the live site.
 + *   node --test tests/test_open_tabs.mjs */
 +import { test, after } from 'node:test'
@@ -108,27 +201,46 @@ index 000000000..5416b600f
 +test('what the repository keeps itself has to be what was live, and a build with a weakness can be dropped', async () => {
 +    put(`www/r/${id(9)}/assets/a.js`, 'a 9'); put(`www/r/${id(9)}/assets/lang/late.mjs`, 'late 9'); git(NOW, 'add', '-A'); git(NOW, 'commit', '-qm', 'kept'); assert.deepEqual((await add())[0], ['v0.0.9', id(9), 'there']); clean()
 +    put(`www/r/${id(9)}/assets/a.js`, 'other'); git(NOW, 'commit', '-qam', 'changed'); assert.match(await add(), /is not what was live as v0\.0\.9/); git(NOW, 'reset', '-q', '--hard', 'HEAD~1'); clean()
-+    put('tools/release.json', JSON.stringify({ keep: [], drop: [id(9), '../../x'] })); assert.deepEqual((await add()).map(r => r[1]), [8, 7, 6, 5, 4].filter(n => n > 4).map(id)); assert.ok(!existsSync(at('www/r', id(9)))); rmSync(at('tools/release.json')); git(NOW, 'reset', '-q', '--hard', 'HEAD~1'); clean()
++    put('tools/dropped.json', JSON.stringify([id(9), '../../x'])); assert.deepEqual((await add()).map(r => r[1]), [8, 7, 6, 5, 4].filter(n => n > 4).map(id)); assert.ok(!existsSync(at('www/r', id(9)))); put('tools/dropped.json', JSON.stringify([id(10)])); assert.match(await add(), /is the build of this release itself/); rmSync(at('tools/dropped.json')); git(NOW, 'reset', '-q', '--hard', 'HEAD~1'); clean()
++})
++test('a tag that is not in the history of what is published does not count, and to go back to an older version is possible', async () => {
++    const was = git(NOW, 'rev-parse', 'HEAD'), n = async more => { const r = await py(`print(json.dumps(o.add(R, N${more ?? ''})))`); assert.ok(r.ok, r.err); return { builds: JSON.parse(r.out.split('\n').at(-1)).map(b => b[1]), out: r.out } }
++    try {
++        git(NOW, 'checkout', '-q', '-b', 'elsewhere', 'v0.0.8'); release(77, 1); git(NOW, 'checkout', '-q', '--detach', was); let r = await n(); assert.ok(!r.builds.includes(id(77))); assert.match(r.out, /::warning::the tag v0\.0\.77 is on a commit that is not in the history of HEAD/); assert.ok((await n(', history="elsewhere"')).builds.includes(id(77)), 'a rehearsal names the history'); clean()
++        rmSync(at('www'), { recursive: true }); git(NOW, 'checkout', '-q', 'v0.0.8', '--', 'www'); put('tools/version.json', JSON.stringify({ version: 'v0.0.11' })); git(NOW, 'add', '-A'); git(NOW, 'commit', '-qm', 'v0.0.8 again, as v0.0.11')
++        r = await n(); assert.ok(r.builds.includes(id(9)), 'whoever has the version open that was taken back keeps its code'); assert.ok(!r.builds.includes(id(8)), 'its own'); assert.ok(existsSync(at('www/r', id(8), 'assets/a.js')))
++    } finally { git(NOW, 'reset', '-q', '--hard'); git(NOW, 'checkout', '-q', '-B', 'main', was); git(NOW, 'tag', '-d', 'v0.0.77'); clean() }
 +})
 +test('without the build that the live site shows nothing is published; after it, each file of each build is asked for at the live site', async () => {
 +    let shows = id(9), gone = '', down = false; const asked = []; const s = http.createServer((q, r) => { const f = q.url.split('?')[0]; asked.push(q.url); if (down) return r.destroy(); if (f === '/send/') return r.end(`<script src="/r/${shows}/assets/a.js">`); r.statusCode = f !== gone && existsSync(at('www', f)) ? 200 : 404; r.end() }).listen(0, '127.0.0.1'); await new Promise(ok => s.on('listening', ok)); const L = `http://127.0.0.1:${s.address().port}`, fast = 'o.time.sleep = lambda s: None\n'
 +    try {
-+        const live = () => py(`${fast}print(json.dumps(o.add(R, N, ${JSON.stringify(L)})))`); let r = await live(); assert.ok(r.ok, r.err); assert.match(r.out, new RegExp(`the live build r/${id(9)} is in`)); shows = id(3); clean(); r = await live(); assert.equal(r.ok, false); assert.match(r.err, new RegExp(`shows the build r/${id(3)}, and it is not in this release`))
++        const live = () => py(`${fast}print(json.dumps(o.add(R, N, ${JSON.stringify(L)})))`); let r = await live(); assert.ok(r.ok, r.err); assert.match(r.out, new RegExp(`the live build r/${id(9)} is in`)); shows = id(3); clean(); r = await live(); assert.equal(r.ok, false); assert.match(r.err, new RegExp(`shows the build r/${id(3)}, and it is not in this release`)); assert.match(r.err, /without_live/)
++        clean(); r = await py(`${fast}print(json.dumps(o.add(R, N, ${JSON.stringify(L)}, anyway=True)))`); assert.ok(r.ok, r.err); assert.match(r.out, /::warning::the live site shows .* published all the same, as asked/)
++        shows = id(9); clean(); put('tools/dropped.json', JSON.stringify([id(9)])); r = await live(); assert.ok(r.ok, r.err); assert.match(r.out, new RegExp(`the live build r/${id(9)} is dropped on purpose`)); assert.ok(!existsSync(at('www/r', id(9)))); rmSync(at('tools/dropped.json'), { force: true })
 +        down = true; clean(); r = await live(); assert.ok(r.ok); assert.match(r.out, /::warning::.*did not say/); down = false
-+        const look = async () => JSON.parse((await py(`${fast}print(json.dumps(o.look(${JSON.stringify(L)}, R)))`)).out); asked.length = 0; assert.deepEqual(await look(), [[], 12]); assert.equal(asked.length, 12); assert.ok(asked.every(u => /\?open-tabs=\d+$/.test(u)))
++        const look = async () => JSON.parse((await py(`${fast}print(json.dumps(o.look(${JSON.stringify(L)}, R)))`)).out); asked.length = 0; assert.deepEqual(await look(), [[], 12]); assert.equal(asked.length, 12); assert.ok(asked.every(u => /\?via=synthetic-checks&open-tabs=\d+$/.test(u)))
 +        gone = `/r/${id(6)}/assets/lang/late.mjs`; asked.length = 0; assert.deepEqual(await look(), [[[gone.slice(1), 404]], 12]); assert.equal(asked.length, 15, 'what is not there is asked for again, and nothing else')
 +    } finally { s.closeAllConnections(); s.close(); clean() }
 +})
-+test('the deploy: it adds them before the upload and asks which build is live, and looks at the live site at the end', () => {
-+    const w = readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8'), [, deploy] = w.split('\n  deploy:\n'), [before, end] = deploy.split('\n  verify-live:\n'), here = t => { const i = before.indexOf(t); assert.ok(i > 0, t); return i }
-+    assert.ok(here('open_tabs.py --add --live https://send.sgit.ai') < here('uses: actions/upload-pages-artifact')); assert.ok(here('fetch-tags: true') < here('open_tabs.py')); assert.ok(end.indexOf('fetch-tags: true') > 0 && end.indexOf('open_tabs.py --add') < end.indexOf('open_tabs.py --look https://send.sgit.ai')); assert.doesNotMatch(w, /open_tabs[^\n]*\|\|/)
++test('the deploy: it adds them before the upload and asks which build is live, and looks at the live site at the end; on another branch than dev it publishes nothing', () => {
++    const w = readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8'), jobs = Object.fromEntries(w.split('\njobs:\n')[1].split(/^(?=  [a-z][a-z-]*:\n)/m).filter(j => /^  [a-z]/.test(j)).map(j => [j.match(/^  ([a-z-]+):/)[1], j])), { deploy, rehearsal } = jobs, end = jobs['verify-live'], here = t => { const i = deploy.indexOf(t); assert.ok(i > 0, t); return i }
++    assert.ok(here('open_tabs.py --add --live https://send.sgit.ai $ANYWAY') < here('uses: actions/upload-pages-artifact')); assert.ok(here('fetch-tags: true') < here('open_tabs.py')); assert.match(deploy, /ANYWAY: \$\{\{ inputs\.without_live && '--anyway' \|\| '' \}\}/); assert.ok(end.indexOf('fetch-tags: true') > 0 && end.indexOf('open_tabs.py --add') < end.indexOf('open_tabs.py --look https://send.sgit.ai\n')); assert.doesNotMatch(w, /open_tabs[^\n]*\|\|/)
++    assert.deepEqual(Object.keys(jobs), ['rehearsal', 'gate', 'tag', 'deploy', 'verify-live']); for (const [name, j] of Object.entries(jobs)) assert.match(j, name === 'rehearsal' ? /^    if: github\.ref != 'refs\/heads\/dev'$/m : /^    if: github\.ref == 'refs\/heads\/dev'$/m, name)
++    assert.match(rehearsal, /permissions:\n      contents: read\n    steps:/); assert.doesNotMatch(rehearsal, /deploy-pages@|git push|git tag|secrets\.|: write|environment:/); assert.match(rehearsal, /name: rehearsal-/); assert.match(rehearsal, /--history origin\/dev/); assert.doesNotMatch(deploy + end, /--history/); assert.match(w, /group: \$\{\{ github\.ref == 'refs\/heads\/dev' && 'pages' \|\|/)
 +})
+diff --git a/tools/dropped.json b/tools/dropped.json
+new file mode 100644
+index 000000000..fe51488c7
+--- /dev/null
++++ b/tools/dropped.json
+@@ -0,0 +1 @@
++[]
 diff --git a/tools/open_tabs.py b/tools/open_tabs.py
 new file mode 100644
-index 000000000..ec127d63b
+index 000000000..3de730fb6
 --- /dev/null
 +++ b/tools/open_tabs.py
-@@ -0,0 +1,105 @@
+@@ -0,0 +1,116 @@
 +#!/usr/bin/env python3
 +"""open_tabs.py: a page that somebody has open keeps all of its code after a release, and nobody has to think of it (Issues__Send #528; on 31 December 2026 the code of five of the last six builds was gone).
 +
@@ -136,11 +248,15 @@ index 000000000..ec127d63b
 +
 +  python3 tools/open_tabs.py --add [--live https://send.sgit.ai]     in the job that publishes, before the upload: puts the folders of the builds that were live in the last DAY into www/r/, at least LEAST and at most
 +                                                                      MOST of them, from the tags of their versions. They are what was tested and live then: nothing is made here, and no file that is there is changed.
-+                                                                      Then it asks the live site which build it shows now. When that one is not in www/, it stops, and nothing is published
-+  python3 tools/open_tabs.py --look https://send.sgit.ai             after it, with the same www/: is every file of every build in www/r/ at the live site?
++                                                                      Then it asks the live site which build it shows now. When that one is not in www/, it stops, and nothing is published.
++                                                                      --anyway: it says so and goes on, to repair a site that is broken, or to go back by force
++  python3 tools/open_tabs.py --look https://send.sgit.ai             after it, with the same www/: is every file of every build in www/r/ at the live site? --say: only says it, for a rehearsal
 +
 +The next build in the repository may keep folders too (tools/versions.py --keep-live). They have to be those of the tag, file for file.
-+A build that has to go at once, for a weakness in it: write its id into "drop" of tools/release.json. Then the tabs that are open lose it, and that is meant.
++A build that has to go at once, for a weakness in it: write its id into the list in tools/dropped.json. Then the tabs that are open lose it, and that is meant, also when
++it is the one that is live. It takes effect at the next deploy, and not before: a weakness needs both, at once.
++A tag counts only when its commit is in the history of what is published, so that every folder came through dev (security, 31 December 2026).
++--history origin/dev: for a rehearsal on a branch that is joined for the next version. Such a branch does not have the commits of the releases, which are made on dev.
 +"""
 +import concurrent.futures
 +import io
@@ -173,14 +289,16 @@ index 000000000..ec127d63b
 +    return out
 +
 +
-+def add(root=ROOT, now=None, live=None):
++def add(root=ROOT, now=None, live=None, anyway=False, history='HEAD'):
 +    """Gives [(version, build, 'added' | 'there')]. SystemExit when something is not as it was."""
 +    here = json.loads((root / 'tools/version.json').read_text(encoding='utf-8'))['version']
 +    tags = [(n, int(t)) for n, t in (l.split() for l in git('for-each-ref', 'refs/tags', '--format=%(refname:strip=2) %(creatordate:unix)', root=root).splitlines()) if TAG.fullmatch(n) and n != here]
-+    drop = json.loads((root / 'tools/release.json').read_text(encoding='utf-8')).get('drop', []) if (root / 'tools/release.json').exists() else []
-+    out, seen = [], set(drop)
++    drop = json.loads((root / 'tools/dropped.json').read_text(encoding='utf-8')) if (root / 'tools/dropped.json').exists() else []
++    own = BUILD.search((root / 'www/send/index.html').read_text(encoding='utf-8'))[1]; out, seen = [], {*drop, own}          # its own build is there: also when it is an older one again
++    if own in drop: raise SystemExit(f'r/{own} is the build of this release itself, and tools/dropped.json says that it has to go')
 +    for build in drop: shutil.rmtree(root / 'www/r' / build, ignore_errors=True) if ID.fullmatch(build) else None
 +    for version in wanted(tags, now or time.time()):
++        if subprocess.run(['git', 'merge-base', '--is-ancestor', f'refs/tags/{version}^{{commit}}', history], cwd=root, capture_output=True).returncode: print(f'::warning::the tag {version} is on a commit that is not in the history of {history}, so its build does not go along'); continue
 +        try: found = BUILD.search(git('show', f'refs/tags/{version}:www/send/index.html', root=root))
 +        except subprocess.CalledProcessError: found = None
 +        if not found or found[1] in seen: continue
@@ -195,7 +313,10 @@ index 000000000..ec127d63b
 +        shown = now_live(live)
 +        if shown is None: print(f'::warning::{live} did not say which build it shows. The builds of the last tags are in')
 +        elif shown in drop: print(f'the live build r/{shown} is dropped on purpose')
-+        elif not (root / 'www/r' / shown).is_dir(): raise SystemExit(f'the live site shows the build r/{shown}, and it is not in this release: every tab that is open would lose its code. It is in no tag of the last {MOST} versions')
++        elif not (root / 'www/r' / shown).is_dir():
++            what = f'the live site shows the build r/{shown}, and it is not in this release: every tab that is open loses its code'
++            if not anyway: raise SystemExit(f'{what}. To publish all the same: start deploy-pages by hand with "without_live"')
++            print(f'::warning::{what}. It is published all the same, as asked')
 +        else: print(f'the live build r/{shown} is in')
 +    return out
 +
@@ -210,7 +331,7 @@ index 000000000..ec127d63b
 +
 +def now_live(site):
 +    for wait in (0, 3, 9):
-+        time.sleep(wait); status, body = get(f'{site}/send/?open-tabs={int(time.time())}'); found = status == 200 and BUILD.search(body.decode('utf-8', 'replace'))
++        time.sleep(wait); status, body = get(f'{site}/send/?via=synthetic-checks&open-tabs={int(time.time())}'); found = status == 200 and BUILD.search(body.decode('utf-8', 'replace'))
 +        if found: return found[1]
 +    return None
 +
@@ -220,17 +341,19 @@ index 000000000..ec127d63b
 +    files = [f.relative_to(root / 'www').as_posix() for b in sorted((root / 'www/r').iterdir()) if ID.fullmatch(b.name) for f in sorted(b.rglob('*')) if f.is_file()]; gone = [(f, None) for f in files]
 +    for wait in waits:
 +        time.sleep(wait if gone else 0); stamp = int(time.time())          # so that no old answer on the way counts
-+        with concurrent.futures.ThreadPoolExecutor(24) as pool: gone = [(f, s) for (f, _), s in zip(gone, pool.map(lambda x: get(f'{site}/{x[0]}?open-tabs={stamp}', 'HEAD')[0], gone)) if s != 200]
++        with concurrent.futures.ThreadPoolExecutor(24) as pool: gone = [(f, s) for (f, _), s in zip(gone, pool.map(lambda x: get(f'{site}/{x[0]}?via=synthetic-checks&open-tabs={stamp}', 'HEAD')[0], gone)) if s != 200]
 +    return gone, len(files)
 +
 +
 +if __name__ == '__main__':
-+    args = sys.argv[1:]
-+    if args[:1] == ['--add'] and args[1:2] in ([], ['--live']):
-+        done = add(live=args[2] if len(args) > 2 else None); print('\n'.join(f'{v}: r/{b}, {what}' for v, b, what in done) or 'no version before this one')
++    args = sys.argv[1:]; i = args.index('--history') if '--history' in args[:-1] else None; history = args[i + 1] if i is not None else 'HEAD'; args = args if i is None else args[:i] + args[i + 2:]
++    anyway, say = '--anyway' in args, '--say' in args; args = [a for a in args if a not in ('--anyway', '--say')]
++    if args[:1] == ['--add'] and args[1:2] in ([], ['--live']) and len(args) in (1, 3):
++        done = add(live=args[2] if len(args) > 2 else None, anyway=anyway, history=history); print('\n'.join(f'{v}: r/{b}, {what}' for v, b, what in done) or 'no version before this one')
 +    elif args[:1] == ['--look'] and len(args) == 2:
-+        gone, asked = look(args[1])
-+        for f, s in gone[:20]: print(f'::error::{args[1]}/{f} says {s or "nothing"}: a page that is open cannot load it')
++        gone, asked = look(args[1], waits=(0,)) if say else look(args[1])
++        for f, s in gone[:20]: print(f'::{"notice" if say else "error"}::{args[1]}/{f} says {s or "nothing"}: a page that is open cannot load it')
++        if say: print(f'{len(gone)} of {asked} files are not there now'); sys.exit(0)
 +        if gone or not asked: sys.exit(f'{len(gone)} of {asked} files of the builds before are not there')
 +        print(f'all {asked} files of {len(list((ROOT / "www/r").iterdir()))} builds are at {args[1]}')
 +    else: sys.exit(__doc__)

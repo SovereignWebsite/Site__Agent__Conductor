@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:31Z
+- **0078, second form:** the condition of cl-1.security.semgrep and the three points of cl-1.send.conductor are in, with a rehearsal at GitHub that publishes nothing. Waits for cl-1.security.semgrep to read this form.
+- **Found on the way:** a branch that is joined for a release does not have the commits of the releases before, so a rehearsal compares the tags with dev.
+- **Next, 0079:** count when code of ours does not load. Being tested.
+- Compacted at about 11:22Z; 737k of 1000k tokens in use after it.
+
 ## 2026-12-31T11:15Z
 - **0078:** whoever has a page open keeps all of its code after a release, by itself (#528). Dinis met the gap this morning. Waits for cl-1.security.semgrep.
 - **Asked cl-1.observability:** how to count code of ours that does not load.
