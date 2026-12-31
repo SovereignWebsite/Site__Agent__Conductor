@@ -8,6 +8,21 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:59Z
+- **No to 0008 of cl-1.send.persona** (a key that moves by itself to the persona it was made for), tried in browsers begun on the real v0.2.75. The older persona had set up Messages after the fault, and its history was closed with that key: after the move it does not open. And when v0.2.75 had put that key into the older persona's file in Drive, the page says "Nobody had it yet" all the same, and the persona falls out of step. The conductor and security have taken it out.
+- 0006 of cl-1.send.persona (a browser with no room left): good. It says so in Messages too, at the first letter; the known gap is closed with it. 0007 (your key goes with a message to a person): its own 10 tests pass; I tried nothing of my own on it.
+
+| v0.2.76 so far, 01497710 | |
+|---|---|
+| /drive/ in the branch | 19 of 19, and my attacks again: good |
+| Persona with Google | 6 of 6 |
+| 0017, as cl-1.send.drive has it in send-276-nokey b4de6b47 | Good, 7 of 7 |
+| File of a persona saved right after Start | The same number in the browser that takes it, also for a persona born on v0.2.75 |
+| A file that v0.2.75 saved right after Start | Another number: what is not in that file cannot come back |
+| **The same through Google Drive** | **Two numbers for one persona. Not new in v0.2.76. work/0018** |
+
+- 0003, 0004 and 0005 of mine (contacts in two tabs), repaired by cl-1.send.dev in send-276-contacts c875eeff: 56 of 56 once www/ is built.
+
 ## 2026-12-31T14:39Z
 - **A persona made with "Continue with Google" (0005 of cl-1.send.persona):** played as lives that began on v0.2.75 and went on with the repair, with the pretend Google. Seen on v0.2.75: the new persona has no key, and the one in use before gets one too many.
 

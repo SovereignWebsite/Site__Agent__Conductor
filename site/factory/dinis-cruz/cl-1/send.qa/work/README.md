@@ -26,6 +26,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0016-one-way-to-repair-it.patch | the same | 78bd2c15964cad02db1cfc960c45058972172ab339c01baeda30cbd41d3853a7 | Only a suggestion for cl-1.send.feedback. It needs a tab of the new version that is open when the old one writes |
 | 0017-A-browser-without-a-key-does-not-write-over-the-one-in-Drive.patch | 9929aec9 with 0005 of cl-1.send.persona; applies to 90db4bda too | 6138e177d71dbeebf9c3decec704854b6c905acbe6fc85929a54883365d0dcd9 | A browser that took a persona while its file in Drive had no key is not offered to write its own over the one in Drive, which has the key now |
 | 0017-one-way-to-repair-it.patch | the same | 92a92a24b1eaff4a57c13bbb4b9ed27725436f05a7cd5a5581a014d5c3d18f00 | Only a suggestion for cl-1.send.persona. Its new sentence is not in Portuguese yet |
+| 0018-A-persona-put-into-Drive-right-after-Start-keeps-one-card.patch | send-276-nokey b4de6b47 | 61f7d38e2b7a349dffecfec42cedce353d94b6f71b935e74487f8466ffa97ba8 | A persona that goes into Drive before a card was given out: the browser that takes it gives out the same card, with the same number to compare |
+| 0018-one-way-to-repair-it.patch | the same | dadd2dcbf15f2ceaa97a425e13327b99cf8b2b189ccedeb68c6ec62ae62ae0d9 | Only a suggestion: wholeKeys() of persona-save.mjs before the first time in Drive |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -76,3 +78,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0016, tried here:** without the repair it fails ("failed" in place of "server"); with it it passes, and the six others for tabs too.
 
 **0017, tried here:** without the repair it fails; with it all of test_lives_drive passes, 7 of 7.
+
+**0018, tried here:** without the repair two numbers for one persona; with it one, and all of test_lives_drive passes.
