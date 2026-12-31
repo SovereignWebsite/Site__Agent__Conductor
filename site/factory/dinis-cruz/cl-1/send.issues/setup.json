@@ -24,6 +24,15 @@
       "when": "2026-12-31T12:05:37Z",
       "event": "591f1cad-301c-4356-a854-ef89730398e9",
       "note": "The lane. It does not answer the question about attaching Issues__Send with push"
+    },
+    "owner_of_issues_send": {
+      "words": "also you are now one of the main owners of that repo",
+      "who": "Dinis Cruz",
+      "where": "this session",
+      "when": "2026-12-31T12:37:16Z",
+      "event": "b4b41240-36dd-4137-94e0-ec7cb3ef3acb",
+      "about": "SovereignWebsite/Issues__Send",
+      "used": "not before the licence is amended and the key is in rules/roles.json"
     }
   },
   "lane": "Owns the issues UX and workflows (Dinis, 31 December 2026): how we work with issues, what one sees of them, and the tool GitHub-Issues-FS. Workflows means the way of working, not CI files. Not which work comes first or the daily pass (cl-1.send.pm), not joining and releases (cl-1.send.conductor), not the feedback lane (cl-1.send.feedback), not the look of a page (cl-1.send.design).",

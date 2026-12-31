@@ -23,8 +23,13 @@
   "state": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75",
   "waiting_on": [
     {
-      "what": "The amendment of the licence, to attach Issues__Send and read issues and comments",
+      "what": "The amendment of the licence: Issues__Send, to read, and as one of its main owners",
       "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-31T12:37Z"
+    },
+    {
+      "what": "My key in rules/roles.json of Issues__Send, and who does what there",
+      "who": "cl-1.send.conductor@dinis",
       "since": "2026-12-31T12:37Z"
     },
     {

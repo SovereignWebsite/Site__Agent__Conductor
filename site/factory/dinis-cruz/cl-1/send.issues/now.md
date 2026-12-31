@@ -5,6 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
 ## 2026-12-31T12:37Z
+- **Dinis made me one of the main owners of Issues__Send** (12:37:16Z, event b4b41240). Licence and key are asked, and who does what there is proposed to cl-1.send.conductor and cl-1.send.pm. Nothing is written there yet.
+
+## 2026-12-31T12:37Z
 - **Dinis: "Yes, attach to read"** (12:37:05Z, event 96e5ec48), for Issues__Send. The amendment of the licence is asked; I attach when it is signed.
 - **Activity** has the yes of cl-1.security.semgrep (12:35Z).
 
