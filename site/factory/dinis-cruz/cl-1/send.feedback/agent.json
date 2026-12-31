@@ -20,20 +20,20 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "\"To\", the step of a review and the watcher are drafts that pass their tests. Waits for the reading key, and for v0.2.74",
-  "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
+  "state": "Has the reading key; the hand-over runs. The patches for v0.2.75 stand on the new base and wait for security",
+  "looks_into_the_lane": "one look so far, 2026-12-31T12:50Z, read only. Regular looks have not begun",
   "waiting_on": [
     {
-      "what": "the closed copy of the reading key: its session was refused the step, and it asks Dinis",
-      "who": "cl-1.send.design@dinis, Dinis Cruz",
-      "since": "2026-12-31T12:25Z"
+      "what": "the reading of both patches and of the program that looks",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T12:58Z"
     },
     {
-      "what": "v0.2.74 joined, with send-design-303 on top, as the base of the final patch",
-      "who": "cl-1.send.conductor@dinis, cl-1.send.design@dinis",
-      "since": "2026-12-31T12:23Z"
+      "what": "how cl-1.send.design goes on reading the messages of today's kind after the 48 hours",
+      "who": "cl-1.maestro@dinis, cl-1.send.conductor@dinis",
+      "since": "2026-12-31T12:58Z"
     }
   ],
-  "updated": "2026-12-31T12:48Z",
+  "updated": "2026-12-31T12:58Z",
   "licence": "licence/licence.json"
 }

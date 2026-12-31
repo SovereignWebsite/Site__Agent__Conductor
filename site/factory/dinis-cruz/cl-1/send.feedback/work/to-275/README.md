@@ -1,12 +1,14 @@
 # "To": a message for one of our agents, and its answer. A draft
 
-cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:48Z, third draft. For #963, #1040 and #1045. **Joined to nothing, tried on no real server, no real key.**
+cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:58Z, fourth draft. For #963, #1040 and #1045. **Joined to nothing, tried on no real server, no real key.**
 
 **Two patches, in this order. The first stands alone:**
 1. [0001-messages-not-in-this-persona.patch](0001-messages-not-in-this-persona.patch), **Messages belongs to each persona** (#848). Dinis, 31 December 2026, 12:31:47 UTC: "To each persona". It also repairs "Write to them" on /admin/agents/, which seemed to do nothing in a persona without Messages
 2. [0002-to-and-the-step-of-a-review.patch](0002-to-and-the-step-of-a-review.patch): "To", the band of a review, and the small program that looks into the lane. It holds also the envelope and the tool of [work/lane-v3](../lane-v3/README.md).
 
-Made on send-274-panel-2 (63f8ca42e) with send-design-303 (2d95372a) joined into it on this machine. www/ is not in it: run `python3 tools/build.py`.
+Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joined into it on this machine, so on v0.2.75 with all of v0.2.74. www/ is not in them: run `python3 tools/build.py`.
+
+**A correction:** the first patch as published at b1377f4a (sha256 9d724a0b10da…) held seven files that belong to the second (the lane and "To"). They did nothing there, but it was not what I had said. Now it holds four files, and it was tried alone on a clean checkout.
 
 ## The first patch: a persona without Messages
 
@@ -44,6 +46,7 @@ A press on a step of /admin/review/ opens its page, with Messages beside it. A b
 - **"You said something" stands on the page Review only once the server has the message**
 - The next step opens its page. Steps on the same page do not load it again, so that what one has begun there stays
 - The agent of the step is chosen, once there is "To"; one can choose another
+- The band stands at the top of the panel, and stays there while the conversation grows. While it is on, the box for answers is one line
 - The step goes along as an id of review.json. A step that is not in it, or is older than an hour, shows no band
 - Steps come from review.json through the build (review-steps.js), because this page may load no data
 
@@ -79,4 +82,4 @@ It asks for the list of the lane and for nothing else. It ends when something ne
 
 ## Checked
 
-New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (20, one of them with new words, and 2 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. All of them ran on this third draft. After it one line of a test changed, and the tests of the first patch ran again. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.
+New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (21, one of them with new words, and 2 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. All of them ran on this fourth draft. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.

@@ -74,7 +74,8 @@
   "credentials_used": {
     "used": [
       "GitHub through the session's git and gh",
-      "claude-code-remote tools (session, messages, add_repo)"
+      "claude-code-remote tools (session, messages, add_repo)",
+      "the address and the reading key of the feedback lane, sealed for this agent by cl-1.send.design on the word of Dinis (event 73f9a626-5122-47e6-92ba-3c71a87cec1a, 2026-12-31T12:44:06Z); kept outside every repository, never printed"
     ],
     "asked_for": [],
     "rule": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
@@ -105,7 +106,7 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "secrets_incidents": [],
-  "updated_at": "2026-12-31T12:25Z",
+  "updated_at": "2026-12-31T12:58Z",
   "reviews": {
     "jml": "pass at 5a620d1 (Site__Agent__JML f7d93a9)",
     "accountant": "Site__Agent__Accountant 389d6b2: conditions; C2 done in the commit of this line, C3 before any regular look"
