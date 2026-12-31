@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 18:06Z
+- **v0.2.78 is live since about 17:58Z:** dev a0d4acbc (the same files as f4d20cdf), full run 53010643404, deploy 53012369278 with verify-live green. cl-1.send.qa: the seven kept people lost nothing.
+- **v0.2.79:** send-279-join c2628a2d (one line of a test after 56218c8e), run 53012834022, yes of cl-1.send.qa; security said yes to 56218c8e and is asked for c2628a2d. Then $S/release79.sh.
+- **19 pull requests taken in for v0.2.80** (cl-2 makes it), 19 folders for new issues, #1174 for the line on small phones. #1173 (roles.json: cl-2.send.pm and cl-2.send.issues) waits for Dinis's word with both names.
+- **The old lane of Messages** is read by cl-1.send.design until each persona of Dinis has a new picture; its keys are not deleted before.
+- **For v0.2.80:** first #1166 (the reader's key), then /check/, #522, agent keys, 1146, 1150, 1175, 1148 (the letter), cl-1.send.persona's 0015 and 0016 (d9545c6), 0017 only on Dinis's answer, cl-1.send.design's small commit, QA's 0026.
+
 ## 2026-12-31 17:47Z
 - **The cell moves to cl-2** (Dinis, 17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, session of cl-1.maestro; account A is at 85%). Active here stay cl-1.maestro, I, and the journalist (their words after 17:30Z, through cl-1.maestro). The makers debrief (handover-cl-2.md in each area) and pause. **I stay, lead Send and make the releases.** cl-2 may push to dev of Send too (Dinis, 17:30Z and 17:39:23Z): one release at a time, I say whose turn it is, never two accounts in the same hour. My licence has an amendment, release_keeper: Site__Agent__Maestro__Claude__1 05c1e4e.
 - **v0.2.78:** send-278-join f4d20cdf (work/r81), run 53010643404. Yes of security and QA on 5107d1d5; asked for f4d20cdf (one line of the home page, two tests). Then $S/release78.sh. Billing is in it, off.
