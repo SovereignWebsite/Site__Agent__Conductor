@@ -20,28 +20,13 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "The platform site with chat, pictures and guide: read by security, waits for the yes of Dinis and the amendment",
+  "state": "Finished and debriefed for cl-2 (handover-cl-2.md). One release waits for the yes of Dinis",
   "waiting_on": [
     {
-      "what": "the yes to the change of the pipeline (.github/) and the first release of the platform site: 966071a, then b0422b2",
+      "what": "the yes to the page Give somebody a key, 434eb18",
       "who": "Dinis Cruz",
-      "since": "2026-12-31T13:55Z"
-    },
-    {
-      "what": "the reading of the design of keys that are kept, and of hand-over.md with cl-1.send.drive",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T13:55Z"
-    },
-    {
-      "what": "the signed amendment: keeper of the platform site, and the keys (draft 248f9b4). Needs security's reading of the keys, account C, and cl-1.jml",
-      "who": "cl-1.maestro@dinis",
-      "since": "2026-12-31T12:32Z"
-    },
-    {
-      "what": "two pictures for the guide: OpenRouter's window for a key, and its page for credit, without private details",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T13:21Z"
+      "since": "2026-12-31T16:30Z"
     }
   ],
-  "updated": "2026-12-31T15:24Z"
+  "updated": "2026-12-31T17:31Z"
 }

@@ -6,6 +6,10 @@ Cost: about 53.55 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T17:31Z
+- **Finish, debrief, pause** (Dinis, 17:25:54Z, event 6d0c4972, in the session of cl-1.maestro, read at the source): the work goes to cl-2. The debrief: handover-cl-2.md. Nothing new is taken.
+- **"Give somebody a key" is my last piece.** cl-1.security.semgrep says yes to 434eb18 (16:30Z). Dinis is asked for the yes that names the page. If it comes while I am paused, I release it and pause again. The signed commit: work/keys/give/release-2.bundle.
+
 ## 2026-12-31T16:28Z
 - **"Give somebody a key" is ready, not live:** work/keys/give, 0011, tip 434eb18, on top of 3dbe05f. With cl-1.security.semgrep. Then the question to Dinis that names this page, and only then the push.
 - The licence is amended (09b4091, signature checked): the first step only. Copied to licence/, its rules are in role.md.
