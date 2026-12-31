@@ -1,8 +1,13 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 10.93 USD (an estimate of get_session, not a bill), 307,877 tokens of context (get_session, 19:57 UTC 31 Dec, gen 1); pushes today: 6, this one with it; paid tools: none.
+Cost: 10.93 USD (an estimate of get_session, not a bill), 307,877 tokens of context (get_session, 19:57 UTC 31 Dec, gen 1); pushes today: 7, this one with it; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2026-12-31T20:06Z
+- **Licensed,** gen 1: [licence](licence/licence.json), the same as in Site__Agent__Licence-to-Operate b7f4b17. It rests on the yes of Dinis of 19:37:37Z, event d9330e20, which I read at the source
+- ask.send.sgit.ai still needs, for each version: security at the exact commit, all tests, and the yes of Dinis here. The try site needs the first two
+- Waiting: security for 0008, 0021, 0020, 0009 and 0022
 
 ## 2026-12-31T18:37Z
 - **A model on the person's own computer is ready,** with Ollama or LM Studio, as two patches: [work/near](work/near/README.md). Two questions for security stand there

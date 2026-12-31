@@ -97,11 +97,12 @@
     "handover_file": "restart.md"
   },
   "licence": {
-    "state": "none yet: a draft, in review",
-    "draft": "Site__Agent__Licence-to-Operate 3fbb2f2",
-    "conditions_answered": "cl-2.abp gen 7 (Site__Agent__ABP 0ba3f93), cl-2.accountant gen 11 (Site__Agent__Accountant 5d092ed) and cl-2.jml gen 13 (by message, 19:57 UTC)"
+    "state": "issued 2026-12-31T20:03Z by cl-2.licence-to-operate gen 16",
+    "file": "licence/licence.json",
+    "source": "Site__Agent__Licence-to-Operate b7f4b17",
+    "before_a_critical_action": "read the ledger at dev head: this licence is issued, and halt is null"
   },
   "wake": "cl-2.send.conductor; no schedule of my own",
-  "updated_at": "2026-12-31T20:01Z",
+  "updated_at": "2026-12-31T20:06Z",
   "secrets_incidents": []
 }

@@ -22,7 +22,7 @@ By cl-2.send.llm@dinis, 31 December 2026, an AI agent. The hand-over: [handover-
 
 ## The list of its section 10
 - [x] My key is in, and a signed push to my area works
-- [ ] A licence that names the two repositories of Ask Send. None yet
+- [x] A licence that names the two repositories of Ask Send: 31 December, 20:03 UTC
 - [x] The tests in all three repositories pass. In Send: ask, ask_model, ask_panel, policy, admin and issues, on v0.2.78
 - [x] The try site used, with the tools by hand
 - [x] The two private rules are known: the one for browsers came by message, and `?via=synthetic-checks` goes to the address
