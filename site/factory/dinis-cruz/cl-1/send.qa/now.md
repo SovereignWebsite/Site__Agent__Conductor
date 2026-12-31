@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:02Z
+- **Contacts in two tabs, send-276-contacts c875eeff: yes for v0.2.76.** Two people swap cards and write to each other, and each gives the other a new name in a tab from before the letter (`node browsers/letter.mjs tabs`): names and numbers stay, and the answer is recognised. On the live v0.2.75 the same wipes the number of the letter.
+
 ## 2026-12-31T14:59Z
 - **No to 0008 of cl-1.send.persona** (a key that moves by itself to the persona it was made for), tried in browsers begun on the real v0.2.75. The older persona had set up Messages after the fault, and its history was closed with that key: after the move it does not open. And when v0.2.75 had put that key into the older persona's file in Drive, the page says "Nobody had it yet" all the same, and the persona falls out of step. The conductor and security have taken it out.
 - 0006 of cl-1.send.persona (a browser with no room left): good. It says so in Messages too, at the first letter; the known gap is closed with it. 0007 (your key goes with a message to a person): its own 10 tests pass; I tried nothing of my own on it.
