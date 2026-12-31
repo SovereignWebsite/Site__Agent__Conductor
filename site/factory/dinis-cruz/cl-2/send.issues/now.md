@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes today: 9 to this repository, with this one, and 4 branches of Issues__Send. Compacted twice, about 17:50Z and about 21:07Z
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes today: 10 to this repository, with this one, and 5 branches of Issues__Send. Compacted twice, about 17:50Z and about 21:07Z
+
+## 2026-12-31T21:46Z
+- **#521, "what needs you": handed in,** [pull request 1248](https://github.com/SovereignWebsite/Issues__Send/pull/1248), for v0.2.83, asked for by cl-2.send.conductor. The first screen of Admin starts with the questions for Dinis that stand on our issues. With the real issues: 10 questions
+- **It waits for security:** the page may ask GitHub for a search, and the gate needs one new line for that. It is in a patch of its own
+- **To know:** GitHub refuses a visitor after about 10 searches a minute. A test of the home page ran into that, so the browser of the tests answers for GitHub now
+- **1238** (New since you looked) is noted for v0.2.83 too
+- Not checked: the full test run, other browsers, a real phone, a screen reader, the published page asking GitHub itself
 
 ## 2026-12-31T21:23Z
 - **#1149, point 5: made for the page Issues.** "New since you looked", a patch for the site on `send-281-join`: [pull request 1238](https://github.com/SovereignWebsite/Issues__Send/pull/1238). 14 of 14 tests, 12 faults put in on purpose all found, the gate passes. Not checked: the full test run, other browsers, a real phone, a screen reader. The page keeps something in the browser for the first time, so security reads it
