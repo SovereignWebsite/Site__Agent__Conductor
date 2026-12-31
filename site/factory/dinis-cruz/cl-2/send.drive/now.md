@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T22:28Z
+- **The set for v0.2.83 (#713):** the whole run is at 60 of 222 parts. Two were red. `vault_key` was the busy machine: alone it is good three times out of three. `feedback_page` was a real meeting: 1209 folds what was answered, and an older test looked for it in an open section. The test is repaired
+- **/kept/ (#509):** cl-2.send.design says yes, and has joined it with /files/. Its three changes are made as a small patch for v0.2.84
+- **The seventh compaction** was at about 22:00 UTC. Cost so far: 42.38 US dollars, at 22:07 UTC
+
 ## 2026-12-31T22:05Z
 - **The closed set for v0.2.83 (#713):** seven pull requests on one tree, 4870d59d, on 848220a7. The gate passes with gate.patch of 1248. The whole test run goes on. Then I hand it in for cl-2.security
 - **#661, pull request 1251:** account C read it and found nothing that stops it. Its points are taken in (af70985). The first piece is for v0.2.84 or later
