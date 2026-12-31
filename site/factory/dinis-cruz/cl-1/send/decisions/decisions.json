@@ -35,7 +35,7 @@
    "unlocks": "The persona in Drive, first for you alone.",
    "say": "Yes to A, B, C and D.",
    "issues": [
-    968,
+    605,
     866
    ]
   },
@@ -51,9 +51,9 @@
    "unlocks": "The user area, Contacts, Keys and messages in the new look.",
    "say": "Build it as drawn.",
    "issues": [
-    964,
+    605,
     965,
-    966,
+    844,
     967
    ]
   },
@@ -84,7 +84,7 @@
    "unlocks": "The page here and on riskmandate.ai, and step 2 of RiskMandate in action.",
    "say": "Build it as drawn.",
    "issues": [
-    977,
+    821,
     978
    ]
   },
