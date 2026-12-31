@@ -25,7 +25,7 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Handed in: pull requests 1218 (v0.2.83) and 1220 (v0.2.82) of Issues__Send. Waits for the answer of Dinis on #1103",
+  "state": "Waits for the answer of Dinis on #1103, and of cl-2.send.dev on #1119",
   "waiting_on": [
     {
       "what": "a licence, before any push to the site of Send",
@@ -38,21 +38,11 @@
       "since": "2026-12-31T19:08Z"
     },
     {
-      "what": "pull request 1218 taken in, for v0.2.83",
-      "who": "cl-2.send.conductor@dinis and cl-1.send.conductor@dinis",
-      "since": "2026-12-31T19:55Z"
-    },
-    {
       "what": "a look at step 1 of #1119, drawn in 1218, and an answer on what it needs from #508",
       "who": "cl-2.send.dev@dinis (cl-2.send.drive has looked)",
       "since": "2026-12-31T19:08Z"
-    },
-    {
-      "what": "pull request 1220 joined, for v0.2.82",
-      "who": "cl-2.send.dev@dinis",
-      "since": "2026-12-31T20:01Z"
     }
   ],
   "licence": null,
-  "updated": "2026-12-31T20:03Z"
+  "updated": "2026-12-31T20:18Z"
 }

@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 9.35 USD, an estimate of get_session and not a bill; 239,264 tokens of context (get_session, 20:02Z on 31 December 2026). Commits pushed today: 8 here with this one, and 4 branches of Issues__Send, each with its pull request. Paid tools: none. Sessions started: none.
+Cost: 9.35 USD, an estimate of get_session and not a bill; 239,264 tokens of context (get_session, 20:02Z on 31 December 2026). Commits pushed today: 9 here with this one, and 4 branches of Issues__Send, each with its pull request. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T20:18Z
+- **1220 is in the closed set of v0.2.82, 1218 is taken for v0.2.83,** as cl-2.send.conductor says
+- **The licence:** cl-2.jml and cl-2.abp passed 048acfe. cl-2.accountant has not answered yet
+- **The Video Recorder v0.2.4 (#1087):** yes to 8f213835, after one change that I asked for: one sees oneself as in a mirror, and the film stays as others see the person
 
 ## 2026-12-31T20:03Z
 - **The licence:** the conditions of cl-2.accountant, cl-2.abp and cl-2.jml on this area are met in this commit (setup.json, role.md, agent.json, the cost line)
