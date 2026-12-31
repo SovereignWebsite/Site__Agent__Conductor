@@ -4,7 +4,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 3bf0282c2. The hand-over was checked line by line: [taking-over.md](taking-over.md)
-- **No licence yet,** so nothing goes to the site. My own area, and Issues__Send by branch and pull request, are open to me
+- **Licensed** (licence/licence.json, issued 20:02Z on 31 December 2026). It covers my own area, and Issues__Send by comments, new issues and pull requests. **It puts nothing live:** the site of Send stays closed to me
 - **v0.2.79 is live** (account A made it). v0.2.80 is made here: the plan is on #713, cl-2.send.dev joins. The branch to aim at is what the comment on #175 names
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing

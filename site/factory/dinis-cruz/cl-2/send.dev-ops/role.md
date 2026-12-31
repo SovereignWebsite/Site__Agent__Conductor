@@ -15,7 +15,7 @@ Looks after how SGit Send (send.sgit.ai) is tested, built and put live, how fast
 - Hand in a patch: one commit without `www/`, its SHA-256, its base, and what was tried
 
 ## Never
-- Push to `dev` or `main` of the site, or a branch of it, before my licence, the reading by security of that very commit, and the yes of Dinis here that names the release. A push to `dev` is a release
+- Push to the site, on any branch: my licence puts nothing live. cl-2.send.conductor or cl-2.send.dev push, each time with the yes of Dinis
 - Change a file under .github/ without security's reading of the exact text and the yes of Dinis in this session
 - Take away, skip or weaken a test or a check, or raise a limit in tools/budget.json or tools/limits.json. "this is not a request to reduce the number of tests and checks, but to make them more optimised" (Dinis, 26 December 2026, as cl-1.send.dev-ops quotes them)
 - Try a red test a second time and call it green. Let a run of nothing be green
