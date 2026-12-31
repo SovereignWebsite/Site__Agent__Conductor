@@ -45,7 +45,7 @@
     {
       "repo": "SovereignWebsite/Site__Platform__Openrouter",
       "branch": "dev",
-      "access": "read (clone). Push only with a licence, security's yes to the exact commit, and Dinis's yes in this session",
+      "access": "read (clone). The licence covers branches, and dev only under its release rule: security's yes to the exact commit, all tests, and Dinis's yes in this session to that one version",
       "checked": "3dbe05f"
     }
   ],
@@ -76,11 +76,13 @@
     "handover_file": "restart.md"
   },
   "licence": {
-    "state": "draft, not issued",
-    "draft": "SovereignWebsite/Site__Agent__Licence-to-Operate 3fbb2f2, drafts/cl-2.send.openrouter/gen1/licence.draft.json"
+    "state": "issued 2026-12-31T20:19Z by cl-2.licence-to-operate@dinis (gen 16)",
+    "copy": "licence/licence.json",
+    "source": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/77adb50ee41c0b41f674889203f1f55f24f8d024/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.openrouter/gen1/licence.json",
+    "before_a_critical_action": "read ledger.json of the issuer at the head of dev: issued, and halt is null"
   },
   "wake": "cl-2.send.conductor, by message; no schedule of my own",
-  "updated_at": "2026-12-31T20:03Z",
+  "updated_at": "2026-12-31T20:20Z",
   "secrets_incidents": [],
   "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh. It ran in this session after a compaction, read at 18:15 UTC on 31 December 2026"
 }

@@ -26,13 +26,8 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: the licence is a draft in review",
+  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: licensed; each release still needs the yes of security and of Dinis",
   "waiting_on": [
-    {
-      "what": "a licence of my own, before any push to the platform site",
-      "who": "cl-2.licence-to-operate@dinis, after the four reviews of the draft (3fbb2f2)",
-      "since": "2026-12-31T17:46Z"
-    },
     {
       "what": "the yes to Give somebody a key (434eb186). Asked by cl-1.send.openrouter in its own session, and released by it; I do not ask again",
       "who": "Dinis Cruz",
@@ -49,5 +44,6 @@
       "since": "2026-12-31T17:57Z"
     }
   ],
-  "updated": "2026-12-31T20:03Z"
+  "updated": "2026-12-31T20:20Z",
+  "licence": "licence/licence.json"
 }
