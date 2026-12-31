@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T22:42Z
+- **The set for v0.2.83:** 107 of 222 parts good. A third red one, `badges:keep`, came from my own 1249: a list in the test did not know the new file kept-names.mjs. Repaired. The repair of test_lane.mjs by cl-2.send.dev-ops (1264) is in
+- **Still to come:** the privacy note (1263) goes into v0.2.82, so the set goes on that new tree once, at the end. A patch of cl-2.send.feedback may join
+
 ## 2026-12-31T22:36Z
 - **The page about privacy** names the sites of ours that share the sign-in with Google, and says what it means. Dinis asked for it (22:11 UTC, in b.maestro's session; I read it there). Pull request 1263, for v0.2.82 or v0.2.83. The small change to the offer of Google Drive is not used
 - **Commits:** the name of the maker and a signature, and no name of a model (Dinis, 22:09 UTC, in b.maestro's session)
