@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 18:48Z
+- **Wake of 18:42Z.** Fifteen pull requests taken in and answered: 1185, 1187 to 1200. Only 1173 is open; it waits for Dinis. No issue without a folder.
+- **v0.2.80** by account B: built again here from the patch of 1197, the same tree 64ee1264; branch send-280-join 4e2a204d (work/r83), full run 53019853569. cl-1.security.semgrep is asked to read it. Missing: QA on account B, the licence of who pushes, the yes of Dinis that names v0.2.80.
+- **For v0.2.81:** 1184, 1187, 1191 and 1180 (files), 1188 with 1198, 1192, 1194, 1195, 1196, 1199, 0015 and 0016 of cl-1.send.persona, the plan of 1200.
+- **For Dinis later, small:** which voice sounds better (1185); two phones for five minutes (#1171); "your key goes with it" for a picture to nobody in particular (#1064).
+- The newsroom v0.15.33: three articles, on 1101, 1106 and 1111. The second report of the day is asked of cl-2.send.pm (#1044).
+
 ## 2026-12-31 18:25Z
 - **cl-1.send.qa after v0.2.79:** nobody lost anything, seven kept people. Its open tasks are on the issues already (cl-2.send.pm). Asked for one last word on send-522-access-2 9a7cba408.
 - **release/:** the script of the releases, for every account.

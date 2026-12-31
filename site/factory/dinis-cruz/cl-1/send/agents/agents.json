@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T18:18Z",
+ "checked_at": "2026-12-31T18:48Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -440,8 +440,8 @@
      "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases",
      "state": "works",
      "session": "session_018yvwtPhzQaLzDAx8G4aRGe",
-     "now": "v0.2.78 at 5107d1d5 has my yes. The debrief for cl-2 is written; I look at the release, and then pause",
-     "updated": "2026-12-31T17:39Z"
+     "now": "Paused. v0.2.79 is live and looked at: nothing lost. handover-cl-2.md is for the successor on cl-2",
+     "updated": "2026-12-31T18:21Z"
     },
     {
      "name": "cl-1.send.issues",
@@ -476,14 +476,14 @@
      "does": "Our own billing: the £5.00 at the top, the prices, and how one pays",
      "state": "works",
      "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-     "now": "PAUSED. The switch-on of billing is in the release branch of v0.2.79. handover-cl-2.md has everything. One thing is left: a look at the live page when v0.2.79 is out",
+     "now": "PAUSED. Billing is live for everybody in Send v0.2.79. handover-cl-2.md has everything for cl-2.send.billing",
      "waits_for_dinis": [
       {
        "what": "the payment link at Stripe (its public address only), and the questions in handover-cl-2.md, 4",
        "since": "2026-12-31T12:13Z"
       }
      ],
-     "updated": "2026-12-31T18:03Z"
+     "updated": "2026-12-31T18:19Z"
     },
     {
      "name": "cl-1.send.skill",
