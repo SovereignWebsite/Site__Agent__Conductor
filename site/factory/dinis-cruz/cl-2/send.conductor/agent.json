@@ -72,16 +72,10 @@
       "since": "2026-12-29T13:55Z"
     }
   ],
-  "team": [],
-  "updated": "2026-12-31T19:49Z",
-  "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 22 Dec 23:44:30 UTC, event 471d4fdf)",
-  "claimed": [
-    "#581",
-    "#713, parts 1 and 7",
-    "#749, done when",
-    "#816, part 2, one row",
-    "#818, part 3"
-  ],
+  "team": "team.md",
+  "updated": "2026-12-31T19:54Z",
+  "wake": "every two hours at :09 of odd hours UTC, by cl-2.router (Dinis, 23 Dec 13:22:30 UTC, event dfc49e3a)",
+  "claimed": [],
   "synthetic_users": [
     "ravi",
     "helga",
@@ -90,9 +84,22 @@
   "vaults": [
     {
       "id": "eot59wqj",
-      "for": "runs of synthetic users of Send (send-232)",
-      "read": "public: Issues__Send issues/send-232/work/cl-2.md",
-      "write": "sealed to maestro.b and cl-2.send.conductor, in sealed/"
+      "for": "reports of made-up users (send-232), public to read",
+      "write": "sealed to maestro.b, in sealed/"
+    },
+    {
+      "id": "3yf4c6df",
+      "for": "drafts of films and carousels, public to read",
+      "write": "sealed to maestro.b, in sealed/"
+    },
+    {
+      "id": "ab03xw0i",
+      "for": "the examples of the site (#493), public to read",
+      "write": "sealed to maestro.b, in sealed/"
     }
-  ]
+  ],
+  "parent": {
+    "agent": "b.maestro gen 14 (cl-2.maestro)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  }
 }

@@ -92,5 +92,26 @@
       "words": "Dinis, 16 December, event fe38cd10: every agent of account B may use the access token to make and push vaults"
     }
   ],
-  "vaults_note": "The write keys are sealed for b.maestro in sealed/. No other vault."
+  "vaults_note": "The write keys are sealed for b.maestro in sealed/. No other vault.",
+  "title": "<health> <activity> [mail] 🧭 cl-2.send.conductor@dinis (gen 1): <state> (rule: role.md, Titles)",
+  "role_file": "site/factory/dinis-cruz/cl-2/send.conductor/role.md",
+  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
+  "key": {
+    "file": "site/keys/cl-2.send.conductor.json",
+    "commit": "632ee49",
+    "signing_fingerprint": "sha256:4cfaf44bab5554fe",
+    "checks": "Signers success, Pages success (632ee49)",
+    "note": "A session key: it ends with this session."
+  },
+  "licence": {
+    "state": "asked, not issued",
+    "issuer": "cl-2.licence-to-operate@dinis",
+    "draft": "Site__Agent__Licence-to-Operate 009d91a (sha256 e6419580...)",
+    "will_stand_in": "site/factory/dinis-cruz/cl-2/send.conductor/licence/licence.json"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md",
+    "note": "each compaction is noted in now.md"
+  }
 }
