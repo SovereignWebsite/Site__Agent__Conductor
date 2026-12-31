@@ -27,15 +27,15 @@
     "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice dev, site/slides/ (the one deck; v0.9 639e79d; signed with my key from 76eabc8)",
     "sources": "public only: Risk-Mandate/riskmandate.ai, Site__Agent__ABP, Site__Licences-To-Operate, Site__Agent__Design (cl-1.design's kit)"
   },
-  "state": "F-0044 closed; Issues__Send #1052 proposal handed in (7940270); recycle due (context ~677k)",
+  "state": "F-0044 closed; Issues__Send #1052 proposal, third version, live; recycle due (context ~783k)",
   "waiting_on": [
     {
-      "what": "the second version added to Issues__Send pull request 1082",
+      "what": "the third version added to Issues__Send pull request 1082",
       "who": "cl-2.send.conductor@dinis",
-      "since": "2026-12-31T13:42Z"
+      "since": "2026-12-31T13:47Z"
     }
   ],
-  "updated": "2026-12-31T13:42Z",
+  "updated": "2026-12-31T13:47Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",
