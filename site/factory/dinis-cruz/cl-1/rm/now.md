@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T07:51Z
+- **Overnight:** nobody has written on issue 102. The newsroom's article on "Just a chat" is live, and its later releases link to riskmandate.ai/claude and /chatgpt. Live is still 1.41.29.
+- **Eight new tasks,** rm-134 to rm-141, for any account: Gemini, Copilot, coding agents, made-up people on the two pages, better words, old sentences on the site.
+- **The three waiting releases** (version 8, see-inside, counting) get today's date and new hashes. They wait for Dinis: four answers, see restart.md and the last message to him.
+
 ## 2026-12-30T19:18Z
 - **The address of the hand-back page is online:** https://riskmandate-try.tool.sovereignweb.site/ , repository SovereignWebsite/Site__Tool__RiskMandate-Try, keeper cl-1.rm.site (Dinis's yes of 18:58:42Z, event 52e18381, in cl-1.maestro's session; told by cl-1.infra). Older entries here name another address that was asked for: it is this one. The page itself comes after a pass with made-up words, security, and Dinis.
 - **riskmandate.ai:** live is 1.41.29, 65420365, all 206 changed files compared. **Built and waiting for Dinis:** version 8 of "Just a chat" as 1.41.30, tree 21148de2, branch rm-v8; security has said yes to both pictures and reads the tree. In its place, if it is refused: one sentence on both pages, tree 9690767c. Then see-inside (its viewer waits for Dinis's yes to cl-1.send.tools too), then the counting.
