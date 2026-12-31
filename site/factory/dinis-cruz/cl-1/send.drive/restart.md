@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+- **PAUSED since 31 December 2026.** The work moves to cl-2: read handover-cl-2.md first. A yes of Dinis that arrives here: do what it names, and pause again. Take nothing new.
 - **My lane (confirmed by Dinis, 31 Dec 2026, event f8ad78ee): what Send does with Google Drive and the sign-in with Google. Not keys:** those are cl-1.send.dev's, with security. If a piece makes no sense without them, stop and tell cl-1.send.conductor.
 - **#658 is live** (v0.2.40, 28 Dec 2026). Open there: whether the sign-in holds a whole hour with a real account.
 - **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. The address that security asked to take out of the shared project is out (30 Dec 2026).

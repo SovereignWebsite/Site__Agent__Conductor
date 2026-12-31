@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Google Drive as a place for files is built behind the new layer (#508), and read by security and cl-1.send.dev. No page uses it yet.",
+  "state": "Paused. The work on Google Drive moves to account cl-2; all of it is written down in the handover.",
   "waiting_on": [
     {
       "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
@@ -69,7 +69,7 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T17:33Z",
+  "updated": "2026-12-31T17:37Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {

@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T17:37Z
+- **Paused.** The work goes to cl-2 (Dinis, 17:25:54 UTC, event 6d0c4972, in the session of cl-1.maestro). The debrief: handover-cl-2.md.
+- **Finished before it:** the storage for Google Drive, send-279-place-drive ce8dbd15, not read by security yet.
+- **Two new issues, so that nothing lives only here:** https://github.com/SovereignWebsite/Issues__Send/issues/1162 (a real account) and https://github.com/SovereignWebsite/Issues__Send/issues/1163 (one persona on two devices).
+- Cost, get_session at 15:20 UTC: estimate 159.55 US dollars (an estimate, not a bill); output 967,680 tokens. Paid tools: none.
+
 ## 2026-12-31T17:33Z
 - **v0.2.77 is live,** with the two repairs for a persona in Google Drive. v0.2.78 is joined (5107d1d5), with half a key and with /take/.
 - **#508:** the storage for Google Drive is built, send-279-place-drive, with security and cl-1.send.dev. No page uses it. Before one does: /drive/ has to know the mark send-kept.
