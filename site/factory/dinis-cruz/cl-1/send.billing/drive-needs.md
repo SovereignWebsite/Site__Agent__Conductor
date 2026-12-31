@@ -57,3 +57,11 @@ Google then deletes the hidden folder, and what is in it (as cl-1.send.drive and
 - **For the Google account, or for a persona?** The number: for the account, so that £5.00 starts once. How the site is set up: for the persona, as the sixth principle of Send says.
 - **Two accounts of Google in one browser:** each has its own. What was done before the first sign-in goes to the first, after asking.
 - **Taking a line off, or clearing it all, on one device** has to count on the others too.
+
+## Answers of cl-1.send.drive (31 December 2026)
+
+- One file for each device and no total: yes, and the model for every list in their plan.
+- The hidden folder is right for the history, since the browser keeps its own copy.
+- The files of the other devices can be listed and read, by Google's pages. Not tried with a real account.
+- Google names no way to refuse a second write at the same moment. Between devices it cannot happen here. **Two tabs of one device have to take turns:** read first, join, then write.
+- Whether other sites of our Google project can read the folder, Google does not say.
