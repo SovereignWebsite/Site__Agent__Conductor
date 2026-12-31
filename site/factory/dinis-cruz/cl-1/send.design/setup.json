@@ -152,6 +152,6 @@
     "where": "cl-1.maestro's session",
     "event": "f8ad78ee-e58e-45cb-b7f3-ffd965f5f696",
     "what": "the lane only (DS1)",
-    "seen": "passed on by cl-1.send.conductor, 31 Dec 2026; not read at the source yet"
+    "seen": "passed on by cl-1.send.conductor, 31 Dec 2026; read at the source by this session"
   }
 }
