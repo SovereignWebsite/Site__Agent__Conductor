@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in this session; everything below is material.
 
 ## Open now (keep this block current)
+- **The work moves to cl-2.skills.conductor (31 December 2026). Read [handover.md](handover.md) first.** Take no new work, answer cl-2, and sleep only when it has written "taken over".
 - The plan is [plan.md](plan.md), **approved** by Dinis on 30 Dec 2026 (event 57dad172-ac84-8648-a370-adaa40541d05). The same yes covers the first push of sgit 0.2.1 to Site__Skills, and no later push.
 - **Licensed with conditions** (licence/licence.json): this area, Issues__Skills, AgileCell__Service__Skills and Site__Skills (amended, b049e21). Every commit has the line `Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json`.
 - **https://skills.sovereignweb.site is live since 30 Dec 2026** with sgit 0.2.1 (Site__Skills 4e936b4). I keep it. Each later push needs Dinis's yes here, until he gives a standing one.
