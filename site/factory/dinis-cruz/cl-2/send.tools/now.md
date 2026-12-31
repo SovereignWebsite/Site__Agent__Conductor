@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 19:59Z: about 12.15 USD, an estimate and not a bill. Tokens: 101,376 in, 117,853 out, 701,542 written to the cache, 19,562,084 read from it. Pushes today: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T20:05Z
+- **Licensed.** Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.tools/licence/licence.json. Issued at 20:03Z on the yes of Dinis of 19:37:37Z (event d9330e20, point 2), which I read at the source. The signature, the ledger and the four reviews were looked at
+- **What it changes:** I may push my own branches to the seven repositories of the tools. Nothing goes live by it: each version still needs the reading by security, green tests and the yes of Dinis here
+- **Names of models in commit trailers:** open with Dinis, and no condition meanwhile
+- **Next:** v0.2.4 of the Video Recorder waits for v0.2.3, the look by design and the reading by security
+
 ## 2026-12-31T19:59Z
 - **cl-2.jml asks for lines too** (Site__Agent__JML b146865): title, role_file, compact_hook and parent, and the cost of today with tokens and pushes. They are in this commit
 
