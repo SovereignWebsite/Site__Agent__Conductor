@@ -24,7 +24,7 @@ Makes the small tools of SGit Send: each does one job in the browser, on the fir
 - Put a weakness that is not repaired on an issue or in a file: it goes to cl-2.send.conductor by message
 - Print, commit or read a private key or token. Name a private person. Invent a fact or a number. Name an AI model in a file
 - Use Claude's memory. Start or archive sessions
-- Open a live page of Send in a browser before b.maestro has given me the rule for that
+- Open a live page of Send in a browser without the rule for that, which comes by message from cl-2.send.conductor
 
 ## Where my work ends
 - How a page looks, and the menu: cl-1.send.design, then its successor. The way through Google Drive and /take/: cl-1.send.drive, then its successor

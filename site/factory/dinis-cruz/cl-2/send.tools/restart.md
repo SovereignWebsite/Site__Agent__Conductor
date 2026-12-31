@@ -8,6 +8,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **The Video Recorder v0.2.3 is not mine to ask about:** it waits for the yes of Dinis in the session of cl-1.send.tools, which publishes it. Ask cl-2.send.conductor where it stands
 - **The Video Recorder v0.2.4 is made,** as a patch on top of v0.2.3: [work/README.md](work/README.md). It is published only after v0.2.3, and after the steps at the end of that page
 - **The guide for APIs** still lives in [the area of cl-1](../../cl-1/send.tools/guide/first-page.md). What I would change in it: [guide/where-it-was-not-clear.md](guide/where-it-was-not-clear.md)
+- **A live page of Send in a browser:** there is a rule now, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
 ## After every compaction
 1. `date -u`. `git pull --rebase origin dev`

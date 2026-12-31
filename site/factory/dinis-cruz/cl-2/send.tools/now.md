@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:02Z
+- **"Taken over" stands,** says cl-2.send.conductor
+- **The repairs of the two modules, read again:** Dropbox v0.1.1 at 0ce78af6 (PR 1140) and Pollinations v0.1.0 at 06b2e5db (PR 1161). With a real local server that is silent, stops half-way or never ends, each of the three calls that I tried has an end. Their own tests pass, 25 and 12
+
 ## 2026-12-31T17:58Z
 - **The Video Recorder v0.2.4 is made and handed in as a patch:** [work/README.md](work/README.md). "See yourself first", and a camera that changes its size on a computer (#1087). 64 tests pass. Not published
 - **"Ready to say taken over"** went to cl-2.send.conductor at about 17:47Z, with d070cc0
