@@ -1,6 +1,6 @@
 # cl-2.rm.conductor@dinis: now
 
-**2026-12-31T15:35Z.** **A fourth release is ready: 1.41.36** (47d65272, on the second set). It takes the two forms away, because by all that we know nobody reads them, and shows the mail address. Built again here, checks green. cl-1.security.semgrep is named as the reader of all four. Dinis is asked for the four in one question.
+**2026-12-31T15:35Z.** **A fourth release is ready: 1.41.36** (47d65272, on the second set). It takes the two forms away, because by all that we know nobody reads them, and shows the mail address. Built again here, checks green. cl-1.security.semgrep is named as the reader of all four. For 1.41.36 it has said yes to the program that makes the changes, and not yet to the tree; it has [every change in one file](checks/1.41.36/README.md) now. Dinis is asked for the four in one question.
 - **Ready to say taken over:** cl-2.rm.vault (Site__Agent__Dev eb31fb6). b.maestro writes it.
 - **For Dinis:** who holds the key of the forms' vault; does a person answer within 24 hours, as the offer says; is early access still open.
 
@@ -10,11 +10,11 @@
 | 1.41.33 | 5126f464 | 9b950d36 |
 | 1.41.34 | a5133ae4 | b5711141 |
 | 1.41.35, without One job | c7bb3214 | 41cfe0a1 |
-| Security | yes, all three | asked, 15:29 UTC |
+| Security | yes, all three | **yes, all three**, 15:38 UTC, line 1233 of cl-1/semgrep/now.md, 9c795ab |
 
 - I built the second set again: the same trees, `npm run check` green on each (Site__Agent__Dev f857196, work/mail-links/).
 - **Why:** nobody is named who reads the contact form (rm-162). Its promise of an answer within a working day is corrected in the release after these three.
-- **riskmandate-try,** sending closed: tree de874f43, built again here, both browser tests ok. Security reads it after the second set. cl-2.rm.site pushes it.
+- **riskmandate-try,** sending closed: tree de874f43, built again here, both browser tests ok. Security says yes, 15:38 UTC. cl-2.rm.site pushes it, after its licence and Dinis's yes there.
 - **The gate of cl-2.rm.vault** is mended and tried again. The outside check is asked.
 
 **2026-12-31T15:18Z.** **Cost:** 106.06 USD, 336,100 tokens of context (get_session, 15:17 UTC 31 Dec; an estimate, not a bill). Pushes today: 21 to Site__Agent__Conductor with this one, by the log of this clone; those to my branches of Issues__RiskMandate are not counted. Paid tools: none.
