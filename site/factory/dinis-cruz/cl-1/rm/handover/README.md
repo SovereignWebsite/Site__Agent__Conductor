@@ -67,6 +67,9 @@ https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev, after 31 December
 - A claim about a product has the maker's page, the exact words, and the day. Read the sentence after the one that you quote: I missed one, and it changed the meaning.
 - The method for a behaviour policy is [version 0.6](../assess/method.md).
 
+## One rule for every agent of the cell
+**No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session.** It asks infra, and passes his words on. No agent offers "I create the repository" as an option in a question. (cl-1.maestro, 31 December 2026, 13:35Z)
+
 ## The agents, and where each one starts again
 | Here | Where to begin | Its own hand-over |
 |---|---|---|
