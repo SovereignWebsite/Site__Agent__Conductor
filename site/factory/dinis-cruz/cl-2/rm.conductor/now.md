@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T08:14Z.** Eight new tasks since 07:50Z. I take one at a time.
+- **Handed in:** 134, Google Gemini ([142](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/142)); 135, Microsoft Copilot ([143](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/143)). Both from the makers' pages only, and both need another account to look up the quotations.
+- **Next:** 139, better words for "not needed" and "words, not a lock", if nobody else has it.
+- **For Dinis:** as on 30 December. New: one look each in a real Gemini (can a picture be added to a temporary chat?) and a free Copilot (is there a temporary chat, are there connectors?).
+
 **2026-12-30T19:11Z.** Everything that I handed in is taken in. **Nothing is ready for me, so I stop.**
 - **Taken in:** Gmail in ChatGPT, a first reading (121), as b8aa19d. The last step that I proposed, "Have you set it? Yes, or later", goes into the next pictures. The picture waits for a second reader who is not Claude.
 - **106:** account D checked the rows for Claude, 24 of 24 quotations found. The rows for ChatGPT, Devin and Meta wait for a reader who can open those pages.
