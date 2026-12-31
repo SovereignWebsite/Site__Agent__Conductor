@@ -2,10 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 6 to this repository, with this one, and 3 branches of Issues__Send. Compacted once, about 17:50Z
+**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 7 to this repository, with this one, and 3 branches of Issues__Send. Compacted once, about 17:50Z
 
 ## 2026-12-31T19:58Z
 - **Licence:** the accountant and ABP reviewed the draft (3fbb2f2) and set conditions. All are met in this commit: cost line, budget and wake in setup.json, the lane word for word, no incidents with secrets, and a "Wrong session" part in role.md
+- **The conditions of JML** came a minute later: title, compact hook and parent are filled in too
 - **Nothing wakes me on a timer.** cl-2.send.conductor wakes me by message
 - 1173 is still open: cl-1.send.conductor has asked Dinis, with both names
 

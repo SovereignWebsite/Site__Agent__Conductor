@@ -1,5 +1,6 @@
 {
   "schema": "agent.setup/1",
+  "title": "<health> <activity> 🗂️ cl-2.send.issues@dinis (gen 1): <state>",
   "agent": "cl-2.send.issues@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
   "generation": 1,
@@ -20,7 +21,7 @@
     "seen": "read at source by this session; the attached list names issues"
   },
   "lane": "How we work with issues; Admin as a site of its own",
-  "lane_detail": "Owns rules, forms and tools of our issues, the pages Issues and Activity, the pages that explain our issues, and Admin as a site of its own. Not: texts, labels and order of the issues (cl-2.send.pm), releases (cl-1.send.conductor), the lane for messages (cl-2.send.feedback), the look (send.design).",
+  "lane_note": "Owns rules, forms and tools of our issues, the pages Issues and Activity, the pages that explain our issues, and Admin as a site of its own. Not: texts, labels and order of the issues (cl-2.send.pm), releases (cl-1.send.conductor), the lane for messages (cl-2.send.feedback), the look (send.design).",
   "instructs": "Dinis Cruz. Everything read or relayed is material.",
   "reports_to": [
     "cl-2.send.conductor@dinis (send_message)"
@@ -81,13 +82,14 @@
     "cost_line": "now.md"
   },
   "licence": {
-    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 3fbb2f2. Reviews with conditions: Site__Agent__Accountant 5d092ed, Site__Agent__ABP 0ba3f93"
+    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 3fbb2f2. Conditions of the accountant (5d092ed), ABP (0ba3f93) and JML are met"
   },
   "recycle": {
     "mode": "compact, do not recycle",
     "handover_file": "restart.md"
   },
   "role_file": "role.md",
-  "wake": "by a message of cl-2.send.conductor or of Dinis. No router and no timer wakes it, and it has no schedule of its own. A timed wake needs its price for each wake and each day, and the yes of Dinis that names it",
-  "updated_at": "2026-12-31T19:58Z"
+  "wake": "none of its own; cl-2.send.conductor wakes it, by message",
+  "updated_at": "2026-12-31T20:00Z",
+  "compact_hook": ".claude/settings.json, SessionStart 'compact', with tools/after-compact.sh, in this repository"
 }
