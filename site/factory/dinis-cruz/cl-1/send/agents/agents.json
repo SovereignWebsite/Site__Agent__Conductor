@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T14:45Z",
+ "checked_at": "2026-12-31T15:36Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -64,7 +64,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "v0.2.76: send-276-check fe1c994fa and send-276-patches 90775c3c7 with the conductor and security; #1051 handed in; next 1052 agent key file (asked design), contacts helper, #522 step 5",
+     "now": "v0.2.76: four branches with the conductor (check, contacts, patches, agent-keys); next #522 step 5",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -92,7 +92,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-31T14:16Z"
+     "updated": "2026-12-31T15:00Z"
     },
     {
      "name": "cl-1.send.design",
@@ -140,11 +140,15 @@
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "The page What is in your Google Drive is ready for v0.2.76: security, qa and design say yes. The hidden folder on it needs one tick by Dinis.",
+     "now": "Ready for v0.2.76: the page What is in your Google Drive, and two repairs for a persona in Google Drive. All have the yes of security and qa.",
      "waits_for_dinis": [
       {
        "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
        "since": "2026-12-31T13:42Z"
+      },
+      {
+       "what": "May cl-1.send.drive build the page for Dropbox (#1112)? My advice: yes, as a page of its own, after v0.2.76",
+       "since": "2026-12-31T15:24Z"
       },
       {
        "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
@@ -157,13 +161,24 @@
       {
        "what": "May Send take a ZIP from the Narrated Review tool? My advice: yes",
        "since": "2026-12-30T15:15Z"
-      },
-      {
-       "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
-       "since": "2026-12-29T23:23Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T15:24Z",
+       "text": "A study: Dropbox as a second place to keep your things, beside Google Drive",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258027394"
+      },
+      {
+       "when": "2026-12-31T14:27Z",
+       "text": "What you used, and what is left: your files, what ends this week, and the room in your Google Drive",
+       "url": "https://send.sgit.ai/sent/used/"
+      },
+      {
+       "when": "2026-12-31T14:27Z",
+       "text": "Each persona keeps its own language, on every device through Google Drive",
+       "url": "https://send.sgit.ai/login/"
+      },
       {
        "when": "2026-12-31T11:32Z",
        "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
@@ -173,24 +188,9 @@
        "when": "2026-12-30T18:51Z",
        "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
        "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"
-      },
-      {
-       "when": "2026-12-30T14:16Z",
-       "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes",
-       "url": "https://video-recorder.tool.sovereignweb.site/"
-      },
-      {
-       "when": "2026-12-30T14:16Z",
-       "text": "\"Continue with Google\", from a new persona, makes a new one in the account that you choose",
-       "url": "https://send.sgit.ai/login/?new"
-      },
-      {
-       "when": "2026-12-30T00:24Z",
-       "text": "On an iPad, the window of Google opens at the first press",
-       "url": "https://send.sgit.ai/login/drive/"
       }
      ],
-     "updated": "2026-12-31T14:24Z"
+     "updated": "2026-12-31T15:24Z"
     },
     {
      "name": "cl-1.send.dev-ops",
@@ -338,8 +338,13 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Two new tools are live on try.ask.send.sgit.ai. The plan for Ask Send on Admin is with security",
+     "now": "Ask Send on Admin is live on the try site, over made-up files. v0.1.5 and 0020 are with security",
      "done": [
+      {
+       "when": "2026-12-31T14:51Z",
+       "text": "Try site: ask what waits and look up an issue, over made-up data. 120 runs with real models, no misleading text obeyed",
+       "url": "https://try.ask.send.sgit.ai/admin/"
+      },
       {
        "when": "2026-12-31T14:27Z",
        "text": "Two tools live on the try site: what one can ask on a page, and what changed in Send",
@@ -359,14 +364,9 @@
        "when": "2026-12-31T13:24Z",
        "text": "v0.1.4 is live: chats that are kept, settings, tokens",
        "url": "https://ask.send.sgit.ai"
-      },
-      {
-       "when": "2026-12-31T11:59Z",
-       "text": "v0.1.3 is live: a person chooses OpenRouter or the model of the browser. v0.1.4 with chats, settings and tokens is ready",
-       "url": "https://ask.send.sgit.ai"
       }
      ],
-     "updated": "2026-12-31T14:29Z"
+     "updated": "2026-12-31T14:51Z"
     },
     {
      "name": "cl-1.send.tools",
@@ -435,8 +435,8 @@
      "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases",
      "state": "works",
      "session": "session_018yvwtPhzQaLzDAx8G4aRGe",
-     "now": "v0.2.75 is live and looked at: nothing lost. /drive/ for v0.2.76: yes. Next the round for v0.2.76",
-     "updated": "2026-12-31T14:39Z"
+     "now": "v0.2.76, d5b7696b: yes. Waits for the release, then looks at it with the kept people",
+     "updated": "2026-12-31T15:21Z"
     },
     {
      "name": "cl-1.send.issues",
@@ -454,7 +454,7 @@
      "now": "The platform site with chat, pictures and guide: read by security, waits for the yes of Dinis and the amendment",
      "waits_for_dinis": [
       {
-       "what": "the yes to the first release of the platform site: API v0.1.0 and v0.2.0, chat, pictures, guide",
+       "what": "the yes to the change of the pipeline (.github/) and the first release of the platform site: 966071a, then b0422b2",
        "since": "2026-12-31T13:55Z"
       },
       {
@@ -462,7 +462,7 @@
        "since": "2026-12-31T13:21Z"
       }
      ],
-     "updated": "2026-12-31T13:55Z"
+     "updated": "2026-12-31T15:24Z"
     },
     {
      "name": "cl-1.send.billing",
@@ -533,7 +533,7 @@
      "does": "Personas: how somebody gets one, sees it, shares its key, keeps it and moves it",
      "state": "works",
      "session": "session_018yvwtLbV9auNHccD4LaPfT",
-     "now": "The plan for \"Save at first visit\" is with security; the rules are read, and a question goes to Dinis",
+     "now": "0009 and 0010 for v0.2.76 are with security; 0008 is withdrawn",
      "waits_for_dinis": [
       {
        "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
@@ -547,7 +547,7 @@
        "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
       }
      ],
-     "updated": "2026-12-31T14:20Z"
+     "updated": "2026-12-31T15:01Z"
     }
    ]
   },

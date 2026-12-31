@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 15:36Z
+- **v0.2.76 is live since about 15:35Z:** dev 2f809ff7 (the same files as d5b7696b), full run 52989179281, deploy 52991270898, security rounds 374 and 375, yes of cl-1.send.qa. Looked at live: 20 pages on a computer, 12 in Portuguese on a phone. cl-1.send.qa looks at the kept people now.
+- **send-277-join 9627c8c9** (work/r80) begins v0.2.77; the standing note on #175 names it. To come: persona 0012 (yes of security), 1078, 1079, 1090 (cl-2 joins them), send-276-agent-keys, /check/ (#1098), the accounts through cl-1.send.dev, file.chosen when Dinis says yes, a first part of billing behind a switch.
+- **#1104, the song:** Google's terms for the song models say not for consumer use. To settle before anything is live.
+- The entry of v0.2.77 in versions.json is a placeholder ("In the making") and has to be written before the release.
+
 ## 2026-12-31 15:28Z
 - **Dinis: "Yes release 2.76"** (15:24:29Z, event 120e78d7-ba56-884c-af5b-8c16a9519aae). Waits for the full run 52989179281 and for the word of security on d5b7696b (its yes stands on fd0dcb27). Then: $S/release76.sh, and $S/dep76.sh with the number of the deploy.
 - **The making, first versions already in:** 1102 and 1103 by cl-1.send.design, 1106 and 1107 by cl-1.send.openrouter, 1108 by cl-1.send.dev-ops, 1112 as a study by cl-1.send.drive, 1105 advice by cl-1.send.llm. Asked of Dinis by the agents themselves: one home page for 1102 and 1063 (design), Dropbox (drive), the step file.chosen (dev-ops).
