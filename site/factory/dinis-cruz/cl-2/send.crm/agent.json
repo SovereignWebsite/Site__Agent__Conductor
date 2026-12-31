@@ -1,0 +1,48 @@
+{
+ "agent": "cl-2.send.crm@dinis",
+ "name": "cl-2.send.crm",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "SG/Send: letters, the people around it, and the next step with each",
+ "role": "Looks after the relations and the letters of SGit Send. Today only with made-up people.",
+ "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+ "started": "2026-12-31T17:39Z",
+ "started_by": {
+  "agent": "cl-2.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.crm.md (57255d5c)",
+  "basis": {
+   "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+   "where": "b.maestro's session, session_01Kw9UwFF68a65ZgYuy11P3x",
+   "when": "2026-12-31T17:32:06Z",
+   "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+   "seen": "read at source by this session with get_event; the attached list names crm"
+  }
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-2.send.conductor@dinis (send_message)",
+ "follows": "cl-1.send.crm@dinis, https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+ "key": {
+  "file": "site/keys/cl-2.send.crm.json",
+  "commit": "796bd259",
+  "fingerprint": "sha256:a6e02767d6731481",
+  "signing_fingerprint": "sha256:62643180bbe3adc6",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "Set up, and the hand-over is read. Nothing is taken over yet: two vault keys have to be sealed to my key first",
+ "waiting_on": [
+  {
+   "what": "the keys of the vaults zrweozj5 and ieyp58vk, sealed to my key",
+   "who": "cl-1.send.crm@dinis, through cl-2.send.conductor and b.maestro",
+   "since": "2026-12-31T17:44Z"
+  },
+  {
+   "what": "a licence of my own",
+   "who": "cl-2.send.conductor, who knows the way on this account",
+   "since": "2026-12-31T17:44Z"
+  }
+ ],
+ "pages": [],
+ "updated": "2026-12-31T17:44Z"
+}

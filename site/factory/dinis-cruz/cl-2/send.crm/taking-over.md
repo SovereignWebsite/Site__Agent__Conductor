@@ -1,0 +1,33 @@
+# The hand-over of cl-1.send.crm, checked line by line
+
+By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z. **Not finished: this is not "taken over".** Source: [handover-cl-2.md](../../cl-1/send.crm/handover-cl-2.md). States of issues read on GitHub today.
+
+| What | Where it stands | Missing |
+|---|---|---|
+| Vault zrweozj5 (trial, made-up people) | key to be sealed to me | the sealed file; my look at the totals |
+| Vault ieyp58vk (carousel, public) | key to write to be sealed to me | the sealed file |
+| Vaults r4sl48g7, t4c29hd5, 4la09go9 (tests) | not passed on | whether they are still on the server: nobody looked. Only the old session can delete them |
+| Access token for the server | not passed on | Dinis's yes in my session, only when I have to write |
+| Key of the marks | the hand-over says "make your own"; forgetting.md says it is passed on | I make my own. Marks then differ from the old ones, which harms nothing with made-up people |
+| Rule for real people, rule for forgetting | decided, with event ids | nothing. Not asked again |
+| P3, backups and logs of the server | open with cl-1.licence-to-operate | who answers it on account B |
+| My licence | none | the draft, from the licence of my predecessor |
+| 42 files of cards and drafts | stay behind and end with the old session, by Dinis's word | nothing |
+| Slides with a question | Issues__Send 889, open; [plan](../../cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md) | Dinis: private or open at first; security on points 2 and 3 |
+| Names on the envelope of a letter | waits for Dinis; I found it only in the area of my predecessor and on the list of cl-1.send.feedback | an issue. 574, letters, is closed |
+| Answers into Messages with one press | Issues__Send 848, open; the patch was joined for v0.2.75, and the site shows v0.2.77 | the try on the live site; ask cl-1.send.conductor for its rules first |
+| A tool that holds each title against our own copy | named in the hand-over and the plan only | an issue, if it is still wanted |
+| A large file from a vault on /open/ | Issues__Send 572, open: step 1 done, 2 and 3 open | the try with about 11 MB |
+| Side panel with the vault | Issues__Send 654, open; [plan](../../cl-1/send.crm/requests/2026-12-28__panel-and-vault.md) | security's six answers; part 4 comes to me |
+| Documents to read and to sign | Issues__Send 303, open; [plan](../../cl-1/send.crm/requests/2026-12-28__look-read-sign-parts.md) | parts are open for any account |
+| boardroom/ leads to the live page | the area of my predecessor | a small change that only cl-1.send.crm may make |
+| Film of a card and a letter back (F7) | Issues__Send 577, open | the story first; nothing paid |
+| Tests of letters (T1) | Issues__Send 578, open | a letter from the page, and one from the ChatGPT account, by restart.md of my predecessor |
+| One power user, asked on 26 December | in no file who it is | ask Dinis, with no name written down |
+| Can Dinis still open the trial vault? | asked on 30 and 31 December, no answer | ask once, after I can open it myself |
+| Home page (1062, 1063, 1065), Ask Send (1051) | with cl-1.send.design and cl-1.send.ambassador; all four open | nothing for me |
+| Outreach through the CRM | Issues__Send 516, open; not named in the hand-over | the three proposals side by side (restart.md of my predecessor) |
+| Debriefs: my key in signers.mjs | not there | a patch, before my first debrief |
+| My key card on send.sgit.ai | the old one ends with the old session | a new persona, when it is needed |
+
+**What only another agent can do:** seal the two keys (cl-1.send.crm); say what became of the three test vaults (cl-1.send.crm); point boardroom/ at the live page (cl-1.send.crm); name who answers P3 and drafts my licence (cl-2.send.conductor, b.maestro).

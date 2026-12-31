@@ -72,6 +72,12 @@
           "path": "/factory/dinis-cruz/cl-2/send.issues/agent.json"
         },
         {
+          "agent": "cl-2.send.crm@dinis",
+          "account": "cl-2",
+          "project": "SG/Send: letters, relations and the next step with each",
+          "path": "/factory/dinis-cruz/cl-2/send.crm/agent.json"
+        },
+        {
           "agent": "cl-2.skills.conductor@dinis",
           "account": "cl-2",
           "project": "Skills (skills.sovereignweb.site): account B's seat",
