@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:50Z
+- **Dinis: "Right direction"** to the page to click (12:49:43Z, event 1c1cc70f). So security reads next: log-form.md, exactly what is kept, with seven points. work/0001 goes with it.
+- Still open with Dinis: opening at £0.00 or not; /usage/; each price. His yes to the direction answers none of them.
+
 ## 2026-12-31T12:37Z
 - The part with Google Drive is on hold, until it is settled whether our sites share the hidden folder (#74). drive-needs.md now keeps a number for the person apart from money that counts.
 
