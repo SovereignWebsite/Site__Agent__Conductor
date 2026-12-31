@@ -74,7 +74,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "not yet asked: the joiner review comes first"
+  "state": "round open (Licence-to-Operate 3bd0fd9)"
  },
  "credentials_used": {
   "used": [
@@ -86,5 +86,8 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-31T12:57Z"
+ "updated_at": "2026-12-31T13:03Z",
+ "reviews": {
+  "jml": "pass at d90ef74, no conditions (Site__Agent__JML 9176d5f)"
+ }
 }

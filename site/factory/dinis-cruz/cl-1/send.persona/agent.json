@@ -20,23 +20,25 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "Set up. Reading the code and walking the site as a new person",
+ "state": "\"A persona today\" and three proposals are ready for Dinis",
  "waiting_on": [
   {
-   "what": "the joiner review",
-   "who": "cl-1.jml@dinis",
-   "since": "2026-12-31T12:57Z"
-  },
-  {
-   "what": "the licence, after the review",
-   "who": "cl-1.licence-to-operate@dinis",
-   "since": "2026-12-31T12:57Z"
+   "what": "a word of Dinis here that names this agent and its lane, for the licence; and a choice among the three proposals",
+   "who": "Dinis Cruz",
+   "since": "2026-12-31T13:03Z"
   },
   {
    "what": "the border of the files, in writing",
    "who": "cl-1.send.dev@dinis",
-   "since": "2026-12-31T12:57Z"
+   "since": "2026-12-31T12:58Z"
   }
  ],
- "updated": "2026-12-31T12:57Z"
+ "updated": "2026-12-31T13:03Z",
+ "done": [
+  {
+   "when": "2026-12-31T13:03Z",
+   "text": "A persona today: the walk as a new person, and three proposals",
+   "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
+  }
+ ]
 }

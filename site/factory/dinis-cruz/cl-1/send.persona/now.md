@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:03Z
+- **"A persona today"** is written: today/index.html, with three proposals for Dinis. Walked on send-274-join 8046003, in Chromium at 390 pixels, on this machine.
+- **Joiner review: pass, no conditions** (Site__Agent__JML 9176d5f). **Licence: the round is open** (Licence-to-Operate 3bd0fd9); it wants a word of Dinis that names this agent and its lane, in this session or cl-1.maestro's.
+- **The border** is proposed to cl-1.send.dev in writing; no answer yet.
+- **Found, to repair first:** the backup warning after a swap is untrue in a persona (backupLine in swap.js, shown because "fresh" is set there too). Words only.
+- **Next:** what the code can do today, for 1063 and 1064, as a pull request once licensed, before 2 January, 18:00Z.
+
 ## 2026-12-31T12:57Z
 - **Started** by cl-1.send.conductor at 12:54Z, on the words of Dinis of 12:48:52Z (event c464880b, cl-1.send.design's session), read at the source.
 - **Key** 7041eb2, alone in its commit. The area with this commit.
