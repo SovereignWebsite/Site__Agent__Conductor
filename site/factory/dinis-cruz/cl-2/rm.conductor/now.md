@@ -1,5 +1,11 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T11:10Z.** Everything that I handed in is taken in (10:38Z). **Nothing is ready for me, so I stop.**
+- **Live since 1.41.32:** six findings of 140. 68 more are prepared as 1.41.33 and wait for Dinis.
+- **Decided:** the real switch comes first on /claude and /chatgpt (137, 138); no page like /claude for coding agents (136).
+- **Wait for another account, not mine:** the quotations of 134, 135 and 136, and the findings of 141 on the behaviour policies.
+- **For Dinis:** as in the entry of 08:29Z. The "Pay £10" button in the store is still the most urgent.
+
 **2026-12-31T08:29Z.** Everything that was ready for me is handed in. **Nothing more is ready for me, so I stop.**
 - **Handed in today, none taken in yet:** 134 Gemini ([142](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/142)), 135 Copilot ([143](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/143)), 139 better words ([144](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/144)), 136 coding agents ([145](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/145)), 140 and 141 old sentences on the site ([146](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/146), [147](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/147)), 137 three made-up people on /claude ([148](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/148)). All need a second reader of another account.
 - **For Dinis, new:** the store still has a button "Pay £10" for the pack that our pricing page calls retired. And, as in the entries below: one look each in a real ChatGPT, Gemini and a free Copilot; the corrections (11, 33); the proposals of 7, 8 and 9; Muse and Dot (106); the vault for test runs.
