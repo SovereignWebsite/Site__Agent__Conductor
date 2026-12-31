@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 00:43Z, wake
+- No new pull request, no blocking question; newsroom v0.15.25, nothing new.
+- **Debrief 11** is made (v0.2.69 and v0.2.70), with five questions: #977, #964, the time for a key card, a word beside £5.00, the persona in Drive.
+- v0.2.71 waits for its last pieces: cg-1 (the preview), cl-2 (two points of #210; the pinned repository), cl-3 (the backup link).
+- **The three questions of the night to Dinis have no answer yet.** So nothing of them is done: no release, no build of #977, no call for cards.
+
 ## 2026-12-31 00:34Z
 - **v0.2.70 is live, with v0.2.69,** since 00:32Z (dev 621528c0), on the yes of Dinis at 00:28:14Z (event 5a8dce41-d4a0-812f-85b1-32694d5ff325: "Yes please put it live"). Second test skipped, published at the first try. Tried live: a picture for The Send tester, with the key inside.
 - **v0.2.71:** send-271-join ac2534fb. Still to come: the preview for Google Drive (cg-1), the backup link (cl-3), the two points of design on #210 (cl-2), the pinned repository (cl-2). Then security and the full run.

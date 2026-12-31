@@ -227,6 +227,22 @@
    "issues": [
     963
    ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A few words beside £5.00 at the top?",
+   "context": [
+    "Three of four AI visitors asked if they have to pay.",
+    "For example: £5.00 to try, free."
+   ],
+   "why": "It is about money, so the words are yours.",
+   "unlocks": "A first minute with one doubt less.",
+   "say": "Yes, a few words. (Or: leave the number alone.)",
+   "issues": [
+    82,
+    210
+   ]
   }
  ],
  "maybe": [

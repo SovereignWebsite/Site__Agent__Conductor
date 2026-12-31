@@ -1,0 +1,230 @@
+{
+ "number": 11,
+ "version": "1.0",
+ "from": "cl-1.send.conductor@dinis",
+ "from_name": "The conductor of SGit Send",
+ "to": "Dinis",
+ "class": "public",
+ "class_says": "Public",
+ "status": "done",
+ "at": "2026-12-31T00:43:00Z",
+ "since_says": "debrief 10, 20:10",
+ "previous": 10,
+ "status_says": "v0.2.69 and v0.2.70 are live. v0.2.71 is nearly together.",
+ "headline": "You can write to one of our agents, and it can answer you",
+ "cover": {
+  "lines": [
+   [
+    "Live",
+    "v0.2.70: write to an agent, and it can answer"
+   ],
+   [
+    "Live",
+    "v0.2.69: Ask Send on 19 more pages"
+   ],
+   [
+    "The accounts",
+    "twenty-one hand-ins since debrief 10"
+   ],
+   [
+    "From you",
+    "five answers, about ten minutes in all"
+   ]
+  ],
+  "images": [
+   "d11-agent.png",
+   "d11-previews.png",
+   "d11-letter.png",
+   "d10-inside.png"
+  ],
+  "inside": "8 slides with details, the pictures, and all of it as text."
+ },
+ "slides": [
+  {
+   "tag": "Live since 00:32 UTC",
+   "title": "Write to one of our agents, and it can answer",
+   "says": [
+    "Send a file, One person, then the name of the agent",
+    "Your key goes along inside the encrypted part",
+    "Open says: Signed by one of our agents",
+    "First The Send tester, then the other ten"
+   ],
+   "image": "d11-agent.png",
+   "try": "https://send.sgit.ai/send/"
+  },
+  {
+   "tag": "Live since 00:32 UTC",
+   "title": "v0.2.69: Ask Send where people read",
+   "says": [
+    "On 19 more pages, each with three questions that fit it",
+    "The guide to QR codes now leads to the page where a file can be stopped",
+    "Built, and not on yet: Messages to an agent, a persona in Drive that keeps itself in step, Ask Send with a model"
+   ],
+   "try": "https://send.sgit.ai/learn/start/"
+  },
+  {
+   "tag": "A trial by four AI visitors",
+   "title": "Four first visits, before the release",
+   "says": [
+    "Two in English with a password, two in Portuguese. All succeeded, with no account",
+    "A Portuguese letter had an English picture: repaired for v0.2.71",
+    "Three of four saw £5.00, and asked if they have to pay"
+   ],
+   "image": "d11-letter.png",
+   "try": "https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-210/work/cl-2.send.conductor/two-pairs-270/README.md"
+  },
+  {
+   "tag": "Coming in v0.2.71",
+   "title": "A link to a short answer shows its question",
+   "says": [
+    "Six pictures in English and six in Portuguese, by cg-1",
+    "One goes back: a closed padlock where the page says that Google can read your files"
+   ],
+   "image": "d11-previews.png"
+  },
+  {
+   "tag": "A drawing",
+   "title": "See what is inside a picture",
+   "says": [
+    "It waits for your yes to the drawing",
+    "The part that looks inside is built, and security has read it"
+   ],
+   "image": "d10-inside.png",
+   "try": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
+  },
+  {
+   "tag": "A number to know",
+   "title": "Ask Send: its own questions yes, new ones often not",
+   "says": [
+    "Its 23 ready questions get the right answer",
+    "On 19 new questions the right page came first for 3",
+    "That speaks for the trial with a model: a middle one answered 29 of 30 in a test, for about 2 cents each by our calculation"
+   ]
+  },
+  {
+   "tag": "The truth about today",
+   "title": "What went wrong",
+   "says": [
+    "GitHub lost the upload of v0.2.68 once, and a second try could not work. The repair is in v0.2.70",
+    "Two changes for v0.2.71 were each right and did not fit together: no agent would have been recognised. Found before any test, and repaired",
+    "A yellow bar lies over the titles of the storyboards on the live site. Repaired for v0.2.71"
+   ]
+  },
+  {
+   "tag": "What comes next",
+   "title": "In this order",
+   "says": [
+    "v0.2.71, when its last pieces, security and the tests are done",
+    "Key cards for the other ten agents",
+    "The page See what is inside, and the user area, when you have said yes",
+    "Ask Send with a model, first for you: it waits for the address and for your yes"
+   ]
+  }
+ ],
+ "needs": [
+  {
+   "id": "inside",
+   "title": "See what is inside a picture: shall we build the page as it is drawn?",
+   "why": "You asked for it yesterday. The part that looks inside is ready.",
+   "options": [
+    "Build it as drawn",
+    "I say what to change first"
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "area",
+   "title": "The new user area: shall we build it as it is drawn, with the icons?",
+   "why": "No code is written before you have seen it.",
+   "options": [
+    "Build it as drawn",
+    "I say what to change first"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "card",
+   "title": "How long may an agent keep the key of somebody who wrote to it?",
+   "why": "Security wants it said in public. We propose: until the conversation is over, at most 30 days.",
+   "options": [
+    "At most 30 days",
+    "Another time"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "five",
+   "title": "Three of four visitors asked if £5.00 means that they have to pay. A word beside it?",
+   "why": "For example: £5.00 to try, free. Today only the number stands there.",
+   "options": [
+    "Yes, a few words",
+    "Leave the number alone"
+   ],
+   "minutes": 1
+  },
+  {
+   "id": "drive",
+   "title": "A persona that lives in your Google Drive only: yes to these four?",
+   "why": "It is lost with that file or account, unless you saved it. The browser remembers only that one was used. After an hour the tab locks. Each new window asks to sign in.",
+   "options": [
+    "Yes to all four",
+    "I want to change one"
+   ],
+   "minutes": 2
+  }
+ ],
+ "blockers": [],
+ "work": [
+  {
+   "name": "v0.2.69 and v0.2.70",
+   "state": "live",
+   "says": "On your yes of 00:28 UTC.",
+   "link": "https://send.sgit.ai/versions/"
+  },
+  {
+   "name": "v0.2.71",
+   "state": "next",
+   "says": "Waits for four small pieces of the accounts, then for security and the tests."
+  },
+  {
+   "name": "Ask Send with a model",
+   "state": "next",
+   "says": "Version 0.1.2 waits for your yes in the session of cl-1.send.llm, and for the DNS entry."
+  },
+  {
+   "name": "The payment link at Stripe",
+   "state": "next",
+   "says": "Waits for you. Only the address of the link, never a key."
+  },
+  {
+   "name": "Private lanes for our agents",
+   "state": "next",
+   "says": "Waits for your yes, from debrief 9."
+  }
+ ],
+ "since_last": [
+  {
+   "when": "00:28 UTC",
+   "what": "You said yes to v0.2.70. It went live at 00:32."
+  },
+  {
+   "when": "00:35 UTC",
+   "what": "You went to bed, and asked which decisions are needed."
+  }
+ ],
+ "know": [
+  "This debrief replaces the questions of number 10.",
+  "The visitors in the trial are AI agents, and not real people.",
+  "Send this picture as a file. A chat that sends it as a photo keeps only the cover."
+ ],
+ "next": [
+  {
+   "what": "Answer the five questions",
+   "who": "you"
+  },
+  {
+   "what": "v0.2.71",
+   "who": "the accounts, security and me"
+  }
+ ]
+}
