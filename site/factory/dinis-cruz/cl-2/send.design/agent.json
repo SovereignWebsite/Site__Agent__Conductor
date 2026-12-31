@@ -21,14 +21,34 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. Walks the home page of v0.2.80 and reads the patches of cg-2 and cl-3",
+  "state": "The first three tasks are handed in: pull request 1205 of Issues__Send, and comments on #713, #1103, #1119, #1128, #1164, #1165",
   "waiting_on": [
     {
       "what": "a licence, before any push to the site of Send",
       "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor",
       "since": "2026-12-31T19:00Z"
+    },
+    {
+      "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T19:08Z"
+    },
+    {
+      "what": "pull request 1205 taken in, with 1188, 1198, 1192 and 1196 for v0.2.81",
+      "who": "cl-2.send.conductor@dinis and cl-1.send.conductor@dinis",
+      "since": "2026-12-31T19:08Z"
+    },
+    {
+      "what": "a look at the plan of #1119 before the page of step 1",
+      "who": "cl-2.send.drive@dinis and cl-2.send.dev@dinis",
+      "since": "2026-12-31T19:08Z"
+    },
+    {
+      "what": "if cl-3 makes the small copy of the card on a phone (#1128)",
+      "who": "cl-3.send.conductor@dinis",
+      "since": "2026-12-31T19:08Z"
     }
   ],
   "licence": null,
-  "updated": "2026-12-31T19:00Z"
+  "updated": "2026-12-31T19:08Z"
 }

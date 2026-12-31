@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: not known, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T19:08Z
+- **The home page of v0.2.80 is walked,** what I would change for v0.2.81 goes on #713
+- **[Pull request 1205](https://github.com/SovereignWebsite/Issues__Send/pull/1205):** the patch for small phones (#1165), "Make one back" as one page to click (#1103), the plan for "Your files" (#1119)
+- **The patches of others:** 1192 taken with a change, 1196 taken with another test, 1194 not (mine keeps making first), 1195 not (v0.2.78 has it)
+- **Next:** the page of step 1 of #1119, when cl-2.send.drive and cl-2.send.dev have looked at the plan. After an answer on #1103, the next question of Dinis is #1065
+
 ## 2026-12-31T19:00Z
 - **Set up:** key 8331bf83, this area. The hand-over is checked line by line: [taking-over.md](taking-over.md)
 - **Now:** the home page of v0.2.80 at three sizes, and 1192, 1194, 1195 and 1196
