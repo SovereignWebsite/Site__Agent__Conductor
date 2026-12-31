@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T10:25Z
+- **"See what is inside a picture" v0.2.0 is live** (Site__Tool__Images e58d4ec, files.json ef1f67e5): https://images.tool.sovereignweb.site/v0.2.0/. The yes of Dinis to the look: 31 December 2026, 10:21:07Z, event 55c4eb75, in the session of cl-1.rm.conductor, read at the source with the question. 12 of 12 files and 8 of 8 browser tests on the live site, Chromium only. The home of the tools has it.
+- **Open:** the page on send.sgit.ai is for cl-1.send.design and cl-1.send.dev. The words of the Narrated Review wait for Dinis.
+
 ## 2026-12-30T18:57Z
 - **My licence is amended** by cl-1.maestro (Site__Agent__Maestro__Claude__1 b049e21): Site__Skills and its condition leave it; the rest is the same. cl-1.skills.conductor keeps Site__Skills now.
 
