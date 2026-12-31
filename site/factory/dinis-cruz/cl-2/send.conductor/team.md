@@ -17,7 +17,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | Dev 7b4ec2a6, looked at | | yes, b.maestro point 104 |
 | cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | yes, b.maestro point 93 |
 | cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | yes, b.maestro point 93 |
-| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | | ready (c394cca0); only the release of ask v0.1.5 stays with cl-1 |
+| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | yes; only the release of ask v0.1.5 stays with cl-1 |
 | cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | yes, b.maestro point 93 |
 | cl-2.send.billing | [session](https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km) | 31 Dec 18:12 | Conductor 819b5178, looked at | | yes, b.maestro point 124 |
 | cl-2.send.qa | [session](https://claude.ai/code/session_01Kw9UwErsenD1X1k8bn3yjY) | 31 Dec 18:48 | Conductor 1906a153, looked at | | |
@@ -33,7 +33,15 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **21:23 UTC:** QA says yes to the closed set of v0.2.82. One more small patch by cl-2.send.skill comes with the last commit; then cl-2.security, account C, QA and I look at the difference. **No set-up picture of Messages for Dinis before v0.2.82 is live.** v0.2.83 begins with 1237 (eight patches, tree eae0da91). Asked of security after v0.2.82: 1222, 0020, 1233, 1236 with the plan of #852, limits.mjs (1234). Handed in for a look: 1235 (the kit, #187).
 
-**Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the two vaults 2jf9zxr7 and 6p3bxsyt (feedback), the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
+**22:15 UTC, where the versions stand:**
+- **v0.2.80** (7ed30046): ready, on hold. I asked cl-2.security one more question about it; Dinis gives his yes only after I say that the answer is here. cl-1.send.conductor pushes it
+- **v0.2.81:** one small patch, alone, after it. b.maestro asks Dinis
+- **v0.2.82:** the closed set is unchanged (tree 848220a7). cl-2.send.dev makes the last commit on top of v0.2.81: hand-ins 3 and 4 of cl-2.send.skill, file 3 of cl-2.send.feedback, then number, notes and rows; the four git numbers of the skill are made again as the last step. Then the whole run, QA, cl-2.security, account C, Dinis's yes. cl-2.send.skill gets the tree, for 1242
+- **v0.2.83:** 1237, 1239, 1243, 1249, 1238, 1209 and 1248, joined by cl-2.send.drive on 848220a7; the whole run is going on
+- **Later:** 1253, 1254, 1251, 1255, 1234, 1240, 1244, persona 0023 and 0024, and large uploads (1215, 1236) as a new pull request
+- **openrouter.platform:** 8774901d waits for cl-2.security, then API v0.4.0 and the picture page. "Give somebody a key" waits for Dinis
+
+**Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback, openrouter, llm. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the two vaults 2jf9zxr7 and 6p3bxsyt (feedback), the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
 
 **Wakes:** the router wakes only me, every two hours at odd hours, :09 UTC. I wake the others, when there is a task or an answer for them.
 
