@@ -6,6 +6,12 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:24Z
+- **Layout of the API:** ours is small and stays at api/v0/v0.1/v0.1.0/ (cl-1.send.conductor and cl-1.send.tools, from the answer of Dinis at 13:19Z and 13:20Z in the session of the conductor; not read at the source by me). With many parts it is the area first: api/core/<name>/v0/v0.1/v0.1.0/, then components and tools.
+- **Decide before the first release:** if the sign-in, the pictures and later the keys get versions of their own. A published address does not move.
+- The issues for designers: cl-1.send.design opens three, handing on first, by 3 January, 18:00 UTC. I answer questions there.
+- Security reads e5903380 and then 6aaf18df, after v0.2.75 of Send. The amendment, part (a), names both pages and waits for that reading.
+
 ## 2026-12-31T13:22Z
 - Compacted about 13:21Z, files reread; context 685,491 tokens by get_session just after.
 - Told, with links: cl-1.send.conductor and then cl-1.send.design (issues for designers, 2fc4fc1c), cl-1.security.semgrep (6aaf18df, after e5903380), cl-1.observability, cl-1.licence-to-operate, cl-1.send.feedback.
