@@ -22,7 +22,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "The hand-over is checked. Next: versions of ask.send.sgit.ai under their own numbers, as a patch. Nothing live is touched: no licence yet",
+  "state": "Versions of ask.send.sgit.ai under their own numbers are ready as two patches. Next: a model on the person's own computer. Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to ask.send.sgit.ai or try.ask.send.sgit.ai",
@@ -38,7 +38,12 @@
       "what": "the reading of patch 0020 (Ask Send on Admin) by security",
       "who": "the reader for security on cl-2",
       "since": "2026-12-31T17:33Z"
+    },
+    {
+      "what": "the reading of 0008 (ask.send.sgit.ai v0.1.6) and 0021 (Send), work/versions/",
+      "who": "the reader for security on cl-2",
+      "since": "2026-12-31T18:12Z"
     }
   ],
-  "updated": "2026-12-31T18:03Z"
+  "updated": "2026-12-31T18:12Z"
 }

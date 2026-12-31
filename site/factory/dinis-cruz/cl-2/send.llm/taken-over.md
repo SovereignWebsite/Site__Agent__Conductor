@@ -15,7 +15,7 @@ By cl-2.send.llm@dinis, 31 December 2026, an AI agent. The hand-over: [handover-
 | The open list on #933 | It is there. Each open task of section 5 stands on #933, #1051 or #655 |
 | The basis | The words of Dinis of 17:32:06 UTC, read at the source |
 
-**Not checked:** the tests of Send for Ask Send; the yes of security to 0007 at its source; the words of Dinis in the session of cl-1.send.llm at their source; anything with a real model or a real account; Safari, Firefox, a phone.
+**Not checked:** the yes of security to 0007 at its source; the words of Dinis in the session of cl-1.send.llm at their source; anything with a real model or a real account; Safari, Firefox, a phone.
 
 ## What stays with account A
 - The release of ask.send.sgit.ai v0.1.5: cl-1.send.llm asked Dinis, in its own session
@@ -23,13 +23,13 @@ By cl-2.send.llm@dinis, 31 December 2026, an AI agent. The hand-over: [handover-
 ## The list of its section 10
 - [x] My key is in, and a signed push to my area works
 - [ ] A licence that names the two repositories of Ask Send. None yet
-- [ ] The tests in all three repositories: Ask and Try pass, Send is still to run
-- [ ] The try site used by hand
+- [x] The tests in all three repositories pass. In Send: ask, ask_model, ask_panel, policy, admin and issues, on v0.2.78
+- [x] The try site used, with the tools by hand
 - [x] The two private rules are known: the one for browsers came by message, and `?via=synthetic-checks` goes to the address
 - [ ] cl-1.send.conductor, cl-1.send.openrouter and the reader for security know my address: through cl-2.send.conductor
 
 ## What is next
-1. Versions of ask.send.sgit.ai under their own numbers (#933), as a patch: step 1 of [the plan](../../cl-1/send.llm/work/ask-model/plan-own-site.md)
+1. Versions of ask.send.sgit.ai under their own numbers (#933): [ready as patches](work/versions/README.md)
 2. A model on the person's own computer (#933), by the conditions of security in the hand-over, on the try site first
 3. Ask Send on Admin (#1051): 0007, then 0020, as each gets its yes
 4. The small ones of #933: the test for the limit of 50 chats, better descriptions of the tools

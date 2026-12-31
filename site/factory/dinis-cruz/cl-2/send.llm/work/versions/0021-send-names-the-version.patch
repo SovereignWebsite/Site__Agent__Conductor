@@ -1,0 +1,40 @@
+From 279b0befabea6cf853304194ebeb42364e87a197 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:10:37 +0000
+Subject: [PATCH] Ask Send with a model: Send names the version of
+ ask.send.sgit.ai that it uses (Issues__Send #933)
+
+Agent: cl-2.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok
+---
+ tests/test_ask_model.mjs     | 2 +-
+ website/assets/ask/model.mjs | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
+index 1f7f8959e..be500f4ca 100644
+--- a/tests/test_ask_model.mjs
++++ b/tests/test_ask_model.mjs
+@@ -19,7 +19,7 @@ async function opened(at = '/send/', { site = SITE } = {}) {
+ }
+ describe('Ask Send with a model: what the page tells it', () => {
+     test('/model opens it at its own address; it gets its tools, and the text of the page that the person sees', async () => {
+-        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look', 'page.show', 'page.go', 'help.choices', 'versions.read']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL)); assert.equal(await page.getAttribute(MODEL, 'allow'), 'language-model')
++        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look', 'page.show', 'page.go', 'help.choices', 'versions.read']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL)); assert.equal(await page.getAttribute(MODEL, 'allow'), 'language-model'); assert.match(frame().url(), /^https:\/\/ask\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/$/, 'one version by its number, which never changes: not whatever is new there')
+         const t = await call('docs.page', { page: '/sent/', about: 'list' }); assert.deepEqual(Object.keys(t).sort(), ['kind', 'path', 'text']); assert.equal(t.text, readFileSync(path.join(M.WWW ?? path.resolve(import.meta.dirname, '../www'), 'pt/sent/index.md'), 'utf8')); const long = await call('docs.page', { page: '/learn/problems/', about: 'palavras da cópia de segurança' }); assert.ok(long.text.length < 11500 && long.text.length > 2000); assert.match(long.text, /This page has more parts/); const f = await call('docs.search', { words: 'quanto custa' }); assert.equal(f.came.answers[0].page, '/use/pricing/'); assert.ok(f.came.answers[0].answer.length > 20); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('on a page to read, which has no policy of its own, it opens too', async () => { const { v, heard } = await opened('/learn/'); assert.equal((await heard(1))[0].page, '/learn/'); assert.deepEqual(v.faults, []); await v.context.close() })
+diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
+index 9f69f1ac9..aaecb62a0 100644
+--- a/website/assets/ask/model.mjs
++++ b/website/assets/ask/model.mjs
+@@ -7,7 +7,7 @@ import { ANSWERS, offered } from './answers.mjs'
+ import { news } from './news.mjs'
+ import { mayAsk, may, modelMay, forModel, PAGES } from './tools.mjs'
+ import { find, part } from './find.mjs'
+-const AT = 'https://ask.send.sgit.ai', LONG = 200000
++const AT = 'https://ask.send.sgit.ai/v0.1.6', LONG = 200000          // a version by its number: it never changes there, so a release there changes nothing here. The channel looks at the origin alone
+ const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox'          // another address, so it reads nothing here; the window is for the sign-in
+ 
+ /** The text of one of our pages, in the language of this one. '' when it is not there. It comes as a script of our own (ask_texts in tools/sitekit.py): the policy of /send/ and the other app pages refuses a fetch, also from our own site, and that stays so. */
