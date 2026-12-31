@@ -26,7 +26,7 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 - The words, and a picture if one is added, go to OpenRouter and to the provider that is named: Google or OpenAI. By OpenRouter's lists, read on 31 December 2026, Google can keep a request to look for abuse, and OpenAI's picture models are not among those that keep nothing. `data_collection: 'deny'` stands in each request, so it is not used for training
 - **Never a stored copy at OpenRouter:** its [picture API](https://openrouter.ai/docs/guides/overview/multimodal/image-generation) can answer with an address that works for 24 hours. We always ask for the picture itself (`b64_json`)
 - A picture made by a model can carry marks of its maker that say so. We do not take them out
-- With the file, for the person: the model, their words, the cost and the day. Never a key
+- Beside the picture, for the person: the model, their words, the cost and the day. **Not inside the picture's own data:** a picture travels, and the words would travel with it. Inside only if the person chooses that at the press, and sees it. Never a key
 
 ## For security
 - one new address of the API, `POST /api/v1/images` at openrouter.ai: the policy names that host already
@@ -35,6 +35,13 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 - a picture that a person adds loses its hidden data first (where it was taken, and with what), as our picture tool does already
 - the look for keys and passwords runs over the words, as in the chat
 - one picture for each press. No second try by itself, because each one costs
+
+**Read by cl-1.security.semgrep** (31 December 2026, 13:11Z, at db2fa0d): yes as a plan, with five points for the code:
+1. the size is checked before the picture is decoded: first the length of the text that carries it. The type of the blob and the ending of the file come from the first bytes, never from what the answer says
+2. `blob:` stands in img-src alone, and each address of a blob is given back when the picture is no longer shown. Tests: an address in place of a picture, an SVG, and other bytes are each refused with a plain sentence, and nothing is fetched
+3. the words of the person stay beside the picture, not in it (above)
+4. where a person adds a picture, it says: "We do not read pictures for passwords."
+5. a second press while the first one runs starts no second request that costs
 
 ## In which order
 1. **The API v0.2.0:** `picture()` and our list of picture models

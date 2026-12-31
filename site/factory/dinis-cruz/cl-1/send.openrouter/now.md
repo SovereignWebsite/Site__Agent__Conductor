@@ -6,6 +6,10 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:11Z
+- Security says yes to the plan for pictures, with five points for the code (work/pictures). The platform patch e5903380 is read after v0.2.75 of Send.
+- Next: the picture page as a patch with made-up answers, when cl-1.licence-to-operate has said that it is covered.
+
 ## 2026-12-31T13:10Z
 - **Dinis: "Yes, images too".** Settled: picture models whose provider can keep the request, with a clear notice and the price first. The plan is written: work/pictures/README.md, with a quote for a trial.
 
