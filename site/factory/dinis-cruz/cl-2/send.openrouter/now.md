@@ -1,8 +1,14 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 16 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 17 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T22:06Z
+- **The order of the releases,** set by cl-2.send.conductor: Google by one route with "18 or older", then the page of cl-1.send.openrouter, then the API v0.4.0 with the picture page. In v0.4.0 I take the second route of Google out before it is out. I make the final row when it is known who finishes the second one
+- **When Dinis says yes on #1157:** security reads work/one-google, and then I ask for that release here, by its commit
+- I looked at pull request 1244, the song, as the keeper of the real page
+- Until an answer comes I begin nothing new
 
 ## 2026-12-31T22:02Z
 - **Fifth compaction** at 21:47:28: 369,215 tokens before, 59,054 after
