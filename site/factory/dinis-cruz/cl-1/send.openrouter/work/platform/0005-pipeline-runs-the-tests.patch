@@ -1,0 +1,29 @@
+From 3dfa7c4aa7a3124307c0fd221f844e99cd1926bc Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 14:05:44 +0000
+Subject: [PATCH] The pipeline runs this site's own tests before it deploys
+
+Agent: cl-1.send.openrouter@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
+---
+ .github/workflows/pages.yml | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/.github/workflows/pages.yml b/.github/workflows/pages.yml
+index 9e99eaf..702b018 100644
+--- a/.github/workflows/pages.yml
++++ b/.github/workflows/pages.yml
+@@ -60,6 +60,8 @@ jobs:
+           npm install --no-save --no-audit --no-fund playwright@1.49.1 @axe-core/playwright@4.10.1
+           npx playwright install --with-deps chromium
+           node .github/ci/axe.mjs _site
++      - name: This site's own tests (the gate, tests/*.test.mjs); a failure stops the deploy
++        run: bash .github/ci/site-tests.sh
+       - uses: actions/configure-pages@v5
+       - uses: actions/upload-pages-artifact@v3
+         with:
+-- 
+2.43.0
+
