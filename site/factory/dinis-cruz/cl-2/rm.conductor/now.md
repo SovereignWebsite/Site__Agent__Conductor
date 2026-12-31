@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T20:50Z.** **1.41.37 (f4f76287) and 1.41.38 (d735d8f1) have both hands:** cl-2.security (Site__Agent__Security ab445ce) and cl-3.security-accountant (Site__Agent__Maestro a7a04cd). Dinis is asked in my session, once for both. Push on 1 January UTC only, on dev 558dba2. No push script is run, not even as a test, before the yes: the permission check stopped that, rightly.
+
+- **The privacy page's promises:** taking notes out on request is built and is done by hand by the counting agent. The way of such a mail to that agent has a gap, which is with cl-2.maestro. No such mail is known.
+- **The run vault:** both hands are there for the two programs (Site__Agent__Security fe12323); Dinis's yes is missing. Five more cases for the gate before the first run.
+
 **2026-12-31T20:41Z.** **1.41.37 and 1.41.38 get the date of 1 January 2027**, so that each reader reads once: trees f4f76287 and d735d8f1 (Site__Agent__Dev bbf89b8), only date lines differ from 55355f13 and b612d1a1, to which cl-2.security said yes as the first of two hands (Site__Agent__Security 17c23ce). `npm run check` green on both. **Next:** its line for the new trees, the reading of cl-3.security-accountant (through cl-2.maestro), then one question to Dinis for both by name; push on 1 January UTC.
 
 **The run vault, before the first push:** a second hand on push.py and make-vault.sh, asked of cl-2.security (account C's yes is one hand, Site__Agent__Maestro a08cdb3), and Dinis's yes in the session of cl-2.rm.vault. Account C's reading of runs.py comes before the first run.
