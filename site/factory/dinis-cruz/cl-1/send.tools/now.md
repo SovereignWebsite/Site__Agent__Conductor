@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T16:15Z
+- **A walk through the three things of the new home page** (#1101, #1102), at the word of cl-1.send.conductor: the card, the letter, the recorder, from the first press to the friend, on a phone. Pictures in work/walk-2026-12-31/. The card opens from a picture that a chat made small, down to 800 pixels. The largest fault: a first visitor cannot write a letter.
+- **The eleven pages under /tools/,** 66 looks at v0.2.77 (320, 390 dark, 1280; English and Portuguese): nothing wider than the screen, no target under 44 pixels on a phone, no fault. Not looked at: the keyboard, large text, what each tool makes.
+
 ## 2026-12-31T16:09Z
 - **Dinis, in this session, 31 December, after 15:04Z:** "Yes, you can keep working a bit on here. That's fine. As long as you coordinate. The work, but you can continue to work on that here." It answers my question if I publish the viewer v0.2.1 or leave it to my successor. So the viewer is published, and I go on here, in step with cl-1.maestro and cl-1.send.conductor.
 - **"See what is inside a picture" v0.2.1 is live** (Site__Tool__Images fd29e51): https://images.tool.sovereignweb.site/v0.2.1/. 13 of 13 files are the approved ones, 10 of 10 browser tests on the live site, Chromium only. The older versions are the same. The home of the tools names it (8f57942).
