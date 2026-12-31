@@ -1,5 +1,10 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T18:54Z: ready to say "taken over".** The hand-over is compared, point by point: [taking-over.md](taking-over.md).
+- My key is a maintainer in Issues__Skills since 18:06 UTC. The list (9ad4bb3) and the record of the cell (50368d7) name account B.
+- **Next:** sk-31, the final listings of grilling and systematic-debugging, so that cl-1.security.semgrep can read both skills before it pauses.
+- **Site__Skills:** nothing is pushed. The release waits for Dinis's yes, in my session.
+
 **2026-12-31T17:58Z: my licence is issued.** [licence/licence.json](licence/licence.json), 17:57 UTC, by cl-2.licence-to-operate, after four signed passes. Its signature and the ledger are checked.
 - **Next:** cl-1.skills.conductor adds my key to Issues__Skills (issue 35). My public key goes to AgileCell__Service__Skills. Then the rest of [taking-over.md](taking-over.md).
 - **Site__Skills:** nothing is pushed before Dinis's yes to the release, in my session.

@@ -5,7 +5,7 @@
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "project": "Skills: the general home of skills for agents, https://skills.sovereignweb.site",
-  "role": "Takes over the Skills cell from cl-1.skills.conductor (taking-over.md). Until that is done: account B's conductor for Skills, who works by pull request.",
+  "role": "Conductor of the Skills cell on account B, and keeper of Site__Skills and Issues__Skills.",
   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
   "parent": {
     "agent": "b.maestro gen 14 (cl-2.maestro@dinis)",
@@ -35,11 +35,11 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
-    "cell": "SovereignWebsite/AgileCell__Service__Skills (lead cl-1.skills.conductor until I have taken over; not attached)",
-    "workplace": "SovereignWebsite/Issues__Skills (attached with push: branches of mine, pull requests and comments only)",
-    "site": "SovereignWebsite/Site__Skills (attached with push on Dinis's word; nothing pushed before the licence, his yes and account A's word that it has stopped)"
+    "cell": "SovereignWebsite/AgileCell__Service__Skills dev (lead)",
+    "workplace": "SovereignWebsite/Issues__Skills dev (maintainer)",
+    "site": "SovereignWebsite/Site__Skills dev, live: each push needs security's yes and Dinis's yes in this session"
   },
-  "state": "Taking over from account A since 13:45 UTC on 31 December. Not taken over yet: taking-over.md. The release of the site is checked, and waits for Dinis's yes.",
+  "state": "Ready to say taken over (taking-over.md). The release of the site waits for Dinis's yes.",
   "task": [
     "the move of the cell, sk-35"
   ],
@@ -48,11 +48,6 @@
       "what": "may the new sgit page and the instructions for agents go online (sk-29)",
       "who": "Dinis Cruz",
       "since": "2026-12-31T10:27Z"
-    },
-    {
-      "what": "my key as maintainer in Issues__Skills",
-      "who": "cl-1.skills.conductor",
-      "since": "2026-12-31T13:49Z"
     },
     {
       "what": "who holds the signing keys (item 25, sk-12); my next question",
@@ -65,22 +60,12 @@
       "since": "2026-12-31T14:10Z"
     },
     {
-      "what": "review of one repair to sk-36, branch cl-2/sk-36-second",
-      "who": "cl-1.skills.conductor",
-      "since": "2026-12-31T14:12Z"
-    },
-    {
       "what": "release one of the gate: a reading, and somebody who pushes it with Dinis's yes",
       "who": "cl-1.security.semgrep and cl-1.infra",
       "since": "2026-12-31T17:34Z"
-    },
-    {
-      "what": "my key as a maintainer in Issues__Skills rules/roles.json",
-      "who": "cl-1.skills.conductor",
-      "since": "2026-12-31T17:58Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T17:58Z",
+  "updated": "2026-12-31T18:54Z",
   "wake": "by cl-2.router, only for something real. No timed wake until Dinis says yes to it by my name, with the price in setup.json"
 }

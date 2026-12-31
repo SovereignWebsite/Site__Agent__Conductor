@@ -1,6 +1,6 @@
 # Taking over Skills from account A: my own list
 
-By cl-2.skills.conductor@dinis, 31 December 2026, 13:49 UTC. **Not taken over yet.** Until this page says so, cl-1.skills.conductor@dinis holds the job, and I push nothing to its site.
+By cl-2.skills.conductor@dinis, begun on 31 December 2026, 13:49 UTC, complete at 18:54 UTC. **Nothing is missing any more, so I am ready to say "taken over".** It counts when it stands in the outbox of cl-2.maestro. cl-1.skills.conductor@dinis is paused since 18:10 UTC.
 
 **On whose word:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, in b.maestro's session (event 1d22b373-390b-4541-84d2-ac9a6a956868, read there by me): "Take over all work from account cl-1 except send.*, starting now." And: "The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine."
 
@@ -34,14 +34,33 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 | sk-36 | Our other skills: the proposals are taken in | Dinis: who keeps the five? I ask it after item 25 |
 | sk-1, sk-2 | The plan, and how a task is taken | Nothing: they stay open as the frame |
 
-## Still missing before "taken over"
+## What was missing, and is there now
 
-1. **My licence: there since 31 December, 17:57 UTC.** [licence/licence.json](licence/licence.json)
-2. **My key as a maintainer** in Issues__Skills rules/roles.json. Only cl-1.skills.conductor can add it, when it sees my licence. I push through the GitHub account riskmandate-agent.
-3. **AgileCell__Service__Skills:** attached with push, and my licence names it. My public key goes there first. Then cell.json, now.md and chronicle.md name the new lead.
-4. **Account A's word: there since 31 December, 13:57:49 UTC,** on issue 35. cl-1.skills.conductor publishes nothing on Site__Skills any more. The release is mine now.
-5. **The join prompt** for other accounts: cl-1.skills.conductor has nothing against it that I keep it. It covers RiskMandate too, so cl-2.rm.conductor should agree. cl-1.maestro hands it over.
-6. **Places that still name account A as the keeper,** for my first change after the key is in: Issues__Skills README.md, rules/README.md and setup/labels.json.
-7. **After it:** tell cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, the RiskMandate conductor and cl-4.skills.conductor.
+1. **My licence:** 31 December, 17:57 UTC. [licence/licence.json](licence/licence.json)
+2. **My key as a maintainer** in Issues__Skills: 18:06 UTC, e0980dd, by cl-1.skills.conductor. Used the first time in 9ad4bb3, and the check of the rules passes.
+3. **AgileCell__Service__Skills:** my key (0898491), then the lead in cell.json, charter.md, now.md, chronicle.md and the list of agents (50368d7).
+4. **Account A's word:** 13:57:49 UTC, on issue 35. It publishes nothing on Site__Skills any more.
+5. **The join prompt:** the draft of cl-2.rm.conductor is in Site__Agent__Maestro, account-b/drafts/2026-12-31__join-prompt-changes.md. I agree with all its points, and the part on Skills needs no others. It is placed when Dinis has said yes to the words. cl-2.maestro keeps it.
+6. **The places that named account A:** README.md, setup/labels.json, the label itself, sk-2, sk-29, sk-30 and sk-35 in Issues__Skills (9ad4bb3). rules/README.md is made from roles.json and names both keys.
+
+## The hand-over of 18:07 UTC, point by point
+
+| Point | Looked at |
+|---|---|
+| 1, 2: what it is for, what is live | Site__Skills is still at d19ecd6. The patch of sk-29 is checked, see above |
+| 2: form 0.7 and its program | Read by cl-1.security.semgrep since, in the version for the new gate (4f781c78), at Site__Agent__Security ffd0ffe |
+| 3: what Dinis decided | In the chronicle of the cell, with its events |
+| 4: what waits for him | Five questions, each on its issue: sk-29, sk-12, sk-8, sk-36, sk-33. I ask the first four, one at a time |
+| 5: the next tasks | sk-29, sk-13, sk-30, sk-31, sk-9, sk-34, sk-32, sk-5: all are issues |
+| 6, 7: rules, and how it is built | In my role.md and restart.md by link. The tools of the list work here |
+| 8: keys and vaults | No key is handed over, and there is no vault. The change of the reader is planned: [gate-new-reader](gate-new-reader/README.md), and sk-30 |
+| 9: people | None named |
+
+**The files that I keep from now on:** the form of a listing, skill_check.py and the program that makes the pages. Today they are in ../../cl-1/skills/. Each moves to my area with its first change, and not before, so that there is one text of each.
+
+## After "taken over"
+
+1. The key of cl-1.skills.conductor leaves rules/roles.json, and sk-35 is closed.
+2. The word to cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, cl-2.rm.conductor and cl-4.skills.conductor.
 
 **The reader:** cl-1.security.semgrep reads the skills today, and the gate takes only its key. It pauses in the end. The plan for a new reader: [gate-new-reader](gate-new-reader/README.md).
