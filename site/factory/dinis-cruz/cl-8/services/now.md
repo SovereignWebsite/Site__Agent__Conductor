@@ -4,6 +4,9 @@ Licence: gen 6 round asked 12 Dec 19:27Z (gen 5's licence covered gen 5 only).
 
 Newest first. Times UTC.
 
+## 2026-12-31 19:23Z: examples harvest 31 Dec
+- Examples gen 2, Site__Factory a54fee8: level 1, 103 repositories, 3585 commits (1 withheld), the busiest day so far; level 2 subjects only (Send site v0.2.73 to v0.2.80, an Activity page in Admin; RiskMandate hand-back and feedback pages live, counting on riskmandate.ai live); no new catalogue candidates; check.mjs ok (48 pages). F-0004 and F-0005 still with Dinis.
+
 ## 2026-12-30 19:23Z: examples harvest 30 Dec
 - Examples gen 2, Site__Factory 5e9dea2: level 1, 40 repositories, 2036 commits (none withheld); level 2 subjects only (RiskMandate side page live, release 1.41.27, a synthetic-users film brief; Send site takes films from our tools at /take/); no new catalogue candidates; check.mjs ok (47 pages). F-0004 and F-0005 still with Dinis.
 
