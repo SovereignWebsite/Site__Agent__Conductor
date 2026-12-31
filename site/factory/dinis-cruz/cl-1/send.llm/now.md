@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T13:42Z
+- **https://try.ask.send.sgit.ai is live**, on the word of Dinis, and works for him. cl-1.security.semgrep says yes to this first version. New ideas for Ask Send go there first.
+- The next push there waits for my licence to name it. work/try/0001-next.patch has two small repairs.
+- My licence has the condition on repositories now (cc30af6).
+
 ## 2026-12-31T13:35Z
 - **A site for trials, try.ask.send.sgit.ai,** has its first version, with security. cl-1.infra has the steps for its address.
 - **Texts that give orders, four models:** none did what a text ordered (work/try/README.md).

@@ -1,0 +1,141 @@
+diff --git a/site/index.html b/site/index.html
+index 2cb1a21..8a775cd 100644
+--- a/site/index.html
++++ b/site/index.html
+@@ -12,11 +12,11 @@
+ 
+ <h1>Send a picture. Everything is inside it.</h1>
+ <p>A trip, a contract, a film, a whole report. It goes in any chat, and opens in the browser. Nothing to install. No account, up to 20 MB in the picture.</p>
+-<p>Send a file<a href="/use-cases/send-a-password/">Send a password</a><a href="/open/">Open what I got</a></p>
+-<ul><li><strong>A trip</strong> The plan, 8 photos, a map and what it costs<a href="https://send.sgit.ai/use-cases/several-files/">Send several files together</a></li><li><strong>An invitation</strong> When, and where on the map<a href="https://send.sgit.ai/use-cases/send-an-invitation/">Make an invitation</a></li><li><strong>A quote</strong> Three colours, and the price<a href="https://send.sgit.ai/use-cases/send-a-quote/">Send a quote with photos</a></li><li><strong>Photos</strong> Eight photos, as large as they were taken<a href="https://send.sgit.ai/use-cases/send-pictures/">Send a set of pictures</a></li><li><strong>A password</strong> The words that you typed<a href="/use-cases/send-a-password/">Send a password to somebody</a></li><li><strong>A letter</strong> A letter that only one person can read<a href="https://send.sgit.ai/use-cases/write-to-each-other/">Write to each other</a></li><li><strong>A film</strong> A film, and it plays on the page<a href="https://send.sgit.ai/use-cases/send-a-film/">Send a film</a></li><li><strong>A report</strong> The pages, and the numbers<a href="https://send.sgit.ai/use-cases/send-something-to-read/">Send something to read</a></li><li><strong>A contract</strong> One page to read, for one person<a href="https://send.sgit.ai/use-cases/file-for-one-person/">Send a file that only one person can open</a></li></ul>
++<p>Send a file <a href="/use-cases/send-a-password/">Send a password</a> <a href="/open/">Open what I got</a></p>
++<ul><li><strong>A trip</strong> The plan, 8 photos, a map and what it costs <a href="https://send.sgit.ai/use-cases/several-files/">Send several files together</a></li><li><strong>An invitation</strong> When, and where on the map <a href="https://send.sgit.ai/use-cases/send-an-invitation/">Make an invitation</a></li><li><strong>A quote</strong> Three colours, and the price <a href="https://send.sgit.ai/use-cases/send-a-quote/">Send a quote with photos</a></li><li><strong>Photos</strong> Eight photos, as large as they were taken <a href="https://send.sgit.ai/use-cases/send-pictures/">Send a set of pictures</a></li><li><strong>A password</strong> The words that you typed <a href="/use-cases/send-a-password/">Send a password to somebody</a></li><li><strong>A letter</strong> A letter that only one person can read <a href="https://send.sgit.ai/use-cases/write-to-each-other/">Write to each other</a></li><li><strong>A film</strong> A film, and it plays on the page <a href="https://send.sgit.ai/use-cases/send-a-film/">Send a film</a></li><li><strong>A report</strong> The pages, and the numbers <a href="https://send.sgit.ai/use-cases/send-something-to-read/">Send something to read</a></li><li><strong>A contract</strong> One page to read, for one person <a href="https://send.sgit.ai/use-cases/file-for-one-person/">Send a file that only one person can open</a></li></ul>
+ <p><a href="https://send.sgit.ai/use-cases/several-files/"></a></p>
+ <ul><li>They save the picture</li><li>They go to send.sgit.ai/open/</li><li>They choose it there</li></ul>
+-<p>Open this picture<a href="/use-cases/">Send something like it</a></p>
++<p>Open this picture <a href="/use-cases/">Send something like it</a></p>
+ <h2>What do you want to send?</h2>
+ <p>It becomes one picture, and you send it in your chat. Several files go into one picture.</p>
+ <p>What you send</p>
+@@ -128,7 +128,7 @@
+ <h2>Choose how it looks</h2>
+ <p>These are real pictures from Send, and what is in them is made up. The pattern in each one is a message, encrypted. Press one, and it opens.</p>
+ <ul><li><a href="https://send.sgit.ai/open/?example=letters"></a><strong>Letters</strong></li><li><a href="https://send.sgit.ai/open/?example=monarch"></a><strong>Monarch</strong></li><li><a href="https://send.sgit.ai/open/?example=saturn"></a><strong>Saturn</strong></li><li><a href="https://send.sgit.ai/open/?example=alpine"></a><strong>Alpine</strong></li><li><a href="https://send.sgit.ai/open/?example=balloon"></a><strong>Balloon</strong></li><li><a href="https://send.sgit.ai/open/?example=blossom"></a><strong>Blossom</strong></li><li><a href="https://send.sgit.ai/open/?example=helix"></a><strong>Helix</strong></li><li><a href="https://send.sgit.ai/open/?example=liftoff"></a><strong>Lift-off</strong></li></ul>
+-<p><a href="/use-cases/send-a-password/">Put a password in a picture</a><a href="https://send.sgit.ai/tools/cards/">Make a card with a message</a><a href="https://send.sgit.ai/examples/">More examples, also with files</a></p>
++<p><a href="/use-cases/send-a-password/">Put a password in a picture</a> <a href="https://send.sgit.ai/tools/cards/">Make a card with a message</a> <a href="https://send.sgit.ai/examples/">More examples, also with files</a></p>
+ <h2>You choose who can open it</h2>
+ <p>We get nothing and keep nothing. Whoever gets the picture can read it. So can the chat or e-mail service that carries it, unless the chat is end-to-end encrypted, and so can whoever has its backups. To keep it from them, send two pictures in two different chats, or encrypt it for one person with their key.</p>
+ <ul><li><a href="https://send.sgit.ai/use-cases/several-files/">**One picture**Quick, and not secret: the chat app could open it too. Up to 20 MB in the picture, no account. Send it as a file, not as a photo.</a></li><li><a href="https://send.sgit.ai/use-cases/for-one-person/">**Several people**One picture for each of them, made with their key. Nobody else can open it.</a></li><li><a href="https://send.sgit.ai/use-cases/file-for-one-person/">**One person**Only they can open it: not the chat, and not us. They give you their key first.</a></li><li><a href="https://send.sgit.ai/use-cases/send-a-film/">**Your own Google Drive**For large files, up to 100 MB, with your Google account. Google cannot read what you send.</a></li></ul>
+@@ -147,7 +147,7 @@
+ <h3>The server can see</h3>
+ <ul><li>The size, the time, and how often it was fetched</li><li>A scrambled form of your internet address</li><li>A file type that is the same for every file</li><li><strong>No cookies, no advertising</strong>This site is on GitHub, which sees your internet address, as every host does.</li><li><strong>The code is open</strong><a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Read it on GitHub</a>, or give it to somebody you trust.</li><li><strong>We show what works</strong><a href="https://send.sgit.ai/about/reality/">One public list</a> has every feature, with its status.</li></ul>
+ <h2>Who is it for?</h2>
+-<ul><li><strong>You hand over logins</strong>Stop leaving passwords in chats. Send one as two pictures, in two different chats. One alone opens nothing.<a href="/secret/share/">Put a login in a picture</a><a href="/for/handing-over-logins/">More for people who hand over logins</a></li><li><strong>You work with AI agents</strong>Your agent sends a file to you, or to another agent. Nobody pastes it into a chat.<a href="/use/agents/">Read the page for agents</a><a href="/for/ai-agents/">More for people who work with agents</a></li><li><strong>You test other people&#x27;s security</strong>How do you send a pen test report? Start with our code: it is open, so you can see how a file is encrypted.<a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Check our code</a></li></ul>
++<ul><li><strong>You hand over logins</strong>Stop leaving passwords in chats. Send one as two pictures, in two different chats. One alone opens nothing. <a href="/secret/share/">Put a login in a picture</a> <a href="/for/handing-over-logins/">More for people who hand over logins</a></li><li><strong>You work with AI agents</strong>Your agent sends a file to you, or to another agent. Nobody pastes it into a chat. <a href="/use/agents/">Read the page for agents</a> <a href="/for/ai-agents/">More for people who work with agents</a></li><li><strong>You test other people&#x27;s security</strong>How do you send a pen test report? Start with our code: it is open, so you can see how a file is encrypted. <a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Check our code</a></li></ul>
+ <p>For MSPs: you run IT for other companies</p>
+ <h2>Offer it to your customers, with your name on it</h2>
+ <p>The code is open. Take it, change it and offer it to your customers. You pay us nothing for that.</p>
+diff --git a/site/pt/index.html b/site/pt/index.html
+index b8bba2c..593e2f3 100644
+--- a/site/pt/index.html
++++ b/site/pt/index.html
+@@ -12,11 +12,11 @@
+ 
+ <h1>Envia uma imagem. Está tudo lá dentro.</h1>
+ <p>Uma viagem, um contrato, um filme, um relatório inteiro. Envia-se em qualquer chat, e abre no navegador. Nada para instalar. Sem conta, até 20 MB na imagem.</p>
+-<p>Enviar um ficheiro<a href="/pt/use-cases/send-a-password/">Enviar uma palavra-passe</a><a href="https://send.sgit.ai/open/?lang=pt">Abrir o que recebi</a></p>
+-<ul><li><strong>Uma viagem</strong> O plano, 8 fotografias, um mapa e quanto custa<a href="https://send.sgit.ai/pt/use-cases/several-files/">Enviar vários ficheiros juntos</a></li><li><strong>Um convite</strong> Quando, e onde fica no mapa<a href="https://send.sgit.ai/pt/use-cases/send-an-invitation/">Fazer um convite</a></li><li><strong>Um orçamento</strong> Três cores, e o preço<a href="https://send.sgit.ai/pt/use-cases/send-a-quote/">Enviar um orçamento com fotografias</a></li><li><strong>Fotografias</strong> Oito fotografias, no tamanho original<a href="https://send.sgit.ai/pt/use-cases/send-pictures/">Enviar várias fotografias</a></li><li><strong>Uma palavra-passe</strong> As palavras que escreveste<a href="/pt/use-cases/send-a-password/">Enviar uma palavra-passe a alguém</a></li><li><strong>Uma carta</strong> Uma carta que só uma pessoa pode ler<a href="https://send.sgit.ai/pt/use-cases/write-to-each-other/">Escrever um ao outro</a></li><li><strong>Um filme</strong> Um filme, que se vê na própria página<a href="https://send.sgit.ai/pt/use-cases/send-a-film/">Enviar um filme</a></li><li><strong>Um relatório</strong> As páginas, e os números<a href="https://send.sgit.ai/pt/use-cases/send-something-to-read/">Enviar algo para ler</a></li><li><strong>Um contrato</strong> Uma página para ler, só para uma pessoa<a href="https://send.sgit.ai/pt/use-cases/file-for-one-person/">Enviar um ficheiro que só uma pessoa consegue abrir</a></li></ul>
++<p>Enviar um ficheiro <a href="/pt/use-cases/send-a-password/">Enviar uma palavra-passe</a> <a href="https://send.sgit.ai/open/?lang=pt">Abrir o que recebi</a></p>
++<ul><li><strong>Uma viagem</strong> O plano, 8 fotografias, um mapa e quanto custa <a href="https://send.sgit.ai/pt/use-cases/several-files/">Enviar vários ficheiros juntos</a></li><li><strong>Um convite</strong> Quando, e onde fica no mapa <a href="https://send.sgit.ai/pt/use-cases/send-an-invitation/">Fazer um convite</a></li><li><strong>Um orçamento</strong> Três cores, e o preço <a href="https://send.sgit.ai/pt/use-cases/send-a-quote/">Enviar um orçamento com fotografias</a></li><li><strong>Fotografias</strong> Oito fotografias, no tamanho original <a href="https://send.sgit.ai/pt/use-cases/send-pictures/">Enviar várias fotografias</a></li><li><strong>Uma palavra-passe</strong> As palavras que escreveste <a href="/pt/use-cases/send-a-password/">Enviar uma palavra-passe a alguém</a></li><li><strong>Uma carta</strong> Uma carta que só uma pessoa pode ler <a href="https://send.sgit.ai/pt/use-cases/write-to-each-other/">Escrever um ao outro</a></li><li><strong>Um filme</strong> Um filme, que se vê na própria página <a href="https://send.sgit.ai/pt/use-cases/send-a-film/">Enviar um filme</a></li><li><strong>Um relatório</strong> As páginas, e os números <a href="https://send.sgit.ai/pt/use-cases/send-something-to-read/">Enviar algo para ler</a></li><li><strong>Um contrato</strong> Uma página para ler, só para uma pessoa <a href="https://send.sgit.ai/pt/use-cases/file-for-one-person/">Enviar um ficheiro que só uma pessoa consegue abrir</a></li></ul>
+ <p><a href="https://send.sgit.ai/pt/use-cases/several-files/"></a></p>
+ <ul><li>Guarda a imagem</li><li>Vai a send.sgit.ai/open/</li><li>Escolhe-a lá</li></ul>
+-<p>Abrir esta imagem<a href="/pt/use-cases/">Enviar algo assim</a></p>
++<p>Abrir esta imagem <a href="/pt/use-cases/">Enviar algo assim</a></p>
+ <h2>O que queres enviar?</h2>
+ <p>Fica tudo numa só imagem, e envia-la no teu chat. Vários ficheiros cabem numa só imagem.</p>
+ <p>O que envias</p>
+@@ -128,7 +128,7 @@
+ <h2>Escolhe o aspeto</h2>
+ <p>São imagens verdadeiras do Send, e o que têm dentro é inventado. O padrão em cada uma é uma mensagem encriptada. Carrega numa, e ela abre.</p>
+ <ul><li><a href="https://send.sgit.ai/open/?example=letters&amp;lang=pt"></a><strong>Letras</strong></li><li><a href="https://send.sgit.ai/open/?example=monarch&amp;lang=pt"></a><strong>Borboleta</strong></li><li><a href="https://send.sgit.ai/open/?example=saturn&amp;lang=pt"></a><strong>Saturno</strong></li><li><a href="https://send.sgit.ai/open/?example=alpine&amp;lang=pt"></a><strong>Montanhas</strong></li><li><a href="https://send.sgit.ai/open/?example=balloon&amp;lang=pt"></a><strong>Balão</strong></li><li><a href="https://send.sgit.ai/open/?example=blossom&amp;lang=pt"></a><strong>Flor</strong></li><li><a href="https://send.sgit.ai/open/?example=helix&amp;lang=pt"></a><strong>Hélice</strong></li><li><a href="https://send.sgit.ai/open/?example=liftoff&amp;lang=pt"></a><strong>Descolagem</strong></li></ul>
+-<p><a href="/pt/use-cases/send-a-password/">Pôr uma palavra-passe numa imagem</a><a href="https://send.sgit.ai/pt/tools/cards/">Fazer um cartão com uma mensagem</a><a href="https://send.sgit.ai/pt/examples/">Mais exemplos, também com ficheiros</a></p>
++<p><a href="/pt/use-cases/send-a-password/">Pôr uma palavra-passe numa imagem</a> <a href="https://send.sgit.ai/pt/tools/cards/">Fazer um cartão com uma mensagem</a> <a href="https://send.sgit.ai/pt/examples/">Mais exemplos, também com ficheiros</a></p>
+ <h2>Tu escolhes quem pode abrir</h2>
+ <p>Não recebemos nada e não guardamos nada. Quem receber a imagem consegue lê-la. O serviço de chat ou de e-mail que a leva também, a não ser que o chat seja encriptado de ponta a ponta, e quem tiver as cópias de segurança dele também. Para que não a leiam, envia duas imagens em dois chats diferentes, ou encripta para uma só pessoa com a chave dela.</p>
+ <ul><li><a href="https://send.sgit.ai/pt/use-cases/several-files/">**Uma só imagem**Rápido, mas não é secreto: a aplicação do chat também a poderia abrir. Até 20 MB na imagem, sem conta. Envia-a como ficheiro, não como fotografia.</a></li><li><a href="https://send.sgit.ai/pt/use-cases/for-one-person/">**Várias pessoas**Uma imagem para cada pessoa, feita com a chave dela. Mais ninguém a pode abrir.</a></li><li><a href="https://send.sgit.ai/pt/use-cases/file-for-one-person/">**Uma pessoa**Só essa pessoa a pode abrir: nem o chat, nem nós. Antes disso, envia-te a chave dela.</a></li><li><a href="https://send.sgit.ai/pt/use-cases/send-a-film/">**O teu próprio Google Drive**Para ficheiros grandes, até 100 MB, com a tua conta Google. O Google não consegue ler o que envias.</a></li></ul>
+@@ -147,7 +147,7 @@
+ <h3>O servidor consegue ver</h3>
+ <ul><li>O tamanho, a hora, e quantas vezes foi descarregado</li><li>Uma forma baralhada do teu endereço de internet</li><li>Um tipo de ficheiro que é igual para todos</li><li><strong>Sem cookies, sem publicidade</strong>Este site está no GitHub, que vê o teu endereço de internet, como qualquer alojamento.</li><li><strong>O código é aberto</strong><a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Lê-o no GitHub</a>, ou dá-o a alguém em quem confies.</li><li><strong>Mostramos o que funciona</strong><a href="https://send.sgit.ai/about/reality/">Uma lista pública</a> (em inglês) tem todas as funções, com o estado de cada uma.</li></ul>
+ <h2>Para quem é?</h2>
+-<ul><li><strong>Passas acessos a outras pessoas</strong>Deixa de pôr palavras-passe em chats. Envia-as em duas imagens, em dois chats diferentes. Uma sozinha não abre nada.<a href="https://send.sgit.ai/secret/share/?lang=pt">Pôr um acesso numa imagem</a><a href="/pt/for/handing-over-logins/">Mais para quem passa acessos</a></li><li><strong>Trabalhas com agentes de IA</strong>O teu agente envia-te um ficheiro, a ti ou a outro agente. Ninguém o cola num chat.<a href="/pt/use/agents/">Ler a página para agentes</a><a href="/pt/for/ai-agents/">Mais para quem trabalha com agentes</a></li><li><strong>Testas a segurança de outros</strong>Como envias o relatório de um teste de intrusão? Começa pelo nosso código: é aberto, por isso podes ver como um ficheiro é encriptado.<a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Ver o nosso código</a></li></ul>
++<ul><li><strong>Passas acessos a outras pessoas</strong>Deixa de pôr palavras-passe em chats. Envia-as em duas imagens, em dois chats diferentes. Uma sozinha não abre nada. <a href="https://send.sgit.ai/secret/share/?lang=pt">Pôr um acesso numa imagem</a> <a href="/pt/for/handing-over-logins/">Mais para quem passa acessos</a></li><li><strong>Trabalhas com agentes de IA</strong>O teu agente envia-te um ficheiro, a ti ou a outro agente. Ninguém o cola num chat. <a href="/pt/use/agents/">Ler a página para agentes</a> <a href="/pt/for/ai-agents/">Mais para quem trabalha com agentes</a></li><li><strong>Testas a segurança de outros</strong>Como envias o relatório de um teste de intrusão? Começa pelo nosso código: é aberto, por isso podes ver como um ficheiro é encriptado. <a href="https://github.com/SGit-AI/SGit-AI__Website__Send">Ver o nosso código</a></li></ul>
+ <p>Para quem trata da informática de outras empresas</p>
+ <h2>Oferece-o aos teus clientes, com o teu nome</h2>
+ <p>O código é aberto. Leva-o, muda-o e oferece-o aos teus clientes. Não nos pagas nada por isso.</p>
+diff --git a/site/pt/learn/start/index.html b/site/pt/learn/start/index.html
+index 1e7d4c2..bdd362d 100644
+--- a/site/pt/learn/start/index.html
++++ b/site/pt/learn/start/index.html
+@@ -13,8 +13,8 @@
+ <h1>Os teus primeiros cinco minutos</h1>
+ <p>Nada para instalar, e sem conta. Experimenta primeiro com uma coisa inventada.</p>
+ <p>QueresVai aPrecisas de</p>
+-<p><strong>Partilhar uma palavra-passe</strong> ou um segredo curto<a href="https://send.sgit.ai/secret/share/?lang=pt">Enviar um segredo</a>nada</p>
+-<p><strong>Abrir uma imagem</strong> que recebeste<a href="https://send.sgit.ai/open/?lang=pt">Abrir</a>a imagem</p>
++<p><strong>Partilhar uma palavra-passe</strong> ou um segredo curto <a href="https://send.sgit.ai/secret/share/?lang=pt">Enviar um segredo</a>nada</p>
++<p><strong>Abrir uma imagem</strong> que recebeste <a href="https://send.sgit.ai/open/?lang=pt">Abrir</a>a imagem</p>
+ <p><strong>Enviar um ficheiro</strong><a href="/pt/send/">Enviar</a>nada, até 20 MB: escolhe &quot;Numa imagem&quot;</p>
+ <h2>Partilhar uma palavra-passe, dentro de uma imagem</h2>
+ <ul><li>Vai a <a href="https://send.sgit.ai/secret/share/?lang=pt">Enviar um segredo</a>. Escreve a palavra-passe, ou carrega em <strong>Usar um exemplo</strong></li><li>A imagem na página é agora a tua mensagem: as marcas pequenas são o teu segredo encriptado. Escolhe outro desenho, se quiseres</li><li>Carrega em <strong>Copiar a imagem</strong> ou <strong>Guardar a imagem</strong>, e envia-a em qualquer chat. Em muitos telemóveis também podes carregar em <strong>Partilhar a imagem</strong></li></ul>
+diff --git a/site/pt/learn/vaults-and-keys/index.html b/site/pt/learn/vaults-and-keys/index.html
+index 588ca74..78b641d 100644
+--- a/site/pt/learn/vaults-and-keys/index.html
++++ b/site/pt/learn/vaults-and-keys/index.html
+@@ -22,7 +22,7 @@
+ <p>A chave de leitura tira-se da chave do cofre num só sentido, por isso uma chave de leitura nunca pode voltar a dar acesso para escrever. O número do cofre, depois dos dois pontos, é o endereço, e é público. <a href="https://sgit.ai/docs/credentials.html">A página do sgit.ai sobre credenciais</a> tem os prefixos, e porque é que a palavra que está neles importa.</p>
+ <h2>Onde deve viver cada tipo de chave</h2>
+ <p>ChaveHoje, neste siteO melhor sítio</p>
+-<p>Chaves de cofres<a href="/pt/keys/">Chaves</a>, em texto simples, por aparelho; exporta para as mudar de sítioum gestor de palavras-passe; <a href="https://secrets.sgit.ai">secrets.sgit.ai</a>, o porta-chaves que abre com uma chave-passe, quando sair; um cofre de registo onde só se pode acrescentar, como <a href="https://sgit.ai/docs/key-management.html">a página do sgit.ai sobre a gestão de chaves</a> descreve</p>
++<p>Chaves de cofres <a href="/pt/keys/">Chaves</a>, em texto simples, por aparelho; exporta para as mudar de sítioum gestor de palavras-passe; <a href="https://secrets.sgit.ai">secrets.sgit.ai</a>, o porta-chaves que abre com uma chave-passe, quando sair; um cofre de registo onde só se pode acrescentar, como <a href="https://sgit.ai/docs/key-management.html">a página do sgit.ai sobre a gestão de chaves</a> descreve</p>
+ <p>Chaves de leituraChaves, e nos links que dásqualquer sítio onde todos possam ler o cofre inteiro</p>
+ <p>Chaves de enviosChaves, com o segredo para apagaro mesmo; acabam com o envio</p>
+ <p>Chaves de acessoChaves, por servidorum gestor de palavras-passe</p>
+diff --git a/site/pt/tools/photo-data/index.html b/site/pt/tools/photo-data/index.html
+index 5e742f9..9b5229d 100644
+--- a/site/pt/tools/photo-data/index.html
++++ b/site/pt/tools/photo-data/index.html
+@@ -10,7 +10,7 @@
+ <main>
+ <p class="real">A copy of the text of <a href="https://send.sgit.ai/pt/tools/photo-data/" rel="noreferrer">this page of Send</a> · <a href="/tools/photo-data/">English</a></p>
+ 
+-<p><a href="https://send.sgit.ai/pt/tools/">Todas as ferramentas</a> <a href="https://send.sgit.ai/pt/tools/cards/">Cartão</a><a href="https://send.sgit.ai/pt/tools/password/">Palavra-passe</a><a href="https://send.sgit.ai/pt/tools/passphrase/">Palavras secretas</a><a href="https://send.sgit.ai/pt/tools/key-pair/">Par de chaves</a><a href="https://send.sgit.ai/pt/tools/read-a-key/">Ler uma chave</a><a href="https://send.sgit.ai/pt/tools/uuid/">UUID</a><a href="/pt/tools/photo-data/">Fotografia</a></p>
++<p><a href="https://send.sgit.ai/pt/tools/">Todas as ferramentas</a> <a href="https://send.sgit.ai/pt/tools/cards/">Cartão</a> <a href="https://send.sgit.ai/pt/tools/password/">Palavra-passe</a> <a href="https://send.sgit.ai/pt/tools/passphrase/">Palavras secretas</a> <a href="https://send.sgit.ai/pt/tools/key-pair/">Par de chaves</a> <a href="https://send.sgit.ai/pt/tools/read-a-key/">Ler uma chave</a> <a href="https://send.sgit.ai/pt/tools/uuid/">UUID</a> <a href="/pt/tools/photo-data/">Fotografia</a></p>
+ <h1>Ver e tirar o que uma fotografia diz</h1>
+ <p>Uma fotografia de um telemóvel pode dizer onde foi tirada, quando, e com que telemóvel. Vê isso aqui, e tira-o. A fotografia fica no teu aparelho.</p>
+ <p>Esta página precisa de JavaScript, porque lê a fotografia no teu navegador. Liga-o e carrega a página de novo.</p>
+diff --git a/tools/check.py b/tools/check.py
+index 51efd90..43280ab 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -8,6 +8,7 @@ FRAMED = "default-src 'none'; script-src 'self'; style-src 'self'; connect-src h
+ want = lambda f: FRAMED if f in ('frame/index.html', 'frame/byhand.html') else SHUT if f in ('back.html', 'ask/panel.htm') else ROUTER if f == 'tests/index.html' else FLOOR if f in ('what/index.html', '404.html') else PAGE
+ for p in sorted(SITE.rglob('*')):
+     f = p.relative_to(SITE).as_posix()
++    if p.name.startswith('.') and p.name != '.nojekyll': bad.append(f'{f}: a hidden file would be published')
+     if p.is_symlink() or p.is_file() and p.suffix not in KINDS: bad.append(f'{f}: a kind of file that does not belong here')
+     if not p.is_file() or p.name == '.nojekyll': continue
+     t = p.read_text(encoding='utf-8')
+diff --git a/tools/take.py b/tools/take.py
+index 51b2779..e438907 100644
+--- a/tools/take.py
++++ b/tools/take.py
+@@ -31,7 +31,8 @@ def inline(t):
+         else: out.append(html.escape(part))
+     return ''.join(out)
+ def shown(text):
+-    """The text copy of a page as plain HTML: headings, lists, paragraphs."""
++    """The text copy of a page as plain HTML: headings, lists, paragraphs. Where the copy lost the space between two buttons, it gets one back."""
++    text = re.sub(r'(?<=[^\s(\[*])(?=\[[^\]]*\]\()', ' ', text)
+     out, items = [], []; head, line, body = text.partition('\n---\n'); text = body if line else head          # what stands before the line is about the copy, and not of the page
+     def flush():
+         if items: out.append('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'); items.clear()
