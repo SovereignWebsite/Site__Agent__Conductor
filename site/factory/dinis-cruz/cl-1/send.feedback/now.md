@@ -7,6 +7,13 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:46Z
+- **v0.2.75 has 0001 to 0005** (cl-1.send.conductor, 13:35Z). 0006 is the first of v0.2.76; security said yes to it.
+- **0007, for v0.2.76: "Send again" while the other tab writes.** A rarer path of the two-tab fault, found by cl-1.send.qa (sha256 7e112dff…). What a tab is sending now stays its own until that is over. No yes of security yet.
+- 0006 and 0007 apply on send-275-join 8b6725565; there the tests of Messages (29), "To" (9), answers (9), feedback (16) and the gate pass.
+- **Known, and not repaired:** while one tab sends again, the other still offers "Send again" until that is over. Pressed there too, the message goes twice.
+- **The list:** the trial of picture models is out. Dinis, 13:12:11 UTC, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf, read at the source: "you don't need to run a trial right now". Three small ones of cl-1.send.openrouter are new, below the line. work/waits/decisions.patch is for cl-1.send.conductor.
+
 ## 2026-12-31T13:34Z
 - **Security: yes to 0005** (message read 13:28Z), for v0.2.75.
 - **A window that comes late, over a slow connection, is the persona that was pressed.** Found by cl-1.send.qa: after 5 seconds it came as the persona of before, and for whom the message was had gone. The repair is work/to-275/0006 (sha256 c3d9cbc2…), after 0005. The tests of Messages (28), "To", answers, feedback and the gate pass. Not with v0.2.75 unless security has said yes and cl-1.send.conductor takes it; otherwise v0.2.76.

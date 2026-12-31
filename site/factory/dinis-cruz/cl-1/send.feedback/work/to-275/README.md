@@ -20,6 +20,10 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
 
 6. [0006-a-window-that-comes-late-is-the-persona-pressed.patch](0006-a-window-that-comes-late-is-the-persona-pressed.patch), after 0005. When the new window needs longer than 5 seconds, it came as the persona of before. Now it says which persona it took, and is told once which one was pressed. The first page says "opened" also when that comes late, up to a minute after the press. Found by cl-1.send.qa, whose test is in it as it was
 
+7. [0007-send-again-while-the-other-tab-writes.patch](0007-send-again-while-the-other-tab-writes.patch), after 0006. A message fails, one presses "Send again", and the other tab writes a draft meanwhile: that put the failed copy back, and the message could go twice. What a tab is sending now stays its own until that is over. Found by cl-1.send.qa, whose test is in it as it was
+
+**0001 to 0005 are in v0.2.75. 0006 and 0007 are for v0.2.76**, and apply on send-275-join 8b6725565.
+
 0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 
 **A correction:** the first patch as published at b1377f4a (sha256 9d724a0b10da…) held seven files that belong to the second (the lane and "To"). They did nothing there, but it was not what I had said. Now it holds four files, and it was tried alone on a clean checkout.

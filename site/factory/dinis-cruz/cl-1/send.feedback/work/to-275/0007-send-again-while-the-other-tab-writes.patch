@@ -1,0 +1,51 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 93b92532e..f021ac1ca 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -228,6 +228,14 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await two.fill('#fb-text', 'A draft'); await two.waitForTimeout(700); assert.equal(await state(page), 'server', 'what the other tab writes does not take it back'); await page.waitForTimeout(300)
+         for (const p of [two, page]) { await open(p); assert.equal(await state(p), 'server', 'also after a load: nobody is asked to send it a second time') } assert.equal(posted, 1); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('Messages open in two tabs, and the way is slow: what is written in the other tab meanwhile does not take a message back, not at the first sending, and not at "Send again" after it failed (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v; let taken = 0, down = false; v.lost = true; await v.context.route(LANE, async r => { await new Promise(ok => setTimeout(ok, down ? 100 : 2500)); if (down) return r.fulfill({ status: 503, headers: { 'access-control-allow-origin': '*' }, body: '{}' }); taken++; await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) }); await setUp(page)
++        const open = async p => { await go(p, '/feedback/'); await p.waitForSelector('#fb-text', { timeout: WAIT }) }, at = (p, words) => p.locator('.fb-message', { hasText: words }), is = (p, words, state) => p.waitForFunction(([w, s]) => [...document.querySelectorAll('.fb-message')].find(m => m.textContent.includes(w))?.dataset.state === s, [words, state], { timeout: WAIT }), two = await v.context.newPage(); await open(two)
++        const meanwhile = async words => { await page.waitForTimeout(400); await two.fill('#fb-text', words); await two.waitForTimeout(700) }, both = async words => { await page.waitForTimeout(3000); for (const p of [page, two]) assert.equal(await at(p, words).getAttribute('data-state'), 'server', `${words}: it arrived, and each tab says so`); for (const p of [two, page]) { await open(p); assert.equal(await at(p, words).getAttribute('data-state'), 'server', `${words}: also after a load`) } }
++        await page.fill('#fb-text', 'Damson, slowly'); await page.click('#fb-send'); await meanwhile('A draft'); await both('Damson, slowly')
++        down = true; await page.fill('#fb-text', 'Quince, again'); await page.click('#fb-send'); await is(page, 'Quince, again', 'failed'); await is(two, 'Quince, again', 'failed'); down = false
++        await at(page, 'Quince, again').locator('button:text("Send again")').click(); await meanwhile('Another draft'); await both('Quince, again'); assert.equal(taken, 2, 'each arrived once'); await v.context.close()
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 982324ca8..6ca6b9ad6 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -125,6 +125,8 @@ const KEPT = 'send.sgit.ai.feedback-kept.2', OLD = 'send.sgit.ai.feedback-kept',
+ /** The history has a name of its own since v0.2.74 (cl-1.send.qa, 31 December 2026). A tab of v0.2.73 or before still writes under OLD, and when it could not open the
+  *  history it writes its empty list there: so what stands under OLD is never trusted alone. It is joined into this one, by the id of each message, and then taken away,
+  *  so that no second copy stays. What a person took away here ("gone", the last 100 ids) stays away, also when an old tab brings it back. */
++/** What this tab is sending now. Its own copy stands until that is over: another tab may still have it as failed, from the time before "Send again" (cl-1.send.qa 0011). */
++const POSTING = new Set()
+ const FURTHER = { sending: 1, failed: 2, server: 3 }, further = (x, y) => (FURTHER[y.state] ?? 0) > (FURTHER[x.state] ?? 0) ? y : x          // the same message twice: the one that got further, with its steps (cl-1.send.qa 0007)
+ const join = (a, b) => {
+     const gone = new Set([...a.gone ?? [], ...b.gone ?? []]), theirs = new Map((b.sent ?? []).map(m => [m.id, m])), ids = new Set(a.sent.map(m => m.id))
+@@ -157,7 +159,7 @@ async function memory(account) {
+         try {
+             const new_ = await opened(e.newValue)
+             if (mine(OLD)) { const draft = has.draft; has = Object.assign(has, join(has, { sent: [], ...new_ })); if (draft) has.draft = draft; keepOld = false; memoryChanged(); save({}); return }          // the words here stay; with none here, the old tab's
+-            const gone = new Set([...has.gone ?? [], ...new_.gone ?? []]), going = has.sent.filter(m => m.state === 'sending' && !new_.sent.some(x => x.id === m.id) && !gone.has(m.id)); has.sent = [...going, ...new_.sent.map(m => { const mine = has.sent.find(x => x.id === m.id); return !mine ? m : mine.state === 'sending' && m.state === 'sending' ? mine : further(m, mine) })]; has.gone = [...gone].slice(-GONE)
++            const gone = new Set([...has.gone ?? [], ...new_.gone ?? []]), going = has.sent.filter(m => m.state === 'sending' && !new_.sent.some(x => x.id === m.id) && !gone.has(m.id)); has.sent = [...going, ...new_.sent.map(m => { const mine = has.sent.find(x => x.id === m.id); return !mine ? m : POSTING.has(m.id) || mine.state === 'sending' && m.state === 'sending' ? mine : further(m, mine) })]; has.gone = [...gone].slice(-GONE)
+             if ((new_.last ?? 0) >= (has.last ?? 0)) Object.assign(has, { read: new_.read ?? has.read, last: new_.last, looked: new_.looked, answers: new_.answers, got: new_.got ?? has.got, looks: new_.looks ?? has.looks })          // and the answers that it got
+             has.picked = { ...has.picked, ...new_.picked }; has.said = { ...has.said, ...new_.said }; memoryChanged() } catch { /* of another key */ }
+     })
+@@ -365,7 +367,8 @@ async function write(account) {
+             tell({ fb: 'to-agent', state: m.state, name: agent.name })
+         } finally { carrying = false }
+     }
+-    async function post(m) {
++    const post = m => { POSTING.add(m.id); return deliver(m).finally(() => POSTING.delete(m.id)) }
++    async function deliver(m) {
+         const images = whole.get(m.id) ?? (await Promise.all((m.thumbs ?? []).map((_, i) => store?.get(`${m.id}-${i}`).catch(() => null)))).filter(Boolean); m.state = 'sending'; m.why = ''; m.steps = (m.steps ?? []).filter(s => !s[3]); draw(); await mem.save({})
+         try {
+             if (m.dest) { if (!m.sent) await toOne(m) } else if (!m.sent) await part(m, m.reply ? `Answers to ${m.reply.n}.` : m.choice ? `Choice ${m.choice.pick + 1}, to the question ${m.choice.ask}.` : `${headOf(m.re)}${stepHead(m)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, images[0] ?? null)
