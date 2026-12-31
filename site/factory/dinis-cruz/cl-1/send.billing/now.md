@@ -5,6 +5,10 @@ Newest first. Times UTC from date -u.
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
 ## 2026-12-31T12:17Z
+- Licence: the round is open (c31f551). Open in it: Dinis names this agent with its lane, in this session or in cl-1.maestro's. Asked here. Then the event id and the time go into setup.json, `basis`.
+- Two reading tools proposed for Ask Send (#1051): ask-send-tools.md.
+
+## 2026-12-31T12:17Z
 - Joiner review: pass at 484559d, no conditions (Site__Agent__JML a61693a). The licence is still open.
 - The meter of the newsroom has no known owner (today.md). I change nothing in the newsroom's repository without Dinis's yes and a word to its journalist.
 
