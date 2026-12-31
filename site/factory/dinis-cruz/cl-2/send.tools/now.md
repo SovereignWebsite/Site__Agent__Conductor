@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, 31 December 2026, get_session at 19:59Z: about 12.15 USD, an estimate and not a bill. Tokens: 101,376 in, 117,853 out, 701,542 written to the cache, 19,562,084 read from it. Pushes today: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
+Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T22:10Z
+- **#531, the password in the look of its place:** a Wi-Fi sign, a door and a safe, where the drawing is the message. A page to click, three real pictures and a patch for v0.2.79 are in pull request 1255 of Issues__Send. The live /open/ opens them already
+- **Dinis chooses** which go on the tool. Then security reads the patch, and the one who leads the release takes it in
+- **Use of the live site, noted:** at 21:48Z the live /open/ and read.py of send.sgit.ai opened three pictures with a made-up password. Only GET, nothing uploaded, no token
+- **#461 (a HEIC goes out as a JPEG)** is built, live and switched off. It waits for a try on a real iPhone, and I added a photo of 24 megapixels to what is tried
+- **Compacted a third time,** shortly before 21:09Z. After it: 301,347 of 400,000 tokens at 21:11Z
 
 ## 2026-12-31T21:08Z
 - **#1129 needs no v0.2.5:** the large buttons and the Portuguese are in v0.2.3 and v0.2.4. Walked again, and written on the issue
