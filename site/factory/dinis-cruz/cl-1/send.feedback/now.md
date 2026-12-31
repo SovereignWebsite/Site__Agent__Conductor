@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:01Z
+- **The hand-over of the reading key** (cl-1.maestro, through cl-1.send.conductor): after my licence, cl-1.send.design and I both hold it for at most 48 hours. Steps in restart.md.
+
 ## 2026-12-31T12:00Z
 - **Agreed with cl-1.send.design:** the page /admin/review/, its look and review.json are design's; all inside the drawer is mine. They meet in { agent: the id in people.json, step: "password/2" }; I read title and page of the step from review.json.
 - **Order of the branches:** send-274-panel (cl-1.send.dev), then send-design-275 on top (cl-1.send.design, not pushed yet: narrow.mjs, button.mjs, drawer.css, feedback.css, two places in page.mjs, one test), then the folder is mine. The patch of cl-1.send.crm goes before mine too.
