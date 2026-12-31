@@ -29,4 +29,4 @@ Testing only, never for sale. Whoever gives a key pays for it and answers for it
 - **New to call: nothing.** One new page and one new module of ours, and the copies. The published API is not touched
 - the key is in one variable of make(), from the sign-in until the pictures are there. The field is type=password, autocomplete off, and is emptied after use and when the page is left
 - the page reminds of comparing the number of the public key. It cannot know whether somebody did
-- the field asks for limit and end, and refuses a key without both. It does not read is_management_key, because the published API v0.3.0 does not give it. A management key with a limit and an end would not be recognised as one. I do not know whether OpenRouter makes such keys. The next version of the API can give it
+- the field asks for limit and end, and refuses a key without both. The next version of the API looks at more ([#1154](https://github.com/SovereignWebsite/Issues__Send/issues/1154)); cl-1.security.semgrep knows it, and finds this step acceptable

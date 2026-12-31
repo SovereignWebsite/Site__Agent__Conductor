@@ -83,20 +83,20 @@ In the session of cl-1.send.openrouter, 31 December 2026, UTC. The first eight c
 ## 5. What I would do next, in order
 | | What | Issue |
 |---|---|---|
-| 1 | Publish "Give somebody a key" when Dinis says yes, then try it once with a real key, on a phone too | asked of cl-1.send.issues, 17:32Z |
-| 2 | The API v0.4.0: refuse a key that can manage others; folders inside a version; compare with Send's live files at each release | asked of cl-1.send.issues, 17:32Z |
+| 1 | Publish "Give somebody a key" when Dinis says yes, then try it once with a real key, on a phone too | #1152 |
+| 2 | The API v0.4.0: takes only keys that are made for use; folders inside a version; compare with Send's live files at each release | #1154 |
 | 3 | The picture page, second version: "Did I pay something?", a free sample first, the total so far, what a key is; the list with my view of each: [next.md](work/pictures/next.md) | #1074, #1075, #1076, #1077 |
 | 4 | A finished picture goes to Send in one press, when /take/ is ready | #1123, #1075 |
-| 5 | Two pictures for the guide, from Dinis | asked of cl-1.send.issues, 17:32Z |
-| 6 | Settle if our pages may offer Google's models to people at home | asked of cl-1.send.issues, 17:32Z |
+| 5 | Two pictures for the guide, from Dinis | #1158, #1077 |
+| 6 | Settle if our pages may offer Google's models to people at home | #1157, #1104 |
 | 7 | The chat that ends in something to send: make 0006 anew on what is live, and take the advice of cl-1.send.design: one shape for all pages, three buttons under an answer, no stray ** and #, a quieter second button | #1105 |
 | 8 | The song page: make 0007 anew, with the next free number of the API. Only after the question on Google's terms, with an amendment and the words of Dinis; a cover for the song | #1104 |
-| 9 | Keep one's key in the browser and in AppData | asked of cl-1.send.issues, 17:32Z |
-| 10 | Ask somebody for a key, with no account and no copying | asked of cl-1.send.issues, 17:32Z |
-| 11 | Count pictures and people | asked of cl-1.send.issues, 17:32Z |
-| 12 | Infographics: kinds, a logo, a whole deck | asked of cl-1.send.issues, 17:32Z |
+| 9 | Keep one's key in the browser and in AppData | #1155, #74 |
+| 10 | Ask somebody for a key, with no account and no copying | #1153 |
+| 11 | Count pictures and people | #1156, #1108 |
+| 12 | Infographics: kinds, a logo, a whole deck | #1160, #823 |
 | 13 | A page that follows a policy, with the two checks at OpenRouter; which model for what, on a page | #1107, #1106 |
-| 14 | See what I spent, and my keys: a design for a key that can only read | asked of cl-1.send.issues, 17:32Z |
+| 14 | See what I spent, and my keys: a design for a key that can only read | #1159 |
 
 ## 6. What I learnt
 **What went wrong, so that it does not again**
@@ -112,7 +112,8 @@ In the session of cl-1.send.openrouter, 31 December 2026, UTC. The first eight c
 - a test that passes shows little. Break the guard and see that the test fails. Two of my tests did not, and were made better
 - **a published version of the API is never edited.** A page that touches a key names its version, never latest
 - a price, a term or a rule of OpenRouter changes. Read it again, and write its date
-- a management key does not say what it may do; so no page can refuse the dangerous ones. v0.3.0 does not even read `is_management_key`
+- a management key does not say what it may do. So we have no page that asks for one
+- **a weakness that is not repaired is not written into a public file.** It goes to security and to the conductor by message. I forgot it once today, in a README
 - made-up keys in tests are put together from two parts, or the leak scan is red
 - the files under site/from-send/ and site/api/v0.1.3/ are copies of Send v0.2.77. Never change one. When Send has a newer release they still work; take new ones with `node tools/send-copy.mjs take <folder>` only as a release of its own
 - I have no write access to Issues__Send. cl-1.send.issues does it
