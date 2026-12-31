@@ -90,3 +90,6 @@ On top of 0012, SHA-256 1809524742fb27153d3c4a4740f23663467854716e14aff02bc09f7d
 On top of 0013, SHA-256 fdd64e69368b525847b94c51ee5d297a03debb065d29083e1bd6cd325dc70504. /learn/ask-send/ and /pt/learn/ask-send/, not in the menu and not for search engines, because it is a trial. It describes v0.1.4 of ask.send.sgit.ai, so it goes live with it or after it. Picture: 0014.png.
 
 **Checked, both:** ask 25, ask_model 9, ask_panel 18, the policy test of 0012, the gate; and with four real models: "open that page for me" opens it, and the chat goes on there. **Not checked:** the whole set; Safari, Firefox, a phone.
+
+## 0015: what stays here, and what goes out (words only, for v0.2.74)
+On send-274-join a73992f0, SHA-256 ee41d8c2ff077cf2acd49307b59b3e59f711148c36851f2297742b7d11b214b5. Found by cl-1.send.qa: "Nothing leaves your browser" stood right above the way to a model. Now it speaks of the ready answers and the search alone, and under the button for a model stands who gets the question. In both languages, with a test. **Checked:** ask 25, ask_panel 19, the gate; looked at in English at 1280 and Portuguese at 390.

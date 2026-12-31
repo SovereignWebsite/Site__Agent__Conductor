@@ -1,0 +1,76 @@
+From 927bd00c5c5c56edcbd44c33c9e91e058e236960 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:18:24 +0000
+Subject: [PATCH] Ask Send: the first view says what stays in the browser, and
+ who gets a question to a model (#951)
+
+Agent: cl-1.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
+---
+ tests/test_ask_panel.mjs     | 4 ++++
+ website/assets/ask/panel.mjs | 4 ++--
+ website/lang/pt/ask.json     | 3 ++-
+ 3 files changed, 8 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index bffb442ad..b0c3ce6b4 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -49,6 +49,10 @@ describe('Ask Send in the drawer', () => {
+         await box.fill('/'); await row.filter({ hasText: '/show' }).click(); assert.equal(await row.count(), 2); await row.nth(1).click(); await page.waitForSelector('.ask-ring', { timeout: WAIT }); assert.equal(await page.evaluate(() => document.querySelector('.ask-ring').id), 'or-type'); assert.deepEqual(v.faults, []); await v.context.close()
+         const k = await opened('/keys/'); await k.panel.locator('.ask input').fill('/'); assert.ok(!(await k.panel.locator('.menu').innerText()).includes('/model'), 'no model on Keys'); await k.v.context.close()
+     })
++    test('the first view says what stays here and what goes out: the ready answers send nothing, and beside the way to a model stands who gets the question', async () => {
++        for (const [path, says] of [['/send/', s => s], ['/pt/send/', s => PT[s]]]) { const { v, panel } = await opened(path), first = await panel.locator('.first').innerText(), at = s => { const i = first.indexOf(says(s)); assert.ok(i >= 0, s); return i }; assert.ok(at('Press a question, or search the pages of Send. For these, nothing leaves your browser.') < at('Ask a language model (LLM)')); assert.ok(at('Ask a language model (LLM)') < at('At OpenRouter, your question goes to OpenRouter and to the provider of the model that you choose. Nothing goes out before you sign in there and ask something.')); await v.context.close() }
++        const { v, panel } = await opened('/keys/'); await panel.locator('.first').waitFor(); assert.equal(await panel.locator('.goes').count(), 0, 'no model on Keys, so no line about one'); await v.context.close()
++    })
+     test('something that is not sent yet: it asks once more before it leaves the page', async () => {
+         const { v, page, panel } = await opened(); await page.setInputFiles('#file', { name: `${SECRET}.txt`, mimeType: 'text/plain', buffer: Buffer.from(SECRET) }); await page.waitForFunction(() => globalThis.sendHalf?.(), null, { timeout: WAIT })
+         await type(panel, '/page.go /sent/'); await settled(panel); assert.equal(new URL(page.url()).pathname, '/send/', 'no page is left by itself with something unsent'); await press(panel, 'Open What you sent'); await panel.getByRole('button', { name: 'Stay here' }).waitFor({ timeout: WAIT }); assert.equal(new URL(page.url()).pathname, '/send/'); await press(panel, 'Stay here'); await panel.getByRole('button', { name: 'Open What you sent' }).waitFor(); assert.deepEqual(v.faults, []); await v.context.close()
+diff --git a/website/assets/ask/panel.mjs b/website/assets/ask/panel.mjs
+index 8a7bbcd70..4a69ecb98 100644
+--- a/website/assets/ask/panel.mjs
++++ b/website/assets/ask/panel.mjs
+@@ -8,7 +8,7 @@ import { menu } from './menu.mjs'
+ import { find, clear } from './find.mjs'
+ import { w } from './words.mjs'
+ const WORDS = {
+-    title: w('What do you want to know?'), lead: w('Press a question, or search the pages of Send. Nothing leaves your browser.'), all: w('All commands'), model: w('Ask a language model (LLM)'), opening: w('Opening Ask Send with a model'), box: w('Ask or search'), boxes: w('Ask or search the pages of Send'),
++    title: w('What do you want to know?'), lead: w('Press a question, or search the pages of Send. For these, nothing leaves your browser.'), all: w('All commands'), model: w('Ask a language model (LLM)'), goes: w('At OpenRouter, your question goes to OpenRouter and to the provider of the model that you choose. Nothing goes out before you sign in there and ask something.'), opening: w('Opening Ask Send with a model'), box: w('Ask or search'), boxes: w('Ask or search the pages of Send'),
+     search: w('Search'), stop: w('Stop'), open: w('Open {}'), closed: w('That page is closed: it reaches no server, and so I cannot come along. Read this first.'),
+     from: w('From our page {}, word for word.'), none: w('No page of ours says this in these words. Try other words, or press a question.'), fits: w('These may fit:'), other: w('Not that? These may fit:'),
+     show: w('Show {}'), here: w('You are here now:'), shown: w('Marked on the page: {}'), working: w('Looking. Stop is there.'),
+@@ -110,7 +110,7 @@ function draw() {
+     const at = document.activeElement?.dataset?.tool; foot.querySelector('.switches').replaceChildren(...listed(page).map(t => { const i = el('input', { type: 'checkbox', checked: !off.includes(t.name), onchange: () => port.postMessage({ tool: t.name, on: i.checked }) }); i.dataset.tool = t.name; return el('div', { className: 'tool' }, el('label', { className: 'tick' }, i, el('span', {}, t.does[lang], ' ', el('code', { className: 'low', textContent: '/' + t.cmd }))), trial(t)) })); if (at) foot.querySelector(`[data-tool="${at}"]`)?.focus()
+ }
+ const back = () => { undo = false; port.postMessage({ undo: 1 }) }
+-function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question), mayAsk(page) && button('pick', T.model, model) || null)) }
++function first() { log.append(el('div', { className: 'box first choices' }, el('h1', { textContent: T.title }), el('p', { className: 'low', textContent: T.lead }), ...offered(page).map(question), ...mayAsk(page) ? [button('pick', T.model, model), el('p', { className: 'low goes', textContent: T.goes })] : [])) }
+ 
+ function hear({ data: m }) {
+     if (m.id) return waiting.get(m.id)?.(m)
+diff --git a/website/lang/pt/ask.json b/website/lang/pt/ask.json
+index b04b32767..efc368425 100644
+--- a/website/lang/pt/ask.json
++++ b/website/lang/pt/ask.json
+@@ -11,6 +11,7 @@
+  "Ask or search": "Pergunta aqui",
+  "Ask or search the pages of Send": "Pergunta aqui, ou procura nas páginas do Send",
+  "Asked for": "Pediu",
++ "At OpenRouter, your question goes to OpenRouter and to the provider of the model that you choose. Nothing goes out before you sign in there and ask something.": "No OpenRouter, a tua pergunta vai para o OpenRouter e para o fornecedor do modelo que escolheres. Nada sai daqui antes de entrares lá e perguntares alguma coisa.",
+  "Came back": "Veio",
+  "Can my AI agent open a picture, or make one?": "O meu agente de IA consegue abrir uma imagem, ou fazer uma?",
+  "Can you read what I send?": "Vocês conseguem ler o que envio?",
+@@ -58,7 +59,7 @@
+  "Password safety in messages": "Enviar uma palavra-passe em segurança por mensagem",
+  "People who work with AI agents": "Quem trabalha com agentes de IA",
+  "Photos without losing quality": "Fotografias sem perder qualidade",
+- "Press a question, or search the pages of Send. Nothing leaves your browser.": "Carrega numa pergunta, ou procura nas páginas do Send. Nada sai do teu navegador.",
++ "Press a question, or search the pages of Send. For these, nothing leaves your browser.": "Carrega numa pergunta, ou procura nas páginas do Send. Para isto, nada sai do teu navegador.",
+  "Prices": "Preços",
+  "Put a message in a card": "Pôr uma mensagem num cartão",
+  "QR codes and friendly tokens": "Códigos QR e códigos fáceis de dizer",
+-- 
+2.43.0
+
