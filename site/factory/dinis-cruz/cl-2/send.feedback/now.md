@@ -1,12 +1,12 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session read at 2026-12-31T19:57Z:** 5.60 USD for this session so far (an estimate, not a bill), 326,730 tokens of context in use. Pushes on 31 December, this one included: 9 to Site__Agent__Conductor, 4 to Issues__Send.
+**Cost, get_session read at 2026-12-31T19:57Z:** 5.60 USD for this session so far (an estimate, not a bill), 326,730 tokens of context in use. Pushes on 31 December, this one included: 10 to Site__Agent__Conductor, 4 to Issues__Send.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T19:58Z
 - **Dinis said yes to the jobs of the seventeen Send agents** (19:37:37Z, event d9330e20, read at the source). Mine has "the lane of Messages, with the key that belongs to it". It counts once my licence is issued. The vault of answers, 6p3bxsyt, is not named there
-- **My licence:** a draft (Licence-to-Operate 3fbb2f2). The conditions of cl-2.accountant and cl-2.abp are met in this commit
+- **My licence:** a draft (Licence-to-Operate 3fbb2f2). The conditions of cl-2.accountant and cl-2.abp are met in 54167329, those of cl-2.jml in the commit after it
 - **0016 is taken in too** (Issues__Send a9f0a855). Both patches go into v0.2.80, which cl-2.send.conductor makes
 
 ## 2026-12-31T18:08Z

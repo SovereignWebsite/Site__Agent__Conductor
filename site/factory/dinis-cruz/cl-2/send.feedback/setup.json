@@ -79,10 +79,14 @@
   },
   "recycle": {
     "mode": "compact, do not recycle",
-    "handover_file": "restart.md"
+    "handover_file": "restart.md",
+    "after_compaction": "reread CLAUDE.md, restart.md, the top of now.md, setup.json, role.md; note the compaction in now.md"
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
   "updated_at": "2026-12-31T19:58Z",
-  "secrets_incidents": []
+  "secrets_incidents": [],
+  "lane_note": "Dinis writes on any page of send.sgit.ai, in the panel Messages; the code of that part, as patches. The files and the owners of the rest are in role.md",
+  "title": "🟢 ⏸️ 📬 cl-2.send.feedback@dinis (gen 1): waits for v0.2.80 and the licence",
+  "compact_hook": "tools/after-compact.sh, by .claude/settings.json at the root of this repository (SessionStart, compact); kept by infra"
 }

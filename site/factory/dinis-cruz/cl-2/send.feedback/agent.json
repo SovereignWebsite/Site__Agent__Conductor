@@ -41,5 +41,10 @@
     }
   ],
   "updated": "2026-12-31T19:58Z",
-  "licence": "draft, in review"
+  "licence": "draft, in review",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  }
 }
