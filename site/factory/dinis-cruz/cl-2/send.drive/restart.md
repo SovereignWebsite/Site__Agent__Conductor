@@ -5,11 +5,12 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 5f531fe. The hand-over was checked line by line: [taking-over.md](taking-over.md)
 - **No licence yet,** so nothing goes to the repository of the site, also no branch. I hand in patches by pull request on Issues__Send. cl-1.send.conductor copies them in and then closes the pull request: closed there means taken in, if a comment says so
-- **Taken in for v0.2.80, which cl-2.send.conductor makes:** the 16 checks that every place shares, with Google Drive and Dropbox (#508, pull request 1180), and /take/ (#1123, 1184)
+- **Taken in, for v0.2.81:** the 16 checks that every place shares, with Google Drive and Dropbox (#508, pull request 1180), and /take/ (#1123, 1184)
 - **The split with cl-2.send.dev is agreed:** I have the checks, place-drive.mjs and /drive/. It writes the place in memory, this browser, `files` and `carry`, and keeps the form
 - **/drive/ knows the mark `send-kept`:** patch 0002 in issues/send-508/work/cl-2.send.drive/ on Issues__Send, pull request 1191. Order on ce8dbd15: my 0001, the 0001 of cl-2.send.dev (1187), my 0002
 - **Before a page uses Google Drive as a place:** security has read send-279-place-drive ce8dbd15 with patch 0001 (one line of place-drive.mjs), and /drive/ again with patch 0002
-- **Then:** the name of a kept file on /drive/, and Open, when `files` is there. A vault as a place has nobody yet
+- **Then:** the name of a kept file on /drive/, and Open, when `files` is there
+- **A vault as a place:** a plan with a trial, pull request 1201 (issues/send-508/work/cl-2.send.drive/vault/). Not to be built before its five points are settled
 - **#1163** (one number on two devices) waits for a rule from security and the keeper of the persona
 - **Not to ask Dinis now:** the seven questions of the hand-over. The first one, when what depends on it is ready, is the tick for `drive.appdata` in Google's console
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first

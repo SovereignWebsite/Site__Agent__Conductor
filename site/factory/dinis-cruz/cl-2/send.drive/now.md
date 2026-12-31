@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
+Cost: about 9.20 USD by 18:38, an estimate of get_session. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T18:46Z
+- **A vault as a place for files (#508):** the plan is handed in, Issues__Send pull request 1201, with a comment on the issue. A trial on made-up vaults passes 14 of the 16 checks, and two cannot happen there. Five things have to be settled first, most of them on the server
+- **The three pieces before it are for v0.2.81:** pull requests 1180, 1184 and 1191. v0.2.80 is closed without them
+- **Compacted a second time,** before 18:38. After it get_session gave 251,204 of 400,000 tokens. The size before is not known
 
 ## 2026-12-31T18:28Z
 - **Handed in:** /drive/ knows the files that somebody keeps with Send (#508, Issues__Send pull request 1191)
