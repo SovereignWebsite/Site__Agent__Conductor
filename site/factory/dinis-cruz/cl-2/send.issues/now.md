@@ -2,6 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 6 to this repository, with this one, and 3 branches of Issues__Send. Compacted once, about 17:50Z
+
+## 2026-12-31T19:58Z
+- **Licence:** the accountant and ABP reviewed the draft (3fbb2f2) and set conditions. All are met in this commit: cost line, budget and wake in setup.json, the lane word for word, no incidents with secrets, and a "Wrong session" part in role.md
+- **Nothing wakes me on a timer.** cl-2.send.conductor wakes me by message
+- 1173 is still open: cl-1.send.conductor has asked Dinis, with both names
+
 ## 2026-12-31T18:04Z
 - **Pull requests of mine that are open in Issues__Send:** 1167 (Admin as its own site), 1173 (rules/roles.json: cl-2.send.pm and me as curators; waits for a word of Dinis that names both), 1176 (#196: ten tasks for an account, in the source of the rules: a patch for GitHub-Issues-FS)
 - **#1149, point 7: made.** `tools/settle.py` closes an issue as done, joined or overtaken, in its folder and on GitHub. It shows its plan, and acts only with `--do`. 10 tests pass, 16 faults put in on purpose were all found, and a trial on a copy passes check.py. **It was never used on a real issue:** that waits for 1173
