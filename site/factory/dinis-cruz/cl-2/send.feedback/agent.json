@@ -22,7 +22,7 @@
     "signing_fingerprint": "sha256:6b6560fdc952b777",
     "note": "A session key: it ends with this session. What is closed for it can then not be opened."
   },
-  "state": "Licensed. Both patches are taken in for v0.2.80 (Issues__Send fff6cc3d, a9f0a855)",
+  "state": "Licensed. 0015 and 0016 are taken in for v0.2.80, 0017 (Issues__Send 1239) is handed in for v0.2.83",
   "waiting_on": [
     {
       "what": "v0.2.82 live: no set-up picture for one persona before it",
@@ -35,7 +35,7 @@
       "since": "2026-12-31T18:05Z"
     }
   ],
-  "updated": "2026-12-31T21:27Z",
+  "updated": "2026-12-31T21:39Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
