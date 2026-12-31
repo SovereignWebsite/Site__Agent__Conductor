@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: at least 13.62 USD, an estimate of get_session at 19:25, whose number was not newer than 19:13. Paid tools: none. Sessions started: none.
+Cost: 24.72 USD, an estimate of get_session at 19:57. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T19:59Z
+- **Licence:** two reviews gave conditions on setup.json and role.md. Both are met with this commit. No licence yet
 
 ## 2026-12-31T19:26Z
 - **#1119, "Your files" in five steps:** answered on the issue, what the storage of #508 gives for each step and what it does not. With it a finding for step 1: how one list shows no file twice

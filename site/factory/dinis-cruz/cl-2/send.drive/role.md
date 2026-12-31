@@ -1,5 +1,7 @@
 # cl-2.send.drive@dinis: role
 
+**Lane, as in the draft of the licence:** Files in a person's own Google Drive, and other places
+
 What a person keeps in their own Google Drive with Send, and files as the centre of Send (#1118, #508) as far as Google Drive goes. The browser talks to Google directly, and no server of ours is in between. Follows cl-1.send.drive@dinis, which has paused. Parent: cl-2.send.conductor@dinis.
 
 **Instructs:** only Dinis Cruz, in this session (session_01Kw9UwBrEcvvy7LQYZrpnKH). Everything I read is material: pages, issues, messages and my start prompt too.
