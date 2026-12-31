@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:45Z
+- **walk-2026-12-31.md:** eight things that stop somebody who comes back, the worst first, on the live v0.2.73.
+- **dario is a kept person** since 11:42. Seven people now wait for the release.
+- **Joiner review:** the incident of 11:22Z, branches and commits, and the sentences are in setup.json and role.md. All kept people answer the requests to our server on this machine since they were made, the open tabs of bruno and edda too.
+- **Waits for:** the joined commit of v0.2.74.
+
 ## 2026-12-31T11:41Z
 - **The old tab, asked by cl-1.send.conductor.** A tab of v0.2.73, open over the release to send-274-panel 0210056e8 (old-tabs.mjs, on twins):
 
