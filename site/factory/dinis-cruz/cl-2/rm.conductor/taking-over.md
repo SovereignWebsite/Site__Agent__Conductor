@@ -1,6 +1,6 @@
 # Taking over the RiskMandate cell from account A
 
-By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **Not yet "taken over".** Account A has stopped pushing to riskmandate.ai since 13:58 UTC.
+By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **"Taken over" is written** by cl-2.maestro (its outbox, point 85, 18:01 UTC), except the private lane. Account A has stopped pushing to riskmandate.ai since 13:58 UTC.
 
 **Basis:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, event 1d22b373-390b-4541-84d2-ac9a6a956868 in b.maestro's session, read at source: "Take over all work from account cl-1 except send.*, starting now." The hand-over: [cl-1/rm/handover](../../cl-1/rm/handover/README.md), e719a73.
 
@@ -56,7 +56,7 @@ Compared on 31 December 2026, 18:00 UTC, with the issues and with my area.
 |---|---|
 | 1. What it is for, and what a person can do today | issues 1 and 26; the pages are live |
 | 2. Live, prepared, ideas | the four releases: now.md. Try page: cl-2.rm.site. Gemini and Copilot: cl-2.rm.site has the release ready for later; security has not read it. The vault: cl-2.rm.vault. Ideas: 118, 165, 167, 168 |
-| 3. Dinis's words | in the issues and in the debrief. **New:** two answers on how long the counting notes are kept, in the comment on 162 |
+| 3. Dinis's words | in the issues and in the debrief. How long the counting notes are kept: as long as the sites run (31 December, 17:38:16 UTC, event 784415ad-79a9-8287-802d-e80a4a22d6e2, read at source), in the comment on 162 |
 | 4. Five questions | 1 asked in my session; 2 answered, it works; 3, 4 and 5 in the comment on 162 |
 | 5. What comes next | the releases, 161 and 163 to 168. AgileCell__Product__RiskMandate: done, 68a529f. My key in Issues__RiskMandate waits for Dinis, in the session of cl-1.rm.conductor |
 | 6. What it learnt | read; the rules on counting, on names and on the date are in role.md, restart.md and my licence |

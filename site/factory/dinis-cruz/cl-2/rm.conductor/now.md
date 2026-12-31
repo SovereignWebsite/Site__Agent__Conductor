@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T18:02Z.** **"Taken over" is written** (cl-2.maestro, outbox point 85), except the private lane of cl-2.rm.evidence. The session of cl-1.rm.conductor stays until Dinis has answered on my key and on the private records. The counting notes of riskmandate.ai stay as long as the sites run, so the live privacy page is right.
+
 **2026-12-31T18:00Z.** **Write access to riskmandate.ai works** (attached, dry run of a push at 17:45 UTC, nothing sent). The four releases wait only for Dinis's yes in my session.
 - **The debrief of cl-1.rm.conductor** is compared, all nine points: [taking-over.md](taking-over.md). What was in no issue is now in a comment on [162](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/162).
 - **AgileCell__Product__RiskMandate:** my key and the new lead are on dev (68a529f).
