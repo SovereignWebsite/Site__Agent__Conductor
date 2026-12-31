@@ -2,6 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:40Z
+- **v0.2.79 looked at live,** English and Portuguese, 390 and 1280 pixels, Chromium: the number, the list and the prices are right
+- **Handed in for v0.2.80:** [PR 1198](https://github.com/SovereignWebsite/Issues__Send/pull/1198), the line of the first visit on a phone. It goes on top of PR 1188 of cg-2, which must not go in alone. [PR 1199](https://github.com/SovereignWebsite/Issues__Send/pull/1199), the catalogue and the old designs. Both wait for security
+- **Issues__Send 1169:** [a page to click](remark/), and the plan in Issues__Send. Nothing of it is built
+- **Compacted once,** shortly before 18:37Z
+- **Next:** answers on 1174, 82, 1169, 1198 and 1199. With Dinis: the payment link
+
 ## 2026-12-31T18:16Z
 - **Set up.** Key 819b5178. The word of Dinis is read at its source (event 057cbe42), and its list names billing
 - **v0.2.79 is live since 18:12 UTC** (9c2bcae8d), and billing is on for everybody. Paying with real money is still closed

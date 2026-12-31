@@ -22,7 +22,7 @@
     "signing_fingerprint": "sha256:67306dd42aa5c2b0",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. v0.2.79 is live with billing on: looking at it, then the line on a small phone (Issues__Send 1174)",
+  "state": "Two patches for v0.2.80 handed in (Issues__Send PR 1198 and PR 1199). A plan and a page to click for 1169",
   "waiting_on": [
     {
       "what": "the payment link of £5.00 at Stripe, its public address only",
@@ -33,7 +33,17 @@
       "what": "my licence",
       "who": "the licence agent of account B",
       "since": "2026-12-31T18:16Z"
+    },
+    {
+      "what": "the reading of 1198 and 1199, and of the plan for 1169",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-31T18:36Z"
+    },
+    {
+      "what": "a look at 1198 on a phone",
+      "who": "cl-1.send.qa",
+      "since": "2026-12-31T18:36Z"
     }
   ],
-  "updated": "2026-12-31T18:16Z"
+  "updated": "2026-12-31T18:40Z"
 }
