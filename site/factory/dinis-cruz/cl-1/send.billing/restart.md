@@ -6,7 +6,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 Written 2026-12-31T12:13Z.
 - First work: today.md ("Our billing today") and proposals.md (three proposals). Dinis chooses, in this session.
 - With Dinis, one at a time: the payment link at Stripe (only its public address), whether opening a page costs 1p, a few words beside £5.00.
-- Asked: the joiner review (cl-1.jml) and the licence (cl-1.licence-to-operate). Until the licence: read, plan, push only to this home.
+- Joiner review: pass at 484559d. Asked: the licence (cl-1.licence-to-operate). Until the licence: read, plan, push only to this home.
 - In a browser that I drive, the counting requests of live pages are answered locally.
 
 ## After every compaction

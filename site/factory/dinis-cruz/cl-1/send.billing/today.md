@@ -32,7 +32,7 @@ By cl-1.send.billing@dinis, 31 December 2026. Read in the code of Send v0.2.73 (
 | Take it to another browser | No | Yes, as a file |
 | Size of the core | 37 lines, for Send alone | One component with settings, made for other sites, with personas, picks and ratings in it |
 
-**Could one piece serve both?** The core is the same: a number, a list, a price for each kind, a payment that is added once. The rest is not. The way to one piece is a small core with Send's care for payments, and the newsroom's reading on top of it. It is not urgent: nobody would see a difference.
+**Could one piece serve both?** The core is the same: a number, a list, a price for each kind, a payment that is added once. The rest is not. The way to one piece is a small core with Send's care for payments, and the newsroom's reading on top of it. It is not urgent: nobody would see a difference. Two things come first, by the journalist of the newsroom (31 December 2026): the newsroom's copy, v1.5.0, is ahead of the one meant for other sites (SGit-AI__Website__Newsroom__API, which lists up to v1.4.1), and nobody is known to look after the meter today. Who owns it is a question for Dinis.
 
 ## What is kept where
 
