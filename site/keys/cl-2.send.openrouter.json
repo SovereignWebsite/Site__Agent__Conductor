@@ -1,0 +1,17 @@
+{
+  "agent": "cl-2.send.openrouter@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+  "status": "active",
+  "fingerprint": "sha256:d555c20e58cf516d",
+  "signing_fingerprint": "sha256:e09eaefdaaa98b87",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHKZhQLv8rML7X/kN4iJZoLsseDd/c5RO1c6KBc604rmfY03oQBkZRK8CvF5hmF5pnsf9vOLq2Sd/Vy6HZDTRQk=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA3QZpuxscQbR/HHMIQYEq\naUVCT1jjDQzXag1naJpxjsEZqABnE+XX/yUfvCkiMI1wDrvkGr2qSKhAR2W/Ie4x\nrZO17d/J0yJJosCy7cAoQVRD2g8Iwp2PMrf61jpxZKX69MxNX1ePFVzYKe2/hQWd\neKWYtzfq9WvT4SV6j6Voc2ZxZVvMMTMTpZ1ORyrdKO1Ew3ThC2YXF/SN9fx+0zgX\n7SlV16r8DSIxFfOGEJGnYBevLqooLn1Hz3KqRSh5MJXwiGlFBvBxrq5frHbxiw6r\nhEO5ekmvogsP4wMOeXV52ReTbTEXyIoNDM+dabBA1Aa1I3b9K25+ACCEfTANqQBW\nqxcv2guB/9HvbHRNekMT70OD44m0q101poeDe+ILHiEslADCUS1YUW6mD7UwlDeZ\nDYDVgJQMfy4w/qyu0tlk8wRir/wvLj3PHnOQLXu9a8k8Bndgy2AdVGvLBh/29I9A\nxs8hbWb2WSTbHGPwovQu7Idy+AwUWMwj2hinksh0usOGFC++1N/eIK4BHMHGm170\nKiDiPH1UlbMV9De7pAN0Y8ONZqXJKEe7WKFR21pRKCmTN6NKoVvNTwKwVym+aj32\nZEeAb1IoQDG+V4vIrzK9E/aPAz/GFomMWj7qyaVDNErWkQCXg3qAEerIamHFrsLr\n8jPpHJkaIhqg/gqQCL0dvUMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEcpmFAu/yswvtf+Q3iIlmguyx4N39\nzlE7VzooFzrTiuZ9jTehAGRlErwK8XmGYXmmex/284urZJ39XLodkNNFCQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-2-send-openrouter-sovereignwebsite",
+    "fingerprint": "sha256:d555c20e58cf516d",
+    "signing_fingerprint": "sha256:e09eaefdaaa98b87"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
