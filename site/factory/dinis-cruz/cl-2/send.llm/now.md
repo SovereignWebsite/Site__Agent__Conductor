@@ -1,6 +1,6 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 10.93 USD (an estimate of get_session, not a bill), 307,877 tokens of context (get_session, 19:57 UTC 31 Dec, gen 1); pushes today: 5, this one with it; paid tools: none.
+Cost: 10.93 USD (an estimate of get_session, not a bill), 307,877 tokens of context (get_session, 19:57 UTC 31 Dec, gen 1); pushes today: 6, this one with it; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
 

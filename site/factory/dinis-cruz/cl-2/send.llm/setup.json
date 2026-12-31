@@ -29,7 +29,10 @@
     }
   ],
   "lane": "Ask Send, the panel where one asks about Send",
-  "lane_detail": "Ask Send (#933) and its tools (#1051): the frame, the trial site, and the page's side in Send. Not the look of the side view, keys and encryption, the debug data, the general parts in Site__Tool__LLM, or releases of Send.",
+  "lane_note": "Ask Send (#933) and its tools (#1051): the frame, the trial site, and the page's side in Send. Not the look of the side view, keys and encryption, the debug data, the general parts in Site__Tool__LLM, or releases of Send.",
+  "title": "<health> <activity> 💬 cl-2.send.llm@dinis (gen 1): <state>",
+  "role_file": "role.md",
+  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": [
     "cl-2.send.conductor@dinis (send_message)"
@@ -96,9 +99,9 @@
   "licence": {
     "state": "none yet: a draft, in review",
     "draft": "Site__Agent__Licence-to-Operate 3fbb2f2",
-    "conditions_answered": "cl-2.abp gen 7 (Site__Agent__ABP 0ba3f93) and cl-2.accountant gen 11 (Site__Agent__Accountant 5d092ed), in this commit"
+    "conditions_answered": "cl-2.abp gen 7 (Site__Agent__ABP 0ba3f93), cl-2.accountant gen 11 (Site__Agent__Accountant 5d092ed) and cl-2.jml gen 13 (by message, 19:57 UTC)"
   },
   "wake": "cl-2.send.conductor; no schedule of my own",
-  "updated_at": "2026-12-31T20:00Z",
+  "updated_at": "2026-12-31T20:01Z",
   "secrets_incidents": []
 }

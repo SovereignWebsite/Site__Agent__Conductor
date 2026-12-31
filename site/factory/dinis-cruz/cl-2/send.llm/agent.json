@@ -8,6 +8,10 @@
   "role": "Ask Send, the panel where one asks about Send: ask.send.sgit.ai, try.ask.send.sgit.ai and the page's side of it in Send.",
   "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
   "started": "2026-12-31T17:58Z",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
   "started_by": {
     "agent": "cl-2.send.conductor@dinis (gen 1)",
     "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
