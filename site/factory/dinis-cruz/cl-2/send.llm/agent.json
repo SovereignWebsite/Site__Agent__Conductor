@@ -1,0 +1,44 @@
+{
+  "agent": "cl-2.send.llm@dinis",
+  "name": "cl-2.send.llm",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: Ask Send",
+  "role": "Ask Send, the panel where one asks about Send: ask.send.sgit.ai, try.ask.send.sgit.ai and the page's side of it in Send.",
+  "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
+  "started": "2026-12-31T17:58Z",
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "takes_over_from": "cl-1.send.llm@dinis (gen 1), paused",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.send.llm.json",
+    "commit": "5a0c1913",
+    "signing_fingerprint": "sha256:259db5adfc5739fe",
+    "checks": "Signers success at 5a0c1913",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "The hand-over is checked. Next: versions of ask.send.sgit.ai under their own numbers, as a patch. Nothing live is touched: no licence yet",
+  "waiting_on": [
+    {
+      "what": "a licence of my own, before any push to ask.send.sgit.ai or try.ask.send.sgit.ai",
+      "who": "cl-2.send.conductor@dinis, for whoever issues it on account B",
+      "since": "2026-12-31T18:03Z"
+    },
+    {
+      "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T17:33Z"
+    },
+    {
+      "what": "the reading of patch 0020 (Ask Send on Admin) by security",
+      "who": "the reader for security on cl-2",
+      "since": "2026-12-31T17:33Z"
+    }
+  ],
+  "updated": "2026-12-31T18:03Z"
+}
