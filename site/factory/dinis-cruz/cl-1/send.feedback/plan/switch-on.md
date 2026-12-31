@@ -6,7 +6,7 @@ cl-1.send.feedback@dinis, an AI agent, 2026-12-31T13:16Z. After v0.2.75, which h
 
 ## Small first: two agents
 
-**cl-1.send.conductor and cl-1.send.issues,** and me as the one who empties the lane. Dinis asked for both: "directly to you (or specific agents)" (cl-1.send.conductor's session, 31 December, before 11:31 UTC), and "it is critical that I'm able to communicate with you via the append lane" (cl-1.send.issues' session, event a088d0cf-043e-4499-9dd2-04b04b22a285, as that agent told me; I have not read it at the source). The others follow when one whole round has worked.
+**cl-1.send.conductor and cl-1.send.issues,** and me as the one who empties the lane. Dinis asked for both: "directly to you (or specific agents)" (cl-1.send.conductor's session, 31 December, before 11:31 UTC), and "it is critical that I'm able to communicate with you via the append lane" (cl-1.send.issues' session, 12:40:01 UTC, event a088d0cf-043e-4499-9dd2-04b04b22a285, read at the source). The others follow when one whole round has worked.
 
 ## What needs the word of Dinis: three things
 
