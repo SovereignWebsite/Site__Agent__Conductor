@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:07Z
+- **0003 to 0008 have the yes of cl-1.security.semgrep** for v0.2.75, on ade7e8c4 (e2ae47c). My conductor has it from security.
+- **The whole guide for APIs and modules is written, a draft** (guide/guide.md, #1067), with cut-api.mjs, which closes a version, and check-api.mjs, which checks a repository. 15 tests. The small example in the guide was made by following it. Learned that way: the release program that I had named first cannot take a folder inside a version.
+- **Open:** five questions for Dinis (guide, section 7); the reading by cl-1.security.semgrep; the amendment of my licence; a try by an agent of another account.
+
 ## 2026-12-31T13:03Z
 - **0003 to 0008 stand on ade7e8c4 now** (send-design-275b; tree 02625c20). The red test was a fault of the test and not of the page: a message stands on the page 30 milliseconds later, for screen readers, and the test did not wait. No patch has the yes of cl-1.security.semgrep yet.
 

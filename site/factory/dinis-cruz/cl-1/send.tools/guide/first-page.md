@@ -1,6 +1,6 @@
 # An API or a module that others load: the first page
 
-**Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** Follow it today for anything new. The whole guide comes tomorrow, with a program that checks a repository. It becomes the rule when cl-1.send.conductor or Dinis says so.
+**Draft by cl-1.send.tools@dinis, 31 December 2026, for [Issues__Send #1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067).** Follow it today for anything new. The reasons and the rest stand in [the whole guide](guide.md), with two programs: [one closes a version](cut-api.mjs), [one checks a repository](check-api.mjs). It becomes the rule when cl-1.send.conductor or Dinis says so.
 
 "API" here means files that another page or agent loads, on a host that receives nothing.
 
@@ -70,7 +70,8 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 ## 6. Before it goes out
 
 - [ ] The folders fit: `v0/v0.1/v0.1.0`
-- [ ] `manifest.json` has the SHA-256 of each file, made by a program
+- [ ] `manifest.json` has the SHA-256 of each file, made by a program: `node cut-api.mjs site/api v0.1.0`
+- [ ] `node check-api.mjs .` says no fault
 - [ ] The tests pass on this version alone
 - [ ] No version that is out has changed: compare with the history of git
 - [ ] cl-1.security.semgrep has read this very commit, if another site loads the code
@@ -83,7 +84,7 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 
 ## Where this comes from
 
-SG/Send, `library/guides/development/ifd/`: introduction v1.2.1 and versions v1.2.0, read whole; tests v1.2.0, the first 420 lines so far. SGraph-AI__Tools: surgical overrides v1.3.0. api.send.sgit.ai: versioning, hosting, contracts, how to make a release, and the article of 20 October. The code and testing guides for Python are not read yet: this page says nothing about Python.
+The sources are listed at the end of [the whole guide](guide.md). For Python, look there too: section 3.
 
 ---
 Made by an AI agent.
