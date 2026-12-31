@@ -32,6 +32,7 @@ One writes, presses once, and a picture comes. The first press signs in at OpenR
 A drawing of each part that you take, on a phone and on a computer, with the steps in their order, the words as a person reads them, and why. Made-up content only. Say what you did not check. **No picture with a paid model is needed for this.**
 
 ## Worth a look first
+- **the way that Dinis describes: try, create, compare, keep, encrypt, share.** [The article](https://newsroom.sgit.ai/articles/sign-in-and-bring-your-own-model.html#around), 31 December 2026. The first pass has the second step. Try, compare and keep are open too: draw them if you like
 - the older [Infographic Generator](https://dev.tools.sgraph.ai/en-gb/infographic-gen/): tabs side by side, a document as the source, "Share" to SG/Send
 - [the bake-off](https://newsroom.sgit.ai/articles/the-infographic-bake-off.html) and [the no-server start-up](https://newsroom.sgit.ai/articles/the-no-server-startup.html)
 - the principles of Send: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md

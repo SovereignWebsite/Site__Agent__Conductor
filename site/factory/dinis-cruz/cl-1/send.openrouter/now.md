@@ -6,6 +6,10 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:49Z
+- **Dinis asked me to read the newsroom's new work on OpenRouter.** Read: v0.15.28 and v0.15.29 (sign-in-and-bring-your-own-model; github-answers-the-browser-but-not-the-sign-in; two older articles corrected). The six steps are in work/pictures/README.md and in the brief for designers. To settle: the tool for pictures at an address of its own, as the article says.
+- cl-1.security.semgrep begins with e5903380, 6aaf18df and d366a401 at about 14:20Z to 14:35Z.
+
 ## 2026-12-31T13:47Z
 - **Dinis: "Read it now".** cl-1.security.semgrep reads the picture page as it is (0002 and 0003, right after e5903380), without waiting for the designers. All three patches stay unchanged. This is not a yes to a release.
 

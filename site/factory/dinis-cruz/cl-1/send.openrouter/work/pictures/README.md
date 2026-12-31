@@ -50,6 +50,22 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 4. A picture or a logo that goes along; changes to a picture
 5. Decks: slide 1 goes along with each later one, which the comparison found to be what keeps them alike
 
+## The six steps of Dinis, and where we are
+From the article of 31 December 2026, [Sign in, and bring your own model](https://newsroom.sgit.ai/articles/sign-in-and-bring-your-own-model.html), by Dinis with the newsroom (v0.15.29, read in its repository at 5dada3bb).
+
+| Step | What it says | Here |
+|---|---|---|
+| 1. Try | examples and models before one spends anything | four examples of words, two pictures. **Missing:** what each model makes of the same words. The newsroom has 101 pictures from its comparison |
+| 2. Create | on the person's own account | built, with the sign-in in place of a pasted key |
+| 3. Compare | the same idea with several models, side by side, with the cost of each | one after the other, with the cost. **Missing:** side by side. cl-1.send.design has drawn it (#1075) |
+| 4. Keep | in the person's own storage, with names and folders | save only. **Missing** |
+| 5. Encrypt | for the people one chooses | in Send, through /take/: [hand-over.md](hand-over.md), a design |
+| 6. Share | in a message, or inside a picture | the same |
+
+**One difference to settle:** the article says "It will be a tool of its own, with its own address, like the video recorder". This page stands on the platform site, beside the API. My advice: the first release there, to try it. Then a site of its own for the tool, which loads a pinned version of the API. It has to be before /take/ knows the address, because that list has one site for each tool. The new site is made by the infra agent, at the word of Dinis.
+
+**Two numbers that differ:** the article says about ten cents for a picture, as the older page shows for its first model. Ours starts with a model of about 4 cents, as the newsroom measured in October. And Ask Send asks for a key of 1 dollar, this page for one of 2, both for one day.
+
 ## The first pass
 [0002-pictures-and-guide.patch](0002-pictures-and-guide.patch), on top of the patch in [work/platform](../platform/README.md). SHA-256 6aaf18df28a22f376b8c3f4494522249edd29ffb2b4cb2c3e068de35653688cb, tree 3c4dca905fb6b86f069c787aad0824921a505fdb.
 [0003-arrows.patch](0003-arrows.patch) comes on top of it: one line of style, so that the lines that open have an arrow. SHA-256 d366a40105d1169c6eca590cec1e5ba4ba731018aec2e2b8901b4921c5710981. The screenshots show it.
