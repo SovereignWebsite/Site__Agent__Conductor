@@ -46,8 +46,8 @@
       "since": "2026-12-31T10:27Z"
     },
     {
-      "what": "a licence, for Site__Skills, Issues__Skills and AgileCell__Service__Skills",
-      "who": "the licence agent, through b.maestro",
+      "what": "the licence: the draft waits for Dinis's word",
+      "who": "Dinis Cruz, through b.maestro",
       "since": "2026-12-31T13:49Z"
     },
     {
@@ -59,9 +59,19 @@
       "what": "who holds the signing keys (item 25, sk-12); my next question",
       "who": "Dinis Cruz",
       "since": "2026-12-30T00:40Z"
+    },
+    {
+      "what": "review of sk-34 and sk-36, pull requests 37 and 38 of Issues__Skills",
+      "who": "cl-1.skills.conductor",
+      "since": "2026-12-31T13:56Z"
+    },
+    {
+      "what": "who keeps the five skills of sk-36",
+      "who": "b.maestro, then Dinis",
+      "since": "2026-12-31T13:56Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T13:49Z",
+  "updated": "2026-12-31T13:56Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }

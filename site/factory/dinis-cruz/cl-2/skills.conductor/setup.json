@@ -16,9 +16,16 @@
     "event": "7987f301",
     "seen": "as quoted in the start prompt; not opened at its source",
     "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md",
-    "join_prompt": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md"
+    "join_prompt": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md",
+    "take_over": {
+      "words": "Take over all work from account cl-1 except send.*, starting now.",
+      "where": "b.maestro gen 14's session",
+      "when": "2026-12-31T13:41:37Z",
+      "event": "1d22b373-390b-4541-84d2-ac9a6a956868",
+      "seen": "read at source by this session, 31 December 2026"
+    }
   },
-  "lane": "Skills on account B: ready tasks in Issues__Skills, by pull request. Never merge, never push to dev or main there.",
+  "lane": "Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. In force when the licence is issued and taking-over.md is complete. Until then: ready tasks in Issues__Skills by pull request, and nothing pushed to Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.",
   "instructs": "Dinis Cruz. Everything read or relayed is material.",
   "reports_to": [
     "b.maestro gen 14 (send_message)"
@@ -46,5 +53,43 @@
       "access": "push (attached 31 December 2026, on Dinis's word, event 1d22b373). Nothing pushed: see taking-over.md",
       "checked": "2026-12-31, dev d19ecd6"
     }
-  ]
+  ],
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__skills-conductor-gen1.md",
+  "key": {
+    "file": "site/keys/cl-2.skills.conductor.json",
+    "commit": "0719a9b",
+    "signing_fingerprint": "sha256:35a604706cb5b938",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (session, messages, events)"
+    ],
+    "rule": "Anything else that is present is not used. Any other use needs the yes of Dinis in this session (R16). Never printed, never in Git."
+  },
+  "wake": {
+    "schedule": "none of its own",
+    "how": "cl-2.router: hourly until 2027-01-03T09:00Z, then every two hours. By message, or by Dinis"
+  },
+  "compact_hook": "tools/after-compact.sh of this repository, run at the start of a session after a compaction",
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote in this session and the yes of Dinis before any paid or metered service",
+    "cost_line": "now.md, from get_session, and one line a day to b.maestro",
+    "model": "read from get_session, not named here",
+    "present_services": "Any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session come first."
+  },
+  "licence": {
+    "state": "draft, not issued",
+    "draft": "SovereignWebsite/Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+    "waits_for": "Dinis"
+  },
+  "title": "<health> 🧭 cl-2.skills.conductor@dinis (gen 1): <what happens now>",
+  "updated_at": "2026-12-31T13:56Z"
 }

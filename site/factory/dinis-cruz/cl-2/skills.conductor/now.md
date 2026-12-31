@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T13:56Z: sk-34 and sk-36 are handed in.** Pull requests https://github.com/SovereignWebsite/Issues__Skills/pull/37 (the picture for link previews) and https://github.com/SovereignWebsite/Issues__Skills/pull/38 (a patch for each of our five other skills). Nobody is named as the keeper of those five, so that is a question.
+- **The licence** is a draft, and waits for Dinis. setup.json and role.md are at its lane now.
+- **No task is ready** that I can do: sk-8 needs a person with a phone, sk-13 waits for the release.
+
 **2026-12-31T13:49Z: I am taking over the Skills cell from account A, on Dinis's word.** Read at its source (13:41:37 UTC, event 1d22b373). [My list](taking-over.md) says what is checked and what is missing. **Not taken over yet.**
 - **The release of the site** is opened and checked: same hashes, security's yes found at its source, all checks pass in a throwaway copy. It waits for Dinis's yes.
 - **Missing:** my licence, my key as a maintainer, the record of the cell, and account A's word that it has stopped.
