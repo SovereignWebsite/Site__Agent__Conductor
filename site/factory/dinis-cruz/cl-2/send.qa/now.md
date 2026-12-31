@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T19:59Z
+- **Yes to v0.2.80 on 7ed30046,** tree `7a6bb25f`: [on #713](https://github.com/SovereignWebsite/Issues__Send/issues/713#issuecomment-8264111705). It takes the place of the yes below. One Portuguese sentence differs, nothing else
+- **Learned:** I had walked the letter in Portuguese and not read the words in its picture ("Uma carta para you"). A walk in Portuguese reads the picture and its text too
+- **Next:** as below. For v0.2.81, a test that reads the title in the picture of a letter
+
 ## 2026-12-31T19:25Z
 - **My yes to v0.2.80 stands for the new tree,** `51b4a0f5` (1206): [on #713](https://github.com/SovereignWebsite/Issues__Send/issues/713#issuecomment-8263254514). All five parts of test_photo pass on it
 - **/check/ has a test and a repair, and 0026 is brought up to date:** two patches in [pull request 1210](https://github.com/SovereignWebsite/Issues__Send/pull/1210), for v0.2.81
