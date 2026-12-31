@@ -1,0 +1,37 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.dev-ops@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "follows": { "agent": "cl-1.send.dev-ops@dinis (gen 1)", "handover": "site/factory/dinis-cruz/cl-1/send.dev-ops/handover-cl-2.md" },
+  "started_at": "2026-12-31T17:58Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.dev-ops.md (b60fba7e), with 2026-12-31__send-common.md",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names dev-ops"
+  },
+  "lane": "How SGit Send is tested, built and put live: the workflows, the tests and their list, one command on one's own machine, the numbers; how fast its pages are; how one sees what went wrong; which steps are counted (#1108). Not: the pages and their code, security's reading, what goes into a version.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
+  "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.dev-ops/", "access": "push (session source)", "key_commit": "3bf0282c2" },
+  "working_repositories": [
+    { "repo": "SovereignWebsite/Issues__Send", "access": "attached with push; own branch and pull request, and comments, until its key stands in rules/roles.json" },
+    { "repo": "SGit-AI/SGit-AI__Website__Send", "access": "read (public clone), not attached: its runs at GitHub cannot be read from here", "push_needed": "yes, after the licence and the other conditions of the common part" },
+    { "repo": "SGit-AI/SGit-AI__Website__Send__API and SGit-AI__Website__Storyboards__API", "access": "read (public clones), for the tests", "push_needed": false }
+  ],
+  "key": { "file": "site/keys/cl-2.send.dev-ops.json", "commit": "3bf0282c2", "signing_fingerprint": "sha256:87fb807ad775155d", "note": "A session key: it ends with this session." },
+  "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
+  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid, a new service or a new runner", "cost_line": "now.md" },
+  "licence": null,
+  "private_repositories": "never",
+  "memory": "never Claude's memory tools",
+  "wake": "none of its own; cl-2.send.conductor wakes it",
+  "title_pattern": "<health> <activity> ⚙️ cl-2.send.dev-ops@dinis (gen <N>): <state>",
+  "updated_at": "2026-12-31T18:04Z"
+}

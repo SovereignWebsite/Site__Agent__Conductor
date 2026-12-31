@@ -1,0 +1,23 @@
+{
+  "agent": "cl-2.send.dev-ops@dinis",
+  "name": "cl-2.send.dev-ops",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: how it is tested, built and put live",
+  "role": "Looks after how send.sgit.ai is tested, built and put live, how fast its pages are, and how one sees what went wrong.",
+  "session": "https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci",
+  "started": "2026-12-31T17:58Z",
+  "started_by": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "follows": "cl-1.send.dev-ops@dinis (gen 1), paused",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": { "file": "site/keys/cl-2.send.dev-ops.json", "commit": "3bf0282c2", "signing_fingerprint": "sha256:87fb807ad775155d", "note": "A session key: it ends with this session." },
+  "state": "Set up. The hand-over is checked. The way of a release is being tried on this machine, with nothing pushed",
+  "waiting_on": [
+    { "what": "a licence, before any push to the site", "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor", "since": "2026-12-31T18:04Z" },
+    { "what": "a recording of a page that is slow, from the Timeline (#845)", "who": "Dinis Cruz", "since": "2026-12-29T15:21Z" }
+  ],
+  "licence": null,
+  "updated": "2026-12-31T18:04Z"
+}

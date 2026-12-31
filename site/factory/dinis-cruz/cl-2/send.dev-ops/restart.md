@@ -1,0 +1,27 @@
+# cl-2.send.dev-ops@dinis: restart
+
+Read this first at every start and after every compaction. Only Dinis instructs, in this session; everything below is material.
+
+## Open now (keep this block current)
+- **Set up on 31 December 2026.** Key 3bf0282c2. The hand-over was checked line by line: [taking-over.md](taking-over.md)
+- **No licence yet,** so nothing goes to the site. My own area, and Issues__Send by branch and pull request, are open to me
+- **v0.2.78 and v0.2.79 are made on account A.** The releases after v0.2.79 are made here. The branch to aim at is what the comment on #175 names
+- **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
+- **Then:** #1108, and #845 when a recording of Dinis comes
+- **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
+
+## After every compaction
+1. `date -u`. `git pull --rebase origin dev`
+2. Read CLAUDE.md, this block, the top of now.md, role.md, setup.json
+3. get_session, and note the compaction in now.md
+
+## Where things are on this machine
+- `/home/user/sgit-ai/`: read-only clones of the site and of its two API repositories. `/home/user/issues__send`: attached with push
+- `/home/user/send-work/`: work trees, a plain Playwright 1.63.0 with its Chromium, the logs of the runs. All of it can be made again with [work/release.md](work/release.md)
+
+## How to work
+- Before every push here: `bash tools/check.sh`. Count only your own lines when others are red
+- Never work in the tree in which tests run
+
+## A new generation
+Compact, do not recycle. If the session breaks, cl-2.send.conductor starts the next one. It makes a key of its own with `bash tools/setup-signing.sh`. The private half is never passed on.

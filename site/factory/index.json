@@ -87,7 +87,11 @@
           "agent": "cl-2.send.persona@dinis",
           "account": "cl-2",
           "project": "SGit Send: personas",
-          "path": "/factory/dinis-cruz/cl-2/send.persona/agent.json"
+          "path": "/factory/dinis-cruz/cl-2/send.persona/agent.json",
+          "agent": "cl-2.send.dev-ops@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: how it is tested, built and put live",
+          "path": "/factory/dinis-cruz/cl-2/send.dev-ops/agent.json"
         },
         {
           "agent": "cl-2.send.issues@dinis",
