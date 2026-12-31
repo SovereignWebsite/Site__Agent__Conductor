@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:08Z
+- **The meter is the newsroom's, and stays there** (Dinis, passed on by its journalist). My advice for Send: no fork. Send has its own small core already; the log is written so that the newsroom could take it over later. For Dinis, when security has answered.
+
 ## 2026-12-31T12:54Z
 - **Dinis** (12:51:52Z, event 5fadb06d-840d-4c01-a70b-59c21c21c0cf): no "Do not count this" on each line; changes, by choice, on an itemised bill, with feedback on an item. Done in the draft (usage/) and in the plan. The live page /use/credit/ still has the button on each line: asked if it goes now or with the new page.
 - Security reads the log plan first, after v0.2.74.
