@@ -2,10 +2,10 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { wrong, isJob } from '../work/tree/tree.mjs'
 const at = f => new URL(f, import.meta.url), read = f => JSON.parse(readFileSync(at(f), 'utf8')), c = read('catalogue.json'), o = read('ontology.json'), t = read('taxonomy.json'), axes = t.axes, bad = []
-const need = (ok, says) => { if (!ok) bad.push(says) }, word = /^[a-z0-9_.-]{1,24}$/, ids = new Set(), counted = w => typeof w === 'string' && (w === 'page view' || /^no: ./.test(w) || word.test(w) || /^\/count\/job-[a-z-]{1,24}\.htm$/.test(w))
+const need = (ok, says) => { if (!ok) bad.push(says) }, word = /^[a-z0-9_.-]{1,24}$/, ids = new Set(), counted = w => typeof w === 'string' && (w === 'page view' || /^no: ./.test(w) || word.test(w))
 const charge = j => j.charge ?? 'steps', every = (x, f, up = null, deep = 0) => { f(x, up, deep); (x.steps ?? []).forEach(s => every(s, f, x, deep + 1)) }
 for (const j of c.jobs) {
-    bad.push(...wrong(j)); need(j.area in axes.area, `${j.id}: no such area`); need(j.state in axes.state, `${j.id}: no such state`); need(j.proof?.what && j.proof.sure in axes.sure, `${j.id}: how do we know that it worked?`); need(j.count && j.count.begun && Object.values(j.count).every(w => word.test(w) || /^\/count\/job-[a-z-]{1,24}\.htm$/.test(w)) && (j.count.finished || j.count_note), `${j.id}: a word for the counting is at most 24 of a-z 0-9 _ . -, or the frame of a closed page; with no end, a note says why`)
+    bad.push(...wrong(j)); need(j.area in axes.area, `${j.id}: no such area`); need(j.state in axes.state, `${j.id}: no such state`); need(j.proof?.what && j.proof.sure in axes.sure, `${j.id}: how do we know that it worked?`); need(j.count && j.count.begun && Object.values(j.count).every(counted) && (j.count.finished || j.count_note), `${j.id}: a word for the counting is at most 24 of a-z 0-9 _ . -, or "no: " and why; with no end, a note says why`)
     every(j, x => need(isJob(x) || counted(x.count), `${x.id}: under which name is it counted, or "no: " and why?`))          // one list for the bill and the count (cl-1.send.dev-ops)
     every(j, (x, up) => { need(!ids.has(x.id), `${x.id}: twice in the catalogue`); ids.add(x.id); need(x.name, `${x.id}: no name`); if (isJob(x)) need(charge(x) in axes.charge, `${x.id}: no such way to charge`); if (!up || x.value) need(x.value in c.values, `${x.id}: what does the person get?`) })
 }
@@ -21,7 +21,7 @@ const nodes = new Map(), links = [], node = (type, id, name, more = {}) => { con
 const site = node('site', c.site, c.site)
 for (const j of c.jobs) every(j, (x, up) => {
     const me = node(isJob(x) ? 'job' : 'step', x.id, x.name, { price: x.price, ...isJob(x) && { charge: charge(x) }, ...x.state && { state: x.state } })
-    if (up) link(node('job', up.id, up.name), 'made-of', me); else { link(site, 'offers', me); link(me, 'in', node('area', x.area, axes.area[x.area])); link(me, 'proven-by', node('proof', x.id, x.proof.what, { sure: x.proof.sure })); link(me, 'begins-as', node('count', `begun ${x.count.begun}`, `job.begun ${x.count.begun}`)); const f = x.count.finished; if (f) link(me, 'finishes-as', node('count', f, f.startsWith('/') ? `a view of ${f}` : `${f}, which is counted today`)) }
+    if (up) link(node('job', up.id, up.name), 'made-of', me); else { link(site, 'offers', me); link(me, 'in', node('area', x.area, axes.area[x.area])); link(me, 'proven-by', node('proof', x.id, x.proof.what, { sure: x.proof.sure })); for (const [k, verb] of [['begun', 'begins-as'], ['finished', 'finishes-as']]) { const f = x.count[k]; if (f && !f.startsWith('no: ')) link(me, verb, node('count', f, f)) } }
     if (x.value) link(me, 'gives', node('value', x.value, c.values[x.value])); if (x.page) link(me, 'happens-on', node('page', x.page, x.page, x.closed ? { closed: true } : {}))
     x.steps?.forEach((s, i, all) => { if (i) link(node(isJob(all[i - 1]) ? 'job' : 'step', all[i - 1].id, all[i - 1].name, { price: all[i - 1].price }), 'then', node(isJob(s) ? 'job' : 'step', s.id, s.name, { price: s.price })) })
 })

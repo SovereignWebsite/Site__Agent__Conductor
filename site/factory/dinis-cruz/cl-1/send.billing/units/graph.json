@@ -1,6 +1,6 @@
 {
  "schema": "billing.graph/1",
- "version": "0.1.3",
+ "version": "0.1.4",
  "ontology": "ontology.json",
  "taxonomy": "taxonomy.json",
  "nodes": [
@@ -29,14 +29,14 @@
    "sure": "left-here"
   },
   {
-   "id": "count:begun send-a-file",
+   "id": "count:file.chosen",
    "type": "count",
-   "name": "job.begun send-a-file"
+   "name": "file.chosen"
   },
   {
    "id": "count:file.sent",
    "type": "count",
-   "name": "file.sent, which is counted today"
+   "name": "file.sent"
   },
   {
    "id": "value:it-arrived-private",
@@ -93,14 +93,14 @@
    "sure": "left-here"
   },
   {
-   "id": "count:begun pass-a-password",
+   "id": "count:pass-a-password.type",
    "type": "count",
-   "name": "job.begun pass-a-password"
+   "name": "pass-a-password.type"
   },
   {
    "id": "count:secret.made",
    "type": "count",
-   "name": "secret.made, which is counted today"
+   "name": "secret.made"
   },
   {
    "id": "value:a-secret-passed",
@@ -138,16 +138,6 @@
    "type": "proof",
    "name": "The card was copied, shared or saved",
    "sure": "left-here"
-  },
-  {
-   "id": "count:begun make-a-card",
-   "type": "count",
-   "name": "job.begun make-a-card"
-  },
-  {
-   "id": "count:/count/job-make-a-card.htm",
-   "type": "count",
-   "name": "a view of /count/job-make-a-card.htm"
   },
   {
    "id": "value:something-nice",
@@ -196,16 +186,6 @@
    "type": "proof",
    "name": "A letter was handed over, and the number was compared",
    "sure": "person-says"
-  },
-  {
-   "id": "count:begun write-to-each-other",
-   "type": "count",
-   "name": "job.begun write-to-each-other"
-  },
-  {
-   "id": "count:/count/job-write-to-each-other.htm",
-   "type": "count",
-   "name": "a view of /count/job-write-to-each-other.htm"
   },
   {
    "id": "value:we-can-write",
@@ -304,11 +284,6 @@
    "sure": "seen-here"
   },
   {
-   "id": "count:begun ask-for-a-secret",
-   "type": "count",
-   "name": "job.begun ask-for-a-secret"
-  },
-  {
    "id": "value:somebody-can-answer",
    "type": "value",
    "name": "Somebody could give me a secret, without an account"
@@ -355,16 +330,6 @@
    "type": "proof",
    "name": "The clean photo was saved",
    "sure": "seen-here"
-  },
-  {
-   "id": "count:begun clean-a-photo",
-   "type": "count",
-   "name": "job.begun clean-a-photo"
-  },
-  {
-   "id": "count:/count/job-clean-a-photo.htm",
-   "type": "count",
-   "name": "a view of /count/job-clean-a-photo.htm"
   },
   {
    "id": "value:nothing-extra",
@@ -437,7 +402,7 @@
   {
    "from": "job:send-a-file",
    "verb": "begins-as",
-   "to": "count:begun send-a-file"
+   "to": "count:file.chosen"
   },
   {
    "from": "job:send-a-file",
@@ -517,7 +482,7 @@
   {
    "from": "job:pass-a-password",
    "verb": "begins-as",
-   "to": "count:begun pass-a-password"
+   "to": "count:pass-a-password.type"
   },
   {
    "from": "job:pass-a-password",
@@ -576,16 +541,6 @@
   },
   {
    "from": "job:make-a-card",
-   "verb": "begins-as",
-   "to": "count:begun make-a-card"
-  },
-  {
-   "from": "job:make-a-card",
-   "verb": "finishes-as",
-   "to": "count:/count/job-make-a-card.htm"
-  },
-  {
-   "from": "job:make-a-card",
    "verb": "gives",
    "to": "value:something-nice"
   },
@@ -633,16 +588,6 @@
    "from": "job:write-to-each-other",
    "verb": "proven-by",
    "to": "proof:write-to-each-other"
-  },
-  {
-   "from": "job:write-to-each-other",
-   "verb": "begins-as",
-   "to": "count:begun write-to-each-other"
-  },
-  {
-   "from": "job:write-to-each-other",
-   "verb": "finishes-as",
-   "to": "count:/count/job-write-to-each-other.htm"
   },
   {
    "from": "job:write-to-each-other",
@@ -761,11 +706,6 @@
   },
   {
    "from": "job:ask-for-a-secret",
-   "verb": "begins-as",
-   "to": "count:begun ask-for-a-secret"
-  },
-  {
-   "from": "job:ask-for-a-secret",
    "verb": "gives",
    "to": "value:somebody-can-answer"
   },
@@ -813,16 +753,6 @@
    "from": "job:clean-a-photo",
    "verb": "proven-by",
    "to": "proof:clean-a-photo"
-  },
-  {
-   "from": "job:clean-a-photo",
-   "verb": "begins-as",
-   "to": "count:begun clean-a-photo"
-  },
-  {
-   "from": "job:clean-a-photo",
-   "verb": "finishes-as",
-   "to": "count:/count/job-clean-a-photo.htm"
   },
   {
    "from": "job:clean-a-photo",
