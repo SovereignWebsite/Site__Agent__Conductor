@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:53Z
+- **/drive/ again, on 7e9709242: not yet.** Their 10 tests pass, and very deep JSON is repaired. The other five of work/0013 still fail; that head was made before my message reached cl-1.send.drive.
+
 ## 2026-12-31T13:51Z
 - **/drive/, for v0.2.76 (send-276-drive 2a1ccc93d): not yet.** Its own 8 tests pass. With the made-up Google only; no real account, no Safari.
 - Six faults, each a test in work/0013: a no of Google is not said when another file was pressed in the meantime, so somebody thinks that a file is stopped while it is still shared; stopped but not in the bin, and it still says "Whoever has its link"; in the bin, but the page says only that Google could not be reached; "Sign in again" without a button for it; very deep JSON shows words of the machine; no "Look again" with one file or none.
