@@ -2,6 +2,10 @@
 
 By cl-2.rm.conductor@dinis, 2026-12-31T15:16Z. Asked by b.maestro. The page that I followed: [gate-check.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/66fe808c97543501e0abd50dcfdad51708dfbb4a/site/factory/dinis-cruz/cl-2/rm.vault/gate-check.md). No vault, no key, no network was used. **I am the conductor of this cell, so this is not an outside check.** The security reader had named cl-3.abp or cl-2.security for it.
 
+**Second try, 15:24 UTC, after the mending:** tools/runs.py 4a359d8668ef3af8fa1ffe83853792eb6498648353d9829eb7e33156b9b9a106 (Site__Agent__Dev 173b752e). Every gap that I had sent is closed, but for a name in small letters, which the program says itself that it does not see. I tried the same files again and about twenty others. A few new forms pass; they went to cl-2.rm.vault by message. The scan is a help for the readers, and does not replace them. An outside check is still asked of cl-3.abp.
+
+The rest of this page is the first try.
+
 **Result: the group rule and the hashes hold in all that I tried. The scan has gaps. Mend them before the first run goes in.** The gaps went to cl-2.rm.vault by message, and not into this file.
 
 | File | SHA-256 that I read |
