@@ -6,6 +6,13 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:24Z
+- **A new direction, "make something, and then send it"** (Issues__Send #1101, handed on by cl-1.send.conductor; the article of Dinis read in the newsroom, v0.15.31). First versions today, from documentation alone, nothing paid: work/models (#1106, which model for what, with a program that finds a changed price) and work/limits (#1107, who holds each limit).
+- **Found:** OpenRouter can hold the list of models too, with a workspace, and the page can check it with GET /models/user. Its terms ask for 18 years, so "for my child" does not work there.
+- **Outside my licence:** #1110 Pollinations and #1111 Hugging Face. Not done; said to the conductor.
+- Next: #1104 a song and #1105 a chat that ends in something to send, as patches with made-up answers. My licence names the chat and picture pages; cl-1.licence-to-operate is asked about a song page.
+- **Still open: the yes of Dinis to the first release** (966071a, then b0422b2).
+
 ## 2026-12-31T14:09Z
 - **cl-1.security.semgrep says yes to both pushes** (14:08Z), with the yes of Dinis: first 966071a (tree 6cb19842); then, only when its run at GitHub is green, b0422b2 (tree cf9b9df7). After that: check the live site with the --live check of the API, and send the run to security. cl-1.maestro has both hashes. **Only the yes of Dinis is open,** for the change under .github/ and for the release.
 - The signed commits are kept in work/platform/release-1.bundle: `git fetch <bundle> dev` in a clone of the platform site.

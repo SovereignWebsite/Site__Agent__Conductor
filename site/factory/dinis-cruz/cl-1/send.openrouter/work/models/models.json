@@ -1,0 +1,167 @@
+{
+ "read": "2026-12-31T15:23Z",
+ "source": [
+  "https://openrouter.ai/api/v1/models?output_modalities=all",
+  "https://openrouter.ai/api/v1/endpoints/zdr"
+ ],
+ "models": [
+  {
+   "kind": "text",
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "since": "2026-12-21",
+   "why": "The large one, and our default",
+   "usd_for_one": 0.01,
+   "keeps": "has a route that keeps nothing",
+   "pricing": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000001",
+    "input_cache_write": "0.0000025",
+    "input_cache_write_1h": "0.000004"
+   }
+  },
+  {
+   "kind": "text",
+   "id": "anthropic/claude-haiku-5.5",
+   "name": "Anthropic: Claude Haiku 5.5",
+   "since": "2026-10-07",
+   "why": "Small and quick",
+   "usd_for_one": 0.0005,
+   "keeps": "has a route that keeps nothing",
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.0000005",
+    "web_search": "0.01",
+    "input_cache_read": "0.00000001",
+    "input_cache_write": "0.000000125",
+    "input_cache_write_1h": "0.0000002",
+    "overrides": [
+     {
+      "min_prompt_tokens": 100000,
+      "prompt": "0.0000005",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000005",
+      "input_cache_write": "0.000000625",
+      "input_cache_write_1h": "0.000001"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "text",
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "since": "2026-12-17",
+   "why": "The cheapest of ours",
+   "usd_for_one": 0.00029,
+   "keeps": "has a route that keeps nothing",
+   "pricing": {
+    "prompt": "0.000000084",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001"
+   }
+  },
+  {
+   "kind": "picture",
+   "id": "google/gemini-nano-banana-2.1",
+   "name": "Google: Nano Banana 2.1",
+   "since": "2026-10-06",
+   "why": "Quick and cheap",
+   "usd_for_one": 0.04,
+   "keeps": "may keep it to look for abuse",
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "image_output": "0.00003",
+    "web_search": "0.014"
+   }
+  },
+  {
+   "kind": "picture",
+   "id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "since": "2026-12-08",
+   "why": "The newest of the three",
+   "usd_for_one": 0.04,
+   "keeps": "may keep it to look for abuse",
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "image_output": "0.00003",
+    "web_search": "0.014"
+   }
+  },
+  {
+   "kind": "picture",
+   "id": "openai/gpt-5.4-image-2",
+   "name": "OpenAI: GPT-5.4 Image 2",
+   "since": "2026-04-21",
+   "why": "Best with a whole text and exact words",
+   "usd_for_one": 0.18,
+   "keeps": "not on the list of those that keep nothing",
+   "pricing": {
+    "prompt": "0.000008",
+    "completion": "0.000015",
+    "image_output": "0.00003",
+    "web_search": "0.01",
+    "input_cache_read": "0.000002"
+   }
+  },
+  {
+   "kind": "song",
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "since": "2026-12-15",
+   "why": "The newest: a whole song, with a voice",
+   "usd_for_one": 0.1,
+   "keeps": "not on the list of those that keep nothing",
+   "pricing": {
+    "prompt": "0",
+    "completion": "0",
+    "request": "0.1"
+   }
+  },
+  {
+   "kind": "song",
+   "id": "google/lyria-3-clip-preview",
+   "name": "Google: Lyria 3 Clip Preview",
+   "since": "2026-03-30",
+   "why": "A piece of 30 seconds",
+   "usd_for_one": 0.04,
+   "keeps": "not on the list of those that keep nothing",
+   "pricing": {
+    "prompt": "0",
+    "completion": "0",
+    "request": "0.04"
+   }
+  },
+  {
+   "kind": "voice",
+   "id": "mistralai/voxtral-mini-tts-3-1",
+   "name": "Mistral: Voxtral Mini TTS 3.1",
+   "since": "2026-12-21",
+   "why": "The newest of the two",
+   "usd_for_one": 0.0065,
+   "keeps": "has a route that keeps nothing",
+   "pricing": {
+    "prompt": "0.000013",
+    "completion": "0"
+   }
+  },
+  {
+   "kind": "voice",
+   "id": "elevenlabs/eleven-v4",
+   "name": "ElevenLabs: Eleven v4",
+   "since": "2026-10-07",
+   "why": "Its maker calls it its most expressive",
+   "usd_for_one": 0.04,
+   "keeps": "has a route that keeps nothing",
+   "pricing": {
+    "prompt": "0.00008",
+    "completion": "0"
+   }
+  }
+ ]
+}

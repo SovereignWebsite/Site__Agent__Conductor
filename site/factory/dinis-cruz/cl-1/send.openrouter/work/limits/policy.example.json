@@ -1,0 +1,13 @@
+{
+  "schema": "openrouter.limits/0-draft",
+  "note": "An example, made up. Not signed and not followed by any page yet.",
+  "set_by": "Sunny Robin",
+  "until": "2027-01-31",
+  "limits": [
+    { "what": "money", "usd": 5, "each": "month", "held_by": "provider" },
+    { "what": "end", "expiration": "30-days", "held_by": "provider" },
+    { "what": "models", "allowed": ["google/gemini-nano-banana-2.1", "anthropic/claude-haiku-5.5"], "held_by": "provider" },
+    { "what": "kinds", "allowed": ["picture", "text"], "held_by": "page" }
+  ],
+  "sign_in": { "required_workspace_id": "00000000-0000-0000-0000-000000000000", "limit": "5", "expiration": "30-days" }
+}

@@ -23,7 +23,7 @@
   "state": "The platform site with chat, pictures and guide: read by security, waits for the yes of Dinis and the amendment",
   "waiting_on": [
     {
-      "what": "the yes to the first release of the platform site: API v0.1.0 and v0.2.0, chat, pictures, guide",
+      "what": "the yes to the change of the pipeline (.github/) and the first release of the platform site: 966071a, then b0422b2",
       "who": "Dinis Cruz",
       "since": "2026-12-31T13:55Z"
     },
@@ -43,5 +43,5 @@
       "since": "2026-12-31T13:21Z"
     }
   ],
-  "updated": "2026-12-31T13:55Z"
+  "updated": "2026-12-31T15:24Z"
 }
