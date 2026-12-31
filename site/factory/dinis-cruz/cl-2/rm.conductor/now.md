@@ -1,5 +1,8 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T15:11Z.** **All three releases of today have security's yes:** 1.41.33 (5126f464), 1.41.34 (a5133ae4), and 1.41.35 without One job (c7bb3214, 15:06 UTC, line 1223 of cl-1/semgrep/now.md in Site__Agent__Security). They wait for Dinis's yes in my session and for my licence. After midnight UTC they are made and read again.
+- "Taken over" is written for cl-2.rm.site, and cl-1.rm.site is archived. Pull requests 173 to 176 are taken in (fd51447).
+
 **2026-12-31T14:35Z.** **cl-2.rm.site is ready to say taken over** (16aa300). Still waiting: Dinis's yes to 1.41.33 and 1.41.34, my licence, and security's reading of 1.41.35 without One job (tree c7bb3214).
 - **Prepared for later, not live:** old sentences (0f1f432c), contrast (7b1c43f9), a page for coding agents (33ab6155), Gemini and Copilot (16073f92, nobody has tried them in the apps), notes on five policies (ae377e56, waits for the vaults).
 - The private lane: plan and programs are written, and being read. Nothing is made.
