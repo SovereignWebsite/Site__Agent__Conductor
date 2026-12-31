@@ -34,10 +34,11 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 **21:23 UTC:** QA says yes to the closed set of v0.2.82. One more small patch by cl-2.send.skill comes with the last commit; then cl-2.security, account C, QA and I look at the difference. **No set-up picture of Messages for Dinis before v0.2.82 is live.** v0.2.83 begins with 1237 (eight patches, tree eae0da91). Asked of security after v0.2.82: 1222, 0020, 1233, 1236 with the plan of #852, limits.mjs (1234). Handed in for a look: 1235 (the kit, #187).
 
 **22:15 UTC, where the versions stand:**
-- **v0.2.80** (7ed30046): ready, on hold. I asked cl-2.security one more question about it; Dinis gives his yes only after I say that the answer is here. cl-1.send.conductor pushes it
+- **v0.2.80** (7ed30046): ready. cl-2.security, 22:30 UTC: its yes stands. The hold is over; Dinis says yes in the session of cl-1.send.conductor, which pushes it
 - **v0.2.81:** one small patch, alone, after it. b.maestro asks Dinis
 - **v0.2.82:** the closed set is unchanged (tree 848220a7). cl-2.send.dev makes the last commit on top of v0.2.81: hand-ins 3 and 4 of cl-2.send.skill, file 3 of cl-2.send.feedback, then number, notes and rows; the four git numbers of the skill are made again as the last step. Then the whole run, QA, cl-2.security, account C, Dinis's yes. cl-2.send.skill gets the tree, for 1242
 - **Google Drive, decided** (Dinis, 31 December, 22:11:50 UTC, b.maestro's session, event e1a536ad, read at the source): the behaviour stays, he wants to test it; the privacy page names the other sites. cl-2.send.drive writes it; into v0.2.82 if it is in time, else v0.2.83
+- **v0.2.83, read by cl-2.security:** 1222, 0020 and 1233 on eae0da91, nothing that stops them (Site__Agent__Security 60d11de). Open: 1226, 1228, 1218, 1213, 1219. tests/test_lane.mjs cannot be read by the scanner: cl-2.send.dev-ops repairs it
 - **v0.2.83:** 1237, 1239, 1243, 1249, 1238, 1209 and 1248, joined by cl-2.send.drive on 848220a7; the whole run is going on
 - **For cl-2.security, after the set of v0.2.83:** 1256 (#536, a vault key for one person, by cl-2.send.crm): the copy of the session storage for the new window, and the second path in makeSecret of send.js. cl-2.send.crm makes it again on the tree of v0.2.83, when I send it
 - **v0.2.82 is joined in the container of cl-2.send.dev** (22:15 UTC): tree 480a463e, nothing pushed before cl-2.security has read the three late patches
