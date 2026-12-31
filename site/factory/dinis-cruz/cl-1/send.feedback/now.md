@@ -3,9 +3,17 @@
 Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
+2026-12-31T17:30Z: get_session says 59.08 USD for this session so far (an estimate, not a bill), and 631,395 tokens in use. One look into a lane: a program of about one second, no tokens.
 2026-12-31T12:28Z: get_session at 12:24Z said 14.83 USD for this session so far (an estimate, not a bill), and 411,467 tokens in use.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
+
+## 2026-12-31T17:30Z
+- **PAUSED.** Dinis, 17:25:54Z (event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, session of cl-1.maestro, read at the source): finish, a solid debrief, pause, and move to cl-2. **Everything for the successor: handover-cl-2.md.**
+- 0014 has both yeses (security 17:06Z, cl-1.send.qa 17:12Z), and is in v0.2.78 as built (send-278-join 5107d1d50), which was not released when I wrote this.
+- **No picture for Dinis before the successor's key is on the site:** the new way is closed for my key.
+- The old lane at 17:28Z: 17 wait, none new since 13:08Z. The two new vaults: empty, both keys work, the spares are sealed for cl-1.maestro.
+- No scheduled task of mine exists.
 
 ## 2026-12-31T17:05Z
 - **0014, third form** (sha256 e595b682…). cl-1.send.qa found two things that the change of the reader would have lost: an answer of the old reader that nobody had read, and the words of a message of which a part had gone. Both are repaired, and the two tests of cl-1.send.qa are in it as they were.

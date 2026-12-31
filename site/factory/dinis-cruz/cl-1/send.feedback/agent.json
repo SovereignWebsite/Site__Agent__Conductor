@@ -20,20 +20,16 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "All four patches are joined for v0.2.75. The plan for switching the lane on is with security",
-  "looks_into_the_lane": "by hand so far: 2026-12-31T12:50Z and 13:08Z. Regular looks have not begun",
+  "state": "Paused since 2026-12-31T17:30Z on the words of Dinis (17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0). handover-cl-2.md has everything. 0014 is in v0.2.78 as built",
+  "looks_into_the_lane": "by hand: 12:50Z, 13:08Z, 17:28Z on 31 December 2026. No scheduled task exists",
   "waiting_on": [
     {
-      "what": "the reading of plan/switch-on.md",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T13:16Z"
-    },
-    {
-      "what": "v0.2.75 released",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T13:16Z"
+      "what": "may the keys of the two new vaults go to a named successor on cl-2",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T17:30Z"
     }
   ],
-  "updated": "2026-12-31T13:16Z",
-  "licence": "licence/licence.json"
+  "updated": "2026-12-31T17:30Z",
+  "licence": "licence/licence.json",
+  "handover": "handover-cl-2.md"
 }
