@@ -9,7 +9,7 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T18:07Z
 - **v0.2.78 went live at 17:55Z without my key.** Issues__Send 1166 is now for v0.2.79, with a second patch, 0016
-- **Found:** a set-up picture closed for one persona opened on the site as a text and led nowhere. The plan needs such pictures. 0016 repairs it, and has the program that draws one
+- **0016:** the way from a set-up picture that is closed for one persona to Messages, and the program that draws one. The plan needs both
 - Both tried on send-279-join c2628a2dcc: the gate and the tests of Messages, "To" and Open. Not the whole run
 - **No new set-up picture for Dinis** before both are live and I hold the keys of the two vaults
 - **Next:** "it arrived" for the browser (#1040), as a patch
