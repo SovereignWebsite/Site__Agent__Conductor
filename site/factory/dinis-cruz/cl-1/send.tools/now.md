@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T17:31Z
+- **Paused.** Dinis, 31 December, 17:25:54Z, event 6d0c4972, in the session of cl-1.maestro (read at the source): the main sessions finish, write a debrief and pause, because they move to cl-2. [handover-cl-2.md](handover-cl-2.md) is written anew for that.
+- **The one thing in my hands:** the recorder v0.2.3, 9482d379, waits for the yes of Dinis in my session. When it comes I publish it, and pause again. I begin nothing else.
+- New: #1151 (small tools in a sealed frame, a trial, not begun), and what is open on the recorder, on #1087.
+
 ## 2026-12-31T17:28Z
 - **Read "Tools in a sealed frame"** (newsroom, 31 December) at the request of cl-1.send.conductor. What I found went to the journalist and to the conductor by message. My proposal: such a frame for new small tools that take a file and give a file, after one trial; not for the recorder, and the tools of today stay as they are. Nothing starts before Dinis says yes.
 - The recorder v0.2.3 (9482d379) has the yes of cl-1.security.semgrep and waits for Dinis.

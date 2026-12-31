@@ -1,0 +1,9 @@
+import { writeFile } from 'node:fs/promises'
+process.env.SEND_API ??= '/home/user/sgit-ai/sgit-ai__website__send__api'
+const B = await import('/home/user/sgit-ai/send-277/tests/browser.mjs'); await B.start(); const H = import.meta.dirname
+const jobs = []; for (const f of ['p3.jpg', 'p3-turned.jpg', 'clear.png', 'grey.jpg', 'cmyk.jpg']) for (const t of ['smaller-photo', 'cover-part-of-a-picture', 'crop-a-photo']) jobs.push([f, t])
+await Promise.all(Array.from({ length: 4 }, async () => { while (jobs.length) { const [f, t] = jobs.shift(), v = await B.visitor(), p = v.page
+  try { await B.go(p, `/tools/${t}/`); await p.waitForSelector('[data-tool]:not([hidden])'); await p.setInputFiles('#file', `${H}/${f}`); await p.waitForSelector('#edit:not([hidden])', { timeout: 20000 })
+    if (t === 'smaller-photo') { await p.check('input[value=own]'); await p.fill('#own-size', '150') } else { const b = await p.locator('.t-stage').boundingBox(), [x0, y0, x1, y1] = t[1] === 'r' ? [0.02, 0.02, 0.98, 0.98] : [0.7, 0.7, 0.9, 0.9]; await p.mouse.move(b.x + b.width * x0, b.y + b.height * y0); await p.mouse.down(); await p.mouse.move(b.x + b.width * .8, b.y + b.height * .8); await p.mouse.move(b.x + b.width * x1, b.y + b.height * y1); await p.mouse.up() }
+    await p.waitForFunction(() => !document.querySelector('#save').disabled && !document.querySelector('#new').hidden, null, { timeout: 30000 }); await p.waitForTimeout(600); const s = await B.saved(p, () => p.click('#save')); await writeFile(`${H}/out-${t.slice(0, 4)}-${f.replace('.', '_')}.bin`, s.body); console.log(f, t, s.name, s.body.length, (await p.innerText('#now')).replace(/\n/g, ' ').slice(0, 170)) }
+  catch (e) { console.log(f, t, 'FAULT', e.message.split('\n')[0], await p.innerText('#says').catch(() => '')) } await v.context.close() } })); await B.end()

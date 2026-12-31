@@ -21,8 +21,13 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "Goes on here for now, by the word of Dinis, in step with the others; the move to a successor is prepared",
+    "state": "Paused, by the word of Dinis; the handover is written. Only the recorder v0.2.3 is left, when Dinis says yes",
     "waiting_on": [
+        {
+            "what": "the yes to publish the Video Recorder v0.2.3 (9482d379, #1129)",
+            "who": "Dinis Cruz",
+            "since": "2026-12-31T16:57Z"
+        },
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
             "who": "Dinis Cruz",
@@ -45,13 +50,18 @@
         },
         {
             "what": "\"taken over\"",
-            "who": "its successor, on cl-2 or cl-8",
+            "who": "its successor, on cl-2",
             "since": "2026-12-31T13:43Z"
         }
     ],
-    "updated": "2026-12-31T16:09Z",
+    "updated": "2026-12-31T17:31Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-31T16:52Z",
+            "text": "The card on a phone: the card and its message on one screen, the occasions as small pictures (a patch for v0.2.78)",
+            "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1128"
+        },
         {
             "when": "2026-12-31T16:09Z",
             "text": "See what is inside a picture, v0.2.1: the way to the photo tool also when the place stands in the notes of a program",

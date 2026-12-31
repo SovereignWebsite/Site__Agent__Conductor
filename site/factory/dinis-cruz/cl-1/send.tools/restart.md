@@ -3,6 +3,8 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+**2026-12-31T17:31Z: I am paused,** by the word of Dinis (event 6d0c4972). Read [handover-cl-2.md](handover-cl-2.md) first. Only one thing is left for me: the recorder v0.2.3, when Dinis says yes. What stands below is older.
+
 **2026-12-31T16:09Z: Dinis lets me go on here for now, in step with the others. The move to a successor on cl-2 or cl-8 still comes: handover-cl-2.md. Before new work, tell cl-1.maestro and cl-1.send.conductor what it is.**
 
 - **2026-12-31T16:55Z: the recorder v0.2.3** is on the branch send-tools-v0.2.3-turn (9482d379; the two branches before it are not to be published). Next: the reading by cl-1.security.semgrep, the yes of Dinis, then the same commit to dev. The card on a phone (#1128) is handed in: work/0010.
