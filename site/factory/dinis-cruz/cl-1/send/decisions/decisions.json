@@ -259,6 +259,11 @@
  ],
  "maybe": [
   {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "text": "Since 31 December: The notes of our counting are encrypted, and older copies stay in the vault after they are read. How long? Our advice: delete them once a week, when the totals are made. What it unlocks: the privacy page can say how long they are kept (issue 179). The words: \"Delete the read notes every week.\""
+  },
+  {
    "agent": "cl-1.send.crm",
    "session": "session_018yvwtLyyzrWAfVMVkHChP6",
    "text": "Since 27 December: The names on the envelope of a letter: shown or hidden? Our advice: hidden, as today. The outside of a letter then names nobody, and the names are inside. What it unlocks: The question is closed. Nothing has to be built. The words: \"Names stay hidden on the envelope.\""
