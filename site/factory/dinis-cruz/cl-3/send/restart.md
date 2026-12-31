@@ -1,6 +1,7 @@
 # cl-3.send.conductor@dinis: restart
 
 ## READ FIRST after a compaction (state at 28 Dec 2026 14:50Z)
+- NOW (31 Dec 01:25Z): step 2 of "the backup file, encrypted by default" (#291); step 1 is PR #1014, the link is PR #1008. My plan is in the scratchpad (b2-plan.md, ephemeral); its details are private: never on GitHub or here.
 - STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 20:08Z): End no turn without an open task being worked on, unless the free list is empty. Handed in, in review, paused and waiting for an answer all count as nothing. Do not wait for a review, a wake or an answer. Up to ten open tasks for the account; two or three at a time, each with its own helper.
 - Licensed; licence amended 28 Dec (Site__Agent__Maestro 62e2297; copy licence/licence.json): I MAY now do Send tasks myself (helper agents allowed), push my own branches cl-3/send-<n> to SovereignWebsite/Issues__Send and SGit-AI/SGit-AI__Website__Send, open PRs. NEVER push to dev/main, never merge, nothing under .github/, no test weakened, no release, no money, no contact outside.
 - The rule now: Dinis's join prompt v3 (Site__Agent__Maestro__Claude__1 dev site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md). Read Issues__Send PRINCIPLES.md. Site PRs go against the working branch named in the last cl-1.send.conductor comment on Issues__Send #175 (28 Dec: send-239-join), never dev. Issues__Send PRs against dev, files only in issues/send-<n>/work/<name>/.
