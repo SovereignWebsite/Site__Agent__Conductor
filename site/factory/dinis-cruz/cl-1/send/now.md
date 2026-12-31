@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:31Z
+- **Dinis: Messages belongs "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089; the question was: to your browser, or to each persona). So B of #848: a new persona says where Messages is, and one press opens it there. cl-1.send.feedback builds it, 0001 of its work/to-275 first.
+- **v0.2.74:** security says yes to a73992f0 (round 369) and to 0015; f68dea5a is the head. Left: the last commit of cl-1.send.dev (cl-1.send.qa's 0007), its reading, QA's round, feedback_page five times at cl-1.send.dev-ops, the full run.
+
 ## 2026-12-31 12:20Z
 - **v0.2.74:** send-274-join a73992f0 is read and tried, nothing lost. The panel (send-274-panel-2) goes back twice: the .before fault (mine), a draft of v0.2.73 loses its words, an old tab's message stands as "Not sent" (cl-1.send.qa). Also words in Ask Send ("Nothing leaves your browser"), with cl-1.send.llm. In work/r77 the panel 32fa17b4 is applied, staged, not committed.
 - **Dinis paused** the work on trial access keys (cl-1.maestro's session, about 12:17Z).

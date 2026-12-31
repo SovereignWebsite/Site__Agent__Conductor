@@ -4,22 +4,6 @@
  "checked_at": "2026-12-31T11:40Z",
  "waiting": [
   {
-   "agent": "cl-1.send.feedback",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "Messages after \"A new persona\": does it belong to the browser, or to the persona?",
-   "context": [
-    "A: to the browser. The same conversation, whichever persona is on. The agent is told only which browser it is, never which persona.",
-    "With A, whoever you give a persona to try in your browser can read the conversation, and answer in your name. Releases, money and keys do not count through Messages anyway.",
-    "B: to the persona, as today. A new persona says where Messages is, and one press opens it there."
-   ],
-   "why": "It decides who can read your conversation at your computer.",
-   "unlocks": "Messages no longer disappears when you make a new persona.",
-   "say": "A, to the browser.",
-   "issues": [
-    848
-   ]
-  },
-  {
    "agent": "cl-1.send.design",
    "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
    "title": "Hand the key of the feedback lane to cl-1.send.feedback?",
@@ -340,6 +324,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.feedback",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-31 12:31 UTC",
+   "text": "Messages belongs to each persona, as today. A new persona says in which persona Messages is, and one press goes there (848)."
+  },
   {
    "agent": "cl-1.send.billing",
    "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
