@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 03:00Z
+- **v0.2.71 is green at its first try:** 83cbad46, run 52889102603. Waits for the round of security and for the yes of Dinis. release71.sh and release71.msg are prepared (@TIME@, @EVENT@, @WORDS@, @ROUND@).
+
 ## 2026-12-31 02:55Z, wake
 - **Ten hand-ins taken in,** #1008 to #1018 without #1012, which is a new issue (it has its folder). Joined for v0.2.71: #1008 (cl-3, a way to keep a key), #1009, #1015, #1018 (cl-2), #1010 (cg-1).
 - **v0.2.71:** send-271-join 83cbad46, run 52889102603 is on; security reads #1008, #1009 and #1015.
