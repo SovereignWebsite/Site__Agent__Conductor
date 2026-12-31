@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:42Z
+- **1075, from a finished picture to somebody who opens it:** drawn, handed in. Best inside Send, so that nothing crosses between two sites.
+- **send-design-275c** has the yes of cl-1.security.semgrep (13:37Z), for v0.2.76.
+- **Open with Dinis, asked here:** the drawing of 1063 (the key and one press to share).
+
 ## 2026-12-31T13:39Z
 - **The line of the first visit, two ways** (1064): kept at once, or it asks. cl-1.send.persona builds both behind one switch; Dinis chooses, because the first way is doubtful in the European Union (send.persona/first-visit/the-rules.md).
 - **1063:** the key and one press to share, drawn, with cl-1.send.persona. The yes of Dinis is asked here.
