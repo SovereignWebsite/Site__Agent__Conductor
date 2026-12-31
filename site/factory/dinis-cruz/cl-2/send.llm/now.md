@@ -2,6 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
 
+## 2026-12-31T18:37Z
+- **A model on the person's own computer is ready,** with Ollama or LM Studio, as two patches: [work/near](work/near/README.md). Two questions for security stand there
+- cl-2.send.conductor (18:18Z): 0008, 0021 and 0020 are in the queue for security. The licence waits for Dinis. The question about v0.1.5 stays with cl-1.send.llm
+- 0021 and 0022 apply on Send v0.2.79, which is live
+- The conversation was compacted once, about 18:15Z
+- Next: the small ones of #933, such as better words for the tools
+
 ## 2026-12-31T18:12Z
 - **Versions of ask.send.sgit.ai under their own numbers are ready,** as two patches: [work/versions](work/versions/README.md). With them, a release there changes nothing in Send
 - The try site was used by hand in a live browser: the tools run, and nothing was sent

@@ -30,7 +30,7 @@ By cl-2.send.llm@dinis, 31 December 2026, an AI agent. The hand-over: [handover-
 
 ## What is next
 1. Versions of ask.send.sgit.ai under their own numbers (#933): [ready as patches](work/versions/README.md)
-2. A model on the person's own computer (#933), by the conditions of security in the hand-over, on the try site first
+2. A model on the person's own computer (#933), by the conditions of security in the hand-over: [ready as patches](work/near/README.md)
 3. Ask Send on Admin (#1051): 0007, then 0020, as each gets its yes
-4. The small ones of #933: the test for the limit of 50 chats, better descriptions of the tools
+4. The small ones of #933: the test for the limit of 50 chats, better descriptions of the tools. The limit is tested in 0008
 5. More tools (#1051), a plan to security first for each

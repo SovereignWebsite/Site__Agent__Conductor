@@ -1,0 +1,133 @@
+From 73969219038339b51678345037c125bb99ca8fae Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:33:44 +0000
+Subject: [PATCH] Ask Send with a model: Ollama or LM Studio on the person's
+ own computer (Issues__Send #933)
+
+The frame of ask.send.sgit.ai, now v0.2.0, may reach programs on this computer (loopback-network), and no other address may.
+The learn page and the privacy page say who gets the question.
+
+Agent: cl-2.send.llm@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok
+---
+ tests/test_ask_model.mjs               | 2 +-
+ website/assets/ask/model.mjs           | 4 ++--
+ website/lang/pt/learn-ask.json         | 5 ++++-
+ website/pages/about/privacy/index.html | 3 ++-
+ website/pages/learn/ask-send/index.md  | 5 ++++-
+ 5 files changed, 13 insertions(+), 6 deletions(-)
+
+diff --git a/tests/test_ask_model.mjs b/tests/test_ask_model.mjs
+index be500f4ca..ef606e30d 100644
+--- a/tests/test_ask_model.mjs
++++ b/tests/test_ask_model.mjs
+@@ -19,7 +19,7 @@ async function opened(at = '/send/', { site = SITE } = {}) {
+ }
+ describe('Ask Send with a model: what the page tells it', () => {
+     test('/model opens it at its own address; it gets its tools, and the text of the page that the person sees', async () => {
+-        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look', 'page.show', 'page.go', 'help.choices', 'versions.read']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL)); assert.equal(await page.getAttribute(MODEL, 'allow'), 'language-model'); assert.match(frame().url(), /^https:\/\/ask\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/$/, 'one version by its number, which never changes: not whatever is new there')
++        const { v, page, heard, call, frame } = await opened('/pt/send/'); const [h] = await heard(1); assert.deepEqual([h.hello, h.page, h.lang, h.theme], [1, '/send/', 'pt', 'day']); assert.deepEqual(h.tools.map(t => t.name), ['docs.search', 'docs.page', 'page.look', 'page.show', 'page.go', 'help.choices', 'versions.read']); assert.equal(await frame().evaluate(() => from), M.origin); assert.ok(await page.isHidden(PANEL)); assert.equal(await page.getAttribute(MODEL, 'allow'), 'language-model; loopback-network'); assert.match(frame().url(), /^https:\/\/ask\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/$/, 'one version by its number, which never changes: not whatever is new there')
+         const t = await call('docs.page', { page: '/sent/', about: 'list' }); assert.deepEqual(Object.keys(t).sort(), ['kind', 'path', 'text']); assert.equal(t.text, readFileSync(path.join(M.WWW ?? path.resolve(import.meta.dirname, '../www'), 'pt/sent/index.md'), 'utf8')); const long = await call('docs.page', { page: '/learn/problems/', about: 'palavras da cópia de segurança' }); assert.ok(long.text.length < 11500 && long.text.length > 2000); assert.match(long.text, /This page has more parts/); const f = await call('docs.search', { words: 'quanto custa' }); assert.equal(f.came.answers[0].page, '/use/pricing/'); assert.ok(f.came.answers[0].answer.length > 20); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('on a page to read, which has no policy of its own, it opens too', async () => { const { v, heard } = await opened('/learn/'); assert.equal((await heard(1))[0].page, '/learn/'); assert.deepEqual(v.faults, []); await v.context.close() })
+diff --git a/website/assets/ask/model.mjs b/website/assets/ask/model.mjs
+index aaecb62a0..2de706723 100644
+--- a/website/assets/ask/model.mjs
++++ b/website/assets/ask/model.mjs
+@@ -7,7 +7,7 @@ import { ANSWERS, offered } from './answers.mjs'
+ import { news } from './news.mjs'
+ import { mayAsk, may, modelMay, forModel, PAGES } from './tools.mjs'
+ import { find, part } from './find.mjs'
+-const AT = 'https://ask.send.sgit.ai/v0.1.6', LONG = 200000          // a version by its number: it never changes there, so a release there changes nothing here. The channel looks at the origin alone
++const AT = 'https://ask.send.sgit.ai/v0.2.0', LONG = 200000          // a version by its number: it never changes there, so a release there changes nothing here. The channel looks at the origin alone
+ const SANDBOX = 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox'          // another address, so it reads nothing here; the window is for the sign-in
+ 
+ /** The text of one of our pages, in the language of this one. '' when it is not there. It comes as a script of our own (ask_texts in tools/sitekit.py): the policy of /send/ and the other app pages refuses a fetch, also from our own site, and that stays so. */
+@@ -17,7 +17,7 @@ const found = (text, lang) => { const all = find(text, lang).map(h => h.answer ?
+ /** Opens it in the drawer, or answers null on a page where nothing may leave. off(): the tools that are switched off. run: a tool that acts on this page (page.mjs). here(): it answered, and can be shown. back(late): to the ready answers; late: that address did not answer. */
+ export function openModel({ pane, page, lang, theme, title, off, run, here: shown, back, close }) {
+     if (!mayAsk(page)) return null
+-    const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX); frame.allow = 'language-model'          // that address may use the model that is in the browser itself, which sends nothing out; no other right is given on
++    const frame = Object.assign(document.createElement('iframe'), { title, className: 'fb-waits ask-frame ask-model', referrerPolicy: 'no-referrer' }); frame.setAttribute('sandbox', SANDBOX); frame.allow = 'language-model; loopback-network'          // to the address of the frame alone: the model that is in the browser itself, which sends nothing out, and programs on this computer, for Ollama and LM Studio (cl-1.security.semgrep, 31 December 2026). There its policy lets two addresses through, and only after a press. Chrome asks the person, in the name of this site: the policies of our own pages let none through. No other right is given on
+     let port, here = false; const say = m => port?.postMessage(m), end = () => { clearTimeout(slow); port?.close(); port = null; frame.remove() }, late = () => { if (!here) { end(); back(true) } }; let slow = setTimeout(late, 10000)
+     async function told({ data: m }) {
+         if (m === 'ask-here') { here = true; clearTimeout(slow); frame.classList.remove('fb-waits'); shown(); return say({ hello: 1, page, lang, theme: theme(), tools: forModel(page, off(), lang) }) }
+diff --git a/website/lang/pt/learn-ask.json b/website/lang/pt/learn-ask.json
+index 948c8d9da..f06cf8c03 100644
+--- a/website/lang/pt/learn-ask.json
++++ b/website/lang/pt/learn-ask.json
+@@ -4,9 +4,11 @@
+  "A check in your browser stops what looks like a key or a password. It cannot know every one, so do not type any.": "Uma verificação no teu navegador para o que parece uma chave ou uma palavra-passe. Não consegue conhecer todas, por isso não escrevas nenhuma.",
+  "A language model at OpenRouter.": "Um modelo de linguagem no OpenRouter.",
+  "A model can be wrong. The page that it names is right.": "Um modelo pode errar. Certa é a página que ele nomeia.",
++ "A model that you run yourself.": "Um modelo que corres tu.",
+  "Ask Send answers questions about Send beside the page. What it reads, what a language model gets, how the sign-in at OpenRouter works, and what is kept.": "O Pergunta ao Send responde a perguntas sobre o Send ao lado da página. O que lê, o que recebe um modelo de linguagem, como se entra no OpenRouter, e o que fica guardado.",
+  "Ask Send stands beside the page, next to Messages. You ask about Send, and it answers from the pages of this site. Not everybody has it yet.": "O Pergunta ao Send está ao lado da página, junto das Mensagens. Perguntas sobre o Send, e ele responde a partir das páginas deste site. Nem toda a gente o tem ainda.",
+  "Chrome has one, on some computers. It is free, and nothing that you ask leaves the computer. It is small, so its answers are simpler": "O Chrome tem um, em alguns computadores. É grátis, e nada do que perguntas sai do computador. É pequeno, por isso as respostas são mais simples",
++ "Four ways to get an answer": "Quatro maneiras de ter uma resposta",
+  "How Ask Send works": "Como funciona o Pergunta ao Send",
+  "How Ask Send works, send.sgit.ai": "Como funciona o Pergunta ao Send, send.sgit.ai",
+  "How a model finds an answer": "Como um modelo encontra a resposta",
+@@ -25,12 +27,13 @@
+  "The sign-in at OpenRouter": "A entrada no OpenRouter",
+  "There you choose how much this key may spend, and when it ends. We suggest one dollar and one day": "Lá escolhes quanto esta chave pode gastar, e quando acaba. Sugerimos um dólar e um dia",
+  "They run in your browser. No language model, no account, and nothing goes out": "Correm no teu navegador. Sem modelo de linguagem, sem conta, e nada sai daqui",
+- "Three ways to get an answer": "Três maneiras de ter uma resposta",
+  "Type / in the box, and a list opens: each command, and what it does. /model opens Ask Send with a language model.": "Escreve / na caixa, e abre-se uma lista: cada comando, e o que faz. /model abre o Pergunta ao Send com um modelo de linguagem.",
+  "Under the answer is a button for each page that it read": "Por baixo da resposta há um botão para cada página que leu",
+  "What it costs": "Quanto custa",
+  "Who gets your question": "Quem recebe a tua pergunta",
++ "With Ollama or LM Studio, on this computer. It needs no account here": "Com o Ollama ou o LM Studio, neste computador. Não precisa de conta aqui",
+  "With OpenRouter, your question goes to OpenRouter and to the company that runs the model you chose, for example Mistral or Amazon. With it go your last few questions, and the text of our own pages that were read. The line above the box says who gets it, and \"What goes out\" in the settings shows it word for word.": "Com o OpenRouter, a tua pergunta vai para o OpenRouter e para a empresa que corre o modelo que escolheste, por exemplo a Mistral ou a Amazon. Com ela vão as tuas últimas perguntas, e o texto das nossas páginas que foram lidas. A linha por cima da caixa diz quem a recebe, e «O que sai daqui», nas definições, mostra tudo palavra por palavra.",
++ "With a model that you run yourself, the same goes to Ollama or LM Studio on your computer, and not to OpenRouter. Any program on this computer that listens there gets your question. That program decides where its model runs: both can pass a question on to another computer. In LM Studio or Ollama allow only ask.send.sgit.ai, not every site. The panel says how, and what LM Studio cannot do there. Your browser may ask first if send.sgit.ai may reach programs on this computer. It does not work in Safari.": "Com um modelo que corres tu, o mesmo vai para o Ollama ou o LM Studio no teu computador, e não para o OpenRouter. Qualquer programa deste computador que esteja à escuta aí recebe a tua pergunta. É esse programa que decide onde corre o modelo: os dois podem passar uma pergunta a outro computador. No LM Studio ou no Ollama, autoriza só ask.send.sgit.ai, e não todos os sites. O painel diz como, e o que o LM Studio não consegue fazer aí. O navegador pode perguntar primeiro se send.sgit.ai pode chegar a programas deste computador. Não funciona no Safari.",
+  "You ask a question": "Fazes uma pergunta",
+  "You never give us a password or a key. This is what happens:": "Nunca nos dás uma palavra-passe nem uma chave. É isto que acontece:",
+  "You press the button, and a window of OpenRouter opens. You sign in there": "Carregas no botão, e abre-se uma janela do OpenRouter. Entras lá",
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index b0ad02677..859dab1de 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -65,10 +65,11 @@ description: send.sgit.ai counts page views, six steps, five counts of the files
+ <p>What Send and our other sites can see in your Drive is on <a href="/learn/security/#google-drive">the page about security</a>.</p>
+ <h2 id="ask-send">Ask Send</h2>
+ <p>The ready answers and the search of Ask Send run in your browser. What you ask there goes to nobody, and is not counted.</p>
+-<p><strong>Ask Send with a language model</strong> is another thing, and a trial. It stands at an address of its own, ask.send.sgit.ai. Nothing goes out before you sign in at OpenRouter, with your own account there, and ask something. Then:</p>
++<p><strong>Ask Send with a language model</strong> is another thing, and a trial. It stands at an address of its own, ask.send.sgit.ai. Nothing goes out before you choose where the model runs, and ask something. With OpenRouter you first sign in there, with your own account. Then:</p>
+ <ul>
+ <li><strong>What goes out:</strong> your question, your last few questions with their answers, the name of the page that you are on, if something on it is not sent yet, and the text of our own pages that were read for the answer. It never takes a file, the name of a file, a key, a contact or what you typed on the page. "What goes out" shows it, word for word.</li>
+ <li><strong>Who gets it:</strong> OpenRouter, and the provider that stands above the box. We do not get it. A check in your browser stops what looks like a key or a password, but it cannot know every one: so do not type any.</li>
++<li><strong>With Ollama or LM Studio,</strong> which you run yourself, the same goes to that program on your computer, and not to OpenRouter. Nothing is asked there before you press. Any program on this computer that listens there gets your question, and the program decides where its model runs: both can pass a question on to another computer.</li>
+ <li><strong>How long they keep it:</strong> each question asks OpenRouter to use only a route of that provider that keeps neither the question nor the answer once it is answered. Some of OpenRouter's routes may keep them to look for abuse, and an account there allows those by default. So before the first question the panel looks at the public list of OpenRouter: if that provider has such a route for the model, or none that keeps nothing, your question is not sent. OpenRouter says that it does not keep them either, unless you switched that on in your account. It keeps metadata, such as the number of tokens and the time it took, and does not say for how long; and it samples a small number of questions to sort them by subject, stored without your account. The exception, for both: what looks like sexual abuse of children can be kept, reviewed by people and reported, as the law asks. This is by OpenRouter's own pages on <a href="https://openrouter.ai/docs/guides/privacy/data-collection">data collection</a> and <a href="https://openrouter.ai/docs/guides/features/zdr">zero data retention</a>, read on 30 December 2026.</li>
+ <li><strong>Your chats</strong> are kept in this browser, at the address ask.send.sgit.ai, and nowhere else: what you asked, the answers, the pages that were read, the model, what it cost, and when. At most 50 chats; the oldest go first. Whoever uses this browser can read them. In the settings of Ask Send you can delete one or all, or switch keeping off: then they go when you close the tab. A question that looked like a key or a password is not kept.</li>
+ <li><strong>Your key for OpenRouter</strong> waits in that one tab of your browser, at that address. It goes when you sign out or close the tab. A key without a limit or without an end is not used.</li>
+diff --git a/website/pages/learn/ask-send/index.md b/website/pages/learn/ask-send/index.md
+index 83b17a6a9..b12a0b8b4 100644
+--- a/website/pages/learn/ask-send/index.md
++++ b/website/pages/learn/ask-send/index.md
+@@ -8,11 +8,12 @@ index: no
+ 
+ Ask Send stands beside the page, next to Messages. You ask about Send, and it answers from the pages of this site. Not everybody has it yet.
+ 
+-## Three ways to get an answer
++## Four ways to get an answer
+ 
+ - **Ready answers and search.** They run in your browser. No language model, no account, and nothing goes out
+ - **A language model at OpenRouter.** You sign in with your own account there and pay with your own credit. It understands questions in your own words
+ - **The model of your own browser.** Chrome has one, on some computers. It is free, and nothing that you ask leaves the computer. It is small, so its answers are simpler
++- **A model that you run yourself.** With Ollama or LM Studio, on this computer. It needs no account here
+ 
+ ## The commands
+ 
+@@ -47,6 +48,8 @@ With OpenRouter, your question goes to OpenRouter and to the company that runs t
+ 
+ A check in your browser stops what looks like a key or a password. It cannot know every one, so do not type any.
+ 
++With a model that you run yourself, the same goes to Ollama or LM Studio on your computer, and not to OpenRouter. Any program on this computer that listens there gets your question. That program decides where its model runs: both can pass a question on to another computer. In LM Studio or Ollama allow only ask.send.sgit.ai, not every site. The panel says how, and what LM Studio cannot do there. Your browser may ask first if send.sgit.ai may reach programs on this computer. It does not work in Safari.
++
+ ## What it costs
+ 
+ OpenRouter takes the price from your credit there. When we tried it on 31 December 2026, a usual question cost less than half a cent with the smaller models, and one to two cents with the largest. Under each answer you see what it cost and how many tokens it took. A token is a piece of a word: models count what they read and write in tokens. The settings show the sum for the chat, and what is left on your key.
+-- 
+2.43.0
+
