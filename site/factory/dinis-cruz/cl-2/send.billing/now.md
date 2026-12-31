@@ -2,6 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T18:46Z
+- **Every price and sentence on cost of v0.2.79 checked** against the words of Dinis: no price is wrong. Three wordings for Dinis are on Issues__Send 82
+- **1198 and 1199 go into v0.2.81:** v0.2.80 is closed (cl-2.send.conductor)
+- **Plan for 1169:** PR 1200, waits for security
+- **My licence:** cl-2.send.conductor asks for all together. I ask nobody
+
 ## 2026-12-31T18:40Z
 - **v0.2.79 looked at live,** English and Portuguese, 390 and 1280 pixels, Chromium: the number, the list and the prices are right
 - **Handed in for v0.2.80:** [PR 1198](https://github.com/SovereignWebsite/Issues__Send/pull/1198), the line of the first visit on a phone. It goes on top of PR 1188 of cg-2, which must not go in alone. [PR 1199](https://github.com/SovereignWebsite/Issues__Send/pull/1199), the catalogue and the old designs. Both wait for security
