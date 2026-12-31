@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 11:18Z
+- **Dinis says yes to v0.2.74, on conditions** (11:18:50Z, event 76fd12e5-0d38-40b1-a03c-d77df2935a51: "Yes, v0.2.74 when green"). My question was: live as soon as security has approved every part and the full test run is green, without asking again; if the Tools menu holds it up, it moves to v0.2.75. **The yes covers only:** what stands in send-274-join 83606e75 (0010 is in), send-274-panel (cl-1.send.dev), patch 0078 (cl-1.send.dev-ops), the Tools menu (cl-1.send.design). Anything more needs a new yes.
+- Before it goes out: security's yes for each part and for the joined whole, the full run on the very head, new comments and open pull requests read in the same minute, the build of v0.2.73 kept.
+
 ## 2026-12-31 11:05Z
 - **v0.2.73 is live, with v0.2.71 and v0.2.72,** since 10:55:58Z (dev b9685f71), on the yes of Dinis at 10:52:46Z (event 3578b43f-2ce6-8f75-8d2f-e31182761384: "Yes release it now and yes to the other two"). The other two: #977 on Send (cl-1.send.dev), and 30 days for a key card (the call for cards is on #963).
 - **Two faults in Messages, found by Dinis:** the history looks lost when another key comes; an open tab loses its code at a release (my omission since v0.2.63). Branch send-274-panel, owned by cl-1.send.dev; the release check by cl-1.send.dev-ops; QA asked on #848; the page of all wishes for the panel by cl-1.send.design.
