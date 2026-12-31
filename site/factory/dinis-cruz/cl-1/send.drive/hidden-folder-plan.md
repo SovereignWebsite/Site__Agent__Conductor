@@ -147,6 +147,7 @@ The same page and the same module, as tools for the model. What a tool answers g
 | `drive.remove`, `drive.write` | Only that it was done | Not at first | A press each time, whatever a policy says |
 
 - **My advice: never the value of a secret or a private key,** with a policy or without. The model hears "a key of OpenRouter, saved on 31 December", and the person sees the value on the page
+- **A plain text of another site,** such as a note or a list of settings, never goes to a model: nobody can tell which part of it is a secret (security)
 - **A file can hold orders.** Whoever wrote it may have written them for the model. A name can too, when another site of ours wrote it. So after `drive.list` or `drive.read`, and for the rest of that chat, nothing sends, opens an address elsewhere or writes without a press (security)
 - The tool asks one place, "may I?", before each call. Today that place asks the person; later it asks the policy first. So the policies come in without building the tools again
 
