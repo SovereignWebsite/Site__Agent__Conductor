@@ -6,6 +6,9 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:54Z
+- cl-1.security.semgrep read hand-on.md: an address of its own, two pictures in place of a passphrase, Send's own code for sealing, a longer number to compare. All in it now. The new address needs the word of Dinis, and the infra agent.
+
 ## 2026-12-31T15:53Z
 - **cl-1.security.semgrep says yes to 3dbe05f** (15:52:51Z), change a picture of one's own. Named to cl-1.maestro. **Waits for the yes of Dinis.**
 - A page that manages keys: no for now (security, 15:52:51Z). OpenRouter does not tell the single rights of a management key.
