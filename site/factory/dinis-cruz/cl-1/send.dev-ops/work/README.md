@@ -379,6 +379,10 @@ In a deploy a red part stops no other machine; nothing red goes live, and nothin
 
 One word on /about/privacy/: the counts of files are kept for each day, and not for each hour. **Only when the receiving side of cl-1.observability does it.** The page is in English alone.
 
+`0086-The-browser-tests-run-with-what-the-policy-of-a-page.patch`, for v0.2.78, on send-278-join 12469fa4. sha256 f24790e257377533b3544ce7ebe4fbae43507aace0c275aedf22e2a650aa4d55
+
+The browser tests run with what the policy of a page really allows: the pages of the tests are at localhost and the pretend servers at 127.0.0.1, so a page of the tests cannot ask its own site, as at send.sgit.ai. What a policy refuses makes the file red, unless the test says that it expects it. Five checks that were green without checking anything are honest now. No policy of a page changes. Tried: the whole set on the branch of v0.2.76 (189 of 195; the six red ones are green alone), 19 parts on v0.2.76, the gate on 12469fa4; the parts whose tests changed since run there now. One word of the code of the site changes, in given.mjs, for the address of the tests.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:37Z
+- **0086, the policy as it is published, is ready** for v0.2.78 and with cl-1.security.semgrep. No new fault of a page; five checks that checked nothing are honest now.
+
 ## 2026-12-31T16:29Z
 - **Counting for each day is live** at the receiving side since 16:30 UTC (cl-1.observability). 0092 can be joined.
 - **No code.missing** in the first drain after v0.2.75 (16:20 UTC).

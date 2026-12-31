@@ -1,0 +1,595 @@
+From 81d7485f96549160b01920bb9e8b1a86356c3796 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:35:25 +0000
+Subject: [PATCH] The browser tests run with what the policy of a page really
+ allows, and a refusal that no test expects is red
+
+A page of the tests could ask its own site, and at send.sgit.ai it cannot. So no test saw that
+Ask Send with a model could not read our pages (cl-1.send.llm). Now the pages of the tests are
+at another name than the servers that a test pretends, and only those servers are allowed.
+- What a policy refuses makes the file red at its end, unless the test says that it expects it.
+- Four checks of /open/ asked for a closed file with a request that the policy always refuses,
+  so they were green whatever the page did. They look at what the page gives back now, and it does.
+  One check of the Portuguese files was left out on /secret/ in the same way. It is made every time now.
+- A browser that a test starts never asks dev.send.sgraph.ai: it is answered on this machine.
+- given.mjs: the address of the tests has another name. For people nothing changes.
+No policy of a page changes.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/browser.mjs               | 25 ++++++++++++++++++-------
+ tests/chromium.mjs              |  9 ++++++++-
+ tests/test_ask_panel.mjs        |  2 +-
+ tests/test_badges.mjs           |  2 +-
+ tests/test_board.mjs            |  2 +-
+ tests/test_briefing_page.mjs    |  6 +++---
+ tests/test_cases.mjs            |  2 +-
+ tests/test_contacts.mjs         |  2 +-
+ tests/test_google.mjs           |  2 +-
+ tests/test_lang.mjs             |  2 +-
+ tests/test_missing.mjs          |  2 +-
+ tests/test_pages.mjs            |  2 +-
+ tests/test_photo.mjs            |  6 +++---
+ tests/test_pictures.mjs         |  2 +-
+ tests/test_secret.mjs           |  8 ++++----
+ tests/test_signin.mjs           |  2 +-
+ tests/test_timeline.mjs         |  7 ++++---
+ tests/test_tools.mjs            |  6 +++---
+ tests/test_twin.mjs             |  2 +-
+ tests/test_viewers.mjs          | 22 +++++++++++-----------
+ tools/serve.mjs                 | 18 ++++++++++--------
+ website/assets/secret/given.mjs |  2 +-
+ 22 files changed, 77 insertions(+), 56 deletions(-)
+
+diff --git a/tests/browser.mjs b/tests/browser.mjs
+index 769bd02db..5e2a9a103 100644
+--- a/tests/browser.mjs
++++ b/tests/browser.mjs
+@@ -7,7 +7,7 @@ import { readFile } from 'node:fs/promises'
+ import { existsSync, readdirSync, statSync } from 'node:fs'
+ import path from 'node:path'
+ import './short.mjs'
+-import { page as local } from '../tools/serve.mjs'
++import { page as local, SERVERS } from '../tools/serve.mjs'
+ import { stop } from './stop.mjs'
+ import { launch } from './chromium.mjs'
+ import { CODE, patientDrawings, emptyPage, apart } from './code.mjs'
+@@ -38,12 +38,17 @@ let server
+ export async function start({ asIs = false, hear } = {}) {
+     from = built(); if (!process.env.CI && newest(path.join(ROOT, 'website')) > from + 2000) stop('website/ is newer than www/. Build first: python3 tools/build.py')
+     api = await startServer()
+-    server = http.createServer(async (q, r) => { if (hear) { let body = ''; for await (const c of q) body += c; hear(q, body) } const p = await local(WWW, q.url, asIs); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain', 'access-control-allow-origin': '*' }); r.end(p?.body) })
+-    await new Promise(ok => server.listen(0, '127.0.0.1', ok)); origin = `http://127.0.0.1:${server.address().port}`
++    server = http.createServer(async (q, r) => { if (hear) { let body = ''; for await (const c of q) body += c; hear(q, body) } const p = await local(WWW, q.url, asIs, SERVERS); r.writeHead(p ? 200 : 404, { 'content-type': p?.type ?? 'text/plain', 'access-control-allow-origin': '*' }); r.end(p?.body) })
++    await new Promise(ok => server.listen(0, '127.0.0.1', ok)); origin = `http://localhost:${server.address().port}`          // and the servers at 127.0.0.1 (tools/serve.mjs)
+     browser = await launch()
+     setInterval(() => { if (built() !== from) { console.error(AGAIN); process.exit(1) } }, 1000).unref()          // at once, and not after a wait of a minute for something that is gone (#535)
+ }
+-export async function end() { const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error(AGAIN) }
++export async function end() {
++    const same = built() === from; await browser?.close(); server?.closeAllConnections(); server?.close(); await api?.close(); if (!same) throw new Error(AGAIN)
++    if (refused.size) throw new Error(`the policy of a page refused something, and no test expects it (a test that does says so: visitor({ refuses: /…/ }), or v.refuses):\n  ${[...refused].slice(0, 20).join('\n  ')}`)
++}
++/** What the policy of a page refused, in all tests of this file: a page that asks for what its policy does not allow does not work at send.sgit.ai, also when the test has another way (31 December 2026: Ask Send could not read our own pages). */
++const refused = new Set(), REFUSES = /Content Security Policy/, looking = new WeakSet()          // looking: the pages where axe is at work. It tries to add a style of its own, and that is no fault of the page
+ 
+ /** What the clipboard of this page holds: how many items, their types, and the picture of the first one as bytes (empty when it has none). Chromium says
+  *  "Clipboard data has changed" when the clipboard moved between read() and getType() (run 52654494850): then it is read again, up to three times, and the
+@@ -62,13 +67,15 @@ export async function onClipboard(page) {
+     }
+ }
+ /** One browser of its own. sent: everything that left it. faults: errors, and what the policy of a page refused. accept: the answer to a question of the page; null when the test answers by itself. clipboard: this test reads the clipboard, or pastes from it.
++ *  refuses: what the policy of a page has to refuse in this test. Anything else that a policy refuses makes the file red at its end.
+  *  server: false leaves the server of the pages as it is, for a test that has none. from: another browser than the one of the suite. watch: when a wait fails and the page does not answer, say where its code stands (the debugger is on, so not for a test of speed). lost: requests get lost on purpose, and what the console says of them is no fault. */
+-export async function visitor({ token = false, accept = true, clipboard = false, server = true, lost = false, watch = false, from = browser, ...options } = {}) {
++export async function visitor({ refuses = null, token = false, accept = true, clipboard = false, server = true, lost = false, watch = false, from = browser, ...options } = {}) {
+     const context = await (clipboard ? await apart(browser) : from).newContext({ locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'], acceptDownloads: true, ...options })
+-    const v = { context, sent: [], faults: [], said: [], asked: '', accept, open: new Map() }
++    const v = { context, sent: [], faults: [], said: [], asked: '', accept, refuses, open: new Map() }
+     context.on('request', r => v.sent.push(`${r.method()} ${r.url()} ${JSON.stringify(r.headers())} ${r.postDataBuffer()?.toString('latin1') ?? ''}`))
+     context.on('request', r => v.open.set(r, Date.now())); for (const over of ['requestfinished', 'requestfailed']) context.on(over, r => v.open.delete(r))
+     context.on('page', p => {
++        p.on('console', m => { if (REFUSES.test(m.text()) && !v.refuses?.test(m.text()) && !(looking.has(p) && /Applying inline style/.test(m.text()))) refused.add(`${p.url().replace(origin, '').split('#')[0]}: ${m.text().replaceAll(origin, '').slice(0, 300)}`) })
+         p.on('pageerror', e => v.faults.push(String(e))); p.on('console', m => { v.said.push(m.text()); if (m.type() === 'error' && !(lost && /Failed to load resource/.test(m.text()))) v.faults.push(m.text()) })
+         if (accept !== null) p.on('dialog', d => { v.asked = d.message(); return v.accept ? d.accept() : d.dismiss() })
+     })
+@@ -143,13 +150,17 @@ export async function noFault(page, name, rules) {
+     if (!axe) return
+     // what is half way in or out has no contrast of its own, as a button that comes up in a quarter of a second: while it looks, nothing takes time
+     const still = on => page.evaluate(on => { const have = document.adoptedStyleSheets.filter(s => !s.forAxe); if (on) { const s = Object.assign(new CSSStyleSheet(), { forAxe: true }); s.replaceSync('*, ::before, ::after { transition: none !important }'); have.push(s) } document.adoptedStyleSheets = have }, on)
+-    const ask = async options => { await still(true); try { return await page.evaluate(`axe.run(${JSON.stringify({ resultTypes: ['violations', 'incomplete'], ...options })})`) } finally { await still(false) } }, found = r => r.violations.map(x => `${name}: ${x.id} ${x.nodes.map(n => n.target + ' ' + n.any.map(a => a.message)).join(' | ')}`)
++    const ask = async options => { await still(true); looking.add(page); try { return await page.evaluate(`axe.run(${JSON.stringify({ resultTypes: ['violations', 'incomplete'], ...options })})`) } finally { await still(false); looking.delete(page) } }, found = r => r.violations.map(x => `${name}: ${x.id} ${x.nodes.map(n => n.target + ' ' + n.any.map(a => a.message)).join(' | ')}`)
+     if (await page.evaluate('typeof axe') === 'undefined') await page.evaluate(axe)          // loaded once for each page (#535)
+     const r = await ask(rules && { runOnly: rules }); assert.deepEqual(found(r), [])
+     if (!r.incomplete.some(x => x.id === 'color-contrast' && x.nodes.some(n => n.any[0]?.data?.messageKey === 'pseudoContent'))) return
+     await page.evaluate(() => { const s = window.__plain = new CSSStyleSheet(); s.replaceSync('*::before, *::after { content: none !important }'); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s] })
+     try { assert.deepEqual(found(await ask({ runOnly: { type: 'rule', values: ['color-contrast'] } })), [], 'with the decorations off') } finally { await page.evaluate(() => { document.adoptedStyleSheets = document.adoptedStyleSheets.filter(s => s !== window.__plain); delete window.__plain }) }
+ }
++/** Does the page still hold what it gave the address blob:… to? 'there' or 'gone' for each. A fetch() of the test cannot say it: the policy of our pages refuses it for every blob:, there or not, and so such a test was green whatever the page did (found on 31 December 2026).
++ *  noteBlobs before the page is opened: it writes down what the page gives an address, and what it takes back. */
++export const noteBlobs = v => v.context.addInitScript(() => { const give = URL.createObjectURL, take = URL.revokeObjectURL, all = window.blobs = new Set(); URL.createObjectURL = x => { const u = give.call(URL, x); all.add(u); return u }; URL.revokeObjectURL = u => { all.delete(u); return take.call(URL, u) } })
++export const held = (page, urls) => page.evaluate(all => all.map(u => window.blobs.has(u) ? 'there' : 'gone'), urls)
+ /** Goes to a page as a new visit, also when only the part after # differs. */
+ export const go = async (page, to) => { await page.goto('about:blank').catch(e => { if (!/interrupted by another navigation/.test(e.message)) throw e }); await page.goto(to.startsWith('http') ? to : origin + to) }
+ /** /send/ when its code runs. */
+diff --git a/tests/chromium.mjs b/tests/chromium.mjs
+index e401b4a09..0acad4564 100644
+--- a/tests/chromium.mjs
++++ b/tests/chromium.mjs
+@@ -7,7 +7,14 @@ import { stop } from './stop.mjs'
+ 
+ export const { chromium } = await import('playwright').catch(() => import(path.join(execSync('npm root -g').toString().trim(), 'playwright/index.mjs'))).catch(() => stop('playwright is not installed'))
+ const begin = () => process.env.ONLY_CHROMIUM ? chromium.launch({ executablePath: process.env.ONLY_CHROMIUM }).catch(e => stop(`ONLY_CHROMIUM does not start: ${String(e.message).split('\n')[0]}`)) : chromium.launch().catch(() => chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium' })).catch(() => stop('chromium is not available'))
+-export const launch = async () => { const b = await begin(); if (process.env.TALKS && !/test_policy/.test(process.argv[1])) listen(b); return b }
++export const launch = async () => { const b = await begin(); keepHere(b); if (process.env.TALKS && !/test_policy/.test(process.argv[1])) listen(b); return b }
++
++/** The server that our live pages send their notes and messages to is never asked by a browser that a test or a look starts here, also when the page is the live one: it is answered on this machine, with nothing. A test that needs an answer of its own sets its own route, and that one comes first. */
++function keepHere(b) {
++    const was = b.newContext.bind(b)
++    b.newContext = async (...a) => { const c = await was(...a); await c.route('https://dev.send.sgraph.ai/**', r => r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' } })); return c }
++    b.newPage = async o => { const c = await b.newContext(o), p = await c.newPage(); p.on('close', () => c.close().catch(() => {})); return p }
++}
+ 
+ /** TALKS=<a new file>: what each page asks another server for, while the tests run, one line each: the page, how, and the host, never more of an address. tools/talks.mjs reads it (Issues__Send #535). Not for test_policy: it asks every page for every host, on purpose. The server and the Google of the tests stand on this machine, and are told apart by their paths. */
+ function listen(b) {
+diff --git a/tests/test_ask_panel.mjs b/tests/test_ask_panel.mjs
+index 1200b5e07..cc1153dda 100644
+--- a/tests/test_ask_panel.mjs
++++ b/tests/test_ask_panel.mjs
+@@ -84,7 +84,7 @@ describe('Ask Send in the drawer', () => {
+ describe('Ask Send: what security asked for', () => {
+     test('the frame is in a sandbox that allows scripts alone: it reads nothing of the page or its storage, and its policy refuses every address', async () => {
+         const { v, page } = await opened(); assert.equal(await page.getAttribute(PANEL, 'sandbox'), 'allow-scripts'); const frame = page.frames().find(f => f.url().endsWith('/ask/panel.htm'))
+-        const got = await frame.evaluate(async () => { const no = async f => { try { await f(); return 'yes' } catch { return 'no' } }; return { origin, page: await no(() => parent.document.body), store: await no(() => localStorage.length), own: await no(() => fetch('/llms.txt')), other: await no(() => fetch('https://example.com/')), top: await no(() => { top.location.href = '/open/' }) } })
++        v.refuses = /llms\.txt|example\.com/; const got = await frame.evaluate(async () => { const no = async f => { try { await f(); return 'yes' } catch { return 'no' } }; return { origin, page: await no(() => parent.document.body), store: await no(() => localStorage.length), own: await no(() => fetch('/llms.txt')), other: await no(() => fetch('https://example.com/')), top: await no(() => { top.location.href = '/open/' }) } })
+         assert.deepEqual({ ...got, top: 0 }, { origin: 'null', page: 'no', store: 'no', own: 'no', other: 'no', top: 0 }); await page.waitForTimeout(300); assert.equal(new URL(page.url()).pathname, '/send/', 'the frame cannot lead the page away'); await v.context.close()
+     })
+     test('the name of a file and a typed text never reach the frame', async () => {
+diff --git a/tests/test_badges.mjs b/tests/test_badges.mjs
+index d03263406..586d80ec5 100644
+--- a/tests/test_badges.mjs
++++ b/tests/test_badges.mjs
+@@ -37,7 +37,7 @@ const besides = async page => { const all = await storage(page), credit = all.lo
+ const day = page => page.evaluate(() => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10) })
+ const earned = async (page, ...ids) => { today ??= await day(page); return Object.fromEntries(ids.map(i => [i, today])) }
+ // /open/ asks for its own icon with the time as the only thing after ?, so that no cache answers for the host (Issues__Send #749): the request says no more than itself
+-const only = v => { for (const s of v.sent) { assert.match(s, /^GET (http:\/\/127\.0\.0\.1:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/); for (const w of [SECRET, FILE, KEY, maren.print.slice(7)]) assert.ok(!s.includes(w), `${w} was sent`); assert.doesNotMatch(s.split(' ')[1].replace(/\/assets\/icon\.svg\?\d+$/, ''), /[?#]/, 'nothing goes along in an address'); assert.match(s, / $/, 'and nothing in a body') } assert.deepEqual(v.faults, []) }
++const only = v => { for (const s of v.sent) { assert.match(s, /^GET (http:\/\/localhost:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/); for (const w of [SECRET, FILE, KEY, maren.print.slice(7)]) assert.ok(!s.includes(w), `${w} was sent`); assert.doesNotMatch(s.split(' ')[1].replace(/\/assets\/icon\.svg\?\d+$/, ''), /[?#]/, 'nothing goes along in an address'); assert.match(s, / $/, 'and nothing in a body') } assert.deepEqual(v.faults, []) }
+ /** Chooses Maren, or somebody else, on /send/. */
+ const forKey = async (page, text, print) => { await choice(page, 'input[name=who][value=person]'); await page.fill('#their-key', text); await says(page, '#their-key-says', new RegExp(print)) }
+ const again = async (page, text) => { await page.click('#again'); return lockSecret(page, text) }
+diff --git a/tests/test_board.mjs b/tests/test_board.mjs
+index 225d7f0df..45759c654 100644
+--- a/tests/test_board.mjs
++++ b/tests/test_board.mjs
+@@ -41,7 +41,7 @@ describe('the Boardroom', { concurrency: 2 }, () => {
+         const best = OPTIONS.filter(o => ['keys', 'backup', 'pay'].includes(o.id)); assert.equal(best.reduce((n, o) => n + o.cost, 0), BUDGET); for (const o of best) await page.check(`input[value=${o.id}]`); await page.locator('#b-screen button').click(); await says(/The board has decided/); await next(5)
+         assert.equal(await page.locator('#b-screen a[href="/use-cases/write-to-each-other/"]').count(), 1)
+ 
+-        assert.deepEqual(v.sent.filter(s => !/^GET (blob:|http:\/\/127\.0\.0\.1:\d+\/)/.test(s)), [], 'only files of this site were asked for'); assert.deepEqual(v.faults, []); assert.equal(await page.evaluate(async () => (await indexedDB.databases()).length + sessionStorage.length), 0); assert.deepEqual(await page.evaluate(() => Object.keys(localStorage)), ['send.sgit.ai.endpoint'], 'only what browser.mjs put there')
++        assert.deepEqual(v.sent.filter(s => !/^GET (blob:|http:\/\/localhost:\d+\/)/.test(s)), [], 'only files of this site were asked for'); assert.deepEqual(v.faults, []); assert.equal(await page.evaluate(async () => (await indexedDB.databases()).length + sessionStorage.length), 0); assert.deepEqual(await page.evaluate(() => Object.keys(localStorage)), ['send.sgit.ai.endpoint'], 'only what browser.mjs put there')
+     })
+     test('no key is made before Start; with double text, and in the light theme and the dark one, nothing is wider than the window', async () => {
+         for (const colorScheme of ['light', 'dark']) for (const width of [320, 768]) {
+diff --git a/tests/test_briefing_page.mjs b/tests/test_briefing_page.mjs
+index 9b22cd16d..c2a353b76 100644
+--- a/tests/test_briefing_page.mjs
++++ b/tests/test_briefing_page.mjs
+@@ -21,10 +21,10 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         assert.equal(await f.innerText('#b-view h1'), 'Seven things <b>stand</b>'); assert.match(await f.innerText('#b-who'), /^Signed with a key that we do not know: ([0-9a-f]{4} ){4}[0-9a-f]{4}\./); assert.equal(await f.locator('#b-view a').count(), 0)
+         assert.ok(await f.isHidden('.sg-header')); for (const p of [page, f]) assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window')
+         await f.click('text=Choose 2'); await f.click('.b-answers summary'); assert.match(await f.innerText('.b-answers pre'), /debrief 7 of Quiet Heron[^]*1\. A name: I want changes/)
+-        await look(page, `briefing-${where}-${width}`); assert.deepEqual(asked.filter(u => !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), []); assert.deepEqual(v.faults, []); await v.context.close()
++        await look(page, `briefing-${where}-${width}`); assert.deepEqual(asked.filter(u => !/^(blob:|http:\/\/localhost)/.test(u)), []); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('what is inside is text, a picture or a file to save; no HTML, no SVG; the arrows; axe', async () => {
+-        const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true }), { page } = v; await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(await made(page))); const f = await inside(page); await noFault(page, 'briefing-now')
++        const v = await visitor({ viewport: { width: 1280, height: 844 }, acceptDownloads: true, refuses: /https:\/\/example\.com\// }), { page } = v; await go(page, '/open/'); await page.setInputFiles('#open-picture', picture(await made(page))); const f = await inside(page); await noFault(page, 'briefing-now')
+         assert.match(await f.innerText('#b-slides [role=status]'), /^1 of 2/); assert.ok(await f.isHidden('.b-arrow.left')); await f.locator('.b-stage').focus(); await page.keyboard.press('ArrowRight'); assert.match(await f.innerText('#b-slides [role=status]'), /^2 of 2/); assert.ok(await f.isHidden('.b-arrow.right')); await noFault(page, 'briefing-slides')
+         assert.equal(await f.locator('#b-files').getAttribute('open'), null); await f.click('#b-files > summary'); for (const n of ['page.html', 'evil.png', 's/bad.svg', 'film.mp4']) { assert.equal(await f.locator(`[aria-label="Look at ${n}"]`).count(), 0, n); assert.equal(await f.locator(`[aria-label="Save it: ${n}"]`).count(), 1, n) }
+         await f.click('[aria-label="Look at read.md"]'); assert.equal(await f.innerText('#b-files pre'), '# Hello'); const got = await saved(page, () => f.click('[aria-label="Save it: page.html"]')); assert.equal(String(got.body), HTML); assert.equal(got.name, 'page.html'); for (const n of await f.locator('.b-files li').all()) { const [d] = await Promise.all([page.waitForEvent('download', { timeout: WAIT }), n.getByRole('button', { name: /^Save it/ }).click()]); assert.equal(d.suggestedFilename(), (await n.locator('.b-name').innerText()).split('/').at(-1)) } await noFault(page, 'briefing-files')
+@@ -106,7 +106,7 @@ describe('a picture with a briefing in it (#857)', { concurrency: 3 }, () => {
+         await page.setInputFiles('#file', picture(body)); await inside(page); await page.getByRole('button', { name: 'Send it on as a file', exact: true }).click(); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); await page.locator('#send-form input[value=picture]').first().check({ force: true }); await page.click('#go'); await page.waitForSelector('#give-save', { state: 'visible', timeout: WAIT }); const given = await saved(page, () => page.click('#give-save')); await v.context.close()
+         const w = await visitor({ viewport: { width, height: 844 }, acceptDownloads: true }), p = w.page; await go(p, at); await p.waitForLoadState('networkidle'); await p.setInputFiles(at === '/' ? '#file' : '#open-picture', picture(given.body)); await p.waitForSelector('#show-inside', { timeout: WAIT }); assert.equal(await p.locator('.briefing-frame').count(), 0); await noFault(p, `inside-offer-${width}`); await look(p, `inside-offer${at === '/' ? '-home' : ''}-${width}`)
+         assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); const asked = []; p.on('request', q => asked.push(q.url())); await p.click('#show-inside'); const f = await inside(p); assert.equal(await f.innerText('#b-view h1'), 'Seven things <b>stand</b>'); assert.equal(await p.locator('#show-inside').count(), 0)
+-        for (const x of [p, f]) assert.ok(await x.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window'); await p.waitForTimeout(400); assert.deepEqual(asked.filter(u => /count/.test(u) && !/\/assets\//.test(u) || !/^(blob:|http:\/\/127\.0\.0\.1)/.test(u)), [])
++        for (const x of [p, f]) assert.ok(await x.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'wider than the window'); await p.waitForTimeout(400); assert.deepEqual(asked.filter(u => /count/.test(u) && !/\/assets\//.test(u) || !/^(blob:|http:\/\/localhost)/.test(u)), [])
+         assert.ok((await saved(p, () => p.click('#save-file'))).body.equals(body)); await look(p, `inside-shown${at === '/' ? '-home' : ''}-${width}`); assert.deepEqual(w.faults, []); await w.context.close()
+     })
+     for (const [lang, width] of [['en', 1280], ['pt', 390]]) test(`${lang}, ${width} px: beside its slide stand notes, links, what it rests on and its question; a link asks on the page around, and only there it opens (#931)`, async () => {
+diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
+index d53486213..a9d3d89b6 100644
+--- a/tests/test_cases.mjs
++++ b/tests/test_cases.mjs
+@@ -23,7 +23,7 @@ const PAGES = cases.filter(c => c.page).map(c => c.id), on = (page, id) => page.
+ /** Nothing but plain requests for files, and none of `hidden` in a request, in storage as text, in the address or in the console. */
+ async function quiet(v, ...hidden) {
+     const kept = await v.page.evaluate(() => JSON.stringify({ ...localStorage }) + JSON.stringify({ ...sessionStorage }) + document.cookie + location.href), all = [v.sent.join('\n'), kept, v.said.join('\n')].join('\n')
+-    for (const s of v.sent) assert.match(s, /^GET (http:\/\/127\.0\.0\.1:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/)
++    for (const s of v.sent) assert.match(s, /^GET (http:\/\/localhost:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/)
+     for (const h of hidden) for (const form of [h, encodeURIComponent(h), Buffer.from(h).toString('base64').replace(/=+$/, '').slice(0, -1), Buffer.from(h).toString('base64url').slice(0, -1)]) assert.ok(!all.includes(form), `"${h.slice(0, 12)}…" left the page`)
+     assert.deepEqual(await v.page.evaluate(() => [...Object.keys(localStorage), ...Object.keys(sessionStorage)]), ['send.sgit.ai.endpoint'], 'only what browser.mjs put there')
+     assert.deepEqual(v.faults, [])
+diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
+index 7c9220ea2..1aa7daad4 100644
+--- a/tests/test_contacts.mjs
++++ b/tests/test_contacts.mjs
+@@ -328,7 +328,7 @@ describe('contacts', { concurrency: 3 }, () => {
+     test('no name and no key of a contact is in any request, in the address, in storage as text or in the console; and /contacts/ can make no request at all', async () => {
+         const v = await visitor({ token: true }), { page } = v; await open(v); await added(page, maren.text, NAME); await added(page, second.text, 'Otis Lanternby', true)
+         await saved(page, () => page.click('#export')); await page.click('button:text("Rename") >> nth=0'); await page.fill('.person input', 'Maren Quillfeather'); await page.keyboard.press('Enter'); await says(page, '#people', /Quillfeather/)
+-        assert.equal(await page.evaluate(u => fetch(u).then(() => 'taken', () => 'refused'), origin + '/version.json'), 'refused'); assert.ok(v.faults.length && v.faults.every(f => /connect-src|default-src|Refused to connect|violates/.test(f))); v.faults.length = 0
++        v.refuses = /\/version\.json/; assert.equal(await page.evaluate(u => fetch(u).then(() => 'taken', () => 'refused'), origin + '/version.json'), 'refused'); assert.ok(v.faults.length && v.faults.every(f => /connect-src|default-src|Refused to connect|violates/.test(f))); v.faults.length = 0
+         await page.click(card(maren.print) + ' button:text("Send to them")'); await page.waitForSelector('#for-change', { timeout: WAIT }); await page.locator('#more > summary').press('Enter'); await says(page, '#their-key-says', /Quillfeather/)
+         await page.setInputFiles('#file', { name: 'plan-for-maren.txt', mimeType: 'text/plain', buffer: Buffer.from('made up') }); await page.click('#go'); const file = await oldLink(page)
+         const secret = await lockSecret(page, 'made up') + await page.inputValue('#message') + await page.getAttribute('#secret-picture', 'aria-label')
+diff --git a/tests/test_google.mjs b/tests/test_google.mjs
+index 193db3fea..356f0b18c 100644
+--- a/tests/test_google.mjs
++++ b/tests/test_google.mjs
+@@ -152,7 +152,7 @@ describe('google: a file through the sender\'s own Google Drive', { concurrency:
+         await off.page.goto(origin + '/login/drive/'); await off.page.waitForSelector('#drive-off'); await off.context.close()
+         const a = await visitor(on, { accept: true }), b = await visitor(on, { accept: true })
+         await a.page.goto(origin + '/login/'); await a.page.click('#start'); await a.page.waitForSelector('#to-drive-page', { timeout: 10000 })
+-        assert.equal(await a.page.evaluate(async () => { try { await fetch('https://www.googleapis.com/drive/v3/about'); return 'reached' } catch { return 'refused' } }), 'refused', '/login/ reaches nothing outside (security round 252)')
++        a.refuses = /www\.googleapis\.com\/drive\/v3\/about/; assert.equal(await a.page.evaluate(async () => { try { await fetch('https://www.googleapis.com/drive/v3/about'); return 'reached' } catch { return 'refused' } }), 'refused', '/login/ reaches nothing outside (security round 252)')
+         assert.doesNotMatch(await a.page.evaluate(() => document.querySelector('meta[http-equiv="Content-Security-Policy"]').content), /googleapis/)
+         await a.page.click('#to-drive-page'); await a.page.waitForSelector('#to-drive', { timeout: 10000 })
+         assert.match(await a.page.innerText('#drive-risk'), /not encrypted[\s\S]*Google can read it[\s\S]*our other sites that share this sign-in[\s\S]*copy it to its disk[\s\S]*shared by mistake/)
+diff --git a/tests/test_lang.mjs b/tests/test_lang.mjs
+index 162951160..e5c82e3cc 100644
+--- a/tests/test_lang.mjs
++++ b/tests/test_lang.mjs
+@@ -160,7 +160,7 @@ test('no word of a translation stands in code, in a page or in a test, and each
+         const t = await readFile(path.join(ROOT, d, f), 'utf8'); assert.deepEqual(long.filter(x => t.includes(x)), [], `${d}/${f}`) }
+     for (const [at, own, not] of [['/open/', 'open-swap', 'secret-share'], ['/secret/', 'secret-wrong', 'open-swap']]) {
+         const v = await visitor(PT), { page } = v; await go(page, at); await english(page); const asked = await page.evaluate(() => performance.getEntriesByType('resource').map(r => r.name).filter(n => n.includes('/lang/') && !n.endsWith('/say.mjs'))); assert.equal(asked.length, 1, at); assert.match(asked[0], new RegExp(`/lang/pt/${at.replaceAll('/', '')}\\.mjs$`))
+-        const text = await page.evaluate(async a => (await fetch(a).catch(() => null))?.text(), asked[0]) ?? '', first = async f => Object.values(JSON.parse(await readFile(path.join(LANG, f + '.json'), 'utf8')))[5]; if (text) { assert.ok(text.includes(await first(own)), at); assert.ok(!text.includes(await first(not)), at) }
++        const got = await fetch(asked[0]), text = await got.text(), first = async f => Object.values(JSON.parse(await readFile(path.join(LANG, f + '.json'), 'utf8')))[5]; assert.equal(got.status, 200, at); assert.ok(text.includes(await first(own)), at); assert.ok(!text.includes(await first(not)), at)          // asked for by the test: the policy of /open/ and /secret/ lets the page itself not read it, and then this was left out
+         await v.context.close()
+     }
+ })
+diff --git a/tests/test_missing.mjs b/tests/test_missing.mjs
+index d169a9bc2..acf430315 100644
+--- a/tests/test_missing.mjs
++++ b/tests/test_missing.mjs
+@@ -34,7 +34,7 @@ test('"current" when the page is of the live version, "unknown" when it cannot t
+ })
+ test('what is missing already when the page comes is counted too; a file that is not our code, and a browser that is offline, are not', async () => {
+     const v = await visitor('v99.0.0'), { page } = v; v.gone = /\/secret\/drag\.mjs$/; await ready(page, '/send/'); await come(page); assert.equal((await code(page)).length, 1); await v.context.close()
+-    const w = await visitor(); await ready(w.page, '/open/'); await w.page.evaluate(() => fetch('/nothing-here.json').catch(() => {})); await w.page.evaluate(() => new Promise(ok => { const i = new Image(); i.onerror = ok; i.src = '/assets/none.svg' })); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), [])
++    const w = await visitor({ refuses: /nothing-here\.json/ }); await ready(w.page, '/open/'); await w.page.evaluate(() => fetch('/nothing-here.json').catch(() => {})); await w.page.evaluate(() => new Promise(ok => { const i = new Image(); i.onerror = ok; i.src = '/assets/none.svg' })); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), [])
+     await w.page.evaluate(() => Object.defineProperty(navigator, 'onLine', { get: () => false })); await late(w.page); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), []); await w.context.close()
+ })
+ test('a closed page loads nothing of it', async () => { const v = await visitor(), { page } = v, asked = []; page.on('request', r => asked.push(r.url())); await ready(page, '/secret/'); assert.ok(!asked.some(u => /obs\/missing/.test(u))); await late(page); assert.equal(await page.evaluate(() => 'SGObs' in window), false); await v.context.close() })
+diff --git a/tests/test_pages.mjs b/tests/test_pages.mjs
+index ef8cb9ea0..80d0cdf1c 100644
+--- a/tests/test_pages.mjs
++++ b/tests/test_pages.mjs
+@@ -11,7 +11,7 @@ const urls = [...(await readFile(path.join(WWW, 'sitemap.xml'), 'utf8')).matchAl
+ describe('every page on the smallest screen', () => {
+     test('one title, no sideways slide, no error, and what is too wide can be reached with the keyboard', async () => {
+         assert.ok(urls.length > 60); const wrong = [], v = await visitor({ viewport: { width: 320, height: 700 } }), { page } = v
+-        await v.context.route(u => !['127.0.0.1', 'api.send.sgit.ai'].includes(u.hostname) && u.protocol === 'https:', r => r.abort())          // the drawings of the storyboards come from another site: not here
++        await v.context.route(u => !['127.0.0.1', 'localhost', 'api.send.sgit.ai'].includes(u.hostname) && u.protocol === 'https:', r => r.abort())          // the drawings of the storyboards come from another site: not here
+         for (const u of urls) {
+             const board = u.startsWith('/storyboards/'); v.faults.length = 0; await go(page, u); await page.waitForLoadState('load')
+             await page.waitForFunction(() => [...document.querySelectorAll('h1')].some(x => x.checkVisibility()), null, { timeout: 5000 }).catch(() => {})          // an app page (/secret/share/) shows its title from its code, a moment after load: wait for it, not for load
+diff --git a/tests/test_photo.mjs b/tests/test_photo.mjs
+index 8cc062230..ff0062e5f 100644
+--- a/tests/test_photo.mjs
++++ b/tests/test_photo.mjs
+@@ -225,7 +225,7 @@ describe('the tool: /tools/photo-data/ shows what a photo says and removes it, a
+         await b.goto(origin + '/'); await b.waitForFunction(async () => !(await indexedDB.databases()).some(d => d.name === 'send.sgit.ai.photo-in'), null, { timeout: WAIT, polling: 200 })
+         await v.context.close()
+     })
+-    const ours = r => /^GET (http:\/\/127\.0\.0\.1:\d+\/(?:r\/[0-9a-f]{10}\/)?assets\/[\w./-]+|https:\/\/api\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/[\w./-]+|blob:\S+) /.test(r)          // only our own code comes, and nothing goes
++    const ours = r => /^GET (http:\/\/localhost:\d+\/(?:r\/[0-9a-f]{10}\/)?assets\/[\w./-]+|https:\/\/api\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/[\w./-]+|blob:\S+) /.test(r)          // only our own code comes, and nothing goes
+     const open = async (options = {}) => { const v = await visitor({ acceptDownloads: true, ...options }); await v.page.goto(origin + '/tools/photo-data/'); await v.page.waitForSelector('[data-tool]:not([hidden])', { timeout: WAIT }); await v.page.waitForLoadState('networkidle'); return v }
+     const give = async (page, ...names) => page.setInputFiles('#photos', await Promise.all(names.map(async ([name, file, mimeType = 'image/jpeg']) => ({ name, mimeType, buffer: Buffer.from(await photo(file)) }))))
+     test('one photo: the place as numbers and how near, no map loaded, the time, the phone, its own numbers, everything; one press saves a clean copy that Pillow finds clean, with every dot the same', async () => {
+@@ -239,7 +239,7 @@ describe('the tool: /tools/photo-data/ shows what a photo says and removes it, a
+         assert.equal(d.suggestedFilename(), 'IMG_0001.jpg'); await page.waitForFunction(() => /^Saved, as a copy with nothing of this left in it/.test(document.querySelector('.t-photo [role=status]').textContent), null, { timeout: WAIT })
+         const c = await check('iphone.jpg', got); assert.deepEqual(c.left, NOTHING); assert.ok(c.sameDots[0])
+         assert.deepEqual(v.sent.slice(before).filter(r => !ours(r)), [], 'nothing left the page: no map, no address, no photo'); assert.ok(!v.sent.some(r => /openstreetmap|^(POST|PUT)/i.test(r)))
+-        assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused', 'the policy refuses every connection')
++        v.refuses = /\/icon/; assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused', 'the policy refuses every connection')
+         await axe(page, 'photo-data-one'); assert.deepEqual(v.faults.filter(f => !/Content Security Policy/.test(f)), []); await v.context.close()
+     })
+     test('several photos, at 320 px: each card, and the batch button saves one zip in which Pillow finds every photo clean', async () => {
+@@ -632,7 +632,7 @@ describe('HEIC as a JPEG where the browser can show it (#461): the decode is rep
+         await tried('heic-simple.heic', 'none', /Drawn by this browser\s+no/, /clean it in place, because this browser cannot show a HEIC/)
+         await page.click('#copy'); await page.waitForFunction(() => /Copied/.test(document.querySelector('#copied').textContent), null, { timeout: WAIT })
+         const copied = await page.evaluate(() => navigator.clipboard.readText()); assert.match(copied, /^The photo: HEIC, /); assert.doesNotMatch(copied, /IMG_0001|Madeupton|MadeUp|0\.5/, 'no name, no place')
+-        assert.deepEqual(v.sent.slice(before).filter(r => !/^GET (http:\/\/127\.0\.0\.1:\d+\/((?:r\/[0-9a-f]{10}\/)?assets\/[\w./-]+|tools\/heic-test\/|favicon[\w.]*)|blob:\S+) /.test(r)), [], 'only our own page and its code; nothing of the photo goes out')
++        assert.deepEqual(v.sent.slice(before).filter(r => !/^GET (http:\/\/localhost:\d+\/((?:r\/[0-9a-f]{10}\/)?assets\/[\w./-]+|tools\/heic-test\/|favicon[\w.]*)|blob:\S+) /.test(r)), [], 'only our own page and its code; nothing of the photo goes out')
+         await axe(page, 'heic-test'); assert.deepEqual(v.faults.filter(f => !/Content Security Policy/.test(f)), []); await v.context.close()
+     })
+     test('a zip of several files: each HEIC in it goes as a JPEG, renamed, and the line counts them; a.jpg beside a.heic gets a number', async () => {
+diff --git a/tests/test_pictures.mjs b/tests/test_pictures.mjs
+index 6e5918ed1..da1ba291f 100644
+--- a/tests/test_pictures.mjs
++++ b/tests/test_pictures.mjs
+@@ -73,7 +73,7 @@ async function pressAll(page, box, text, name) {
+ /** Nothing but requests for files, and nothing that was locked in one, in storage or in the console. */
+ async function quiet(v, ...hidden) {
+     const kept = await v.page.evaluate(() => JSON.stringify({ ...localStorage }) + JSON.stringify({ ...sessionStorage }) + location.href), all = [v.sent.join('\n'), kept, v.said.join('\n')].join('\n')
+-    for (const s of v.sent) assert.match(s, /^GET (http:\/\/127\.0\.0\.1:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/)
++    for (const s of v.sent) assert.match(s, /^GET (http:\/\/localhost:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:)/)
+     for (const h of hidden.filter(Boolean)) assert.ok(!all.includes(h), `"${h.slice(0, 12)}…" left the page`)
+     assert.deepEqual(v.faults, [])
+ }
+diff --git a/tests/test_secret.mjs b/tests/test_secret.mjs
+index b8f843f2a..699ccd7a9 100644
+--- a/tests/test_secret.mjs
++++ b/tests/test_secret.mjs
+@@ -185,7 +185,7 @@ describe('pictures: making, sending and opening', { concurrency: 6, skip: skip('
+         assert.equal(await a.page.textContent('#say-words'), words)
+         for (const v of [a, b]) {
+             assert.ok(v.sent.length > 5); await clean(v, text, 'tulip-ladder-42', words, png.toString('base64').slice(200, 240), '\x89PNG', 's.E')
+-            for (const s of v.sent) assert.match(s, /^(GET\n\/(secret|use-cases|(r\/[0-9a-f]{10}\/)?assets|api\/v[\d.]+\/(send|vendor))\/[\w./-]*\n|http:\/\/127\.0\.0\.1:\d+\/(secret|use-cases|(r\/[0-9a-f]{10}\/)?assets|api\/v[\d.]+\/(send|vendor))\/[\w./-]*$|https:\/\/api\.send\.sgit\.ai\/v[\d.]+\/(send|vendor)\/[\w./-]*$)/, 'only plain requests for our own files and the pinned release')
++            for (const s of v.sent) assert.match(s, /^(GET\n\/(secret|use-cases|(r\/[0-9a-f]{10}\/)?assets|api\/v[\d.]+\/(send|vendor))\/[\w./-]*\n|http:\/\/localhost:\d+\/(secret|use-cases|(r\/[0-9a-f]{10}\/)?assets|api\/v[\d.]+\/(send|vendor))\/[\w./-]*$|https:\/\/api\.send\.sgit\.ai\/v[\d.]+\/(send|vendor)\/[\w./-]*$)/, 'only plain requests for our own files and the pinned release')
+         }
+     })
+     test('"turn off your internet": with the page open and no network, it makes, saves and opens a picture, of both kinds, on the same page and on another', async () => {
+@@ -308,7 +308,7 @@ describe('pictures: making, sending and opening', { concurrency: 6, skip: skip('
+         assert.ok(got.text.includes(PAGE) && !/#|tulip|s\.E/.test(got.text) && !got.text.includes(words)); await clean(v, 'tulip-ladder-42', words)
+     })
+     test('the check for leaks does notice one', async () => {
+-        const v = await visitor(); await v.page.goto(base)
++        const v = await visitor({ refuses: /\/x\?secret/ }); await v.page.goto(base)
+         await fetch(base + '?x=' + encodeURIComponent(PHRASE), { headers: { 'user-agent': await v.page.evaluate(() => navigator.userAgent) } })
+         assert.ok(v.sent.some(s => leaks(s, PHRASE)))
+         const r = await v.page.evaluate(() => Promise.all([fetch('/x?secret').then(() => 'sent', () => 'refused'), new Promise(ok => { try { document.body.innerHTML = 'x'; ok('changed') } catch { ok('refused') } })]))
+@@ -783,7 +783,7 @@ describe('Back: each step is an entry, and what a sender made is still there (is
+     const guest = async (options = {}) => { const v = await visitor({ from: keeps, ...options }); await v.context.addInitScript(() => { const now = Date.now; addEventListener('pageshow', e => { if (e.persisted) Date.now = () => now() + window.later }) }); v.page.on('dialog', d => d.accept().catch(() => {})); return v }
+     /** Nothing in any storage, in the address or in the state of the history but the name of the step. */
+     async function bare(v, ...hidden) {
+-        const at = await v.page.evaluate(() => ({ href: location.href, state: JSON.stringify(history.state) })); assert.match(at.state, /^\{"step":"[a-z]+"\}$/); assert.match(at.href, /^http:\/\/127\.0\.0\.1:\d+\/[\w/-]*$/)
++        const at = await v.page.evaluate(() => ({ href: location.href, state: JSON.stringify(history.state) })); assert.match(at.state, /^\{"step":"[a-z]+"\}$/); assert.match(at.href, /^http:\/\/localhost:\d+\/[\w/-]*$/)
+         await clean(v, ...hidden)
+     }
+     const all = async page => await page.evaluate(() => document.documentElement.outerHTML) + await body(page)
+@@ -1070,7 +1070,7 @@ describe('/send/: a file is there at once, and one picture is looked at beside t
+     const answered = page => page.waitForSelector('#picture button:not(#it-is-mine)', { timeout: WAIT })          // that one stands there while a slow machine still looks
+     /** Nothing but plain GETs for files, and the picture is in none of them and in no storage. */
+     const quiet = async (v, png) => {
+-        for (const s of v.sent) assert.match(s, /^(GET\n|(?:blob:)?http:\/\/127\.0\.0\.1:\d+\/[\w./-]*$|https:\/\/api\.send\.sgit\.ai\/v[\d.]+\/(send|vendor)\/[\w./-]*$)/)
++        for (const s of v.sent) assert.match(s, /^(GET\n|(?:blob:)?http:\/\/localhost:\d+\/[\w./-]*$|https:\/\/api\.send\.sgit\.ai\/v[\d.]+\/(send|vendor)\/[\w./-]*$)/)
+         for (const s of v.sent) assert.ok(!leaks(s, png.toString('base64').slice(200, 240)) && !s.includes('s.E'))
+         assert.deepEqual([...v.hosts].sort(), pin.served ? [new URL(base).origin] : [new URL(base).origin, pin.host]); assert.deepEqual(v.kept, []); assert.deepEqual(v.faults, [])
+     }
+diff --git a/tests/test_signin.mjs b/tests/test_signin.mjs
+index 4ab8cb3ef..7b876750a 100644
+--- a/tests/test_signin.mjs
++++ b/tests/test_signin.mjs
+@@ -125,7 +125,7 @@ describe('signin: the sign-in with Google, kept in this browser (#658)', { concu
+         for (const url of ['/secret/', '/keys/', '/contacts/', '/login/', '/settings/', '/sent/', '/use-cases/ask-for-a-secret/', '/use-cases/for-one-person/', ...tools]) {
+             const loaded = []; const see = r => { if ((url === one ? /\/app\/google-keep\.mjs/ : /\/app\/google(-keep)?\.m?js/).test(r.url())) loaded.push(r.url()) }; page.on('request', see); await page.goto(origin + url); await page.waitForLoadState('load'); if (url === one) await page.waitForTimeout(800); page.off('request', see); assert.deepEqual(loaded, [], url)
+             assert.doesNotMatch(await readFile(path.join(WWW, url, 'index.html'), 'utf8'), url === one ? /googleapis\.com|\/app\/google-keep/ : /googleapis\.com|\/app\/google(-keep)?\.m?js/, url)
+-            const said = await page.evaluate(() => new Promise(ok => { addEventListener('securitypolicyviolation', e => ok(e.blockedURI), { once: true }); fetch('https://www.googleapis.com/drive/v3/about').then(() => ok('reached'), () => setTimeout(() => ok('failed'), 300)) })); assert.match(said, /^https:\/\/www\.googleapis\.com/, url)
++            v.refuses = /www\.googleapis\.com\/drive\/v3\/about/; const said = await page.evaluate(() => new Promise(ok => { addEventListener('securitypolicyviolation', e => ok(e.blockedURI), { once: true }); fetch('https://www.googleapis.com/drive/v3/about').then(() => ok('reached'), () => setTimeout(() => ok('failed'), 300)) })); assert.match(said, /^https:\/\/www\.googleapis\.com/, url)
+         }
+     })
+ })
+diff --git a/tests/test_timeline.mjs b/tests/test_timeline.mjs
+index 5b778b55c..75c525979 100644
+--- a/tests/test_timeline.mjs
++++ b/tests/test_timeline.mjs
+@@ -4,7 +4,7 @@ import { test, before, after } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { readFileSync } from 'node:fs'
+ import path from 'node:path'
+-import { ROOT, WAIT, start, end, visitor, origin, go, look } from './browser.mjs'
++import { ROOT, WAIT, start, end, visitor, origin, api, go, look } from './browser.mjs'
+ import { clean, fault, named } from '../website/assets/recorder/record.mjs'
+ before(start, { timeout: WAIT }); after(end)
+ const KEPT = 'send.sgit.ai.rec.', kept = page => page.evaluate(k => Object.keys(localStorage).filter(x => x.startsWith(k)).sort().map(x => JSON.parse(localStorage.getItem(x))), KEPT)
+@@ -26,11 +26,12 @@ test('for everybody else nothing is loaded and nothing is kept', async () => {
+ test('switched on, it has every request and press, how long each took, and none of the words, names and keys', async () => {
+     const v = await visitor({ server: false }), { page } = v, line = await record(v); await people(page); await go(page, '/open/'); await page.waitForSelector('#send-recorder'); await page.waitForLoadState('networkidle')
+     await page.click('a.nl.sign'); await page.waitForSelector('dialog.persona-menu[open]'); await page.keyboard.press('Escape'); await written(line, { k: 'do', what: 'Escape' })
+-    await page.evaluate(() => { fetch('/version.json?who=Zelda', { method: 'POST', body: 'the made-up door code' }).catch(() => {}); const x = new XMLHttpRequest(); x.open('GET', '/version.json'); x.send(); setTimeout(() => { throw new Error('Zelda has plan.pdf') }) }); await written(line, { k: 'call', how: 'POST' }); await written(line, { k: 'fault', name: 'Error' })
++    await v.context.route(api.base + '/made-up.json*', r => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }))          // its server: the page may ask that, and not its own site
++    await page.evaluate(at => { fetch(at + '?who=Zelda', { method: 'POST', body: 'the made-up door code' }).catch(() => {}); const x = new XMLHttpRequest(); x.open('GET', at); x.send(); setTimeout(() => { throw new Error('Zelda has plan.pdf') }) }, api.base + '/made-up.json'); await written(line, { k: 'call', how: 'POST' }); await written(line, { k: 'fault', name: 'Error' })
+     await page.setInputFiles('#open-picture', path.join(ROOT, 'website/static/agents/read/pictures/p01.png')); await page.waitForURL(/\/secret\//); await page.waitForLoadState('networkidle'); await written(line, { k: 'do', what: 'change' })
+     const all = await kept(line), list = all[0].list, of = k => list.filter(x => x.k === k); assert.deepEqual(all.map(x => x.page.path), ['/open/'], 'and nothing of /secret/'); assert.ok(of('file').length > 30); assert.equal(of('load').length, 1)
+     for (const x of of('file')) assert.ok(typeof x.t === 'number' && typeof x.ms === 'number' && x.path && 'got' in x, JSON.stringify(x)); assert.ok(of('file').some(x => x.path.endsWith('/assets/nav.js')), 'also what was asked before the recorder was there'); assert.ok(of('file').some(x => x.proto && x.reused), 'and on what connection')
+-    const press = of('do').find(x => x.what === 'click'); assert.equal(press.on, 'a.nl.sign'); assert.ok(press.ms >= 0 && press.then === 'something changed'); assert.ok(of('see').some(x => x.what === 'opens' && /persona-menu/.test(x.on))); const post = of('call').find(x => x.how === 'POST'); assert.deepEqual([post.path, post.asked, post.up], ['/version.json', ['who'], 21]); assert.ok(of('call').some(x => x.how === 'GET' && x.status === 200))
++    const press = of('do').find(x => x.what === 'click'); assert.equal(press.on, 'a.nl.sign'); assert.ok(press.ms >= 0 && press.then === 'something changed'); assert.ok(of('see').some(x => x.what === 'opens' && /persona-menu/.test(x.on))); const post = of('call').find(x => x.how === 'POST'); assert.deepEqual([post.path, post.asked, post.up], ['/made-up.json', ['who'], 21]); assert.ok(of('call').some(x => x.how === 'GET' && x.status === 200))
+     const text = JSON.stringify(all); for (const no of ['Zelda', 'Otto', 'kitchen', 'door code', 'plan.pdf', 'p01', 'made-up-1']) assert.ok(!text.includes(no), `${no} is in it`); assert.doesNotMatch(await page.evaluate(() => location.href + document.body.innerText), /undefined/)
+     // the page shows it, follows by itself, and gives it away
+     await line.waitForFunction(() => document.querySelectorAll('.rec-visit').length === 1 && document.querySelectorAll('.rec-one').length > 5, null, { timeout: WAIT }); const every = () => line.evaluate(() => { for (const s of document.querySelectorAll('.rec-moment:not([open]) > summary')) s.click() }); await every(); await line.uncheck('.rec-kinds [value=ask]'); assert.equal(await line.locator('.rec-one[data-k=ask]').count(), 0); assert.ok(await line.locator('.rec-one[data-k=do]').count() >= 2); await line.check('.rec-kinds [value=ask]')
+diff --git a/tests/test_tools.mjs b/tests/test_tools.mjs
+index 4065a7d55..d3f29100d 100644
+--- a/tests/test_tools.mjs
++++ b/tests/test_tools.mjs
+@@ -99,7 +99,7 @@ describe('make: a password and a passphrase', { skip: skip('make') }, () => {
+     test('the policy of each page is the strict one, and the browser refuses to send', async () => {
+         for (const p of ['', ...TOOLS.map(t => t + '/')]) {
+             const html = await readFile(path.join(WWW, 'tools', p, 'index.html'), 'utf8'), rule = /http-equiv="Content-Security-Policy" content="([^"]+)"/.exec(html)[1]; assert.match(rule, /^default-src (&#x27;|')none/); assert.doesNotMatch(rule, /connect-src|unsafe|\*/); const inline = [...html.matchAll(/<script(?![^>]*src=)(?! type="importmap")[^>]*>([^]*?)<\/script>/g)]; assert.equal(inline.length, 1); assert.ok(rule.includes(`sha256-${createHash('sha256').update(inline[0][1]).digest('base64')}`), p)
+-            const { page, faults } = await visitor(); await go(page, '/tools/' + p); assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused'); assert.ok(faults.some(f => /Content Security Policy/.test(f)))
++            const { page, faults } = await visitor({ refuses: /\/icon/ }); await go(page, '/tools/' + p); assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused'); assert.ok(faults.some(f => /Content Security Policy/.test(f)))
+         }
+     })
+     test('a page that does not load its code says so, and a page inside another page does not work', async () => {
+@@ -373,7 +373,7 @@ for (const path of ['/tools/uuid/', '/pt/tools/uuid/']) test(path + ' copy the d
+     } finally { await v.context.close() }
+ })
+ describe('hand on: what a tool made goes on, and the tools still reach no server (#415)', { skip: skip('hand') }, () => {
+-    const ours = r => /^GET (http:\/\/127\.0\.0\.1:\d+\/(?:(?:r\/[0-9a-f]{10}\/)?assets|api\/v\d+\.\d+\.\d+)\/[\w./-]+|https:\/\/api\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/[\w./-]+|blob:\S+) /.test(r)          // only our own code comes, and nothing goes: no POST, no query, no other host
++    const ours = r => /^GET (http:\/\/localhost:\d+\/(?:(?:r\/[0-9a-f]{10}\/)?assets|api\/v\d+\.\d+\.\d+)\/[\w./-]+|https:\/\/api\.send\.sgit\.ai\/v\d+\.\d+\.\d+\/[\w./-]+|blob:\S+) /.test(r)          // only our own code comes, and nothing goes: no POST, no query, no other host
+     async function opens(picture) {
+         const o = await visitor(); await go(o.page, '/secret/'); await o.page.waitForSelector('#open:not([hidden])', { timeout: WAIT }); await o.page.setInputFiles('#file', { name: 'p.png', mimeType: 'image/png', buffer: picture.body })
+         await o.page.waitForSelector('#read:not([hidden])', { timeout: WAIT }); const got = await o.page.textContent('#read-text'); await o.context.close(); return got
+@@ -390,7 +390,7 @@ describe('hand on: what a tool made goes on, and the tools still reach no server
+         assert.equal(await page.locator('#tool-words, #tool-told').count(), 0, 'no words'); assert.ok(await page.isChecked('input[name=tool-who][value=open]')); assert.match(await page.innerText('body'), SAYS_PICTURE)
+         const picture = await saved(page, () => page.click('#save-tool-card')); assert.equal(picture.name, file)
+         assert.deepEqual(v.sent.slice(before).filter(r => !ours(r)), [], 'only our own code was fetched; nothing left the page'); assert.ok(!v.sent.some(r => /^(POST|PUT)/.test(r)))
+-        assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused', 'the policy still refuses every connection')
++        v.refuses = /\/icon/; assert.equal(await page.evaluate(() => fetch('/icon').then(() => 'sent', () => 'refused')), 'refused', 'the policy still refuses every connection')
+         assert.equal(await opens(picture), made, 'it opens on another device, with nothing more')
+         await page.click('#another'); const next = await text(page, 'made'); assert.notEqual(next, made); await page.waitForSelector('#tool-card[data-state=ready]', { timeout: WAIT })
+         const leaves = () => page.evaluate(() => !dispatchEvent(new Event('beforeunload', { cancelable: true })))
+diff --git a/tests/test_twin.mjs b/tests/test_twin.mjs
+index 4b2dccbea..f03804d5c 100644
+--- a/tests/test_twin.mjs
++++ b/tests/test_twin.mjs
+@@ -68,7 +68,7 @@ describe('the trial copy of Send', () => {
+         await wrong('offline'); await page.locator('#via-transfer').click(); await page.click('#go'); await says(page, '#progress', /No connection to the server/); v.quiet(); await v.context.close()
+     })
+     test('nothing gets past it: the policy refuses what does not go through the door; and "Empty it" leaves nothing', async () => {
+-        const v = await visitor(), { page } = v; await page.goto(at + '/send/'); await page.waitForLoadState('networkidle')
++        const v = await visitor({ refuses: /api\/info\/health/ }), { page } = v; await page.goto(at + '/send/'); await page.waitForLoadState('networkidle')
+         const tried = await page.evaluate(async () => { const f = document.createElement('iframe'); document.body.append(f); const plain = f.contentWindow.fetch; return { real: await plain('https://send.sgraph.ai/api/info/health').then(() => 'sent', () => 'refused'), door: await fetch('https://example.com/').then(() => 'sent', e => e.message) } })
+         assert.deepEqual(tried, { real: 'refused', door: 'Failed to fetch' }); await page.evaluate(() => localStorage.setItem('send.twin.v1/x', '1')); await Promise.all([page.waitForURL(at + '/'), page.click('[data-twin-empty]')]); await page.waitForLoadState('networkidle')
+         assert.deepEqual(await page.evaluate(() => Object.keys(localStorage).filter(k => /twin\.v1|simulation/.test(k))), []); await v.context.close()
+diff --git a/tests/test_viewers.mjs b/tests/test_viewers.mjs
+index 72993d255..73efd1f20 100644
+--- a/tests/test_viewers.mjs
++++ b/tests/test_viewers.mjs
+@@ -6,7 +6,7 @@ import test, { after, before } from 'node:test'
+ import assert from 'node:assert/strict'
+ import { execFileSync } from 'node:child_process'
+ import { crc32, deflateRawSync } from 'node:zlib'
+-import { start, end, visitor, says, send, api, origin, go, look, saved, WAIT } from './browser.mjs'
++import { start, end, visitor, says, send, api, origin, go, look, saved, noteBlobs, held, WAIT } from './browser.mjs'
+ import { parts } from './stop.mjs'
+ 
+ const { run: part } = parts('media', 'back', 'zip', 'bomb', 'gallery', 'writer', 'markdown', 'table', 'svg', 'looks')
+@@ -76,7 +76,7 @@ const EVIL = '<script>window.ran = 1</script><img src=x onerror="window.ran = 1"
+ 
+ if (part('media')) {
+     test('a movie and a sound are in the player of the browser, known by their first bytes, and nothing plays by itself', async () => {
+-        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, webm = await record(page, VIDEO[0]), mp4 = await record(page, VIDEO[1]), m4a = brand(await record(page, 'audio/mp4;codecs=opus', { picture: false }), 'M4A ')
++        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, noted = await noteBlobs(v), webm = await record(page, VIDEO[0]), mp4 = await record(page, VIDEO[1]), m4a = brand(await record(page, 'audio/mp4;codecs=opus', { picture: false }), 'M4A ')
+         for (const [bytes, name, tag, kind, type] of [[webm, 'clip.webm', 'video', 'WebM movie', 'video/webm'], [mp4, 'clip.mp4', 'video', 'MP4 movie', 'video/mp4'], [brand(mp4, 'qt  '), 'IMG 0001.MOV', 'video', 'MOV movie', 'video/quicktime'], [webm, 'no ending', 'video', 'WebM movie', 'video/webm'],
+             [m4a, 'memo.m4a', 'audio', 'M4A sound', 'audio/mp4'], [mp3, 'song.mp3', 'audio', 'MP3 sound', 'audio/mpeg'], [wav(), 'bell.wav', 'audio', 'WAV sound', 'audio/wav'], [ogg(), 'talk.ogg', 'audio', 'OGG sound', 'audio/ogg']]) {
+             await open(page, bytes, name); const at = `#open-box ${tag}`; await page.waitForSelector(at, { timeout: 5000 }).catch(() => assert.fail(`${name}: no player`))
+@@ -85,8 +85,8 @@ if (part('media')) {
+             assert.match(await page.innerText('#got'), new RegExp(`\\s${kind}, `)); assert.equal(await page.locator('#lies').count(), 0, name)
+             await page.$eval(at, x => { x.muted = true; return x.play() }); await page.waitForFunction(at => document.querySelector(at).currentTime > 0, at, { timeout: 5000 })          // and it plays when the person wants it
+             assert.ok((await saved(page, () => page.click('#save-file'))).body.equals(bytes))
+-            const gone = page.evaluate(([at, url]) => { window.kept = document.querySelector(at); location.hash = '#aaaaaaaaaaaa'; return url }, [at, is.src]); await gone; await page.waitForSelector('#key', { state: 'attached' })
+-            assert.deepEqual(await page.evaluate(async url => [window.kept.paused, window.kept.hasAttribute('src'), await fetch(url).then(() => 'there', () => 'gone')], is.src), [true, false, 'gone'], 'it stops, and its address is given back'); v.faults.length = 0
++            assert.deepEqual(await held(page, [is.src]), ['there'], name); const gone = page.evaluate(([at, url]) => { window.kept = document.querySelector(at); location.hash = '#aaaaaaaaaaaa'; return url }, [at, is.src]); await gone; await page.waitForSelector('#key', { state: 'attached' })
++            assert.deepEqual([...await page.evaluate(() => [window.kept.paused, window.kept.hasAttribute('src')]), ...await held(page, [is.src])], [true, false, 'gone'], 'it stops, and its address is given back'); v.faults.length = 0
+         }
+         await v.context.close()
+     })
+@@ -134,7 +134,7 @@ if (part('back')) {
+ }
+ if (part('zip')) {
+     test('a zip is a list with its folders; a press shows one file as if it had come alone, and there is a way back; Save all saves the zip', async () => {
+-        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, long = 'made-up words\n'.repeat(4000)
++        const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, noted = await noteBlobs(v), long = 'made-up words\n'.repeat(4000)
+         const bytes = zip([{ name: 'read me.txt', data: 'Hello Maren' }, { name: 'Plans/', data: '' }, { name: 'Plans/list.txt', data: long, deflate: true }, { name: 'Plans/Boat/bell.wav', data: wav(), deflate: true }, { name: 'Plans/Boat/dot.gif', data: GIF }, { name: 'page.html', data: EVIL }, { name: 'inner.zip', data: zip([{ name: 'x.txt', data: 'x' }]) }, { name: 'letter.docx', data: 'PK\x03\x04' }, { name: 'none.txt' }], { comment: 'made up' })
+         await open(page, bytes, 'plans.zip'); assert.match(await page.innerText('#got'), /plans\.zip\s+ZIP file with 8 files, /); assert.equal(await page.innerText('#save-file'), 'Save all'); assert.equal(await page.evaluate(() => document.activeElement.id), 'link-title')
+         assert.deepEqual(await listed(page), [['inner.zip', `${zip([{ name: 'x.txt', data: 'x' }]).length} B`], ['letter.docx', '4 B'], ['none.txt', '0 B'], ['page.html', `${EVIL.length} B`], ['read me.txt', '11 B'], ['list.txt', '54.7 KB'], ['bell.wav', '7.9 KB'], ['dot.gif', '43 B']])
+@@ -143,7 +143,7 @@ if (part('zip')) {
+         const back = async (name, how = () => page.click('#zip-back')) => { await how(); await filesAgain(page); assert.ok(await page.isVisible('#save-file')); assert.equal(await page.evaluate(() => document.activeElement.querySelector('strong').textContent), name); assert.equal(await page.locator('#zip-stage > *').count(), 0) }
+         assert.match(await show('read me.txt'), /Hello Maren[^]*The sender wrote this text[^]*Text, 11 B/); await back('read me.txt'); assert.match(await show('list.txt'), /made-up words[^]*only the beginning/); assert.equal(await page.innerText('#zip-name'), 'Plans/list.txt')
+         const got = await saved(page, () => page.click('#zip-save')); assert.equal(got.name, 'list.txt'); assert.equal(got.body.toString(), long); await says(page, '#zip-says', /^Saved as list\.txt/); await back('list.txt', () => page.keyboard.press('Escape'))
+-        await show('bell.wav'); assert.equal(await page.locator('#zip-stage audio').count(), 1); const sound = await page.$eval('#zip-stage audio', x => { window.kept = x; return x.src }); await back('bell.wav'); assert.deepEqual(await page.evaluate(async url => [window.kept.paused, await fetch(url).then(() => 'there', () => 'gone')], sound), [true, 'gone'])
++        await show('bell.wav'); assert.equal(await page.locator('#zip-stage audio').count(), 1); const sound = await page.$eval('#zip-stage audio', x => { window.kept = x; return x.src }); assert.deepEqual(await held(page, [sound]), ['there']); await back('bell.wav'); assert.deepEqual([await page.evaluate(() => window.kept.paused), ...await held(page, [sound])], [true, 'gone'])
+         v.faults.length = 0; await show('dot.gif'); assert.equal(await page.locator('#zip-stage img.file-picture').count(), 1); await back('dot.gif')
+         await show('page.html'); assert.equal(await page.$eval('#file-text', x => x.textContent), EVIL); assert.equal(await page.evaluate(() => window.ran), undefined); await back('page.html')
+         assert.match(await show('inner.zip'), /ZIP file, [^]*We do not show this kind here/); assert.equal(await page.locator('.zip').count(), 1); assert.equal(await page.locator('.zip-files').count(), 3, 'a zip in a zip is no second list'); await back('inner.zip')
+@@ -266,20 +266,20 @@ if (part('gallery')) {
+         await look(page, 'gallery-same-names'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('the gallery comes first when half of the files are pictures: a card for every file; one press opens it, and buttons, arrow keys and a finger go on through all of them', async () => {
+-        const v = await visitor({ viewport: { width: 390, height: 844 }, hasTouch: true }), { page } = v, all = await photos(page, 5), bytes = zip([...all.map((data, i) => ({ name: `Beach/${[10, 2, 1, 3, 4][i]}.jpg`, data })), { name: 'read me.txt', data: 'words' }, { name: 'Beach/liar.png', data: EVIL }, { name: 'Beach/broken.jpg', data: all[0], crc: 1 }]); await open(page, bytes, 'beach.zip')
++        const v = await visitor({ viewport: { width: 390, height: 844 }, hasTouch: true }), { page } = v, noted = await noteBlobs(v), all = await photos(page, 5), bytes = zip([...all.map((data, i) => ({ name: `Beach/${[10, 2, 1, 3, 4][i]}.jpg`, data })), { name: 'read me.txt', data: 'words' }, { name: 'Beach/liar.png', data: EVIL }, { name: 'Beach/broken.jpg', data: all[0], crc: 1 }]); await open(page, bytes, 'beach.zip')
+         assert.deepEqual(await tiles(page).evaluateAll(all => all.map(b => b.getAttribute('aria-label'))), ['read me.txt', '1.jpg', '2.jpg', '3.jpg', '4.jpg', '10.jpg', 'broken.jpg', 'liar.png']); assert.ok(await page.isHidden('#zip-files')); assert.equal(await page.innerText('#zip-other'), 'See the list')
+         await page.waitForFunction(() => document.querySelectorAll('.zip-tile img').length === 5 && document.querySelector('.zip-words')?.textContent === 'words', null, { timeout: WAIT }); assert.equal(await page.locator('.zip-card:not(.zip-card--picture):not(.zip-card--words) .zip-sign').allInnerTexts().then(x => x.join()), 'JPG,PNG', 'a damaged one and a liar keep their sign'); assert.equal(await page.evaluate(() => window.ran), undefined)
+         assert.ok(await page.$$eval('.zip-tile img', all => all.every(i => i.src.startsWith('blob:') && i.naturalWidth === 320 && i.naturalHeight === 320)))
+         const large = async n => { await page.waitForFunction(n => document.querySelector('#zip-name').textContent === `Beach/${n}`, n, { timeout: WAIT }); return page.$eval('#zip-stage img.file-picture', i => [i.naturalWidth, i.alt]) }, focus = () => page.evaluate(() => document.activeElement.id)
+         await tiles(page).nth(2).focus(); await page.keyboard.press('Enter'); assert.deepEqual(await large('2.jpg'), [1200, 'The picture 2.jpg']); assert.equal(await focus(), 'zip-name'); assert.equal(await page.textContent('#zip-place'), '2.jpg, file 3 of 8')
+-        const first = await page.$eval('#zip-stage img', i => i.src); await page.keyboard.press('ArrowRight'); await large('3.jpg'); assert.equal(await page.evaluate(u => fetch(u).then(() => 'there', () => 'gone'), first), 'gone'); await page.keyboard.press('ArrowLeft'); await large('2.jpg'); await page.focus('#zip-next'); await page.keyboard.press('Enter'); await large('3.jpg'); assert.equal(await focus(), 'zip-next'); await page.click('#zip-before'); await large('2.jpg')
++        const first = await page.$eval('#zip-stage img', i => i.src); assert.deepEqual(await held(page, [first]), ['there']); await page.keyboard.press('ArrowRight'); await large('3.jpg'); assert.deepEqual(await held(page, [first]), ['gone']); await page.keyboard.press('ArrowLeft'); await large('2.jpg'); await page.focus('#zip-next'); await page.keyboard.press('Enter'); await large('3.jpg'); assert.equal(await focus(), 'zip-next'); await page.click('#zip-before'); await large('2.jpg')
+         await page.click('#zip-next'); await page.click('#zip-next'); await page.click('#zip-next'); await large('10.jpg')          // faster than the pictures come: none is counted twice or left out
+         const swipe = (dx, dy = 0) => page.evaluate(([dx, dy]) => { const at = document.querySelector('#zip-stage img, #zip-stage pre'), to = (type, x, y) => { const t = new Touch({ identifier: 1, target: at, clientX: x, clientY: y }); at.dispatchEvent(new TouchEvent(type, { bubbles: true, touches: type === 'touchend' ? [] : [t], changedTouches: [t] })) }; to('touchstart', 200, 300); to('touchend', 200 + dx, 300 + dy) }, [dx, dy])
+         await swipe(90); await large('4.jpg'); await swipe(-90); await large('10.jpg'); await swipe(-20); await swipe(-60, 90); await page.waitForTimeout(300); await large('10.jpg')
+         assert.ok((await saved(page, () => page.click('#zip-save'))).body.equals(all[0])); await page.keyboard.press('ArrowRight'); await page.waitForSelector('#zip-why', { timeout: WAIT }); assert.match(await page.innerText('#zip-why'), /damaged/); await page.keyboard.press('ArrowRight'); await page.waitForSelector('#file-text', { timeout: WAIT }); assert.match(await page.innerText('#zip-lies'), /not a picture/); await page.click('#zip-next'); await page.waitForFunction(() => document.querySelector('#zip-name').textContent === 'read me.txt', null, { timeout: WAIT }); await page.click('#zip-next'); await large('1.jpg')
+         await page.keyboard.press('Escape'); await filesAgain(page); assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), '1.jpg'); assert.equal(await page.innerText('#save-file'), 'Save all'); assert.ok((await saved(page, () => page.click('#save-file'))).body.equals(bytes))
+         await page.focus('#zip-other'); await page.keyboard.press('Enter'); assert.ok(await page.isVisible('#zip-files')); assert.equal((await listed(page)).length, 8); assert.equal(await focus(), 'zip-other'); await press(page, '1.jpg'); assert.ok(await page.isHidden('.zip-around')); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(200); await large('1.jpg'); assert.equal(await page.getAttribute('#zip-back', 'aria-label'), 'Back to the list')
+-        const small = await page.$$eval('.zip-tile img', all => all.map(i => i.src)); v.faults.length = 0; await page.evaluate(() => { location.hash = '#aaaaaaaaaaaa' }); await page.waitForSelector('#key', { state: 'attached' }); assert.deepEqual(await page.evaluate(all => Promise.all(all.map(u => fetch(u).then(() => 'there', () => 'gone'))), small), Array(5).fill('gone'))
++        const small = await page.$$eval('.zip-tile img', all => all.map(i => i.src)); assert.deepEqual(await held(page, small), Array(5).fill('there')); v.faults.length = 0; await page.evaluate(() => { location.hash = '#aaaaaaaaaaaa' }); await page.waitForSelector('#key', { state: 'attached' }); assert.deepEqual(await held(page, small), Array(5).fill('gone'))
+         await v.context.close()
+     })
+     test('with fewer pictures the list comes first, and nothing is unpacked for a card until somebody asks for the gallery', async () => {
+@@ -395,7 +395,7 @@ if (part('markdown')) {
+         assert.deepEqual(tricks, [' (it goes to https://evil.test/)', ' (evil.test)', ' (evil.test)', ' (it goes to https://evil.test/)'], 'the same host, and not only a part of it')
+         const many = await page.evaluate(async () => { const { page: make } = await import('/assets/app/markdown.js'); let asked = 0; const el = await make(Array.from({ length: 300 }, (_, i) => `![p](${i}.png)`).join('\n\n'), { path: 'a.md', picture: async p => { asked++; if (p === '3.png') throw new Error('made up'); return null } }); return [asked, el.querySelectorAll('.md-picture-missing').length] })
+         const round = await page.evaluate(async () => { const { page: make } = await import('/assets/app/markdown.js'), hosts = async t => [...(await make(t)).querySelectorAll('.md-host')].map(e => e.textContent), el = await make('[look \u202ehere](https://moc.example/) \u2067x'); let asked = 0; const same = await make('![a](p.png)\n\n'.repeat(80), { path: 'a.md', picture: async () => { asked++; return new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]) } }); return { turned: /[\u202a-\u202e\u2066-\u2069]/.test(el.textContent), mail: await hosts('[m](mailto:a@b.example?cc=c@d.example)'), ours: await hosts(`[o](${location.origin.replace('http:', 'https:')}/open/#abc)`), asked, shown: same.querySelectorAll('.md-picture').length, sources: new Set([...same.querySelectorAll('.md-picture')].map(i => i.src)).size } })
+-        assert.equal(round.turned, false, 'no sign that turns the letters round'); assert.deepEqual(round.mail, [' (a@b.example?cc=c@d.example)']); assert.match(round.ours[0], /^ \(a link to Send: 127\.0\.0\.1:\d+\/open\/#abc\)$/); assert.deepEqual([round.asked, round.shown, round.sources], [1, 80, 1], 'a picture that is named 80 times is unpacked once')
++        assert.equal(round.turned, false, 'no sign that turns the letters round'); assert.deepEqual(round.mail, [' (a@b.example?cc=c@d.example)']); assert.match(round.ours[0], /^ \(a link to Send: localhost:\d+\/open\/#abc\)$/); assert.deepEqual([round.asked, round.shown, round.sources], [1, 80, 1], 'a picture that is named 80 times is unpacked once')
+         assert.deepEqual(many, [100, 300], 'at most 100 pictures are looked for, and one that fails stays its words')
+         assert.match(html, />bank<\/a><bdi class="md-host" dir="ltr"> \(xn--bnk-[a-z0-9]+\.example\)<\/bdi>/, 'a look-alike letter shows as ASCII')
+         for (const dead of ['plain', 'js', 'data', 'up', 'root']) assert.match(html, new RegExp(`<span class="md-dead"[^>]*>${dead}</span>`), dead)
+@@ -552,7 +552,7 @@ if (part('svg')) {
+         assert.deepEqual(await page.evaluate(() => [window.svgs.length, window.svgs.every(u => window.freed.has(u))]), [1, true], 'one address of the SVG, and it is let go')
+         await page.waitForFunction(() => { const r = s => document.querySelector(s).getBoundingClientRect(), b = r('#svg-as-text'); return b.top - r('#file-svg-frame .md-from').bottom >= 8 && r('#file-svg').top - b.bottom >= 8 }, null, { timeout: 5000 })          // room above and below the button (#467)
+         await page.click('#svg-as-text'); assert.ok(await page.isVisible('#file-text')); assert.equal((await saved(page, () => page.click('#save-file'))).body.toString(), text)
+-        assert.deepEqual(v.sent.filter(r => !/^\w+ (http:\/\/127\.0\.0\.1:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:|data:)/.test(r) && !r.includes(api.base)).map(r => r.slice(0, 80)), [], 'only our own page, code and server'); assert.ok(!v.sent.some(r => /example\.org/.test(r)), 'nothing of the drawing leaves the page')
++        assert.deepEqual(v.sent.filter(r => !/^\w+ (http:\/\/localhost:\d+\/|https:\/\/api\.send\.sgit\.ai\/|blob:|data:)/.test(r) && !r.includes(api.base)).map(r => r.slice(0, 80)), [], 'only our own page, code and server'); assert.ok(!v.sent.some(r => /example\.org/.test(r)), 'nothing of the drawing leaves the page')
+         await look(page, 'svg-drawing')
+         const utf16 = Buffer.concat([Buffer.from([0xff, 0xfe]), Buffer.from(text, 'utf16le')]), svgz = (await import('node:zlib')).gzipSync(Buffer.from(text))
+         for (const [bytes, name] of [[utf16, 'wide.svg'], [svgz, 'packed.svgz']]) { await open(page, bytes, name); assert.equal(await page.locator('#file-svg').count(), 0, name) }
+diff --git a/tools/serve.mjs b/tools/serve.mjs
+index 4d477c2d1..f4e4cd56e 100644
+--- a/tools/serve.mjs
++++ b/tools/serve.mjs
+@@ -9,23 +9,25 @@ import path from 'node:path'
+ import { readFile } from 'node:fs/promises'
+ 
+ const HERE = 'http://127.0.0.1:* http://localhost:*'
++/** For the tests: the pages are at http://localhost:<port>, and every server that a test pretends is at http://127.0.0.1. So a page of the tests can ask its servers, and not its own site, exactly as at send.sgit.ai. */
++export const SERVERS = 'http://127.0.0.1:* http://localhost:8787'
+ export const TYPES = { '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.json': 'application/json', '.jpg': 'image/jpeg', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml' }
+ 
+ /** The page with this machine allowed, where the page may talk to a server at all. Everything else in its policy stays.
+  *  A copy of the API here can take the place of the pinned release, so the head does not ask for the release before that is known.
+  *  The home page and its designs name each other's addresses, for the pop-up of the designs: those are here too. */
+-const framesHere = html => html.replace(/frame-src [^;"]*/, rule => rule.replaceAll('https://send.sgit.ai/', 'http://127.0.0.1:*/'))      // the home page has the box that sends and the pop-up of the designs (Issues__Send #385)
+-export const forThisMachine = html => !html.includes('connect-src https:;') ? framesHere(html).replace('connect-src https://www.googleapis.com', `connect-src ${HERE} https://www.googleapis.com`)          // a page that talks to Google alone, /drive/: the pretend Google of the tests
+-    : framesHere(html).replace('connect-src https:;', `connect-src https: ${HERE};`)
+-    .replace(/script-src 'self' (https:\/\/api\.send\.sgit\.ai\/[^ ]+ )?/, found => `${found}${HERE} `)
++const framesHere = (html, here) => html.replace(/frame-src [^;"]*/, rule => rule.replaceAll('https://send.sgit.ai/', here === SERVERS ? 'http://localhost:*/' : 'http://127.0.0.1:*/'))      // the home page has the box that sends and the pop-up of the designs (Issues__Send #385)
++export const forThisMachine = (html, here = HERE) => !html.includes('connect-src https:;') ? framesHere(html, here).replace('connect-src https://www.googleapis.com', `connect-src ${here} https://www.googleapis.com`)          // a page that talks to Google alone, /drive/: the pretend Google of the tests
++    : framesHere(html, here).replace('connect-src https:;', `connect-src https: ${here};`)
++    .replace(/script-src 'self' (https:\/\/api\.send\.sgit\.ai\/[^ ]+ )?/, found => `${found}${here} `)
+     .replace(/<link rel="modulepreload" href="(https:|\/api\/)[^>]*>\n/g, '')
+-    .replace('data-connect="', `data-connect="${HERE} `)
++    .replace('data-connect="', `data-connect="${here} `)
+ 
+-/** The file for an address, as { type, body }, or null. asIs: a page as it is published, without this machine in its policy. */
+-export async function page(www, url, asIs = false) {
++/** The file for an address, as { type, body }, or null. asIs: a page as it is published, without this machine in its policy; in the tests the address of our own site is the one that it has there, or a page could not show another page of ours, which it can at send.sgit.ai. */
++export async function page(www, url, asIs = false, here = HERE) {
+     const file = path.join(www, decodeURIComponent(url.split('?')[0]).replace(/\/$/, '/index.html'))
+     if (!file.startsWith(www + path.sep)) return null
+-    try { const body = await readFile(file), ext = path.extname(file); return { type: TYPES[ext] ?? 'application/octet-stream', body: ext === '.html' && !asIs ? forThisMachine(String(body)) : body } } catch { return null }
++    try { const body = await readFile(file), ext = path.extname(file); return { type: TYPES[ext] ?? 'application/octet-stream', body: ext !== '.html' ? body : !asIs ? forThisMachine(String(body), here) : here === SERVERS ? framesHere(String(body), here) : body } } catch { return null }
+ }
+ 
+ if (process.argv[1] === import.meta.filename) {
+diff --git a/website/assets/secret/given.mjs b/website/assets/secret/given.mjs
+index bd3590bf2..228d638f7 100644
+--- a/website/assets/secret/given.mjs
++++ b/website/assets/secret/given.mjs
+@@ -2,7 +2,7 @@
+  * address out of it, of a picture that is whole in it or is ours. No other server is asked, and it stops at the next < and after 4,096 letters. */
+ export const easy = t => new Set(t.toLowerCase().split(' ')).size < 5 && !(t.length >= 16 && new Set(t).size >= 10)
+ export const OWN = 'application/x-send-encrypted'
+-const ADDRESS = /<img\b[^<>]{0,4096}?\ssrc\s{0,9}=\s{0,9}["']?(data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/]+=*|(?:blob:|https:\/\/|http:\/\/1)[\w:/.-]+)(?=["'\s>])/gi
++const ADDRESS = /<img\b[^<>]{0,4096}?\ssrc\s{0,9}=\s{0,9}["']?(data:image\/(?:png|jpeg|webp|gif);base64,[A-Za-z0-9+/]+=*|(?:blob:|https:\/\/|http:\/\/(?:1|localhost))[\w:/.-]+)(?=["'\s>])/gi
+ const MOST = 56e6          // letters: 40 MB as base64
+ 
+ /** While it is dragged a page sees only the kinds. field: a box for text. */
+-- 
+2.43.0
+
