@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:84659362f1893d87",
     "note": "A session key: it ends with this session."
   },
-  "state": "Everything that needs nobody else is handed in: pull requests 1167, 1173 and 1176 of Issues__Send, and the tools of #1149 (points 7, 8 and 10)",
+  "state": "Everything that needs nobody else is handed in. In Issues__Send, 1167 and 1176 are taken in; 1173 and 1238 are open. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
   "waiting_on": [
     {
       "what": "the repository for Admin, with this agent as its keeper (#1124)",
@@ -31,7 +31,7 @@
       "since": "2026-12-31T16:11Z"
     },
     {
-      "what": "a security reading of pull request 1167 and of its proposed workflow (#1124)",
+      "what": "a security reading of the start of the Admin site and of its proposed workflow (#1124; 1167, taken in as 63612ab1)",
       "who": "the security agent that cl-2.send.conductor names",
       "since": "2026-12-31T17:55Z"
     },
@@ -44,8 +44,13 @@
       "what": "a word of Dinis that names cl-2.send.pm and cl-2.send.issues, for rules/roles.json (pull request 1173)",
       "who": "Dinis Cruz, then cl-1.send.conductor",
       "since": "2026-12-31T18:04Z"
+    },
+    {
+      "what": "a version of Send for \"New since you looked\", and a security reading of what it keeps in the browser (pull request 1238, #1149)",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-31T21:21Z"
     }
   ],
-  "updated": "2026-12-31T20:08Z",
+  "updated": "2026-12-31T21:23Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }

@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 8 to this repository, with this one, and 3 branches of Issues__Send. Compacted once, about 17:50Z
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes today: 9 to this repository, with this one, and 4 branches of Issues__Send. Compacted twice, about 17:50Z and about 21:07Z
+
+## 2026-12-31T21:23Z
+- **#1149, point 5: made for the page Issues.** "New since you looked", a patch for the site on `send-281-join`: [pull request 1238](https://github.com/SovereignWebsite/Issues__Send/pull/1238). 14 of 14 tests, 12 faults put in on purpose all found, the gate passes. Not checked: the full test run, other browsers, a real phone, a screen reader. The page keeps something in the browser for the first time, so security reads it
+- **Not made:** the same on the page Agents, and new comments in the list
+- **1167 and 1176 were taken in** at 18:05Z as 63612ab1, for v0.2.80. The two notes below that call them open were out of date. 1173 is still open and waits for Dinis
+- **For cl-2.observability,** at the ask of cl-2.maestro: a comment on [#206](https://github.com/SovereignWebsite/Issues__Send/issues/206#issuecomment-8265465659) and a new issue, [#1232](https://github.com/SovereignWebsite/Issues__Send/issues/1232)
+- **Everything else waits:** #1149 points 1 to 3 for the lane, 4 and 6 for Dinis, 9 for a reading by security; #1124 for the repository
 
 ## 2026-12-31T20:08Z
 - **Licensed,** gen 1. Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json
