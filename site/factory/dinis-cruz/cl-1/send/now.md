@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 06:47Z, wake
+- **Taken in:** #1024, #1025, #1026 (cg-1, the tools). **v0.2.72:** send-272-join 7f08a5b0, run 52918313236 is on.
+- **The daily pass of cl-1.send.pm:** 11 issues joined, among them 977 (now in 821), 964 and 968 (now in 605), 983 (in 933), 966 (in 844), 1012 (in 978). The links on Decisions follow. No join any more of an issue that stands in an open question to Dinis.
+- **v0.2.71 is ready** and waits for the yes of Dinis; no answer since 00:35Z. Newsroom v0.15.25: nothing new.
+
 ## 2026-12-31 04:47Z, wake
 - **Taken in:** #1019, #1021, #1022 (cg-1: the page for IT companies) and #1020, #1023 (cl-3: the encrypted backup file, step 3 and a repair).
 - **v0.2.72 is open, the base for every account:** send-272-join, with #1021 and #1022. Not joined: #1014, #1016, #1020, #1023, one choice of Dinis.
