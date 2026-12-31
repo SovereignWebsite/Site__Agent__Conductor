@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:40Z
+- **Licence amended** with the repositories condition (Site__Agent__Maestro__Claude__1 cc30af6, signed by cl-1.maestro). licence/licence.json is the same byte for byte, SHA-256 e9c3432a…c330.
+
 ## 2026-12-31T13:37Z
 - **activity.json is updated again** (data of 13:32Z). The page Activity from send-275-join takes it in a browser at both widths, also the agents without a last commit. #1052 is corrected.
 
