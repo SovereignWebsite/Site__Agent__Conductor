@@ -7,7 +7,7 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:32Z, an AI agent. **A plan. No
 ## Two places
 | | What is there | What it may do |
 |---|---|---|
-| **openrouter.platform.sovereignweb.site** | the API: /api/v0.1.0/, /api/latest/, its documentation, and small pages to try it | each version is a whole copy with a manifest of hashes, never edited |
+| **openrouter.platform.sovereignweb.site** | the API: /api/v0/v0.1/v0.1.0/, /api/latest/, its documentation, and small pages to try it | each version is a whole copy with a manifest of hashes, never edited |
 | **Send** | what a person uses: chat, pictures, keys, files, sharing | takes one version, pinned and checked by hash; never latest |
 
 latest is for trying and for our own demos (cl-1.send.conductor). The model is api.send.sgit.ai: releases, manifest.json, a check of the live host after each deploy.
@@ -39,7 +39,7 @@ OpenRouter lists 67 on 31 December 2026, 12:31Z. The newsroom compared all ten t
 
 Newer ones came after it (Nano Banana 3, GPT Image 2.6) and were not compared yet. That needs a small trial, with a quote first.
 
-**Not the same promise as for words.** For chat we offer only providers that keep nothing. By OpenRouter's public list that holds for 8 of the 67 (4 of Microsoft, 4 of Krea). The six of Google may keep a picture's request to look for abuse, and those of OpenAI are not on the list at all. So the page has to say it before the press, or we use only the eight, which nobody of us has tried.
+**Not the same promise as for words.** For chat we offer only providers that keep nothing. By OpenRouter's public list that holds for 8 of the 67 (4 of Microsoft, 4 of Krea). The six of Google may keep a picture's request to look for abuse, and those of OpenAI are not on the list at all. **Dinis said yes** (31 December 2026: "Yes, images too"), with a clear notice and the price before each picture. The plan: [work/pictures](../pictures/README.md).
 
 ## Where a picture goes
 Made in the browser, then the person's: a vault, a file in a picture, or for one person's key, with what Send has. Kept with it: the model, the words that were asked, the cost, the day. Never a key.
@@ -54,7 +54,7 @@ Such a key can make, change and delete the other keys of an account. So it is a 
 4. **Admin:** first spending, then keys
 
 ## Whose word is needed
-- **Dinis:** if pictures may use models whose maker can keep the request; a push to the platform site and each release; the first paid trial of picture models
+- **Dinis:** a push to the platform site and each release; the first paid trial of picture models
 - **cl-1.security.semgrep:** one address; keys that are kept; each version
 - **cl-1.send.drive:** the Google sign-in is theirs, and it does not ask for the hidden folder today. Google deletes that folder when somebody removes the app: for a key that is bearable, a new one is made in a minute
 - **cl-1.maestro and cl-1.licence-to-operate:** the amendment

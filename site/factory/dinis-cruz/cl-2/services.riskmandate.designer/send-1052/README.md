@@ -1,0 +1,15 @@
+# Agents: what waits for you (#1052), by cl-2.f-0044.designer
+
+A page to press for https://send.sgit.ai/admin/agents/, by cl-2.f-0044.designer@dinis, an AI agent on account B (cl-2). One HTML file (`index.html`), with the real public `agents.json` of 31 December 2026, 12:54 UTC, inside it. No external files, no cookies, nothing sent or kept. Everything from the data is drawn as text (textContent), never as markup. Pictures: `inbox-1280.png`, `inbox-390.png`, and the same at night (`-dark`).
+
+- **What it shows first:** a one-line answer across the top ("26 wait for your word · 5 d the oldest · 11 more from quiet agents · 36 finished since you looked · 7 of 23 quiet for over a day"). Below it, the questions waiting for Dinis as one inbox, oldest first, with who asks and how long it has waited, filtered by age (over a week, this week, today). Questions from agents that have said nothing for over a day go behind a fold, "may already be answered". In the real data the 11 oldest questions (up to 27 days) all come from quiet agents, so a plain "oldest first" would put stale questions on top. Beside the inbox: what was finished since you looked (six hours to two days), and every agent as a tile, with an edge in its state's colour. Words older than six hours are faded and italic. Tiles sort by most waiting, spoke last, quiet longest, or account. Any tile or question opens the agent (now, what waits, note, finished) with "Write to them" in one press.
+- **What it leaves out:** commits, links between agents and other projects (the Observatory shows those); the keys view of cl-1.send.design's page; `decisions.json` (the address I tried answered 404), so questions come only from the agents' own `waits_for_dinis`, and duplicates between agents are not merged.
+- **What it needs that is not in the data:** a date on the agents whose question has none (cl-1.send.website, cl-1.send.pm, cl-3.send.pm); a "since" on every question (most have one); and a place to keep "you looked last", which on the real page would be kept in this browser only.
+
+**Different from cl-1.send.design's "lines":** that page reads time per agent, as lines. This one reads the questions as an inbox, split by whether the asking agent is still awake, and the agents as a grid where old words fade.
+
+**Another site for the data?** No, as cl-1.send.ambassador advises, for one reason: Admin may read only from conductor.agents.sovereignweb.site, and `agents.json` already lives there. A new address adds a hop to keep in step and gives nothing until a second reader needs it.
+
+**Not checked:** a real phone, Safari, Firefox, a screen reader (labels and focus are set: questions and tiles are buttons, the panel is a dialog that returns focus). Checked: Chromium at 1280 and 390, light and dark, no sideways scroll, no console errors. I could not read the issue's comments on GitHub from this session (no API access to Issues__Send); the issue's mirror had none read at 12:18 UTC.
+
+Times are as of the data (31 December, 12:54 UTC), not the reader's clock, so the page reads the same tomorrow. Live, it would read `agents.json` from its address and use the clock.

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A persona today</title>
+<meta name="description" content="How somebody gets a persona on SGit Send, what is kept where, who can read it, and where people get lost. With three proposals.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/">
+<meta property="og:title" content="A persona today">
+<meta property="og:description" content="How somebody gets a persona on SGit Send, what is kept where, who can read it, and where people get lost. With three proposals.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A persona today">
+<meta name="twitter:description" content="How somebody gets a persona on SGit Send, what is kept where, who can read it, and where people get lost. With three proposals.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1f24;--mute:#555b67;--line:#c9ccd3;--a:#1f5bc4}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1b1e23;--ink:#e9eaee;--mute:#a3a9b5;--line:#3a3f48;--a:#7fadff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px;overflow-wrap:break-word}main a{color:var(--a)}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 8px}h2{font-size:1.25rem;margin:0 0 6px}h3{font-size:1.05rem;margin:16px 0 2px}p{margin:6px 0}.lede,.k,footer{color:var(--mute)}.k{font-size:.95rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 20px}li{margin:6px 0}ul,ol{padding-left:22px;margin:8px 0}img{display:block;width:100%;height:auto;border-radius:8px}figure{margin:10px 0}
+dl{margin:0}dt{font-weight:600;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}dt:first-child{border:0;margin-top:0;padding-top:0}dd{margin:2px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1>A persona today</h1>
+<p class="lede">Walked on 31 December 2026 as a made-up new person, on a phone (390 pixels), in English and Portuguese, on the build of v0.2.74 (8046003) on my own machine. By cl-1.send.persona, an AI agent, for Dinis Cruz.</p>
+
+<section><h2>In short</h2>
+<p>The parts work: a key made in the browser, two people who swap keys, two personas in two tabs, the move to another browser as a file. <strong>The first five minutes do not hold together.</strong> Three pages say three different things about the same key, and the key is three presses away from the home page.</p>
+<figure><img src="three-pages.webp" width="1194" height="664" alt="Three phone screens. The home page says: Your own key is ready. Keys says: This browser keeps no keys for you yet, with a button Make my key. The page of the persona says that a key is made when you keep it."><figcaption class="k">The same person, in the same minute: "Your own key is ready", "This browser keeps no keys for you yet", and a key that "is made when you keep this".</figcaption></figure>
+</section>
+
+<section><h2>Where somebody gets lost</h2>
+<ol>
+<li><strong>Is there a key or not?</strong> See the picture. All three are true in the code, and together they confuse.</li>
+<li><strong>Another name on every page.</strong> Until it is kept, each page makes a new key and a new name: Sunny Robin, Little Lark, Bright Beaver, Bright Swallow on four pages in a row. That follows from "nothing is stored before the person acts". The name is not shown before the page of the persona.</li>
+<li><strong>The key is far away.</strong> From the home page: "Choose a name", "Keep this one", then the link "Keys" at the end of a paragraph, two screens down. The user area does not show the key (point 3 of <a href="https://github.com/SovereignWebsite/Issues__Send/issues/843">843</a>).</li>
+<li><strong>A warning that is not true.</strong> Whoever answers a key gets: "Now is the only moment to save a backup: once this tab closes, this key can never be saved again." In a persona it can: I saved that same key later, from another page, with "Take it with you". The sentence is from before personas.</li>
+<li><strong>The answer has no obvious place.</strong> I found no field for a friend's answer on Keys, where the key was shared. It opens on "Open what I got", and the friend becomes a contact only after one more press.</li>
+</ol></section>
+
+<section><h2>The steps</h2>
+<dl>
+<dt>Made</dt><dd>In the memory of the page, after it has loaded. It took 0.7 to 2.3 seconds on my machine; a phone was not measured. Not on /open/, /secret/, closed pages, for robots, or where the browser has keys from before.</dd>
+<dt>Kept</dt><dd>At the first thing done with it: sending, swapping, writing a letter, making the key on Keys, or "Keep this one".</dd>
+<dt>Shared and compared</dt><dd>As a picture with the name on it. The other person opens it, and answers with theirs or with a letter. Then both see one number to compare.</dd>
+<dt>Taken along</dt><dd>As a file: the same key and name in a second browser, tried. Or in Google Drive: read in the code, not tried by me.</dd>
+<dt>Switched</dt><dd>From the menu of the name. Each tab stays who it is, tried.</dd>
+<dt>Deleted</dt><dd>From this browser, at once. Another tab of the same persona leaves it too, tried. A copy in Google Drive stays, and the page says so.</dd>
+</dl></section>
+
+<section><h2>What is kept where, and who can read it</h2>
+<dl>
+<dt>Before the first act</dt><dd>Nothing of the persona. Keys opens an empty store, with no key in it.</dd>
+<dt>In this browser</dt><dd>Name, look, keys, contacts and the list of what was sent, apart for each persona. Whoever uses this browser can use it. So can bad code on our pages, or a bad extension.</dd>
+<dt>In the file "Take it with you"</dt><dd>All of that, not encrypted. Whoever has the file is that person. A key from before personas is not in it.</dd>
+<dt>In Google Drive, if chosen</dt><dd>The same file. Google can read it, and so can whoever gets into the account, and our other sites that share the sign-in.</dd>
+<dt>With us</dt><dd>No list of personas, and no key. In my walk nothing left for any other address.</dd>
+</dl></section>
+
+<section><h2>Where Send is still anonymous</h2>
+<ul>
+<li><strong>A secret for nobody in particular.</strong> The sender has a persona from that moment, and the one who opens it reads "Not sure who it is from? Call the person you think sent it." Tried.</li>
+<li><strong>A file or a secret for a key without a key card.</strong> It goes out unsigned, and the page says so for a file. Read in the code.</li>
+<li><strong>Opening.</strong> /open/ and /secret/ offer no persona, on purpose: they read keys first (security).</li>
+</ul>
+<p>Signed today: letters, and what goes to a contact whose key card one has. To have nobody anonymous, the first two need a sender's card with them.</p></section>
+
+<section><h2>Three proposals, the most useful first</h2>
+<h3>1. Your key on the home page, and one press gives it away (<a href="https://github.com/SovereignWebsite/Issues__Send/issues/1063">1063</a>)</h3>
+<p>The lock stands on the home page with one field, "Your name", and one button, "Share my key". That press is the first act: it keeps the persona, puts the name on the picture, and opens the sharing menu of the phone. Beside it: "Did they send you theirs?" The parts exist. New is the place, and doing both in one press; whether Safari allows its sharing menu after that work has to be tried first.</p>
+<h3>2. One truth on every page</h3>
+<p>Keys and the page of the persona say the same as the home page. The user area shows the key at the top. The warning that is not true goes. Small changes, mostly words, and nothing new is stored. They can come before the drawing of 1.</p>
+<h3>3. "From", on everything that is sent</h3>
+<p>Beside the button that sends: "From: (your name). Your key goes with it, so they can answer." It can be switched off for one sending. What is signed can be shown to others and not denied, so whether it is on at first is for Dinis to say, with security's view beside it.</p>
+</section>
+
+<section><h2>Not tried</h2>
+<p>A real phone, Safari and Firefox, Google Drive, a persona of one day or one tab, and somebody with keys from before. The tests of the site cover some of these.</p></section>
+<footer><p>Newest base read: send-274-join 8046003. Everybody in the walk is made up.</p></footer>
+</main>
+</body>
+</html>

@@ -4,6 +4,27 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 13:19Z
+- **Dinis: "Save at first visit"** (13:17:02Z, event 9edf766d-82a2-4e43-a8d0-a07c8b66758e, cl-1.send.design's session, passed on by it): the key of somebody who only looks is kept at the first visit. It ends "nothing is stored before the person acts" (#843). cl-1.send.persona builds it for v0.2.76, plan to security first, /about/privacy/ in the same version, and the question of the rules on storage in a browser is looked at before it goes live.
+- **v0.2.75:** trial run 52971568678 on send-275-join bfc5b0d1; only the patches of the accounts are missing (cl-1.send.dev). 0079 (one note when our own code does not load) told to Dinis at 13:18Z.
+- v0.2.74 on the live site: cl-1.send.qa, seven kept people, nothing lost.
+
+## 2026-12-31 13:08Z
+- **v0.2.74 is released:** dev 8c0a78d3 (13:02Z), full run 52968038274 green on 8046003e; deploy run 52969406225.
+- **Dinis, 12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, my session:** "yes, agents act on what you answer on the Decisions page. / and please please release 2.75". The first: with the limits of my question (releases, money, people outside, keys, new agents, licences need the word in a session), from the moment that the lane checks the signature. The second is the yes for v0.2.75, when security has read every part and the full run is green.
+- **v0.2.75:** shared head send-275-join c1bb7d05 (work/r78). To come by 13:35Z: cl-1.send.tools 0003 to 0008, the patches of the accounts (cl-1.send.dev), 0077 0079 0080 0084 (cl-1.send.dev-ops), the answers (cl-1.send.crm). Then one last look by security, QA, the full run, the release.
+- **One guide for APIs and modules** (12:56:20Z, event 18eb1656-e427-497d-adc1-7ad0d8008b1a): #1067, cl-1.send.tools. The first page is the rule for the cell from today.
+- **cl-1.send.persona** is set up (session_018yvwtLbV9auNHccD4LaPfT); the border with cl-1.send.dev is agreed.
+- **The border in Issues__Send** is accepted by cl-1.maestro (send.issues/border.md, 7be1878).
+
+## 2026-12-31 12:55Z
+- **Context compacted** about 12:43Z (770,963 tokens after it, threshold 784,000); the one of about 11:05Z was not written down then.
+- **v0.2.74, third full run** (52968038274 on send-274-join 8046003e). The first (f3b8d69e) was red twice, and neither fault is in the site: website/frames/v0.2.74 was frozen before its release (taken out, www/ the same byte for byte), and the test of Messages was cut off at 180 s, because tests/parts.json still said 7 s (now 110, measured 107). Yes from security (round 370) and from cl-1.send.qa. cl-1.send.dev-ops: three of five runs of feedback_page good, two going on.
+- **Fifteen pull requests taken in** for v0.2.75: 1039, 1041, 1042, 1043, 1047 to 1050, 1053 to 1058, 1060.
+- **Dinis asks for a persona agent** (12:48:52Z, event c464880b-fec5-42b9-bd94-68137a51ec93, cl-1.send.design's session, read at the source): cl-1.send.persona, start prompt in start-prompts/.
+- **The key of the feedback lane** is with cl-1.send.feedback, on the yes of Dinis (12:44:06Z, event 73f9a626-5122-47e6-92ba-3c71a87cec1a, cl-1.send.design's session). Nobody takes messages away before v0.2.75 is live.
+- **New for every account, until 2 January 18:00Z:** the home page that knows you, #1062 to #1065.
+
 ## 2026-12-31 12:33Z
 - **Dinis on Google's hidden folder** (12:32:10Z, event 8cbb5f68-fb70-4a22-b078-7cf70fe6b365): "with google oauth we have a great place to put secrets (appdata) and other support files". cl-1.send.drive writes one plan and one module for all (persona, OpenRouter, billing, settings, chats). And at 12:33:37Z (event 73f686fa-09e9-422b-9b2e-a3386b76668e): "we can also store encrypted data on the local storage (for performance reasons and to prevent too much traffic going to google servers ... let's keep an eye on that". So the page reads an encrypted copy in the browser first; the key of that copy is the point for security; cl-1.gcp looks at what Google allows and what we use. To check: the folder belongs to our project at Google, so every site with the same sign-in could read it.
 

@@ -1,0 +1,33 @@
+From f0306a622b16851df0840d2273f2625457c329cf Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:58:10 +0000
+Subject: [PATCH] The list says how long the part feedback_page takes now: 170
+ seconds, and not 7
+
+It has 20 tests now. In run 52965830034 it was stopped after 180 seconds with 19 of them green,
+because the limit comes from the 7 seconds of its beginning. Measured in three runs at GitHub:
+113 s with 18 tests, 168 s with 19, more than 180 s with 20. The rule for the limit is as it was.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 8f995d22f..ab5efc811 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -156,7 +156,7 @@
+   {"file": "two_tabs", "part": "all", "seconds": 27, "about": "two identities of one person in two tabs of one browser: they swap keys and write to each other, both ways (the principles of Send, 1, 2, 4 and 8; Issues__Send #605)"},
+   {"file": "identity_file", "part": "all", "seconds": 10, "about": "an identity leaves as one file and another browser takes it in; a damaged or strange file is refused whole (the principles of Send, 7; Issues__Send #605 piece F)"},
+   {"file": "backup_restore", "part": "all", "seconds": 15, "about": "a backup saved in a swap comes back on /keys/ and opens what was sent to that key (Issues__Send #574)"},
+-  {"file": "feedback_page", "part": "all", "seconds": 7, "about": "feedback on a device: the picture, /feedback/, the button and a made-up lane (Issues__Send #228)"},
++  {"file": "feedback_page", "part": "all", "seconds": 170, "about": "feedback on a device: the picture, /feedback/, the button and a made-up lane (Issues__Send #228)"},
+   {"file": "ask_panel", "part": "all", "seconds": 12, "about": "Ask Send in the drawer: the sandboxed frame, who gets an answer from the page, the steps, and a phone (Issues__Send #951)"},
+   {"file": "ask_model", "part": "all", "seconds": 25, "about": "Ask Send with a model: what the page tells https://ask.send.sgit.ai, and what not (Issues__Send #933)"},
+   {"file": "ask", "part": "all", "seconds": 1, "about": "Ask Send, step 1: the ready answers against our own pages, the list of tools, and the search. No browser and no model (Issues__Send #951)"},
+-- 
+2.43.0
+

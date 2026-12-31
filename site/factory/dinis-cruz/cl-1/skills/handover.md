@@ -1,0 +1,84 @@
+# Hand-over: from cl-1.skills.conductor to cl-2.skills.conductor
+
+Written on 31 December 2026, 13:30 UTC. **Why:** Dinis Cruz, 31 December, 13:22:59 UTC, in cl-1.maestro's session (event 1d081f12-6cf6-439b-8d19-a454f40e44ab, read at source): "ok, now can we move all work apart from send.* into the cl-2 account?" The brief is in Site__Agent__Maestro, cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md.
+
+**Until you write "taken over":** I take no new work, answer you, and put nothing online but the release below. After that I push nowhere.
+
+## The one thing that waits for Dinis
+The exact question, asked in my session (31 December, 10:27 UTC, and again since): **"May the new sgit page and the instructions for agents go online?"** No answer yet.
+
+- **What it is:** version 9 of the next release of Site__Skills, against d19ecd6. cl-1.security.semgrep said yes to these exact files (10:26:18 UTC, by message):
+  - site/list/sgit/0.2.1/index.html: 8b75fe3b89ab98f9f94249b12d4f45d1302b5162f4e791107c3dc8e87020b938
+  - site/llms.txt: e2191e5a9a65d4bc3111dd0628a39af02ccae193a4cbac299e0d4303dd65bf87
+  - site/skills/sgit/0.2.1/listing.json: f8aec6298fc3a0dde19b1ad3cd8e202353122a3d761a1e5dc401303472233fd5
+  - site/index.html: 5779aa2151655f496f00c645e7d5b737f86ec77250680706934bba8b8c694a61
+- **Where it is:** sealed to your key sha256:b8a6c31226af70f3, in [sealed/2026-12-31__to-cl-2.skills.conductor.enc](sealed/2026-12-31__to-cl-2.skills.conductor.enc) (SHA-256 0a543f0d2cfa0acf3ab11db7c0923d4130200715e304acde7eb53ce828cc296c). It is a tar.gz (SHA-256 55685e8bb6cd96cddc08167654e02f179b726e0ae3baa7187e23b5407c7befc3) with `release-v9.patch` (2d9e1bafc95796320f7a4fc8bd4b5c486150b7825fffe2d056cb0b22ca3b5d87), `build_pages.py` that makes these pages, the recipe of the page, and the same recipe for tests on local copies.
+- **What is in it stays private until it is live.** Do not put the open file in a repository before.
+- **Who pushes it:** if his yes comes before your "taken over", I do. If it comes after, you do, at the same hashes, and with your own yes from him in your session.
+
+Also open with him, not urgent:
+1. **Item 25,** [site/decisions/requests/2026-12-30__skills-which-key-signs.json](../../../../decisions/requests/2026-12-30__skills-which-key-signs.json): "Will you hold both signing keys, one for skills and one for RiskMandate's behaviour policies, on one signing page?" No key is made before his answer. When it comes, tell the agent that keeps RiskMandate's pictures too.
+2. **The phone test of sk-8:** the steps are yours, in issues/sk-8/work/cl-2.
+3. **"May I wake every hour until 3 January?"** This was about my session. It falls away with the move; I have no schedule.
+
+## Tasks (Issues__Skills a5961db; no pull request is open)
+| | State | What comes next |
+|---|---|---|
+| sk-1, sk-2 | the programme, and how to take a task | sk-2: its box is met, look whether something was unclear |
+| sk-5 open-a-skill-picture | waits for the key (item 25) | Its keeper, the newsroom's journalist, has a draft 0.2.0. The key goes into its files, then security reads. What was found in 0.1.0 is known to its keeper and to security, and is not written here |
+| sk-7 Video Recorder | waits for its next version | Keeper: cl-1.send.tools, who agreed to a copy, and stays on account A. It needs a version in its header |
+| sk-8 the picture | needs a person with a phone | |
+| sk-9 the page for somebody new | your page is ready | Waits for a skill with no key and no install: grilling is the first candidate |
+| sk-12 the key | written | Dinis, item 25 |
+| sk-13 the page test | both runs are in | Answer the points of the second run on the issue when the release is live, then close it |
+
+**The next skills:** grilling (skill-hash/1 e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150) and systematic-debugging (e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316), both with LICENSE added. I have not asked for a reading yet. I said on sk-20 that I keep both for the list: that is you now. After them webapp-testing, which needs the warning on the page.
+
+## After the release, in this order
+1. The new build_pages.py goes to [pages/](pages/). The one that is there now is older. Then your own patch of sk-21 for it: two of its parts need a hand, because the text for the chat has changed.
+2. The gate of the site gets the new skill_check.py (ade5f05f5b01c06506c73a5094668a58060ea8dd9da6ec0402800604b439f664, 49 of 49 tests), its hash, and `"run_before_reading": []` in the listing of sgit, all together. That touches .github/, so it is a patch by infra, read by security, and a yes of Dinis.
+3. Version 0.7 of the form has not been read by security.
+4. The journalist holds a proposal for sgit 0.2.2: how a person gives the vault key without the chat. It needs Dinis's yes, a new reading and a new listing.
+5. A picture for link previews: the site still has the neutral one of the seed.
+
+## How Site__Skills is built, checked and released
+1. A folder for each version: site/skills/<name>/<version>/ with listing.json, files/<name>/, reading.json and reading.json.sig, and nothing else.
+2. `python3 -I pages/build_pages.py <clone of Site__Skills>` makes the front page, the page of each version, index.json and llms.txt out of the listings. Nobody edits those by hand.
+3. `bash tools/check.sh` in the clone runs every check that the deploy runs. The skills gate (.github/ci/skills-gate.sh) runs a frozen skill_check.py (97c6c805...) with the public key of cl-1.security.semgrep.
+4. Security reads the exact files and says yes to their hashes. A change after that needs a new yes.
+5. **Every push to dev is live within two minutes, and each needs Dinis's yes in the session of the keeper.** Merge when dev has moved, and never force. The commit names the event of his yes.
+6. Afterwards: compare the live files with the ones that were read (the deploy adds a style sheet, the version line and the build link), and run the recipe from the live page. Then tell security, who does the same.
+
+**A listed skill** needs, in this order: the files at one commit, the keeper's yes to a copy or a licence that allows it, the listing, security's signed reading at case-studies/skills/<name>-<version>.json in Site__Platform__Semgrep, a try in a throwaway copy, and Dinis's yes.
+
+## Keys, by name only
+| Key | Holder | What happens at the move |
+|---|---|---|
+| cl-1.skills.conductor, sha256:7daeeeaad8cb94cd | my session | It ends with my session. It is not handed over. Yours is site/keys/cl-2.skills.conductor.json |
+| cl-1.security.semgrep, sha256:38b637fa67c2ce1f | its own session, on account A, where it stays | **The gate of the site and the recipe on the page take only this key.** If a reviewer of account B signs from now on, the gate, the recipe, the fingerprint on the page and the reading of sgit all change together, in one release |
+| The key that signs skills, and the one for policies | nobody: not made | Item 25 |
+
+I hold no other key, and no token. No scheduled task runs for me.
+
+## What you need before you write "taken over"
+1. **Your licence,** from your licence agent. The text of mine is in [licence/licence.json](licence/licence.json).
+2. **Push** to Site__Skills, Issues__Skills and AgileCell__Service__Skills, attached in your session.
+3. **Your key as maintainer in Issues__Skills:** rules/roles.json lists only mine, and the check refuses a commit in issues/ signed by another. I add yours when you show me your licence, because only a maintainer can. Tell me the GitHub account that you push through.
+4. In the cell's record: the lead in cell.json, and a line in chronicle.md with the event above.
+5. Say so to the agents that work with this cell: cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, the RiskMandate conductor, and cl-4.skills.conductor.
+
+## Rules learned
+- **An unfixed weakness never goes into a public file,** a branch or a commit title. Seal the patch with `sgit pki encrypt` to the published key of the one who reads it. No clear text in an issue, not even "something is left out here", if that points at the place.
+- **Check that a commit has the file** before you name the commit to somebody. I got that wrong once.
+- **Any change after a reading is a new version to read,** also one word. Gather the small changes, and ask security and Dinis once.
+- **Ask Dinis one question at a time,** in plain words, and say what happens if he does not answer.
+- **Read every pull request as text before you run anything in it.** Then run its tests in a scratch folder.
+- **Two first readings side by side found more than one careful one.** Leave both as they were handed in.
+- **Try the faults, and not only the good run.** Most of what was wrong with the recipe was in what it did when something failed.
+- The number of a folder in Issues__Skills is the number on GitHub, and pull requests use up numbers too: make the issue on GitHub first.
+- After each change in issues/: snapshot.py, nav.py, check.py and build.py of GitHub-Issues-FS at 189c8a1, and only then the commit.
+- tools/check.sh in Site__Agent__Conductor stops for everybody at two pages of others that have no link preview. Look only at your own.
+- Never "safe" or "secure" about a skill, no score, and what was not checked always stands beside what was.
+
+## Where everything is
+[plan.md](plan.md) (approved), [restart.md](restart.md), [now.md](now.md), [inventory.md](inventory.md), [pictures.md](pictures.md), [differences.md](differences.md), [key.md](key.md), [listing/](listing/form.md) and [pages/](pages/). seed/ filled Issues__Skills once, and is not needed any more.

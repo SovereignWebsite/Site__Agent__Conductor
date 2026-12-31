@@ -4,12 +4,14 @@
 Use: python3 push_issues.py <clone of Issues__Send> <clone of GitHub-Issues-FS>            checks HEAD, and pushes nothing
      python3 push_issues.py <clone> <tools> --push                                          the same, then pushes exactly that commit to dev and waits for the site
 
-It refuses when: the commit does not stand on the newest dev; a changed file is not in MINE, or a file is deleted; a commit has no Agent or Account line, or is a merge;
+It refuses when: the commit does not stand on the newest dev; a changed file is not in MINE, or a file is deleted; a commit has no Agent or Account line, or is a merge; a commit that changes rules/ or ontology/ does not say when both READERS have read it;
 one of the checks of the deploy fails, on a clean copy of the commit and with the tools at the commit that the deploy uses; the whole site cannot be built; or dev moved meanwhile."""
 import json, os, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 AGENT, REPO, SITE = "cl-1.send.issues@dinis", "SovereignWebsite/Issues__Send", "https://sovereignwebsite.github.io/Issues__Send/"
-MINE = re.compile(r"^(rules/(?!roles\.json$|exceptions\.json$)|ontology/|library/|data/|skills/|\.github/ISSUE_TEMPLATE/)")
+READ = re.compile(r"^(rules/(?!roles\.json$|exceptions\.json$)|ontology/)")          # only as a proposal that both READERS have read (border.md; cl-1.maestro, 31 December 2026)
+MINE = re.compile(READ.pattern + r"|^\.github/ISSUE_TEMPLATE/|^data/github-issues\.json$")          # in data/ the one file that snapshot.py of the tool writes
+READERS = ("cl-1.send.pm@dinis", "cl-1.send.conductor@dinis")
 def run(*a, cwd=None): return subprocess.run(a, cwd=cwd, capture_output=True, text=True)
 class No(Exception): pass
 def git(at, *a):
@@ -31,6 +33,9 @@ def scope(clone):
         if len(git(clone, "show", "-s", "--format=%P", c).split()) != 1: raise No(f"{c[:8]} is a merge")
         body = git(clone, "show", "-s", "--format=%B", c)
         if not re.search(rf"^Agent: {re.escape(AGENT)}$", body, re.M) or not re.search(r"^Account: \S+$", body, re.M): raise No(f"{c[:8]} has no Agent and Account line of mine")
+        if any(READ.match(f) for f in git(clone, "diff-tree", "--no-commit-id", "--name-only", "--no-renames", "-r", c).split("\n")):
+            missing = [r for r in READERS if not re.search(rf"^Read-by: {re.escape(r)}, \S.*$", body, re.M)]
+            if missing: raise No(f"{c[:8]} changes a rule or a word of the ontology, and does not say when {' and '.join(missing)} read it (Read-by: <name>, <time or link>)")
     return head, dev
 
 def checks(clone, tools, head, dev):

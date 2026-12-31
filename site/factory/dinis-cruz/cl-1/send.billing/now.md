@@ -2,7 +2,28 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
+Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
+
+## 2026-12-31T13:22Z
+- **Security says yes to work/0002** on v0.2.74, by itself, and to a copy of units.json in the build with its SHA-256. The form of the log and 0001 come after v0.2.75.
+- cl-1.observability corrected two ends in the catalogue. Done.
+
+## 2026-12-31T13:20Z
+- **Licensed** (Site__Agent__Maestro__Claude__1 0181a95). Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+- **Dinis, twice in this session** (13:14:30Z, event 5378f633; 13:16:45Z, event 28dd0e8e-c169-4ce0-ac19-762f22231d2a): jobs made of steps, as deep as one likes, charged in full only when they worked; a semantic graph; an admin page; one JSON that the site reads; then to the journalist, for an article. First pass done: use-cases.md, units/, work/tree/, and one job step by step in usage/.
+- cl-1.observability agrees to job.begun and job.finished, apart, never a price. Security decides.
+- **work/0002** takes "Do not count this" off the live page (Dinis, 13:13:07Z). It waits for security and a release.
+
+## 2026-12-31T13:08Z
+- **The meter is the newsroom's, and stays there** (Dinis, passed on by its journalist). My advice for Send: no fork. Send has its own small core already; the log is written so that the newsroom could take it over later. For Dinis, when security has answered.
+
+## 2026-12-31T12:54Z
+- **Dinis** (12:51:52Z, event 5fadb06d-840d-4c01-a70b-59c21c21c0cf): no "Do not count this" on each line; changes, by choice, on an itemised bill, with feedback on an item. Done in the draft (usage/) and in the plan. The live page /use/credit/ still has the button on each line: asked if it goes now or with the new page.
+- Security reads the log plan first, after v0.2.74.
+
+## 2026-12-31T12:50Z
+- **Dinis: "Right direction"** to the page to click (12:49:43Z, event 1c1cc70f). So security reads next: log-form.md, exactly what is kept, with seven points. work/0001 goes with it.
+- Still open with Dinis: opening at £0.00 or not; /usage/; each price. His yes to the direction answers none of them.
 
 ## 2026-12-31T12:37Z
 - The part with Google Drive is on hold, until it is settled whether our sites share the hidden folder (#74). drive-needs.md now keeps a number for the person apart from money that counts.

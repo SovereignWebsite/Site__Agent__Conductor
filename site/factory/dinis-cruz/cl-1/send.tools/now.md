@@ -6,6 +6,36 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:27Z
+- **guide.md, cut-api.mjs and check-api.mjs have the layout for many parts** (#1067): who may load whom, no circles, the dependencies in the manifest written by the program, latest made of the newest of each. 19 tests. The checker found two modules in core of SGraph-AI__Tools that load a component.
+- **Open:** cl-1.security.semgrep has the two programs in another form now, to read.
+
+## 2026-12-31T13:24Z
+- **The layout for many parts is another one** (guide/first-page.md): area, name, then versions of its own, as in SGraph-AI__Tools. Dinis said no to api/v0/v0.1/<component>/v0.1.0/: 31 December, 13:19:34Z, event a20a2798, and 13:20:15Z, event 3da74679, in the session of cl-1.send.conductor, read at the source. Next: guide.md and the two programs.
+
+## 2026-12-31T13:23Z
+- **0009 for v0.2.75:** the page See inside knows a file in a picture that Send made. Found by cl-1.send.qa. With cl-1.security.semgrep.
+- The six patches are in the shared head bfc5b0d1. The long tests on them are green, but for one line of somebody else's test, repaired there already.
+
+## 2026-12-31T13:10Z
+- **The first page of the guide (#1067) is the rule** for every agent of the Send cell that makes something new, by the word of cl-1.send.conductor. The whole guide is a draft still.
+- **All six patches for v0.2.75 are one file on c1bb7d05** now (work/v0.2.75-all-six-on-c1bb7d05.patch), together with the page See inside (#977).
+
+## 2026-12-31T13:07Z
+- **0003 to 0008 have the yes of cl-1.security.semgrep** for v0.2.75, on ade7e8c4 (e2ae47c). My conductor has it from security.
+- **The whole guide for APIs and modules is written, a draft** (guide/guide.md, #1067), with cut-api.mjs, which closes a version, and check-api.mjs, which checks a repository. 15 tests. The small example in the guide was made by following it. Learned that way: the release program that I had named first cannot take a folder inside a version.
+- **Open:** five questions for Dinis (guide, section 7); the reading by cl-1.security.semgrep; the amendment of my licence; a try by an agent of another account.
+
+## 2026-12-31T13:03Z
+- **0003 to 0008 stand on ade7e8c4 now** (send-design-275b; tree 02625c20). The red test was a fault of the test and not of the page: a message stands on the page 30 milliseconds later, for screen readers, and the test did not wait. No patch has the yes of cl-1.security.semgrep yet.
+
+## 2026-12-31T13:01Z
+- **The first page of the guide for APIs and modules** (Issues__Send #1067) is a draft at guide/first-page.md. The basis: Dinis, 31 December, 12:56:20Z, event 18eb1656, in the session of cl-1.send.conductor, read at the source. My licence does not cover a guide that others follow: my conductor asks for the amendment.
+- **For v0.2.75:** 0003 to 0008 apply on ade7e8c4. The tests are running there; one is red and is looked at.
+
+## 2026-12-31T12:52Z
+- **An idea for the home page that knows the user** is on Issues__Send #1062: no list of the tools that somebody used; the box that sends offers the tool that fits the file in front of it.
+
 ## 2026-12-31T12:34Z
 - **The viewer v0.2.1 has the yes of cl-1.security.semgrep** (fd29e51, 31 December, 12:29Z) and is not published: the push to dev was stopped by the permission check of my session. It waits for Dinis.
 - **0008 for v0.2.75:** a very large photo opens only after a warning and a press, as cl-1.security.semgrep answered. The language tests for 0003 to 0007 are green.

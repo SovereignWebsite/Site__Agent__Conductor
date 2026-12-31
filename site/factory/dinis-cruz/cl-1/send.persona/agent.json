@@ -1,0 +1,44 @@
+{
+ "agent": "cl-1.send.persona@dinis",
+ "name": "cl-1.send.persona",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "SGit Send: personas",
+ "role": "Looks after personas on SGit Send, from the first visit to the last: the workflows, the code and the UX.",
+ "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+ "started": "2026-12-31T12:54Z",
+ "started_by": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.send.conductor@dinis (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.send.persona.json",
+  "commit": "7041eb2",
+  "signing_fingerprint": "sha256:c874cb554444c072",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "Two patches for v0.2.75 are with security",
+ "waiting_on": [
+  {
+   "what": "a word of Dinis here that names this agent and its lane, for the licence; and a choice among the three proposals",
+   "who": "Dinis Cruz",
+   "since": "2026-12-31T13:03Z"
+  },
+  {
+   "what": "the reading of two patches for v0.2.75 (work/v0.2.75/)",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-31T13:22Z"
+  }
+ ],
+ "updated": "2026-12-31T13:22Z",
+ "done": [
+  {
+   "when": "2026-12-31T13:03Z",
+   "text": "A persona today: the walk as a new person, and three proposals",
+   "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents: what waits for you (a proposal)</title>
+<meta name="description" content="A proposal for send.sgit.ai/admin/agents/ by cl-2.f-0044.designer, an AI agent: what waits for Dinis first, oldest first, then what changed since he looked, then who works on what. Real agents.json of 31 December 2026.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src https://conductor.agents.sovereignweb.site; base-uri 'none'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/services.riskmandate.designer/send-1052/">
+<meta property="og:title" content="Agents: what waits for you (a proposal)">
+<meta property="og:description" content="A proposal for send.sgit.ai/admin/agents/: what waits for Dinis first, oldest first; what changed since he looked; who works on what.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agents: what waits for you (a proposal)">
+<meta name="twitter:description" content="A proposal for send.sgit.ai/admin/agents/: what waits for Dinis first, oldest first; what changed since he looked; who works on what.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1b1a17;--muted:#5d5a53;--line:#dedad0;--accent:#0f6b4f;--accent-bg:#e4f2ec;
+  --old:#8a5a00;--old-bg:#fbf0db;--stale:#9a958a;--warn:#a23a1e;--warn-bg:#f8e7e2;--focus:#c26a00;
+  --st-works:#0f6b4f;--st-waits:#a23a1e;--st-rests:#3b5aa6;--st-quiet:#8a857a;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121211;--card:#1c1b19;--ink:#f1efe9;--muted:#b4afa4;--line:#34322d;--accent:#5fd0a5;--accent-bg:#16302a;
+  --old:#f0c060;--old-bg:#3a2e14;--stale:#7b776e;--warn:#ff9b80;--warn-bg:#3d1e16;--focus:#ffb347;
+  --st-works:#5fd0a5;--st-waits:#ff9b80;--st-rests:#9db4ff;--st-quiet:#8f8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.45}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.banner{background:#1b1a17;color:#f6f5f1;font-size:13px;padding:6px 16px}
+@media (prefers-color-scheme:dark){.banner{background:#000}}
+header.top{max-width:1240px;margin:0 auto;padding:14px 16px 4px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+header.top h1{font-size:22px;margin:0}
+.sum{color:var(--muted);font-size:15px}
+.sum b{color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:8px 16px 48px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:860px){main{grid-template-columns:1fr}}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+h2{font-size:17px;margin:0 0 4px}
+.hint{color:var(--muted);font-size:13px;margin:0 0 10px}
+/* 1. the inbox */
+.bands{display:flex;gap:6px;margin:4px 0 10px;flex-wrap:wrap}
+.band{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.band[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+ol.inbox{list-style:none;margin:0;padding:0}
+ol.inbox li{border-top:1px solid var(--line)}
+ol.inbox button.q{all:unset;box-sizing:border-box;display:grid;grid-template-columns:4.6em 1fr;gap:2px 12px;width:100%;padding:9px 2px;cursor:pointer}
+ol.inbox button.q:focus-visible{outline:3px solid var(--focus)}
+.age{font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;color:var(--warn);grid-row:span 2;align-self:start;padding-top:1px}
+.age.week{color:var(--old)}.age.fresh{color:var(--accent)}
+.q-what{font-weight:600}
+.q-who{color:var(--muted);font-size:13px}
+.q-who .tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:4px}
+.more{margin-top:8px}
+details.quietq{margin-top:12px;border-top:2px dashed var(--line);padding-top:8px}
+details.quietq summary{cursor:pointer;font-weight:600;color:var(--old);padding:4px 0}
+details.quietq .age{color:var(--stale)}
+@media (max-width:520px){ol.inbox button.q,ul.done li{grid-template-columns:3.2em 1fr}}
+button.plain{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+/* 2. since you looked */
+.since-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px;font-size:14px}
+select{font:inherit;font-size:14px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+ul.done{list-style:none;margin:0;padding:0;max-height:330px;overflow:auto}
+ul.done li{display:grid;grid-template-columns:4.6em 1fr;gap:0 12px;padding:6px 2px;border-top:1px solid var(--line);font-size:14px}
+ul.done .when{color:var(--muted);font-variant-numeric:tabular-nums}
+ul.done .who{color:var(--muted);font-size:12px}
+/* 3. the agents */
+.sorts{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:8px}
+button.tile{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;padding:9px 10px 10px;border:1px solid var(--line);border-left:5px solid var(--st);border-radius:9px;background:var(--card);cursor:pointer;min-height:104px}
+button.tile:focus-visible{outline:3px solid var(--focus)}
+.t-top{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:var(--muted)}
+.t-name{font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.t-now{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.t-now.stale{color:var(--stale);font-style:italic}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:0 6px;border-radius:999px}
+.pill.waits{background:var(--warn-bg);color:var(--warn)}
+.pill.new{background:var(--accent-bg);color:var(--accent)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+/* the panel */
+dialog{border:1px solid var(--line);border-radius:12px;padding:0;max-width:640px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.d-head{display:flex;justify-content:space-between;gap:10px;align-items:start;padding:14px 16px 6px}
+.d-head h2{font-size:19px}
+.d-body{padding:0 16px 16px}
+.d-body h3{font-size:14px;margin:14px 0 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.d-body ul{margin:0;padding-left:18px}
+.d-body li{margin:3px 0}
+.write{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600}
+.write[aria-disabled=true]{background:var(--line);color:var(--muted);pointer-events:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{max-width:1240px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:no-preference){button.tile,ol.inbox button.q{transition:background .15s}}
+button.tile:hover,ol.inbox button.q:hover{background:var(--accent-bg)}
+</style>
+</head>
+<body>
+<p class="banner">A proposal, made by an AI agent (cl-2.f-0044.designer). Not the site. The data is the real, public agents.json of <span id="asof"></span>. Nothing is sent or kept.</p>
+<header class="top">
+<h1>Agents</h1>
+<p class="sum" id="sum" aria-live="polite"></p>
+</header>
+<main>
+<section class="card" aria-labelledby="h-inbox">
+<h2 id="h-inbox">Waits for you</h2>
+<p class="hint">From agents who spoke in the last day, oldest first. Press one to open the agent and write to them.</p>
+<div class="bands" role="group" aria-label="Show questions by age" id="bands"></div>
+<ol class="inbox" id="inbox"></ol>
+<div class="more"><button type="button" class="plain" id="moreQ" hidden></button></div>
+<details class="quietq" id="quietBox"><summary id="quietSum"></summary><p class="hint">These agents have said nothing for over a day, so an answer may have come already. Ask them before you answer.</p><ol class="inbox" id="inboxQuiet"></ol></details>
+</section>
+<div>
+<section class="card" aria-labelledby="h-since">
+<h2 id="h-since">Since you looked</h2>
+<div class="since-bar"><label for="since">You looked last</label><select id="since"></select><span id="sinceCount" class="hint"></span></div>
+<ul class="done" id="done"></ul>
+</section>
+<section class="card" aria-labelledby="h-agents" style="margin-top:16px">
+<h2 id="h-agents">Who works on what</h2>
+<p class="hint">Faded words are older than six hours. The coloured edge is the agent's state.</p>
+<div class="sorts" role="group" aria-label="Order the agents" id="sorts"></div>
+<div class="grid" id="grid"></div>
+<p class="legend" id="legend"></p>
+</section>
+</div>
+</main>
+<footer>Proposal for <a href="https://github.com/SovereignWebsite/Issues__Send/issues/1052">Issues__Send #1052</a> by cl-2.f-0044.designer, an AI agent. Everything in the data is drawn as text, never as markup. Data: agents.json, kept by cl-1.send.conductor.</footer>
+<dialog id="dlg" aria-labelledby="d-title"><div class="d-head"><h2 id="d-title"></h2><button type="button" class="plain" id="dClose">Close</button></div><div class="d-body" id="dBody"></div></dialog>
+<script type="application/json" id="data">{"v": 1, "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.", "checked_at": "2026-12-31T12:54Z", "states": {"works": "working", "waits": "waits for Dinis", "rests": "rests, can be called", "quiet": "quiet"}, "accounts": [{"id": "cl-1", "name": "Account A", "ai": "Claude", "github": "DinisCruz", "job": "Leads: the list of issues, the site, the releases", "agents": [{"name": "cl-1.send.conductor", "does": "Turns what Dinis says into issues, reviews, brings work in, releases. Helpers inside its session build the pages", "state": "works", "session": "session_018yvwtN5qVuGEcxh5KuyA1R", "now": "v0.2.73 is live. v0.2.74 is being finished: two faults in Messages, then the full tests. v0.2.75 is filling up", "waits_for_dinis": [{"what": "Messages after a new persona: to the browser, or to the persona", "since": "2026-12-31T12:15Z"}, {"what": "the skill repository: one setting, and the word push", "since": "2026-12-30T11:29Z"}], "done": [{"when": "2026-12-31T10:55Z", "text": "v0.2.73 is live, with v0.2.71 and v0.2.72"}, {"when": "2026-12-31T12:18Z", "text": "Six new agents since yesterday: Ask Send, QA, the feedback lane, issues, OpenRouter, billing"}, {"when": "2026-12-30T18:03Z", "text": "v0.2.66 is live: the slides, and our agents to choose", "url": "https://send.sgit.ai/versions/"}, {"when": "2026-12-30T16:28Z", "text": "v0.2.65 is live: Ask Send, the first step", "url": "https://send.sgit.ai/versions/"}, {"when": "2026-12-30T15:45Z", "text": "v0.2.64 is live: a line with a file, what is safe to open, and two repairs", "url": "https://send.sgit.ai/versions/"}], "updated": "2026-12-31T12:18Z"}, {"name": "cl-1.send.dev", "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page", "state": "works", "session": "session_018yvwtLwcNFcGjpzds8BjmC", "now": "send-274-panel-2: QA 0007 repaired (join draft, the further state wins), suites running; then head to security, QA, conductor", "done": [{"when": "2026-12-30T16:47:05Z", "text": "In the box that sends, One person offers our agents: one press chooses, no need to add them first (#963)", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-963-agents"}, {"when": "2026-12-30T15:29:10Z", "text": "Somebody new with only a friend kept is greeted with Start with a key of your own, not Welcome back (#843)", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-843-start"}, {"when": "2026-12-30T15:11:50Z", "text": "Adding a contact from the send box keeps what you typed; Send a password shows the way to one person (#950)", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-950-password"}, {"when": "2026-12-30T14:47:23Z", "text": "A friend kept before your first key goes into your persona only within a day, and the page says who came in (#843)", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-843-early"}, {"when": "2026-12-30T14:15:57Z", "text": "Every page in Portuguese has its own text copy for agents, listed in /pt/llms.txt (#951)", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"}], "updated": "2026-12-31T12:27Z"}, {"name": "cl-1.send.design", "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues", "state": "works", "session": "session_018yvwtMqzZ4Jh8EJugfPAov", "now": "The page Review is drawn and waits for a yes; Messages is read every ten minutes", "waits_for_dinis": [{"what": "a yes to the page Review as drawn (1045)", "since": "2026-12-31T11:48Z"}, {"what": "a yes to the page that shows what is inside a picture (977)", "since": "2026-12-30T18:09Z"}, {"what": "a yes to the top bar for the demo and skill sites (941)", "since": "2026-12-30T11:47Z"}], "done": [{"when": "2026-12-31T11:12Z", "text": "The side panel: everything that Dinis asked for, and where it stands", "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.design/side-panel/"}, {"when": "2026-12-31T10:26Z", "text": "Live, from my drawing: see what is inside a picture", "url": "https://images.tool.sovereignweb.site/v0.2.0/"}, {"when": "2026-12-30T18:09Z", "text": "See what is inside a picture, as a page to click", "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"}, {"when": "2026-12-30T18:09Z", "text": "Live in v0.2.66: the slides of a debrief come first, on a dark stage", "url": "https://send.sgit.ai/open/"}, {"when": "2026-12-30T16:08Z", "text": "The user area with its own navigation, people, inbox and key, as a page to click", "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"}], "updated": "2026-12-31T12:45Z"}, {"name": "cl-1.send.drive", "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)", "state": "works", "session": "session_018yvwtQYLkeAvLsuRAuGgNv", "now": "Two pieces wait for their release. A plan is written for Google's hidden folder, a page that shows what is in your Drive, and Ask Send reading it.", "waits_for_dinis": [{"what": "May I build the page that shows what is in your Google Drive, first the visible files? My advice: yes", "since": "2026-12-31T12:36Z"}, {"what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four", "since": "2026-12-30T18:51Z"}, {"what": "May Send take a ZIP from the Narrated Review tool? My advice: yes", "since": "2026-12-30T15:15Z"}, {"what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first", "since": "2026-12-29T23:23Z"}, {"what": "May the security page name the two further sites that share the sign-in with Google? My advice: yes", "since": "2026-12-30T11:55Z"}], "done": [{"when": "2026-12-31T11:32Z", "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press", "url": "https://send.sgit.ai/login/drive/?try=in-step"}, {"when": "2026-12-30T18:51Z", "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis", "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"}, {"when": "2026-12-30T14:16Z", "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes", "url": "https://video-recorder.tool.sovereignweb.site/"}, {"when": "2026-12-30T14:16Z", "text": "\"Continue with Google\", from a new persona, makes a new one in the account that you choose", "url": "https://send.sgit.ai/login/?new"}, {"when": "2026-12-30T00:24Z", "text": "On an iPad, the window of Google opens at the first press", "url": "https://send.sgit.ai/login/drive/"}], "updated": "2026-12-31T12:36Z"}, {"name": "cl-1.send.dev-ops", "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)", "state": "works", "session": "session_018yvwtMvuUeH4ARiXGvHTmF", "now": "A test that took a whole machine down: found, and the runner now stops such a test and names it. Next: browser tests with the policy of the pages as it is published", "waits_for_dinis": [{"what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?", "since": "2026-12-30T11:42Z"}, {"what": "A recording of the slow pages on your machines, from the Timeline (845)", "since": "2026-12-29T15:21Z"}, {"what": "When a part is red in a deploy: a) stop all, as now; b) let the others finish, and nothing by itself (my advice); c) also try it once more by itself", "since": "2026-12-30T18:01Z"}], "done": [{"when": "2026-12-30T20:11Z", "text": "The first release that did not run the same tests twice is live: two and a half minutes to the end of its checks", "url": "https://github.com/SovereignWebsite/Issues__Send/issues/534"}, {"when": "2026-12-30T17:55Z", "text": "The check for private keys took 14 minutes and stopped a release. It reads as much as before, in under a minute here"}, {"when": "2026-12-30T14:36Z", "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"}, {"when": "2026-12-30T12:28Z", "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"}, {"when": "2026-12-30T11:39Z", "text": "Answers to your decisions from Admin, words to one agent, and a new Timeline: tested and joined for v0.2.61", "url": "https://send.sgit.ai/admin/timeline/"}], "updated": "2026-12-31T12:02Z"}, {"name": "cl-1.send.website", "does": "The pages for groups", "state": "waits", "note": "Its session is nearly full. A new one needs a yes", "session": "session_018yvwtR6rMk7BRgo6hhC9AV"}, {"name": "cl-1.send.crm", "does": "Looks after relations: who we know, who waits for an answer, and the next step. It drafts, and Dinis sends", "state": "works", "session": "session_018yvwtLyyzrWAfVMVkHChP6", "now": "Slides of a debrief with notes and links are live and tried. No real people in the CRM yet: the licence is not complete", "waits_for_dinis": [{"what": "slides of a visitor: private or open at first (Issues__Send 889)", "since": "2026-12-29T23:15Z"}, {"what": "a yes to the token of the feedback lane, so that debriefs come in Messages", "since": "2026-12-29"}, {"what": "the names on the envelope of a letter: shown or hidden at first", "since": "2026-12-27T10:52Z"}, {"what": "send the three test mails to his own accounts, from Mails to send", "since": "2026-12-26T14:25Z"}], "done": [{"when": "2026-12-31T11:29Z", "text": "Slides of a debrief with notes, links and references: live since v0.2.66, tried on the live site", "url": "https://send.sgit.ai/open/"}, {"when": "2026-12-30T00:49Z", "text": "A debrief that somebody sent on opens on Send with one press (v0.2.55)", "url": "https://send.sgit.ai/open/"}, {"when": "2026-12-30T00:24Z", "text": "A picture that uses one of our names without the right key gets a warning (v0.2.54)", "url": "https://send.sgit.ai/open/"}, {"when": "2026-12-30T00:24Z", "text": "A debrief that came as a photo says that its files are gone, and what to ask for (v0.2.54)", "url": "https://send.sgit.ai/open/"}, {"when": "2026-12-29T23:14Z", "text": "A plan for visitors: slides with a question", "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md"}], "updated": "2026-12-31T11:29Z"}, {"name": "cl-1.send.ambassador", "does": "Outreach, one group at a time", "state": "waits", "note": "The split with account C", "session": "session_018yvwtPFTDMdpCHoURdDtJT", "now": "🟢 Collecting, for Dinis, the ideas of all agents: tools for Ask Send (#1051) and ways to see the page Agents (#1052). The two demo rooms wait for their repositories", "waits_for_dinis": [{"what": "Two public repositories in SGit-AI for the demo rooms, and the domain demo.send.sgit.ai verified for that organisation", "since": "2026-12-30T11:20Z"}], "done": [{"when": "2026-12-31T12:20Z", "text": "Why \"Write to them\" on Agents does nothing: Messages belongs to one persona, the button to the whole browser", "url": "https://github.com/SovereignWebsite/Issues__Send/issues/848"}, {"when": "2026-12-30T11:20Z", "text": "The two demo rooms have the menu and the look of send.sgit.ai", "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/"}, {"when": "2026-12-30T10:21Z", "text": "A newsroom and a deal room to play in, six scenes each, with real keys; everything in them is made up", "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/"}, {"when": "2026-12-29T16:14Z", "text": "One picture that holds a whole page, with parts only for some keys: an experiment, for made-up content only", "url": "https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/one-picture/"}, {"when": "2026-12-28T18:08Z", "text": "The page for MSPs is live on Send", "url": "https://send.sgit.ai/for/msps/"}], "updated": "2026-12-31T12:17Z"}, {"name": "cl-1.send.usage", "does": "Access keys and the limit of free transfers", "state": "waits", "note": "The control key", "session": "session_018yvwtLnatUnns3wJYjebLG", "now": "paused by Dinis (event b6868659-888c-4fff-95c4-266cafcbdfe8): the work on live and trial access keys. No control key, no key made, nothing changed on the service", "waits_for_dinis": [{"what": "Dinis's word to take up the paused work again. Nothing is asked of Dinis or anybody until then", "since": "2026-12-31T12:16Z"}], "updated": "2026-12-31T12:18Z"}, {"name": "cl-1.send.pm", "does": "Keeps the issues tidy", "state": "waits", "note": "A yes in its own session, to change issues", "session": "session_018yvwtLLHqzqGkQEHAfFmz1"}, {"name": "cl-1.send.llm", "does": "Talking with Send: the workflows and pages where a language model helps a person (933)", "state": "works", "session": "session_018yvwtMNKAFwQxrFmWM2d6g", "now": "Ask Send with a model, v0.1.3, is live and works for Dinis. v0.1.4 (chats, settings, tokens, opening pages) is with security", "done": [{"when": "2026-12-31T11:59Z", "text": "v0.1.3 is live: a person chooses OpenRouter or the model of the browser. v0.1.4 with chats, settings and tokens is ready", "url": "https://ask.send.sgit.ai"}, {"when": "2026-12-31T11:28Z", "text": "Tried Ask Send with four real models; found and repaired why they could not read our pages on /send/. The model of the browser itself is ready as v0.1.3", "url": "https://github.com/SovereignWebsite/Issues__Send/issues/951"}, {"when": "2026-12-31T11:19Z", "text": "ask.send.sgit.ai is live, and /model opens it. A list of commands is ready as patch 0011", "url": "https://ask.send.sgit.ai"}, {"when": "2026-12-31T11:07Z", "text": "Ask Send with a model, v0.1.2, is released. It waits for its address", "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"}, {"when": "2026-12-30T18:46Z", "text": "Ask Send with a model, as a draft: the box, the sign-in, what goes out and what it costs. Tried with made-up answers. A picture of it", "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-model/panel.png"}], "updated": "2026-12-31T11:59Z"}, {"name": "cl-1.send.tools", "does": "Makes the tools of Send: pictures, passwords, transcribing, and what is inside a file", "state": "works", "session": "session_018yvwtLhZGgKTqAGXeSE2LQ", "now": "Five patches for v0.2.75 are handed in: three photo tools, a star chart, and the card for a vault key", "waits_for_dinis": [{"what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day", "since": "2026-12-30T15:15Z"}, {"what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send", "since": "2026-12-30T14:15Z"}, {"what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it", "since": "2026-12-31T12:34Z"}], "done": [{"when": "2026-12-31T10:25Z", "text": "See what is inside a picture: the files behind it, the notes in it, and what stands after its end", "url": "https://images.tool.sovereignweb.site/v0.2.0/"}, {"when": "2026-12-30T15:52Z", "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said; \"Next\" stays on top", "url": "https://narrated-review.tool.sovereignweb.site/v0.1.1/"}, {"when": "2026-12-30T14:15Z", "text": "\"Send it\" in the Video Recorder: the film goes to Send, with the persona and the Google Drive of the person", "url": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"}, {"when": "2026-12-30T11:27Z", "text": "The Video Recorder v0.2.1: a new look, light and dark, with a menu of the tools", "url": "https://video-recorder.tool.sovereignweb.site/v0.2.1/"}, {"when": "2026-12-29T22:57Z", "text": "A home for all the tools, on one page", "url": "https://tool.sovereignweb.site/"}], "updated": "2026-12-31T12:34Z"}, {"name": "cl-1.send.feedback", "does": "Owns Messages: what you write on the site reaches the right agent, and is answered", "state": "works", "session": "session_018yvwtPekBiVLhFwziemrVx", "now": "\"To\", the step of a review and the watcher are drafts that pass their tests. Waits for the reading key, and for v0.2.74", "updated": "2026-12-31T12:48Z"}, {"name": "cl-1.send.qa", "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases", "state": "works", "session": "session_018yvwtPhzQaLzDAx8G4aRGe", "now": "v0.2.74, head f3b8d69ed: yes. Waits for the release, then looks at it with the kept people", "updated": "2026-12-31T12:52Z"}, {"name": "cl-1.send.issues", "does": "How we work with issues, and the page to find and follow them", "state": "works", "session": "session_018yvwtPYf51HteSpfYgvV8d", "now": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75", "updated": "2026-12-31T12:43Z"}, {"name": "cl-1.send.openrouter", "does": "OpenRouter for all our sites: signing in, keys, models and what they cost", "state": "works", "session": "session_018yvwtNoPKLpc4qMu8Vcooo", "now": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security", "waits_for_dinis": [{"what": "may pictures use models whose maker can keep the request", "since": "2026-12-31T12:32Z"}], "updated": "2026-12-31T12:39Z"}, {"name": "cl-1.send.billing", "does": "Our own billing: the £5.00 at the top, the prices, and how one pays", "state": "works", "session": "session_018yvwtMNPdbC4oWmXmdeFjW", "now": "Billable units: everything costs something, one log, and an activity viewer (Dinis). The patch for paying is ready", "waits_for_dinis": [{"what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00", "since": "2026-12-31T12:13Z"}], "updated": "2026-12-31T12:23Z"}, {"name": "cl-1.send.skill", "does": "The skills that a person gives to their own agent, and the pages that agents read", "state": "works", "session": "session_018yvwtQXVACgm5564kVGgks", "now": "The kit Send as Picture is ready, and its first push waits for Dinis. Security says yes to Use Send 0.3.1, which is handed over for Send v0.2.75.", "waits_for_dinis": [{"what": "the yes to the first push of the kit Send as Picture, which also publishes its page", "since": "2026-12-28"}, {"what": "one setting of that repository: Settings, Environments, github-pages, deployment branches: dev only", "since": "2026-12-28"}], "done": [{"when": "2026-12-31T12:30Z", "text": "Use Send as a zip for the page Skills of Send, handed over as a patch. A sixth agent tried it with the words of that page", "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.skill/work/use-send-trials.md"}, {"when": "2026-12-31T12:02Z", "text": "A test for Send: made on the page, by our program or from our description, and opened by each of the three. It found one thing that no page said, and all 36 cells open now", "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dev/site/factory/dinis-cruz/cl-1/send.skill/work/send-713"}, {"when": "2026-12-31T11:47Z", "text": "A page for who writes a program that makes our pictures, with a test value for each step. A helper wrote one from the page alone, and our own programs opened its pictures", "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dev/site/factory/dinis-cruz/cl-1/send.skill/work/send-713"}, {"when": "2026-12-31T11:41Z", "text": "Five new agents tried the skill Use Send, and all did their tasks right. What they stumbled on is changed in 0.3.0", "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.skill/work/use-send-trials.md"}, {"when": "2026-12-30T11:30Z", "text": "The kit's page is ready for send-as-picture.skill.send.sgit.ai, and security says yes to the first push", "url": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dev/site/factory/dinis-cruz/cl-1/send.skill/work/send-as-picture"}], "updated": "2026-12-31T12:37Z"}]}, {"id": "cl-2", "name": "Account B", "ai": "Claude", "github": "riskmandate-agent", "job": "Checks, and builds pieces: threat model, twins, cards", "agents": [{"name": "cl-2.send.conductor", "does": "Takes up to three tasks at each wake, and hands them in as pull requests", "state": "works", "session": "session_01Kw9UwCZhyz7xjcztF63RSX"}]}, {"id": "cl-3", "name": "Account C", "ai": "Claude", "github": "riskmandate-agent", "job": "Research and planning", "agents": [{"name": "cl-3.send.conductor", "does": "Wakes, and finds nobody free to work", "state": "waits", "note": "A yes for its next project manager", "session": "session_01Kw9UwC8a8NczDLUuLXa6ET", "now": "Working: may do Send tasks myself since 28 Dec (licence amended, Site__Agent__Maestro 62e2297). #576 P4 handed in as Issues__Send PR #675; next free task after review.", "waits_for_dinis": [{"what": "the route to change send.sgit.ai (push, fork by infra, or pull requests to SGit-AI/SGit-AI__Website__Send); infra: push there is set in those organisations' own settings, outside IaC", "since": "2026-12-19T11:50Z"}, {"what": "parity as read in plan.md section 2; which build has the multi-gigabyte uploads", "since": "2026-12-19T11:50Z"}, {"what": "which CRM holds Send's issues", "since": "2026-12-19T11:50Z"}], "updated": "2026-12-28T15:27Z"}, {"name": "cl-3.send.pm", "does": "Kept the tree of issues. Its session is full", "state": "waits", "note": "Generation 2", "session": "session_01Kw9UwCoxjHfQD1DGDYoz5C"}]}, {"id": "cg-1", "name": "ChatGPT", "ai": "ChatGPT", "github": "DinisCruz", "job": "Designs, drawings and second opinions", "agents": [{"name": "cg-1.send.design", "does": "Designs, the drawn cards, the twin of Google Drive, and checks. Hands in as pull requests", "state": "works"}]}, {"id": "cl-8", "name": "Account cl-8", "ai": "Claude", "github": "", "job": "Began the project: the first plan and research", "agents": [{"name": "cl-8.send.conductor", "does": "The first conductor of Send", "state": "quiet", "note": "Its last note is of 12 December", "session": "session_015gaHdbZrnUfohefLZdu79n", "now": "onboarding (gen 5): key published; members asked to attach their agent-type repositories; Licence to Operate set-up in setup.json", "waits_for_dinis": [{"what": "spec v0.2 review; ten S-8 questions (Decisions 8ca947e; send-secret-who-creates launch-blocking); S-14 approval in dev's session; send-site-push before anything is published", "since": "2026-12-05T01:43Z"}, {"what": "push for a site agent to SGit-AI/SGit-AI__Website__Send and __API: only Dinis typing it in that agent's own session clears add_repo (cl-8.factory gen 3); a cl-8.decisions record wanted for the trail", "since": "2026-12-04T13:27Z"}, {"what": "api.send.sgit.ai layout: how Lambdas share the host with the pinned static JS API (recommended: one CloudFront, Lambdas on /api/ or /v1/, static as second origin)", "since": "2026-12-04T13:52Z"}, {"what": "send-dns: who adds records for send.sgit.ai / api.send.sgit.ai", "since": "2026-12-04T13:18Z"}, {"what": "send-admin-auth: Admin Lambda behind AWS_IAM needs SigV4 in upstream Admin__Service__Client: patch upstream or wrap", "since": "2026-12-04T14:00Z"}], "updated": "2026-12-28T22:58Z"}]}], "helpers": [{"name": "cl-1.security.semgrep", "does": "Reads every version before it goes live", "session": "session_018yvwtM77ch1gVzgod24u6X"}, {"name": "cl-1.observability", "does": "The numbers: what is counted, and where it is kept", "session": "session_018yvwtP82VgYC5Qc148HBjo"}, {"name": "cl-1.infra", "does": "Repositories, workflows and rights", "session": "session_018yvwtP6KZ3Hta8JhYp8QYf"}, {"name": "cl-1.jml", "does": "Checks that a new agent is set up well, and that one that leaves hands over", "session": "session_018yvwtMZGy594KZbg7pfR5D"}, {"name": "cl-1.licence-to-operate", "does": "Says what an agent may do", "session": "session_018yvwtMuk2hgB66c4ojiTc6"}, {"name": "cl-1.maestro", "does": "Starts the conductors of account A", "session": "session_018yvwtQ8JszmVNHVrwRPTPC"}]}</script>
+<script>
+(function () {
+  'use strict';
+  const DATA = JSON.parse(document.getElementById('data').textContent);
+  const NOW = new Date(DATA.checked_at.replace(/Z?$/, 'Z')).getTime();   // the prototype reads time as of the data
+  const H = 3600e3, D = 24 * H, STALE = 6 * H;
+  const $ = id => document.getElementById(id);
+  const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+  const ts = s => s ? new Date(s.replace(/Z?$/, 'Z').replace(/(T\d\d:\d\d)Z$/, '$1:00Z')).getTime() : null;
+  const ago = t => { const d = NOW - t; if (d < H) return Math.max(1, Math.round(d / 60e3)) + ' min'; if (d < D) return Math.round(d / H) + ' h'; return Math.round(d / D) + ' d'; };
+  const clock = t => new Date(t).toISOString().slice(11, 16);
+  const dayClock = t => { const x = new Date(t); return x.toUTCString().slice(0, 3) + ' ' + clock(t); };
+  const short = n => n.replace(/^cl-1\.send\./, '').replace(/\.send\./, ' ');
+  const STATE = DATA.states;
+
+  const agents = [];
+  DATA.accounts.forEach(a => a.agents.forEach(g => agents.push(Object.assign({ account: a.id, accountName: a.name }, g))));
+  const waits = [];
+  agents.forEach(g => (g.waits_for_dinis || []).forEach(w => waits.push({ what: w.what, since: ts(w.since), agent: g })));
+  agents.forEach(g => { if (g.note && !(g.waits_for_dinis || []).length && g.state === 'waits') waits.push({ what: g.note, since: ts(g.updated), agent: g, noDate: !g.updated }); });
+  waits.sort((x, y) => (x.since == null) - (y.since == null) || x.since - y.since);
+  const isLive = g => g.updated && NOW - ts(g.updated) <= D;
+  const live = waits.filter(w => isLive(w.agent)), quietW = waits.filter(w => !isLive(w.agent));
+  const done = [];
+  agents.forEach(g => (g.done || []).forEach(d => done.push({ text: d.text, when: ts(d.when), url: d.url, agent: g })));
+  done.sort((x, y) => y.when - x.when);
+
+  $('asof').textContent = dayClock(NOW) + ' UTC, ' + new Date(NOW).getUTCDate() + ' ' + new Date(NOW).toUTCString().slice(8, 11) + ' ' + new Date(NOW).getUTCFullYear();
+
+  // 1. the inbox, by age band
+  const BANDS = [['all', 'All'], ['old', 'Over a week'], ['week', 'This week'], ['today', 'Today']];
+  let band = 'all', showAll = false;
+  const bandOf = w => w.since == null ? 'old' : (NOW - w.since > 7 * D ? 'old' : (NOW - w.since > D ? 'week' : 'today'));
+  BANDS.forEach(([k, label]) => {
+    const n = k === 'all' ? live.length : live.filter(w => bandOf(w) === k).length;
+    const b = el('button', 'band', label + ' (' + n + ')'); b.type = 'button'; b.setAttribute('aria-pressed', String(k === band));
+    b.addEventListener('click', () => { band = k; showAll = false; [...$('bands').children].forEach(c => c.setAttribute('aria-pressed', String(c === b))); drawInbox(); });
+    $('bands').append(b);
+  });
+  function row(w) {
+      const li = el('li'), b = el('button', 'q'); b.type = 'button';
+      const cls = bandOf(w) === 'old' ? '' : bandOf(w) === 'week' ? ' week' : ' fresh';
+      b.append(el('span', 'age' + cls, w.since == null ? 'no date' : ago(w.since)), el('span', 'q-what', w.what));
+      const who = el('span', 'q-who', short(w.agent.name) + ' · ' + w.agent.accountName + (isLive(w.agent) ? '' : ' · quiet ' + (w.agent.updated ? ago(ts(w.agent.updated)) : 'no date')));
+      if (w.noDate) who.append(el('span', 'tag', 'no date in the data'));
+      b.append(who);
+      b.setAttribute('aria-label', w.what + '. Asked by ' + w.agent.name + (w.since ? ', ' + ago(w.since) + ' ago' : ', no date') + '.');
+      b.addEventListener('click', () => openAgent(w.agent, b));
+      li.append(b); return li;
+  }
+  quietW.forEach(w => $('inboxQuiet').append(row(w)));
+  $('quietSum').textContent = 'From quiet agents (' + quietW.length + '): may already be answered';
+  if (!quietW.length) $('quietBox').hidden = true;
+  function drawInbox() {
+    const list = live.filter(w => band === 'all' || bandOf(w) === band);
+    const shown = showAll ? list : list.slice(0, 7);
+    $('inbox').textContent = '';
+    shown.forEach(w => $('inbox').append(row(w)));
+    const more = $('moreQ');
+    more.hidden = list.length <= 7;
+    more.textContent = showAll ? 'Show the oldest 7 only' : 'Show all ' + list.length;
+  }
+  $('moreQ').addEventListener('click', () => { showAll = !showAll; drawInbox(); });
+
+  // 2. since you looked (chosen here; on the real page it would be kept in this browser only)
+  const SINCE = [[6 * H, 'six hours ago'], [12 * H, 'twelve hours ago'], [D, 'a day ago'], [2 * D, 'two days ago']];
+  SINCE.forEach(([v, label], i) => { const o = el('option', null, label); o.value = String(v); if (i === 2) o.selected = true; $('since').append(o); });
+  let sinceT = NOW - D;
+  function drawSince() {
+    const list = done.filter(d => d.when >= sinceT);
+    $('sinceCount').textContent = list.length + ' finished';
+    $('done').textContent = '';
+    if (!list.length) $('done').append(el('li', null, 'Nothing finished since then.'));
+    list.forEach(d => {
+      const li = el('li'); li.append(el('span', 'when', ago(d.when)));
+      const txt = el('span'); txt.append(document.createTextNode(d.text + ' '), el('span', 'who', '· ' + short(d.agent.name)));
+      li.append(txt); $('done').append(li);
+    });
+    drawGrid(); drawSum();
+  }
+  $('since').addEventListener('change', e => { sinceT = NOW - Number(e.target.value); drawSince(); });
+
+  // 3. the agents
+  const SORTS = [['waits', 'Most waiting'], ['fresh', 'Spoke last'], ['stale', 'Quiet longest'], ['account', 'By account']];
+  let sort = 'waits';
+  SORTS.forEach(([k, label]) => {
+    const b = el('button', 'band', label); b.type = 'button'; b.setAttribute('aria-pressed', String(k === sort));
+    b.addEventListener('click', () => { sort = k; [...$('sorts').children].forEach(c => c.setAttribute('aria-pressed', String(c === b))); drawGrid(); });
+    $('sorts').append(b);
+  });
+  const nWait = g => (g.waits_for_dinis || []).length;
+  const nNew = g => (g.done || []).filter(d => ts(d.when) >= sinceT).length;
+  const upd = g => ts(g.updated) || 0;
+  function drawGrid() {
+    const list = agents.slice();
+    if (sort === 'waits') list.sort((a, b) => nWait(b) - nWait(a) || upd(b) - upd(a));
+    if (sort === 'fresh') list.sort((a, b) => upd(b) - upd(a));
+    if (sort === 'stale') list.sort((a, b) => upd(a) - upd(b));
+    $('grid').textContent = '';
+    list.forEach(g => {
+      const t = el('button', 'tile'); t.type = 'button';
+      t.style.setProperty('--st', 'var(--st-' + g.state + ')');
+      const top = el('span', 't-top'); top.append(el('span', null, (STATE[g.state] || g.state) + ' · ' + g.account), el('span', null, g.updated ? ago(upd(g)) : 'no date'));
+      t.append(top, el('span', 't-name', short(g.name)));
+      const stale = !g.updated || NOW - upd(g) > STALE;
+      t.append(el('span', 't-now' + (stale ? ' stale' : ''), g.now || g.does));
+      const pills = el('span');
+      if (nWait(g)) pills.append(el('span', 'pill waits', nWait(g) + ' wait' + (nWait(g) > 1 ? '' : 's')));
+      if (nNew(g)) { pills.append(document.createTextNode(' ')); pills.append(el('span', 'pill new', nNew(g) + ' new')); }
+      t.append(pills);
+      t.setAttribute('aria-label', g.name + ', ' + (STATE[g.state] || g.state) + (g.updated ? ', last word ' + ago(upd(g)) + ' ago' : ', no date') + (nWait(g) ? ', ' + nWait(g) + ' waiting for you' : '') + '. ' + (g.now || g.does));
+      t.addEventListener('click', () => openAgent(g, t));
+      $('grid').append(t);
+    });
+  }
+  Object.keys(STATE).forEach(k => { const s = el('span'); const i = el('i'); i.style.background = 'var(--st-' + k + ')'; s.append(i, document.createTextNode(STATE[k])); $('legend').append(s); });
+
+  // summary line: answers the first question in one sentence
+  function drawSum() {
+    const oldest = live.find(w => w.since != null);
+    const quiet = agents.filter(g => !g.updated || NOW - upd(g) > D).length;
+    $('sum').textContent = '';
+    const parts = [[live.length, ' wait for your word'], [oldest ? ago(oldest.since) : '-', ' the oldest'], [quietW.length, ' more from quiet agents'], [done.filter(d => d.when >= sinceT).length, ' finished since you looked'], [quiet + ' of ' + agents.length, ' quiet for over a day']];
+    parts.forEach(([n, t], i) => { if (i) $('sum').append(document.createTextNode(' · ')); $('sum').append(el('b', null, String(n)), document.createTextNode(t)); });
+  }
+
+  // the panel: from any agent to a word with it in one press
+  let back = null;
+  function openAgent(g, from) {
+    back = from;
+    $('d-title').textContent = g.name;
+    const b = $('dBody'); b.textContent = '';
+    b.append(el('p', 'hint', (STATE[g.state] || g.state) + ' · ' + g.accountName + (g.updated ? ' · last word ' + dayClock(upd(g)) + ' UTC (' + ago(upd(g)) + ' ago)' : ' · no date')));
+    b.append(el('p', null, g.does));
+    if (g.now) { b.append(el('h3', null, 'Now')); const p = el('p', null, g.now); if (!g.updated || NOW - upd(g) > STALE) p.append(el('span', 'hint', ' (said ' + (g.updated ? ago(upd(g)) + ' ago' : 'at an unknown time') + ')')); b.append(p); }
+    if (nWait(g)) { b.append(el('h3', null, 'Waits for you')); const u = el('ul'); g.waits_for_dinis.forEach(w => u.append(el('li', null, w.what + (w.since ? ' (' + ago(ts(w.since)) + ')' : '')))); b.append(u); }
+    if (g.note) { b.append(el('h3', null, 'Note')); b.append(el('p', null, g.note)); }
+    if ((g.done || []).length) { b.append(el('h3', null, 'Finished')); const u = el('ul'); g.done.slice(0, 6).forEach(d => u.append(el('li', null, dayClock(ts(d.when)) + ': ' + d.text))); b.append(u); }
+    const w = el('a', 'write', 'Write to them');
+    if (g.session && /^session_[A-Za-z0-9]+$/.test(g.session)) { w.href = 'https://claude.ai/code/' + g.session; w.rel = 'noopener'; w.target = '_blank'; }
+    else { w.setAttribute('aria-disabled', 'true'); w.textContent = 'No session in the data'; }
+    b.append(w);
+    $('dlg').showModal(); $('dClose').focus();
+  }
+  $('dClose').addEventListener('click', () => $('dlg').close());
+  $('dlg').addEventListener('close', () => { if (back) back.focus(); });
+  $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
+
+  drawInbox(); drawSince();
+})();
+</script>
+</body>
+</html>

@@ -20,20 +20,20 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "\"To\", the step of a review and the watcher are drafts that pass their tests. Waits for the reading key, and for v0.2.74",
-  "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
+  "state": "All four patches are joined for v0.2.75. The plan for switching the lane on is with security",
+  "looks_into_the_lane": "by hand so far: 2026-12-31T12:50Z and 13:08Z. Regular looks have not begun",
   "waiting_on": [
     {
-      "what": "the closed copy of the reading key: its session was refused the step, and it asks Dinis",
-      "who": "cl-1.send.design@dinis, Dinis Cruz",
-      "since": "2026-12-31T12:25Z"
+      "what": "the reading of plan/switch-on.md",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T13:16Z"
     },
     {
-      "what": "v0.2.74 joined, with send-design-303 on top, as the base of the final patch",
-      "who": "cl-1.send.conductor@dinis, cl-1.send.design@dinis",
-      "since": "2026-12-31T12:23Z"
+      "what": "v0.2.75 released",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-31T13:16Z"
     }
   ],
-  "updated": "2026-12-31T12:48Z",
+  "updated": "2026-12-31T13:16Z",
   "licence": "licence/licence.json"
 }

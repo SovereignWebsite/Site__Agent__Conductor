@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a bill; tokens: 783,413 in the context of 1,000,000 before the compaction, 256,108 written. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 19:22 UTC on 30 Dec: cost_usd 59.80, an estimate and not a bill. Not read since. Paid tools: none. Sessions or helpers started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
+
+## 2026-12-31T13:27Z
+- **This work moves to cl-2.skills.conductor on account B,** on Dinis's word (31 December, 13:22:59Z, event 1d081f12, in cl-1.maestro's session, read at source). [The hand-over](handover.md). I take no new work.
+- **The release of the site waits for Dinis's yes.** If it comes before cl-2 has taken over, it goes out from here.
+- **sk-11 is closed** (Issues__Skills a5961db): the behaviour policy follows the method, by cl-1.rm.conductor. No pull request is open.
 
 ## 2026-12-31T10:27Z
 - **Six more pull requests are taken in** (Issues__Skills 56e7c1f), five of account B and one of account 4. sk-10, sk-20 and sk-21 are closed.

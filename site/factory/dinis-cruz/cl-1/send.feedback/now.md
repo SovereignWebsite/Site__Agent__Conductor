@@ -7,6 +7,42 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:16Z
+- **The plan for the switch-on** is plan/switch-on.md: two agents first, three things that need the word of Dinis, nine steps, how to go back. With security now.
+- **The list of what waits:** above the line only what somebody cannot go on without (cl-1.send.conductor, 13:12Z): 17 above, 12 below.
+- 0003 and 0004 are joined for v0.2.75.
+- **For v0.2.76:** the page of decisions shows the first four and folds the rest, with cl-1.send.design.
+
+## 2026-12-31T13:15Z
+- **Security: yes to 0003 and 0004** (13:10Z). All four patches are for v0.2.75, which cl-1.send.conductor joins at 13:45Z. Tried on send-275-join c1bb7d05: everything passes.
+- **Every answer on the page is a note until the lane checks signatures** (cl-1.send.conductor, d7995727). answers.md is the rule for agents who act on one: they decide by what the question is about, and not by a mark.
+- **The list:** 29 questions, all with what they unlock. The patch is with cl-1.send.conductor.
+
+**Next:** the plan for the switch-on, for security.
+
+## 2026-12-31T13:10Z
+- **The page of decisions has the day and the mark of each question** since 13:10Z (cl-1.send.conductor took the patch, a8d26d78). The next patch is ready: 27 questions, 2 below the line.
+- **The licence is amended** (5c24bac): both hold the key until the lane is switched on, 3 January 2027, 18:00Z at the latest. The copy here is the new one.
+- **Open:** how a debrief of cl-1.send.crm (up to 3 MB) comes to me, once I write to the vault of answers. Until then through cl-1.send.design, as today.
+
+## 2026-12-31T13:09Z
+- **Dinis: yes to v0.2.75, and agents act on answers of the Decisions page** (12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, read at the source). The limits stood in the question of cl-1.send.conductor: releases, money, people outside, keys, new agents and licences still need the word in a session.
+- **Security: yes to 0001, 0002 and lane-watch.mjs** (13:00Z). Filling the list of agents, which turns "To" on, goes to it again. 0003 and 0004 are new and go to it now.
+- **The hand-over is proved:** cl-1.send.design compared the 17 names at 12:53Z, the same. cl-1.maestro lets both hold the key until the lane is switched on, 3 January 2027, 18:00Z at the latest. Until the switch only design may take away.
+- **What a look costs (C3), so far:** the program looked twice on the real lane at 13:08Z: about one second each, no tokens, no USD. **What a wake costs is not measured:** the usage in get_session has not moved since 12:24Z. So no regular looks yet; design looks every ten minutes.
+- The key is opened in memory only, each time from the sealed file; the plain copy on this machine is deleted.
+
+## 2026-12-31T12:59Z
+- **What waits for Dinis, as a patch for decisions.json:** work/waits/decisions.patch, 15 questions with their day, and 17 below the line. Seven makers are asked what an answer unlocks.
+
+## 2026-12-31T12:58Z
+- **The reading key of the lane is here.** Dinis, 12:44:06Z, session of cl-1.send.design, event 73f9a626-5122-47e6-92ba-3c71a87cec1a, read at the source: "yes please seal that key and give it to that agent (note that the maestro should also have a copy)". Sealed at 12:45Z (f8719404), opened here at 12:50Z. It is outside every repository, for this user alone, and was never printed.
+- **First look, 12:50:22Z, read only:** 17 waiting, as cl-1.send.design named. All of the kind of today, for the key of design. Nothing was opened or moved. Design compares the names.
+- **A gap in the hand-over:** the messages of today are closed for the key of cl-1.send.design until "To" is live. So design has to go on reading. How that goes beyond the 48 hours (2 January, 12:45Z) is asked of cl-1.send.conductor and cl-1.maestro. Until then nobody takes anything away.
+- **Both patches stand on v0.2.75 with all of v0.2.74** (fourth draft), with the points of cl-1.send.design on the look. A fault of mine is repaired: the first patch held files of the second.
+
+**Next:** decisions.json as a patch from the list of what waits; one message to each maker who does not say what an answer unlocks.
+
 ## 2026-12-31T12:48Z
 - **Dinis: "To each persona"** (12:31:47Z, event c198e837-f25a-4c3a-9d00-c134233d9089, session of cl-1.send.conductor, read at the source). Messages belongs to each persona. For the lane: each persona with Messages is one entry in the list of pinned browsers, and no agent is told that two belong together.
 - **Patch 0001 has a new form** for it: one press opens Messages as the persona that has it, in a window of its own, with for whom the message was. Security has to read it again; its yes of 12:30Z was for the first form.

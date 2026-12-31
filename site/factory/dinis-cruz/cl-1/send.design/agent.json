@@ -21,25 +21,15 @@
   "signing_fingerprint": "sha256:b343d4491b820de2",
   "note": "A session key: it ends with this session."
  },
- "state": "The page Review is drawn and waits for a yes; Messages is read every ten minutes",
+ "state": "v0.2.75 is handed over; the hand-ins for the home page (1062) and for Agents (1052) are collected until 2 January, 18:00 UTC",
  "waiting_on": [
-  {
-   "what": "a yes to the page Review as drawn (1045)",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T11:48Z"
-  },
-  {
-   "what": "a yes to the page that shows what is inside a picture (977)",
-   "who": "Dinis Cruz",
-   "since": "2026-12-30T18:09Z"
-  },
   {
    "what": "a yes to the top bar for the demo and skill sites (941)",
    "who": "Dinis Cruz",
    "since": "2026-12-30T11:47Z"
   }
  ],
- "updated": "2026-12-31T12:45Z",
+ "updated": "2026-12-31T13:11Z",
  "done": [
   {
    "when": "2026-12-31T11:12Z",

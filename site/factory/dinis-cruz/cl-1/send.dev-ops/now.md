@@ -4,6 +4,18 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T13:13Z
+- **v0.2.74 is live** (run 52969406225). The step for open pages ran for the first time: all 3,895 files of ten builds are at the live site.
+- **For v0.2.75:** 0077, 0079, 0080 and 0084 in one file, on send-275-join c1bb7d05.
+- **In work:** the browser tests with the policy as it is published, about half through. No fault of a page so far but the one of Ask Send that was known.
+- **For v0.2.76:** a part that is stopped says which test was running, and a warning above half of the limit.
+
+## 2026-12-31T12:58Z
+- **0085:** feedback_page was stopped at 180 seconds in the full run of v0.2.74. It did not hang: it has 20 tests now, and the list still said 7 seconds.
+
+## 2026-12-31T12:55Z
+- **0084:** the gate says when a frame is frozen too early. **0083** is taken back, not needed.
+
 ## 2026-12-31T12:46Z
 - **0083:** the repair for the red part "own" in the full run of v0.2.74 (52965830034).
 - **0078** had its rehearsal at GitHub (52961303583): green, and nothing was published. **0081 and 0082** are joined.

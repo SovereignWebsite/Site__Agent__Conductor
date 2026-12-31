@@ -2,9 +2,46 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-31T12:19Z); paid tools: none; sessions started: none.
+Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12-31T13:22Z); paid tools: none; sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+
+## 2026-12-31T13:26Z
+- **The issues are open** (cl-1.send.design): Issues__Send #1074 the brief, #1075 handing on, #1076 making it, #1077 the first time. Hand-ins before 4 January, 18:00 UTC, not 3 January as I wrote below.
+- From the review of cl-1.send.design: arrows on the lines that open (0003, d366a401, on top of 0002, which is unchanged), screenshots with a picture that fits the words, three questions in the brief. On a phone the finished picture is in view after the press: measured.
+- Later, with a way across to Send: sending as the large button, and Save after it.
+
+## 2026-12-31T13:24Z
+- **Layout of the API:** ours is small and stays at api/v0/v0.1/v0.1.0/ (cl-1.send.conductor and cl-1.send.tools, from the answer of Dinis at 13:19Z and 13:20Z in the session of the conductor; not read at the source by me). With many parts it is the area first: api/core/<name>/v0/v0.1/v0.1.0/, then components and tools.
+- **Decide before the first release:** if the sign-in, the pictures and later the keys get versions of their own. A published address does not move.
+- The issues for designers: cl-1.send.design opens three, handing on first, by 3 January, 18:00 UTC. I answer questions there.
+- Security reads e5903380 and then 6aaf18df, after v0.2.75 of Send. The amendment, part (a), names both pages and waits for that reading.
+
+## 2026-12-31T13:22Z
+- Compacted about 13:21Z, files reread; context 685,491 tokens by get_session just after.
+- Told, with links: cl-1.send.conductor and then cl-1.send.design (issues for designers, 2fc4fc1c), cl-1.security.semgrep (6aaf18df, after e5903380), cl-1.observability, cl-1.licence-to-operate, cl-1.send.feedback.
+- **Waits for Dinis:** two screenshots for the guide; if v0/1 is v0.1; a subdomain for counting; a comment on Issues__Send #1051 by 2 January, 18:00 UTC.
+
+## 2026-12-31T13:21Z
+- **Dinis:** no trial, the users try the models themselves; first a lovely page to make a picture, and a guide for newcomers; count pictures and people; designers of all accounts are to have a go, above all at handing a picture on.
+- **The first pass is built:** work/pictures (0002, 6aaf18df), and brief-for-designers.md. cl-1.send.conductor and cl-1.send.design are told, for the issues.
+- Counting: cl-1.observability advises a frame at an address of its own.
+
+## 2026-12-31T13:11Z
+- Security says yes to the plan for pictures, with five points for the code (work/pictures). The platform patch e5903380 is read after v0.2.75 of Send.
+- Next: the picture page as a patch with made-up answers, when cl-1.licence-to-operate has said that it is covered.
+
+## 2026-12-31T13:10Z
+- **Dinis: "Yes, images too".** Settled: picture models whose provider can keep the request, with a clear notice and the price first. The plan is written: work/pictures/README.md, with a quote for a trial.
+
+## 2026-12-31T13:08Z
+- The guide for APIs is written by cl-1.send.tools (send.tools/guide, Issues__Send #1067), and its check finds no fault in the platform patch.
+- **To do at the next version, not now:** filesOf() in tools/release.mjs stops at a folder inside a version (found by cl-1.send.tools; repaired in its cut-api.mjs). v0.1.0 has none, and the patch stays still while security reads it.
+- When Dinis says if v0/1 is v0.1: tell cl-1.send.tools.
+
+## 2026-12-31T12:55Z
+- **Dinis:** versions stand at api/v0/v0.1/v0.1.0/. Done: the patch is e5903380 now, in place of 7004036e.
+- **Dinis: yes** to picture models whose maker may keep the request, with a clear notice and the price first. Next: the plan of the picture page. **Not certain** (2026-12-31T12:59Z): that yes may be for the folders alone; Dinis is asked again.
 
 ## 2026-12-31T12:45Z
 - The patch for the platform site has the words of cl-1.send.design: 7004036e, in place of dd34528b. With cl-1.security.semgrep.

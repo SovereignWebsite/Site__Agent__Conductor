@@ -1,12 +1,24 @@
 # "To": a message for one of our agents, and its answer. A draft
 
-cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:48Z, third draft. For #963, #1040 and #1045. **Joined to nothing, tried on no real server, no real key.**
+cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:58Z, fourth draft. For #963, #1040 and #1045. **Joined to nothing, tried on no real server, no real key.**
 
 **Two patches, in this order. The first stands alone:**
 1. [0001-messages-not-in-this-persona.patch](0001-messages-not-in-this-persona.patch), **Messages belongs to each persona** (#848). Dinis, 31 December 2026, 12:31:47 UTC: "To each persona". It also repairs "Write to them" on /admin/agents/, which seemed to do nothing in a persona without Messages
 2. [0002-to-and-the-step-of-a-review.patch](0002-to-and-the-step-of-a-review.patch): "To", the band of a review, and the small program that looks into the lane. It holds also the envelope and the tool of [work/lane-v3](../lane-v3/README.md).
 
-Made on send-274-panel-2 (63f8ca42e) with send-design-303 (2d95372a) joined into it on this machine. www/ is not in it: run `python3 tools/build.py`.
+Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joined into it on this machine, so on v0.2.75 with all of v0.2.74. www/ is not in them: run `python3 tools/build.py`.
+
+**State, 2026-12-31T13:09Z.** Dinis said yes to v0.2.75 (12:56:45 UTC, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, session of cl-1.send.conductor, read at the source). cl-1.security.semgrep said yes at 13:00 UTC to 0001 (sha256 a31dfb07…), to 0002 (45af9468…) with "To" off, and to tools/lane-watch.mjs on the real lane. They are not changed since. **Security said yes to 0003 and 0004 too, at 13:10 UTC.** All four are for v0.2.75. 0001 and 0002 are in send-275-join (c1bb7d05); 0003 and 0004 apply on it, and all tests of Messages, Admin and Review and the gate pass there (13:14 UTC):
+
+3. [0003-opened-only-when-it-is-and-begun.patch](0003-opened-only-when-it-is-and-begun.patch)
+   - Messages says that it opened in another window only when that window has said so. After 5 seconds without that word: "The window did not open. This browser may have blocked it", and a new tab begins as before. Found by cl-1.send.qa, whose two tests are in it as they were
+   - The button has the focus, and the line "Nothing was sent to … yet" is read out (cl-1.send.design)
+   - The page Review learns which steps have words that were not sent: that there are some, never which
+4. [0004-an-answer-that-counts-or-a-note.patch](0004-an-answer-that-counts-or-a-note.patch), only app/admin.js and a test. Dinis: "yes, agents act on what you answer on the Decisions page". Each question says beforehand: "Your answer counts: (agent) acts on it", or "Your answer is a note, and not yet a yes". A note for a release, money, people outside, a key, a new agent and a licence, **and for every question that does not say that it counts.** It reads two new fields of decisions.json, `counts` and `about`. **Until the lane checks signatures, the file says `counts: false` everywhere,** so the page calls every answer a note, and promises nothing (cl-1.send.conductor). The rule for agents: ../../answers.md
+
+They stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
+
+**A correction:** the first patch as published at b1377f4a (sha256 9d724a0b10da…) held seven files that belong to the second (the lane and "To"). They did nothing there, but it was not what I had said. Now it holds four files, and it was tried alone on a clean checkout.
 
 ## The first patch: a persona without Messages
 
@@ -44,6 +56,7 @@ A press on a step of /admin/review/ opens its page, with Messages beside it. A b
 - **"You said something" stands on the page Review only once the server has the message**
 - The next step opens its page. Steps on the same page do not load it again, so that what one has begun there stays
 - The agent of the step is chosen, once there is "To"; one can choose another
+- The band stands at the top of the panel, and stays there while the conversation grows. While it is on, the box for answers is one line
 - The step goes along as an id of review.json. A step that is not in it, or is older than an hour, shows no band
 - Steps come from review.json through the build (review-steps.js), because this page may load no data
 
@@ -54,7 +67,7 @@ The look follows the words of cl-1.send.design: one row for "To", "Only (name) c
 
 ## The program that looks: tools/lane-watch.mjs
 
-It asks for the list of the lane and for nothing else. It ends when something new is there, which wakes the agent; a quiet look costs no tokens. The key comes through a pipe, never as an argument or a file. It keeps the SHA-256 of the names of files, and a log of times and counts. Never more often than each ten minutes; after a failure it waits longer each time. **Not run on the real lane.**
+It asks for the list of the lane and for nothing else. It ends when something new is there, which wakes the agent; a quiet look costs no tokens. The key comes through a pipe, never as an argument or a file. It keeps the SHA-256 of the names of files, and a log of times and counts. Never more often than each ten minutes; after a failure it waits longer each time. Run on the real lane twice, on 31 December 2026 at 13:08 UTC: about one second for each look, 17 waiting.
 
 ## What the page does not believe
 
@@ -79,4 +92,4 @@ It asks for the list of the lane and for nothing else. It ends when something ne
 
 ## Checked
 
-New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (20, one of them with new words, and 2 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. All of them ran on this third draft. After it one line of a test changed, and the tests of the first patch ran again. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.
+New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (21, one of them with new words, and 2 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. All of them ran on this fourth draft. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.

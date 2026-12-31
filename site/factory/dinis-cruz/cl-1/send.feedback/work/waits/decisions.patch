@@ -1,0 +1,140 @@
+diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
+index c998be19..727e71f7 100644
+--- a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
++++ b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
+@@ -237,24 +237,6 @@
+    "counts": false,
+    "will_count": true
+   },
+-  {
+-   "agent": "cl-1.send.design",
+-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+-   "title": "Messages: a second view, one line for each thing you asked?",
+-   "since": "2026-12-31",
+-   "also": [],
+-   "context": [
+-    "Drawn to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html"
+-   ],
+-   "why": "It changes how you follow a question until it is done.",
+-   "unlocks": "You see in the panel what became of each question and answer.",
+-   "say": "Yes, build it as drawn.",
+-   "issues": [
+-    848
+-   ],
+-   "counts": false,
+-   "will_count": true
+-  },
+   {
+    "agent": "cl-1.send.conductor",
+    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+@@ -273,78 +255,6 @@
+    ],
+    "counts": false,
+    "will_count": true
+-  },
+-  {
+-   "agent": "cl-1.send.billing",
+-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+-   "title": "A few words beside £5.00 at the top?",
+-   "since": "2026-12-31",
+-   "also": [],
+-   "context": [
+-    "Three of four AI visitors asked if they have to pay.",
+-    "For example: £5.00 to try, free."
+-   ],
+-   "why": "It is about money, so the words are yours.",
+-   "unlocks": "A first minute with one doubt less.",
+-   "say": "Yes, a few words. (Or: leave the number alone.)",
+-   "issues": [
+-    82,
+-    210
+-   ],
+-   "counts": false,
+-   "about": "money"
+-  },
+-  {
+-   "agent": "cl-1.send.billing",
+-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+-   "title": "Does opening what somebody sent you stay free?",
+-   "since": "2026-12-31",
+-   "also": [],
+-   "context": [
+-    "Our advice: free, and written down at £0.00, so that the list is whole and the promise holds."
+-   ],
+-   "why": "It is what we promise on Prices, on the home page and in the use cases.",
+-   "unlocks": "The price list of the new usage page, and whether \"Opening is free\" may stay.",
+-   "say": "Keep opening free.",
+-   "issues": [
+-    82
+-   ],
+-   "counts": false,
+-   "about": "money"
+-  },
+-  {
+-   "agent": "cl-1.send.billing",
+-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+-   "title": "May usage, prices and how they work move to a home of their own, /usage/?",
+-   "since": "2026-12-31",
+-   "also": [],
+-   "context": [
+-    "The old addresses go on working. Our advice: yes."
+-   ],
+-   "why": "It changes where people find what Send costs.",
+-   "unlocks": "The plan for the move, with cl-1.send.dev and cl-1.send.design.",
+-   "say": "Move to usage.",
+-   "issues": [
+-    82
+-   ],
+-   "counts": false,
+-   "will_count": true
+-  },
+-  {
+-   "agent": "cl-1.send.ambassador",
+-   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
+-   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
+-   "since": "2026-12-31",
+-   "also": [],
+-   "context": [
+-    "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
+-    "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
+-    "Begin with the domain, which can take up to 24 hours."
+-   ],
+-   "why": "Only you can make a repository in SGit-AI and verify a domain.",
+-   "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
+-   "say": "Both demo repositories are there.",
+-   "issues": []
+   }
+  ],
+  "maybe": [
+@@ -408,6 +318,31 @@
+    "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+    "text": "Since 31 December: The viewer \"See what is inside a picture\", v0.2.1: may it go out? Our advice: yes. What it unlocks: https://images.tool.sovereignweb.site/v0.2.1/ The words: \"Publish viewer v0.2.1.\""
+   },
++  {
++   "agent": "cl-1.send.design",
++   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
++   "text": "Since 31 December: Messages: a second view, one line for each thing you asked? What it unlocks: You see in the panel what became of each question and answer. The words: \"Yes, build it as drawn.\""
++  },
++  {
++   "agent": "cl-1.send.billing",
++   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
++   "text": "Since 31 December: A few words beside £5.00 at the top? What it unlocks: A first minute with one doubt less. The words: \"Yes, a few words. (Or: leave the number alone.)\""
++  },
++  {
++   "agent": "cl-1.send.billing",
++   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
++   "text": "Since 31 December: Does opening what somebody sent you stay free? Our advice: free, and written down at £0.00, so that the list is whole and the promise holds. What it unlocks: The price list of the new usage page, and whether \"Opening is free\" may stay. The words: \"Keep opening free.\""
++  },
++  {
++   "agent": "cl-1.send.billing",
++   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
++   "text": "Since 31 December: May usage, prices and how they work move to a home of their own, /usage/? The old addresses go on working. Our advice: yes. What it unlocks: The plan for the move, with cl-1.send.dev and cl-1.send.design. The words: \"Move to usage.\""
++  },
++  {
++   "agent": "cl-1.send.ambassador",
++   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
++   "text": "Since 31 December: Two public repositories for the demo rooms, and the domain demo.send.sgit.ai. What it unlocks: With one more yes, the two demo rooms at addresses that can be shown to people. The words: \"Both demo repositories are there.\""
++  },
+   {
+    "agent": "cl-1.send.conductor",
+    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/461",

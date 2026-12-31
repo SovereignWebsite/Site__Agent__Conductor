@@ -1,4 +1,4 @@
-From 4b4320decea6f734122bf45877bc5b481a402fec Mon Sep 17 00:00:00 2001
+From c0a283738e563a2950faabd0721a66d96ccde0b0 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:23:02 +0000
 Subject: [PATCH] Paying: three plain lines beside the button, said from PAY
@@ -25,7 +25,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
  6 files changed, 24 insertions(+), 6 deletions(-)
 
 diff --git a/tests/test_credit.mjs b/tests/test_credit.mjs
-index 838bbbcd0..5920d206d 100644
+index 67fda7a47..34850a55c 100644
 --- a/tests/test_credit.mjs
 +++ b/tests/test_credit.mjs
 @@ -10,6 +10,8 @@ import { PRICES, PAY } from '../website/assets/app/prices.mjs'
@@ -37,7 +37,7 @@ index 838bbbcd0..5920d206d 100644
  const today = () => new Date().toISOString().slice(0, 10)
  async function sendText(page, text) { await page.waitForSelector('#paste-button:not(.waits)', { timeout: WAIT }); await page.click('#start-text'); await page.keyboard.type(text); await page.waitForSelector('#live-card[data-state=ready]', { timeout: WAIT }); await page.click('#go'); await page.waitForSelector('#result:not(.hidden)', { timeout: WAIT }); if (await page.isVisible('#save-picture')) await page.click('#save-picture') }
  
-@@ -92,7 +94,15 @@ describe('the number at the top (#82)', { concurrency: 2 }, () => {
+@@ -93,7 +95,15 @@ describe('the number at the top (#82)', { concurrency: 2 }, () => {
      test('with an address for paying there is one plain link, "Pay £5", in the same tab, with nothing of ours in it and no word of where one comes from', async () => {
          const v = await visitor(), { page } = v, to = 'https://buy.stripe.com/made_up'; await page.route('**/app/prices.mjs', async r => { const got = await r.fetch(); await r.fulfill({ response: got, body: (await got.text()).replace(/PAY = '[^']*'/, `PAY = '${to}'`) }) })
          const src = await readFile(path.join(WWW, '../website/assets/app/prices.mjs'), 'utf8'); assert.match(src, /PAY = '(https:\/\/buy\.stripe\.com\/[A-Za-z0-9_]+)?'/, 'an address of Stripe, or none')
@@ -55,11 +55,11 @@ index 838bbbcd0..5920d206d 100644
      describe('after a payment, /use/credit/thanks/', { concurrency: 2 }, () => {
          const PAGE = '/use/credit/thanks/', LIVE = 'cs_live_a1Made0Up', back = async (page, id, more = '') => { await go(page, `${PAGE}?session_id=${id}${more}`); await page.waitForSelector('body[data-thanks]', { timeout: WAIT }); return [await page.getAttribute('body', 'data-thanks'), await page.innerText('#thanks-left')] }
 diff --git a/website/assets/app/credit-page.mjs b/website/assets/app/credit-page.mjs
-index c53347f93..5aa3a1ecc 100644
+index 5b0bc70ac..bd9cff907 100644
 --- a/website/assets/app/credit-page.mjs
 +++ b/website/assets/app/credit-page.mjs
-@@ -10,6 +10,8 @@ function draw() {
-         x.off || x.kind === 'paid' ? '' : h('button', { type: 'button', class: 'link', 'aria-label': `Do not count this: ${SAYS[x.kind]}, ${day(x.at)}`, onclick: () => { undo(i); draw(); $('credit-list').children[i]?.setAttribute('tabindex', '-1'); $('credit-list').children[i]?.focus() } }, 'Do not count this'))))
+@@ -9,6 +9,8 @@ function draw() {
+     $('credit-list').replaceChildren(...list.map(x => h('li', x.off ? { class: 'off' } : {}, h('span', {}, SAYS[x.kind], ' ', h('small', {}, day(x.at))), h('b', {}, x.kind === 'paid' ? `+${money(x.pence)}` : money(-x.pence)))))
      $('credit-none').hidden = !!list.length; $('credit-clear').hidden = !list.length
  }
 -if (PAY) $('credit-pay').replaceChildren(h('a', { class: 'btn', href: PAY, rel: 'noreferrer' }, 'Pay £5'))          // a plain link in the same tab, so that Stripe brings people back to where they were: no code of anybody else on this page, and nothing of ours in the address
@@ -82,7 +82,7 @@ index 061d19ece..71fa183d5 100644
          says: [s('Up to 20 MB inside a picture, with no account. Up to 100 MB through your own Google Drive.')] },
      { id: 'why-google', page: '/learn/google-drive/', on: ['/send/', '/learn/google-drive/', '/answers/can-google-read-my-drive/'], q: w('What can Send see in my Google Drive?'), more: w('account permission sign in access'),
 diff --git a/website/assets/credit.css b/website/assets/credit.css
-index 6b0f8bd91..68ab09636 100644
+index a2465f1c1..16ae98124 100644
 --- a/website/assets/credit.css
 +++ b/website/assets/credit.css
 @@ -6,7 +6,9 @@
@@ -97,10 +97,10 @@ index 6b0f8bd91..68ab09636 100644
  .credit-two > section { border: 2px solid var(--sg-border); border-radius: 22px; min-width: 0; padding: clamp(20px, 2.4vw, 26px); }
  .credit-soft > section { background: var(--sg-bg-secondary); border-color: transparent; }
 diff --git a/website/lang/pt/use-credit.json b/website/lang/pt/use-credit.json
-index daa5fa20f..358bdae94 100644
+index b171eb82e..268cf432b 100644
 --- a/website/lang/pt/use-credit.json
 +++ b/website/lang/pt/use-credit.json
-@@ -24,6 +24,7 @@
+@@ -22,6 +22,7 @@
   "Open the settings of your browser, and look for \"site data\" or \"cookies and site data\".": "Abre as definições do navegador, e procura \"dados de sites\" ou \"cookies e dados de sites\".",
   "Opening what somebody sent you. You did not choose this site": "Abrir o que alguém te enviou. Não foste tu que escolheste este site",
   "Pay £5": "Pagar £5",
@@ -108,7 +108,7 @@ index daa5fa20f..358bdae94 100644
   "Paying is not open yet. Nothing waits for it: everything works.": "Ainda não se pode pagar. Nada fica à espera disso: tudo funciona.",
   "Price": "Preço",
   "Reading, and your keys and contacts": "Ler, e as tuas chaves e contactos",
-@@ -34,12 +35,15 @@
+@@ -32,12 +33,15 @@
   "Thank you!": "Obrigado!",
   "The number at the top": "O número no topo",
   "The number at the top, send.sgit.ai": "O número no topo, send.sgit.ai",

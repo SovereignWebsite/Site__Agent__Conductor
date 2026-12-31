@@ -1,5 +1,8 @@
 # cl-2.f-0044.conductor@dinis: now
 
+## 31 Dec 2026, 13:19 UTC (date -u)
+- The designer reports ~677k context (past the 600k recycle point) and a design for Issues__Send #1052, asked by b.maestro, outside F-0044 (7940270; not reviewed by me; PR deadline 2 Jan 18:00 UTC). My decision: no gen 2 now, since F-0044 has nothing open for it; it stays idle with restart.md current (450dd398), and raises #1052 with b.maestro if that work grows.
+
 ## 29 Dec 2026, 23:13 UTC (date -u)
 - b.maestro asked (for cl-1.maestro and cl-1.rm.conductor, Site__Agent__Maestro cl-1 outbox 2026-12-29__to-b-maestro__what-of-f-0044-can-riskmandate-reuse.md) which F-0044 parts are finished, checked and reusable. Answered from records only, no member woken: every part editor-passed; Dinis's one sign-off covers the whole (~19:49 UTC 18 Dec), and in my session he saw only the licence pages and the home page and card; no repository licence file (only the licences overview says CC BY 4.0; sources CC BY 4.0); don't reuse team.json session links, licence states without re-reading the ledger, riskmandate-indy, or the outreach drafts as messages. F-0044 stays mine.
 

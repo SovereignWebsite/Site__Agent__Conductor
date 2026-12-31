@@ -1,0 +1,145 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 6a45165cd..961239538 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -178,7 +178,7 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         const ids = await page.evaluate(async () => { const { start, current, rename } = await import('/assets/app/accounts.mjs'), first = current().id; rename(first, 'Quince'); const a = start('never', { name: 'Medlar' }); rename(a.id, 'Medlar'); return { Quince: first, Medlar: a.id } }), who = p => p.evaluate(async () => (await import('/assets/app/accounts.mjs')).current().name), next = () => page.evaluate(() => localStorage.getItem('send.sgit.ai.acct.here'))
+         await go(page, '/send/'); await page.waitForSelector('#fb-button', { timeout: WAIT }); const f = page.frameLocator('#fb-pane iframe'), press = detail => page.evaluate(detail => document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail })), detail), one = f.locator('button:text("Open Messages as Quince")')
+         await press({ to: 'cl-1.send.conductor' }); await f.locator('#fb-not-taken').filter({ hasText: 'Nothing was sent to the Send conductor yet.' }).waitFor({ timeout: WAIT }); assert.match(await f.locator('#feedback').innerText(), /Your messages are with Quince[\s\S]*You are Medlar now\. Each persona has its own messages\.[\s\S]*Or set it up for Medlar too/); assert.ok(!/begun|draft/i.test(await f.locator('#feedback').innerText()), 'nothing of what waits there')
+-        await page.locator('#fb-button').focus(); await press({ to: 'cl-1.send.conductor', title: 'A made-up question?' }); await page.waitForTimeout(400); assert.equal(await f.locator('#fb-not-taken').evaluate(e => document.activeElement === e), true, 'a second press is answered too')
++        await page.locator('#fb-button').focus(); await press({ to: 'cl-1.send.conductor', title: 'A made-up question?' }); await page.waitForTimeout(400); assert.equal(await one.evaluate(e => document.activeElement === e), true, 'a second press is answered too, and the way on has the focus')
+         for (const said of ['For cl-1.send.conductor. Answer to: A made-up question?', '']) {
+             const url = page.url(), came = v.context.waitForEvent('page'); await one.click(); const w = await came; await w.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await who(w), 'Quince'); assert.equal(await w.inputValue('#fb-text'), 'Quince, begun before')
+             if (said) { await w.waitForSelector('#fb-for:not([hidden])', { timeout: WAIT }); assert.ok((await w.innerText('#fb-for')).startsWith(said)) } assert.ok(!/for=/.test(w.url()))
+@@ -194,6 +194,27 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await setUp(page); await page.evaluate(async () => { const { start, current, rename } = await import('/assets/app/accounts.mjs'); rename(current().id, 'Quince'); start('tab', { name: 'Sorb' }) }); await go(page, '/feedback/'); const came = v.context.waitForEvent('page'); await page.locator('button:text("Open Messages as Quince")').click(); const w = await came; await w.waitForSelector('#fb-text', { timeout: WAIT })
+         assert.equal(await page.evaluate(async () => (await import('/assets/app/accounts.mjs')).current().ends), 'tab', 'it is still there'); assert.deepEqual(v.faults, [])
+     })
++    /** Quince has Messages, and wrote there; Medlar is on in this tab. more: another one with Messages, Sorb. (cl-1.send.qa) */
++    async function twoPersonas(more) {
++        const v = await visitor({ viewport: { width: 1280, height: 900 } }), { page } = v, posted = []; await v.context.route(LANE, r => { posted.push(1); return r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
++        const write = async words => { await setUp(page); await page.fill('#fb-text', words); await page.click('#fb-send'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); await page.waitForTimeout(300) }, start = name => page.evaluate(async name => { const A = await import('/assets/app/accounts.mjs'); A.rename(A.start('never', { name }).id, name) }, name)
++        await write('Quince, written before'); await page.evaluate(async () => { const A = await import('/assets/app/accounts.mjs'); A.rename(A.current().id, 'Quince') }); if (more) { await start('Sorb'); await write('Sorb, written before') } await start('Medlar')
++        const who = p => p.evaluate(async () => (await import('/assets/app/accounts.mjs')).current().name), there = (at, name) => at.locator('#feedback').locator('a, button').filter({ hasText: name }); return { v, page, posted, who, there, f: page.frameLocator('#fb-pane iframe') }
++    }
++    test('Messages belongs to each persona: one without it names each persona that has it, and one press opens the messages of just that one, with for whom and to which question, once (Dinis, 31 December 2026; cl-1.send.qa)', async () => {
++        const { v, page, posted, who, there, f } = await twoPersonas(true)
++        for (const [name, about] of [['Quince', null], ['Sorb', { to: 'cl-1.made.conductor' }], ['Quince', { to: 'cl-1.made.conductor', title: 'A made-up question?' }]]) {
++            await go(page, '/send/'); await page.waitForSelector('#fb-button', { state: 'attached', timeout: WAIT }); if (await page.locator('#fb-pane:not([hidden])').count() === 0) await page.locator('#fb-button').click(); if (about) await page.evaluate(detail => document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail })), about)
++            await there(f, name).waitFor({ timeout: WAIT }); await page.waitForTimeout(300); const came = v.context.waitForEvent('page', { timeout: WAIT }); await there(f, name).click(); const w = await came; await w.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await who(w), name); assert.deepEqual(await w.locator('.fb-words').allInnerTexts(), [`${name}, written before`], 'the messages of that one, and of nobody else'); assert.equal(await who(page), 'Medlar', 'this tab stays who it is')
++            if (about) { await w.locator('#fb-for:not([hidden])').waitFor({ timeout: WAIT }); assert.match(await w.locator('#fb-for').innerText(), about.title ? /^For cl-1\.made\.conductor\. Answer to: A made-up question\?/ : /^For cl-1\.made\.conductor/); await w.locator('#fb-for button').click(); await w.waitForTimeout(300); await w.reload(); await w.waitForSelector('#fb-text', { timeout: WAIT }) } await w.waitForTimeout(300); assert.ok(await w.locator('#fb-for').isHidden(), 'only what was asked for, and once'); await w.close()
++        }
++        assert.equal(posted.length, 2, 'nothing was sent by itself'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('Messages in a window of its own, when the browser opens none: the page says so, and a new tab begins as before (cl-1.send.qa, 31 December 2026)', async () => {
++        const { v, page, who, there, f } = await twoPersonas(); await v.context.addInitScript(() => { window.open = () => null })          // as a browser that blocks it
++        await go(page, '/send/'); await page.locator('#fb-button').click(); await there(f, 'Quince').first().click(); await page.waitForTimeout(6000); assert.doesNotMatch(await f.locator('#feedback').innerText(), /opened in another window/i, 'it did not open'); assert.match(await f.locator('#feedback').innerText(), /did not open|blocked/i, 'and the page says so')
++        assert.equal(await who(page), 'Medlar'); const tab = await v.context.newPage(); await go(tab, '/login/'); await tab.waitForSelector('#mine', { timeout: WAIT }); assert.equal(await who(tab), 'Medlar', 'a new tab is still who it was'); await v.context.close()
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
+diff --git a/tests/test_to.mjs b/tests/test_to.mjs
+index 622162ce5..7ee1f7a71 100644
+--- a/tests/test_to.mjs
++++ b/tests/test_to.mjs
+@@ -89,8 +89,8 @@ test('the band of a review: the step, what is begun stays with its step, "Good a
+     const v = await visitor(null), { page } = v; assert.ok(await page.isHidden('#fb-review')); await page.fill('#fb-text', 'Damson, of no step'); await at(page, 'file/1'); await go(page, '/feedback/?on=/send/'); await page.waitForSelector('#fb-review:not([hidden])', { timeout: WAIT })
+     assert.match(await page.innerText('#fb-review'), /Review: Send a file\. Step 1 of 3[\s\S]*Choose the file[\s\S]*Read by Made-up Reader, who tells the Send developer\./); assert.equal(await page.locator('.fb-way > details').count(), 1, 'the box for answers is one line while a review is on'); assert.ok(await page.isDisabled('#fb-step-back')); assert.equal(await page.locator('#fb-step-go').count(), 0); assert.equal(await page.inputValue('#fb-text'), '', 'the words of before wait outside of the review')
+     await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], 'fine'); assert.equal(await page.getAttribute('#fb-step-fine', 'aria-pressed'), 'true'); await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], undefined)
+-    await page.fill('#fb-text', 'Damson, begun at one'); await page.click('#fb-step-next'); await page.waitForFunction(() => /Step 2 of 3/.test(document.querySelector('#fb-review').textContent)); assert.equal(await page.inputValue('#fb-text'), ''); await page.click('#fb-step-back'); assert.equal(await page.inputValue('#fb-text'), 'Damson, begun at one')
+-    v.down = true; await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.equal((await review(page)).said?.['file/1'], undefined, 'not said before the server has it'); v.down = false; await page.click('.fb-again'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); assert.equal((await review(page)).said['file/1'], 'said')
++    await page.fill('#fb-text', 'Damson, begun at one'); await page.click('#fb-step-next'); assert.deepEqual((await review(page)).begun, { 'file/1': true }); assert.ok(!JSON.stringify(await review(page)).includes('Damson')); await page.waitForFunction(() => /Step 2 of 3/.test(document.querySelector('#fb-review').textContent)); assert.equal(await page.inputValue('#fb-text'), ''); await page.click('#fb-step-back'); assert.equal(await page.inputValue('#fb-text'), 'Damson, begun at one')
++    v.down = true; await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.equal((await review(page)).said?.['file/1'], undefined, 'not said before the server has it'); assert.deepEqual((await review(page)).begun, { 'file/1': true }, 'nor sent'); v.down = false; await page.click('.fb-again'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); assert.equal((await review(page)).said['file/1'], 'said'); assert.deepEqual((await review(page)).begun, {})
+     let r; try { await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map() }) } catch (e) { r = await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map([[e.signer, await crypto.subtle.importKey('spki', e.card, EC, true, ['verify'])]]) }) }
+     assert.equal(r.record.text, 'For: cl-1.send.dev\nReview: file/1 (Send a file: Choose the file)\n\nDamson, begun at one'); assert.match(await page.innerText('.fb-on'), /Review: Send a file, step 1\./)
+     await page.click('#fb-review [aria-label="End the review"]'); assert.ok(await page.isHidden('#fb-review')); assert.equal(await page.inputValue('#fb-text'), 'Damson, of no step'); assert.equal((await review(page)).said['file/1'], 'said', 'what was said stays for the page Review'); assert.deepEqual(v.faults.filter(f => !/503/.test(f)), [])
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 364ee9cb9..06a73ec02 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -23,6 +23,7 @@ const tell = what => window.parent.postMessage(what, location.origin)
+ if (drawer) addEventListener('keydown', e => { if (e.key === 'Escape') tell('fb-close') })
+ /** The vault with the answers is read at one address, which the policy of this page names. A redirect would lead out of that, so it is refused (security, 29 December). */
+ const fetched = window.fetch.bind(window), READ = `${U.HOSTS[0]}/api/vault/read/${A.VAULT}/`; window.fetch = (at, how) => String(at?.url ?? at).startsWith(READ) ? fetched(at, { ...how, redirect: 'error' }) : fetched(at, how)
++if (!drawer) { const n = new URLSearchParams(location.search).get('for') ?? ''; if (/^[0-9a-f]{32}$/.test(n) && current()) { const line = new BroadcastChannel('send.sgit.ai.messages'); line.postMessage({ taken: n }); line.close() } }          // opened by notHere() of another persona: this window has its own now, before anything is loaded
+ const box = $('#feedback'), send = await loadApi(), params = new URLSearchParams(location.search), at = params.get('on') ?? '/'
+ const on = /^\/(?!\/)[A-Za-z0-9/_.-]{0,200}$/.test(at) ? at : '/'
+ const newId = () => [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join('')
+@@ -198,14 +199,15 @@ const STANDS = { here: () => 'Arrived', opened: n => `Opened by ${n}`, unknown:
+ const CHANNEL = 'send.sgit.ai.messages', NONCE = /^[0-9a-f]{32}$/, nameFor = agent => Object.hasOwn(NAMES, agent) ? NAMES[agent].replace(/^The /, 'the ') : agent
+ function notHere(account) {
+     const here = localStorage.getItem(HERE), has = list().filter(a => a.id !== account?.id && (() => { try { return !!localStorage.getItem(prefix(a.id) + U.KEY) } catch { return false } })()).reverse().sort((a, b) => (b.id === here) - (a.id === here)), named = a => a.name || 'a persona with no name', me = account?.name || 'this persona'
+-    const pressed = h('p', { id: 'fb-not-taken', role: 'alert', tabindex: '-1' }), opened = h('p', { id: 'fb-opened', class: 'progress', role: 'status' }); let about = null
++    const pressed = h('p', { id: 'fb-not-taken', role: 'status', tabindex: '-1' }), opened = h('p', { id: 'fb-opened', class: 'progress', role: 'status' }); let about = null
+     const inTab = () => { try { return !!sessionStorage.getItem(TAB) } catch { return true } }
+     function openAs(a) {
+         if (!drawer && !inTab()) { const was = localStorage.getItem(HERE); use(a.id); if (was) localStorage.setItem(HERE, was); return location.reload() }          // this window alone: a new tab begins as before
+-        const nonce = newId(), was = localStorage.getItem(HERE), line = new BroadcastChannel(CHANNEL); let back = () => { back = () => {}; if (localStorage.getItem(HERE) === a.id) was ? localStorage.setItem(HERE, was) : localStorage.removeItem(HERE); line.close() }
+-        line.onmessage = e => { if (e.data?.ask !== nonce) return; line.postMessage({ answer: nonce, about }); back() }; setTimeout(() => back(), 20_000)          // the new window has taken its persona when it asks
++        const nonce = newId(), was = localStorage.getItem(HERE), line = new BroadcastChannel(CHANNEL); let back = () => { back = () => {}; if (localStorage.getItem(HERE) === a.id) was ? localStorage.setItem(HERE, was) : localStorage.removeItem(HERE) }
++        /** The new window says first that it has taken its persona, and asks for whom when it is ready. A browser does not tell whether it blocked a window, so only that word counts as opened (cl-1.send.qa). */
++        line.onmessage = e => { if (e.data?.taken === nonce) { clearTimeout(late); back(); status(opened, `Messages opened in another window, as ${named(a)}. ${account?.name ? `${account.name} stays on here.` : 'Nothing changes here.'}`) } else if (e.data?.ask === nonce) { line.postMessage({ answer: nonce, about }); line.close() } }
++        const late = setTimeout(() => { back(); line.close(); status(opened, 'The window did not open. This browser may have blocked it: allow windows for this site, and press again.', 'error') }, 5000); setTimeout(() => line.close(), 60_000); status(opened, 'Opening another window\u2026')
+         startNext(a.id); const width = Math.max(320, Math.min(520, screen.availWidth)); window.open(`/feedback/?on=${encodeURIComponent(on)}&for=${nonce}`, '_blank', matchMedia('(max-width: 899px)').matches ? 'noopener' : `popup,noopener,width=${width},height=${Math.max(600, innerHeight)}`)          // noopener: a window that knows this one would begin with a copy of its persona
+-        status(opened, `Messages opened in another window, as ${named(a)}. ${account?.name ? `${account.name} stays on here.` : 'Nothing changes here.'}`)
+     }
+     const small = has.length ? `Or set it up for ${me} too: you need a picture from ${READERS[0].name}.` : `It needs a picture. Ask ${READERS[0].name} for one.`
+     box.replaceChildren(...has.length ? [h('h2', { id: 'fb-not-here' }, has.length === 1 ? `Your messages are with ${named(has[0])}` : 'Your messages are with other personas'), h('p', {}, account?.name ? `You are ${account.name} now. Each persona has its own messages.` : 'Each persona has its own messages.'), pressed,
+@@ -213,7 +215,7 @@ function notHere(account) {
+         : [h('h2', { id: 'fb-not-here' }, 'Messages is not set up in this browser'), pressed, h('p', {}, small)])
+     if (drawer) addEventListener('message', e => {
+         if (e.source !== window.parent || e.origin !== location.origin || e.data?.fb !== 'about') return; if ('picture' in e.data) return tell({ fb: 'to-agent', state: 'refused', name: '' }); const a = asked(e.data); if (!a) return; about = e.data
+-        pressed.textContent = ''; requestAnimationFrame(() => { pressed.textContent = `Nothing was sent to ${nameFor(a.re.to)}${has.length ? ' yet' : ''}.`; pressed.focus() })
++        pressed.textContent = ''; requestAnimationFrame(() => { pressed.textContent = `Nothing was sent to ${nameFor(a.re.to)}${has.length ? ' yet' : ''}.`; (box.querySelector('.btn') ?? pressed).focus() })          // the way on has the focus, and the line is read out
+     })
+ }
+ async function write(account) {
+@@ -229,7 +231,7 @@ async function write(account) {
+     text.value = mem.has.draft; let soon = 0
+     /** The pages that the next message is about: each one on which something was written or added to it, up to eight. */
+     const pagesNow = () => { const p = mem.has.pages ?? []; return p.includes(on) ? p : [...p, on].slice(-8) }, aboutNow = h('span', { class: 'muted', id: 'fb-on' }), about = () => { aboutNow.textContent = `About ${pagesNow().join(', ')}` }
+-    const draft = () => { clearTimeout(soon); return mem.save({ draft: text.value, pages: text.value || pictures.length ? pagesNow() : [] }) }
++    const begun = () => { const s = R.now(); if (s) R.begin(s.step, !!text.value.trim()) }, draft = () => { clearTimeout(soon); begun(); return mem.save({ draft: text.value, pages: text.value || pictures.length ? pagesNow() : [] }) }
+     const chip = h('p', { class: 'fb-for', id: 'fb-for', hidden: true })
+     const drawFor = () => { const re = mem.has.re; chip.hidden = !re; chip.replaceChildren(...re ? [h('span', {}, forWords(re)), button('\u2715', () => { mem.save({ re: null }); drawFor(); text.focus() }, 'fb-link', { 'aria-label': `Not for ${re.to}` })] : []) }
+     const forThem = a => { if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } }
+@@ -242,7 +244,7 @@ async function write(account) {
+     const band = h('section', { class: 'fb-review', id: 'fb-review', 'aria-label': 'Review', hidden: true })
+     const walk = id => { R.to(id); atStep(); const s = R.now(); if (s && R.pathOf(s) !== on) { if (drawer) window.parent.location.assign(s.page); else window.open(s.page, '_blank', 'noopener') } else band.querySelector('h3')?.focus() }          // steps on one page do not load it again: what one has begun there stays
+     function atStep() {
+-        const s = R.now(), was = mem.has.step ?? '', is = s?.step ?? ''; if (was !== is) { const begun = { ...mem.has.begun, [was]: text.value }; if (!begun[was].trim()) delete begun[was]; text.value = begun[is] ?? ''; delete begun[is]; mem.has.begun = begun; mem.has.step = is; if (s && agentOf(s.id)) mem.has.dest = s.id; draft() }
++        const s = R.now(), was = mem.has.step ?? '', is = s?.step ?? ''; if (was !== is) { const begun = { ...mem.has.begun, [was]: text.value }; if (!begun[was].trim()) delete begun[was]; text.value = begun[is] ?? ''; delete begun[is]; mem.has.begun = begun; mem.has.step = is; if (R.stepOf(was)) R.begin(was, !!begun[was]); if (s && agentOf(s.id)) mem.has.dest = s.id; draft() }
+         drawTo(); drawWay()
+     }
+     function drawBand() {
+@@ -363,7 +365,7 @@ async function write(account) {
+             if (m.dest) { if (!m.sent) await toOne(m) } else if (!m.sent) await part(m, m.reply ? `Answers to ${m.reply.n}.` : m.choice ? `Choice ${m.choice.pick + 1}, to the question ${m.choice.ask}.` : `${headOf(m.re)}${stepHead(m)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, images[0] ?? null)
+             for (; !m.dest && m.sent < images.length;) await part(m, `Picture ${m.sent + 1} of ${images.length}, for the message ${m.id}.`, images[m.sent])
+             if ((m.thumbs?.length ?? 0) > (m.went ?? 0)) m.steps.push(['Not all of the pictures went along: they were only in the page that was closed', Date.now(), '', true])
+-            m.state = 'server'; whole.delete(m.id); if (R.stepOf(m.step)) { R.say(m.step, 'said'); drawBand() } if (drawer && m.re?.title) tell({ fb: 'went', title: m.re.title })
++            m.state = 'server'; whole.delete(m.id); if (R.stepOf(m.step)) { R.say(m.step, 'said'); R.begin(m.step, R.now()?.step === m.step && !!text.value.trim()); drawBand() } if (drawer && m.re?.title) tell({ fb: 'went', title: m.re.title })
+         } catch (e) { m.state = 'failed'; m.why = `${plainly(e)}${m.sent ? ' The words are there, and not all of the pictures.' : ''}`; const s = m.steps.at(-1); if (s && !s[1]) { s[1] = Date.now(); s[3] = true } }
+         await mem.save({}); draw(shown.has(m.id) ? m.id : undefined)
+     }
+diff --git a/website/assets/feedback/review.mjs b/website/assets/feedback/review.mjs
+index 86b2b6900..77a90b361 100644
+--- a/website/assets/feedback/review.mjs
++++ b/website/assets/feedback/review.mjs
+@@ -1,6 +1,6 @@
+ /* review.mjs: the band of Messages while somebody walks a workflow of /admin/review/ (Issues__Send #1045, drawn by cl-1.send.design). The page Review keeps { step, at, said } under KEY, and no word:
+  * which step it is comes from there, and only by its id; title, page and agent come from review-steps.js, which the build makes from review.json. Here `said` is written: 'fine', or 'said' once the
+- * server has a message. A step is good for an hour after the last thing that was done with it. */
++ * server has a message; and `begun`, that a step has words that were not sent. A step is good for an hour after the last thing that was done with it. */
+ import { STEPS } from './review-steps.js'
+ export const KEY = 'send.sgit.ai.review', HOUR = 3_600_000
+ const read = () => { try { const r = JSON.parse(localStorage.getItem(KEY)); return r && typeof r === 'object' && !Array.isArray(r) ? r : {} } catch { return {} } }, write = r => { try { localStorage.setItem(KEY, JSON.stringify(r)) } catch { /* the band goes, and the words stay */ } }
+@@ -10,6 +10,8 @@ export const pathOf = s => s.page.split(/[?#]/)[0]
+ export const now = () => { const { step, at } = read(), s = stepOf(step); return s && at <= Date.now() + 60_000 && at > Date.now() - HOUR ? s : null }
+ export const how = id => { const s = read().said; return s && Object.hasOwn(s, id) ? s[id] : null }
+ export const say = (id, what) => { const r = read(), said = { ...r.said }; if (what) said[id] = what; else delete said[id]; write({ ...r, said, ...r.step === id ? { at: Date.now() } : {} }) }
++/** Words in the box of a step that were not sent: that there are some, never which. */
++export const begin = (id, yes) => { const r = read(), begun = { ...r.begun }; if (!!begun[id] === yes) return; if (yes) begun[id] = true; else delete begun[id]; write({ ...r, begun }) }
+ export const to = id => write({ ...read(), step: id, at: Date.now() })
+ export const end = () => { const { step, at, ...r } = read(); write(r) }
+ export const beside = (s, by) => stepOf(`${s.step.split('/')[0]}/${s.n + by}`)

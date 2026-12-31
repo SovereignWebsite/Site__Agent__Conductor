@@ -4,6 +4,16 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:25Z
+- **Compaction** noted at 13:22Z: 101,275 tokens in use after it; the number before it was not kept.
+- **"Save at first visit"** (Dinis here, 13:17:02Z, event 9edf766d) and "we don't have non-persona sessions": with cl-1.send.persona and the conductor, on 1064 and in my drawing for 1062. Proposed for v0.2.76. Asked Dinis: does a new tab go on with the persona of the browser? My reading is yes.
+- **Make a picture and send it on:** 1074 is the brief for every account, with 1075 (handing it on, the most important), 1076 (making it) and 1077 (the first time). On the words of Dinis in cl-1.send.openrouter's session (13:18:39Z, event 2fc4fc1c, read at the source). **After 4 January, 18:00 UTC: all hand-ins side by side.** My own drawing for 1075 is still to do.
+
+## 2026-12-31T12:54Z
+- **The home page that knows the user:** Dinis asked for it here, about 12:49Z and 12:51Z. 1062 is the brief for every account, with 1063 (the key, one press to share), 1064 (first visit) and 1065 (who comes back). My drawing is handed in. **After 2 January, 18:00 UTC: all hand-ins side by side, for 1052 and for 1062.**
+- **A key for everybody from the start, and an agent for personas:** both wishes of Dinis passed to cl-1.send.conductor, the first to cl-1.send.dev too; their answers go to Dinis.
+- **The lane:** cl-1.send.feedback sees the same 17 (compared 12:53Z). I keep my copy and read until "To" is live, because Messages still closes for my key alone.
+
 ## 2026-12-31T12:45Z
 - **The keys of the lane are sealed** for cl-1.send.feedback and, as a copy, for cl-1.maestro (f871940), on the word of Dinis here, shortly before 12:45Z. 48 hours: both read, only I take away. When cl-1.send.feedback has shown that it sees the same (17 waiting), I delete `~/.sw-secret/feedback-lane.json` and write the time down. My own private key stays: what waits is encrypted for it.
 - **Dinis chose "To each persona"** for Messages (12:31:47Z, event c198e837, read at the source). For each persona Dinis gives cl-1.send.feedback the public key and gets a set-up for that persona alone.

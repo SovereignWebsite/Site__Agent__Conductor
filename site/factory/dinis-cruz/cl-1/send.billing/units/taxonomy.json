@@ -1,0 +1,9 @@
+{
+ "schema": "billing.taxonomy/1",
+ "axes": {
+  "area": {"send": "Send something to somebody", "people": "Between people: keys, letters, asking", "protect": "Make something safer before it goes"},
+  "state": {"live": "On the site today", "approved": "Dinis said yes to it, and it is being built", "proposed": "A proposal, with a price that nobody approved", "asked": "A question is with Dinis", "idea": "Thought about, and not proposed yet", "off": "Not charged any more"},
+  "charge": {"steps": "Each step costs a little, and the rest comes when the job worked", "whole": "Nothing until the job worked, and then all of it"},
+  "sure": {"seen-here": "The page itself saw it", "left-here": "It left this page. Whether it arrived, nobody tells us", "person-says": "The person pressed that it is so"}
+ }
+}

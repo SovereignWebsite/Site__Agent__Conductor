@@ -1,0 +1,355 @@
+diff --git a/tests/parts.json b/tests/parts.json
+index 19e186034..137b6ac2e 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -130,6 +130,7 @@
+   {"file": "next", "seconds": 30},
+   {"file": "admin", "seconds": 40, "about": "/admin/: the frame, what waits, and the pages that show data (Issues__Send #521)"},
+   {"file": "review", "seconds": 8, "about": "/admin/review/: the workflows, their steps, and what Messages is told (Issues__Send #1045)"},
++  {"file": "activity", "seconds": 40, "about": "/admin/activity/: what our agents did on GitHub (Issues__Send #1052)"},
+   {"file": "issues", "seconds": 40, "about": "/admin/issues/: every issue of Send, to search and to follow (Issues__Send #515)"},
+   {"file": "badges", "part": "earn", "seconds": 28},
+   {"file": "badges", "part": "keep", "seconds": 45},
+diff --git a/tests/test_activity.mjs b/tests/test_activity.mjs
+new file mode 100644
+index 000000000..c0f424e6d
+--- /dev/null
++++ b/tests/test_activity.mjs
+@@ -0,0 +1,64 @@
++/* test_activity.mjs: /admin/activity/, what the agents of Send did on GitHub (Issues__Send #1052).
++ * The file here is made up. Nothing is asked of maestro.agent.sovereignweb.site: this machine answers for it. The page is as it is published, with its own policy.
++ *
++ *   node --test tests/test_activity.mjs
++ *
++ * The settings are those of browser.mjs: SEND_API, AXE, SHOTS. */
++import { describe, test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { WAIT, start, end, visitor, look, go } from './browser.mjs'
++
++const FILE = 'https://maestro.agent.sovereignweb.site/observatory/data/activity.json', back = h => new Date(Date.now() - h * 3600000).toISOString().slice(0, 19) + 'Z', HOME = 'SovereignWebsite/Made__Up'
++const last = (h, title, more = {}) => ({ time: back(h), title, url: `https://github.com/${HOME}/commit/abcdef1234`, repository: HOME, ...more })
++const agent = (name, day, week, last, more = {}) => ({ agent: name + '@dinis', account: 'x', role: 'Made up', commits_24h: day, commits_7d: week, last, issues: [], ...more })
++const file = (more = {}, top = {}) => ({ schema: 'agent-activity/1', generated_at: back(1), note: 'A commit is a step.', ...top, send: { last_24h: 12, last_7d: 40, match: {},
++    agents: [agent('x.one', 3, 30, last(3, 'send-7: a made-up step')), agent('x.two', 9, 9, last(5, 'Another step'), { issues: [{ number: 41, last_time: back(5) }, { number: 7, last_time: back(6) }] }), agent('x.rests', 0, 1, last(50, 'Long ago')), agent('x.never', 0, 0, null, { role: null })],
++    repositories: [{ repository: HOME, commits_24h: 12, commits_7d: 40, last: { ...last(3, 'send-7: a made-up step'), agent: 'x.one@dinis' } }], by_hour: [{ hour: '2026-12-30T10:00Z', commits: 2 }, { hour: '2026-12-30T11:00Z', commits: 8 }], ...more } })
++async function open(at = '/admin/activity/', { answer = file(), ...options } = {}) {
++    const v = await visitor({ server: false, lost: true, ...options }); v.read = []
++    await v.context.route('https://maestro.agent.sovereignweb.site/**', r => { v.read.push(`${r.request().method()} ${r.request().url()}`); return r.fulfill(typeof answer === 'number' ? { status: answer, headers: { 'access-control-allow-origin': '*' }, body: '' } : { contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(answer) }) })
++    await go(v.page, at); return v
++}
++const seen = page => page.$$eval('.a-row b', b => b.map(x => x.textContent)), press = (page, name) => page.getByRole('button', { name, exact: true }).click()
++
++describe('Activity in Admin', { concurrency: 3 }, () => {
++    before(() => start({ asIs: true }), { timeout: WAIT }); after(end)
++
++    test('who did the most in the last day comes first; the week, the quiet ones and the repositories; one file is read, and it says from when it is', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); assert.deepEqual(await seen(page), ['x.two', 'x.one']); assert.deepEqual(v.read, ['GET ' + FILE]); assert.match(await page.innerText('#v-line'), /^12 commits in a day, by 2 agents\. As of \d+ \w+ at \d\d:\d\d UTC$/)
++        for (const [name, want, count] of [['In the week 3', ['x.one', 'x.two', 'x.rests'], '3 agents'], ['Quiet for a day 2', ['x.rests', 'x.never'], '2 agents'], ['Repositories 1', [HOME], '1 repository'], ['In the last day 2', ['x.two', 'x.one'], '2 agents']]) { await press(page, name); assert.deepEqual(await seen(page), want, name); assert.equal(await page.innerText('#v-count'), count) }
++        assert.match(await page.innerText('.a-row >> nth=1'), /^3\s+x\.one\s+send-7: a made-up step · 3 hours ago$/); assert.match(await page.innerText('.a-from'), /^A commit is a step\. From maestro\.agent\.sovereignweb\.site, not signed yet\./)
++        assert.equal(await page.locator('.v-hours rect').count(), 2); assert.match(await page.getAttribute('.v-hours svg', 'aria-label'), /^Commits in each of the last 2 hours\. The most: 8, in the hour before 30 December at 11:00 UTC$/); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a search looks everywhere, so that a quiet agent is found too', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); await page.fill('#v-find', 'never'); assert.deepEqual(await seen(page), ['x.never']); assert.match(await page.innerText('.a-row'), /No commit in two weeks/); await page.fill('#v-find', 'made-up step'); assert.deepEqual((await seen(page)).sort(), [HOME, 'x.one']); assert.equal(await page.innerText('#v-count'), '2 found')
++        await page.fill('#v-find', 'zzz'); assert.match(await page.innerText('#v-rows'), /None fits/); assert.equal(v.read.length, 1); await v.context.close()
++    })
++    test('one agent: its last commit, its issues lead to the page Issues, the address leads to it, and Back works', async () => {
++        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); await page.locator('.a-row', { hasText: 'x.two' }).click(); await page.waitForSelector('#v-one h2'); assert.match(page.url(), /\?of=x\.two%40dinis$/); assert.equal(await page.evaluate(() => document.activeElement.id), 'v-one')
++        assert.match(await page.innerText('#v-one'), /x\.two\s+Made up\s+9 commits in the last day, 9 in the week\.\s+The last one\s+Another step 5 hours ago\s+SovereignWebsite\/Made__Up\s+Issues that its headlines name\s+41\s+7\s+This week, the newest first\. It is not a list of what it was given\./)
++        assert.deepEqual(await page.$$eval('#v-one a', a => a.map(x => x.getAttribute('href'))), [`https://github.com/${HOME}/commit/abcdef1234`, 'https://github.com/' + HOME, '/admin/issues/?issue=41', '/admin/issues/?issue=7']); assert.equal(await page.locator('#activity a[href^="https:"]:not([rel=noreferrer])').count(), 0)
++        await page.locator('.a-row', { hasText: 'x.one' }).click(); await page.waitForFunction(() => /x\.one/.test(document.querySelector('#v-one h2').textContent)); await page.goBack(); await page.waitForFunction(() => /x\.two/.test(document.querySelector('#v-one h2').textContent)); await v.context.close()
++        const w = await open('/admin/activity/?of=x.never%40dinis', { viewport: { width: 390, height: 844 } }); await w.page.waitForSelector('#v-one h2'); assert.match(await w.page.innerText('#v-one'), /None in two weeks\. Silence on GitHub does not say that an agent has stopped\./); await press(w.page, 'Back to the list'); await w.page.waitForSelector('#v-one', { state: 'hidden' }); assert.match(w.page.url(), /\/admin\/activity\/$/); await w.context.close()
++    })
++    test('an address is made here: from the file only a hash and a name of one exact form are taken, and anything else stays as words', async () => {
++        const good = `https://github.com/${HOME}/commit/abcdef1234`, wrong = [{ url: 'javascript:alert(1)' }, { url: good + '?x=1' }, { url: good + '#x' }, { url: `https://github.com/${HOME}/commit/ABCDEF1234` }, { url: `https://github.com/${HOME}/tree/abcdef1234` }, { repository: 'stranger/x' }, { repository: 'SovereignWebsite/..' }, { repository: 'SovereignWebsite/a/b' }, { repository: 'SovereignWebsite/a?b' }, { repository: 'SovereignWebsite-x/a' }]
++        const title = '<img src=x onerror=alert(1)>', v = await open('/admin/activity/', { answer: file({ agents: [...wrong, { url: 'https://stranger.example/x/commit/abcdef1234' }].map((x, i) => agent('x.a' + i, 1, 1, last(1, title, x))) }) }), { page } = v; await page.waitForSelector('.a-row')
++        for (let i = 0; i <= wrong.length; i++) {
++            await page.locator('.a-row', { has: page.getByText('x.a' + i, { exact: true }) }).click(); await page.waitForFunction(n => document.querySelector('#v-one h2')?.textContent === n, 'x.a' + i); const to = await page.$$eval('#v-one a', a => a.map(x => x.href)); assert.match(await page.innerText('#v-one'), /<img src=x/)
++            if (i === wrong.length) assert.deepEqual(to, [good, 'https://github.com/' + HOME], 'the host in the file is never used'); else assert.ok(to.every(x => x === 'https://github.com/' + HOME), JSON.stringify([wrong[i], to]))
++        }
++        assert.equal(await page.locator('#activity img').count(), 0); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    test('a file of another form is refused whole and said; "Try again" reads it again; an old one is said in the colour of a warning', async () => {
++        const one = x => file({ agents: [{ ...agent('x.one', 1, 1, last(1, 'x')), ...x }] }), bad = { gone: 500, count: one({ commits_24h: '1' }), minus: one({ commits_7d: -1 }), turned: one({ role: 'a \u202e b' }), long: one({ agent: 'a'.repeat(401) }), time: file({}, { generated_at: 'today' }), issue: one({ issues: [{ number: '7' }] }), hours: file({ by_hour: [{ hour: 'x', commits: 1 }] }), none: { schema: 'x' }, large: file({}, { more: 'x'.repeat(200001) }) }
++        for (const [name, answer] of Object.entries(bad)) { const v = await open('/admin/activity/', { answer }); await v.page.waitForSelector('[role=alert]'); assert.match(await v.page.innerText('[role=alert]'), /This did not load\. Last try: /, name); assert.equal(await v.page.locator('.a-row').count(), 0, name); assert.deepEqual(v.faults, [], name); await v.context.close() }
++        const v = await open('/admin/activity/', { answer: 404 }); await v.page.waitForSelector('[role=alert]'); await v.context.route(FILE, r => r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(file({}, { generated_at: back(40) })) })); await press(v.page, 'Try again'); await v.page.waitForSelector('.a-row'); assert.match(await v.page.innerText('#v-line .a-old'), /^It can be old: as of /); await v.context.close()
++    })
++    for (const colorScheme of ['light', 'dark']) test(`how it looks, ${colorScheme}: phone and computer, and nothing wider than the screen with double text`, async () => {
++        for (const width of [320, 390, 1280]) for (const at of ['', '?of=x.two%40dinis']) {
++            const v = await open('/admin/activity/' + at, { colorScheme, viewport: { width, height: 844 } }), { page } = v; await page.waitForSelector(at ? '#v-one h2' : '.a-row'); await look(page, `activity${at ? '-one' : ''}-${colorScheme}-${width}`)
++            for (const size of ['100%', '200%']) { await page.evaluate(s => { document.documentElement.style.fontSize = s }, size); const wide = await page.evaluate(() => document.documentElement.scrollWidth); assert.ok(wide <= width, `${width} ${size}: ${wide}`) } await v.context.close()
++        }
++    })
++})
+diff --git a/tools/check.py b/tools/check.py
+index 3301f299e..cae68f5d0 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -345,6 +345,7 @@ class Gate:
+             notes = notes or (rel.as_posix() == 'feedback/index.html' and set(rule.get('connect-src', [])) <= {'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp', 'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'})          # /feedback/ writes to its lane, and to nothing else (Issues__Send #228), and reads the one vault with the answers (#654)
+             notes = notes or (rel.as_posix() in ADMIN_READS and rule.get('connect-src') == ['https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # five pages of Admin read the files of one folder, and reach nothing else (Issues__Send #521)
+             notes = notes or (rel.as_posix() == 'admin/issues/index.html' and rule.get('connect-src') == ['https://sovereignwebsite.github.io/Issues__Send/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # /admin/issues/ reads the published files of our issues, and reaches nothing else (Issues__Send #515)
++            notes = notes or (rel.as_posix() == 'admin/activity/index.html' and rule.get('connect-src') == ['https://maestro.agent.sovereignweb.site/observatory/data/activity.json', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # /admin/activity/ reads one file, and reaches nothing else (Issues__Send #1052)
+             if rule['default-src'] != ["'none'"] or (rule.get('connect-src', only) != only and not notes) or 'require-trusted-types-for' not in rule: self.fail(f'{rel}: the policy is wider than it should be')
+             if not notes and ('connect-src' in rule) != ('assets/policy.js' in ours): self.fail(f'{rel}: a page that talks to a server needs assets/policy.js, and only such a page')
+             if re.search(r'localhost|127\.0\.0\.1', policy + ''.join(re.findall(r'data-connect="[^"]*"', text))): self.fail(f'{rel}: the live policy allows this machine')
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index 0325ce4ba..804502067 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -573,6 +573,7 @@ class Site:
+              'notes':         'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp',
+              'admin-data':    'https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/',   # the files of what waits, who works and the numbers, to read, on five pages of Admin only (Issues__Send #521)
+              'admin-issues':  'https://sovereignwebsite.github.io/Issues__Send/',   # the published files of our issues, to read, on /admin/issues/ alone (Issues__Send #515)
++             'admin-activity': 'https://maestro.agent.sovereignweb.site/observatory/data/activity.json',   # one file, exactly: what our agents did on GitHub, to read, on /admin/activity/ alone (Issues__Send #1052)
+              'feedback':      'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6',   # the feedback lane, exactly: only /feedback/ may write to it (Issues__Send #228)
+              'answers':       'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'}   # the vault with the answers, to read, on /feedback/ alone (Issues__Send #654)   # the write-only box of the counting, exactly (no slash at the end), on counted pages only: not the host, so that nothing else can be sent there (Issues__Send #206)
+     QUIET = ('/secret/', '/briefing/', '/contacts/', '/tools/', '/use-cases/ask-for-a-secret/', '/use-cases/between-agents/', '/use-cases/for-one-person/', '/use-cases/send-a-password/', '/use-cases/wifi-for-a-guest/', '/use-cases/write-to-each-other/', '/use-cases/brief-a-board/', '/use-cases/send-an-invitation/', '/use/credit/thanks/')   # closed pages: their policy stays shut (Issues__Send #206, group B)
+diff --git a/website/assets/admin.css b/website/assets/admin.css
+index 909d57b7d..4a046f42b 100644
+--- a/website/assets/admin.css
++++ b/website/assets/admin.css
+@@ -32,9 +32,8 @@
+ .a-row{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 8px;padding:10px 14px;color:var(--sg-text);text-decoration:none;overflow-wrap:anywhere}.a-row:hover,.a-row[aria-current]{background:var(--sg-tint)}.a-row[aria-current]{box-shadow:inset 4px 0 var(--sg-accent)}
+ .a-row b{color:var(--sg-text-heading);font-weight:600}.a-row small{grid-column:2}.a-row>span{color:var(--sg-text-muted)}.a-over b{color:var(--sg-text-muted);font-weight:400}
+ .a-tag{display:inline-block;margin:2px 6px 0 0;padding:0 8px;border:1px solid var(--sg-control-border);border-radius:7px;font-size:.88rem;color:var(--sg-text)}.a-tag-you{border-color:var(--sg-warn);color:var(--sg-warn);font-weight:650}.a-tag-ready{background:var(--sg-tint);border-color:var(--sg-accent)}
+-@media(max-width:899px){.a-both #i-rows{display:none}}
+-@media(min-width:900px){.a-in .a-head{grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end}.a-choice{flex-wrap:wrap}.a-both{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.a-both #i-one{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}.a-back{display:none}}
+-/* /admin/issues/ alone */
+-#issues{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}#issues p{margin:0}
+-#i-one{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);background:var(--sg-panel);border:1px solid var(--sg-border);border-radius:15px;padding:18px;overflow-wrap:anywhere;scroll-margin-top:80px}#i-one[hidden]{display:none}#i-one:focus{outline:none}#i-one h2,#i-one h3{margin:0}#i-one h2{display:block;font-size:1.3rem}#i-one h3{font-size:1.02rem}
+-#i-one li a{display:inline-block;padding:4px 0}.i-go{display:flex;flex-wrap:wrap;gap:6px 18px}.a-back{justify-self:start}
++@media(max-width:899px){.a-both>:first-child{display:none}}
++@media(min-width:900px){.a-in .a-head{grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end}.a-choice{flex-wrap:wrap}.a-both{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.a-both .a-one{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}.a-back{display:none}}
++.a-one{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);background:var(--sg-panel);border:1px solid var(--sg-border);border-radius:15px;padding:18px;overflow-wrap:anywhere;scroll-margin-top:80px}.a-one[hidden]{display:none}.a-one:focus{outline:none}.a-one h2,.a-one h3{margin:0}.a-page .a-one h2{display:block;font-size:1.3rem}.a-one h3{font-size:1.02rem}.a-one li a{display:inline-block;padding:4px 0}.a-back{justify-self:start}
++#issues,#activity{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}#issues p,#activity p{margin:0}.i-go{display:flex;flex-wrap:wrap;gap:6px 18px}
++.v-hours{margin:0}.v-hours svg{display:block;width:100%;height:60px;border-bottom:1px solid var(--sg-control-border)}.v-hours rect{fill:var(--sg-accent)}.a-one .v-issues{display:flex;flex-wrap:wrap;gap:2px 16px}
+diff --git a/website/assets/app/activity.js b/website/assets/app/activity.js
+new file mode 100644
+index 000000000..75f85bea3
+--- /dev/null
++++ b/website/assets/app/activity.js
+@@ -0,0 +1,70 @@
++/* activity.js: /admin/activity/, what the agents of Send did on GitHub in the last day and week (Issues__Send #1052; Dinis, 31 December 2026: "available on the sgit admin pages").
++ *
++ * It reads one file, which cl-1.observatory makes from the public repositories a few times a day. It is public and not signed: see admin-parts.js.
++ * From the address of a commit in the file only its hash is taken, and from a repository only its name, both in one exact form. The address is made here (cl-1.security.semgrep, 31 December 2026). */
++import { el, words, list, has, count, time, read, ago, asOf, choice, lost } from './admin-parts.js'
++const FILE = 'https://maestro.agent.sovereignweb.site/observatory/data/activity.json', FROM = 'https://maestro.agent.sovereignweb.site/observatory/'
++const $ = s => document.querySelector(s), box = $('#activity'), SHORT = words(400)
++const last = more => x => x === null || has({ time, title: SHORT, url: SHORT, ...more })(x), issue = has({ number: x => Number.isInteger(x) && x > 0 && x < 1000000 })
++const FORM = has({
++    generated_at: time, note: words(1000), send: has({
++        last_24h: count, last_7d: count, by_hour: list(has({ hour: time, commits: count }), 200),
++        agents: list(has({ agent: SHORT, role: x => x === null || x === undefined || words(2000)(x), commits_24h: count, commits_7d: count, last: last({ repository: SHORT }), issues: list(issue, 50) }), 500),
++        repositories: list(has({ repository: SHORT, commits_24h: count, commits_7d: count, last: last({ agent: SHORT }) }), 500)
++    })
++})
++/** The address of a repository of ours, or of a commit in it. null when the name or the hash has another form. */
++const place = name => /^(SovereignWebsite|SGit-AI)\/(?!\.{1,2}$)[A-Za-z0-9._-]{1,100}$/.test(name) ? 'https://github.com/' + name : null
++const commit = (name, url) => { const hash = /\/commit\/([0-9a-f]{7,40})$/.exec(url)?.[1]; return place(name) && hash ? `${place(name)}/commit/${hash}` : null }
++
++const WHICH = [['day', 'In the last day', x => x.agent && x.day], ['week', 'In the week', x => x.agent && x.week], ['quiet', 'Quiet for a day', x => x.agent && !x.day], ['places', 'Repositories', x => !x.agent]]
++const ALL = new Map(); let which = 'day', shown = '', note = ''
++const plain = name => name.replace(/@dinis$/, ''), some = (n, what) => n === 1 ? `1 ${what}` : `${n} ${what}s`
++
++function take(send) {
++    ALL.clear(); const put = (name, x, more) => ALL.set(name, { name, day: x.commits_24h, week: x.commits_7d, last: x.last, issues: [], role: '', ...more, text: [name, more.role, x.last?.title].join(' ').toLowerCase() })
++    for (const a of send.agents) put(a.agent, a, { agent: true, role: a.role || '', where: a.last?.repository, issues: a.issues.map(i => i.number) })
++    for (const r of send.repositories) put(r.repository, r, { agent: false, where: r.repository, by: r.last?.agent })
++}
++const row = x => el('a', { className: x.day ? 'a-row' : 'a-row a-over', href: '?of=' + encodeURIComponent(x.name), 'aria-current': x.name === shown && 'true' },
++    el('span', {}, String(which === 'week' ? x.week : x.day)), el('b', {}, x.agent ? plain(x.name) : x.name), el('small', {}, x.last ? [x.last.title, ' · ', ago(new Date(x.last.time))] : 'No commit in two weeks'))
++function rows() {
++    const typed = $('#v-find').value.trim().toLowerCase().split(/\s+/).filter(Boolean), keep = WHICH.find(w => w[0] === which)[2], by = which === 'week' ? 'week' : 'day'
++    // What one searches for is looked for everywhere, so that a quiet agent is found too
++    const hits = [...ALL.values()].filter(x => typed.length ? typed.every(w => x.text.includes(w)) : keep(x)).sort((a, b) => which === 'quiet' ? (b.last?.time ?? '').localeCompare(a.last?.time ?? '') : b[by] - a[by] || (b.last?.time ?? '').localeCompare(a.last?.time ?? ''))
++    $('#v-count').textContent = typed.length ? `${hits.length} found` : which === 'places' ? some(hits.length, 'repository').replace('ys', 'ies') : some(hits.length, 'agent')
++    $('#v-rows').replaceChildren(hits.length ? el('ul', { className: 'a-rows' }, hits.map(x => el('li', {}, row(x)))) : el('p', {}, typed.length ? 'None fits. Take away a word.' : 'Nobody.'))
++}
++function one(name, moved) {
++    const x = ALL.get(name), at = $('#v-one'); shown = x ? name : ''; at.hidden = !x; $('.a-two').classList.toggle('a-both', !!x); rows(); if (!x) return moved && $('#v-find').focus()
++    const to = x.last && commit(x.where, x.last.url), said = x.last && (to ? el('a', { href: to, rel: 'noreferrer' }, x.last.title) : x.last.title), home = place(x.where ?? '')
++    at.replaceChildren(...[el('button', { type: 'button', className: 'a-back', onclick: () => go('') }, 'Back to the list'), el('h2', {}, x.agent ? plain(x.name) : x.name), x.role ? el('p', {}, x.role) : null,
++        el('p', {}, `${some(x.day, 'commit')} in the last day, ${x.week} in the week.`), el('h3', {}, 'The last one'), el('p', {}, x.last ? [said, ' ', el('small', {}, ago(new Date(x.last.time)), x.by ? ` by ${plain(x.by)}` : '')] : 'None in two weeks. Silence on GitHub does not say that an agent has stopped.'),
++        x.last && home ? el('p', {}, el('a', { href: home, rel: 'noreferrer' }, x.where)) : null,
++        x.issues.length ? [el('h3', {}, 'Issues that its headlines name'), el('ul', { className: 'v-issues' }, x.issues.map(n => el('li', {}, el('a', { href: '/admin/issues/?issue=' + n }, String(n))))), el('p', {}, el('small', {}, 'This week, the newest first. It is not a list of what it was given.'))] : null].flat().filter(Boolean))
++    if (moved) { at.focus({ preventScroll: true }); if (matchMedia('(max-width:899px)').matches) at.scrollIntoView() }
++}
++/** The commits of each hour as bars, and the same in words for whoever does not see them. */
++function hours(of) {
++    const S = 'http://www.w3.org/2000/svg', svg = document.createElementNS(S, 'svg'), most = Math.max(1, ...of.map(h => h.commits)), top = of.find(h => h.commits === most), W = 10
++    svg.setAttribute('viewBox', `0 0 ${of.length * W} 60`); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('role', 'img')
++    svg.setAttribute('aria-label', top ? `Commits in each of the last ${of.length} hours. The most: ${most}, in the hour before ${asOf(new Date(top.hour)).textContent.replace(/^.*of /, '')}` : 'No commits in these hours')
++    of.forEach((h, i) => { const tall = Math.round(h.commits / most * 58), bar = document.createElementNS(S, 'rect'); for (const [k, v] of Object.entries({ x: i * W + 1, y: 60 - tall, width: W - 2, height: tall })) bar.setAttribute(k, v); svg.append(bar) })
++    return el('figure', { className: 'v-hours' }, svg, el('figcaption', {}, el('small', {}, `Commits in each of the last ${of.length} hours, the newest at the right. The most in one hour: ${top ? most : 0}`)))
++}
++
++const asked = () => new URLSearchParams(location.search).get('of') ?? '', go = name => { history.pushState(null, '', name ? '?of=' + encodeURIComponent(name) : location.pathname); one(name, true) }
++async function show() {
++    try {
++        const { data } = await read(FILE, FORM, 200000), s = data.send; take(s); note = data.note; const many = k => [...ALL.values()].filter(WHICH.find(w => w[0] === k)[2]).length
++        $('#v-line').replaceChildren(`${some(s.last_24h, 'commit')} in a day, by ${some(many('day'), 'agent')}. `, asOf(new Date(data.generated_at)))
++        box.replaceChildren(s.by_hour.length ? hours(s.by_hour) : '', choice('Which ones', WHICH.map(([k, title]) => [k, title, many(k)]), which, k => { which = k; $('#v-find').value = ''; rows() }), el('div', { className: 'a-bar' }, el('span', { id: 'v-count', role: 'status' })),
++            el('div', { className: 'a-two' }, el('section', { id: 'v-rows', 'aria-label': 'The list' }), el('section', { id: 'v-one', className: 'a-one', 'aria-label': 'One of them', tabIndex: -1, hidden: true })),
++            el('p', { className: 'a-from' }, el('small', {}, note, ' From maestro.agent.sovereignweb.site, not signed yet. ', el('a', { href: FROM, rel: 'noreferrer' }, 'All agents, and more ways to see it'))))
++        $('#v-box').hidden = false; one(asked())
++    } catch { ALL.clear(); $('#v-box').hidden = true; $('#v-line').textContent = ''; box.replaceChildren(lost(show, el('a', { href: FROM, rel: 'noreferrer' }, 'The page that it comes from'))) }
++}
++$('#v-find').addEventListener('input', () => { if (ALL.size) rows() })
++addEventListener('popstate', () => { if (ALL.size) one(asked(), true) })
++box.addEventListener('click', e => { const a = e.target.closest('a[href^="?of="]'); if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); go(new URLSearchParams(a.search).get('of')) })
++show()
+diff --git a/website/assets/app/admin-parts.js b/website/assets/app/admin-parts.js
+new file mode 100644
+index 000000000..a48277594
+--- /dev/null
++++ b/website/assets/app/admin-parts.js
+@@ -0,0 +1,34 @@
++/* admin-parts.js: what the pages of Admin share that show a list and one of it: Issues (Issues__Send #515) and Activity (#1052). The form is by cl-1.send.design, the way to read by cl-1.security.semgrep.
++ *
++ * The files that they read are public and not signed. So what comes from one is text and never markup, a file has the form that the page says or is refused whole, and an address is made here and never taken from a file. */
++export const el = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (v !== undefined && v !== false) k in n ? n[k] = v : n.setAttribute(k, v); n.append(...kids.flat().filter(Boolean)); return n }
++
++// The form of a file. Words: no control characters but a new line and a tab, and none that turn the direction of the text
++export const words = most => x => typeof x === 'string' && x.length <= most && !/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/.test(x), list = (f, most) => x => Array.isArray(x) && x.length <= most && x.every(f)
++export const has = form => x => x !== null && typeof x === 'object' && !Array.isArray(x) && Object.entries(form).every(([k, f]) => f(Object.hasOwn(x, k) ? x[k] : undefined)), count = x => Number.isInteger(x) && x >= 0
++export const time = x => typeof x === 'string' && /^20\d\d-\d\d-\d\dT\d\d:\d\d(:\d\d)?Z$/.test(x) && !isNaN(new Date(x))
++/** A file, no more than `most` bytes of it, before anything reads what it says. */
++export async function read(address, form, most) {
++    const stop = new AbortController(), late = setTimeout(() => stop.abort(), 20000)
++    try {
++        const r = await fetch(address, { cache: 'no-cache', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error', signal: stop.signal }); if (!r.ok) throw new Error('status ' + r.status)
++        const parts = [], from = r.body.getReader(); let size = 0
++        for (let p; !(p = await from.read()).done;) { size += p.value.length; if (size > most) { stop.abort(); throw new Error('too large') } parts.push(p.value) }
++        const bytes = new Uint8Array(size); let at = 0; for (const p of parts) { bytes.set(p, at); at += p.length }
++        const data = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes)); if (!form(data)) throw new Error('another form of the file')
++        return { data, at: r.headers.get('last-modified') }
++    } finally { clearTimeout(late) }
++}
++
++export const clock = d => d.toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }) + ' UTC'
++/** How long ago, in words, with the exact time on it. */
++export function ago(d) {
++    const m = Math.max(0, Math.round((Date.now() - d) / 60000)), h = Math.round(m / 60)
++    return el('time', { dateTime: d.toISOString(), title: clock(d) }, m < 2 ? 'just now' : m < 90 ? `${m} minutes ago` : h < 36 ? `${h} hours ago` : `${Math.round(h / 24)} days ago`)
++}
++/** From when a file is: "As of ...", and in the colour of a warning when it is older than a day or does not say it. */
++export function asOf(d) { const known = !isNaN(d), old = known && Date.now() - d > 86400000; return el('span', { className: old || !known ? 'a-old' : '' }, !known ? 'It does not say from when it is' : `${old ? 'It can be old: as' : 'As'} of ${clock(d)}`) }
++/** A row of buttons with their numbers, one of them pressed. of: [name, title, number] */
++export const choice = (label, of, now, press) => el('div', { className: 'a-choice', role: 'group', 'aria-label': label }, of.map(([k, title, n]) => el('button', { type: 'button', 'aria-pressed': String(k === now), onclick: e => { for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); press(k) } }, `${title} ${n}`)))
++/** What stands on the page when a file did not come. */
++export const lost = (again, ...more) => el('div', { className: 'a-lost', role: 'alert' }, el('p', { className: 'a-bad' }, `This did not load. Last try: ${clock(new Date())}`), el('p', {}, el('button', { type: 'button', className: 'btn', onclick: again }, 'Try again'), ' ', more))
+diff --git a/website/assets/app/issues.js b/website/assets/app/issues.js
+index ca2383335..1749ef54d 100644
+--- a/website/assets/app/issues.js
++++ b/website/assets/app/issues.js
+@@ -3,30 +3,16 @@
+  * It reads three kinds of files that Issues__Send publishes at each push: issues.json, graph.json, and issue.json of the one that is open. No token, and nothing goes to GitHub's API.
+  * Whoever can write to that place can change them, and they are not signed. So, as in admin.js: what comes from there is text and never markup, each file has the form that FORMS says or is refused whole,
+  * and an address is made here from the number and never taken from a file. Nothing is kept, and what one searches for stays on the page. */
++import { el, words, list, has, read, asOf, choice, lost } from './admin-parts.js'
+ const AT = 'https://sovereignwebsite.github.io/Issues__Send/', HUB = 'https://github.com/SovereignWebsite/Issues__Send/issues/'
+ const $ = s => document.querySelector(s), box = $('#issues')
+-const el = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (v !== undefined && v !== false) k in n ? n[k] = v : n.setAttribute(k, v); n.append(...kids.flat().filter(Boolean)); return n }
+ 
+-const words = most => x => typeof x === 'string' && x.length <= most && !/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/.test(x), SHORT = words(400), number = x => Number.isInteger(x) && x > 0 && x < 1000000
+-const list = (f, most) => x => Array.isArray(x) && x.length <= most && x.every(f), has = form => x => x !== null && typeof x === 'object' && !Array.isArray(x) && Object.entries(form).every(([k, f]) => f(Object.hasOwn(x, k) ? x[k] : undefined))
++const SHORT = words(400), number = x => Number.isInteger(x) && x > 0 && x < 1000000
+ const FORMS = {
+     issues: has({ issues: list(has({ number, title: SHORT, status: SHORT, waiting_for: x => x === null || SHORT(x), labels: list(SHORT, 60), source: SHORT }), 20000) }),
+     graph: has({ edges: list(has({ from: SHORT, verb: SHORT, to: SHORT }), 100000) }),
+     one: has({ description: x => x === undefined || words(5000)(x) })
+ }
+-/** A file, no more than `most` bytes of it, before anything reads what it says. */
+-async function read(path, form, most) {
+-    const stop = new AbortController(), late = setTimeout(() => stop.abort(), 20000)
+-    try {
+-        const r = await fetch(AT + path, { cache: 'no-cache', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error', signal: stop.signal }); if (!r.ok) throw new Error('status ' + r.status)
+-        const parts = [], from = r.body.getReader(); let size = 0
+-        for (let p; !(p = await from.read()).done;) { size += p.value.length; if (size > most) { stop.abort(); throw new Error('too large') } parts.push(p.value) }
+-        const bytes = new Uint8Array(size); let at = 0; for (const p of parts) { bytes.set(p, at); at += p.length }
+-        const data = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes)); if (!FORMS[form](data)) throw new Error('another form of the file')
+-        return { data, at: r.headers.get('last-modified') }
+-    } finally { clearTimeout(late) }
+-}
+-
+ const WHICH = [['you', 'Marked for you', i => i.open && i.you], ['open', 'Open', i => i.open], ['ready', 'Ready', i => i.open && i.ready], ['next', 'Next', i => i.open && i.next], ['shut', 'Closed', i => !i.open], ['all', 'All', () => true]]
+ const HOW = [['list', 'Newest first'], ['map', 'By what it belongs to']], ALL = new Map(); let which = 'open', how = 'list', shown = 0
+ const AHEAD = { blocks: 'Has to come before', affects: 'Affects', 'found-in': 'Found in', 'worked-around-by': 'Worked around by', 'closed-following': 'Closed following' }
+@@ -66,26 +52,24 @@ async function one(n, moved) {
+         shut.length ? el('details', {}, el('summary', {}, `Its closed parts: ${shut.length}`), el('ul', {}, shut.map(m => el('li', {}, link(m))))) : null].flat().filter(Boolean))
+     if (moved) { at.focus({ preventScroll: true }); if (matchMedia('(max-width:899px)').matches) at.scrollIntoView() }
+     if (!i.folder) return about.replaceChildren('It has no folder yet, so its text is on GitHub only.')
+-    try { about.replaceChildren((await read(`issues/send-${n}/issue.json`, 'one', 200000)).data.description || 'Its folder has no short text.') } catch { about.replaceChildren('Its short text did not load. "Read all of it" has the page.') }
++    try { about.replaceChildren((await read(`${AT}issues/send-${n}/issue.json`, FORMS.one, 200000)).data.description || 'Its folder has no short text.') } catch { about.replaceChildren('Its short text did not load. "Read all of it" has the page.') }
+ }
+-const choice = (label, of, now, press) => el('div', { className: 'a-choice', role: 'group', 'aria-label': label }, of.map(([k, title, f]) => el('button', { type: 'button', 'aria-pressed': String(k === now), onclick: e => { press(k); for (const b of e.currentTarget.parentNode.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); rows() } }, f ? `${title} ${[...ALL.values()].filter(f).length}` : title)))
+-const clock = d => d.toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }) + ' UTC'
+ 
+ const asked = () => Number(new URLSearchParams(location.search).get('issue')) || 0
+ const to = n => { history.pushState(null, '', n ? '?issue=' + n : location.pathname); one(n, true) }
+ 
+ async function show() {
+     try {
+-        const [a, g] = await Promise.all([read('issues.json', 'issues', 5000000), read('graph.json', 'graph', 2000000)]), at = new Date(a.at ?? NaN), known = !isNaN(at), old = known && Date.now() - at > 86400000; take(a.data.issues, g.data.edges)
++        const [a, g] = await Promise.all([read(AT + 'issues.json', FORMS.issues, 5000000), read(AT + 'graph.json', FORMS.graph, 2000000)]); take(a.data.issues, g.data.edges)
+         const many = k => [...ALL.values()].filter(WHICH.find(w => w[0] === k)[2]).length, order = el('select', { id: 'i-how', onchange: e => { how = e.target.value; rows() } }, HOW.map(([k, title]) => el('option', { value: k, selected: k === how }, title)))
+-        $('#i-line').replaceChildren(`${many('open')} open, ${many('you')} marked for you. `, el('span', { className: old || !known ? 'a-old' : '' }, !known ? 'It does not say from when it is' : `${old ? 'It can be old: as' : 'As'} of ${clock(at)}`))
+-        box.replaceChildren(choice('Which issues', WHICH, which, k => { which = k }), el('div', { className: 'a-bar' }, el('span', { id: 'i-count', role: 'status' }), el('label', {}, el('span', { className: 'g-vh' }, 'The order'), order)),
+-            el('div', { className: 'a-two' }, el('section', { id: 'i-rows', 'aria-label': 'The list' }), el('section', { id: 'i-one', 'aria-label': 'One issue', tabIndex: -1, hidden: true })),
++        $('#i-line').replaceChildren(`${many('open')} open, ${many('you')} marked for you. `, asOf(new Date(a.at ?? NaN)))
++        box.replaceChildren(choice('Which issues', WHICH.map(([k, title]) => [k, title, many(k)]), which, k => { which = k; rows() }), el('div', { className: 'a-bar' }, el('span', { id: 'i-count', role: 'status' }), el('label', {}, el('span', { className: 'g-vh' }, 'The order'), order)),
++            el('div', { className: 'a-two' }, el('section', { id: 'i-rows', 'aria-label': 'The list' }), el('section', { id: 'i-one', className: 'a-one', 'aria-label': 'One issue', tabIndex: -1, hidden: true })),
+             el('p', { className: 'a-from' }, el('small', {}, 'From sovereignwebsite.github.io, not signed yet. Comments and later changes are on GitHub.')))
+         $('#i-box').hidden = false
+         one(asked())
+     } catch {
+-        ALL.clear(); $('#i-box').hidden = true; $('#i-line').textContent = ''; box.replaceChildren(el('div', { className: 'a-lost', role: 'alert' }, el('p', { className: 'a-bad' }, `This did not load. Last try: ${clock(new Date())}`), el('p', {}, el('button', { type: 'button', className: 'btn', onclick: show }, 'Try again'), ' ', el('a', { href: AT }, 'The same issues as plain pages'))))
++        ALL.clear(); $('#i-box').hidden = true; $('#i-line').textContent = ''; box.replaceChildren(lost(show, el('a', { href: AT }, 'The same issues as plain pages')))
+     }
+ }
+ // The address says which issue is open, as ?issue=485, so that it can be sent to somebody, and Back works. Another tab or window stays the browser's own
+diff --git a/website/data/admin.json b/website/data/admin.json
+index 1d5f5d460..544a791b0 100644
+--- a/website/data/admin.json
++++ b/website/data/admin.json
+@@ -8,6 +8,7 @@
+         { "title": "Media", "href": "/admin/media/", "count": "media" },
+         { "title": "Status", "href": "/admin/status/" },
+         { "title": "Agents", "href": "/admin/agents/" },
++        { "title": "Activity", "href": "/admin/activity/" },
+         { "title": "Numbers", "href": "/admin/numbers/" }
+       ]
+     },
+diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
+index da1e7e287..4c9e44e7c 100644
+--- a/website/data/page-kinds.json
++++ b/website/data/page-kinds.json
+@@ -3,6 +3,7 @@
+  "pages": {
+   "": {"talks": ["server", "vault-files", "drive", "drive-sign-out", "drive-photo"], "why": "the box that sends: to a Send server, into a vault, or into somebody's own Google Drive, with the photo of whoever is signed in there", "picture": true, "media": true},
+   "admin": {"talks": ["admin-data"], "why": "reads the public files of what waits, who works and the numbers"},
++  "admin/activity": {"talks": ["admin-activity"], "why": "reads one public file: what our agents did on GitHub"},
+   "admin/agents": {"talks": ["admin-data"], "why": "reads the public files of what waits, who works and the numbers"},
+   "admin/decisions": {"talks": ["admin-data"], "why": "reads the public files of what waits, who works and the numbers"},
+   "admin/drive-check": {"talks": ["server", "drive"], "why": "lists the files in somebody's own Google Drive. It asks no Send server: a candidate for less"},
+diff --git a/website/pages/admin/activity/index.html b/website/pages/admin/activity/index.html
+new file mode 100644
+index 000000000..12bbb6ff3
+--- /dev/null
++++ b/website/pages/admin/activity/index.html
+@@ -0,0 +1,14 @@
++---
++title: Activity
++description: What the agents of Send did on GitHub in the last day and week.
++look: product
++index: no
++policy: [admin-activity]
++---
++<div class="h-wrap h-admin a-page">
++<div class="h-admin__top a-head"><div><h1>Activity</h1><p id="v-line" role="status">Reading what was done.</p></div>
++<label class="a-find" id="v-box" hidden><span class="g-vh">Find an agent, a repository or a word</span><input id="v-find" type="search" autocomplete="off" placeholder="Find an agent, a repository or a word"></label></div>
++<div id="activity"></div>
++<noscript><p>This page reads its data with JavaScript. <a href="https://maestro.agent.sovereignweb.site/observatory/">The page that it comes from</a></p></noscript>
++</div>
++<script type="module" src="/assets/app/activity.js"></script>

@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T13:24Z
+- **v0.1.4 of Ask Send is live**, and Send v0.2.74 with the commands and the reading of our pages.
+- **Dinis wants ask.send.sgit.ai as a site of its own,** where new things are tried first. The plan is in work/ask-model/plan-own-site.md; nothing is built.
+- For v0.2.75 wait 0013, 0014, 0016, 0017 and 0018.
+
 ## 2026-12-31T11:59Z
 - **v0.1.3 is live.** Dinis signed in at OpenRouter and used it: it works.
 - **v0.1.4 is ready** (work/ask-model/0006), with 0013 and 0014 for Send: chats that are kept and outlive a new page, settings with the connection, the key and the tokens, a model that opens a page, and a page that explains it all. With security.

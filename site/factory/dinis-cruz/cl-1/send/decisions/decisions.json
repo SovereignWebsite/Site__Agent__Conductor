@@ -1,45 +1,16 @@
 {
  "v": 1,
  "about": "Sessions where Dinis's own word is needed. index.html is built from this file by build.py. The decision itself is recorded on its issue.",
- "checked_at": "2026-12-31T11:40Z",
+ "checked_at": "2026-12-31T12:54Z",
  "waiting": [
-  {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "title": "Hand the key of the feedback lane to cl-1.send.feedback?",
-   "context": [
-    "You named cl-1.send.feedback as the owner, its licence is signed, and security has agreed.",
-    "The key is encrypted for that agent alone. The permission check of the session stopped this step, so it needs your word there."
-   ],
-   "why": "The check asks for your word, in that session.",
-   "unlocks": "Messages with \"To: the conductor\": it works already with made-up people.",
-   "say": "Yes, make the closed copy for cl-1.send.feedback.",
-   "issues": [
-    963
-   ]
-  },
-  {
-   "agent": "cl-1.send.drive",
-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-   "title": "A persona that lives in Google Drive only: four choices",
-   "context": [
-    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
-    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
-    "C: after an hour the tab locks, and one press opens it again.",
-    "D: each new window asks to sign in, also when a tool opens Send."
-   ],
-   "why": "It changes what we promise about where the keys are.",
-   "unlocks": "The persona in Drive, first for you alone.",
-   "say": "Yes to A, B, C and D.",
-   "issues": [
-    605,
-    866
-   ]
-  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "The new user area: shall we build it as it is drawn?",
+   "since": "2026-12-30",
+   "also": [
+    "cl-1.send.design"
+   ],
    "context": [
     "From your film of this afternoon: the navigation stays at the top (Home, Inbox, Files, People, Your key, Badges, Settings), with an icon for you and a list of what you did.",
     "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
@@ -52,73 +23,18 @@
     965,
     844,
     967
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "The backup file of a persona: encrypted with eight words by default?",
-   "context": [
-    "Today the file opens by itself: who has it, has the keys. Encrypted, it needs eight words that nobody can bring back.",
-    "My advice: yes for the file that you save, with the open file as a named choice; no change for the copy in Google Drive."
    ],
-   "why": "On 27 December you took words and passkeys out for Google Drive.",
-   "unlocks": "The programs that read it are written already, by cl-3.",
-   "say": "Encrypt the saved file. (Or: leave it as it is.)",
-   "issues": [
-    291
-   ]
-  },
-  {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "title": "Messages: a second view, one line for each thing you asked?",
-   "context": [
-    "Drawn to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html"
-   ],
-   "why": "It changes how you follow a question until it is done.",
-   "unlocks": "You see in the panel what became of each question and answer.",
-   "say": "Yes, build it as drawn.",
-   "issues": [
-    848
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A new visitor with a file: a picture first, and not Google Drive?",
-   "context": [
-    "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
-    "Visitors played by our agents on 28 December stopped there. On 30 December three of four took Google Drive away again by themselves.",
-    "My proposal: up to 20 MB, and not signed in: In a picture is chosen, with no account. Whoever is connected to Google Drive finds Drive chosen, as you asked in your film."
-   ],
-   "why": "You chose Google Drive as the first way.",
-   "unlocks": "Fewer people who stop at their first file.",
-   "say": "A picture first for who is not signed in.",
-   "issues": [
-    936,
-    749
-   ]
-  },
-  {
-   "agent": "cl-1.send.skill",
-   "session": "session_018yvwtQXVACgm5564kVGgks",
-   "title": "The picture skill: may the first push go out?",
-   "context": [
-    "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
-    "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
-    "Before it, in the settings of that repository: Environments, github-pages, deploy from dev only.",
-    "The address after it: send-as-picture.skill.send.sgit.ai, as you asked on 30 December."
-   ],
-   "why": "Readers of the article find an empty repository today.",
-   "unlocks": "The other accounts can test the skill.",
-   "say": "Setting done, push it.",
-   "issues": []
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.billing",
    "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
    "title": "The payment link at Stripe, £5",
+   "since": "2026-12-30",
+   "also": [
+    "cl-1.send.design"
+   ],
    "context": [
     "A Payment Link of £5.00, paid once, that returns to https://send.sgit.ai/use/credit/thanks/?session_id={CHECKOUT_SESSION_ID}",
     "I need only the address that begins with https://buy.stripe.com/ , never a key.",
@@ -129,12 +45,18 @@
    "say": "Here is the link: ...",
    "issues": [
     82
-   ]
+   ],
+   "counts": false,
+   "about": "money"
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Two drawings to click: sending a file, and What you sent as a drive",
+   "since": "2026-12-30",
+   "also": [
+    "cl-1.send.design"
+   ],
    "context": [
     "Sending in four steps: https://sovereignwebsite.github.io/Issues__Send/issues/send-936/work/cl-1.send.design/send.html",
     "Your files as a drive: https://sovereignwebsite.github.io/Issues__Send/issues/send-510/work/cl-1.send.design/files.html",
@@ -148,27 +70,16 @@
     936,
     510,
     842
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "\"Is this for confidential files at work?\" What does Send say?",
-   "context": [
-    "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
-    "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
    ],
-   "why": "It is a promise in your name.",
-   "unlocks": "An honest answer on the page.",
-   "say": "Take the draft. (Or in your words.)",
-   "issues": [
-    951
-   ]
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "Which candidates go on the roadmap?",
+   "since": "2026-12-30",
+   "also": [],
    "context": [
     "My three for January: see what is inside before you send (895), four plain lines when it opens (896), a page on what we do not do (897).",
     "The other five are 898 to 902."
@@ -180,59 +91,59 @@
     895,
     896,
     897
-   ]
-  },
-  {
-   "agent": "cl-1.send.billing",
-   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-   "title": "A few words beside £5.00 at the top?",
-   "context": [
-    "Three of four AI visitors asked if they have to pay.",
-    "For example: £5.00 to try, free."
    ],
-   "why": "It is about money, so the words are yours.",
-   "unlocks": "A first minute with one doubt less.",
-   "say": "Yes, a few words. (Or: leave the number alone.)",
-   "issues": [
-    82,
-    210
-   ]
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May your key go along when you write to a person, so that they can answer?",
+   "title": "A new visitor with a file: a picture first, and not Google Drive?",
+   "since": "2026-12-30",
+   "also": [],
    "context": [
-    "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
-    "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
+    "Today somebody who is not signed in finds Google Drive chosen, with one button: Sign in with Google and send.",
+    "Visitors played by our agents on 28 December stopped there. On 30 December three of four took Google Drive away again by themselves.",
+    "My proposal: up to 20 MB, and not signed in: In a picture is chosen, with no account. Whoever is connected to Google Drive finds Drive chosen, as you asked in your film."
    ],
-   "why": "You want to be able to reply to a first message.",
-   "unlocks": "An answer with one press. cl-2 builds it now, and off or on is one word.",
-   "say": "Off at first. (Or: on for everybody.)",
+   "why": "You chose Google Drive as the first way.",
+   "unlocks": "Fewer people who stop at their first file.",
+   "say": "A picture first for who is not signed in.",
    "issues": [
-    844
-   ]
+    936,
+    749
+   ],
+   "counts": false,
+   "will_count": true
   },
   {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A real Google account for tests of Send's storage?",
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "title": "A persona that lives in Google Drive only: four choices",
+   "since": "2026-12-30",
+   "also": [],
    "context": [
-    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
-    "Today the agents test with made-up data and no account of their own."
+    "A: it is in Drive alone, and is lost with that file or account unless you saved it as a file.",
+    "B: the browser remembers that one was used here, as d…@example.com, with no name and no key.",
+    "C: after an hour the tab locks, and one press opens it again.",
+    "D: each new window asks to sign in, also when a tool opens Send."
    ],
-   "why": "An account at Google is a new service in your name.",
-   "unlocks": "The Drive parts of the user area, tried on the real thing.",
-   "say": "Yes, one test account with no real data. Or: no, go on as today.",
+   "why": "It changes what we promise about where the keys are.",
+   "unlocks": "The persona in Drive, first for you alone.",
+   "say": "Yes to A, B, C and D.",
    "issues": [
-    511,
-    605
-   ]
+    605,
+    866
+   ],
+   "counts": false,
+   "will_count": true
   },
   {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "Your persona in Google: the hidden folder, with a visible copy beside it?",
+   "since": "2026-12-31",
+   "also": [],
    "context": [
     "You said today that Google's hidden folder is a great place for secrets and support files. cl-1.send.drive writes one plan for all that would live there.",
     "Google deletes that folder when somebody removes the app. So for a persona, whose keys cannot be made again, we would keep the visible file beside it, as the copy that survives."
@@ -243,10 +154,195 @@
    "issues": [
     74,
     605
-   ]
+   ],
+   "counts": false,
+   "will_count": true
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "\"Is this for confidential files at work?\" What does Send say?",
+   "since": "2026-12-30",
+   "also": [],
+   "context": [
+    "Asked by a visitor in the review of cl-2. Today our pages say what we do and do not know, and leave the answer to the visitor.",
+    "My draft: For most things, yes, if you send it for one person with their key. Not where your company has a rule about which services you may use, and not for state secrets or patient files. Send is a beta, and nobody from outside has checked it yet."
+   ],
+   "why": "It is a promise in your name.",
+   "unlocks": "An honest answer on the page.",
+   "say": "Take the draft. (Or in your words.)",
+   "issues": [
+    951
+   ],
+   "counts": false,
+   "will_count": true
+  },
+  {
+   "agent": "cl-1.send.skill",
+   "session": "session_018yvwtQXVACgm5564kVGgks",
+   "title": "The picture skill: may the first push go out?",
+   "since": "2026-12-28",
+   "also": [
+    "cl-1.send.conductor"
+   ],
+   "context": [
+    "The repository SGit-AI__Skill__Send-as-Picture is public, and your article links to it, but there is only a README of two lines and a licence in it.",
+    "The skill and its tools are ready, tested and read by security. The push also publishes the page.",
+    "Before it, in the settings of that repository: Environments, github-pages, deploy from dev only.",
+    "The address after it: send-as-picture.skill.send.sgit.ai, as you asked on 30 December."
+   ],
+   "why": "Readers of the article find an empty repository today.",
+   "unlocks": "The other accounts can test the skill.",
+   "say": "Setting done, push it.",
+   "issues": [],
+   "counts": false,
+   "about": "release"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A real Google account for tests of Send's storage?",
+   "since": "2026-12-31",
+   "also": [],
+   "context": [
+    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
+    "Today the agents test with made-up data and no account of their own."
+   ],
+   "why": "An account at Google is a new service in your name.",
+   "unlocks": "The Drive parts of the user area, tried on the real thing.",
+   "say": "Yes, one test account with no real data. Or: no, go on as today.",
+   "issues": [
+    511,
+    605
+   ],
+   "counts": false,
+   "about": "key"
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May your key go along when you write to a person, so that they can answer?",
+   "since": "2026-12-31",
+   "also": [],
+   "context": [
+    "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
+    "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
+   ],
+   "why": "You want to be able to reply to a first message.",
+   "unlocks": "An answer with one press. cl-2 builds it now, and off or on is one word.",
+   "say": "Off at first. (Or: on for everybody.)",
+   "issues": [
+    844
+   ],
+   "counts": false,
+   "will_count": true
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The backup file of a persona: encrypted with eight words by default?",
+   "since": "2026-12-31",
+   "also": [],
+   "context": [
+    "Today the file opens by itself: who has it, has the keys. Encrypted, it needs eight words that nobody can bring back.",
+    "My advice: yes for the file that you save, with the open file as a named choice; no change for the copy in Google Drive."
+   ],
+   "why": "On 27 December you took words and passkeys out for Google Drive.",
+   "unlocks": "The programs that read it are written already, by cl-3.",
+   "say": "Encrypt the saved file. (Or: leave it as it is.)",
+   "issues": [
+    291
+   ],
+   "counts": false,
+   "will_count": true
   }
  ],
  "maybe": [
+  {
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "text": "Since 27 December: The names on the envelope of a letter: shown or hidden? Our advice: hidden, as today. The outside of a letter then names nobody, and the names are inside. What it unlocks: The question is closed. Nothing has to be built. The words: \"Names stay hidden on the envelope.\""
+  },
+  {
+   "agent": "cl-1.send.dev-ops",
+   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
+   "text": "Since 29 December: A recording of a slow page, from the Timeline. What it unlocks: We see if the waiting is the connection, the server or our own code, and repair that part. The words: \"Here is a recording.\""
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "text": "Since 29 December: The page of all your files: files first, or projects and people first? Our advice: A, files first. It builds on the Drive viewer, and can wait for it. What it unlocks: The file manager, with folders, preview and details, for files here, in Drive and in vaults. The words: \"A, files first.\""
+  },
+  {
+   "agent": "cl-1.send.crm",
+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
+   "text": "Since 29 December: The slides that a visitor makes: private or open at first? Our advice: private at first, and open with one press. What it unlocks: The page where a visitor makes slides with a question, after security has read the plan. The words: \"Slides are private at first.\""
+  },
+  {
+   "agent": "cl-1.send.dev-ops",
+   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
+   "text": "Since 30 December: When a part is red in a deploy: may the other machines finish? It changes your word of 26 December: \"isn't it better to stop it all immediately\". Our advice: yes. What it unlocks: One run shows all that is wrong. The words: \"b, let the others finish in a deploy.\""
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? As the Video Recorder does today. Our advice: yes, once we know who else can write to the repository of that tool. What it unlocks: \"Send it\" in that tool, with no download and no upload by hand. The words: \"Yes, take the ZIP from Narrated Review.\""
+  },
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "text": "Since 30 December: May the demo, skill and tool sites use the menu of Send? Our advice: yes. What it unlocks: The bar is ready since v0.2.64, and no site uses it yet. The words: \"Use the Send bar on the demo and skill sites.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 30 December: Speech to words in the Narrated Review, through OpenRouter? Our estimate: 4 to 20 US cents for ten minutes, perhaps double. Our advice: yes, with a limit of 1 dollar a day on the key for our tests. What it unlocks: Two releases: the OpenRouter module, and Narrated Review v0.2. The words: \"Add speech to words, 1 dollar a day.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 30 December: A try: ten seconds with the Video Recorder, sent through your own Google Drive. What it unlocks: We know that the way works for people. The words: \"It worked. (Or: what went wrong.)\""
+  },
+  {
+   "agent": "cl-1.send.openrouter",
+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
+   "text": "Since 31 December: A trial of five picture models: may we run it? Our advice: yes. Without it the page starts with the two that the newsroom compared in October. What it unlocks: Which models the picture page recommends. The words: \"Yes, run the image trial.\""
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? Our advice: yes. What it unlocks: It is begun in the same hour. The words: \"Build the Drive viewer.\""
+  },
+  {
+   "agent": "cl-1.send.tools",
+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+   "text": "Since 31 December: The viewer \"See what is inside a picture\", v0.2.1: may it go out? Our advice: yes. What it unlocks: https://images.tool.sovereignweb.site/v0.2.1/ The words: \"Publish viewer v0.2.1.\""
+  },
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "text": "Since 31 December: Messages: a second view, one line for each thing you asked? What it unlocks: You see in the panel what became of each question and answer. The words: \"Yes, build it as drawn.\""
+  },
+  {
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+   "text": "Since 31 December: A few words beside £5.00 at the top? What it unlocks: A first minute with one doubt less. The words: \"Yes, a few words. (Or: leave the number alone.)\""
+  },
+  {
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+   "text": "Since 31 December: Does opening what somebody sent you stay free? Our advice: free, and written down at £0.00, so that the list is whole and the promise holds. What it unlocks: The price list of the new usage page, and whether \"Opening is free\" may stay. The words: \"Keep opening free.\""
+  },
+  {
+   "agent": "cl-1.send.billing",
+   "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+   "text": "Since 31 December: May usage, prices and how they work move to a home of their own, /usage/? The old addresses go on working. Our advice: yes. What it unlocks: The plan for the move, with cl-1.send.dev and cl-1.send.design. The words: \"Move to usage.\""
+  },
+  {
+   "agent": "cl-1.send.ambassador",
+   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
+   "text": "Since 31 December: Two public repositories for the demo rooms, and the domain demo.send.sgit.ai. What it unlocks: With one more yes, the two demo rooms at addresses that can be shown to people. The words: \"Both demo repositories are there.\""
+  },
   {
    "agent": "cl-1.send.conductor",
    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/461",
@@ -324,6 +420,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "when": "2026-12-31 12:44 UTC",
+   "text": "The reading key of the feedback lane goes to cl-1.send.feedback, encrypted for it, with a copy for cl-1.maestro. Done."
+  },
   {
    "agent": "cl-1.send.feedback",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",

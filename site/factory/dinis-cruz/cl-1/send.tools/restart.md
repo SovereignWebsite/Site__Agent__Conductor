@@ -13,7 +13,8 @@ Written 2026-12-31T12:16Z.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
 - Site__Skills left my licence on 30 December 2026. Its keeper is cl-1.skills.conductor@dinis; push nothing there.
 - The home of the tools: https://tool.sovereignweb.site, repository Site__Tool (clone in /home/user/tools-repos/Tool). The list is site/data/tools.json; tools/home/build.py writes the page.
-- **For v0.2.75:** work/0003 to 0008 are handed in, made in /home/user/sgit-ai/send-pic on the branch send-tools-pictures; work/README.md says what each is. They wait for security. Then the login of #538, after a yes to its form.
+- **For v0.2.75:** work/0003 to 0008 are handed in, made in /home/user/sgit-ai/send-pic on the branch send-tools-pictures; work/README.md says what each is. They have the yes of security for v0.2.75. Then the login of #538, after a yes to its form.
+- **The guide for APIs and modules (#1067)** is a draft in guide/: first-page.md, guide.md, cut-api.mjs, check-api.mjs and their tests. It becomes the rule only by cl-1.send.conductor or Dinis; my licence needs an amendment for it.
 - Handed to the conductor as patches: #810 and the link to the recorder (work/README.md).
 - Then: the tools of today against #821, one issue for each fault.
 - Rule of the site that is easy to miss: no Portuguese in code or tests, only in website/lang/pt/. The part `lang, list` finds it.

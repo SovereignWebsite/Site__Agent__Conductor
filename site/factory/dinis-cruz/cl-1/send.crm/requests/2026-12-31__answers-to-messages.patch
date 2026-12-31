@@ -1,4 +1,4 @@
-From 5b5fd882c092638066cf15e525cecb1ca6d65f74 Mon Sep 17 00:00:00 2001
+From 0112896d8761029e2e71566c454f1155d5f57ca6 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:39:49 +0000
 Subject: [PATCH] Answers to a debrief go into the box of Messages with one
@@ -12,11 +12,11 @@ Agent: cl-1.send.crm@dinis
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
 ---
- tests/test_answers_back.mjs               | 21 +++++++++++++++++++++
+ tests/test_answers_back.mjs               | 22 ++++++++++++++++++++++
  tests/test_briefing.mjs                   |  8 +++++++-
  tests/test_briefing_page.mjs              |  5 +++++
  website/assets/app/picture-file-look.js   |  8 +++++---
- website/assets/briefing/briefing.css      |  8 ++++++--
+ website/assets/briefing/briefing.css      |  9 +++++++--
  website/assets/briefing/in-frame.mjs      |  9 +++++----
  website/assets/briefing/into-messages.mjs | 19 +++++++++++++++++++
  website/assets/briefing/notes.mjs         | 19 +++++++++++--------
@@ -26,14 +26,14 @@ Claude-Session: https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6
  website/assets/feedback/page.mjs          |  4 ++--
  website/lang/pt/briefing.json             |  2 ++
  website/lang/pt/open-briefing.json        |  1 +
- 14 files changed, 103 insertions(+), 31 deletions(-)
+ 14 files changed, 105 insertions(+), 31 deletions(-)
  create mode 100644 website/assets/briefing/into-messages.mjs
 
 diff --git a/tests/test_answers_back.mjs b/tests/test_answers_back.mjs
-index cceb020a6..15808c6cd 100644
+index cceb020a6..1087d9bc9 100644
 --- a/tests/test_answers_back.mjs
 +++ b/tests/test_answers_back.mjs
-@@ -125,3 +125,24 @@ test('a debrief in the conversation: the original comes back byte for byte, the
+@@ -125,3 +125,25 @@ test('a debrief in the conversation: the original comes back byte for byte, the
      for (const p of [page, other]) { await p.waitForFunction(() => document.querySelector('.fb-said')?.textContent === 'You answered.' && !document.querySelector('.fb-asks'), null, { timeout: WAIT }); assert.match(await p.innerText('#fb-log'), /I have seen debrief 3\.\s+1\. Which jam\?: <b>Fig<\/b>\s+2\. What else\?: Honey\s+Question 1 in the debrief: choice 2\s+Note on blockers\/0: Tell me more/) }
      await v.context.close(); await rm(at, { recursive: true, force: true })
  })
@@ -50,6 +50,7 @@ index cceb020a6..15808c6cd 100644
 +    const f = await see(jam, ours); assert.equal(await ways(f), 2); await f.locator('.b-note summary').first().click(); await f.fill('.b-note[open] textarea', 'White\u202e or brown?'); await M.noFault(page, `answers-words-${lang}`); await M.look(page, `answers-words-${lang}`)
 +    // a frame with a fault, and no press of anybody: nothing opens. Another window, and words with a hidden sign, neither
 +    const say = (words, later = 0) => f.evaluate(([words, later]) => { setTimeout(() => parent.postMessage({ what: 'send.sgit.ai/briefing/reply', reply: { seen: true, picks: [], notes: [], words } }, '*'), later) }, [words, later]); await say('By itself', 6500); await page.waitForTimeout(7200);          // evaluate() counts as a press, and that lasts five seconds assert.equal(await page.locator('#fb-pane:not([hidden])').count(), 0)
++    if (width < 500) { await f.locator('.b-ways').scrollIntoViewIfNeeded(); const r = await page.locator('#fb-button').boundingBox(); for (const b of await f.locator('.b-ways button').all()) { const q = await b.boundingBox(); assert.ok(q.x + q.width <= r.x || q.y + q.height <= r.y || q.y >= r.y + r.height, 'the round button covers a way for the answers') } }
 +    const put = f.locator('.b-ways button').first(); assert.equal(await put.innerText(), lang === 'pt' ? JSON.parse(await readFile(path.join(M.ROOT, 'website/lang/pt/briefing.json'), 'utf8'))['Put them into Messages'] : 'Put them into Messages'); await put.click(); const box = page.frameLocator('#fb-pane iframe').locator('#fb-text'), want = 'My answers to debrief 3 of Made-up Agent (2026-12-29T16:00:00Z):\n1. [needs/0] Which jar?: Small\nNotes:\n- [blockers/0] '
 +    await page.waitForSelector('#fb-pane:not([hidden]) iframe:not(.fb-waits)', { timeout: WAIT }); await page.waitForTimeout(500); const got = await box.inputValue(); assert.ok(got.startsWith(want), got); assert.match(got, /"The sugar": White or brown\?$/); assert.match(await page.frameLocator('#fb-pane iframe').locator('#fb-for').innerText(), /cl-1\.send\.design/); await M.look(page, `answers-in-messages-${lang}`)
 +    await say('turned \u202e'); if (width > 899) { await page.waitForTimeout(1100); await put.click(); await page.waitForTimeout(400) } assert.equal(await box.inputValue(), got, 'the same words are there once'); assert.equal(posted.length, 0, 'nothing goes before Send')
@@ -138,7 +139,7 @@ index 68deeb7c6..1c36667b6 100644
      })
      row.before(says); row.prepend(go); row.querySelector('#save-file')?.classList.add('secondary'); box.append(place)
 diff --git a/website/assets/briefing/briefing.css b/website/assets/briefing/briefing.css
-index 2ba0a7642..3dbe61cec 100644
+index 2ba0a7642..41e7f193c 100644
 --- a/website/assets/briefing/briefing.css
 +++ b/website/assets/briefing/briefing.css
 @@ -118,7 +118,11 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
@@ -154,11 +155,12 @@ index 2ba0a7642..3dbe61cec 100644
  @container deb (min-width: 820px) {
      .b-main[data-two=yes] { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
      .b-asks-you:not([data-under]) { display: none; }
-@@ -136,6 +140,6 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
+@@ -136,6 +140,7 @@ html[data-theme=night] .b-page { --b-blocked: #ffb4a8; --b-blocked-soft: #4a211c
      .b-arrow span { display: none; }
      .b-answers { column-gap: 10px; padding: 6px 6px 6px 12px; }
      .b-answers > :is(p, details) { flex-basis: 90px; font-size: .92rem; line-height: 1.3; }
 -    .b-page .b-answers > .btn { font-size: 1rem; min-height: 46px; padding: 6px 14px; }
++    .b-answers:has(> .b-ways) { padding-right: 118px; }          /* the round button Messages of the page around it lies there (cl-1.send.design) */
 +    .b-page .b-answers > .btn, .b-page .b-ways > .btn { font-size: 1rem; min-height: 46px; padding: 6px 14px; }
  }
  @media (max-width: 480px) { .b-framed .b-page { padding: 8px 4px 12px; } }
@@ -255,7 +257,7 @@ index 3390e0e9a..b349e12dd 100644
          const a = { ...about, choices, picks: new Set(), text: '' }, id = `b-say-${n++}`, all = []; said.push(a)
          const press = o => () => { const was = a.picks.has(o); if (one) a.picks.clear(); if (was) a.picks.delete(o); else a.picks.add(o); for (const [b, x] of all) b.setAttribute('aria-pressed', String(a.picks.has(x))); write() }
 diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
-index 3ee8448bd..30b286108 100644
+index 7e3c04ae8..d3ea9c25f 100644
 --- a/website/assets/briefing/page.mjs
 +++ b/website/assets/briefing/page.mjs
 @@ -14,18 +14,18 @@ if (/^\w\w$/.test(lang) && document.querySelector(`[data-lang][lang="${lang}"]`)
@@ -335,18 +337,18 @@ index ebda14d53..5589a95ad 100644
      const left = stage || type && h('div', { class: 'b-coverbox' }, h('img', { class: 'b-cover', src: url(cover, type), alt: 'The picture that you got' })), first = !stage && !needs && !rows, asks = [...stage ? stage.querySelectorAll('.b-under article') : [], ...needs ? [needs] : []]
      /** To the question, and to the slide that it stands under. */
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index de92c370f..c9c022a8f 100644
+index 364ee9cb9..d1dfb3dc4 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
-@@ -15,6 +15,7 @@ import * as E from './envelope.mjs'
- import { reachable } from './reachable.mjs'
- import * as A from './answers.mjs'
+@@ -18,6 +18,7 @@ import * as A from './answers.mjs'
+ import { AGENTS, OWNER, agentOf, keysOf } from './to.mjs'
+ import * as R from './review.mjs'
  import { asksForm, briefCard, saidWords } from './asks.mjs'
 +import { oneLine, lines } from '../briefing/reply.mjs'          // one rule for the words that come from another page, there and here (#848)
  
  const tell = what => window.parent.postMessage(what, location.origin)
  if (drawer) addEventListener('keydown', e => { if (e.key === 'Escape') tell('fb-close') })
-@@ -65,11 +66,10 @@ async function pictureStore(account) {
+@@ -68,11 +69,10 @@ async function pictureStore(account) {
      }
  }
  /** For whom a message is, and to what question: what a page of Admin asked for (button.mjs). Words only, each with a limit, on one line; null when it has another form. */

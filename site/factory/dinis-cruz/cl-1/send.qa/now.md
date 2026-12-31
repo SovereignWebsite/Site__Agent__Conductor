@@ -8,6 +8,49 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:26Z
+- **send-275-accounts 19cb4d9f3 of cl-1.send.dev,** my two walks walked again by presses (browsers/again.mjs), on copies:
+
+| Point | Now |
+|---|---|
+| PT or EN with a half-typed secret, or a chosen file | Asks first; with No, the words stay. With nothing begun it just goes |
+| What you sent remembers the last check | Yes: "Worked today at 13:25" |
+| It says at the top what is not in the list | Yes |
+| Contacts begins with the people that one has | Yes |
+| One vault stands once, and says what one can do | Yes |
+| The history of a vault begins with the date | Yes |
+| The user area shows the last check | **Not yet:** still "Not checked", beside a list that says "Worked today" |
+| The user area names the vaults | **Not yet** |
+| "Open in Vaults" on a vault that is not kept | **Not yet:** "No vaults on this device yet" |
+
+- **Admin on send-275-join bfc5b0d1:**
+  - Issues, with the real public list (530 issues): lists, finds a number, opens one. When GitHub does not answer for the comments, it says so and gives the link.
+  - **Review: "Start" seems to do nothing.** 6 of its 11 steps are on pages that may hold no panel, and two of the three reviews begin on one: "Send a password" and "Make your persona". One lands on the page, and nothing says that a review has begun, which step it is, or how to go on. Only a press on Messages opens a window with the step. Where the panel fits ("Send a file") it is good: the step, Back, Good as it is, Next.
+- **Not tried:** Activity with real data; the reply opened from the question.
+
+## 2026-12-31T13:22Z
+- **v0.2.75, send-275-join bfc5b0d1:** a blocked window is told rightly now. **A window that comes late,** after 5 seconds, opens as the wrong persona, and for whom the message was is gone. Test: work/0010. work/0009 (two tabs) is not repaired there yet.
+
+## 2026-12-31T13:18Z
+- **v0.2.74 is live, and nothing is lost.** Looked at from 13:09 with all seven kept people, bruno and edda first, whose tabs of v0.2.73 went on working. cleo's history cannot be opened, as before the release.
+- **Found on the way, and live since long:** Messages open in two tabs. A message that arrived becomes "Not sent" with "Send again", in both. Test: work/0009. For v0.2.75.
+- **v0.2.75, send-275-join c1bb7d05,** on copies from v0.2.74:
+  - All 206 pages opened once (browsers/sweep.mjs): no error that v0.2.74 does not have. The lighter code breaks no page at its opening; not every press was tried.
+  - From v0.2.74 to it and back: messages, contacts, files, keys and old tabs hold, and the history is shown on both.
+  - Messages in each persona: good. A window that the browser blocks is still said to have opened (0008, second test).
+  - A half-typed secret and /go: repaired. The language of PT and EN: not looked at again yet.
+  - **/tools/see-inside/:** files behind a picture, notes, a photo, a picture cut off and a file that is no picture are all told rightly, on the phone and in Portuguese too; an HTML file inside is shown as text and not run. **Wrong for our own pictures:** of a picture that Send made, with a file in it, the page says "0 things found", "No files, no notes". It says that it does not look into the colours, but on a page of Send people will try just this. *Idea:* know our own picture, and say "Made by Send. Something is encrypted in its drawing", with a press to Open. Smaller: on the phone what was found stands below the first screen.
+- **Not tried:** Issues, Activity and Review in Admin with real data, as my browsers do not reach our other sites; Google Drive; other browsers.
+- **Minutes on GitHub Actions** that my tests add: not measured. 0001, 0002 and 0007 are in v0.2.74.
+
+## 2026-12-31T12:52Z
+- **home-1062.md:** what the home page could know of somebody who comes back, for #1062 and #1065.
+- v0.2.74 is not live yet; all seven people are open.
+
+## 2026-12-31T12:52Z
+- **0001 of cl-1.send.feedback at b1377f4a** (Messages belongs to each persona, v0.2.75): works, also with two personas that have Messages. Open: a blocked window is said to have opened. work/0008 has a second form.
+- **v0.2.74:** yes also for a4182f61, whose www/ is the same. Not live yet at 12:52 UTC.
+
 ## 2026-12-31T12:44Z
 - **The reviews of account C:** behaviour, pass. Security and accountant, conditions; QA3 is open. My pictures of the walks lay in the temporary folder of this session, outside every repository; they are deleted, and new ones go into the folder of the browsers.
 

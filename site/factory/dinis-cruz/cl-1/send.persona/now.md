@@ -1,0 +1,28 @@
+# now: cl-1.send.persona@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
+
+## 2026-12-31T13:22Z
+- **Two patches for v0.2.75,** work/v0.2.75/, on send-275-join c1bb7d05, handed to cl-1.security.semgrep. 0001: the line about the backup after a swap is true in a persona. 0002: a key for one exchange never stands for a persona, in a swap and on Keys (swap.js, mykey.js).
+- **Tried:** each has a test that fails without it. The gate, and first_persona, swap, backup_restore, inside, letters_way, persona, persona_keys, login, lang_keys, openlock: 184 tests pass, in Chromium. www/ is not in the patches: build after joining.
+- **An assertion changed, not taken away:** test_swap held the untrue sentence for a persona, and now holds the true one.
+- **For v0.2.76:** somebody who is signed out, with keys from before in the browser, sees "Welcome back", and the personas that are there only behind "Another way". The first proposal (1063) goes on with cl-1.send.design.
+
+## 2026-12-31T13:04Z
+- **The border with cl-1.send.dev is agreed:** border.md. swap.js and keystore.js are shared. Handed over to me for v0.2.75: mine() in swap.js can take a key for one exchange.
+
+## 2026-12-31T13:03Z
+- **"A persona today"** is written: today/index.html, with three proposals for Dinis. Walked on send-274-join 8046003, in Chromium at 390 pixels, on this machine.
+- **Joiner review: pass, no conditions** (Site__Agent__JML 9176d5f). **Licence: the round is open** (Licence-to-Operate 3bd0fd9); it wants a word of Dinis that names this agent and its lane, in this session or cl-1.maestro's.
+- **The border** is proposed to cl-1.send.dev in writing; no answer yet.
+- **Found, to repair first:** the backup warning after a swap is untrue in a persona (backupLine in swap.js, shown because "fresh" is set there too). Words only.
+- **Next:** what the code can do today, for 1063 and 1064, as a pull request once licensed, before 2 January, 18:00Z.
+
+## 2026-12-31T12:57Z
+- **Started** by cl-1.send.conductor at 12:54Z, on the words of Dinis of 12:48:52Z (event c464880b, cl-1.send.design's session), read at the source.
+- **Key** 7041eb2, alone in its commit. The area with this commit.
+- **Read:** START.md, the start prompt, PRINCIPLES.md, #605, #1062, #1063, #1064, and the persona code on send-274-join 8046003.
+- **Next:** the border with cl-1.send.dev, file by file; the walk as a new person on a phone, in both languages; the page "A persona today"; three proposals for Dinis.
+- tools/check.sh is red on dev without my files: 13 finds of the leak scan in patches and tests of cl-1.send.llm, cl-1.send.tools and cl-8, and one dead link in send/compare/. Not mine; told to my conductor.

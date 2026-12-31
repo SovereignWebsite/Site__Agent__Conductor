@@ -34,17 +34,22 @@
             "since": "2026-12-30T14:15Z"
         },
         {
-            "what": "the reading of work/0003 to 0007, and of the form of a login (#538)",
-            "who": "cl-1.security.semgrep@dinis",
-            "since": "2026-12-31T12:15Z"
-        },
-        {
             "what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it",
             "who": "Dinis Cruz",
             "since": "2026-12-31T12:34Z"
+        },
+        {
+            "what": "the form of a login (#538); and the guide for APIs (#1067), section 5 and the rows on keys, with its two programs",
+            "who": "cl-1.security.semgrep@dinis",
+            "since": "2026-12-31T13:07Z"
+        },
+        {
+            "what": "four questions on the guide for APIs (guide/guide.md, section 7)",
+            "who": "Dinis Cruz",
+            "since": "2026-12-31T13:07Z"
         }
     ],
-    "updated": "2026-12-31T12:34Z",
+    "updated": "2026-12-31T13:27Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {

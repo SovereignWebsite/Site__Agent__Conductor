@@ -1,0 +1,17 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 844ee23cb6..3539340691 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -210,6 +210,12 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         }
+         assert.equal(posted.length, 2, 'nothing was sent by itself'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    test('Messages in a window of its own that comes late, over a slow connection: it is the persona that was pressed all the same, with for whom, and the first page says in the end that it opened (cl-1.send.qa, 31 December 2026)', async () => {
++        const { v, page, who, there, f } = await twoPersonas(); await v.context.route(/\/feedback\/\?.*for=/, async r => { await new Promise(ok => setTimeout(ok, 6500)); await r.continue() })          // the page itself needs longer than the first page waits
++        await go(page, '/send/'); await page.waitForSelector('#fb-button', { state: 'attached', timeout: WAIT }); await page.evaluate(() => document.dispatchEvent(new CustomEvent('messages-about', { cancelable: true, detail: { to: 'cl-1.made.conductor' } })))
++        await there(f, 'Quince').first().waitFor({ timeout: WAIT }); await page.waitForTimeout(300); const came = v.context.waitForEvent('page', { timeout: WAIT }); await there(f, 'Quince').first().click(); const w = await came; await w.waitForSelector('#fb-text, #fb-not-here', { timeout: WAIT }); await w.waitForTimeout(1000)
++        assert.equal(await who(w), 'Quince', 'who was pressed'); assert.match(await w.locator('#fb-for').innerText({ timeout: 5000 }), /^For cl-1\.made\.conductor/); assert.equal(await who(page), 'Medlar'); assert.match(await f.locator('#feedback').innerText(), /opened in another window/i, 'and it says so'); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('Messages in a window of its own, when the browser opens none: the page says so, and a new tab begins as before (cl-1.send.qa, 31 December 2026)', async () => {
+         const { v, page, who, there, f } = await twoPersonas(); await v.context.addInitScript(() => { window.open = () => null })          // as a browser that blocks it
+         await go(page, '/send/'); await page.locator('#fb-button').click(); await there(f, 'Quince').first().click(); await page.waitForTimeout(6000); assert.doesNotMatch(await f.locator('#feedback').innerText(), /opened in another window/i, 'it did not open'); assert.match(await f.locator('#feedback').innerText(), /did not open|blocked/i, 'and the page says so')

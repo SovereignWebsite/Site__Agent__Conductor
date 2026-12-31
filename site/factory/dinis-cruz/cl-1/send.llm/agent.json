@@ -20,17 +20,22 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send with a model, v0.1.3, is live and works for Dinis. v0.1.4 (chats, settings, tokens, opening pages) is with security",
+  "state": "Ask Send with a model, v0.1.4, is live. Planning ask.send.sgit.ai as a site of its own",
   "waiting_on": [
     {
-      "what": "the reading of v0.1.4, 0013 and 0014",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T11:59Z"
+      "what": "three decisions in plan-own-site.md",
+      "who": "Dinis Cruz and cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T13:24Z"
     }
   ],
-  "updated": "2026-12-31T11:59Z",
+  "updated": "2026-12-31T13:24Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T13:24Z",
+      "text": "v0.1.4 is live: chats that are kept, settings, tokens",
+      "url": "https://ask.send.sgit.ai"
+    },
     {
       "when": "2026-12-31T11:59Z",
       "text": "v0.1.3 is live: a person chooses OpenRouter or the model of the browser. v0.1.4 with chats, settings and tokens is ready",
@@ -50,11 +55,6 @@
       "when": "2026-12-31T11:07Z",
       "text": "Ask Send with a model, v0.1.2, is released. It waits for its address",
       "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"
-    },
-    {
-      "when": "2026-12-30T18:46Z",
-      "text": "Ask Send with a model, as a draft: the box, the sign-in, what goes out and what it costs. Tried with made-up answers. A picture of it",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-model/panel.png"
     }
   ],
   "confirmed_by_owner": {

@@ -20,18 +20,24 @@
     "signing_fingerprint": "sha256:f32afc935e08340c",
     "note": "A session key: it ends with this session."
   },
-  "state": "Billable units: everything costs something, one log, and an activity viewer (Dinis). The patch for paying is ready",
+  "state": "Jobs made of steps, charged in full when they worked: a catalogue, a graph and a page to look at. Two patches wait for security",
   "waiting_on": [
-    {
-      "what": "the licence: round open; the accountant, then cl-1.maestro",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-31T12:13Z"
-    },
     {
       "what": "the payment link at Stripe (its public address only), whether opening what somebody sent you stays free, a few words beside £5.00",
       "who": "Dinis Cruz",
       "since": "2026-12-31T12:13Z"
+    },
+    {
+      "what": "the form of the log, patches 0001 and 0002",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-31T13:20Z"
+    },
+    {
+      "what": "the price of each job, units/",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T13:20Z"
     }
   ],
-  "updated": "2026-12-31T12:23Z"
+  "updated": "2026-12-31T13:20Z",
+  "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json"
 }
