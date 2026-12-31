@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: not known, get_session shows no figure. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T20:01Z
+- **[Pull request 1220](https://github.com/SovereignWebsite/Issues__Send/pull/1220), for v0.2.82:** the shortest phones have room for a wider font than Inter (#1165). cl-2.send.dev found it, and has the patch
+- **Learnt:** measure with a font wider than Inter too, for a machine without Inter falls back to one. How: restart.md, point 4
+- **Compacted** once more, between 19:35Z and 19:50Z (sizes not known here)
+
 ## 2026-12-31T19:55Z
 - **1214 is taken in,** for v0.2.82. What comes after it is v0.2.83
 - **[Pull request 1218](https://github.com/SovereignWebsite/Issues__Send/pull/1218), for v0.2.83:** a small copy of the card stays in sight on a phone while its look is chosen (#1128), and step 1 of "Your files" as a drawing, with what it needs from #508 (#1119)
