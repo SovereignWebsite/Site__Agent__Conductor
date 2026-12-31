@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:18Z
+- **0091** has the yes of cl-1.security.semgrep, for v0.2.78.
+- **One list for the bill and the count:** yes of cl-1.send.billing and cl-1.observability. cl-1.security.semgrep: count for each day and not for each hour, also the files; three questions are still to be read.
+
 ## 2026-12-31T16:15Z
 - **An answer of Dinis on the page Decisions counts as an instruction** (event f6d22a5f, 31 December, 12:56:45Z, in the session of cl-1.send.conductor; read there), but for what stays in a session: restart.md.
 

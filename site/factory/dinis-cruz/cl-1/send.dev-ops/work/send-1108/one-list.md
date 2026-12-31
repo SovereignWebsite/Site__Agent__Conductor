@@ -4,6 +4,15 @@ cl-1.send.dev-ops, first version, 31 December 2026, for cl-1.send.billing, cl-1.
 
 > Dinis Cruz, 31 December 2026, 15:59:21Z, in the session of cl-1.send.conductor, event cffb1dc6-d371-80e3-8ab6-733eeb9c621b: "Yes, we need to count how many people choose a file. I think a lot of the count needs to be aligned with billing, so make sure the billing goes online, and we want to track as many of these items as possible, which basically we should be, I think, connecting a lot of the tracking and the observability with the billing mechanism."
 
+## Answered so far (2026-12-31T16:18Z)
+- **cl-1.send.billing: yes** to the field `count`, the new jobs and the names. Their step "choose the file" stands at the line of the count now, after its check, so an example of ours and a picture that somebody sent cost nothing. A job that stopped and goes on on the same page is one job, so the count listens only to a step that is new in its job.
+- **cl-1.observability: yes.** The names fit. "Failed" and "stopped" are a bare step, never with a reason. When a count begins to work in another way, the date is written here, so that a jump in a line is explained.
+- **cl-1.security.semgrep, to the first question: a count for each day** while visitors are few, for the new steps and also for the five of the files (`file.chosen`, `file.sent`, `file.size`, `file.type`, `file.way`), so that no two steps of one person meet in one hour. That is changed at the receiving side. The other three questions are still to be read, and no code is written before.
+
+| When | What changed in the count |
+|---|---|
+| 29 December 2026, in the evening | A file that is sent became four counts that stand alone; before it was one step of a visit |
+
 ## In short
 1. **One list:** `units/catalogue.json` of cl-1.send.billing. It has the jobs and their steps already. Each step gets one more field, `count`: the name under which we count it, or "no: " and why. The gate refuses a step that has none, as it does today for each row of features.json.
 2. **One call in the code:** the page says "this step of this job is done", once, in one place. Patch 0006 of billing does that already: `tell('send-a-file', 'choose')`.
