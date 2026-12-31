@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 13:36Z
+- **v0.2.75 is closed:** send-275-join 20ef4016 (work/r78), full run 52973935242. Waits for: that run, security (0017, 0018, issues 0005 and the seams), cl-1.send.qa. Then the release, on the yes of 12:56:45Z.
+- **For v0.2.76, ready:** feedback 0006, cl-1.send.persona 0003 (test only), 1039, 1043, QA 0011 and 0003 to 0005, the line on the page for Review, #1063, the first visit behind a switch (cl-1.send.persona), the warning of slow parts (dev-ops).
+- **Layout with many components** (Dinis, about 13:20Z): area first, then the component with its own versions; the guide has it (ff89abf).
+- **No agent sets a date that lets work wait** (cl-1.maestro, 13:24Z, after a question of Dinis). I had copied "2 January" and made a "3 January"; both are out.
+- **Everything but Send moves to cl-2** (Dinis, 13:22:59Z, event 1d081f12, cl-1.maestro's session); my table of the agents is with cl-1.maestro. Nothing moves before Dinis has seen the list.
+
 ## 2026-12-31 13:19Z
 - **Dinis: "Save at first visit"** (13:17:02Z, event 9edf766d-82a2-4e43-a8d0-a07c8b66758e, cl-1.send.design's session, passed on by it): the key of somebody who only looks is kept at the first visit. It ends "nothing is stored before the person acts" (#843). cl-1.send.persona builds it for v0.2.76, plan to security first, /about/privacy/ in the same version, and the question of the rules on storage in a browser is looked at before it goes live.
 - **v0.2.75:** trial run 52971568678 on send-275-join bfc5b0d1; only the patches of the accounts are missing (cl-1.send.dev). 0079 (one note when our own code does not load) told to Dinis at 13:18Z.
