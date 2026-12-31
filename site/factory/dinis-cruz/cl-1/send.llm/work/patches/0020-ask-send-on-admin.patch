@@ -1,4 +1,4 @@
-From c30b94c72fa77a2e5a84521bca3257f9f94ef9ab Mon Sep 17 00:00:00 2001
+From 47dba9d8d44ff30bbdfb9894f1c43cbad7d21602 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 14:38:44 +0000
 Subject: [PATCH] Ask Send on six pages of Admin: what waits, and our issues
@@ -13,6 +13,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  tests/test_ask.mjs             | 11 +++++++--
  tests/test_ask_model.mjs       | 20 +++++++++++++++-
  tests/test_ask_panel.mjs       |  4 ++--
+ tests/test_policy.mjs          |  6 ++---
  tools/lang.py                  |  6 ++---
  tools/sitekit.py               |  5 ++--
  website/assets/ask/admin.mjs   | 42 ++++++++++++++++++++++++++++++++++
@@ -20,7 +21,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g
  website/assets/ask/model.mjs   |  1 +
  website/assets/ask/tools.mjs   | 20 ++++++++++++----
  website/lang/pt/ask-admin.json | 32 ++++++++++++++++++++++++++
- 10 files changed, 128 insertions(+), 17 deletions(-)
+ 11 files changed, 131 insertions(+), 20 deletions(-)
  create mode 100644 website/assets/ask/admin.mjs
  create mode 100644 website/lang/pt/ask-admin.json
 
@@ -108,6 +109,32 @@ index 1200b5e07..3e8fad047 100644
          for (const p of ['/secret/share/', '/contacts/']) { await go(page, p); await page.waitForTimeout(400); assert.equal(await page.locator('#ask-tab, .ask-frame').count(), 0, p) } await v.context.close()
      })
  })
+diff --git a/tests/test_policy.mjs b/tests/test_policy.mjs
+index 14685419d..c3e632f5e 100644
+--- a/tests/test_policy.mjs
++++ b/tests/test_policy.mjs
+@@ -67,10 +67,10 @@ describe('the policy of the app pages, as published', { concurrency: 3 }, () =>
+     })
+     test('Ask Send reads the text of our pages to a model under the policy as published, on every page where it may stand', async () => {
+         const { PAGES: ASK, mayAsk } = await import(path.join(WWW, /\/r\/[0-9a-f]{10}\//.exec(await readFile(path.join(WWW, 'ask/panel.htm'), 'utf8'))[0], 'assets/ask/tools.mjs')), site = `<!doctype html><script>heard = []; addEventListener('message', e => { if (e.data !== 'ask-port') return; port = e.ports[0]; port.onmessage = m => heard.push(m.data); port.postMessage('ask-here') })</script>`
+-        for (const p of ['/', '/send/', '/sent/', '/open/', '/vaults/', '/learn/', '/pt/send/']) {
++        for (const p of ['/', '/send/', '/sent/', '/open/', '/vaults/', '/learn/', '/pt/send/', '/admin/', '/admin/issues/']) {
+             assert.ok(mayAsk(p.replace('/pt', ''))); const v = await visitor({ storage: { 'send.sgit.ai.feedback-on': '1' }, viewport: { width: 1280, height: 800 } }), { page } = v; await v.context.route('https://ask.send.sgit.ai/**', r => r.fulfill({ contentType: 'text/html', body: site }))
+             await page.goto(SITE + p); await page.click('#fb-button'); await page.click('#ask-tab'); const panel = page.frameLocator('#fb-pane iframe.ask-frame:not(.ask-model)'); await panel.locator('.ask input').fill('/model'); await panel.locator('.ask input').press('Enter'); await page.waitForSelector('#fb-pane iframe.ask-model:not(.fb-waits)', { state: 'attached' })
+-            const f = page.frames().find(f => f.url().startsWith('https://ask.send.sgit.ai/')), all = p === '/send/' ? Object.keys(ASK) : ['/use/pricing/']; await f.evaluate(all => all.forEach((page, i) => port.postMessage({ id: i + 1, call: { name: 'docs.page', input: { page, about: 'price' } } })), all); await f.waitForFunction(n => heard.filter(m => m.kind === 'page-text').length >= n, all.length)
++            const f = page.frames().find(f => f.url().startsWith('https://ask.send.sgit.ai/')), all = p === '/send/' ? Object.keys(ASK).filter(x => !ASK[x].admin) : ['/use/pricing/']; await f.evaluate(all => all.forEach((page, i) => port.postMessage({ id: i + 1, call: { name: 'docs.page', input: { page, about: 'price' } } })), all); await f.waitForFunction(n => heard.filter(m => m.kind === 'page-text').length >= n, all.length)
+             const got = await f.evaluate(() => heard.filter(m => m.kind === 'page-text')); assert.deepEqual(got.filter(m => m.text.length < 200).map(m => m.path), [], `${p}: the text of every page comes`); if (p === '/pt/send/') assert.match(got[0].text, /pt\/use\/pricing/); assert.equal(await page.evaluate(() => window.violations), undefined, p); await v.context.close()
+         }
+     })
+@@ -127,7 +127,7 @@ describe('the policy of the app pages, as published', { concurrency: 3 }, () =>
+     const BOXES = ['send-a-film', 'send-pictures', 'send-something-to-read', 'file-for-one-person', 'security-report', 'several-files', 'send-a-quote'].map(x => 'use-cases/' + x)          // the use cases with the box of /send/ in them: by name, so that a new one is looked at
+     test('the pop-up of the designs (issue 339): the home page can show its own designs and no other page, and a page for files, secrets or keys shows none', async () => {
+         const v = await visitor(), { page } = v, frames = p => page.evaluate(async p => { window.violations = []; const f = document.createElement('iframe'); f.src = p; document.body.append(f); await new Promise(ok => { f.onload = ok; setTimeout(ok, 3000) }); await new Promise(ok => setTimeout(ok, 100)); return window.violations.length ? 'refused' : 'shown' }, p)
+-        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const alone = 'https://send.sgit.ai/feedback/', drawer = ADMIN.includes(p) ? alone : alone + ' https://send.sgit.ai/ask/panel.htm' + (['', 'send', 'sent', 'open', 'vaults'].includes(p.replace(/^\/|\/$/g, '').replace(/^pt(\/|$)/, '')) ? ' https://ask.send.sgit.ai/' : ''), briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749). Beside Messages the drawer holds the panel of Ask Send, but not on Admin (#951)
++        for (const p of ALL.filter(p => p)) { const text = await readFile(path.join(WWW, p, 'index.html'), 'utf8'); const rule = text.match(/<meta http-equiv[^>]*>/)[0], may = /frame-src ([^;]*)/.exec(rule)?.[1]; const alone = 'https://send.sgit.ai/feedback/', asks = ['admin', 'admin/decisions', 'admin/status', 'admin/agents', 'admin/numbers', 'admin/issues'].includes(p), drawer = asks ? alone + ' https://send.sgit.ai/ask/panel.htm https://ask.send.sgit.ai/' : ADMIN.includes(p) ? alone : alone + ' https://send.sgit.ai/ask/panel.htm' + (['', 'send', 'sent', 'open', 'vaults'].includes(p.replace(/^\/|\/$/g, '').replace(/^pt(\/|$)/, '')) ? ' https://ask.send.sgit.ai/' : ''), briefing = 'https://send.sgit.ai/briefing/ ' + drawer, open = 'https://send.sgit.ai/secret/ ' + briefing          // /open/ and /send/ hold the closed page for a picture with several files in it (#857); /open/ alone also holds our page for secrets in a frame, for a picture with no connection (Issues__Send #749). Beside Messages the drawer holds the panel of Ask Send, and on Admin only on the six pages that cl-1.security.semgrep has read for it (#951, #1051)
+             assert.ok([undefined, 'https://send.sgit.ai/count/', drawer].includes(may) && !['open', 'send', 'feedback', ...BOXES].includes(p) || p === 'open' && may === open || (p === 'send' || BOXES.includes(p)) && may === briefing || p === 'feedback' && may === 'https://send.sgit.ai/briefing/', `${p}: ${may}`); assert.equal([drawer, open, briefing].includes(may), (/connect-src https:[ ;]/.test(rule) || ADMIN.includes(p)) && !['feedback', 'admin/drive-check'].includes(p), `${p}: the drawer of messages (issue 654) only where the page may talk to any server already`) }   // a closed page may frame its counting page and nothing else (Issues__Send #206)
+         await page.goto(SITE + '/'); for (const p of ['/index.html', '/designs/2/', '/designs/5/', '/designs/8/']) assert.equal(await frames(p), 'shown', p); for (const p of ['/', '/designs/', '/learn/', '/send/', '/keys/', FAR + '/']) assert.equal(await frames(p), 'refused', p); assert.equal(v.stranger, 0)
+         await page.goto(SITE + '/send/'); assert.equal(await frames('/designs/2/'), 'refused')
 diff --git a/tools/lang.py b/tools/lang.py
 index 1557e3567..44454482b 100644
 --- a/tools/lang.py
@@ -135,7 +162,7 @@ index 1557e3567..44454482b 100644
          wrong += [f'{c}/ask.json: "{x}" does not have the same places for what changes' for x in own if mine.get(x, x).count('{}') != x.count('{}')]
          at = None
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index a9d5e91d1..2f6f03e6c 100644
+index 0640d1d47..ae0aac110 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
 @@ -608,7 +608,7 @@ class Site:

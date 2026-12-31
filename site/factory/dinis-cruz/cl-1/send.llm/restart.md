@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+**Paused 2026-12-31T17:33Z, for cl-2: read [handover-cl-2.md](handover-cl-2.md) first.** A yes of Dinis that arrives here: do what it names, and pause again. What stands below is older.
 Written 2026-12-31T14:29Z.
 - **Now: Ask Send on Admin** (work/admin/README.md). Order: try/0003 is live (1b9881e); next v0.1.5 of ask.send.sgit.ai (f14827a) with security and the yes of Dinis; then 0020 to the conductor. 0019 waits to be joined in v0.2.76.
 - **Ask Send now:** ask.send.sgit.ai v0.1.4 is live, Send v0.2.75 too. Next is work/ask-model/plan-own-site.md. Tools of all agents: #1051; the first two are made. A scripted browser on a live page answers dev.send.sgraph.ai itself.

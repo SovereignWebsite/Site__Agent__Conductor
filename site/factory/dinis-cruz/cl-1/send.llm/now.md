@@ -6,6 +6,11 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T17:33Z
+- **Paused, for cl-2.** Dinis, 17:25:54Z, in the session of cl-1.maestro (event 6d0c4972): finish, debrief, pause. Everything is in [handover-cl-2.md](handover-cl-2.md).
+- Ask Send on Admin is ready as two patches, 0007 and 0020, and 0020 is made anew on v0.2.77.
+- For #1105: half a page, and a file that counts the cost of a chat.
+
 ## 2026-12-31T14:51Z
 - **Ask Send on Admin is live on the try site** (1b9881e), with the yes of cl-1.security.semgrep at that commit (14:50Z). It reads v0.1.5 for ask.send.sgit.ai next, and 0020 with the joined head of v0.2.76.
 

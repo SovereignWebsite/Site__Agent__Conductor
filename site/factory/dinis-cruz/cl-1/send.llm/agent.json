@@ -20,20 +20,15 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send on Admin is live on the try site, over made-up files. v0.1.5 and 0020 are with security",
+  "state": "Paused. Moves to cl-2: handover-cl-2.md",
   "waiting_on": [
     {
       "what": "the reading of work/ask-model/0007 and work/patches/0020",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T14:47Z"
-    },
-    {
-      "what": "0019 joined for v0.2.76",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T14:25Z"
     }
   ],
-  "updated": "2026-12-31T14:51Z",
+  "updated": "2026-12-31T17:33Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {
