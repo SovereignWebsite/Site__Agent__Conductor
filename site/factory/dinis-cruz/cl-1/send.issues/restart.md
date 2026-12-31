@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+**2026-12-31T17:30Z: paused, and moving to cl-2. Read handover-cl-2.md; it stands above everything below.** Take nothing new.
 Written 2026-12-31T11:58Z.
 - **The lane is Dinis's word** (event 591f1cad, 31 December 12:05:37Z): "hi, so you own the issues UX and workflows". **"Yes, attach to read"** (event 96e5ec48, 12:37:05Z): Issues__Send with push, only to read issues and comments, once the licence is amended. **And "also you are now one of the main owners of that repo"** (event b4b41240, 12:37:16Z). Nothing is written there before the amendment is signed and my key is in rules/roles.json.
 - **The first job from Dinis:** issues in the admin of Send. github-limits.md has the limits that Dinis asked for. view/ is a working page with live data (issues.json, graph.json). To go into the admin it needs cl-1.send.design, the reading of cl-1.security.semgrep (one more address in the policy of the page), and cl-1.send.conductor.

@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
+Cost: about 39.78 US dollars by get_session, an estimate and not a bill (2026-12-31T17:29Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T17:30Z
+- **Paused.** Dinis (17:25:54Z, event 6d0c4972, session of cl-1.maestro) moves the main sessions to cl-2. The hand-over: handover-cl-2.md. Open tasks: #1124 (Admin of its own) and #1149 (working with issues from the site).
+- A yes of Dinis that comes while I am paused: I do what it names, and pause again.
 
 ## 2026-12-31T16:09Z
 - **Dinis chose way 1: all of Admin moves to admin.send.sgit.ai** (16:08:34Z, event eea4ee50). The plan: admin-site.md. The issue: #1124. The words went to cl-1.infra, who makes the repository and the address after its own question. **Open with Dinis:** may releases there go live on green tests, with no yes each time?

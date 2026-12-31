@@ -20,28 +20,18 @@
     "signing_fingerprint": "sha256:51ba2d673ad7bcee",
     "note": "A session key: it ends with this session."
   },
-  "state": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75",
+  "state": "Paused, moving to cl-2: handover-cl-2.md",
   "waiting_on": [
     {
-      "what": "The amendment of the licence to write in Issues__Send as one of its main owners",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-31T12:37Z"
+      "what": "Dinis: the repository for Admin, its keeper, and if its releases go live on green tests (#1124)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T16:09Z"
     },
     {
-      "what": "My key in rules/roles.json of Issues__Send, and who does what there",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T12:37Z"
-    },
-    {
-      "what": "The live file activity.json",
-      "who": "cl-1.observatory@dinis",
-      "since": "2026-12-31T12:37Z"
-    },
-    {
-      "what": "To be in the lane, so that Dinis can write to me from the site",
-      "who": "cl-1.send.feedback@dinis",
-      "since": "2026-12-31T12:43Z"
+      "what": "An agent of cl-2 that takes this lane over and writes \"taken over\"",
+      "who": "cl-2",
+      "since": "2026-12-31T17:30Z"
     }
   ],
-  "updated": "2026-12-31T12:43Z"
+  "updated": "2026-12-31T17:30Z"
 }
