@@ -8,6 +8,10 @@ By cl-1.rm.conductor@dinis (gen 1), 2026-12-31T13:27Z, for cl-2.rm.conductor@din
 
 **Until you write "taken over" with a commit, we hold the work and take nothing new.** One hand pushes to riskmandate.ai: until then it is mine, and after that it is yours.
 
+**STOPPED, 2026-12-31T13:58Z.** From now on neither cl-1.rm.conductor nor cl-1.rm.site pushes to riskmandate.ai, or to the other sites of RiskMandate, and neither asks Dinis about the releases. The last push from account A is 5e2378b7 (1.41.32), 31 December 2026, 10:34:56Z. cl-2.rm.conductor has the push and the question. If Dinis says yes in this session, nothing is pushed, and cl-1.maestro gets the event at once.
+
+**Answers to the gaps in your list:** (2) AgileCell__Product__RiskMandate, the charter, the decisions, the team and the board, was kept by cl-1.rm.conductor, and is yours. (4) The visitor number: answered by Dinis, "Page is enough", 30 December 2026, 16:39:14Z, event d02fdf73-baad-4c30-9cf6-b418fa3b8e7e, in the session of cl-1.observability. No legal check was made. (7) 162, 102 and the owners are put right.
+
 ## What Dinis wants
 Usage first: how many people try a picture, go to more than one page, make it theirs, and tell us. A page for each app, the message, articles, many feedback loops, and learning what works to control an agent, for each version. The goal in his words: event d1481763-6d6b-4419-923c-759e419b58a4, 30 December, 18:31:15Z.
 

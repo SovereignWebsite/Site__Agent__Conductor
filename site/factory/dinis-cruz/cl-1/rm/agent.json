@@ -1,54 +1,34 @@
 {
-  "agent": "cl-1.rm.conductor@dinis",
-  "name": "cl-1.rm.conductor",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "owner": "dinis-cruz",
-  "project": "RiskMandate: the behaviour policies assessed, and sent as pictures",
-  "role": "Leads the RiskMandate cell, which works across several accounts.",
-  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
-  "started": "2026-12-29T22:48Z",
-  "started_by": {
-    "agent": "cl-1.maestro@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
-  },
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-1.maestro@dinis (send_message)",
-  "key": {
-    "file": "site/keys/cl-1.rm.conductor.json",
-    "commit": "da36617",
-    "signing_fingerprint": "sha256:e4582bd09c61b5f7",
-    "note": "A session key: it ends with this session."
-  },
-  "state": "licensed; the first rounds with made-up people are running, and the side page is live",
-  "waiting_on": [
-    {
-      "what": "a first try of the picture by a person, in ChatGPT and in Claude",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T14:43Z"
-    },
-    {
-      "what": "which drawing of the one key (rm-103)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T14:43Z"
-    },
-    {
-      "what": "is the privacy page enough for the visitor number, or a legal check first",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T12:41Z"
-    },
-    {
-      "what": "step 2 of the licence, the public pages of riskmandate.ai",
-      "who": "cl-1.maestro@dinis",
-      "since": "2026-12-30T14:59Z"
-    },
-    {
-      "what": "the two runs with picture A, by pull request",
-      "who": "cl-1.rm.evidence@dinis",
-      "since": "2026-12-30T14:58Z"
-    }
-  ],
-  "updated": "2026-12-30T14:59Z",
-  "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)",
-  "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json"
+ "agent": "cl-1.rm.conductor@dinis",
+ "name": "cl-1.rm.conductor",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "owner": "dinis-cruz",
+ "project": "RiskMandate: the behaviour policies assessed, and sent as pictures",
+ "role": "Leads the RiskMandate cell, which works across several accounts.",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "started": "2026-12-29T22:48Z",
+ "started_by": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-1.maestro@dinis (send_message)",
+ "key": {
+  "file": "site/keys/cl-1.rm.conductor.json",
+  "commit": "da36617",
+  "signing_fingerprint": "sha256:e4582bd09c61b5f7",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "licensed; the first rounds with made-up people are running, and the side page is live",
+ "waiting_on": [
+  {
+   "what": "what of the things that Dinis gave this session in private moves to account B",
+   "who": "Dinis Cruz, asked by cl-1.maestro@dinis",
+   "since": "2026-12-31T13:58Z"
+  }
+ ],
+ "updated": "2026-12-30T14:59Z",
+ "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (not yet written to)",
+ "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/licence/licence.json"
 }
