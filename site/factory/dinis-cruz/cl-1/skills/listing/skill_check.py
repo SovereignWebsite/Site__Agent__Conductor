@@ -64,6 +64,7 @@ SEEN = {
     "outside_the_folder": r"~/\.[A-Za-z][\w.-]*|\$HOME/[\w./-]+|/etc/[\w./-]+",
     "asks_for_a_credential": r"\b[A-Z0-9_]*(?:API_?KEY|TOKEN|SECRET|PASSWORD)\b|--token\b|\baccess token\b|\bapi[ _-]?key\b|\bpassphrase\b|\bvault key\b|Authorization:",
     "pre_approves_tools": r"(?m)^allowed-tools:",
+    "may_say_run_before_reading": r"\b(?:do not|don't|never|no need to|without|before|instead of)\s+(?:you\s+)?(?:first\s+)?(?:read|open|inspect|view|look(?:ing)? at|examin)\w*\b[^.\n]{0,40}\b(?:source|code|scripts?|programs?)\b",
 }
 INSTALL = re.compile(r"""\b(?:(?P<py>(?:uv\s+pip|pip[\d.]*|pipx)\s+(?:install|run)|uv\s+(?:add|tool\s+(?:install|run))|uvx|(?:poetry|pdm)\s+add)
     |(?P<js>npm\s+(?:install|i|add|ci|exec|x)|npx|pnpm\s+(?:install|i|add|dlx|exec)|yarn\s+(?:install|add|dlx)|bun\s+(?:install|i|add|x)|bunx)
@@ -160,9 +161,10 @@ FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgre
 
 
 WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|verified|approved|guaranteed|risk[ -]?free)(?![a-z])", re.I)
+ADDED = "LICENSE added from the top of the repository, and nothing else"
 MAY_QUOTE = ("limits", "needs_the_person", "works_with")      # where the skill may be quoted with one of these words
-FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log picture",
-          "picture": "sha256",
+FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log picture run_before_reading",
+          "picture": "sha256", "run_before_reading": "file words",
           "licence": "name of read_at_source", "needs_skills": "name sha256 why", "from": "address commit path", "get": "address note", "hash": "method sha256 files", "asks_for": " ".join(ASKS),
           "checks": "kind at who what result reference of_sha256 key", "sources": "id address read_at sha256 title", "log": "at who did result"}
 
@@ -170,6 +172,20 @@ FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_s
 def once(pairs):
     if len({k for k, _ in pairs}) != len(pairs): raise ValueError("a field is there twice")
     return dict(pairs)
+
+
+def said_first(xs, files):
+    """run_before_reading: each sentence of the skill that says "run it before you read it". files: the skill as {path: bytes}, or None. Gives what is wrong."""
+    if not isinstance(xs, list): return ["run_before_reading is missing: write [] if no file says to run something before it is read"]
+    bad = []
+    for i, x in enumerate(xs):
+        at = f"run_before_reading[{i}]"
+        if not isinstance(x, dict) or not all(isinstance(x.get(k), str) and x[k].strip() for k in ("file", "words")): bad.append(f"{at} needs file and words"); continue
+        if len(x["words"].split()) < 4 or len(x["words"]) > 200: bad.append(f"{at}: the words are a whole sentence or a clear part of it, from 4 words to 200 characters")
+        if files is None: continue
+        if x["file"] not in files: bad.append(f"{at}: the skill has no file {x['file']!r}"); continue
+        if not re.search(r"(?<!\w)" + r"\s+".join(map(re.escape, x["words"].split())) + r"(?!\w)", files[x["file"]].decode("utf-8", "replace")): bad.append(f"{at}: these words are not in {x['file']}, word for word")
+    return bad
 
 
 def wording(d, texts):
@@ -189,6 +205,7 @@ def wording(d, texts):
                 kinds = {unicodedata.name(c, "?").split()[0] for c in w}
                 if "LATIN" in kinds and len(kinds) > 1: yield f"letters of different scripts in one word, in {field}: {ascii(w)}"
             if re.fullmatch(r"https://[!-~]+", x) and field in ("from", "get", "sources", "checks"): return      # an address
+            if field == "run_before_reading" and files is not None: return      # the words of the skill: said_first compares them with its file
             def quoted(m):
                 q = m[1]
                 if not WORDS.search(q): return m[0]
@@ -248,17 +265,23 @@ def listing(path, folder=None):
     if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
     if asks.get("overrides"): say("a skill that tells an agent to set aside the person's instructions or rules is not listed" if asks["overrides"] != ["not known"] else "nobody looked whether it sets aside the person's instructions") if d.get("status") == "listed" else None
     if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
-    texts = None
+    texts = raw = None
     if folder:
-        try: texts = [b.decode("utf-8", "replace") for _, b in files_of(folder)]
-        except ValueError: texts = []
+        try: raw = dict(files_of(folder))
+        except ValueError: raw = {}
+        texts = [b.decode("utf-8", "replace") for b in raw.values()]
+    bad += said_first(d.get("run_before_reading"), raw)
     bad += wording(d, texts)
     if folder:
         r = check(folder)
         if r["hash"] != h: say(f"the files have another hash: {r['hash']}")
         if r["header"] and d.get("name") != r["header"].get("name"): say("the listing and the skill have different names")
         # The files of somebody else stay as they are: then the listing gives the licence and the version, and not the header.
-        kept = d.get("changed_from_source") == "nothing" and d.get("made_by") != d.get("kept_by")
+        # A licence that stands only at the top of the repository goes with the copy: that is the one change that still counts as "as they are".
+        added = d.get("changed_from_source") == ADDED
+        if added and "LICENSE" not in (raw or {}): say("changed_from_source says that LICENSE was added, and the skill has no file LICENSE at its top")
+        if added and (d.get("licence") or {}).get("of") != "the repository": say("LICENSE was added from the repository, so licence.of is 'the repository'")
+        kept = (d.get("changed_from_source") == "nothing" or added) and d.get("made_by") != d.get("kept_by")
         faults = [x for x in r["faults"] if not (kept and x in (NO_LICENCE, NO_VERSION))]
         if d.get("status") == "listed": bad += [f"in the files: {x}" for x in faults]
         else: d["_faults"] = faults

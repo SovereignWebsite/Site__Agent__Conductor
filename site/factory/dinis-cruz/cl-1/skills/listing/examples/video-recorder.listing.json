@@ -59,6 +59,7 @@
   "to press Start recording, each time",
   "to allow the camera, the microphone or the screen in the browser"
  ],
+ "run_before_reading": [],
  "limits": [
   "Not tried by its maker in Safari, in Firefox or on a phone",
   "A strict YAML reader refuses the header of this version, so some agents may not load it"
