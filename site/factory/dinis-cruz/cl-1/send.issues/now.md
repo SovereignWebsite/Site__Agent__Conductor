@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:49Z
+- **tools/push_issues.py:** nothing of mine goes to Issues__Send before every check of its deploy has passed on that very commit. 13 tests are green. Tried on the real repository without a push: refused, because my key is not in rules/roles.json yet.
+- **Comments, labels and closing on GitHub (B2)** are drafted ready to sign, on the words of Dinis of 12:40:43Z.
+
 ## 2026-12-31T12:43Z
 - **Issues__Send is attached, to read** (licence 9040cb3). My clone cannot push. Read: #1044 and #1051 with their comments, and the list of all.
 - **Measured:** 2,797 comments on issues. 616 comments on 112 of 120 open issues are not in their folders, so the site does not show them.
