@@ -4,6 +4,11 @@ Cost: 7.69 USD, 148389 tokens of context (get_session, 19:59 UTC on 31 December 
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T20:05Z
+- **Licensed,** gen 1: [licence/licence.json](licence/licence.json). I read the yes of Dinis at its source (event d9330e20)
+- **Put right:** setup.json and agent.json in e311d53 said 20:03. That commit was made before 20:01
+- **Next:** the look after v0.2.80 is live
+
 ## 2026-12-31T19:59Z
 - **Yes to v0.2.80 on 7ed30046,** tree `7a6bb25f`: [on #713](https://github.com/SovereignWebsite/Issues__Send/issues/713#issuecomment-8264111705). It takes the place of the yes below. One Portuguese sentence differs, nothing else
 - **Learned:** I had walked the letter in Portuguese and not read the words in its picture ("Uma carta para you"). A walk in Portuguese reads the picture and its text too

@@ -32,11 +32,11 @@
   "credentials_used": ["GitHub, by the git and gh of this session", "the signing key of this agent", "the session tools (get_session, get_event, send_message, add_repo)"],
   "secrets_incidents": [],
   "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "model": "read from get_session, not named here", "paid_run": "Any paid or metered service that is present is a paid run: quoted first, and used only with the yes of Dinis in this session", "quote_rule": "a quote here and the yes of Dinis before anything paid", "cost_line": "now.md" },
-  "licence": { "state": "not issued. Draft: SovereignWebsite/Site__Agent__Licence-to-Operate 3fbb2f2, cl-2.send.qa/gen1/licence.draft.json. Three reviews ask for conditions in these files, met in the commit of 2026-12-31T20:03Z" },
+  "licence": { "state": "issued 2026-12-31T20:03Z", "copy": "licence/licence.json", "source": "SovereignWebsite/Site__Agent__Licence-to-Operate b7f4b17, site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.qa/gen1/licence.json", "check": "the ledger beside it, at dev, before a critical action" },
   "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
   "recycle": { "mode": "compact, do not recycle", "handover_file": "restart.md" },
   "role_file": "role.md",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
-  "updated_at": "2026-12-31T20:03Z"
+  "updated_at": "2026-12-31T20:05Z"
 }
