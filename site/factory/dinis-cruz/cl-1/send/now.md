@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 11:31Z
+- **First after v0.2.74: #1045, review a workflow on the site and say it to the agent who makes it.** Dinis: "one of the most important workflows that we need to unlock is my ability (and eventually the users) to use the website to review current workflows and provide feedback directly to you (or specific agents)". Drawn by cl-1.send.design after the menu. It needs the lanes: asked.
+- An agent cannot see how much usage an account has left (Dinis is right); #1044 does not ask for it any more. The sorted list of cl-1.send.pm stands there: 24 free.
+
 ## 2026-12-31 11:22Z
 - **Nothing is parked for January any more.** Dinis, 11:19:32Z (event 8ca3a5d9-b0fe-497d-a483-87b48f528536): "as long as we have accounts with usage capacity we should be creating as much as we can (since we have extra usage from Claude until the 3rd of Jan)". Ten issues taken up again (1, 51, 74, 124, 311, 384, 400, 490, 507, 655), each with who does it; #1044 calls every account; cl-1.send.pm sorts the labels next and ready.
 - **cl-1.send.qa started** (session_018yvwtPhzQaLzDAx8G4aRGe): browsers that live on. A fault that it finds stops v0.2.74.
