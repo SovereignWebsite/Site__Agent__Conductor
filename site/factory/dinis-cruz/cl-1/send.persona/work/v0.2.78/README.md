@@ -18,3 +18,5 @@ Signed, for `git am -3`, in this order, on send-278-join 5107d1d5 (with the new 
 - None at all: robots, /login/, /open/, /secret/ and the closed pages.
 - "Not here" is one press while nobody can have the key. Once a page has read it, in any tab, a question comes first.
 - On the home page there is no line at the lower edge: the key box is there instead, with "Not here", and somebody who does not scroll does not see it on a phone. On the next page of that tab the line comes.
+
+**Tried** on 5107d1d5 with all three (Chromium only): your_key 12, first_persona 30, home 104, feedback_page 34, answers_back 12, two_tabs 9, speed 12, along 10, lives_on 7, letter_page 10, browser_notes 18, lang (PART=list) 10, and the gate: all passed. Before that, on 2251e7ff with the same patches: login, swap, contacts, google, lives_drive, agents, letters_way, open_other, sent, obs, policy, device, persona, identity_file, lang_home, lang_keys, problems: passed. Not run to its end: lang (PART=looks).
