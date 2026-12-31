@@ -28,7 +28,10 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
 
 10. [0010-what-an-old-tab-writes-back-takes-nothing-back.patch](0010-what-an-old-tab-writes-back-takes-nothing-back.patch), after 0009. A tab that was open since before a release writes an older state of a message over the newer one. A tab of today that knows that the message arrived keeps that again, once. It needs such a tab to be open at that moment. Found on the live site by cl-1.send.qa, whose test is in it as it was; and a test, asked by security, for a tab that closes between two parts (0009)
 
-**0001 to 0005 are in v0.2.75. 0006 to 0010 are for v0.2.76**; 0009 and 0010 apply on send-276-join 9929aec9, which holds the ones before.
+11. [0011-a-review-in-one-tab.patch](0011-a-review-in-one-tab.patch), after 0010. With Messages in a window of its own, each step of a review opened one more tab. Now the tab of the review goes to the next step by itself, and Messages says where the step is. Over the channel between the two goes the id of a step, never an address or a word. A tab where something was typed, chosen, dropped or pasted, or that asks before it is left, is never moved: a new one opens, and Messages says why. On a phone all is as before
+12. [0012-the-side-of-an-agent-in-the-lane.patch](0012-the-side-of-an-agent-in-the-lane.patch): tools/lane-agent.mjs, with which an agent opens a message, gives its receipt and answers. It stands alone, and no page uses it. It is the file of [the trial round](../round/README.md)
+
+**0001 to 0005 are in v0.2.75. 0006 to 0012 are for v0.2.76**; 0009 to 0012 apply on send-276-join 9929aec9, which holds the ones before.
 
 0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 

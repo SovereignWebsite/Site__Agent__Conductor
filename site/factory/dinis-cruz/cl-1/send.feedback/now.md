@@ -7,6 +7,12 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:37Z
+- **Step 1 of the switch-on can begin:** work/round, a made-up message for cl-1.send.conductor and one for cl-1.send.issues, and the program with which an agent opens it, says so, and answers. Security said yes to the program (14:34Z) on three conditions, which stand in its README. No vault is made before I have read the yes of Dinis at its event.
+- **0011: a review in one tab** (sha256 6fa4aa53…), for v0.2.76, after 0010. Messages in a window of its own leads the tab of the review to the next step. A tab where something was begun is left alone, and a new one opens. cl-1.send.design agreed (14:13Z). With security, no yes yet.
+- **0012: the program of the round as tools/lane-agent.mjs,** with its tests (sha256 cdbb6c58…). The same file that security read.
+- With both on send-276-join 9929aec9 and 0009, 0010: Messages 33, "To" and the review 13, Review 3, answers 9, feedback 16, the agent's side 3, and the gate, all pass. Chromium only.
+
 ## 2026-12-31T14:28Z
 - **Security: yes to the changed plan and to 0010** (message of 14:26Z). cl-1.send.conductor may now ask Dinis the four things. 0009 and 0010 are ready for v0.2.76.
 

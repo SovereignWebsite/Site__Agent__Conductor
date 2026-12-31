@@ -1,0 +1,172 @@
+diff --git a/tests/test_to.mjs b/tests/test_to.mjs
+index 7ee1f7a71..9b349e5d8 100644
+--- a/tests/test_to.mjs
++++ b/tests/test_to.mjs
+@@ -100,6 +100,42 @@ test('a step that is not ours, broken, or from more than an hour ago shows no ba
+     for (const bad of [{ step: 'file/9' }, { step: '__proto__' }, { step: '<b>x</b>' }, { step: 'file/1', at: Date.now() - 3_700_000 }, { step: 'file/1', at: Date.now() + 9e6 }, { step: 'file/1', at: 'x' }]) { await page.evaluate(([k, b]) => localStorage.setItem(k, JSON.stringify({ at: Date.now(), ...b })), [KEY, bad]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), JSON.stringify(bad)) }
+     for (const raw of ['{broken', '[]', 'null', '7']) { await page.evaluate(([k, b]) => localStorage.setItem(k, b), [KEY, raw]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), raw) } assert.deepEqual(v.faults, [])
+ })
++/** A review from its page on: the tab that walks it, and Messages in a window of its own beside the closed page of step 1. */
++async function walked() {
++    const v = await visitor(null), tab = v.page; await go(tab, '/admin/review/'); await tab.locator('.r-card').first().locator('li a').first().click(); await tab.waitForURL('**/use-cases/send-a-password/'); await tab.waitForFunction(() => /Review, step 1/.test(document.getElementById('fb-button')?.textContent), null, { timeout: WAIT })
++    const came = v.context.waitForEvent('page', { timeout: WAIT }); await tab.click('#fb-button'); const w = await came; await w.waitForSelector('#fb-review:not([hidden])', { timeout: WAIT }); await tab.waitForTimeout(300)
++    return { v, tab, w, next: () => w.click('#fb-step-next'), says: words => w.waitForFunction(t => document.getElementById('fb-step-tab')?.textContent === t, words, { timeout: WAIT }), pages: () => v.context.pages().length }
++}
++test('Messages in a window of its own leads the tab of the review: each step opens there, also back, and no tab comes on top; the window stays with what is written in it', async () => {
++    const { v, tab, w, next, says, pages } = await walked(); assert.equal(pages(), 2); assert.equal(await tab.evaluate(() => window.opener), null); await w.fill('#fb-text', 'Damson, at one')
++    await next(); await tab.waitForURL('**/secret/share/', { timeout: WAIT }); await says('Step 2 is open in the tab of this review.'); assert.equal(await w.locator('#fb-step-go').count(), 0); assert.ok(await w.evaluate(() => document.activeElement.tagName === 'H3'))
++    await tab.waitForFunction(() => /Review, step 2/.test(document.getElementById('fb-button')?.textContent), null, { timeout: WAIT }); await tab.waitForTimeout(500); await next(); await tab.waitForURL('**/open/', { timeout: WAIT }); await says('Step 3 is open in the tab of this review.')
++    await tab.waitForFunction(() => /Review, step 3/.test(document.getElementById('fb-button')?.textContent), null, { timeout: WAIT }); await tab.waitForTimeout(500); await w.click('#fb-step-back'); await tab.waitForURL('**/secret/share/', { timeout: WAIT }); await tab.waitForTimeout(800); await w.click('#fb-step-back'); await tab.waitForURL('**/use-cases/send-a-password/', { timeout: WAIT }); await says('Step 1 is open in the tab of this review.')
++    assert.equal(await w.inputValue('#fb-text'), 'Damson, at one'); assert.equal(pages(), 2); await tab.waitForTimeout(800); await w.click('#fb-review [aria-label="End the review"]'); await tab.waitForFunction(() => sessionStorage.getItem('send.sgit.ai.review-tab') === null, null, { timeout: WAIT }); assert.deepEqual(v.faults, []); await v.context.close()
++})
++test('a tab where something was begun is never moved: typed, chosen, or a page that asks before it is left; a new one opens, the window says why, and the review goes on in that one; nor is a tab that went elsewhere', async () => {
++    for (const how of ['typed', 'chosen', 'asks', 'a file', 'before it listened', 'elsewhere']) {
++        const { v, tab, w, next, says, pages } = await walked(); await next(); await tab.waitForURL('**/secret/share/', { timeout: WAIT }); await tab.waitForFunction(() => /Review, step 2/.test(document.getElementById('fb-button')?.textContent), null, { timeout: WAIT }); await tab.waitForTimeout(500)
++        if (how === 'typed') await tab.locator('textarea:visible, input[type=text]:visible, input:not([type]):visible').first().pressSequentially('Quince')
++        if (how === 'chosen') await tab.evaluate(() => { const i = document.body.appendChild(document.createElement('select')); i.dispatchEvent(new Event('change', { bubbles: true })) })
++        if (how === 'asks') await tab.evaluate(() => addEventListener('beforeunload', e => e.preventDefault()))
++        if (how === 'a file') await tab.evaluate(() => { const i = document.body.appendChild(Object.assign(document.createElement('input'), { type: 'file' })), d = new DataTransfer(); d.items.add(new File(['Quince'], 'quince.txt')); i.files = d.files })          // given to it by the page itself, without an event
++        if (how === 'before it listened') await tab.evaluate(() => { const f = document.body.appendChild(document.createElement('textarea')); f.value = 'Quince'; f.focus() })
++        if (how === 'elsewhere') { await go(tab, '/about/privacy/'); await tab.waitForTimeout(500) }
++        const stood = tab.url(), came = v.context.waitForEvent('page', { timeout: WAIT }); await next(); const two = await came; await two.waitForURL('**/open/', { timeout: WAIT }); assert.equal(tab.url(), stood, how); assert.equal(pages(), 3)
++        if (how !== 'elsewhere') await says('You had begun something on the page before, so it stays open.'); else assert.equal(await w.locator('#fb-step-tab').count(), 0)
++        await two.waitForFunction(() => sessionStorage.getItem('send.sgit.ai.review-tab'), null, { timeout: WAIT }); await next(); await two.waitForURL('**/secret/', { timeout: WAIT }); await says('Step 4 is open in the tab of this review.'); assert.equal(tab.url(), stood, how); assert.equal(pages(), 3); await v.context.close()
++    }
++})
++test('without a mouse, as on a phone, the next step opens a tab in front, as before: one that moved behind Messages would go unseen', async () => {
++    const { v, tab, w, next, pages } = await walked(), stood = tab.url(); await w.evaluate(() => { const m = window.matchMedia.bind(window); window.matchMedia = q => /pointer/.test(q) ? { matches: false } : m(q) }); const came = v.context.waitForEvent('page', { timeout: WAIT }); await next(); await (await came).waitForURL('**/secret/share/', { timeout: WAIT }); assert.equal(tab.url(), stood); assert.equal(pages(), 3); await v.context.close()
++})
++test('what comes over the channel is an id from our own list and nothing else: an address, another step or another tab moves nothing', async () => {
++    const { v, tab, w } = await walked(), stood = tab.url(); const got = await w.evaluate(async () => {
++        const line = new BroadcastChannel('send.sgit.ai.review'), heard = []; line.onmessage = e => heard.push(e.data); const ask = async (go, more = {}) => { line.postMessage({ ask: go, step: 'password/2' }); await new Promise(ok => setTimeout(ok, 200)); const id = heard.at(-1)?.id; line.postMessage({ go, id, ...more }); await new Promise(ok => setTimeout(ok, 200)) }
++        await ask('a', { step: 'https://example.invalid/' }); await ask('b', { step: 'file/1' }); await ask('c', { step: 'password/1', id: 'another' }); line.postMessage({ go: 'd', step: 'password/1' }); line.postMessage({ go: undefined, id: undefined, step: 'password/1' }); await new Promise(ok => setTimeout(ok, 300)); return heard })
++    assert.ok(got.every(d => Object.keys(d).every(k => ['here', 'id', 'begun', 'goes'].includes(k)))); assert.equal(got.filter(d => d.goes).length, 0); assert.equal(tab.url(), stood); assert.ok(!JSON.stringify(got).includes('/')); await v.context.close()
++})
+ test('beside a page: the next step on another page goes there, with the panel; with our agents to choose from, the one of the step is chosen, and gets the step as a field', async () => {
+     const list = [{ ...conductor.list, id: 'send-developer', name: 'The Send developer' }, { ...tester.list, id: 'send-design', name: 'The Send designer' }, keeper.list], v = await visitor(list), { page } = v; await at(page, 'password/3'); await page.evaluate(() => localStorage.setItem('send.sgit.ai.messages-look', '{"open":true}')); await go(page, '/open/')
+     const f = page.frameLocator('#fb-pane iframe'); await f.locator('#fb-review').waitFor({ timeout: WAIT }); assert.equal(await f.locator('#fb-dest').inputValue(), 'send-developer'); assert.equal(await f.locator('#fb-hint').innerText(), 'Chosen for you: this agent makes this part. Only the Send developer can open it.'); assert.equal(await f.locator('#fb-text').getAttribute('placeholder'), 'What is good, and what is not?'); assert.ok(await f.locator('#fb-review').evaluate(e => !e.previousElementSibling), 'at the top of the panel'); assert.equal(await f.locator('.fb-who').count(), 0); for (const height of [900, 640]) { await page.setViewportSize({ width: 1280, height }); assert.ok(await f.locator('#fb-hint').evaluate(e => e.getBoundingClientRect().bottom <= document.getElementById('fb-about').getBoundingClientRect().top), `nothing lies over another at ${height}`) }
+diff --git a/website/assets/app/review.mjs b/website/assets/app/review.mjs
+index 3ababb7e2..1a9cecba8 100644
+--- a/website/assets/app/review.mjs
++++ b/website/assets/app/review.mjs
+@@ -19,5 +19,6 @@ function draw() {
+ document.addEventListener('click', e => {
+     const a = e.target.closest('a[data-step]'); if (!a || !talks || !STEP.test(a.dataset.step)) return
+     write(KEY, { ...read(KEY), step: a.dataset.step, at: Date.now() }); write(LOOK, { ...read(LOOK), open: true })          // the panel stands open on the page of the step
++    if (!(e.metaKey || e.ctrlKey || e.shiftKey || e.button)) try { sessionStorage.setItem('send.sgit.ai.review-tab', String(Date.now())) } catch { /* the next step opens a new tab */ }          // this tab is the one of the review: feedback/step-tab.mjs
+ })
+ addEventListener('storage', draw); addEventListener('pageshow', draw); draw()
+diff --git a/website/assets/feedback/button.mjs b/website/assets/feedback/button.mjs
+index 814e2022f..c4b0b3ce9 100644
+--- a/website/assets/feedback/button.mjs
++++ b/website/assets/feedback/button.mjs
+@@ -16,8 +16,10 @@ const FRAME = '/feedback/', here = '?on=' + encodeURIComponent(location.pathname
+ if (location.pathname !== FRAME && window.top === window && !document.getElementById('fb-button')) {
+     const rule = document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content, can = !rule || /frame-src[^;]*\/feedback\/(?=[\s;]|$)/.test(rule)
+     const make = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
++    /** While a review is on, this tab can be the one that it goes on in (step-tab.mjs). */
++    let on = false; const led = () => { if (on || says() === 'Messages') return; on = true; import('./step-tab.mjs').then(m => m.stay(), () => { on = false }) }; led()
+     await new Promise(ok => document.head.append(make('link', { rel: 'stylesheet', href: '/assets/feedback/drawer.css', onload: ok, onerror: ok })))          // only here: nobody else waits for its styles
+-    const open = make('a', { id: 'fb-button', className: 'fb-button', href: FRAME + here, rel: 'noreferrer', textContent: says() }); document.body.append(open); addEventListener('storage', () => { open.textContent = says() })
++    const open = make('a', { id: 'fb-button', className: 'fb-button', href: FRAME + here, rel: 'noreferrer', textContent: says() }); document.body.append(open); addEventListener('storage', () => { open.textContent = says(); led() })
+     // on a phone the button goes while one reads on, and comes back with the way up: it lies over what the page shows (#1046)
+     let top = scrollY; addEventListener('scroll', () => { const y = Math.max(0, scrollY); if (Math.abs(y - top) < 8) return; open.classList.toggle('fb-away', y > top); top = y }, { passive: true })
+     if (can) {
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index ea1417dc9..c7507aa69 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -254,16 +254,26 @@ async function write(account) {
+     const drawTo = () => { const a = chosen(); toWhom.value = a?.id ?? ''; goesTo.textContent = a ? inside(a.name) : who; const s = R.now(); hint.textContent = !a ? 'The place, the time and the phone in a photo do not go along.' : `${!s ? '' : a.id === s.id ? 'Chosen for you: this agent makes this part. ' : `This part is made by ${inside(s.name)}. `}Only ${inside(a.name)} can open it.`; text.placeholder = !a ? 'Write, or paste a picture' : s ? 'What is good, and what is not?' : 'Write'; for (const b of [add, paste]) if (b) b.hidden = !!a; drawBand() }
+     /** The band of a review (#1045): which step, Back, "Good as it is", Next step. What is begun at one step is kept there, and is there again when one comes back. */
+     const band = h('section', { class: 'fb-review', id: 'fb-review', 'aria-label': 'Review', hidden: true })
+-    const walk = id => { R.to(id); atStep(); const s = R.now(); if (s && R.pathOf(s) !== on) { if (drawer) window.parent.location.assign(s.page); else window.open(s.page, '_blank', 'noopener') } else band.querySelector('h3')?.focus() }          // steps on one page do not load it again: what one has begun there stays
++    let led = null          // where the tab of the review is, and what the band says of it: { step, path, words }
++    /** Steps on one page do not load it again: what one has begun there stays. In a window of its own Messages leads the tab of the review (step-tab.mjs); on a phone that would go unseen, so a tab opens. */
++    const walk = async id => {
++        R.to(id); atStep(); const s = R.now(), title = () => band.querySelector('h3')?.focus(); if (!s) return; const path = R.pathOf(s); if (drawer) return path === on ? title() : window.parent.location.assign(s.page)
++        const T = await import('./step-tab.mjs'), wide = matchMedia('(hover: hover) and (pointer: fine)').matches, how = wide ? await T.lead(s) : null; if (R.now()?.step !== s.step) return          // pressed again meanwhile
++        const say = words => { led = { step: s.step, path, words }; drawBand(); title() }
++        if (how === 'goes') return say(`Step ${s.n} is open in the tab of this review.`)
++        if (!how && path === (led && !wide ? led.path : on) && (!led || !wide)) return title()          // no tab answers, and the page beside this window, or the tab opened last on a phone, is the one
++        T.expect(path); window.open(s.page, '_blank', 'noopener'); say(how === 'begun' ? 'You had begun something on the page before, so it stays open.' : '')
++    }
+     function atStep() {
+         const s = R.now(), was = mem.has.step ?? '', is = s?.step ?? ''; if (was !== is) { const begun = { ...mem.has.begun, [was]: text.value }; if (!begun[was].trim()) delete begun[was]; text.value = begun[is] ?? ''; delete begun[is]; mem.has.begun = begun; mem.has.step = is; if (R.stepOf(was)) R.begin(was, !!begun[was]); if (s && agentOf(s.id)) mem.has.dest = s.id; draft() }
+         drawTo(); drawWay()
+     }
+     function drawBand() {
+-        const s = R.now(); band.hidden = !s; if (!s) return band.replaceChildren()
++        const s = R.now(); band.hidden = !s; if (!s) { led = null; return band.replaceChildren() }
+         const fine = R.how(s.step) === 'fine', back = R.beside(s, -1), next = R.beside(s, 1), a = chosen()
+         band.replaceChildren(h('p', { class: 'muted' }, h('span', {}, `Review: ${s.workflow}. Step ${s.n} of ${s.of}`), button('\u2715', () => { R.end(); atStep(); text.focus() }, 'fb-link', { 'aria-label': 'End the review' })), h('h3', { tabindex: '-1' }, s.title),
+-            R.pathOf(s) === on ? '' : h('p', {}, 'This step is on another page. ', button('Go to it', () => walk(s.step), 'fb-link', { id: 'fb-step-go' })),
++            led?.step === s.step && led.words ? h('p', { class: 'muted', id: 'fb-step-tab', role: 'status' }, led.words) : '',
++            R.pathOf(s) === (led?.path ?? on) ? '' : h('p', {}, 'This step is on another page. ', button('Go to it', () => walk(s.step), 'fb-link', { id: 'fb-step-go' })),
+             h('p', { class: 'row-actions' }, h('button', { type: 'button', class: 'btn secondary', id: 'fb-step-back', disabled: !back, 'aria-label': 'Back', onclick: () => walk(back.step) }, h('span', { class: 'fb-wide' }, 'Back'), h('span', { class: 'fb-sign' }, '\u2190')), button('Good as it is', () => { R.say(s.step, fine ? null : 'fine'); drawBand(); document.getElementById('fb-step-fine').focus() }, 'secondary', { id: 'fb-step-fine', 'aria-pressed': String(fine) }), next ? button('Next step', () => walk(next.step), 'secondary', { id: 'fb-step-next' }) : button('Finish', () => { R.end(); atStep(); drawer ? window.parent.location.assign('/admin/review/') : text.focus() }, 'secondary', { id: 'fb-step-next' })),
+             a ? '' : h('p', { class: 'muted', id: 'fb-step-who' }, `Read by ${nameFor(who)}, who tells ${inside(s.name)}.`))
+     }
+diff --git a/website/assets/feedback/review.mjs b/website/assets/feedback/review.mjs
+index 77a90b361..543e9e943 100644
+--- a/website/assets/feedback/review.mjs
++++ b/website/assets/feedback/review.mjs
+@@ -5,6 +5,7 @@ import { STEPS } from './review-steps.js'
+ export const KEY = 'send.sgit.ai.review', HOUR = 3_600_000
+ const read = () => { try { const r = JSON.parse(localStorage.getItem(KEY)); return r && typeof r === 'object' && !Array.isArray(r) ? r : {} } catch { return {} } }, write = r => { try { localStorage.setItem(KEY, JSON.stringify(r)) } catch { /* the band goes, and the words stay */ } }
+ export const stepOf = id => typeof id === 'string' && Object.hasOwn(STEPS, id) ? { ...STEPS[id], step: id } : null
++export const all = flow => Object.keys(STEPS).filter(id => id.startsWith(flow + '/')).map(stepOf)
+ export const pathOf = s => s.page.split(/[?#]/)[0]
+ /** The step that is on now, or null. */
+ export const now = () => { const { step, at } = read(), s = stepOf(step); return s && at <= Date.now() + 60_000 && at > Date.now() - HOUR ? s : null }
+diff --git a/website/assets/feedback/step-tab.mjs b/website/assets/feedback/step-tab.mjs
+new file mode 100644
+index 000000000..59214af25
+--- /dev/null
++++ b/website/assets/feedback/step-tab.mjs
+@@ -0,0 +1,46 @@
++/* step-tab.mjs: a review in one tab (Issues__Send #1045). Messages in a window of its own cannot lead the page beside it: that window knows nothing of the tab that opened it, on purpose, or it would begin with a
++ * copy of its persona. So each step opened one more tab. Now the tab of the review goes to the next step by itself: Messages asks on a channel of this origin, the tab says that it is there, and gets the id of a
++ * step, never an address: the page comes from our own list. A tab where somebody has begun something stays as it is, and a new one opens (cl-1.send.design). No word of a page or of a message goes over the channel.
++ * Which tab it is stands in its own sessionStorage, for an hour, and until the review ends. button.mjs loads this only while a review is on. */
++import * as R from './review.mjs'
++export const MARK = 'send.sgit.ai.review-tab', CHANNEL = 'send.sgit.ai.review'
++const newId = () => [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join(''), flow = s => s.step.split('/')[0]
++
++// ---------- in the tab ----------
++export function stay() {
++    const me = newId(), line = new BroadcastChannel(CHANNEL); let touched = false, asked = null
++    const mark = () => { try { sessionStorage.setItem(MARK, String(Date.now())) } catch { /* a new tab opens, as before */ } }, forget = () => { try { sessionStorage.removeItem(MARK) } catch { /* nothing was kept */ } }
++    const mine = () => { try { return Number(sessionStorage.getItem(MARK)) > Date.now() - R.HOUR } catch { return false } }
++    for (const what of ['input', 'change', 'drop', 'paste']) addEventListener(what, () => { touched = true }, { capture: true, passive: true })
++    /** Begun, on the careful side: anything typed, chosen, dropped or pasted since this listens, which is soon after the page loads, a file that is there, a field with the cursor in it that holds something else than
++     *  the page put there, or a page that asks before it is left. Our pages fill fields by themselves, so a changed field alone says nothing. */
++    const begun = () => { const e = new Event('beforeunload', { cancelable: true }), at = document.activeElement; dispatchEvent(e); return touched || e.defaultPrevented || typeof at?.defaultValue === 'string' && at.value !== at.defaultValue || [...document.querySelectorAll('input[type=file]')].some(f => f.files.length > 0) }
++    /** A step on the page that is open here loads nothing, so what is begun does not matter then. */
++    const stays = id => { const s = R.stepOf(id); return !s || R.pathOf(s) !== location.pathname && begun() }
++    /** Only on a page of the review that is on: somebody who went elsewhere in this tab is left there. */
++    const here = () => { const s = R.now(); if (!s) forget(); return !!s && mine() && R.all(flow(s)).some(x => R.pathOf(x) === location.pathname) }
++    line.onmessage = ({ data }) => {
++        if (data?.yours === me) mark()
++        else if (typeof data?.ask === 'string' && here()) { asked = data.ask; line.postMessage({ here: asked, id: me, begun: stays(data.step) }) }
++        else if (data?.go && data.go === asked && data.id === me) {
++            const s = R.stepOf(data.step), on = R.now(); asked = null; if (!s || !on || flow(s) !== flow(on) || !here() || stays(s.step)) return          // the step that is kept can come to this tab a moment after the message: any step of the same review is good
++            mark(); line.postMessage({ goes: data.go }); if (R.pathOf(s) !== location.pathname) location.assign(s.page)
++        }
++    }
++    addEventListener('storage', () => { if (!R.now()) forget() })
++    const s = R.now(); if (s && !mine() && R.pathOf(s) === location.pathname) line.postMessage({ ready: me, path: location.pathname })          // a window that has just opened this page says that it is the one
++}
++
++// ---------- in the window of Messages ----------
++/** Leads the tab of the review to this step. 'goes', or 'begun' where it was left alone, or null where no tab says that it is there: one that sleeps, on a phone, or in another review. */
++export function lead(s, wait = 400) {
++    return new Promise(done => {
++        const ask = newId(), line = new BroadcastChannel(CHANNEL); let left = null, told = false; const end = how => { clearTimeout(late); line.close(); done(how) }, late = setTimeout(() => end(left), wait)
++        line.onmessage = ({ data }) => { if (data?.goes === ask) end('goes'); else if (data?.here === ask && data.begun !== false) left = 'begun'; else if (data?.here === ask && !told) { told = true; line.postMessage({ go: ask, id: data.id, step: s.step }) } }
++        line.postMessage({ ask, step: s.step })
++    })
++}
++/** The next tab that opens on this path is the one of the review. */
++export function expect(path) {
++    const line = new BroadcastChannel(CHANNEL); line.onmessage = ({ data }) => { if (typeof data?.ready !== 'string' || data.path !== path) return; line.postMessage({ yours: data.ready }); line.close() }; setTimeout(() => line.close(), 20_000)
++}
