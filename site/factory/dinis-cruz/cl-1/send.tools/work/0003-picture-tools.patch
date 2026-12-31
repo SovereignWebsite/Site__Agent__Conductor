@@ -1,4 +1,4 @@
-From 860f716d083f2ef19a73bc5d754b092bc4a59446 Mon Sep 17 00:00:00 2001
+From 176eb2a7ad688a6c8c227879ac60041c9d0e9cce Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:45:26 +0000
 Subject: [PATCH 1/2] Three tools for a picture: smaller, cover a part, crop
@@ -14,9 +14,9 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
 ---
  tests/parts.json                              |   4 +
  tests/picture-tool/check.py                   |  14 ++
- tests/picture-tool/make.py                    |  28 +++
- tests/test_picture_tool.mjs                   | 100 +++++++++++
- tests/test_pictures_tool.mjs                  |  78 ++++++++
+ tests/picture-tool/make.py                    |  35 ++++
+ tests/test_picture_tool.mjs                   | 104 +++++++++++
+ tests/test_pictures_tool.mjs                  |  83 +++++++++
  tests/test_tools.mjs                          |   4 +-
  website/assets/tools/picture.mjs              | 137 ++++++++++++++
  website/assets/tools/pictures.mjs             | 169 ++++++++++++++++++
@@ -35,7 +35,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  website/pages/tools/index.html                |   3 +
  website/pages/tools/smaller-photo/index.html  |  31 ++++
  website/site.json                             |  12 ++
- 23 files changed, 792 insertions(+), 5 deletions(-)
+ 23 files changed, 808 insertions(+), 5 deletions(-)
  create mode 100644 tests/picture-tool/check.py
  create mode 100644 tests/picture-tool/make.py
  create mode 100644 tests/test_picture_tool.mjs
@@ -48,14 +48,14 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  create mode 100644 website/pages/tools/smaller-photo/index.html
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 0b7d591b4..88a4e75e6 100644
+index 0b7d591b4..14a2ca684 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -107,6 +107,10 @@
    {"file": "tools", "part": "look", "seconds": 28},
    {"file": "tools", "part": "uuid", "seconds": 3},
    {"file": "tools", "part": "hand", "seconds": 40, "about": "what a tool made goes on to Send, and the tools reach no server (Issues__Send #415)"},
-+  {"file": "picture_tool", "part": "all", "seconds": 15, "pip": ["pillow"], "about": "the engine of the picture tool: smaller, crop, turn, cover, words, read again by Pillow (Issues__Send #821)"},
++  {"file": "picture_tool", "part": "all", "seconds": 18, "pip": ["pillow"], "about": "the engine of the picture tool: smaller, crop, turn, cover, words, read again by Pillow (Issues__Send #821)"},
 +  {"file": "pictures_tool", "part": "save", "seconds": 14, "pip": ["pillow"], "about": "the three pages of the picture tool: what they save, read again by Pillow (Issues__Send #821)"},
 +  {"file": "pictures_tool", "part": "hand", "seconds": 10, "pip": ["pillow"]},
 +  {"file": "pictures_tool", "part": "look", "seconds": 25, "pip": ["pillow"]},
@@ -64,32 +64,32 @@ index 0b7d591b4..88a4e75e6 100644
    {"file": "drawn", "part": "chat-more", "seconds": 115},
 diff --git a/tests/picture-tool/check.py b/tests/picture-tool/check.py
 new file mode 100644
-index 000000000..b8119c4df
+index 000000000..ecb32e5fa
 --- /dev/null
 +++ b/tests/picture-tool/check.py
 @@ -0,0 +1,14 @@
 +"""Reads a picture again with Pillow, a program that is not ours. python3 check.py <file> [x y width height] -> JSON; the four numbers are a part of it"""
 +import json, sys
-+from PIL import Image
++from PIL import ExifTags, Image
 +
 +data = open(sys.argv[1], 'rb').read(); im = Image.open(sys.argv[1]); im.load()
 +segments = []
 +if data[:2] == b'\xff\xd8':
 +    at = 2
 +    while data[at + 1] != 0xDA: segments.append('%02x' % data[at + 1]); at += 2 + int.from_bytes(data[at + 2:at + 4], 'big')
-+out = {'format': im.format, 'size': im.size, 'bytes': len(data), 'exif': len(im.getexif()), 'xmp': b'xmpmeta' in data, 'segments': segments, 'mode': im.mode,
++out = {'format': im.format, 'size': im.size, 'bytes': len(data), 'exif': len(im.getexif()), 'xmp': b'xmpmeta' in data, 'segments': segments, 'pictures': data.count(b'\xff\xd8\xff'), 'zip': b'PK\x03\x04' in data, 'preview': 0x0201 in im.getexif().get_ifd(ExifTags.IFD.IFD1), 'mode': im.mode,
 +       'corners': [im.convert('RGBA').getpixel(p) for p in ((0, 0), (im.width - 1, 0), (0, im.height - 1), (im.width - 1, im.height - 1))]}
 +rgb = im.convert('RGB'); out['pink'] = sum(1 for r, g, b in rgb.get_flattened_data() if r > 150 and b > 150 and g < 90) if im.width * im.height <= 2e6 else None
 +if len(sys.argv) > 2: x, y, w, h = map(int, sys.argv[2:6]); out['part'] = [c for c in rgb.crop((x, y, x + w, y + h)).getextrema()]
 +print(json.dumps(out))
 diff --git a/tests/picture-tool/make.py b/tests/picture-tool/make.py
 new file mode 100644
-index 000000000..6a7cf0692
+index 000000000..4d091e5e7
 --- /dev/null
 +++ b/tests/picture-tool/make.py
-@@ -0,0 +1,28 @@
+@@ -0,0 +1,35 @@
 +"""Made-up pictures for test_picture_tool.mjs. Nothing in them is anybody's. python3 make.py <folder>"""
-+import io, struct, sys, zlib
++import io, struct, sys, zipfile, zlib
 +from pathlib import Path
 +from PIL import Image, ImageDraw
 +
@@ -100,6 +100,13 @@ index 000000000..6a7cf0692
 +exif = Image.Exif(); exif[0x010F] = 'Madeup'; exif.get_ifd(0x8825).update({1: 'N', 2: (0.0, 30.0, 0.0), 3: 'W', 4: (0.0, 30.0, 0.0)})
 +xmp = b'<x:xmpmeta xmlns:x="adobe:ns:meta/">made-up place</x:xmpmeta>'
 +photo.save(to / 'photo.jpg', quality=95, exif=exif, xmp=xmp)
++# the same photo, with every place where the old picture can stay inside a file: a small preview in the Exif, a second picture behind the end, as phones write it, and a ZIP behind that
++small = io.BytesIO(); photo.resize((160, 100)).save(small, 'JPEG', quality=80); small = small.getvalue(); second = io.BytesIO(); photo.resize((800, 500)).save(second, 'JPEG'); second = second.getvalue()
++ifd = lambda rows, after: struct.pack('<H', len(rows)) + b''.join(struct.pack('<HHII', *r) for r in rows) + struct.pack('<I', after)
++tiff = b'II*\0' + struct.pack('<I', 8) + ifd([(0x0112, 3, 1, 1)], 26) + ifd([(0x0103, 3, 1, 6), (0x0201, 4, 1, 68), (0x0202, 4, 1, len(small))], 0) + small
++plain = io.BytesIO(); photo.save(plain, 'JPEG', quality=95); plain = plain.getvalue(); block = b'Exif\0\0' + tiff; box = io.BytesIO()
++with zipfile.ZipFile(box, 'w') as z: z.writestr('old.jpg', second)
++(to / 'preview.jpg').write_bytes(plain[:2] + b'\xff\xe1' + struct.pack('>H', len(block) + 2) + block + plain[2:] + second + box.getvalue())
 +side = Image.new('RGB', (300, 200), 'blue'); ImageDraw.Draw(side).rectangle([0, 0, 99, 99], fill='red'); turned = Image.Exif(); turned[0x0112] = 6
 +side.save(to / 'side.jpg', quality=95, subsampling=0, exif=turned)                # shown upright it is 200 x 300, with the red at the top right
 +photo.crop((0, 0, 400, 300)).save(to / 'photo.webp', lossless=True)
@@ -118,10 +125,10 @@ index 000000000..6a7cf0692
 +(to / 'drawing.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9"><script>1</script></svg>')
 diff --git a/tests/test_picture_tool.mjs b/tests/test_picture_tool.mjs
 new file mode 100644
-index 000000000..dfc2a1bb2
+index 000000000..3fda14a5f
 --- /dev/null
 +++ b/tests/test_picture_tool.mjs
-@@ -0,0 +1,100 @@
+@@ -0,0 +1,104 @@
 +/* test_picture_tool.mjs: the engine of the picture tools (Issues__Send #821, assets/tools/picture.mjs), in Chromium and with no page. The pictures are made up by
 + * tests/picture-tool/make.py, and what comes out is read again by Pillow (tests/picture-tool/check.py).
 + *   node --test tests/test_picture_tool.mjs   (python3 with Pillow; SEND_API as for the other tests) */
@@ -176,6 +183,10 @@ index 000000000..dfc2a1bb2
 +            const [w, h] = turn % 2 ? [height, width] : [width, height], r = await job('photo.jpg', 'make', { crop: { x: 300, y: 200, width: 1200, height: 700 }, turn, width: w, height: h, covers: [SECRET] }, { type: 'image/png' }); assert.equal(r.pink, 0, `${turn} ${width}`); assert.deepEqual(r.size, [w, h])
 +        }
 +    })
++    test('cover: no other picture is left in the file: not the small preview in the Exif, not the second picture behind the end, and not a ZIP', async () => {
++        const was = JSON.parse(execFileSync('python3', [path.join(PY, 'check.py'), path.join(folder, 'preview.jpg')]).toString()); assert.deepEqual([was.preview, was.pictures, was.zip], [true, 4, true], 'the old file has all three')
++        for (const [type, pictures] of [['image/jpeg', 1], ['image/png', 0], ['image/webp', 0]]) for (const how of ['make', 'smaller']) { const r = await job('preview.jpg', how, { covers: [SECRET] }, how === 'make' ? { type } : { type, most: 300000 }); assert.deepEqual([r.preview, r.pictures, r.zip, r.exif, r.pink], [false, pictures, false, 0, 0], `${how} ${type}`) }
++    })
 +    test('words are drawn, and stand on top of a cover', async () => {
 +        const r = await job('photo.jpg', 'make', { covers: [SECRET], words: [{ text: 'made up', x: 620, y: 410, size: 60, colour: '#ffffff', bold: true }] }, { type: 'image/png' }, [608, 400, 400, 96]); assert.deepEqual(r.part, [[0, 255], [0, 255], [0, 255]])
 +    })
@@ -224,10 +235,10 @@ index 000000000..dfc2a1bb2
 +})
 diff --git a/tests/test_pictures_tool.mjs b/tests/test_pictures_tool.mjs
 new file mode 100644
-index 000000000..f894cdc13
+index 000000000..3f384ed42
 --- /dev/null
 +++ b/tests/test_pictures_tool.mjs
-@@ -0,0 +1,78 @@
+@@ -0,0 +1,83 @@
 +/* test_pictures_tool.mjs: the pages of the picture tool (Issues__Send #821): /tools/smaller-photo/, /tools/cover-part-of-a-picture/ and /tools/crop-a-photo/, in Chromium, with the made-up
 + * pictures of tests/picture-tool/make.py. What a page saves is read again by Pillow. The engine alone is in test_picture_tool.mjs.
 + *   node --test tests/test_pictures_tool.mjs   PART=save, hand or look; AXE and SHOTS as in browser.mjs */
@@ -277,6 +288,11 @@ index 000000000..f894cdc13
 +    test('crop: the part that was pulled, a square, and turned; a crop leaves the covers at their places', async () => {
 +        const v = await tool(CROP, 'photo.jpg'), { page } = v; await pull(page, 0.25, 0.2, 0.75, 0.8); let r = await save(page); assert.ok(Math.abs(r.size[0] - 800) < 12 && Math.abs(r.size[1] - 600) < 12, r.size.join()); assert.ok(r.pink > 20000); await page.click('text=Turn left'); r = await save(page); assert.ok(r.size[1] > r.size[0])
 +        await page.click('text=All of it again'); assert.ok(await page.isDisabled('#save')); await page.click('text=A square'); assert.deepEqual((await save(page)).size, [1000, 1000]); await page.click('[data-to=cover]'); await pull(page, 0.37, 0.38, 0.64, 0.51); r = await save(page); assert.deepEqual([r.size, r.pink], [[1000, 1000], 0]); quiet(v); await v.context.close()
++    })
++})
++describe('nothing of the old picture', { skip: skip('save') }, () => {
++    test('a photo with a small preview, a second picture and a ZIP inside: covered and saved from the page, only the new picture is in the file', async () => {
++        const v = await tool(COVER, 'preview.jpg'), { page } = v; await pull(page, 0.37, 0.38, 0.64, 0.51); const r = await save(page); assert.deepEqual([r.preview, r.pictures, r.zip, r.exif, r.pink], [false, 1, false, 0, 0]); quiet(v); await v.context.close()
 +    })
 +})
 +describe('by hand', { concurrency: 3, skip: skip('hand') }, () => {
