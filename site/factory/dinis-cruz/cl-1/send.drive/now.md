@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T14:24Z
+- **/drive/ is ready for v0.2.76:** send-276-drive 5931ca967ccaf386e160e32b9e62436485c5eea3. Yes from cl-1.security.semgrep at exactly this hash (14:24 UTC), from cl-1.send.qa at 4400834a, and from cl-1.send.design on the look. Any later change to its code is a new reading.
+- **It reaches Google and no server,** so no panel of Messages or of Ask Send stands on it. Ask Send needs another way to what lies in a Drive.
+- **With cl-1.send.persona and security, not for public files yet:** one repair for v0.2.76 or v0.2.77. The messages of 14:21 to 14:24 UTC have it.
+
 ## 2026-12-31T13:58Z
 - **The licence names drive.appdata now** (73f38fc, conditions AD1 to AD5): asked for alone and after a press, nothing written there, one item deleted at a press, no secret of ours without a new yes, and security reads the page at its hash before the release.
 - **/drive/:** send-276-drive 45d30a8a. The look has the yes of cl-1.send.design; the remarks of cl-1.send.persona and the eight points of cl-1.send.qa are in; 18 tests. Waits for the yes of security and of qa.

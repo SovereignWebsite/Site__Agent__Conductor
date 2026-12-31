@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The page What is in your Google Drive is built, with the hidden folder. Security and design read it, for v0.2.76.",
+  "state": "The page What is in your Google Drive is ready for v0.2.76: security, qa and design say yes. The hidden folder on it needs one tick by Dinis.",
   "waiting_on": [
     {
       "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
@@ -67,19 +67,9 @@
       "what": "Six short steps in Safari on an iPad, for the plan of #968",
       "who": "Dinis Cruz",
       "since": "2026-12-30T19:15Z"
-    },
-    {
-      "what": "Reading send-276-drive 45d30a8a, the page /drive/",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T13:42Z"
-    },
-    {
-      "what": "Testing send-276-drive 45d30a8a again",
-      "who": "cl-1.send.qa@dinis",
-      "since": "2026-12-31T13:58Z"
     }
   ],
-  "updated": "2026-12-31T13:58Z",
+  "updated": "2026-12-31T14:24Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {
