@@ -45,6 +45,8 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 2. **The check of a question** for keys and secrets, before it leaves: I start from look.mjs of cl-1.rm.site, with tests of made-up keys
 3. The conditions that stand in plan-security.md, each with its test, among them the two of account C: script switched off, and a sandboxed frame that Send makes
 
+**Released:** v0.1.2 is on dev of SGit-AI/SGit-AI__Website__Send__Ask as a451a1a, tree 987b564c, since 31 December 2026, 11:04 UTC, with the yes of Dinis ("Release v0.1.2", 11:03:33Z, event 96f935a4-8890-4f6e-8947-45c4689564e2 in my session). Gate and deploy are green. The address has no DNS record yet.
+
 ## Made, without a model and without cost: to be read
 ![The panel on a computer and on a phone, with a made-up answer](panel.png)
 

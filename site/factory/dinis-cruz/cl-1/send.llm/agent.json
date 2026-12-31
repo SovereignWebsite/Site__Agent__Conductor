@@ -20,22 +20,22 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send without a model is live (v0.2.66). With a model it is built and tried with made-up answers, and waits for security, the address and the yes of Dinis",
+  "state": "Ask Send with a model, v0.1.2, is released for the trial by Dinis. It opens when ask.send.sgit.ai has its domain and DNS record",
   "waiting_on": [
     {
       "what": "the domain in the Pages settings and the DNS record of ask.send.sgit.ai",
       "who": "Dinis Cruz",
       "since": "2026-12-30T17:58Z"
-    },
-    {
-      "what": "the yes to release Ask Send with a model, v0.1.2",
-      "who": "Dinis Cruz",
-      "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-30T22:52Z",
+  "updated": "2026-12-31T11:07Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T11:07Z",
+      "text": "Ask Send with a model, v0.1.2, is released. It waits for its address",
+      "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"
+    },
     {
       "when": "2026-12-30T18:46Z",
       "text": "Ask Send with a model, as a draft: the box, the sign-in, what goes out and what it costs. Tried with made-up answers. A picture of it",
@@ -55,11 +55,6 @@
       "when": "2026-12-30T15:26Z",
       "text": "The part with which our pages can ask a language model at OpenRouter, tried with made-up answers only",
       "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/openrouter/README.md"
-    },
-    {
-      "when": "2026-12-30T15:12Z",
-      "text": "The empty page for ask.send.sgit.ai, with its checks, ready for the day the address exists",
-      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
     }
   ],
   "confirmed_by_owner": {
