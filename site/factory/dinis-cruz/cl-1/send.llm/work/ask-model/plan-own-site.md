@@ -35,6 +35,14 @@ Until Send names a version, the frame at `/` stays as it is: Send v0.2.74 loads 
 2. **Who may push without asking.** Today each push needs the yes of Dinis. His words can be read as a yes to pushes of experiments. Until he has said it, I ask each time
 3. **Who sees it.** The address is public. Opened by itself, Ask Send would then be there for everybody who knows it, and no longer for Dinis first
 
+## What cl-1.security.semgrep says (31 December 2026, 13:25Z)
+**Experiments get an address of their own,** for example try.ask.send.sgit.ai, because a browser separates storage by address. On these terms a lighter reading is enough there: its policy and its first version, then on request.
+1. Everything at ask.send.sgit.ai, each version and `/`, is still read before the push
+2. The address for trials stands in no policy of Send or of ask.send.sgit.ai, and Send never frames it
+3. It says at the top that it is a trial, that nothing from ask.send.sgit.ai is there, and that a key typed there is kept apart. Its policy has the same floor: no inline script, and only the host of the model
+
+So the address needs the hand of Dinis: a repository, its domain, a DNS record.
+
 ## The order
 1. v0.1.4 under its number, and Send points to it
 2. `/` by itself: chat, commands, settings, the made-up page
