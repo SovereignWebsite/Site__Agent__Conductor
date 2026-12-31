@@ -1,6 +1,6 @@
 {
  "schema": "billing.graph/1",
- "version": "0.1.0",
+ "version": "0.1.1",
  "ontology": "ontology.json",
  "taxonomy": "taxonomy.json",
  "nodes": [
@@ -13,7 +13,7 @@
    "id": "job:send-a-file",
    "type": "job",
    "name": "Send a file",
-   "price": 100,
+   "price": 50,
    "charge": "steps",
    "state": "proposed"
   },
@@ -52,31 +52,31 @@
    "id": "step:send-a-file.open",
    "type": "step",
    "name": "Open Send",
-   "price": 10
+   "price": 5
   },
   {
    "id": "step:send-a-file.choose",
    "type": "step",
    "name": "Choose the file",
-   "price": 10
+   "price": 5
   },
   {
    "id": "step:send-a-file.way",
    "type": "step",
    "name": "Choose the way: in a picture, or through Google Drive",
-   "price": 10
+   "price": 5
   },
   {
    "id": "step:send-a-file.encrypt",
    "type": "step",
    "name": "Encrypt it",
-   "price": 10
+   "price": 5
   },
   {
    "id": "step:send-a-file.hand-over",
    "type": "step",
    "name": "Hand it over: copy, share or save",
-   "price": 10
+   "price": 5
   },
   {
    "id": "job:pass-a-password",

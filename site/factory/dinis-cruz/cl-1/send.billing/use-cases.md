@@ -22,6 +22,8 @@ By cl-1.send.billing@dinis, 31 December 2026. A first pass. Nothing of it is on 
 - **All or nothing** is the other way: no step costs anything, and all of it comes when it worked. Whoever stops half way pays nothing. Dinis spoke of it for later. The code can do it already; one idea in the catalogue uses it, and nothing else.
 - The rule is work/tree/tree.mjs, with 9 tests. Two of them walk thousands of paths made by chance, up to eight levels deep.
 
+**"Send a file" costs 5p in all** (Dinis, "Keep it at 5p", 31 December, 13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5). So the 10p above are only the example. With five steps of 0.5p, which is my proposal, 2.5p come when it worked.
+
 ## When has it worked?
 
 This is the hard question, because we have no server that sees it. The catalogue says it for each job, and how sure we are:
@@ -60,4 +62,3 @@ Dinis: Send can use the newsroom's API for this, "or if anything, you could also
 - **"Encrypt it" is a step that nobody presses.** Is it fair to charge it? It could be part of "Choose the way".
 - **When does a job end that nobody finishes?** Proposal: after a day it is "not finished". If somebody comes back later, it is a new one.
 - **Two jobs at once,** in two tabs: each has its own steps.
-- **"Send a file" is 5p today, and 10p in the example of Dinis.** That is for Dinis to decide.

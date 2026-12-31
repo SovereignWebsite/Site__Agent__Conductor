@@ -1,6 +1,6 @@
 {
  "schema": "billing.units/1",
- "version": "0.1.0",
+ "version": "0.1.1",
  "site": "send.sgit.ai",
  "currency": "GBP",
  "prices_in": "tenths of a penny",
@@ -9,34 +9,34 @@
   {
    "id": "send-a-file",
    "name": "Send a file",
-   "price": 100,
+   "price": 50,
    "charge": "steps",
-   "rest": 50,
+   "rest": 25,
    "steps": [
     {
      "id": "send-a-file.open",
      "name": "Open Send",
-     "price": 10
+     "price": 5
     },
     {
      "id": "send-a-file.choose",
      "name": "Choose the file",
-     "price": 10
+     "price": 5
     },
     {
      "id": "send-a-file.way",
      "name": "Choose the way: in a picture, or through Google Drive",
-     "price": 10
+     "price": 5
     },
     {
      "id": "send-a-file.encrypt",
      "name": "Encrypt it",
-     "price": 10
+     "price": 5
     },
     {
      "id": "send-a-file.hand-over",
      "name": "Hand it over: copy, share or save",
-     "price": 10
+     "price": 5
     }
    ],
    "on": false,
@@ -45,6 +45,7 @@
    "value": "Somebody has my file, and nobody else could read it on the way",
    "page": "/send/",
    "today": 50,
+   "price_by": "Dinis Cruz, 31 December 2026, 13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5: \"Keep it at 5p\"",
    "proof": {
     "what": "The picture or the link was copied, shared or saved",
     "sure": "left-here"

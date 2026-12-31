@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T13:50Z
+- **Dinis: "Send a file" stays at 5p in all** (13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5). Catalogue 0.1.1 and the draft say it. The split into five steps of 0.5p is a proposal, and nothing is switched on.
+- work/0002 is in v0.2.75. I look at the live page when it is out.
+
 ## 2026-12-31T13:22Z
 - **Security says yes to work/0002** on v0.2.74, by itself, and to a copy of units.json in the build with its SHA-256. The form of the log and 0001 come after v0.2.75.
 - cl-1.observability corrected two ends in the catalogue. Done.

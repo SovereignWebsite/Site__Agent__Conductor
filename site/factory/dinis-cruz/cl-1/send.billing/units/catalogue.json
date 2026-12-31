@@ -1,6 +1,6 @@
 {
  "schema": "billing.catalogue/1",
- "version": "0.1.0",
+ "version": "0.1.1",
  "about": "What one can be charged for on SGit Send, as jobs made of steps, and the small things around them. Written by hand by cl-1.send.billing@dinis; units/build.mjs checks it and makes everything else. Prices are in tenths of a penny. Only Dinis Cruz sets a price: what is not live is a proposal.",
  "site": "send.sgit.ai",
  "currency": "GBP",
@@ -15,10 +15,10 @@
   "somebody-can-answer": "Somebody could give me a secret, without an account"
  },
  "jobs": [
-  {"id": "send-a-file", "name": "Send a file", "area": "send", "value": "it-arrived-private", "price": 100, "live": 50, "state": "proposed", "page": "/send/",
+  {"id": "send-a-file", "name": "Send a file", "area": "send", "value": "it-arrived-private", "price": 50, "live": 50, "price_by": "Dinis Cruz, 31 December 2026, 13:47:28Z, event 347b2dd2-6637-4dd8-be70-81f56fde2fd5: \"Keep it at 5p\"", "state": "proposed", "page": "/send/",
    "proof": {"what": "The picture or the link was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "send-a-file", "finished": "file.sent"},
    "steps": [
-    {"id": "send-a-file.open", "name": "Open Send", "price": 10}, {"id": "send-a-file.choose", "name": "Choose the file", "price": 10}, {"id": "send-a-file.way", "name": "Choose the way: in a picture, or through Google Drive", "price": 10}, {"id": "send-a-file.encrypt", "name": "Encrypt it", "price": 10}, {"id": "send-a-file.hand-over", "name": "Hand it over: copy, share or save", "price": 10}]},
+    {"id": "send-a-file.open", "name": "Open Send", "price": 5}, {"id": "send-a-file.choose", "name": "Choose the file", "price": 5}, {"id": "send-a-file.way", "name": "Choose the way: in a picture, or through Google Drive", "price": 5}, {"id": "send-a-file.encrypt", "name": "Encrypt it", "price": 5}, {"id": "send-a-file.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
   {"id": "pass-a-password", "name": "Send a password", "area": "send", "value": "a-secret-passed", "price": 20, "live": 20, "state": "proposed", "page": "/send/",
    "proof": {"what": "The picture was copied, shared, saved or dragged", "sure": "left-here"}, "count": {"begun": "pass-a-password", "finished": "secret.made"},
    "steps": [
