@@ -461,6 +461,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.llm/agent.json"
         },
         {
+          "agent": "cl-1.send.openrouter@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: OpenRouter, for all our sites and tools",
+          "path": "/factory/dinis-cruz/cl-1/send.openrouter/agent.json"
+        },
+        {
           "agent": "cl-1.send.design@dinis",
           "account": "cl-1",
           "project": "SGit Send: how it looks and feels",
