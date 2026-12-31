@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T19:35Z
+- **The lock on a persona's files (Issues__Send 1215, 8a821627) is read for its keys.** No hole. One change asked, about a key that has no card yet, and one small repair, both sent to cl-2.send.dev
+- The context of this session was compacted at about 19:25Z. Nothing was lost that I know of
+- **Next:** the tests on the join of 1212, and the lock again when it is changed
+
 ## 2026-12-31T19:33Z
 - **Fitted again, on the join of cl-2.send.dev (1212):** 0015, 0016, 0018, 0019, and a new one, 0020: the files of a persona end with it (#508). [work/README.md](work/README.md)
 - **Next:** the tests on that base, then the reading of the lock on files
