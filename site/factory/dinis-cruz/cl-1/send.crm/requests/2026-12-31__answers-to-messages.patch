@@ -1,4 +1,4 @@
-From 43b1eb5c144c45a8565fbb9c74f8df57adee7d39 Mon Sep 17 00:00:00 2001
+From 0112896d8761029e2e71566c454f1155d5f57ca6 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:39:49 +0000
 Subject: [PATCH] Answers to a debrief go into the box of Messages with one
@@ -257,7 +257,7 @@ index 3390e0e9a..b349e12dd 100644
          const a = { ...about, choices, picks: new Set(), text: '' }, id = `b-say-${n++}`, all = []; said.push(a)
          const press = o => () => { const was = a.picks.has(o); if (one) a.picks.clear(); if (was) a.picks.delete(o); else a.picks.add(o); for (const [b, x] of all) b.setAttribute('aria-pressed', String(a.picks.has(x))); write() }
 diff --git a/website/assets/briefing/page.mjs b/website/assets/briefing/page.mjs
-index 3ee8448bd..30b286108 100644
+index 7e3c04ae8..d3ea9c25f 100644
 --- a/website/assets/briefing/page.mjs
 +++ b/website/assets/briefing/page.mjs
 @@ -14,18 +14,18 @@ if (/^\w\w$/.test(lang) && document.querySelector(`[data-lang][lang="${lang}"]`)
@@ -337,18 +337,18 @@ index ebda14d53..5589a95ad 100644
      const left = stage || type && h('div', { class: 'b-coverbox' }, h('img', { class: 'b-cover', src: url(cover, type), alt: 'The picture that you got' })), first = !stage && !needs && !rows, asks = [...stage ? stage.querySelectorAll('.b-under article') : [], ...needs ? [needs] : []]
      /** To the question, and to the slide that it stands under. */
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index de92c370f..c9c022a8f 100644
+index 364ee9cb9..d1dfb3dc4 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
-@@ -15,6 +15,7 @@ import * as E from './envelope.mjs'
- import { reachable } from './reachable.mjs'
- import * as A from './answers.mjs'
+@@ -18,6 +18,7 @@ import * as A from './answers.mjs'
+ import { AGENTS, OWNER, agentOf, keysOf } from './to.mjs'
+ import * as R from './review.mjs'
  import { asksForm, briefCard, saidWords } from './asks.mjs'
 +import { oneLine, lines } from '../briefing/reply.mjs'          // one rule for the words that come from another page, there and here (#848)
  
  const tell = what => window.parent.postMessage(what, location.origin)
  if (drawer) addEventListener('keydown', e => { if (e.key === 'Escape') tell('fb-close') })
-@@ -65,11 +66,10 @@ async function pictureStore(account) {
+@@ -68,11 +69,10 @@ async function pictureStore(account) {
      }
  }
  /** For whom a message is, and to what question: what a page of Admin asked for (button.mjs). Words only, each with a limit, on one line; null when it has another form. */
