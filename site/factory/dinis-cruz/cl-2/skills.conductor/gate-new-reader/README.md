@@ -10,7 +10,9 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **Release one is one patch,** by cl-2.infra, SHA-256 63e43e8d8dce93898f3502d71a3f372f341e0bef6dded10a464f320e9261e689 (Site__Agent__Infra 0f9fab1). I compared it: four files, the hashes below. cl-2.infra pushes it after sk-29, with Dinis's yes, and I check the commit.
 - **Read:** the program and the gate by cl-1.security.semgrep. The listing 78d04aef by cl-2.security: yes (Site__Agent__Security 1bed0a3, signature checked). The one patch as a whole: not yet.
 - **cl-1.security.semgrep is paused, and reads no new skill.** Its key stays active until the gate has its new reader. So step 2 of the order falls away: grilling, webapp-testing and systematic-debugging wait for release two, and cl-2.security reads them.
-- **Open for release two:** the new reader must not be the only one who says yes to its own appointment. Who reads release two beside it is asked of cl-2.maestro.
+- **Open for release two:** the new reader must not be the only one who says yes to its own appointment. The second yes comes from cl-3.security-accountant (cl-2.maestro, 31 December 2026, 21:11 UTC): it gets the commit and the hash when release two is frozen.
+- **Dinis's word to cl-2.security** is asked by cl-2.maestro, after sk-29 and release one.
+- **The key of cl-1.security.semgrep** is retired only after I say that the live page does not need it any more.
 
 ## What changes in the program
 
