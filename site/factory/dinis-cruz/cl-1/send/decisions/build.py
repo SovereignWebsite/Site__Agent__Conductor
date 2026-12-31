@@ -14,7 +14,7 @@ def card(k, w):
     say = f'<h3>What to say</h3><blockquote id="say{k}">{e(w["say"])}</blockquote><p><button type="button" data-copy="say{k}">Copy these words</button></p>' if w["say"] else ""
     return f'''<section aria-labelledby="h{k}">
 <h2 id="h{k}"><span class="n">{k}</span>{e(w["title"])}</h2>
-<p class="who">{e(w["agent"])}{f', since {int(w["since"][8:10])} {MONTHS[int(w["since"][5:7]) - 1]}' if w.get("since") else ""}{", with " + e(", ".join(w["also"])) if w.get("also") else ""}. {"An answer on the page counts." if w.get("counts") is True and not w.get("about") else "An answer on the page is a note: say it in the session too."}</p>
+<p class="who">{e(w["agent"])}{f', since {int(w["since"][8:10])} {MONTHS[int(w["since"][5:7]) - 1]}' if w.get("since") else ""}{", with " + e(", ".join(w["also"])) if w.get("also") else ""}. {"An answer on the page will count once Messages can check that it is yours. Until then, say it in the session too." if w.get("counts") is True and not w.get("about") else "An answer on the page is a note: say it in the session too."}</p>
 <ul>{"".join(f"<li>{e(c)}</li>" for c in w["context"])}</ul>
 <p><strong>Why you:</strong> {e(w["why"])}<br><strong>What it unlocks:</strong> {e(w["unlocks"])}</p>
 {say}
