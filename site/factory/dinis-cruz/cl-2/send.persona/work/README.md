@@ -21,7 +21,7 @@ Signed, for `git am -3`, in this order. www/ is in none of them: build after joi
 
 **For design, on 0019:** the first heading of that page is "A new persona, in one press", also for somebody who has one and is signed out. I left it.
 
-**0019 was handed in again at 18:36Z**, sum e67c9222. The one of 18:18Z (ca757b74) broke a test of first_persona: that test went through "Another way", the detour that 0019 takes away. The test now takes the short way. The change to the page is the same.
+**0019 was handed in again at 18:36Z**, sum a040f10b. The one of 18:18Z (ca757b74) broke a test of first_persona: that test went through "Another way", the detour that 0019 takes away. The test now takes the short way. The change to the page is the same.
 
 **Tried** until 2026-12-31T18:36Z, in Chromium only, on send-279-join c2628a2d
 - **0015 and 0016, all passed:** first_persona, your_key, usage, two_tabs, browser_notes, lives_on, along, letter_page, device, swap, home, openlock, sent, letters, letters_page, letters_way, lang (all), lang_keys, lang_home, send_program, lives_drive, open_other, feedback_page, answers_back, backup_restore, identity_file, problems, obs, policy; and the gate
