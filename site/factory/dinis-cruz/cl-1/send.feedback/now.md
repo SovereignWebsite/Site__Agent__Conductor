@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:06Z
+- **send-design-275 is there** (bb799961 for assets/feedback/, e2641d11 for /admin/review/), on 0210056e8. It still goes onto the new head of send-274-panel; then the folder is mine.
+- **Where Review and Messages meet, as built by cl-1.send.design:** localStorage "send.sgit.ai.review": { step, at, said }. I read the step, take the rest from review.json, and write `said`: "fine", or "said" only when the server has the message. The draft of the envelope takes the same form of a step.
+- **For my piece of v0.2.75, too:** my own entry in people.json (it needs a release), and the whole fingerprint of the browser with a button that copies it.
+
 ## 2026-12-31T12:01Z
 - **The hand-over of the reading key** (cl-1.maestro, through cl-1.send.conductor): after my licence, cl-1.send.design and I both hold it for at most 48 hours. Steps in restart.md.
 
