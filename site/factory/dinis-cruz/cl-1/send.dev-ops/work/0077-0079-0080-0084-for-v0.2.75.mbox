@@ -1,0 +1,550 @@
+From 67c4c7722a2db86572c95e81efa7f6f1556cc113 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:04:21 +0000
+Subject: [PATCH 1/4] Once a week all tests in the browser run with the date 45
+ days ahead, by themselves
+
+A date that somebody wrote into a test, a page or a stored file shows itself weeks before the
+day on which it would stop a release. It runs on Monday at 03:41 UTC on the files of dev, or
+by hand with another number of days. No release waits for it, and it never counts as the green
+run of one. When it is red, the summary says which parts and what to do.
+
+Issues__Send #535, #1030 (the later date is by cl-2.send.conductor).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/later.yml | 84 +++++++++++++++++++++++++++++++++++++
+ tests/parts.json            |  1 +
+ tests/test_later_run.mjs    | 18 ++++++++
+ 3 files changed, 103 insertions(+)
+ create mode 100644 .github/workflows/later.yml
+ create mode 100644 tests/test_later_run.mjs
+
+diff --git a/.github/workflows/later.yml b/.github/workflows/later.yml
+new file mode 100644
+index 0000000000..399557d490
+--- /dev/null
++++ b/.github/workflows/later.yml
+@@ -0,0 +1,84 @@
++# Once a week, all the tests in the browser with the date 45 days ahead (Issues__Send #535, #1030): a date that somebody wrote into a test, a page or a stored file shows itself weeks before the day on which it would stop a release.
++# It holds up nothing: no release and no branch waits for it, and it never counts as the green run of a release (tools/green.py takes runs of ci.yml alone).
++# Red: the summary of the run says which parts, and what to do. No token here can write anything, so nobody gets a message from it but the one whom GitHub tells: cl-1.send.conductor looks at the last run at its wake.
++name: later
++on:
++  schedule:
++    - cron: '41 3 * * 1'          # Monday, 03:41 UTC: no release then, and not on the full hour, when GitHub is late. It runs on the files of dev
++  workflow_dispatch:
++    inputs:
++      days:
++        description: How many days ahead
++        type: number
++        default: 45
++permissions:
++  contents: read
++concurrency:
++  group: later
++  cancel-in-progress: false
++jobs:
++  parts:
++    name: later, machine ${{ matrix.machine }}
++    runs-on: ubuntu-24.04
++    timeout-minutes: 30
++    strategy:
++      fail-fast: false          # it is there to show all of them
++      max-parallel: 5          # a run of a branch or a release does not wait for its machines
++      matrix:
++        machine: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
++    steps:
++      # From here to the next note: the same steps as the job parts of ci.yml, word for word. tests/test_later_run.mjs says when they differ
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4.4.0
++        with:
++          node-version: 22
++      - id: pin
++        name: Which API checkout the test runs against (tests/api.json)
++        run: |
++          echo "repo=$(python3 -c 'import json;print(json.load(open("tests/api.json"))["repository"])')" >> "$GITHUB_OUTPUT"
++          echo "ref=$(python3 -c 'import json;print(json.load(open("tests/api.json"))["ref"])')" >> "$GITHUB_OUTPUT"
++      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++        with:
++          repository: ${{ steps.pin.outputs.repo }}
++          ref: ${{ steps.pin.outputs.ref }}
++          path: .api
++      # Without --with-deps. GitHub's ubuntu-24.04 has every library that Chromium asks for, and the packages it added were nine of fonts, none of which draws a letter on our pages. They came from a server of
++      # Ubuntu's that held up v0.2.15 and v0.2.24 (Issues__Send #534). If a library is missing one day, Chromium does not start and the tests are red. If the font changes, the last line is red.
++      # 1.63.0 and not 1.56.1: its Chromium 141 hung now and then when a canvas measured a text (measureText), 38 of 2,479 pictures, and Chromium 153 not once in 711 (Issues__Send #534).
++      - name: Playwright and Chromium
++        run: |
++          set -euo pipefail
++          npm install --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.10.2
++          npx playwright install chromium
++          for f in sans-serif:DejaVuSans.ttf serif:DejaVuSerif.ttf monospace:DejaVuSansMono.ttf; do fc-match "${f%%:*}" | grep -q "^${f#*:}:" || { echo "::error::${f%%:*} is $(fc-match "${f%%:*}") and not ${f#*:}"; exit 1; }; done
++      # The end of the same steps
++      - name: The later date for the Python programs
++        run: |
++          set -euo pipefail
++          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends faketime=0.9.10-2.1 libfaketime=0.9.10-2.1          # the version of Ubuntu 24.04, signed by Ubuntu. When it is gone, this is red and says so
++      - name: The tests, some days from now
++        env:
++          SEND_API: ${{ github.workspace }}/.api
++          AXE: ${{ github.workspace }}/node_modules/axe-core
++          GROUP: ${{ matrix.machine }}/${{ strategy.job-total }}
++          TOOLS: ${{ runner.temp }}/tools
++          DAYS: ${{ inputs.days || 45 }}
++        run: |
++          set -euo pipefail
++          [[ "$DAYS" =~ ^[1-9][0-9]{0,3}$ ]] || { echo "::error::days is a number from 1 to 9999"; exit 1; }
++          node tests/run.mjs --group "$GROUP" --install "$TOOLS"
++          node tests/run.mjs --group "$GROUP" --at-once 2 --go-on --later "$DAYS"
++  word:
++    needs: parts
++    if: failure()
++    runs-on: ubuntu-24.04
++    timeout-minutes: 5
++    steps:
++      - name: What to do now
++        run: |
++          {
++            echo "## Something stops working in some weeks"
++            echo "A part is red with a later date. The red machines above say which one, and the line to run it again."
++            echo "1. Run that part without \`--later\`. Red too: it is a fault of today, and not one of the date."
++            echo "2. Green without it: find the date, in the test, in a stored file or in a page, and repair it before its day."
++          } >> "$GITHUB_STEP_SUMMARY"
+diff --git a/tests/parts.json b/tests/parts.json
+index e68ac7844c..62cdc6b721 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -51,6 +51,7 @@
+   {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
+   {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
+   {"file": "memory", "part": "all", "seconds": 5, "about": "a test that takes too much memory is stopped and named, before it takes the machine"},
++  {"file": "later_run", "part": "all", "seconds": 1, "about": "the weekly run of the tests with a later date: the machines of ci.yml, every part, no right to write, and never the green run of a release (Issues__Send #535)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_later_run.mjs b/tests/test_later_run.mjs
+new file mode 100644
+index 0000000000..d0a2b77398
+--- /dev/null
++++ b/tests/test_later_run.mjs
+@@ -0,0 +1,18 @@
++/* test_later_run.mjs: the weekly run of the tests with a later date (.github/workflows/later.yml, Issues__Send #535, #1030). It sets its machines up exactly as ci.yml does, it runs every part, it may write nothing,
++ * and it never stands for the green run of a release.
++ *   node --test tests/test_later_run.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++
++const read = f => readFileSync(path.join(import.meta.dirname, '..', f), 'utf8'), later = read('.github/workflows/later.yml'), ci = read('.github/workflows/ci.yml')
++test('the machines are those of ci.yml, step for step and version for version', () => {
++    const theirs = ci.split('\n  parts:\n')[1].split('    steps:\n')[1].split('      - name: The tests, in Chromium, with the accessibility check')[0], ours = later.split('says when they differ\n')[1].split('      # The end of the same steps')[0]
++    assert.ok(theirs.length > 1500); assert.equal(ours, theirs); assert.equal(/machine: \[[\d, ]+\]/.exec(later)[0], /machine: \[[\d, ]+\]/.exec(ci)[0], 'as many machines, so that every part runs')
++})
++test('every week by itself, all parts to the end, with a date ahead; it reads and writes nothing, and no other workflow waits for it', () => {
++    assert.match(later, /schedule:\n +- cron: '\d+ \d+ \* \* \d'/); assert.match(later, /run\.mjs --group "\$GROUP" --at-once 2 --go-on --later "\$DAYS"/); assert.match(later, /DAYS: \$\{\{ inputs\.days \|\| 45 \}\}/); assert.match(later, /fail-fast: false/)
++    assert.deepEqual([...later.matchAll(/^ *([a-z-]+): (?:read|write)\b/gm)].map(m => m[0].trim()), ['contents: read']); assert.doesNotMatch(later, /secrets\.|\n +\$\{\{|run: .*\$\{\{/); for (const u of later.matchAll(/uses: (\S+)/g)) assert.match(u[1], /@[0-9a-f]{40}$/)
++    for (const f of ['ci.yml', 'deploy-pages.yml', 'release.yml']) assert.doesNotMatch(read('.github/workflows/' + f), /later\.yml/); assert.match(read('tools/green.py'), /^FILE, .* = '\.github\/workflows\/ci\.yml'/m)
++})
+-- 
+2.43.0
+
+
+From 3a8b40518517d7d55644db586513ce6b2720be7c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:04:21 +0000
+Subject: [PATCH 2/4] A part of our own code that does not load is counted,
+ once for a page (Issues__Send #528)
+
+On 31 December 2026 pages that were open lost their code after a release, and nobody saw it
+until Dinis Cruz met it. Now such a page sends one note: the step code.missing, with one word,
+"current", "older" or "unknown". Never which part, and no words of the error. /about/privacy/
+and the foot of the pages say it, and the switch there stops it too.
+/version.js is the version as code, because the policy of the main pages lets them load that
+from this site and read nothing else. No policy changes.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json                       |  1 +
+ tests/test_missing.mjs                 | 40 ++++++++++++++++++++++++++
+ tests/test_speed.mjs                   |  4 +--
+ tools/sitekit.py                       |  5 ++--
+ website/assets/boot.js                 |  2 +-
+ website/assets/nav.js                  |  1 +
+ website/assets/obs/count.js            |  2 +-
+ website/assets/obs/missing.js          | 19 ++++++++++++
+ website/data/features.json             |  1 +
+ website/lang/pt/every-persona.json     |  2 +-
+ website/pages/about/privacy/index.html |  7 ++++-
+ 11 files changed, 76 insertions(+), 8 deletions(-)
+ create mode 100644 tests/test_missing.mjs
+ create mode 100644 website/assets/obs/missing.js
+
+diff --git a/tests/parts.json b/tests/parts.json
+index 62cdc6b721..e46cff51bd 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -52,6 +52,7 @@
+   {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
+   {"file": "memory", "part": "all", "seconds": 5, "about": "a test that takes too much memory is stopped and named, before it takes the machine"},
+   {"file": "later_run", "part": "all", "seconds": 1, "about": "the weekly run of the tests with a later date: the machines of ci.yml, every part, no right to write, and never the green run of a release (Issues__Send #535)"},
++  {"file": "missing", "part": "all", "seconds": 10, "about": "a part of our own code that does not load is counted once, with the age of the page and nothing else (Issues__Send #528)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_missing.mjs b/tests/test_missing.mjs
+new file mode 100644
+index 0000000000..d169a9bc2d
+--- /dev/null
++++ b/tests/test_missing.mjs
+@@ -0,0 +1,40 @@
++/* test_missing.mjs: the step code.missing (website/assets/obs/missing.js, Issues__Send #528): when a part of our own code does not load, one note says so, with the age of the page, and nothing else. The site is played here
++ * from www/ as https://send.sgit.ai, as in test_obs.mjs; nothing leaves this machine.
++ *   node --test tests/test_missing.mjs */
++import { test, before, after } from 'node:test'
++import assert from 'node:assert/strict'
++import { readFile } from 'node:fs/promises'
++import { existsSync } from 'node:fs'
++import path from 'node:path'
++import { stop } from './stop.mjs'
++import { launch } from './chromium.mjs'
++
++const WWW = path.resolve(import.meta.dirname, '..', 'www'), SITE = 'https://send.sgit.ai', TYPES = { '.html': 'text/html; charset=utf-8', '.htm': 'text/html; charset=utf-8', '.css': 'text/css', '.mjs': 'text/javascript', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json' }
++if (!existsSync(path.join(WWW, 'version.json'))) stop('www/ is not built; run python3 tools/build.py')
++let browser; before(async () => { browser = await launch() }); after(() => browser?.close())
++/** live: what /version.js says. gone: which files say 404, once it is set. */
++async function visitor(live) {
++    const context = await browser.newContext(), v = { context, gone: null, faults: [] }
++    await context.route('**/*', async r => {
++        const u = new URL(r.request().url()); if (u.host === 'dev.send.sgraph.ai') return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }); if (u.origin !== SITE) return r.abort()
++        if (u.pathname === '/version.js' && live) return live === 'none' ? r.abort() : r.fulfill({ contentType: 'text/javascript', body: `export default ${JSON.stringify(live)}` })
++        const f = path.join(WWW, u.pathname.endsWith('/') ? u.pathname + 'index.html' : u.pathname); return v.gone?.test(u.pathname) || !existsSync(f) ? r.fulfill({ status: 404, body: 'gone' }) : r.fulfill({ contentType: TYPES[path.extname(f)] ?? 'application/octet-stream', body: await readFile(f) })
++    })
++    v.page = await context.newPage(); v.page.on('console', m => { if (/Content Security Policy/.test(m.text())) v.faults.push(m.text()) }); return v
++}
++const code = page => page.evaluate(() => (window.SGObs?.sent() ?? []).map(n => n.note ?? n).filter(n => n.name === 'code.missing')), come = page => page.waitForFunction(() => (window.SGObs?.sent() ?? []).some(n => (n.note ?? n).name === 'code.missing'), null, { timeout: 10000 }), ready = async (page, at) => { await page.goto(SITE + at); await page.waitForLoadState('networkidle'); await page.waitForTimeout(300) }
++const late = page => page.evaluate(() => import(document.querySelector('script[src*="/assets/nav.js"]').src.replace('nav.js', 'app/made-up-late.js')).then(() => 'came', () => 'caught'))
++
++test('a part that a press asks for and that is gone, also when the page catches the fault itself: one note, with "older" for a page from before a release, and no more', async () => {
++    const v = await visitor('v99.0.0'), { page } = v; await ready(page, '/open/'); assert.deepEqual(await code(page), [], 'nothing while all is well'); assert.equal(await late(page), 'caught'); await come(page); await late(page); await page.waitForTimeout(500)
++    const all = await code(page); assert.equal(all.length, 1, 'once for a page'); assert.equal(all[0].value, 'older'); assert.doesNotMatch(JSON.stringify(all), /made-up-late|assets|Failed|fetch/, 'never which part, and no words of the error'); await v.context.close()
++})
++test('"current" when the page is of the live version, "unknown" when it cannot tell, on pages of every policy, and no policy refuses the question', async () => {
++    for (const [live, at, want] of [[null, '/open/', 'current'], ['none', '/open/', 'unknown'], [null, '/learn/', 'current'], ['v99.0.0', '/admin/timeline/', 'older'], ['<b>', '/', 'unknown']]) { const v = await visitor(live), { page } = v; await ready(page, at); await late(page); await come(page); assert.equal((await code(page))[0].value, want, `${at} ${live}`); assert.deepEqual(v.faults, []); await v.context.close() }
++})
++test('what is missing already when the page comes is counted too; a file that is not our code, and a browser that is offline, are not', async () => {
++    const v = await visitor('v99.0.0'), { page } = v; v.gone = /\/secret\/drag\.mjs$/; await ready(page, '/send/'); await come(page); assert.equal((await code(page)).length, 1); await v.context.close()
++    const w = await visitor(); await ready(w.page, '/open/'); await w.page.evaluate(() => fetch('/nothing-here.json').catch(() => {})); await w.page.evaluate(() => new Promise(ok => { const i = new Image(); i.onerror = ok; i.src = '/assets/none.svg' })); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), [])
++    await w.page.evaluate(() => Object.defineProperty(navigator, 'onLine', { get: () => false })); await late(w.page); await w.page.waitForTimeout(500); assert.deepEqual(await code(w.page), []); await w.context.close()
++})
++test('a closed page loads nothing of it', async () => { const v = await visitor(), { page } = v, asked = []; page.on('request', r => asked.push(r.url())); await ready(page, '/secret/'); assert.ok(!asked.some(u => /obs\/missing/.test(u))); await late(page); assert.equal(await page.evaluate(() => 'SGObs' in window), false); await v.context.close() })
+diff --git a/tests/test_speed.mjs b/tests/test_speed.mjs
+index 88586f2673..658683a1bc 100644
+--- a/tests/test_speed.mjs
++++ b/tests/test_speed.mjs
+@@ -51,13 +51,13 @@ test('a drawing whose secret was read is not opened either while the QR reader i
+     gone = false; await page.setInputFiles('#file', lake); await page.waitForSelector('#ask:not([hidden])', { timeout: WAIT }); await v.context.close()
+ })
+ const pages = (await readdir(WWW, { recursive: true })).filter(f => f.endsWith('index.html')).sort(), named = async f => [...(await readFile(path.join(WWW, f), 'utf8')).matchAll(/<link rel="modulepreload" href="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)
+-const LATER = /\/jsQR\.js$|\/designs\/(list|popup)\.js$|\/picture-file-look\.js$/                    // after the page works, or after a press; /open/ reads pictures sooner when it is idle. And people-to-add.js where a page begins with one person: our agents come after the contacts, and the box works without them (#963); /contacts/ needs it at once, and names it
++const LATER = /\/jsQR\.js$|\/designs\/(list|popup)\.js$|\/picture-file-look\.js$|\/obs\/missing\.js$/                    // after the page works, or after a press; /open/ reads pictures sooner when it is idle. And people-to-add.js where a page begins with one person: our agents come after the contacts, and the box works without them (#963); /contacts/ needs it at once, and names it. /obs/missing.js comes after the load and brings /obs/count.js, where the page did not ask for that before (#528)
+ test('the head of each page names every module that the page loads by itself, and no other one', async () => {
+     const v = await visit({ html: t => t.replace(/<link rel="modulepreload"[^>]*>\n/g, '') }), { page } = v; let with_modules = 0
+     for (const f of pages) {
+         const text = await readFile(path.join(WWW, f), 'utf8'), list = await named(f); if (!text.includes('type="module"')) { assert.deepEqual(list, [], f); continue }
+         with_modules++; v.asked.length = 0; await page.goto(`${SITE}/${f.replace('index.html', '')}`); if (f !== 'index.html') await page.waitForLoadState('networkidle')      // the home page loads its box a second after the load, on purpose (#385)
+-        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !(u.endsWith('/people-to-add.js') && !list.includes(u)) && !u.includes('/obs/config.js') && !u.includes('/obs/count-config.js') && !u.includes('/obs/sg-obs.js')))
++        const plain = new Set([...text.matchAll(/<script(?![^>]*type="module")[^>]* src="([^"]+)"/g)].map(m => new URL(m[1], SITE).href)), late = v.asked.findIndex(u => u.endsWith('/obs/missing.js')), asked = new Set(v.asked.filter(u => /\.m?js$/.test(u) && !plain.has(u) && !LATER.test(u) && !(u.endsWith('/people-to-add.js') && !list.includes(u)) && !(u.endsWith('/obs/count.js') && late >= 0 && v.asked.indexOf(u) > late) && !u.includes('/obs/config.js') && !u.includes('/obs/count-config.js') && !u.includes('/obs/sg-obs.js')))
+         assert.deepEqual([...asked].sort(), [...list].sort(), f)
+     }
+     assert.ok(with_modules > 25); await v.context.close()
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index 9b66e5aa68..6e5edc7172 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -731,7 +731,7 @@ class Site:
+         styles = '/assets/themes.css', f'/assets/designs/{design}.css' if design else '/assets/site.css'
+         counting = ('<script src="/assets/obs/config.js" defer></script>\n<script src="/assets/obs/sg-obs.js" defer></script>\n' if self.counted(page) else
+                     f'<script src="/assets/obs/frame.js" data-count="/count/{self.closed(page)}.htm" data-host="{self.cfg["host"].split("//")[1]}" defer></script>\n' if self.closed(page) else '')
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         wide = '\n<script src="/assets/wide.js" defer></script>' if re.search(r'<(table|pre)[ >]', body_html) and not page['url'].startswith(('/open/', '/secret/')) else ''          # a table or some code that is wider than the screen, with the keyboard. On those two what they have fits, and tests/test_pages.mjs says when it does not
+@@ -776,7 +776,7 @@ class Site:
+ 
+     def frame(self, page, main, twin):
+         """The top, the main part and the foot of every page that is not a design of its own."""
+-        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
++        counts = (self.copied() + ' This copy counts nothing.') if self.copied() else ('This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are: <a href="/about/privacy/">what it counts, and the switch</a> · <span data-sg-obs-panel></span>' if self.counted(page) else
+                   'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
+                   'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
+         c, v = self.cfg, self.version
+@@ -913,6 +913,7 @@ class Site:
+         (out / 'ask').mkdir(exist_ok=True); (out / 'ask/panel.htm').write_text(versions.rewrite(self.ask_frame(), rid), encoding='utf-8')          # the panel of Ask Send (Issues__Send #951)
+         self.ask_texts(out)
+         (out / 'version.json').write_text(json.dumps(self.version) + '\n', encoding='utf-8')
++        (out / 'version.js').write_text(f'export default {json.dumps(self.version["version"])}\n', encoding='utf-8')          # the same as code: the policy of our main pages lets them load that from here, and not read version.json (obs/missing.js)
+         (out / 'llms.txt').write_text(self.llms_txt(), encoding='utf-8')
+         (out / 'llms-full.txt').write_text(self.llms_txt() + '\n\n' + ('\n\n' + '=' * 78 + '\n\n').join(full), encoding='utf-8')
+         (out / 'sitemap.xml').write_text(self.sitemap(), encoding='utf-8')
+diff --git a/website/assets/boot.js b/website/assets/boot.js
+index 56d351c476..5b75816d18 100644
+--- a/website/assets/boot.js
++++ b/website/assets/boot.js
+@@ -27,7 +27,7 @@
+     addEventListener('drop', function (e) { root.classList.remove('dragging'); if (!files(e) || e.defaultPrevented) return; e.preventDefault(); keep(e.dataTransfer.files) })
+     d.addEventListener('change', function (e) { if (!take && e.target.type === 'file') keep(e.target.files) }, true)
+     addEventListener('paste', function (e) { var c = e.clipboardData; if (e.defaultPrevented || !c || !c.files.length || /^(input|textarea)$/i.test(e.target.tagName)) return; e.preventDefault(); keep(c.files) })          // a pasted picture too
+-    addEventListener('error', function (e) { if (e.target === window || /^(script|link)$/i.test(e.target.tagName)) fail() }, true)          // a module that did not arrive, or did not fit the others
++    addEventListener('error', function (e) { var code = /^(script|link)$/i.test(e.target.tagName); if (code) window.codeMissing = 1; if (code || e.target === window) fail() }, true)          // a module that did not arrive, or did not fit the others
+     addEventListener('unhandledrejection', function (e) { var r = e.reason; if (r && (r.name === 'SyntaxError' || BROKEN.test(r.message || ''))) fail() })          // anything else before the page is ready is not a broken page
+     d.addEventListener('click', function (e) {          // a button that leads to another of our pages answers at once: the next page may take a moment to come
+         var a = e.target.closest && e.target.closest('a.h-btn[href^="/"]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+diff --git a/website/assets/nav.js b/website/assets/nav.js
+index 0bf26bf3a7..1107ed8468 100644
+--- a/website/assets/nav.js
++++ b/website/assets/nav.js
+@@ -96,6 +96,7 @@ try { if (localStorage.getItem('send.sgit.ai.feedback-on')) import('/assets/feed
+ // /admin/timeline/, and never on a closed page, as /secret/ is (security): those count through a frame, with a script[data-count]. The page after a payment counts nothing at all: one knows it by its first script
+ function record() { try { if (!document.querySelector('script[data-count], script[src$="/credit-back.js"]') && localStorage.getItem('send.sgit.ai.recorder')) import('/assets/recorder/record.mjs').catch(function () {}) } catch (e) { /* no storage */ } }
+ record(); addEventListener('storage', record)
++addEventListener('load', function () { if ((window.SG_OBS_CONFIG || {}).enabled) import('/assets/obs/missing.js').catch(function () {}) })
+ /* #605, #665: the bar names the persona of this tab (accounts.mjs), and the press opens the menu (app/persona-switch.mjs). */
+ try {
+     var idTab = JSON.parse(sessionStorage.getItem('send.sgit.ai.acct.tab') || 'null'), idChosen = sessionStorage.getItem('send.sgit.ai.acct.chosen') || (sessionStorage.getItem('send.sgit.ai.acct.out') ? null : localStorage.getItem('send.sgit.ai.acct.here'))
+diff --git a/website/assets/obs/count.js b/website/assets/obs/count.js
+index b19c04af16..6b2ca36db1 100644
+--- a/website/assets/obs/count.js
++++ b/website/assets/obs/count.js
+@@ -1,5 +1,5 @@
+ // count.js (#206): a step is a name and at most one coarse band; never a file, a link, a key, an id or a person's words
+-export const STEPS = ['file.sent', 'share.opened', 'secret.made', 'secret.opened', 'secret.read', 'picture.unread', 'next.pressed']          // secret.read: one of our pictures was read; picture.unread: a picture given to be opened, with nothing of ours found (#574); next.pressed: the one next step of /open/ was pressed, and nothing about what was opened (#606)
++export const STEPS = ['file.sent', 'share.opened', 'secret.made', 'secret.opened', 'secret.read', 'picture.unread', 'next.pressed', 'code.missing']          // secret.read: one of our pictures was read; picture.unread: a picture given to be opened, with nothing of ours found (#574); next.pressed: the one next step of /open/ was pressed, and nothing about what was opened (#606); code.missing: a part of our own code did not load, missing.js (#528)
+ 
+ export function sizeBand(bytes) {
+     const mb = 1024 * 1024
+diff --git a/website/assets/obs/missing.js b/website/assets/obs/missing.js
+new file mode 100644
+index 0000000000..52c0b18147
+--- /dev/null
++++ b/website/assets/obs/missing.js
+@@ -0,0 +1,19 @@
++/* missing.js: did a part of our own code not load on this page? (Issues__Send #528; cl-1.observability and cl-1.send.dev-ops, 31 December 2026.) After a release a page that was open lost its code, for a day, and nobody saw it until
++ * Dinis Cruz met it. So this is counted: one note for a page at most, the step code.missing, with one word: "current" (the page is of the version that is live), "older", or "unknown" (it cannot tell).
++ * Never which part, no words of the error, and nothing while the browser says that it is offline. nav.js loads it once the page is there, only where the counting is on; /about/privacy/ says it. */
++import { count } from './count.js'
++const CODE = /^\/r\/[0-9a-f]{10}\/assets\/[\w./-]+\.(?:m?js|css)$/, BROKEN = /dynamically imported module|Importing a module script failed/i
++/** An address of the code of this site. */
++const ours = url => { try { const u = new URL(url, location.href); return u.origin === location.origin && CODE.test(u.pathname) } catch { return false } }
++/** /version.js is the version that is live now: as code, because the policy of our main pages lets them load code from this site and ask it for nothing else. */
++async function age() {
++    const here = document.querySelector('[data-version]')?.dataset.version
++    try { const live = (await import(`/version.js?${Date.now()}`)).default; return !here || !/^v\d+\.\d+\.\d+$/.test(live) ? 'unknown' : live === here ? 'current' : 'older' } catch { return 'unknown' }
++}
++let said = false
++async function missing() { if (said || navigator.onLine === false) return; said = true; count('code.missing', await age()) }
++addEventListener('error', e => { const t = e.target; if (/^(?:SCRIPT|LINK)$/.test(t?.tagName) && ours(t.src || t.href)) missing() }, true)
++addEventListener('unhandledrejection', e => { if (BROKEN.test(e.reason?.message ?? '')) missing() })
++if (window.codeMissing) missing()          // before this file was here: boot.js, the first script of our main pages, saw it
++// what a page catches itself, as most of ours do: the browser's own list of what was asked, with the answer. Not every browser gives the answer
++try { new PerformanceObserver(l => { if (l.getEntries().some(e => e.responseStatus >= 400 && ours(e.name))) missing() }).observe({ type: 'resource', buffered: true }) } catch { /* the two above are left */ }
+diff --git a/website/data/features.json b/website/data/features.json
+index b79400b226..5c179690b5 100644
+--- a/website/data/features.json
++++ b/website/data/features.json
+@@ -1359,6 +1359,7 @@
+         {"feature": "Admin, since v0.2.61: a question that waits is answered in Messages beside the page, for the agent who asked, and one can write to an agent by name", "status": "trial", "since": "v0.2.61", "counted": "no: it shows only in a browser that is set up for Messages, and there are few of them", "evidence": "`website/assets/app/admin.js`, `website/assets/feedback/page.mjs`, `tests/test_feedback_page.mjs` (Issues__Send #228)"},
+         {"feature": "Your own Send, since v0.2.62: one command builds these pages for an address and a server of your own, and a page says how to run both", "status": "trial", "since": "v0.2.62", "counted": "no: a copy of one's own counts nothing, and we do not hear of it", "evidence": "`tools/own.mjs`, `/use/your-own/`, `tests/test_own.mjs` (Issues__Send #882)"},
+         {"feature": "Review in Admin, since v0.2.75: three workflows step by step on the real pages, with Messages beside each page, and each page in its narrow look while Messages stands beside it", "status": "trial", "since": "v0.2.75", "counted": "no: only the maintainer has it; what is said goes through Messages, and the browser alone keeps which step was answered", "evidence": "`website/data/review.json`, `assets/app/review.mjs`, `assets/feedback/narrow.mjs`, `tests/test_review.mjs` (Issues__Send #1045, #848)"},
++        {"feature": "When a part of our own code does not load, since v0.2.75: one note says so, and if the page was of the live version or an older one", "status": "trial", "since": "v0.2.75", "counted": "code.missing", "evidence": "`website/assets/obs/missing.js`, `/about/privacy/`, `tests/test_missing.mjs` (Issues__Send #528)"},
+         {"feature": "The timeline in Admin, since v0.2.61: every visit on one line, and each press with what came of it, the slow things first", "status": "trial", "since": "v0.2.61", "counted": "no: it is for whoever builds Send, and it promises that nothing leaves the browser", "evidence": "`website/assets/recorder/`, `tests/test_timeline.mjs` (Issues__Send #655)"}
+       ]
+     },
+diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
+index fba61aec87..4ca3a67a21 100644
+--- a/website/lang/pt/every-persona.json
++++ b/website/lang/pt/every-persona.json
+@@ -64,7 +64,7 @@
+  "They can read it too.": "Também conseguem lê-lo.",
+  "This is my message: move it": "É a minha mensagem: passá-la para lá",
+  "This makes a new persona, kept in your Google Drive. If one is there already, you choose.": "Isto faz uma persona nova, guardada no teu Google Drive. Se já lá está uma, escolhes tu.",
+- "This site counts page views, six steps and the files sent, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos e os ficheiros enviados, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
++ "This site counts page views, six steps, the files sent, and when its own code does not load, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas, seis passos, os ficheiros enviados e quando o seu próprio código não carrega, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
+  "Violet": "Violeta",
+  "What you used, and what is left": "O que usaste, e o que resta",
+  "Who are you in this tab?": "Quem és neste separador?",
+diff --git a/website/pages/about/privacy/index.html b/website/pages/about/privacy/index.html
+index 075e32662a..dc92e64044 100644
+--- a/website/pages/about/privacy/index.html
++++ b/website/pages/about/privacy/index.html
+@@ -1,6 +1,6 @@
+ ---
+ title: What this site counts
+-description: send.sgit.ai counts page views, six steps and four counts of the files sent, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
++description: send.sgit.ai counts page views, six steps, four counts of the files sent, and when its own code does not load, without cookies and without knowing who you are. The random number that joins your visits, what each note holds, who can read it, and the switch to turn it off.
+ ---
+ <h1>What this site counts</h1>
+ <p>This site counts how its pages are used, without cookies and without knowing who you are. A random number in this browser joins your visits together. It never counts what you send: not a file, its name, a secret, a link or a key.</p>
+@@ -23,6 +23,11 @@ description: send.sgit.ai counts page views, six steps and four counts of the fi
+ <li data-step="secret.read picture.unread"><strong>One of our pictures was read</strong>, or <strong>a picture could not be read</strong>, when you give a picture to be opened on the home page, the send page or the open page. Only that: not what kind of picture it was, what was in it, or whether you then opened it. A photo that you only send as a file is not counted. The secret pages, which can send nothing, do not count it.</li>
+ <li data-step="next.pressed"><strong>The next step was pressed</strong> on the open page: the button after a file opened, or the line for somebody with nothing to open. Since v0.2.46 also the one button at the top of Prices, of the page for when something goes wrong, of each short answer, and of the page about what a letter proves. Only that it was pressed: not what was opened, how long it was, or who sent it. The same button on the secret page is not counted, because that page can send nothing.</li>
+ </ul>
++<h2 id="missing">When a part of this site does not load</h2>
++<p>If your browser cannot get a part of the code of our page, a button can do nothing, and we would not know. So the page sends one note about it, once at most.</p>
++<ul>
++<li data-step="code.missing"><strong>A part of our own code did not load</strong>, and one word: <code>current</code> when the page is of the version that is live now, <code>older</code> when it is not, or <code>unknown</code> when it cannot tell. To find that out, the page asks this site for its version. Never which part it was, and no words of the error. Like the other notes, it says on which page of ours it was. Nothing is sent while your browser says that it is offline, and nothing by the secret pages, Contacts and the tools.</li>
++</ul>
+ <h2 id="files">Four counts about the files you send</h2>
+ <p>When something you send has gone, four more notes count it, each on its own. None carries the random number of this browser or the number of the page; each has a random number of its own, and each leaves at its own moment, one to eight seconds later. So they cannot be put back together, and none can be joined to your visit.</p>
+ <ul>
+-- 
+2.43.0
+
+
+From 84a406c213286706ea1a24219663aa74346e9ae5 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:04:21 +0000
+Subject: [PATCH 3/4] A key file of our team counts only on dev of its
+ repository
+
+tools/people.py asked for one of our repositories, and not for the branch.
+tools/people-cards.mjs asks for both (cl-1.security.semgrep).
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_contacts.mjs | 2 +-
+ tools/people.py         | 4 ++--
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_contacts.mjs b/tests/test_contacts.mjs
+index 9301b5d351..418a226f0b 100644
+--- a/tests/test_contacts.mjs
++++ b/tests/test_contacts.mjs
+@@ -377,7 +377,7 @@ describe('contacts', { concurrency: 3 }, () => {
+             ['a private key as a key', l => { l[0].key = maren.short }, /a private key, sha256:/], ['a private key in the words', l => { l[1].line += maren.privatePem }, /a private key, sha256:/], ['the private key of a test agent', l => { l[1].line = crumb.privateKey }, /a private key, sha256:/],
+             ['a wrong fingerprint', l => { l[0].fingerprint = maren.print }, /the fingerprint is/], ['the key of somebody else', l => { l[0].key = maren.text }, /the fingerprint is/], ['a cut key', l => { l[0].key = l[0].key.slice(0, 500) }, /not a whole public key/], ['a key for signing', l => { l[0].key = 'to.' + spki }, /not a whole public key/],
+             ['the same twice', l => { l.push(structuredClone(l[0])) }, /the same key as send-conductor/], ['the same name', l => { l[1].name = l[0].name.toUpperCase() }, /the same name as/], ['the name of a test agent', l => { l[0].name = 'LAMP' }, /the same name as the test agent Lamp/], ['a test agent', l => { l[0].key = lamp.publicKey; l[0].fingerprint = lamp.fingerprint }, /the same key as the test agent Lamp/],
+-            ['a fingerprint with no key', l => { l[last(l)].fingerprint = maren.print }, /the fields are not/], ['nobody says for what it waits', l => { delete l[last(l)].waits }, /the fields are not/], ['our team from somewhere else', l => { l[0].published.repository = 'somebody/else' }, /the team Send is ours/], ['our team in other letters', l => { l[0].team = 'SEND' }, /the team Send is ours/],
++            ['a fingerprint with no key', l => { l[last(l)].fingerprint = maren.print }, /the fields are not/], ['nobody says for what it waits', l => { delete l[last(l)].waits }, /the fields are not/], ['our team from somewhere else', l => { l[0].published.repository = 'somebody/else' }, /the team Send is ours/], ['our team from another branch', l => { l[0].published.branch = 'mine' }, /the team Send is ours/], ['our team in other letters', l => { l[0].team = 'SEND' }, /the team Send is ours/],
+             ['no kind', l => { delete l[0].kind }, /the fields are not/], ['another kind', l => { l[0].kind = 'robot' }, /kind is not/], ['no team', l => { l[0].team = '' }, /an empty field/], ['a number as a team', l => { l[0].team = 7 }, /an empty field/], ['a long name', l => { l[0].name = 'x'.repeat(61) }, /longer than 60/], ['a character that nobody sees', l => { l[0].name = 'Ot\u202eis' }, /that nobody sees/],
+             ['an email address', l => { l[0].line = 'Write to otis@example.com' }, /an address or a telephone number in the line/], ['a telephone number', l => { l[0].line = 'Call +44 (0)20 7946 0000' }, /an address or a telephone number in the line/], ['a link', l => { l[0].team = 'https://example.com' }, /an address or a telephone number in the team/],
+             ['a repository that is an option', l => { l[0].published.repository = '--upload-pack=x/y' }, /owner\/name/], ['a branch that is an option', l => { l[0].published.branch = '--x' }, /does not name a branch/], ['a path that climbs', l => { l[0].published.path = 'a/../b.json' }, /does not name a file/], ['no commit', l => { delete l[0].published.commit }, /does not name the commit/], ['a short commit', l => { l[0].published.commit = '5194d6f' }, /does not name the commit/],
+diff --git a/tools/people.py b/tools/people.py
+index e788a5a496..29a0f176cc 100644
+--- a/tools/people.py
++++ b/tools/people.py
+@@ -42,7 +42,7 @@ DATA, AGENTS = ROOT / 'website' / 'data' / 'people.json', ROOT / 'website' / 'da
+ READY = {'id', 'name', 'kind', 'team', 'line', 'published', 'fingerprint', 'key'}                    # and agent, for a key file
+ WAITS = {'id', 'name', 'key', 'waits'}
+ BITS = 4096                                                    # what the pages make and lock for
+-OURS = 'Send'                                                 # nobody else can be in our team, and its keys are in one of these, the same as HOMES in tools/people-cards.mjs
++OURS = 'Send'                                                 # nobody else can be in our team, and its keys are on dev of one of these, the same as HOMES in tools/people-cards.mjs
+ HOMES = ('SovereignWebsite/Site__Agent__Conductor', 'SovereignWebsite/Site__Agent__Dev', 'SovereignWebsite/Site__Agent__Outreach', 'SovereignWebsite/Site__Platform__Semgrep')
+ LONGEST = {'name': 60, 'team': 60, 'line': 200}                # a contact keeps 60 characters of a name
+ LARGEST = 100_000                                              # bytes of a published file
+@@ -103,7 +103,7 @@ def place_wrong(p):
+     if not re.fullmatch(r'\w[\w./-]*', at['branch'], re.A) or '..' in at['branch']: return 'published does not name a branch'
+     if not all(re.fullmatch(r'[\w.@+ -]+', part, re.A) and part not in ('.', '..') for part in at['path'].split('/')): return 'published does not name a file'
+     if at['path'].endswith('.json') != ('agent' in p): return 'a key file (.json) needs the field agent, the name in that file, and plain text has none'
+-    if p.get('team') == OURS and at['repository'] not in HOMES: return f'the team {OURS} is ours, and this key is published somewhere else'
++    if p.get('team') == OURS and (at['repository'] not in HOMES or at['branch'] != 'dev'): return f'the team {OURS} is ours, and this key is published somewhere else'          # the same rule as in tools/people-cards.mjs
+     return None
+ 
+ 
+-- 
+2.43.0
+
+
+From e4636b9930da36395b168b715134c5ec07fae636 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:04:21 +0000
+Subject: [PATCH 4/4] The gate is red when the frame of the version that is
+ being made is kept already
+
+website/frames/v0.2.74 was there before v0.2.74 was out. The build of a copy that somebody else
+runs has another frame, so it stopped, and only the full run found it (52965830034). A frame is
+frozen in the next version, before its number moves; tools/frame.py said "at a release".
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_frame.mjs | 5 +++++
+ tools/check.py       | 2 ++
+ tools/frame.py       | 9 +++++++--
+ 3 files changed, 14 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_frame.mjs b/tests/test_frame.mjs
+index c06caf4e5e..94acd85781 100644
+--- a/tests/test_frame.mjs
++++ b/tests/test_frame.mjs
+@@ -81,6 +81,11 @@ except SystemExit as e: print(same, 'stopped:', e)`
+         const out = execFileSync('python3', ['-c', py], { cwd: ROOT, encoding: 'utf8' }).trim()
+         assert.match(out, new RegExp(`^${latest.version.replace(/\./g, '\\.')} stopped: frame.py: the frame of ${latest.version.replace(/\./g, '\\.')} was released and is different now`))
+     })
++    test('the frame of the version that is being made is not kept yet: the gate says so, and names the folder', () => {
++        const out = execFileSync('python3', ['-c', `import sys, tempfile, pathlib; sys.path.insert(0, 'tools'); import frame
++t = pathlib.Path(tempfile.mkdtemp()); (t / 'v0.0.1').mkdir(); print(frame.early('v0.0.2', t)); print(frame.early('v0.0.1', t))`], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
++        assert.equal(out[0], 'None'); assert.match(out[1], /^website\/frames\/v0\.0\.1\/ is there, .* A frame is frozen in the next version/); assert.match(readFileSync(path.join(ROOT, 'tools/check.py'), 'utf8'), /if wrong := frame\.early\(v\['version'\]\): self\.fail\(wrong\)/)
++    })
+     test('in Chromium, beside the styles of a site (.row, .site, .open, h2, button): the bar and the foot keep their own; a light site stays light on a dark device; "dark": true follows it', { timeout: 120000 }, async () => {
+         const hostile = '<style>.row { background: #fdd; padding: 9px } .site, .open, .ni, .nl, .sub { background: #fdd; color: #f0f } h2 { color: purple; font-size: 3rem } button { border: 4px solid red } ul { list-style: square; padding-left: 3em } b { color: red } svg { width: 60px }</style>'
+         const make = dark => site({ kind: 'skill', name: 'Made up', address: 'made-up.skill.send.sgit.ai', langs: ['en'], ...(dark ? { dark: true } : {}) }, { 'index.html': page('en', 'Made up').replace('</head>', hostile + '</head>') })
+diff --git a/tools/check.py b/tools/check.py
+index eab990e5ac..668a560a18 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -45,6 +45,7 @@ import sys
+ 
+ from pathlib import Path
+ 
++import frame
+ import free
+ import versions
+ import counted
+@@ -572,6 +573,7 @@ class Gate:
+         if not data['versions'] or data['versions'][0]['version'] != v['version']:
+             self.fail(f"website/data/versions.json's newest entry is not {v['version']}")
+         if not re.match(r'^v\d+\.\d+\.\d+$', v['version']): self.fail('tools/version.json: not vX.Y.Z')
++        if wrong := frame.early(v['version']): self.fail(wrong)
+         for page in WWW.rglob('*.html'):
+             if page.name == '404.html': continue
+             if f'data-version="{v["version"]}"' not in page.read_text(encoding='utf-8'):
+diff --git a/tools/frame.py b/tools/frame.py
+index 7c78fcaf44..94911fef00 100644
+--- a/tools/frame.py
++++ b/tools/frame.py
+@@ -20,7 +20,7 @@ tools/build.py calls write() on every build, after the pages are written, so the
+   latest.json                          { version, hash, at }: only says that something newer is there
+ 
+ A version that is out never changes (cl-1.send.conductor): website/frames/<version>/ holds each one that was released (python3 tools/frame.py
+---freeze, at a release), and write() puts those into www/frame/ as they are. If the frame of the current version differs from a frozen copy of
++--freeze, in the next version, before its number moves), and write() puts those into www/frame/ as they are. If the frame of the current version differs from a frozen copy of
+ the same version, the build fails: the version has to move first."""
+ import hashlib
+ import html
+@@ -207,8 +207,13 @@ def write(www):
+     return version
+ 
+ 
++def early(version, frozen=FROZEN):
++    """What is wrong when the frame of the version that is being made is kept already, or None: it can still change, and the build of a copy (tools/own.mjs) has another one and stops (run 52965830034)."""
++    return f'website/frames/{version}/ is there, and {version} is the version that is being made. A frame is frozen in the next version, before tools/version.json moves: take the folder away' if (frozen / version).exists() else None
++
++
+ def freeze():
+-    """At a release: the frame of this version, as www/ has it, is kept in website/frames/ for good."""
++    """In the next version, before its number moves: the frame of this version, as www/ has it, is kept in website/frames/ for good."""
+     www = ROOT / 'www'; version = json.loads((ROOT / 'tools' / 'version.json').read_text(encoding='utf-8'))['version']
+     to = FROZEN / version
+     if to.exists(): sys.exit(f'{version} is frozen already')
+-- 
+2.43.0
+

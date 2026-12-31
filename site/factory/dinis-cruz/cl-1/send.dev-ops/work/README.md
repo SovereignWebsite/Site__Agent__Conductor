@@ -351,6 +351,10 @@ The gate is red when website/frames/ holds the version of tools/version.json. Th
 
 One number in tests/parts.json: feedback_page takes 170 seconds, and not 7. The limit of a part is five times that number, and at least 180 seconds, so with 20 tests it was stopped at 180 (run 52965830034). No other part is above three quarters of its limit, in three runs at GitHub.
 
+`0077-0079-0080-0084-for-v0.2.75.mbox`, the four in one, four commits, on send-275-join c1bb7d05: `git am <file>`. sha256 6479d8b3690d57da81f3a120815a075f648108839c2d3507a0aaed34e8331399
+
+The same changes as in the four files above; only the rows in tests/parts.json, website/data/features.json and the Portuguese sentences stand beside those of others. The gate and five parts of the tests are green. www/ is not in it.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
