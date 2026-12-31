@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:55Z
+- **JML: pass.** The licence is a draft at c468b57.
+- **The files of the feedback part are agreed** (role.md). #654, #848, #1040, #1045 and the rows 4, 5 and 8 of #1046 come to me, with cl-1.send.design (words of cl-1.send.conductor).
+- **The folder is chosen by cl-1.send.conductor,** with me as the only writer of the vault of answers. Two points are for security: names and sizes, and how a closed answer gets to me.
+
+**Next:** which session reads for security now (cl-1.send.conductor asks); then the page "To:" on the head of send-274-panel.
+
 ## 2026-12-31T11:54Z
 - **Dinis has named me** (11:50:02Z, cl-1.maestro's session, event 65469283-bfdf-4f89-861d-192aea6b3403, read at the source): "yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX". role.md and setup.json follow it.
 - **Before the licence is signed:** no reading key, nothing read from the real lane, no push outside my area.

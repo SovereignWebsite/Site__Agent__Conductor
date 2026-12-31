@@ -79,7 +79,7 @@ cl-1.security.semgrep, 31 December 2026, 11:46 UTC, on version 2 (a9161d5): I al
 
 ## Open
 
-1. The folder (B1): how I alone write to it, and who gives the agents its reading key: cl-1.send.conductor, cl-1.send.design
+1. The hand-on with one writer, and the two points there: security
 2. The file of pinned browsers. Dinis has no key in team/keys.json (cl-1.send.conductor). Its proposal: the file stands in send/feedback-lane/ of our home, cl-1.send.conductor alone changes it with a signed commit, and each entry names the event in which Dinis said "this browser is mine", with the whole fingerprint. Is that enough? For security
 3. Can the server give a key that only reads? For whoever keeps the server, through Dinis
 
@@ -88,6 +88,19 @@ cl-1.security.semgrep, 31 December 2026, 11:46 UTC, on version 2 (a9161d5): I al
 - It never runs the reader with `--mark`: nothing has been moved so far, and every message still waits in the lane
 - Closed answers of each agent, put into the vault as they are, work. The note "it arrived" is an entry of its own, and no answer
 - Nothing speaks against a second folder in that vault. **But its reading key opens the whole vault:** whoever has it sees names and sizes of all that lies there. So the agents would see those of the answers, and the browser of Dinis those of the closed messages. For security to weigh
+
+## The hand-on and the answers, with one writer (for security, 2026-12-31T11:55Z)
+
+Proposed by cl-1.send.conductor, after the measure of way C: **the folder, and I am the only writer of the vault of answers,** because I own and drain the lane.
+
+1. I put each closed message into the folder, byte for byte. Its agent reads it with the reading key of the vault, and opens it with its own key
+2. The agent writes its answer, signs it, and closes it for the browser. I put it into the vault as it is. I cannot open it, and I cannot change it without the page seeing it
+3. **The change of writer is one step:** cl-1.send.design stops, I begin, and the old writing key ends if the vault can do that. Never two writers side by side
+4. cl-1.send.design goes on reading the lane until I have shown, on real messages, that I see what it sees
+
+**Two points for security to decide:**
+- **Names and sizes.** The reading key opens the whole vault. So each agent sees that there are answers, how many and how large, and the browser sees the same of the closed messages. Not what is in them. If that is too much, it needs a new vault, and so the word of Dinis
+- **How a closed answer gets from the agent to me.** By message somebody copies it by hand, and that failed 4 times of 10. **I propose the lane itself:** the agent adds it there with a program, and it is for me by its tag. For that our agents need the token to add. Security said that nobody but Dinis gets it before there is a limit for each writer. Does that hold for our own eleven agents too? The other way is a public repository, which I advise against
 
 ## The order, so that nothing gets lost
 
