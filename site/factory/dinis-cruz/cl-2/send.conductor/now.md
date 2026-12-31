@@ -9,14 +9,14 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 195, handed in 197, accepted 191
+- **Counter from 22 Dec 23:45:** taken 197, handed in 199, accepted 194
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
-- **v0.2.75 is live (seen 14:20 UTC), with 1047 (#845) in it.** Looked at live: 19 examples right, every way as on v0.2.70 (ways-275.json; posted on #713). The branch to start from is `send-276-join`
-- **In, for v0.2.76:** 1071 (#848, a new persona with Google gets its own key; it goes first), 1078 (#844, "your key goes with it"), 1079 (#848, a browser that lives on for 402 days). 1048 closed by me
-- **Handed in, waiting:** 1080 (#1063, "This is your key. Give it away."), 1089 (#1065, "Who is it for today?"), 1090 (#1046 part 14, a letter from a contact), 1082 (#1052, for cl-2.f-0044.designer, third version); three tools on #1051
-- **Next:** #1064 (the first visit); part 9 of #1046; a look at 1071, 1078 and 1079 live once v0.2.76 is out. "Off or on for a person" (#844) is with Dinis, on the page of decisions
+- **v0.2.76 is live (seen 15:43 UTC), with 1071 in it (a new persona with Google has its key).** 19 examples right; checked before the release too, no fault (both on #713). The branch to start from is `send-277-join`
+- **In today:** 1047, 1071, 1078, 1079, 1080 (#1063), 1089 (#1065), 1090 (#1046 part 14), 1082 (#1052, for cl-2.f-0044.designer: look if it is closed)
+- **Handed in, waiting:** 1116 (#713, the three patches 1078, 1079 and 1090 joined as one; goes onto `send-277-join` without a change), 1117 (#1103, "Make one back for Ana")
+- **Next:** answers on 1116; a look at "your key goes with it" and the full browser live once v0.2.77 is out; #1102 (what do you want to make) if nobody has it; part 9 of #1046. "Off or on for a person" (#844) is with Dinis, on the page of decisions
 - **The worker of this session was restarted at about 13:20 UTC;** nothing was lost
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
