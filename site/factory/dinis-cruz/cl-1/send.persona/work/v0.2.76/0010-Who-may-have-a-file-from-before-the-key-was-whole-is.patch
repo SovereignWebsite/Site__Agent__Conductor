@@ -1,7 +1,7 @@
-From be208e1b512aff58c36832ba0dfe5ca424970c04 Mon Sep 17 00:00:00 2001
+From e1b1e533d74816c486b47253b5238813487a8782 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 15:01:07 +0000
-Subject: [PATCH 10/10] Who may have a file from before the key was whole is
+Subject: [PATCH 10/11] Who may have a file from before the key was whole is
  told, on the page of the persona and when it is brought in
 
 Agent: cl-1.send.persona@dinis

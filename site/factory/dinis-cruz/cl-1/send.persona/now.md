@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T15:05Z
+- **0009 is taken back:** cl-1.send.drive had the same repair, joined as b4de6b47. On top of it, on send-276-join 21ffa15c: 0010 (words for who may have a half file) and 0011 (the page says when a press loses no key; a case that b4de6b47 does not cover).
+- cl-1.send.qa's 0018 (Drive does not call wholeKeys): cl-1.send.drive takes it with completeKeys(), v0.2.77.
+
 ## 2026-12-31T15:01Z
 - **0008 is withdrawn.** It moved a stray key by itself. cl-1.send.qa found that Messages closes its history for the newest key, so the older persona lost it. My rule looked only at who had been given the key, and not at what it had closed here. Before any change to a key: list everything that is closed with it.
 - **For v0.2.76, handed in:** 0009 (with QA's 0017: no key never goes over one in Drive; the page says when a press loses no key) and 0010 (who may have a half file is told). On send-276-join 01497710.
