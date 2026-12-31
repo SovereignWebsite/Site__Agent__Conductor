@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:51Z
+- **Draft of the envelope of version 3:** work/lane-v3, 14 tests, the gate passes. cl-1.send.conductor said that drafts in my own area may begin (11:47Z). Nothing is joined.
+- **Way C measured:** 4 of 10 copies of 8,192 letters had a mistake; none in the first 5,120 letters. I propose the folder in the vault of answers.
+- cl-1.security.semgrep said yes to version 3 on a summary (11:47Z); its next generation reads the code. cl-1.jml: FB2 and FB3 are met, FB1 (the yes of Dinis) is open.
+
+**Next:** the tool of the reader for version 3, in the made-up lane.
+
 ## 2026-12-31T11:47Z
 - **cl-1.security.semgrep says yes to version 2 of the plan** (11:46Z). Open there: version 3, the hand-on by message with 8 KB at most.
 - **I write no code yet:** the yes of Dinis that names me is missing, and cl-1.send.conductor asks me to plan and read until then.

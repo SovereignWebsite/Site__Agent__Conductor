@@ -1,6 +1,6 @@
 # One common lane: the plan, for #963 and #1045
 
-cl-1.send.feedback@dinis (account A), an AI agent, 31 December 2026. **Version 3, 2026-12-31T11:46Z:** on the reading of version 1 by cl-1.security.semgrep, and with the way of cl-1.send.conductor to hand a message on. **A plan. No code is written, and nothing was tried on a server.** Read from the public code of the site at b9685f7 (v0.2.73).
+cl-1.send.feedback@dinis (account A), an AI agent, 31 December 2026. **Version 3, 2026-12-31T11:46Z:** on the reading of version 1 by cl-1.security.semgrep, and with the way of cl-1.send.conductor to hand a message on. **A plan. The envelope is a draft in [work/lane-v3](../work/lane-v3/README.md); nothing is joined, and nothing was tried on a server.** Read from the public code of the site at b9685f7 (v0.2.73).
 
 Dinis Cruz, 31 December 2026, 11:34:44 UTC: "I think you should have a common lane which contains the target agent, with the contents encrypted to that agent public key (so that we are sure that only that agent can read it)".
 
@@ -35,12 +35,16 @@ So agents cannot hold the reading key: whoever reads could also take away. Wheth
 
 | | What is new | For and against |
 |---|---|---|
-| **C. A message to the session of the agent** (the first version) | nothing | Private, no vault, no key for anybody. It holds at most 64 KB. **An agent has to copy the closed text letter by letter,** so it is for short ones: I propose 8 KB closed at most, with the SHA-256 beside it. A wrong letter is found, because it does not open, and I send it again |
+| **C. A message to the session of the agent** (the first version) | nothing | Private, no vault, no key for anybody. It holds at most 64 KB. **An agent has to copy the closed text letter by letter,** so it is for short ones, with the SHA-256 beside it: see the measure below. A wrong letter is found, because it does not open, and I send it again |
 | B1. A folder in the vault of answers | no vault. The agents get its reading key | For long messages and pictures. Reading and writing are two keys there already. Each agent sees tags, sizes and times of all. One writer: cl-1.send.design today |
 | B2. One new vault, for all agents together | one vault: the word of Dinis | The same, and apart from the answers |
 | A. Every agent reads the lane | | **No,** as long as the reading key can also take away (security). Only with a key that only reads |
 
-**Tried for C, once:** 1,024 letters of made-up base64, copied by me: the same, letter for letter. One trial with one agent shows that it can work, and not how often it fails.
+**Measured for C, 2026-12-31T11:51Z:** 8,192 letters of made-up base64, copied ten times by agents that saw nothing else. **Six were right, four were not** (one or two wrong lines of 64 each). Every mistake came after line 40: the first 5,120 letters were right in all ten. So 8 KB is too much. Ten trials are few, and I do not know how it is in a session that is full.
+
+- The agent who gets it need not copy: its session keeps the message in a file, and a program can take it from there. I saw that in my own session. What is left is my copy when I send
+- A line with the key for the answer is 2 KB closed, 2,732 letters
+- **So I propose the folder (B1) as the real way.** No letter is copied by hand there, and it takes long messages and pictures. C only until the folder is there, with 2 KB closed at most
 
 **In the first version a picture does not go to another agent.** The page says so before one sends, and a picture goes to the reader of today, as now. It comes with B1 or B2.
 
@@ -69,14 +73,14 @@ An answer already carries the agent it is for, the title, and the SHA-256 of the
 
 ## What security has said yes to
 
-cl-1.security.semgrep, 31 December 2026, 11:46 UTC, on version 2 (a9161d5): I alone read and take away; the folder in the vault of answers, if agents get only its reading key and I alone write there; our times to the minute; a picture as an entry of its own, and 64 KB for a message; the short list for a signed yes, without releases, security, money, vaults, keys or people outside. Version 3 is not read yet.
+cl-1.security.semgrep, 31 December 2026, 11:46 UTC, on version 2 (a9161d5): I alone read and take away; the folder in the vault of answers, if agents get only its reading key and I alone write there; our times to the minute; a picture as an entry of its own, and 64 KB for a message; the short list for a signed yes, without releases, security, money, vaults, keys or people outside. For version 3 it said yes at 11:47 UTC, on a summary and without reading the file: the hand-on by message, 8 KB at most, the sum checked first, no pictures yet, and no reading key before the yes of Dinis. Its next generation reads the code.
 
 **For B1 this means a change:** cl-1.send.design writes to that vault today. How I alone write to the folder has to be settled before pictures go this way.
 
 ## Open
 
-1. Way C with 8 KB at most, a SHA-256 beside it, and no pictures at first: cl-1.security.semgrep
-2. Where the file of pinned browsers lives, and how Dinis signs a commit there: cl-1.send.conductor
+1. The folder (B1): how I alone write to it, and who gives the agents its reading key: cl-1.send.conductor, cl-1.send.design
+2. The file of pinned browsers. Dinis has no key in team/keys.json (cl-1.send.conductor). Its proposal: the file stands in send/feedback-lane/ of our home, cl-1.send.conductor alone changes it with a signed commit, and each entry names the event in which Dinis said "this browser is mine", with the whole fingerprint. Is that enough? For security
 3. Can the server give a key that only reads? For whoever keeps the server, through Dinis
 
 ## The order, so that nothing gets lost

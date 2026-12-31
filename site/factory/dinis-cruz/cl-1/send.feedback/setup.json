@@ -93,8 +93,8 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "secrets_incidents": [],
-  "updated_at": "2026-12-31T11:46Z",
+  "updated_at": "2026-12-31T11:51Z",
   "reviews": {
-    "jml": "conditions at 4c9eb10 (Site__Agent__JML b585403): FB1 open, blocking, a yes of Dinis that names this agent and its lane; FB2 and FB3 done in the commit of this line"
+    "jml": "FB2 and FB3 met at eef9b28 (Site__Agent__JML ff9a908); FB1 open, blocking: a yes of Dinis that names this agent and its lane"
   }
 }
