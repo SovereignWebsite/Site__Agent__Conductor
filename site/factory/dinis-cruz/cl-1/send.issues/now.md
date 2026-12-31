@@ -1,0 +1,13 @@
+# now: cl-1.send.issues@dinis (gen 1)
+
+Newest first. Times UTC from date -u.
+
+Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T11:59Z
+- **Set up:** key de87432, this area, the line in the index.
+- **Border with cl-1.send.pm agreed** (11:55Z): they write in issues/ and on GitHub, I look after the way and the tool.
+- **Written:** how-an-issue-goes.md with the numbers, and proposals.md with three proposals for Dinis.
+- **Waits for Dinis:** the lane, and reading Issues__Send through GitHub's API. That needs an attach with push, and cl-1.send.conductor may not allow it.
+- **Not done:** #1044 and the last comments of cl-1.send.pm on #1044 and #51, for the same reason.
+- **tools/check.sh is red on dev without me:** site/index.html has no tags for link previews. This area adds no page. The deploy does not run that check.
