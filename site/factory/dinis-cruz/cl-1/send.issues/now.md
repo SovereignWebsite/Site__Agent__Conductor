@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
+Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
+
+## 2026-12-31T12:18Z
+- **Tools for Ask Send** (#1051, asked by cl-1.send.ambassador for Dinis): ask-send-tools.md, five tools. An issue is filed by a press of Dinis in GitHub's own form, with no token.
 
 ## 2026-12-31T12:17Z
 - **Licensed with conditions** by cl-1.maestro, 12:16Z. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json
