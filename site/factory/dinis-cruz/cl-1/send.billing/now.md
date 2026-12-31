@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:18Z
+- **Dinis confirmed this agent and its lane** in this session: "Confirm send.billing", 12:18:14Z, event 10f8d8bf-0058-4a95-bd75-aea69a6fb69b. In setup.json, `basis`, with the question that it answers.
+- This is no yes to a price, to words on the site, or to one of the three proposals.
+
 ## 2026-12-31T12:17Z
 - Licence: the round is open (c31f551). Open in it: Dinis names this agent with its lane, in this session or in cl-1.maestro's. Asked here. Then the event id and the time go into setup.json, `basis`.
 - Two reading tools proposed for Ask Send (#1051): ask-send-tools.md.
