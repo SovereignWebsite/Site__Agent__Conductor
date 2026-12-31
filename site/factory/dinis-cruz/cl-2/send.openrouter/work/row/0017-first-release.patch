@@ -1,0 +1,189 @@
+From c04c8d859c6bd88402beea598ed8d7595e474f67 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 23:56:43 +0000
+Subject: [PATCH 1/3] The public key of cl-2.send.openrouter, who keeps this
+ site from now on
+
+Agent: cl-2.send.openrouter@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit
+---
+ site/keys/cl-2.send.openrouter.json | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+ create mode 100644 site/keys/cl-2.send.openrouter.json
+
+diff --git a/site/keys/cl-2.send.openrouter.json b/site/keys/cl-2.send.openrouter.json
+new file mode 100644
+index 0000000..3d67b23
+--- /dev/null
++++ b/site/keys/cl-2.send.openrouter.json
+@@ -0,0 +1,17 @@
++{
++  "agent": "cl-2.send.openrouter@dinis",
++  "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
++  "status": "active",
++  "fingerprint": "sha256:d555c20e58cf516d",
++  "signing_fingerprint": "sha256:e09eaefdaaa98b87",
++  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHKZhQLv8rML7X/kN4iJZoLsseDd/c5RO1c6KBc604rmfY03oQBkZRK8CvF5hmF5pnsf9vOLq2Sd/Vy6HZDTRQk=",
++  "bundle": {
++    "v": 1,
++    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA3QZpuxscQbR/HHMIQYEq\naUVCT1jjDQzXag1naJpxjsEZqABnE+XX/yUfvCkiMI1wDrvkGr2qSKhAR2W/Ie4x\nrZO17d/J0yJJosCy7cAoQVRD2g8Iwp2PMrf61jpxZKX69MxNX1ePFVzYKe2/hQWd\neKWYtzfq9WvT4SV6j6Voc2ZxZVvMMTMTpZ1ORyrdKO1Ew3ThC2YXF/SN9fx+0zgX\n7SlV16r8DSIxFfOGEJGnYBevLqooLn1Hz3KqRSh5MJXwiGlFBvBxrq5frHbxiw6r\nhEO5ekmvogsP4wMOeXV52ReTbTEXyIoNDM+dabBA1Aa1I3b9K25+ACCEfTANqQBW\nqxcv2guB/9HvbHRNekMT70OD44m0q101poeDe+ILHiEslADCUS1YUW6mD7UwlDeZ\nDYDVgJQMfy4w/qyu0tlk8wRir/wvLj3PHnOQLXu9a8k8Bndgy2AdVGvLBh/29I9A\nxs8hbWb2WSTbHGPwovQu7Idy+AwUWMwj2hinksh0usOGFC++1N/eIK4BHMHGm170\nKiDiPH1UlbMV9De7pAN0Y8ONZqXJKEe7WKFR21pRKCmTN6NKoVvNTwKwVym+aj32\nZEeAb1IoQDG+V4vIrzK9E/aPAz/GFomMWj7qyaVDNErWkQCXg3qAEerIamHFrsLr\n8jPpHJkaIhqg/gqQCL0dvUMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
++    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEcpmFAu/yswvtf+Q3iIlmguyx4N39\nzlE7VzooFzrTiuZ9jTehAGRlErwK8XmGYXmmex/284urZJ39XLodkNNFCQ==\n-----END PUBLIC KEY-----\n",
++    "label": "cl-2-send-openrouter-sovereignwebsite",
++    "fingerprint": "sha256:d555c20e58cf516d",
++    "signing_fingerprint": "sha256:e09eaefdaaa98b87"
++  },
++  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
++}
+-- 
+2.43.0
+
+
+From b975d40d71da65bd46e701ecc9924e3e84627f28 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 21:49:02 +0000
+Subject: [PATCH 2/3] Pictures: Google's models by Google Cloud alone, no
+ longer by Google AI Studio (#1157)
+
+Agent: cl-2.send.openrouter@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit
+---
+ site/pictures/change/change.mjs | 2 ++
+ site/pictures/pictures.mjs      | 2 ++
+ tests/change.test.mjs           | 6 ++++++
+ tests/pictures.test.mjs         | 6 ++++++
+ 4 files changed, 16 insertions(+)
+
+diff --git a/site/pictures/change/change.mjs b/site/pictures/change/change.mjs
+index 0404de9..b81ec56 100644
+--- a/site/pictures/change/change.mjs
++++ b/site/pictures/change/change.mjs
+@@ -9,6 +9,8 @@ import { look } from '/api/v0/v0.3/v0.3.0/look.mjs'
+ const LIMIT = '2', ENDS = '1-day', LARGE = 40 * 1024 * 1024, SIDE = 2048, $ = id => document.getElementById(id)          // dollars; how long the key lives; bytes that we open; the longer side in pixels of what is sent
+ const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = 'plain') => el('button', { type: 'button', textContent: text, onclick, className }), away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' })
+ const cents = usd => usd < 0.01 ? 'less than 1 cent' : usd < 1 ? `${Math.round(usd * 100)} cent${Math.round(usd * 100) === 1 ? '' : 's'}` : `$${usd.toFixed(2)}`
++/* Google's models by Google Cloud alone. The terms of its other route, Google AI Studio, say "not for consumer use" (Issues__Send, #1157). The list is in a version of our API that is out, and that never changes: so the page takes the route out. */
++for (const m of PICTURES) m.at = m.at.filter(a => a !== 'google-ai-studio')
+ const WHY = { 'openai/gpt-5.4-image-2': 'Slower and dearer. In our comparison the only one that changed a drawing and left the rest alone.' }, SEEN = 'for a new picture. Yours goes along, and that can cost a little more. The real cost stands under the result'
+ const EXAMPLES = ['Make the sky blue, with a few white clouds.', 'Take away what stands in the background, and make it plain and light.', 'Make it look like a watercolour painting.', 'Make it brighter and warmer, as in the evening sun.'], SHORT = ['Blue sky', 'Plain background', 'Watercolour', 'Evening sun']
+ const FAULTS = { key: 'OpenRouter does not accept the key any more. It may have ended. Press again to sign in.', refused: 'This was refused, by OpenRouter or by the model. It can be about what the picture shows, or what you asked for.', request: 'OpenRouter could not take this for this model. Try another model.', rate: 'Too many pictures just now. Wait a little, and try again.', late: 'No picture came in time. It may still cost something.', down: 'The model did not work just now. Try again, or another model.', network: 'OpenRouter could not be reached.', cut: 'The connection broke before the picture was whole. It may still cost something.', answer: 'What came is no picture that this page can show. It may still cost something.' }
+diff --git a/site/pictures/pictures.mjs b/site/pictures/pictures.mjs
+index d9c1b61..b931810 100644
+--- a/site/pictures/pictures.mjs
++++ b/site/pictures/pictures.mjs
+@@ -7,6 +7,8 @@ import { signIn, manageAt, stop as noSignIn } from '/api/v0/v0.2/v0.2.0/signin.m
+ import { KINDS, SHAPES, PICTURES, wording, picture } from '/api/v0/v0.2/v0.2.0/pictures.mjs'
+ import { look } from '/api/v0/v0.2/v0.2.0/look.mjs'
+ import { note } from '/pictures/note.mjs'
++/* Google's models by Google Cloud alone. The terms of its other route, Google AI Studio, say "not for consumer use" (Issues__Send, #1157). The list is in a version of our API that is out, and that never changes: so the page takes the route out. */
++for (const m of PICTURES) m.at = m.at.filter(a => a !== 'google-ai-studio')
+ const LIMIT = '2', ENDS = '1-day', $ = id => document.getElementById(id)
+ const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = 'plain') => el('button', { type: 'button', textContent: text, onclick, className }), away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' })
+ const cents = usd => usd < 0.01 ? 'less than 1 cent' : usd < 1 ? `${Math.round(usd * 100)} cent${Math.round(usd * 100) === 1 ? '' : 's'}` : `$${usd.toFixed(2)}`, about = m => `about ${cents(m.usd)}`
+diff --git a/tests/change.test.mjs b/tests/change.test.mjs
+index cd83459..f1df2db 100644
+--- a/tests/change.test.mjs
++++ b/tests/change.test.mjs
+@@ -62,3 +62,9 @@ test('a refused picture, a used limit, a key without a limit, a closed window an
+ test('on a phone, light and dark, with large text and a wide font: no sideways scroll', async () => {
+     for (const scheme of ['light', 'dark']) { const v = await open({ width: 320, scheme }); await give(v, await photo(v)); await v.go.waitFor(); await v.page.locator('#more summary').click(); await v.write('w'.repeat(200)); await v.go.click(); await v.cards(1); for (const font of ['', '"DejaVu Sans", Verdana, monospace']) for (const size of ['', '200%']) { await v.page.evaluate(([s, f]) => { document.documentElement.style.setProperty('font-size', s); document.body.style.fontFamily = f }, [size, font]); assert.ok(await v.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${scheme} ${size} ${font}`) } await v.end() }
+ })
++test('Google by Google Cloud alone: whichever model is chosen, the request names no other route of Google, and those of others are as they were', async () => {
++    for (const m of PICTURES) {
++        const v = await open(); await give(v, Buffer.from(PNG, 'base64'), 'a.png', 'image/png'); await v.write('Make it blue'); await v.page.locator('#more summary').click(); await v.page.locator(`#models input[value="${m.id}"]`).check(); await v.go.click(); await v.cards(1)
++        const b = v.drawn()[0].body; assert.equal(b.model, m.id); assert.deepEqual(b.provider, { only: m.who === 'Google' ? ['google-vertex'] : m.at, data_collection: 'deny' }); assert.deepEqual(v.faults, []); await v.end()
++    }
++})
+diff --git a/tests/pictures.test.mjs b/tests/pictures.test.mjs
+index ac4e7ed..4edcb2e 100644
+--- a/tests/pictures.test.mjs
++++ b/tests/pictures.test.mjs
+@@ -53,6 +53,12 @@ test('the first press signs in and makes the picture: who, what it keeps and the
+ test('a second press costs nothing: while one is made there is one request, and the button stops it', async () => {
+     const v = await open({ answers: ['wait', good()] }); await v.write('A fox'); await v.go.click(); await until(v.page, () => !!document.querySelector('.wait')); await v.page.locator('#words').press('Control+Enter'); await v.page.waitForTimeout(150); assert.equal(v.drawn().length, 1); assert.equal(await v.go.innerText(), 'Stop'); await v.go.click(); await v.says('You stopped this. We do not know what it cost'); assert.match(await v.page.locator('#account').innerText(), /At most/); assert.equal(await v.page.locator('#words').inputValue(), 'A fox'); assert.ok(await v.page.locator('#empty').isVisible()); await v.go.click(); await v.cards(1); assert.equal(v.drawn().length, 2); await v.end()
+ })
++test('Google by Google Cloud alone: whichever model is chosen, the request names no other route of Google, and those of others are as they were', async () => {
++    for (const m of PICTURES) {
++        const v = await open(); await v.write('A fox'); await v.page.locator('#more summary').click(); await v.page.locator(`#models input[value="${m.id}"]`).check(); await v.go.click(); await v.cards(1)
++        const b = v.drawn()[0].body; assert.equal(b.model, m.id); assert.deepEqual(b.provider, { only: m.who === 'Google' ? ['google-vertex'] : m.at, data_collection: 'deny' }); assert.deepEqual(v.faults, []); await v.end()
++    }
++})
+ test('the same words with another model: its price and its company stand there first, and both pictures stay', async () => {
+     const v = await open({ answers: [good(), good(0.18)] }); await v.page.getByRole('button', { name: 'How bread is made' }).click(); assert.match(await v.page.locator('#hint').innerText(), /steps/); await v.go.click(); await v.cards(1); await v.page.getByText('The same words with another model').click(); assert.match(await v.page.locator('#made details').first().innerText(), /GPT-5\.4 Image 2, about 18 cents\s+Goes to OpenAI\. OpenAI is not on the list/)
+     await v.page.getByRole('button', { name: `${DEAR.name}, about` }).click(); await v.cards(2); const [a, b] = v.drawn().map(d => d.body); assert.equal(a.prompt, b.prompt); assert.deepEqual([a.aspect_ratio, b.model, b.provider.only], ['4:5', DEAR.id, DEAR.at]); assert.match(await v.page.locator('#account').innerText(), /\$1\.78 of/); await v.page.getByRole('button', { name: 'Take it away' }).first().click(); await v.cards(1); await v.end()
+-- 
+2.43.0
+
+
+From 72b8d8ea3f505fee2505128a80d81101df90ad01 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 21:51:04 +0000
+Subject: [PATCH 3/3] Pictures, chat and the guide say that they are for people
+ of 18 or older, as OpenRouter's terms ask (#1157)
+
+Agent: cl-2.send.openrouter@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit
+---
+ site/chat/index.html            | 2 +-
+ site/guide/index.html           | 2 +-
+ site/pictures/change/index.html | 2 +-
+ site/pictures/index.html        | 2 +-
+ 4 files changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/site/chat/index.html b/site/chat/index.html
+index f8e4006..8fec09c 100644
+--- a/site/chat/index.html
++++ b/site/chat/index.html
+@@ -30,7 +30,7 @@
+ <main id="app"><h1>Chat on your own OpenRouter account</h1>
+ <p>This page asks OpenRouter straight from your browser, so it needs JavaScript.</p></main>
+ <footer>
+-<p class="small">No server of ours stands between you and OpenRouter: your browser asks it directly. We count nothing and keep nothing.</p>
++<p class="small">No server of ours stands between you and OpenRouter: your browser asks it directly. We count nothing and keep nothing. <strong>For people of 18 or older:</strong> the terms of OpenRouter ask for it.</p>
+ <p class="small"><a href="https://openrouter.ai/docs/guides/privacy/data-collection" rel="noreferrer">What OpenRouter keeps</a> · <a href="https://openrouter.ai/keys" rel="noreferrer">Your keys at OpenRouter</a> · <a href="/labs/">Labs</a> · <a href="/api/">The code behind this page</a></p>
+ </footer>
+ </body>
+diff --git a/site/guide/index.html b/site/guide/index.html
+index b94c2f3..5a1a07b 100644
+--- a/site/guide/index.html
++++ b/site/guide/index.html
+@@ -36,7 +36,7 @@
+ <ol class="steps">
+ <li id="an-account"><div class="side"><div><h2>Make an account</h2>
+ <p>Go to <a href="https://openrouter.ai/sign-up">openrouter.ai/sign-up</a>. The four buttons at the top are for GitHub, Google, Hugging Face and MetaMask. Or use an e-mail address and a password. The names are optional.</p>
+-<p>Tick the box for the terms, and press Continue.</p></div>
++<p>You must be 18 or older: that is in their terms. Tick the box for the terms, and press Continue.</p></div>
+ <figure><img src="/guide/sign-up.webp" width="568" height="813" alt="The Sign Up form of OpenRouter: four buttons, first and last name marked as optional, e-mail address, password, a box for the terms, and Continue."><figcaption>The form on 31 December 2026</figcaption></figure></div></li>
+ <li id="credit"><h2>Add a little credit</h2>
+ <p>Open <a href="https://openrouter.ai/settings/credits">openrouter.ai/settings/credits</a> and add credit. <strong>$5 is enough to begin with:</strong> that is about 125 tries with the cheap model, or about 27 with the dear one.</p>
+diff --git a/site/pictures/change/index.html b/site/pictures/change/index.html
+index 610f544..851e02a 100644
+--- a/site/pictures/change/index.html
++++ b/site/pictures/change/index.html
+@@ -30,7 +30,7 @@
+ </head>
+ <body>
+ <main>
+-<p class="small">Labs. An unofficial page, not made or endorsed by OpenRouter.</p>
++<p class="small">Labs. An unofficial page, not made or endorsed by OpenRouter. <strong>For people of 18 or older:</strong> the terms of OpenRouter ask for it.</p>
+ <h1>Change a picture of your own</h1>
+ <p>Choose a picture, and say what should be different. You pay for each picture that is made, and see the price before. <a href="/guide/">New to OpenRouter? Start with the guide</a>.</p>
+ <div id="work">
+diff --git a/site/pictures/index.html b/site/pictures/index.html
+index 87f11bd..9c5cadc 100644
+--- a/site/pictures/index.html
++++ b/site/pictures/index.html
+@@ -29,7 +29,7 @@
+ </head>
+ <body>
+ <main>
+-<p class="small">Labs. An unofficial page, not made or endorsed by OpenRouter.</p>
++<p class="small">Labs. An unofficial page, not made or endorsed by OpenRouter. <strong>For people of 18 or older:</strong> the terms of OpenRouter ask for it.</p>
+ <h1>Make a picture or an infographic</h1>
+ <p>Write what you want to see. You know the price before you press. <a href="/guide/">New to OpenRouter? Start with the guide</a>. Have one already? <a href="/pictures/change/">Change it</a>.</p>
+ <div id="work">
+-- 
+2.43.0
+

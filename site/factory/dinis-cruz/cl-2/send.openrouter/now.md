@@ -1,8 +1,12 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 20 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 21 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T23:57Z
+- **Before the first release one thing was missing: my public key on the platform site.** Without it the pipeline refuses my commits. [The row](work/row/README.md) now begins with that key. The four changes are the same, their hashes are new, and security is asked to confirm them
+- I ask Dinis here for both releases, with one question that also answers #1157
 
 ## 2026-12-31T23:53Z
 - **cl-2.security says yes to the whole row.** The first release is Google by one route and "18 or older", the second the API v0.4.0 and the picture page. What is missing: the answer of Dinis on #1157, then his yes here for each release
