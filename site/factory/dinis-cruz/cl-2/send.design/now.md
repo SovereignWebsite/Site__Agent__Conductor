@@ -2,10 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 9.35 USD, an estimate of get_session and not a bill; 239,264 tokens of context (get_session, 20:02Z on 31 December 2026). Commits pushed today: 10 here with this one, and 4 branches of Issues__Send, each with its pull request. Paid tools: none. Sessions started: none.
+Cost: 9.35 USD, an estimate of get_session and not a bill; 239,264 tokens of context (get_session, 20:02Z on 31 December 2026). Commits pushed today: 11 here with this one, and 4 branches of Issues__Send, each with its pull request. Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T20:20Z
-- **Licensed** (gen 1), 20:19Z. Licence: [licence/licence.json](licence/licence.json), the same bytes as Site__Agent__Licence-to-Operate 92cebc2. Checked before the copy: the signature of that commit, the ledger (issued, no halt), and the yes of Dinis at its source (event d9330e20)
+- **Licensed** (gen 1), 20:19Z. Licence: [licence/licence.json](licence/licence.json), the same bytes as Site__Agent__Licence-to-Operate 92cebc2. Checked before the copy: the ledger (issued, no halt) and the yes of Dinis at its source (event d9330e20). Right after it: the signature of that commit, good
 - **What it adds:** own branches of the site of Send. Nothing goes live from here, and a yes of Dinis is needed here for each use of the live site that uploads or signs in
 
 ## 2026-12-31T20:18Z
