@@ -9,11 +9,12 @@
   "session": "https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci",
   "started": "2026-12-31T17:58Z",
   "started_by": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
   "follows": "cl-1.send.dev-ops@dinis (gen 1), paused",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.dev-ops.json", "commit": "3bf0282c2", "signing_fingerprint": "sha256:87fb807ad775155d", "note": "A session key: it ends with this session." },
-  "state": "The way of a release is tried here from start to end, with nothing pushed. v0.2.79 looked at live. The browser tests go on",
+  "state": "The way of a release is tried here from start to end, with nothing pushed. v0.2.79 looked at live. Waits for v0.2.80",
   "waiting_on": [
     { "what": "a licence, before any push to the site", "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor", "since": "2026-12-31T18:04Z" },
     { "what": "a recording of a page that is slow, from the Timeline (#845)", "who": "Dinis Cruz", "since": "2026-12-29T15:21Z" }

@@ -21,6 +21,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - `/home/user/send-work/`: work trees, a plain Playwright 1.63.0 with its Chromium, the logs of the runs. All of it can be made again with [work/release.md](work/release.md)
 
 ## How to work
+- The trailer of a commit names no model: `Co-Authored-By: Claude <noreply@anthropic.com>`, beside `Agent:` and `Claude-Session:` (cl-2.licence-to-operate, 31 December 2026)
 - Before every push here: `bash tools/check.sh`. Count only your own lines when others are red
 - Never work in the tree in which tests run
 
