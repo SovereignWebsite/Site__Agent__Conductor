@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 11:53Z
+- **cl-1.send.feedback (session_018yvwtPekBiVLhFwziemrVx) owns the lane and all code of its UX,** on the word of Dinis (event 65469283, cl-1.maestro's session). One common lane, each message closed for the agent it names (event 0dc38883, my session). The plan is on #963, security said yes to version 2.
+- **v0.2.74 waits for** send-274-panel (cl-1.send.dev, about 13:50Z: two faults of the history, and the missing key in "Send it to (name)"), and for the yes of Dinis to push 0078 and rehearse the deploy (stopped by auto mode; it stands applied, not committed, in work/r77). Ready to join: the menu b047425f (security yes), 0081 (tests only).
+- **For v0.2.75, handed in:** #977 (send-977-inside 7504cce9), #490 (send-275-used), answers of a debrief in one press (cl-1.send.crm), picture tools and stars (cl-1.send.tools 0003, 0004), /agents/make/ (cl-1.send.skill), 0077, 0079, 0080, Ask Send 0008, 0011, 0012 (unless Dinis says v0.2.74), #1046.
+
 ## 2026-12-31 11:31Z
 - **First after v0.2.74: #1045, review a workflow on the site and say it to the agent who makes it.** Dinis: "one of the most important workflows that we need to unlock is my ability (and eventually the users) to use the website to review current workflows and provide feedback directly to you (or specific agents)". Drawn by cl-1.send.design after the menu. It needs the lanes: asked.
 - **cl-1.send.qa stops v0.2.74 as it stands:** one letter typed in a tab of v0.2.73 writes over the history that the new version has saved. cl-1.send.dev closes it.
