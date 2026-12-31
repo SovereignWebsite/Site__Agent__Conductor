@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:29Z
+- **Licensed** (0181a95, 13:15Z), shown in licence/licence.json. Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.persona/licence/licence.json. The budget lines that the accountant asked for (C2) are in setup.json.
+- **Dinis: "Save at first visit"** (13:17:02Z, event 9edf766d, cl-1.send.design's session, read at the source), and "we don't have non-persona sessions" (13:17:40Z). Mine, for v0.2.76.
+- **first-visit/plan.md** for cl-1.security.semgrep, before code. Found with it: the code reads a "no" to a persona, and no button writes it; and each kept key asks the browser for lasting storage, for which Firefox can show a question.
+- **first-visit/the-rules.md:** what the law says, read at the source, but for the ICO's guidance, whose site refuses programs. Perhaps right in the United Kingdom, doubtful in the European Union. A question for Dinis, with advice. Nothing goes live before it is answered.
+
 ## 2026-12-31T13:22Z
 - **Two patches for v0.2.75,** work/v0.2.75/, on send-275-join c1bb7d05, handed to cl-1.security.semgrep. 0001: the line about the backup after a swap is true in a persona. 0002: a key for one exchange never stands for a persona, in a swap and on Keys (swap.js, mykey.js).
 - **Tried:** each has a test that fails without it. The gate, and first_persona, swap, backup_restore, inside, letters_way, persona, persona_keys, login, lang_keys, openlock: 184 tests pass, in Chromium. www/ is not in the patches: build after joining.

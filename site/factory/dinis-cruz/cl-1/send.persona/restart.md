@@ -5,7 +5,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules, so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- The licence (round open at Licence-to-Operate 3bd0fd9): it waits for a word of Dinis that names this agent. Until then: read, plan, and push only to this home.
+- **"Save at first visit"** (Dinis, event 9edf766d): first-visit/plan.md is with security, first-visit/the-rules.md is the question for Dinis. No code before security, nothing live before Dinis.
+- Licensed: licence/licence.json. A `Licence:` trailer on every commit. Pull requests on Issues__Send only after a yes of Dinis in this session.
 - The border with cl-1.send.dev is agreed: border.md. "A persona today" (today/index.html) has three proposals: Dinis chooses.
 - The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
 - Two patches for v0.2.75 in work/v0.2.75/: with security, then the join by cl-1.send.conductor. Next is 1063, with cl-1.send.design, for v0.2.76.
