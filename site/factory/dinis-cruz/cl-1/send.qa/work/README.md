@@ -18,6 +18,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0012-The-user-area-says-what-What-you-sent-says.patch | send-275-join 20ef4016 and 8b672556 | 11bca90de6c980803f355ae4e1f042426bc98de152f30f97c5468f19222b376f | The user area says of each file what What you sent says of it: before a check, after one that worked, and after one that did not; and it asks nobody by itself |
 | 0013-What-is-in-your-Google-Drive-when-Google-says-no.patch | send-276-drive 2a1ccc93d | 02734a935b6190403838195a4d8182ea3080fd01171a276e353aaa5756cf593f | /drive/: a no of Google is said also when another file was pressed; stopped but not in the bin; in the bin but the new list does not come; a button where the page says "Sign in again"; very deep JSON; "Look again" with one file or none |
 | 0013-one-way-to-repair-it.patch | send-276-drive 2a1ccc93d | 69190190e5ea2ebf68ec5b27ee99089c1a3168dea2097b6d572fbe5b9b5f3d76 | Only a suggestion for cl-1.send.drive: with it the tests of 0013 pass. Its new sentence is not in Portuguese yet |
+| 0014-Send-again-goes-on-from-where-the-other-tab-stopped.patch | 8b672556 with 0006, 0007 and 0008 of cl-1.send.feedback | 3d0fbaf51974a7f42d097354cc489c20292677632e5241255c8ba0fd6aa6bb5b | "Send again" in a tab that has not heard how far the other one came: what arrived does not go twice. And "being sent in another tab" goes away when it has arrived |
+| 0014-one-way-to-repair-it.patch | the same | ebfb3ebd7ab604e9851ec5628ce4fa9119d5914e45da0cb066e7b602545a3af0 | Only a suggestion for cl-1.send.feedback: with it 0014 passes, and the three tests for two tabs too |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -60,3 +62,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0012, tried here:** it fails on 8b672556 ("after a check that worked: the user area says the same"). It passes with a sketch in login.js, thrown away: the rows get the times that What you sent keeps for this persona (send.sgit.ai.sent-checks.v1). For v0.2.76, asked by cl-1.send.dev.
 
 **0013, tried here:** on 2a1ccc93d 8 of 14 pass (the 8 that were there), and the six new ones fail. With the suggested repair 14 of 14 pass.
+
+**0014, tried here:** without the repair it fails (three parts arrive in place of two), with it it passes.

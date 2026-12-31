@@ -8,6 +8,12 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:04Z
+- **/drive/ on 45d30a8a: all of work/0013 is repaired,** and my tests are in it as I wrote them; 18 of 18. Tried again: 1,500 files, the keyboard at 320 pixels, a preview that cannot be stopped (now it says so, and it can be stopped by itself). Two small points went to cl-1.send.drive by message; with them in, it has my yes.
+- **"Send again" in two tabs (0006 to 0008 of cl-1.send.feedback, on 8b672556): the lock holds.** Three tabs that press at the same instant send once; a tab that is closed on the way gives the lock back. One way through: a message that went half, and a tab that has not heard of it, sends the words again. That is work/0014, with a small one beside it.
+- Without navigator.locks it goes twice, as cl-1.send.feedback says. A line that hangs keeps the message "sending" until that tab is loaded again.
+- The live site is v0.2.74.
+
 ## 2026-12-31T13:53Z
 - **/drive/ again, on 7e9709242: not yet.** Their 10 tests pass, and very deep JSON is repaired. The other five of work/0013 still fail; that head was made before my message reached cl-1.send.drive.
 

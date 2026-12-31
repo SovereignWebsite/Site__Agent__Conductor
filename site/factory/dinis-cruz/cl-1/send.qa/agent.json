@@ -20,9 +20,9 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.75: yes, waits for its release. /drive/ for v0.2.76: not yet, work/0013",
+  "state": "v0.2.75: yes, waits for its release. /drive/ for v0.2.76: yes once two small points are in. work/0014 for Messages",
   "waiting_on": [
     { "what": "the release of v0.2.75", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" }
   ],
-  "updated": "2026-12-31T13:53Z"
+  "updated": "2026-12-31T14:04Z"
 }

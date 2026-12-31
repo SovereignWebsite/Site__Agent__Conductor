@@ -1,0 +1,15 @@
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 4fb92241c2..538ffd5715 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -371,8 +371,8 @@ async function write(account) {
+     }
+     /** One tab at a time sends a message: "Send again" can be pressed in two. A browser without locks sends as before (cl-1.security.semgrep). */
+     const post = m => {
+-        const send = async () => { const kept = await mem.kept(m.id); if (kept?.state === 'server') { Object.assign(mem.has.sent.find(x => x.id === m.id) ?? m, kept); return draw() } POSTING.add(m.id); try { await deliver(m) } finally { POSTING.delete(m.id) } }          // it arrived from another tab meanwhile
+-        return navigator.locks ? navigator.locks.request(`send.sgit.ai.post.${m.id}`, { ifAvailable: true }, lock => lock ? send() : status(says, 'This message is being sent in another tab.')) : send()
++        const send = async () => { const kept = await mem.kept(m.id); if (kept?.state === 'server') { Object.assign(mem.has.sent.find(x => x.id === m.id) ?? m, kept); return draw() } const own = mem.has.sent.find(x => x.id === m.id) ?? m; if (kept && kept.sent > own.sent) Object.assign(own, { sent: kept.sent, went: kept.went, steps: kept.steps }); POSTING.add(m.id); try { await deliver(own) } finally { POSTING.delete(m.id) } }          // it arrived from another tab meanwhile
++        return navigator.locks ? navigator.locks.request(`send.sgit.ai.post.${m.id}`, { ifAvailable: true }, lock => lock ? send() : void status(says, 'This message is being sent in another tab.')).then(() => navigator.locks.request(`send.sgit.ai.post.${m.id}`, () => { if (says.textContent === 'This message is being sent in another tab.') status(says, '') })) : send()
+     }
+     async function deliver(m) {
+         const images = whole.get(m.id) ?? (await Promise.all((m.thumbs ?? []).map((_, i) => store?.get(`${m.id}-${i}`).catch(() => null)))).filter(Boolean); m.state = 'sending'; m.why = ''; m.steps = (m.steps ?? []).filter(s => !s[3]); draw(); await mem.save({})
