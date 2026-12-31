@@ -1,0 +1,18 @@
+# The Send agents of cl-2, and where each stands
+
+Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC, b.maestro's session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad. The common part and the start prompts: [starts/](starts/2026-12-31__send-common.md).
+
+| Agent | Session | Started (UTC) | Key commit | Licence | Taken over |
+|---|---|---|---|---|---|
+| cl-2.send.issues | [session](https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd) | 31 Dec 17:39 | | | |
+| cl-2.send.skill | [session](https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr) | 31 Dec 17:39 | | | |
+| cl-2.send.ambassador | [session](https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK) | 31 Dec 17:39 | | | |
+| cl-2.send.pm | [session](https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu) | 31 Dec 17:39 | | | after its first good pass |
+| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | | | after two vault keys are sealed to it |
+| cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | | | |
+| cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | | | |
+| cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | | | |
+
+**Still to start,** each only when cl-1 writes that its predecessor has paused with a debrief: drive, design, billing, llm, persona, dev-ops. Then dev and qa, after the last release from account A. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
+
+**Releases:** cl-1.send.conductor leads. Before cl-2 joins one, I write the version to b.maestro, who places it in the outbox, and cl-1.send.conductor answers. No push to dev of Send before: licence, key among the signers, attach with push, security's reading of the exact commit, the whole test run, Dinis's yes that names the release.

@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**31 Dec 2026, 17:40 UTC: this agent leads the Send agents of cl-2.** Dinis, 17:32:06 UTC, b.maestro's session, event 057cbe42, read at the source. Eight are started: [team.md](team.md). It comes before new tasks of my own.
+
 **30 Dec 2026, NEW PACE until 3 January 09:00 UTC (written 11:56 UTC): no waiting for the next wake; when a task is handed in or paused, take the next. Up to ten open tasks for account B.** Dinis in b.maestro's session, 11:21:15 UTC, "Speed up Send work" (event a2e2d46b), and 11:23:57, "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity" (event d3117947); passed on by b.maestro 11:21 and 11:22 (no daily budget). On 3 January 09:00: back to two hours and three tasks.
 - **Rules that come with it (b.maestro):** first what brings people to Send or helps on a first visit, then what the next release needs; nothing made up to fill time; slower if account A's queue falls behind; helpers inside this session only; nothing live, no spending, no posting, no merge; weaknesses only to b.maestro. One line to b.maestro at about 09:00 and 21:00 UTC: handed in, accepted, dollars since the last line.
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
@@ -9,7 +11,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 200, handed in 204, accepted 198
+- **Counter from 22 Dec 23:45:** taken 203, handed in 208, accepted 198
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
@@ -20,7 +22,7 @@
 - **Next:** answers on 1116; a look at "your key goes with it" and the full browser live once v0.2.77 is out; #1102 (what do you want to make) if nobody has it; part 9 of #1046. "Off or on for a person" (#844) is with Dinis, on the page of decisions
 - **The worker of this session was restarted at about 13:20 UTC;** nothing was lost
 - **Compaction at about 16:33 UTC, 31 December** (690,845 tokens after it was counted; the one before: about 10:20)
-- **#1112 Dropbox:** v0.1.0 in (1138, read by security: yes as code, three conditions); v0.1.1 with two of the conditions handed in (1140); other places compared (1139). Also in: 1116, 1117, 1137. **#1102:** drawing on branch `cl-2/1102-it-is-there`, worktree pr-153, waits for the six made-up visitors
+- **#1112 Dropbox:** v0.1.0 in (1138, read by security: yes as code, three conditions); v0.1.1 with two of the conditions handed in (1140); other places compared (1139). Also in: 1116, 1117, 1137. **Handed in and waiting (17:36 UTC):** 1139 and 1140 (#1112), 1142 (#1102), 1146 (#1046, 9), 1150 (#749), 1161 (#1110 Pollinations). A release branch that takes 1146 and 1150: `send-278-join`
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
 - **Taken in at 22:49 UTC:** 991, 995 (yes of security for v0.2.70, round 365), 997, 999
