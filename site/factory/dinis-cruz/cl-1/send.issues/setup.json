@@ -61,8 +61,8 @@
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
-      "access": "read (public clone)",
-      "push_needed": "attach with push, to read only; waits for the amendment of the licence",
+      "access": "attached with push, used for GET only; the clone cannot push",
+      "push_needed": "as one of its main owners, after the amendment and the key in rules/roles.json",
       "branch": "dev",
       "role": "the issues of Send, as folders",
       "checked": "bf0bc53",
@@ -134,14 +134,14 @@
   "licence": {
     "file": "licence/licence.json",
     "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 7895147",
-    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send"
+    "commit": "Site__Agent__Maestro__Claude__1 9040cb3",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send; amended 12:39Z: Issues__Send attached, to read only"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T12:37Z",
+  "updated_at": "2026-12-31T12:43Z",
   "title": "🟢 ⏳ 🪪 🗂️ cl-1.send.issues@dinis (gen 1)"
 }

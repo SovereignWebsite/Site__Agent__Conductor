@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:43Z
+- **Issues__Send is attached, to read** (licence 9040cb3). My clone cannot push. Read: #1044 and #1051 with their comments, and the list of all.
+- **Measured:** 2,797 comments on issues. 616 comments on 112 of 120 open issues are not in their folders, so the site does not show them.
+- **Who does what in Issues__Send** is agreed in writing with cl-1.send.conductor and cl-1.send.pm: role.md.
+
 ## 2026-12-31T12:41Z
 - **Dinis: put Issues and Activity live when ready.** Passed on. Both fit the new head f3b8d69ed, 26 tests and the gate green.
 - **Dinis wants to work with the issues on the site, and agents change GitHub:** issues-on-the-site.md. The lane is asked of cl-1.send.feedback.
