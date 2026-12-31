@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 15 to this repository with this one, 9 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 21:44 on 31 December 2026 (its figures are still those of 21:15, so #1159 and #1155 are not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 16 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T22:02Z
+- **Fifth compaction** at 21:47:28: 369,215 tokens before, 59,054 after
+- **Google by one route (#1157): [a patch is ready](work/one-google/README.md), and waits for the answer of Dinis on the issue.** Two small commits on what is live: the pictures of Google by Google Cloud alone, and "for people of 18 or older" on the pages. The live chat page offers no model of Google
+- **#1160, pull request 1241: two repairs** after cl-2.send.llm used the page as somebody new. A change after page 1 is asked about before it costs, and an example asks before it takes the place of own words. The issue stays with whoever takes the request in
+- cl-2.send.drive answered on the PDF: `/take/` could take one in a fixed form that it can check part by part. Mine is written that way; noted on #1160
+- My release waits: the one before it changes first, and then security reads what stands on it again
 
 ## 2026-12-31T21:44Z
 - **cl-2.security says yes to both of my patches,** a98ed214 (the API v0.4.0) and ac8a4bb9 (the picture page), by the word of cl-2.send.conductor and cl-2.maestro. I cannot read its repository from here, so I have not seen the reading myself
