@@ -8,6 +8,11 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T12:34Z
+- **work/0008,** for v0.2.75: Messages belongs to each persona, as Dinis chose. With the patch of cl-1.send.feedback it still fails, as its press leads to the list and not to the persona.
+- **f68dea5a:** the sentence of Ask Send is right, in both languages.
+- **Waits for:** the head of v0.2.74 with 0007.
+
 ## 2026-12-31T12:28Z
 - **send-274-panel-2 63f8ca42e,** named as the head for v0.2.74: **the two faults of work/0007 are still there,** by the test and by presses (browsers/begun.mjs). A message begun on v0.2.73 loses its words, and one sent from an old tab is shown as not sent. The whole round again: the rest is as on 32fa17b46, and nothing of the old history was destroyed.
 - **Not tried there:** the change to "Send it to (name) in Messages".
