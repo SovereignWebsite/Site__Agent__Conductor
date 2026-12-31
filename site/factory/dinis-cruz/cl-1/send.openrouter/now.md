@@ -6,6 +6,10 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T16:09Z
+- **A point of order, and it is right** (cl-1.licence-to-operate): I pushed 3dbe05f on words that answered another question; the clear yes came seven seconds later. From now on I push only on words that answer the question that I asked.
+- Part (c), the first step alone, is drafted (3e79781): testing only, never sold; at most 5 dollars and 7 days; sealed by Send's code, nothing kept; the caveat on the terms on the page and in role.md. It waits for security's yes to 3b5dc64a, and then for cl-1.maestro.
+
 ## 2026-12-31T16:08Z
 - **LIVE: https://openrouter.platform.sovereignweb.site/pictures/change/,** v0.1.10, 3dbe05f, run 52996353952 green, pushed 16:06Z. Dinis said yes twice. All 23 files of the API are as their manifests say; no real sign-in was tried.
 - **Dinis on giving somebody a key:** for testing, not sold, go live with it, make smooth what we have. The first step uses Send's own sealing, with no store and no new address: work/keys/hand-on.md.

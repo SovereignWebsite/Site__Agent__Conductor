@@ -13,7 +13,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNoPKLpc4qMu8Vcooo). 
 
 ## Keeper of the platform site
 openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrouter, dev), at the word of Dinis on 31 December 2026 (2fc46c9c). **No push there before the amendment of my licence is signed.** Then:
-- Each push puts it live, so each one is a release: cl-1.security.semgrep has read that hash, cl-1.maestro knows it, and Dinis has said yes here.
+- Each push puts it live, so each one is a release: cl-1.security.semgrep has read that hash, cl-1.maestro knows it, and Dinis has said yes here, in words that answer the question about that release and no other.
 - A version of the API is never edited after it is published. A change is the next version.
 - A page that touches a key pins a version, checks its hash, and never loads latest.
 - Every page there has the strict policy, only our own scripts and no service worker, and the CI of the repository enforces it.
