@@ -1,0 +1,66 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.design@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "follows": {
+    "agent": "cl-1.send.design@dinis (gen 1)",
+    "handover": "site/factory/dinis-cruz/cl-1/send.design/handover-cl-2.md"
+  },
+  "started_at": "2026-12-31T18:48Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.design.md (1d3e3531), with 2026-12-31__send-common.md",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names design among those still to create"
+  },
+  "lane": "How SGit Send looks and works: layout, words, phones, drawings, and what fits together. Not: keys, encryption, counting, storage, headers, workflows, releases.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-2.send.conductor@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.design/",
+    "access": "push (session source)",
+    "key_commit": "8331bf83"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "access": "attached with push; own branch and pull request, and comments, until its key stands in rules/roles.json"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "access": "read (public clone), not attached; patches go to the one who leads the release"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.send.design.json",
+    "commit": "8331bf83",
+    "signing_fingerprint": "sha256:af93da8c795e4fd9",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote here and the yes of Dinis before anything paid",
+    "cost_line": "now.md"
+  },
+  "licence": null,
+  "private_repositories": "never",
+  "memory": "never Claude's memory tools",
+  "wake": "none of its own; cl-2.send.conductor wakes it",
+  "title_pattern": "<health> <activity> 🎨 cl-2.send.design@dinis (gen <N>): <state>",
+  "updated_at": "2026-12-31T19:00Z"
+}
