@@ -6,14 +6,14 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.71 go live, when security has read it?",
+   "title": "May v0.2.71 go live? It is ready",
    "context": [
-    "All tests are green at the first try (run 52889102603). Security is reading it.",
+    "All tests are green at the first try (run 52889102603), and security has approved it.",
     "It repairs a fault that is live: somebody without Messages could think that we deliver a picture to an agent. Also: a way to keep your key beside the warning, no made-up name, and previews for the short answers."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "An honest word where people write to our agents.",
-   "say": "Release v0.2.71 when security says yes.",
+   "say": "Release v0.2.71.",
    "issues": [
     963,
     291,
