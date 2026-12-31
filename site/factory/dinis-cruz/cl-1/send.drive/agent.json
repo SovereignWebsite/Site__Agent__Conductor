@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "A persona in Google Drive that keeps itself in step is built as a trial, and waits for its release. The plan for a persona that lives only there waits for Dinis.",
+  "state": "A page that says what you used and what is left is built, and waits for its release. Next: a language and a look of its own for each persona.",
   "waiting_on": [
     {
       "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
@@ -57,11 +57,26 @@
       "what": "Six short steps in Safari on an iPad, for the plan of #968",
       "who": "Dinis Cruz",
       "since": "2026-12-30T19:15Z"
+    },
+    {
+      "what": "The file of a persona stays one that you see in your Drive, and does not move to Google's hidden folder (#74). My advice: yes, it stays",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T11:32Z"
+    },
+    {
+      "what": "reading send-275-used 349a054d, and the plan on #74",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T11:32Z"
     }
   ],
-  "updated": "2026-12-30T19:15Z",
+  "updated": "2026-12-31T11:32Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T11:32Z",
+      "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
+      "url": "https://send.sgit.ai/login/drive/?try=in-step"
+    },
     {
       "when": "2026-12-30T18:51Z",
       "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
@@ -81,11 +96,6 @@
       "when": "2026-12-30T00:24Z",
       "text": "On an iPad, the window of Google opens at the first press",
       "url": "https://send.sgit.ai/login/drive/"
-    },
-    {
-      "when": "2026-12-29T22:40Z",
-      "text": "Anybody can keep a persona in their own Google Drive, and use it on another device",
-      "url": "https://send.sgit.ai/login/"
     }
   ]
 }
