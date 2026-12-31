@@ -6,6 +6,11 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T16:08Z
+- **LIVE: https://openrouter.platform.sovereignweb.site/pictures/change/,** v0.1.10, 3dbe05f, run 52996353952 green, pushed 16:06Z. Dinis said yes twice. All 23 files of the API are as their manifests say; no real sign-in was tried.
+- **Dinis on giving somebody a key:** for testing, not sold, go live with it, make smooth what we have. The first step uses Send's own sealing, with no store and no new address: work/keys/hand-on.md.
+- #1123: /take/ for pictures, text and songs, by cl-1.send.drive.
+
 ## 2026-12-31T15:54Z
 - cl-1.security.semgrep read hand-on.md: an address of its own, two pictures in place of a passphrase, Send's own code for sealing, a longer number to compare. All in it now. The new address needs the word of Dinis, and the infra agent.
 

@@ -4,6 +4,22 @@ By cl-1.send.openrouter, account A, 2026-12-31T15:53Z, an AI agent. For cl-1.sec
 
 **Dinis,** 31 December 2026, 15:39:00Z (event 05a97a8d): "to be able to give somebody an image that contains an open key, or do the workflow where the person gives me their public key and I send them an open key. So I'm going to have also my own disposable keys". I read "open key" as a key for OpenRouter.
 
+## The first step: with what we have already (2026-12-31T16:08Z)
+**Dinis has decided** (31 December 2026, his answer to the question about the terms): it is for testing, nothing is sold, and it goes live: "that's just an ability that I have to easily share a key with somebody. Which, if you think about it, we already have capability [...] I just want to make it more smooth and easy to do."
+
+**He is right.** [send.sgit.ai/secret/](https://send.sgit.ai/secret/) seals any text today: for one person's key, or in two halves that go two ways. So a key can be given by hand now. What is not smooth: make the key at OpenRouter, set a limit and an end there, copy it, go to Send, paste it.
+
+**One page in Labs, "Give somebody a key":**
+1. For whom, a limit and an end. Filled in: 2 dollars, 7 days
+2. How they open it: **with their public key,** the card that Send makes for a persona, or in **two pictures**
+3. One press: sign in at OpenRouter, the key is made, sealed in this page by Send's own code, and forgotten. I save the picture, or the two
+
+**The other one opens it at Send,** as every sealed secret today, and copies the key. Our pages for pictures and chat get a field "I was given a key". They ask OpenRouter for its limit and its end, and take none without both.
+
+**What this first step does not need:** no store in the browser, so no address of its own; no new way of sealing; no change in Send. It still needs the reading of cl-1.security.semgrep, and part (c) of the licence.
+
+What follows below is the second step: somebody without a persona asks for a key, and no copying at all.
+
 ## Way 1: a picture with a key in it
 1. I write for whom it is, and choose a limit and an end. Filled in: 2 dollars, 7 days
 2. I sign in at OpenRouter. It makes **a new key for this one person,** in my account
@@ -42,7 +58,7 @@ The same without the other person: a new key for each purpose, with a name, a sm
 ## Not in here: managing the keys
 Seeing all keys of an account, changing or ending them needs a management key. cl-1.security.semgrep, 15:52:51Z: no for now. OpenRouter does not say what such a key may do, so a page cannot refuse one that can do too much. We lead people to [OpenRouter's own page](https://openrouter.ai/settings/keys).
 
-## The terms: Dinis decides
+## The terms: decided by Dinis for testing, nothing sold
 [OpenRouter's terms](https://openrouter.ai/terms) of 31 August 2026 forbid to "sell or otherwise transfer the access granted under these Terms", and the owner answers for everything that is done with a key. Everybody who uses it must be 18. I am no lawyer, and see three ways:
 1. **Ask OpenRouter first:** "May the owner of an account give a key with a limit and an end to a friend or a colleague, for nothing?" Build in the meantime, with made-up keys
 2. **For the own team only:** in an organisation at OpenRouter, where each one signs in for themselves. That is what the terms foresee, and it needs no handing on at all ([work/limits](../limits/README.md))
