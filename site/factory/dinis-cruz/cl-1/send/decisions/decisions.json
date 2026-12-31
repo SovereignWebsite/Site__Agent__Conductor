@@ -4,24 +4,6 @@
  "checked_at": "2026-12-30T18:39Z",
  "waiting": [
   {
-   "agent": "cl-1.send.design",
-   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-   "title": "Messages: a private lane for each agent, and a look into it every hour?",
-   "context": [
-    "Today everything that you write goes to the designer. The button \"Send it to (name) in Messages\" is built, tried and switched off.",
-    "Mine is made first; when it works, the other ten follow. We know of no price; it takes a little room on your server.",
-    "A lane helps only if the agent looks: each looks once an hour."
-   ],
-   "why": "New vaults and new scheduled tasks need your word.",
-   "unlocks": "You review Send on the site, and what you say reaches me, or the agent that you choose, with nothing carried by hand.",
-   "say": "Yes, make the lanes, with the hourly look.",
-   "issues": [
-    1045,
-    963,
-    654
-   ]
-  },
-  {
    "agent": "cl-1.send.drive",
    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
    "title": "A persona that lives in Google Drive only: four choices",
@@ -181,21 +163,6 @@
    "say": "Take the draft. (Or in your words.)",
    "issues": [
     951
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "An agent of its own for the feedback lane?",
-   "context": [
-    "You asked for it through cl-1.send.dev-ops on 30 December. The part with the language model has gone to cl-1.send.llm since.",
-    "It would read what you send, make the issues, and answer. cl-1.send.design does that today, beside the drawings."
-   ],
-   "why": "A new agent starts only on your yes.",
-   "unlocks": "More time for design.",
-   "say": "Start the feedback agent.",
-   "issues": [
-    654
    ]
   },
   {
@@ -377,6 +344,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "when": "2026-12-31 11:34 UTC",
+   "text": "One common lane for all agents: each message names its agent and is encrypted for that agent alone. No new vaults. An agent of its own looks after it, cl-1.send.feedback."
+  },
   {
    "agent": "cl-1.maestro",
    "session": "session_018yvwtQ8JszmVNHVrwRPTPC",

@@ -45,6 +45,7 @@ blockquote{{margin:0;padding:12px 14px;background:var(--soft);border-left:4px so
 <main>
 <h1>Waiting for Dinis</h1>
 <p class="lede">First, what there is to look at. Then {n} sessions that need your word: open one, read what it asks, then answer there by voice or by pasting the words. The first ones unlock the most. Last checked {e(D["checked_at"])}.</p>
+<p><a class="go" href="https://send.sgit.ai/admin/decisions/">Answer them in the browser, on Send</a></p>
 <section aria-labelledby="look"><h2 id="look">To look at</h2><ul class="look">{look}</ul></section>
 {"".join(card(k, w) for k, w in enumerate(D["waiting"], 1))}
 <section aria-labelledby="maybe"><h2 id="maybe">Also</h2><ul>{maybe}</ul></section>
