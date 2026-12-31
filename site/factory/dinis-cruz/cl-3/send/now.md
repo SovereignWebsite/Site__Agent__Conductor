@@ -155,6 +155,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 10:14Z: a private piece prepared for cl-3.maestro, nothing handed in. Open in review: #1039. Waiting for answers; next free task as cl-3.maestro names it.
 - 31 Dec 11:16Z: #1039 updated with cl-3.maestro's two cases (a key not in the last file; a persona kept in Drive); 21 of 21 parts good; commented as ready. Open in review: #1039.
 - 31 Dec 11:45Z: the 10:23Z wake reached me late. Security said yes to both repairs of the number (#833, claimed): (a) "Try it" carries the card, (b) Keys shows the text-only number under its own words, Send too. Built on send-274-join (worktree wt-833), tests EN/PT green, suites running. #1039 moved to send-274-join (21 of 21). Live check of the #1008/#1032 link on v0.2.73 posted on #291 (all four right).
+- 31 Dec 13:12Z: #833 handed in as PR #1069 (a and b, on send-274-join; tests EN/PT; 20 of 20 parts good; no helper). Open in review: #1039, #1069.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
