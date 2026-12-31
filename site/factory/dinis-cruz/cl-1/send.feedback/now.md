@@ -7,6 +7,9 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T12:59Z
+- **What waits for Dinis, as a patch for decisions.json:** work/waits/decisions.patch, 15 questions with their day, and 17 below the line. Seven makers are asked what an answer unlocks.
+
 ## 2026-12-31T12:58Z
 - **The reading key of the lane is here.** Dinis, 12:44:06Z, session of cl-1.send.design, event 73f9a626-5122-47e6-92ba-3c71a87cec1a, read at the source: "yes please seal that key and give it to that agent (note that the maestro should also have a copy)". Sealed at 12:45Z (f8719404), opened here at 12:50Z. It is outside every repository, for this user alone, and was never printed.
 - **First look, 12:50:22Z, read only:** 17 waiting, as cl-1.send.design named. All of the kind of today, for the key of design. Nothing was opened or moved. Design compares the names.
