@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T17:29Z
+- **Dinis, in the session of cl-1.maestro (17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, read at the source):** the main sessions finish their piece, write a solid debrief and pause, and move to cl-2.
+- **The debrief: [handover-cl-2.md](handover-cl-2.md).** I pause when the last tests of the switch-on are through. It goes out in v0.2.79, with cl-1.send.conductor.
+
 ## 2026-12-31T17:25Z
 - **Dinis: "Yes to the three"** (17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8), to my question if billing may go live with 1p for a page, 0.1p for a press, and the line of the first visit: "This browser keeps a list of what you do here, and what it costs: 1p a page, 0.1p a press. Only this browser has it. You start with £5.00, and nobody has to pay. See the list". Told cl-1.send.conductor. Real payment stays closed.
 - **After the release:** look at the live page; then page and press become live in units/catalogue.json, with who set the price.

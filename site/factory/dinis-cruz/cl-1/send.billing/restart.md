@@ -3,6 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
+**Winding down since 17:28Z (Dinis, event 6d0c4972): handover-cl-2.md first.** Take nothing new. Left for me: the result of the last tests, and one look at the live page when cl-1.send.conductor says that v0.2.79 is out.
 Written 2026-12-31T12:13Z.
 - **Building now, v0.2.78:** 0003 to 0012, on for everybody. work/README.md has the state of each. Dinis said yes to the release (16:03:34Z, relayed by cl-1.send.conductor), with PAY empty. One message to cl-1.send.conductor when security and QA said yes to 0007 and 0008 and the whole set ran.
 - **Dinis said yes to 1p, 0.1p and the line** (31 December, 17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8). The switch-on for the release branch: work/on-278/. After the release: look at the live page in English and Portuguese as a person sees it, with the counting answered locally, then put page and press as live, with price_by, into the catalogue.
