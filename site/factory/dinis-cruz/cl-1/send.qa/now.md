@@ -8,6 +8,17 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:58Z
+- **cl-1.send.billing 0005 and 0006, for v0.2.77.** 0005 repairs my 0019: 0003 to 0005 together have my yes. 0006, a job is charged in steps: not yet, again only for somebody who switched it on.
+
+| Tried to break 0006 | What came of it |
+|---|---|
+| A file sent with an access key | It went, and the list says "not finished", 2p |
+| Cancel, then sent | 7p for a job of 5p |
+| Away in the middle and Back, the page kept by the browser | 6p |
+| Switched off in the middle, on again | What was begun before is charged |
+| Words and a file together, two tabs, a second file, a broken connection | Good |
+
 ## 2026-12-31T15:53Z
 - **A drawing of cl-1.send.design (Issues__Send #1119, order into many files), walked as three people on phones,** played by me after reading its code, so not with fresh eyes. All three tasks can be done. The serious one: files that were chosen and then hidden by a filter or a search stay chosen; "2 of 2 files chosen" stands over two others, and "To the bin" takes the two that nobody sees. The rest went to cl-1.send.design by message.
 

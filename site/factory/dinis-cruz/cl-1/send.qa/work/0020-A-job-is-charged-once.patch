@@ -1,0 +1,30 @@
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index 626c22573b..913cca24fd 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -48,6 +48,25 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+         assert.equal(await page.evaluate(() => window.sendUsed), 20, 'one step job that stopped, and one page: the 5p went off the other entry'); assert.equal(await top(page), '£4.93')
+         await go(page, '/learn/'); await page.waitForFunction(() => window.sendUsed === 30, null, { timeout: WAIT }); await page.evaluate(async () => { const f = x => document.dispatchEvent(new CustomEvent('send-job', { detail: x })); f(['send-a-file', 'choose']); f(['send-a-file', 'choose']); f(['send-a-file', 'nothing']); f(['toString', 'open']); f(null); f([null, 'failed']) }); assert.deepEqual((await jobs())[2], { j: 'send-a-file', s: ['open', 'choose'], e: 'failed', c: 0 }); assert.doesNotMatch(JSON.stringify(await all(page)), /made-up/); assert.deepEqual(v.faults, []); await v.context.close()
+     })
++    // From the round for v0.2.77 (cl-1.send.qa, 31 December 2026)
++    const plan = { name: 'made-up.txt', mimeType: 'text/plain', buffer: Buffer.from('made up') }, choose = async (page, way) => { await page.setInputFiles('#file', plan); await page.waitForSelector('#via-box:not(.hidden)', { timeout: WAIT }); await page.check(`input[name=via][value=${way}]`); await page.waitForSelector('#go:not([disabled])', { timeout: WAIT }) }, jobsOf = async page => (await lines(page)).filter(x => x.j)
++    test('a file that went through Send, with an access key, is not "not finished"', async () => {
++        const v = await visitor({ token: true }), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'transfer'); await page.click('#go'); await page.waitForSelector('#sent-note', { state: 'attached', timeout: WAIT }); await page.waitForTimeout(800); await go(page, '/learn/'); await page.waitForTimeout(400)
++        assert.deepEqual((await jobsOf(page)).filter(x => x.e !== 'done'), [], 'it was sent'); await v.context.close()
++    })
++    test('Cancel, and then it is sent: one job costs no more than its price', async () => {
++        const v = await visitor({ token: true }), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'transfer'); let free, there; const held = new Promise(ok => { free = ok }), came = new Promise(ok => { there = ok })
++        await v.context.route('**/api/transfers/create**', async r => { if (r.request().method() !== 'POST') return r.continue(); there(); await held; return r.continue().catch(() => {}) }); await page.click('#go'); await came; await page.click('#send-cancel'); setTimeout(free, 200); await page.waitForSelector('#send-form:not([data-sending])', { timeout: WAIT })
++        await page.check('input[name=via][value=picture]'); await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.e === 'done'), PRE + await today(page), { timeout: WAIT }); const sum = (await jobsOf(page)).reduce((a, x) => a + x.c, 0); assert.ok(sum <= 50, `${sum / 10}p for one file of 5p`); await v.context.close()
++    })
++    test('away in the middle and Back, and the browser kept the page: its steps are not charged again', async () => {
++        const v = await visitor(), { page } = v; await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'picture'); await page.evaluate(() => { dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })); dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })) })
++        await page.click('#go'); await page.waitForSelector('#file-picture', { timeout: WAIT }); await page.waitForFunction(k => JSON.parse(localStorage.getItem(k)).some(x => x.e === 'done'), PRE + await today(page), { timeout: WAIT }); const sum = (await jobsOf(page)).reduce((a, x) => a + x.c, 0); assert.ok(sum <= 50, `${sum / 10}p for one file of 5p`); await v.context.close()
++    })
++    test('switched off in the middle of a job and on again: what was begun before costs nothing any more', async () => {
++        const v = await visitor(), { page } = v, other = await v.context.newPage(); await on(v.context); await go(page, '/send/'); await wait(page, 1); await choose(page, 'picture'); await go(other, '/use/credit/'); await other.getByRole('button', { name: 'Stop writing it down' }).click(); await page.waitForFunction(() => window.sendUsed === 0, null, { timeout: WAIT })
++        await other.getByRole('button', { name: 'Write down what I do here' }).click(); await page.waitForTimeout(300); await go(page, '/learn/'); await page.waitForTimeout(400); assert.deepEqual((await jobsOf(page)).filter(x => x.c > 0), []); await v.context.close()
++    })
+     test('what stands in the storage is not trusted: only what is in the form is counted and shown, as text', async () => {
+         const v = await visitor(), { page } = v; await go(page, '/use/credit/?try=usage'); const d = await today(page), good = { t: 9, u: 'page', p: '/learn/', c: 10 }
+         const bad = [null, 7, 'x', { ...good, t: 24 }, { ...good, t: 9.5 }, { ...good, u: '<b>x</b>' }, { ...good, u: 'constructor' }, { ...good, p: '<img src=x onerror=alert(1)>' }, { ...good, p: '/not/ours/' }, { ...good, p: 'toString' }, { ...good, c: -5 }, { ...good, c: 1001 }, { ...good, c: '10' }, { ...good, u: 'send-a-file' }, { t: 9, j: 'toString', s: [], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['<b>'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: ['open', 'open'], e: 'done', c: 5 }, { t: 9, j: 'send-a-file', s: [], e: 'x', c: 5 }]

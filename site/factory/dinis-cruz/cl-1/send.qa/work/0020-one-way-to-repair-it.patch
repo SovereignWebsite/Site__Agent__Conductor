@@ -1,0 +1,54 @@
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index c4f34d0131..cce99b068a 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -507,6 +507,7 @@ el.form.addEventListener('submit', async e => {
+             if (where === 'picture') { over = await (await import('./picture-file.js')).sent({ send, file, how, view, box: el.result, look: looked?.file === files[0] ? looked.node : null, again: againRow(), ...words && { called: line.called(items.length) } }); status(el.prog, ''); showIt(over.heading); counted853({ files: bundle ? bundle.items.map(i => i.file) : [files[0]], bytes: file.size, way: 'picture', kind: bundle ? 'archive' : undefined }); used('file') }
+             else if (where === 'vault') await sendVault(bundle ? bundle.items : files.map(file => ({ path: file.name, file })), view)
+             else { const sent = await (where === 'google' ? google.send(file, how, view) : sendTransfer(file, how, view)); await handOverFile(file, how, sent, await next, words ? line.called(items.length) : undefined) }
++            if (!['picture', 'google'].includes(where)) tell(null, 'own-key')          // it went, and the number loses nothing: with an access key it is paid already
+         }
+         if (secret) who.clear()                                 // for a file the words are still needed: they go with the next one
+         if (!job.what) noteIt(secret, how)                       // a page for one job keeps no badges
+diff --git a/website/assets/usage/log.mjs b/website/assets/usage/log.mjs
+index 78fcdbb0cb..94cede88e2 100644
+--- a/website/assets/usage/log.mjs
++++ b/website/assets/usage/log.mjs
+@@ -47,7 +47,8 @@ export function tidy() {
+     if (JSON.stringify(o) !== was) put(OLD, { v: 1, ...o })
+ }
+ /** The job that goes on, on this page only: { j, s, paid, presses }. It is written down when it ends. */
+-let now = null, came = false
++let now = null, came = false, rest = null          // rest: the job that stopped on this page. When it goes on, its line comes out again, and no step costs twice
++const goOn = j => { if (now || rest?.j !== j) return; const { day, line: was, ...job } = rest, list = lines(day), i = list.findLastIndex(x => JSON.stringify(x) === was); rest = null; if (i >= 0) { list.splice(i, 1); put(KEPT + day, list) } now = job }
+ const show = () => { globalThis.sendUsed = isOn() ? spent() + (now?.paid ?? 0) : 0; globalThis.sendCredit?.(); globalThis.dispatchEvent?.(new Event('send-used')) }
+ /** One more line today; without: takes lines out before it. */
+ function add(x, without = l => l) { const at = new Date(), day = dayOf(at), list = lines(day), ok = line({ t: at.getHours(), ...x }); if (!ok || list.length >= MOST) return; const l = without(list); l.push(ok); put(KEPT + day, l); show() }
+@@ -60,13 +61,14 @@ export function used(u, price) {
+ }
+ /** A step of a job is done: charged once, however often somebody goes back. Another job on the same page ends the one before. */
+ export function step(j, s) {
+-    if (!isOn() || !Object.hasOwn(JOBS, j)) return; const all = JOBS[j].steps, i = all.findIndex(x => x[0] === s); if (i < 0) return; if (now && now.j !== j) end('stopped')
++    if (!isOn() || !Object.hasOwn(JOBS, j)) return; const all = JOBS[j].steps, i = all.findIndex(x => x[0] === s); if (i < 0) return; if (now && now.j !== j) end('stopped'); goOn(j)
+     now ??= { j, s: [], paid: 0, presses: 0 }; for (const [id, , c] of all.slice(0, i + 1)) if (!now.s.includes(id)) { now.s.push(id); now.paid += c } show()
+ }
+ /** The job is over. done: all of its price, which app/credit.mjs took off already. stopped: its steps. failed: nothing, because it was us. */
+ export function end(e, j = now?.j, price = JOBS[j]?.price) {
+-    if (!isOn() || !j || e !== 'done' && !now) return; if (now && now.j !== j) end('stopped'); const was = now?.j === j ? now : { s: [], paid: 0, presses: 1 }, page = came ? 1 : 0; now = null; came = false
++    if (e === 'done') goOn(j); if (!isOn() || !j || e !== 'done' && !now) return; if (now && now.j !== j) end('stopped'); const was = now?.j === j ? now : { s: [], paid: 0, presses: 1 }, page = came ? 1 : 0; now = null; came = false
+     add({ j, s: e === 'done' ? JOBS[j].steps.map(x => x[0]) : was.s, e, c: e === 'done' ? price : e === 'failed' ? 0 : was.paid }, l => without(without(l, 'press', was.presses), 'page', page))
++    if (e === 'stopped') { const day = dayOf(new Date()), last = lines(day).at(-1); rest = last?.j === j ? { ...was, presses: 0, day, line: JSON.stringify(last) } : null } else rest = null
+ }
+ /** The lines go, and the number stays. */
+ export function clear() { const w = worths(), o = older(); for (const d of days()) fold(d, o, w); put(OLD, { v: 1, before: o.before, days: {} }); try { store().removeItem(WORTH) } catch { /* none */ } show() }
+@@ -75,8 +77,8 @@ export function turn(on) { try { if (on) store().setItem(ON, 'yes'); else store(
+ let going = false
+ /** Each page that is opened, also again and also with Back, and each press of a person. nav.js calls it, on every page but the one after a payment. */
+ export function begin() {
+-    if (!isOn()) return; if (!going) { going = true; tidy(); addEventListener('pageshow', e => { if (e.persisted) used('page') }); addEventListener('storage', e => { if (e.key === null || e.key.startsWith('send.sgit.ai.used')) show() })
++    if (!isOn()) return; if (!going) { going = true; tidy(); addEventListener('pageshow', e => { if (e.persisted) used('page') }); addEventListener('storage', e => { if (!isOn()) now = rest = null; if (e.key === null || e.key.startsWith('send.sgit.ai.used')) show() })
+         document.addEventListener('click', e => { if (e.isTrusted && e.target?.closest?.('a[href], button, summary, select, input:is([type=checkbox], [type=radio], [type=file]), [role=button]')) used('press') }, { capture: true, passive: true })
+-        document.addEventListener('send-job', e => { const [j, s] = Array.isArray(e.detail) ? e.detail : []; if (s === 'stopped' || s === 'failed') end(s); else step(j, s) }); addEventListener('pagehide', () => end('stopped')) }
++        document.addEventListener('send-job', e => { const [j, s] = Array.isArray(e.detail) ? e.detail : []; if (s === 'stopped' || s === 'failed') end(s); else if (s === 'own-key') { if (now) end('done', now.j, 0) } else step(j, s) }); addEventListener('pagehide', () => end('stopped')) }
+     used('page')
+ }
