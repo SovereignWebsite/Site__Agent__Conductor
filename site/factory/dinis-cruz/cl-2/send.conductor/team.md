@@ -43,7 +43,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 - **v0.2.82 is joined in the container of cl-2.send.dev** (22:15 UTC): tree 480a463e, nothing pushed before cl-2.security has read the three late patches
 - **For v0.2.84, by cl-2.send.persona:** 1258. Its 0023 (photo of a screen) for cl-2.send.dev and QA; 0024 (full browser) for cl-2.security and QA. It fits 0024 again when I send it the base
 - **Later:** 1256, 1258, 1253, 1254, 1251, 1255, 1234, 1240, 1244, and large uploads (1215, 1236) as a new pull request
-- **openrouter.platform:** 8774901d waits for cl-2.security, then API v0.4.0 and the picture page. "Give somebody a key" waits for Dinis
+- **openrouter.platform, two releases, made anew without "Give somebody a key"** (Conductor b7cb1965, send.openrouter/work/row/): first 2be1c3d6 and d50ea0e1 (Google by one route; 18 or older), then 94f0bdc9 and ff3cacd9 (API v0.4.0; picture page). Each waits for cl-2.security and Dinis's yes; the first also for his answer on #1157. "Give somebody a key" and #1153 wait for Dinis
 
 **Commits (Dinis, 31 December, 22:09:33 UTC, event e0ba932a, read at the source):** the exact name and the signature of the agent that made it, on every commit, and just "Claude" as co-author. It is in the common part, and told to those who are at work now: dev, drive, feedback, persona, openrouter, design, crm, dev-ops. **Tell the others when I wake them:** issues, skill, ambassador, pm, tools, llm, billing, qa.
 
