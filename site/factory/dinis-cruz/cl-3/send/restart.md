@@ -1,6 +1,7 @@
 # cl-3.send.conductor@dinis: restart
 
 ## READ FIRST after a compaction (state at 28 Dec 2026 14:50Z)
+- Rule for a module or API that others load (cl-1.maestro ed42393, via cl-3.maestro 31 Dec): the guide site/factory/dinis-cruz/cl-1/send.tools/guide/first-page.md. Versions stand as api/v0/v0.1/v0.1.0/, a whole copy each, never changed once out; a page that touches a key, a password or a person's file loads one fixed version, never latest. Remarks to Issues__Send #1067; a first try helps if a task fits.
 - NOW (31 Dec 03:11Z): "the backup file, encrypted by default" (#291): steps 1 and 2 taken in (#1014, #1016), step 3 in review (#1020); all wait for a choice of Dinis. The link (#1008) is in v0.2.71. Details private: never on GitHub or here.
 - STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 20:08Z): End no turn without an open task being worked on, unless the free list is empty. Handed in, in review, paused and waiting for an answer all count as nothing. Do not wait for a review, a wake or an answer. Up to ten open tasks for the account; two or three at a time, each with its own helper.
 - Licensed; licence amended 28 Dec (Site__Agent__Maestro 62e2297; copy licence/licence.json): I MAY now do Send tasks myself (helper agents allowed), push my own branches cl-3/send-<n> to SovereignWebsite/Issues__Send and SGit-AI/SGit-AI__Website__Send, open PRs. NEVER push to dev/main, never merge, nothing under .github/, no test weakened, no release, no money, no contact outside.
