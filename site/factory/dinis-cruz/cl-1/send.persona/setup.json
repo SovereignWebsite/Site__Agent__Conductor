@@ -1,0 +1,90 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.send.persona@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
+ "started_at": "2026-12-31T12:54:42Z",
+ "basis": {
+  "words": "in fact can you ask the conductor to create a 'persona' agent here , so that we can have an agent that is focused 100% on the persona's workflows, code and ux",
+  "where": "cl-1.send.design@dinis's session, session_018yvwtMqzZ4Jh8EJugfPAov",
+  "when": "2026-12-31T12:48:52Z",
+  "event": "c464880b-fec5-42b9-bd94-68137a51ec93",
+  "seen": "read at the source by this session with get_event, 31 Dec 2026"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.persona-gen1.md (6e5981d)",
+ "lane": "The life of a persona on SGit Send, from the first visit to the last: made, seen, named, its key shared and compared, kept, used on a second device, switched, deleted; its workflows, code, tests and UX.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Conductor",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/send.persona/",
+  "access": "push",
+  "push_works": "7041eb2"
+ },
+ "working_repositories": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Send",
+   "branch": "the head that cl-1.send.conductor names",
+   "role": "the site: persona code and tests",
+   "access": "read",
+   "push_needed": false,
+   "note": "Patches only, handed in from this area. A push needs the yes of Dinis that names this agent.",
+   "checked": "8046003 (send-274-join)"
+  },
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "branch": "dev",
+   "role": "the issues",
+   "access": "read",
+   "push_needed": false,
+   "note": "Work goes in as a pull request that only adds files to issues/send-<n>/work/cl-1.send.persona/, once licensed.",
+   "checked": "60116a4"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.send.persona.json",
+  "commit": "7041eb2",
+  "signing_fingerprint": "sha256:c874cb554444c072",
+  "previous_generations": "none"
+ },
+ "title": "🟢 set up, reading 🪪 cl-1.send.persona@dinis (gen 1)",
+ "wake": "none: no schedule; it works on messages and on the word of Dinis in its session",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md, from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k context_usage; Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "compact (a session Dinis works in): it does not recycle",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in place in the home",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.send.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "not yet asked: the joiner review comes first"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh",
+   "claude-code-remote tools (session, messages, add_repo)"
+  ],
+  "present_not_used": "Other credentials are present in the environment. They are not used; any use is an incident.",
+  "rule": "Name only what is used. Any use of another needs Dinis's yes in this session on the exact call (R16). The reviewer asks for the rest by message."
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-31T12:57Z"
+}

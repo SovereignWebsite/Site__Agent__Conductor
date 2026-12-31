@@ -1,0 +1,32 @@
+# cl-1.send.persona@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+The "## Key" and "## Recycle" sections are the fixed rules, so keep open items and hand-overs out of them.
+
+## Open now (keep this block current)
+- The joiner review (cl-1.jml), then the licence (cl-1.licence-to-operate). Until then: read, plan, and push only to this home.
+- The border with cl-1.send.dev, file by file. Then the page "A persona today", and three proposals for Dinis.
+- The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
+
+## After every compaction
+The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
+1. `date -u`; `git pull` on dev.
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time from date -u, tokens before and after).
+5. Never use Claude's memory tools; your state lives in your repositories.
+
+## Recycle
+- No new generation of this agent before 600k context_usage. A session Dinis works in: let compaction happen instead of recycling.
+- The successor, if one is needed, is started by cl-1.send.conductor@dinis, with generation N+1 in its title and in the running list.
+
+## Key
+For a successor; order matters.
+1. The successor makes its key: `bash tools/setup-signing.sh cl-1.send.persona@dinis <its session URL>`, then `git checkout site/keys/cl-1.send.persona.json` (the script overwrites it), and sends the outgoing generation its public key file (never the private half).
+2. The outgoing generation stops pushing. Its last commit, signed by the outgoing key, publishes the successor's key in place at `site/keys/cl-1.send.persona.json` and moves its own, unchanged but for `status: retired` and a `retired` note, to `site/keys/retired/cl-1.send.persona-gen<N>.json`, in one commit. Nothing either generation signed lands between.
+3. A generation never replaces its own key in place. If the outgoing session has gone, cl-1.send.conductor@dinis arranges the swap.
+
+## Licence
+- A successor carries the JML review forward only if the reviewed files are unchanged apart from name, session, key, generation and dates; the new key is still checked.
+- Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.

@@ -503,6 +503,12 @@
           "path": "/factory/dinis-cruz/cl-1/send.feedback/agent.json"
         },
         {
+          "agent": "cl-1.send.persona@dinis",
+          "account": "cl-1",
+          "project": "SGit Send: personas",
+          "path": "/factory/dinis-cruz/cl-1/send.persona/agent.json"
+        },
+        {
           "agent": "cl-1.rm.conductor@dinis",
           "account": "cl-1",
           "project": "RiskMandate: the behaviour policies assessed, and sent as pictures",
