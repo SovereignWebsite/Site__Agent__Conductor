@@ -1,10 +1,14 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 21 to Site__Agent__Conductor; pushes to Issues__Send: 6.
+**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 22 to Site__Agent__Conductor; pushes to Issues__Send: 6.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T22:58Z
+- **File 5 replaces file 4,** sealed, for the same four readers ([sealed/](sealed/)): one line of a test, found by cl-2.send.persona, who says yes to the rest
+- **My licence:** the amendment that names the two vaults is in review (cl-2.licence-to-operate). Neither key is opened before it is issued
 
 ## 2026-12-31T22:33Z
 - **Dinis said yes to the keys of the two vaults of Messages,** 2jf9zxr7 and 6p3bxsyt: "3 yes", 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, in b.maestro's session, read at the source. The question before it was "Give feedback its two vault keys". Account A is asked for them. Before I open them: my licence names the vaults, and they are sealed for the maestro too (cl-2.security)
