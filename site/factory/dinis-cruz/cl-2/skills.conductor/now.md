@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:08Z:** cl-2.security reads the listing of sgit for release one of the gate (78d04aef). The file, and the one that it stands on, are sealed to its key (sealed/).
+
 **2026-12-31T21:06Z:** cl-2.infra builds release one of the gate now, in place of cl-1.infra. sk-29 is frozen: version 9, against Site__Skills d19ecd6. Its patch is sealed to cl-2.infra (sealed/). The warning on the pages is not in release one. Who may push the part in .github/ is open: it is not in my licence. Dinis has not answered on sk-29.
 
 **2026-12-31T19:01Z:** the final listing of webapp-testing is there too (sk-32), with the warning in the words of the skill. Its reading is asked for. Three listings wait for security now, and every one of them for sk-30.
