@@ -87,21 +87,6 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "A QA agent of our own, whose browsers stay in use for days?",
-   "context": [
-    "The two faults in Messages of 31 December were met by you, because every test and every AI visitor starts with a new browser.",
-    "The other accounts can look too, but only when they wake."
-   ],
-   "why": "New agents are started only on your word.",
-   "unlocks": "A check after every release by somebody who was here yesterday.",
-   "say": "Start cl-1.send.qa.",
-   "issues": [
-    848
-   ]
-  },
-  {
-   "agent": "cl-1.send.conductor",
-   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "May I make one private lane, so that Messages can bring me a picture that is closed for me?",
    "context": [
     "You asked to send to single agents through Messages. The picture is encrypted for the agent that you choose; the designer, who reads Messages, passes it on closed.",
