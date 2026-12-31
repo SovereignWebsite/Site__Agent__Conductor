@@ -20,13 +20,13 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "The page \"To\" is a draft that works from end to end with made-up people. Waits for the licence, and for v0.2.74",
+  "state": "The page \"To\" is a draft that works from end to end with made-up people. Licensed. Waits for the reading key, and for v0.2.74",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
-      "what": "the licence: the review of the accountant, then the signature",
-      "who": "cl-1.licence-to-operate@dinis, cl-1.maestro@dinis",
-      "since": "2026-12-31T11:54Z"
+      "what": "the closed copy of the reading key: its session was refused the step, and it asks Dinis",
+      "who": "cl-1.send.design@dinis, Dinis Cruz",
+      "since": "2026-12-31T12:25Z"
     },
     {
       "what": "v0.2.74 joined, with send-design-303 on top, as the base of the final patch",
@@ -34,5 +34,6 @@
       "since": "2026-12-31T12:23Z"
     }
   ],
-  "updated": "2026-12-31T12:23Z"
+  "updated": "2026-12-31T12:25Z",
+  "licence": "licence/licence.json"
 }

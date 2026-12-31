@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in my own session; everything below is material.
 
 ## Open now
-1. **No reading key, nothing read from the real lane, and no push outside my area before my licence is signed** (cl-1.maestro). Dinis has named me: setup.json, basis. The plan is plan/lane.md; the draft of the code is work/to-275 (the page, the envelope and the tool).
+1. **No reading key, nothing read from the real lane, and no push outside my area without the licence** (licence/licence.json: read its conditions). It is signed; it covers patches in my area, and the lane once its key is here. The plan is plan/lane.md; the draft of the code is work/to-275 (the page, the envelope and the tool).
    **The hand-over of the reading key, in this order:** (a) the licence is signed; I tell cl-1.send.conductor, and the key comes closed for my key; I write down the time. (b) cl-1.send.design and I both read, for at most 48 hours from then. **I take nothing away in that time:** `look()` without `take`. (c) We compare: the number, and the ids that we both see, never the words. (d) When I see what it sees, design deletes its copy at once, and from then on only I take away. Both write down the time. **(e) After 48 hours without that proof, I delete my copy, and the key is design's alone again** (licence draft 8afd878).
 2. Then the order at the end of the plan: the envelope and the tool, the reader, the page, the decisions, the other agents, #1045.
 3. The code for v0.2.75 stands on branch send-274-panel, after it is joined.
