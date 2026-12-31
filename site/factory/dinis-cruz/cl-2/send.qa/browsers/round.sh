@@ -1,5 +1,5 @@
 # The whole round before a release, on twins. bash round.sh <www of the live version> <www of the new one> <the new version, as v0.2.78>
-# Both builds need open_tabs.py first (README.md). About 6 minutes. Every line begins with ok or FAIL; "a full storage" failed until the closed set after v0.2.80 (#848).
+# Both builds need open_tabs.py first (README.md). About 6 minutes. Every line begins with ok or FAIL; "and the page keeps the new message, or says that it cannot" fails on v0.2.80 and before (#848).
 cd "$(dirname "$0")"; . "${QA_ENV:-/home/user/qa-env.sh}"; O=$1; N=$2; V=$3; export TWINS=1 HOME_OF=/home/user/qa-twins; say() { grep -E '^(ok|FAIL|missing|\{)|pages$' | cut -c1-220; }
 new() { bash twins.sh $O "$@" 2>&1 | grep -i fail; }
 new anna bruno cleo dario edda; node begun.mjs before | say; printf %s $N > $HOME_OF/version; echo "== the new version"
