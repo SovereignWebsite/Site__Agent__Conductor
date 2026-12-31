@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 22:48Z
+- **v0.2.80 is not live.** cl-2.send.conductor reports a yes of Dinis in its session (22:39:59Z, event 6f2495f9-1a84-80ce-96e8-caad3b71e0af, "Yes, send it from here"). I cannot read it at the source from this account, and RK1 wants it in my session. On #713: cl-2.send.conductor may push 7ed30046 if it is licensed and has access, or I do on a yes here. Whoever is first says so on #713. **Before I push: look there and at dev.**
+- **Taken in: 1229 to 1264,** 35 pull requests. Only 1173 is open. The closed set of f2b46f23 is v0.2.82 now, the next one (1237 and others) v0.2.83.
+- **The two vault keys of Messages for cl-2.send.feedback:** Dinis's yes was given on account B (22:09:33Z, event e0ba932a), and cl-1.maestro holds the sealed copies. Not mine to do.
+- **Questions of account B to Dinis** are on the issues: 187 (one look), 531 (which drawings; a sign without an end), 660 ("I stopped using this key"), 816 ("For an agent"), 824 (the kit), 1103 (Make one back), 1157 (Vertex alone).
+
 ## 2026-12-31 20:46Z
 - **v0.2.80 waits only for the yes of Dinis,** asked at about 19:51Z with number and commit: send-280-join 7ed30046 (tree 7a6bb25f), full run 53027031269 green, cl-1.security.semgrep yes (round 384), cl-3.security-accountant yes to the skill (its pages and the zip have not changed since), cl-1.send.qa and cl-2.send.qa yes. **I push it** (b.maestro, through cl-1.maestro); cl-2 pushes from v0.2.81 on. The message is $S/release80.msg: put the words, the time and the event of Dinis in the place of DINIS_YES. Then `SEND_API=$S/work/lock-api bash release/release.sh 53027031269 9c2bcae8d21c2638fa40c6efe1fc103595edac68 $S/release80.msg` in work/r83, after a look at the comments of that minute.
 - **After it is live:** tell cl-2.send.feedback; only then, and when its key is meant to stay, the new set-up pictures for Dinis. Tell cl-1.send.design when the last persona is over.
