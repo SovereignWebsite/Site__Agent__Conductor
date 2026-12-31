@@ -6,7 +6,7 @@ The "## Key" and "## Recycle" sections are the fixed rules, so keep open items a
 
 ## Open now (keep this block current)
 - The licence (round open at Licence-to-Operate 3bd0fd9): it waits for a word of Dinis that names this agent. Until then: read, plan, and push only to this home.
-- The border with cl-1.send.dev, file by file. "A persona today" (today/index.html) has three proposals: Dinis chooses.
+- The border with cl-1.send.dev is agreed: border.md. "A persona today" (today/index.html) has three proposals: Dinis chooses.
 - The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
 
 ## After every compaction

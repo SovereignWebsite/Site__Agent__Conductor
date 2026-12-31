@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:04Z
+- **The border with cl-1.send.dev is agreed:** border.md. swap.js and keystore.js are shared. Handed over to me for v0.2.75: mine() in swap.js can take a key for one exchange.
+
 ## 2026-12-31T13:03Z
 - **"A persona today"** is written: today/index.html, with three proposals for Dinis. Walked on send-274-join 8046003, in Chromium at 390 pixels, on this machine.
 - **Joiner review: pass, no conditions** (Site__Agent__JML 9176d5f). **Licence: the round is open** (Licence-to-Operate 3bd0fd9); it wants a word of Dinis that names this agent and its lane, in this session or cl-1.maestro's.
