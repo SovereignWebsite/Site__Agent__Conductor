@@ -1,0 +1,186 @@
+From 618f1bf62611801519734c81f9e59fbde10000ee Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:27:35 +0000
+Subject: [PATCH] Chat: an answer becomes a letter, a file or the words for a
+ picture, and what the chat has cost
+
+Agent: cl-1.send.openrouter@dinis
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
+---
+ site/chat/chat.css  |  3 +++
+ site/chat/chat.mjs  | 15 +++++++------
+ site/chat/turn.mjs  | 51 +++++++++++++++++++++++++++++++++++++++++++++
+ tests/chat.test.mjs | 15 +++++++++++++
+ tests/gate.test.mjs |  4 ++--
+ 5 files changed, 80 insertions(+), 8 deletions(-)
+ create mode 100644 site/chat/turn.mjs
+
+diff --git a/site/chat/chat.css b/site/chat/chat.css
+index fa43b7d..325848d 100644
+--- a/site/chat/chat.css
++++ b/site/chat/chat.css
+@@ -12,3 +12,6 @@ fieldset{border:1px solid var(--line);border-radius:12px;background:var(--card);
+ #line{margin-bottom:1rem}@media (max-width:30rem){.row:has(>.plain:last-child){flex-wrap:nowrap}.row>p+.plain{flex:none;overflow-wrap:normal;border:0;padding:.4rem 0;text-decoration:underline}.row>p{flex-basis:auto}}
+ h2{font-size:1.15rem;margin:1.4rem 0 .4rem}code{overflow-wrap:anywhere;font-size:.92em}
+ article .fault{border-left:4px solid var(--act);padding-left:.7rem}article .fault::before{content:"! ";font-weight:700}
++.turn .box{margin:.6rem 0}.turn fieldset{border:0;padding:0;background:none}.turn .kind{display:flex;align-items:center;gap:.5rem;min-height:44px;margin:0;font-weight:400;cursor:pointer}.turn .kind input{width:1.3rem;min-height:1.3rem;height:1.3rem;flex:none}
++#sheet{display:none}@media print{body:has(#sheet)>*:not(#sheet){display:none}#sheet{display:block;white-space:pre-wrap;overflow-wrap:anywhere;color:#000;font:12pt/1.6 Georgia,serif}}
++.turn .row{flex-wrap:wrap!important}
+diff --git a/site/chat/chat.mjs b/site/chat/chat.mjs
+index 86bd6bb..01f030b 100644
+--- a/site/chat/chat.mjs
++++ b/site/chat/chat.mjs
+@@ -6,6 +6,7 @@ import { chat, keyInfo } from '/api/v0/v0.1/v0.1.0/openrouter.mjs'
+ import { signIn, manageAt, stop as noSignIn } from '/api/v0/v0.1/v0.1.0/signin.mjs'
+ import { offers } from '/api/v0/v0.1/v0.1.0/models.mjs'
+ import { look } from '/api/v0/v0.1/v0.1.0/look.mjs'
++import { turnInto } from '/chat/turn.mjs'
+ const LIMIT = '1', ENDS = '1-day', LONG = 4000, OLD = 10 * 60e3          // dollars; how long the key lives; the most tokens of an answer; after so long the list is read again
+ const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = '') => el('button', { type: 'button', textContent: text, onclick, className })
+ const away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' }), money = usd => `$${usd >= 0.1 ? usd.toFixed(2) : usd.toFixed(4)}`, million = usd => `$${(Math.round(usd * 1e9) / 1e3).toFixed(3).replace(/0$/, '')}`
+@@ -15,7 +16,7 @@ const SAYS = { key: 'OpenRouter does not accept the key any more. It may have en
+ const says = e => SAYS[e?.code] ?? 'Something went wrong in this page. Nothing more is sent.'
+ const HIDES = { key: 'a key', link: 'a link with a secret in it', words: 'the words of a backup', password: 'a password' }
+ 
+-let key = null, info = null, manage = null, spent = 0, unsure = false, list = [], read = 0, model = null, turns = [], busy = null
++let key = null, info = null, manage = null, spent = 0, unsure = false, list = [], read = 0, model = null, turns = [], busy = null, chatCost = { usd: 0, sure: true, asked: 0 }
+ 
+ const top = el('header', {}, p('An unofficial page. Not made or endorsed by OpenRouter.', 'small'), el('h1', { textContent: 'Chat on your own OpenRouter account' }))
+ const door = el('section', { id: 'door' }), pick = el('section', { id: 'pick' }), log = el('section', { id: 'log', ariaLabel: 'The chat' }), foot = el('section', { id: 'foot' }), note = p('', 'note'); note.setAttribute('role', 'status')
+@@ -66,10 +67,12 @@ const most = text => { const signs = history().reduce((n, m) => n + m.content.le
+ function drawFoot() {
+     const before = foot.querySelector('textarea')?.value ?? ''; if (!key || !model) return foot.replaceChildren(p(key ? 'Without a model no question can be asked.' : 'Sign in, and then you can ask.', 'small'))
+     const box = el('textarea', { id: 'ask', rows: 3, value: before, oninput: () => cost(), onkeydown: e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!busy) send() } } }), go = button('Ask', () => busy ? busy.abort() : send(), 'main'), about = p('', 'small'); about.id = 'most'; go.id = 'go'; if (busy) go.textContent = 'Stop'
+-    const cost = () => { about.textContent = `This question costs ${cents(most(box.value))} at most.${turns.length ? ' The chat above is sent again with each question, so a long chat costs more.' : ''}` }; cost()
++    const cost = () => { about.textContent = `This question costs ${cents(most(box.value))} at most.${turns.length ? ' The chat above is sent again with each question, so a long chat costs more.' : ''}${chatCost.asked ? ` This chat has cost ${chatCost.sure ? '' : 'at least '}${money(chatCost.usd)}.` : ''}` }; cost()
+     const line = p(`What you write goes to OpenRouter and to ${model.who}, which runs this model. Never write a password, a key or somebody's private details.`); line.id = 'line'; box.setAttribute('aria-describedby', 'line most')
+-    foot.replaceChildren(line, el('label', { htmlFor: 'ask', textContent: 'Your question' }), box, el('div', { className: 'row' }, go, ...turns.length ? [button('New chat', () => { if (busy) return; turns = []; log.replaceChildren(); drawFoot(); foot.querySelector('textarea').focus() }, 'plain')] : [], about))
++    foot.replaceChildren(line, el('label', { htmlFor: 'ask', textContent: 'Your question' }), box, el('div', { className: 'row' }, go, ...turns.length ? [button('New chat', () => { if (busy) return; turns = []; chatCost = { usd: 0, sure: true, asked: 0 }; log.replaceChildren(); drawFoot(); foot.querySelector('textarea').focus() }, 'plain')] : [], about))
+ }
++/** What this chat has cost, over keys and models. */
++function count(cost) { chatCost.asked++; chatCost.usd += cost?.usd ?? 0; chatCost.sure &&= !!cost }
+ async function send() {
+     const box = foot.querySelector('textarea'), asked = box.value.trim(), with_ = model; if (!asked || busy || !key) return
+     const kind = look(asked); if (kind) return tell(`This looks like ${HIDES[kind] ?? 'a secret'}. It was not sent. Take it out, and ask again.`)
+@@ -78,11 +81,11 @@ async function send() {
+         if (Date.now() - read > OLD) { await load(); if (!list.some(o => same(o, with_))) { model = list[0] ?? null; drawPick(); return tell(`${with_.who} is not on the list any more as one that keeps nothing. The question was not sent.`) } } if (mine.signal.aborted || !key) return
+         for (const t of log.querySelectorAll('article')) if (t.dataset.failed === asked) t.remove(); log.append(turn); box.value = ''; foot.querySelector('#go').textContent = 'Stop'; low.textContent = 'Waiting for the answer…'; turn.scrollIntoView({ block: 'nearest' }); sent = true
+         const a = await chat({ key, model: with_.id, messages: [...history(), { role: 'user', content: asked }], maxTokens: LONG, signal: mine.signal, more: { provider: { only: [with_.at], data_collection: 'deny', zdr: true } }, onText: (_, all) => { answer.textContent = all; low.textContent = '' } })
+-        if (key) { spent += a.cost?.usd ?? 0; unsure ||= !a.cost } const paid = a.cost ? `Cost: ${money(a.cost.usd)}.` : 'What it cost is not known.'
++        if (key) { spent += a.cost?.usd ?? 0; unsure ||= !a.cost } count(a.cost); const paid = a.cost ? `Cost: ${money(a.cost.usd)}.` : 'What it cost is not known.'
+         low.textContent = a.stopped ? `You stopped this. ${a.cost ? paid : 'We do not know what it cost: some providers finish the answer and charge for it.'}` : `${with_.name}, ${with_.who}. ${paid}${a.fault ? ` ${says(a.fault)}` : a.finish === 'length' ? ' It was cut here, because it is long.' : !a.text ? ' No words came.' : ''}`
+-        if (a.text) turns.push({ asked, text: a.text })
++        if (a.text) { turns.push({ asked, text: a.text }); turn.append(turnInto(a.text)) }
+     } catch (e) {
+-        if (key) { spent += e?.cost?.usd ?? 0; if (sent && !e?.cost && ['late', 'cut', 'answer', 'down'].includes(e?.code)) unsure = true } if (sent) { low.className = 'fault'; low.textContent = says(e); answer.remove(); turn.dataset.failed = asked; if (e?.code !== 'key') turn.append(button('Ask again', () => { const b = foot.querySelector('textarea'); if (busy || !b) return; b.value = asked; send() }, 'plain')); box.value ||= asked } else tell(says(e)); if (e?.code === 'key' && key) { const at = manage; forget(); drawDoor([gone(at)]) }
++        if (key) { spent += e?.cost?.usd ?? 0; if (sent && !e?.cost && ['late', 'cut', 'answer', 'down'].includes(e?.code)) unsure = true } if (sent && (e?.cost || ['late', 'cut', 'answer', 'down'].includes(e?.code))) count(e.cost); if (sent) { low.className = 'fault'; low.textContent = says(e); answer.remove(); turn.dataset.failed = asked; if (e?.code !== 'key') turn.append(button('Ask again', () => { const b = foot.querySelector('textarea'); if (busy || !b) return; b.value = asked; send() }, 'plain')); box.value ||= asked } else tell(says(e)); if (e?.code === 'key' && key) { const at = manage; forget(); drawDoor([gone(at)]) }
+     } finally { if (busy === mine) busy = null; if (key) drawDoor(); drawFoot(); if (key && sent) foot.querySelector('textarea')?.focus({ preventScroll: true }) }
+ }
+ 
+diff --git a/site/chat/turn.mjs b/site/chat/turn.mjs
+new file mode 100644
+index 0000000..5162543
+--- /dev/null
++++ b/site/chat/turn.mjs
+@@ -0,0 +1,51 @@
++/* turn.mjs: an answer becomes something to send: a letter, the words for a picture, or a file (Issues__Send #1105).
++ *
++ * All of it stays in this page. Nothing here asks a model, costs anything, or goes to anybody: a letter and a file are saved on the person's own device, at a press. */
++const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = 'plain') => el('button', { type: 'button', textContent: text, onclick, className })
++const away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' })
++
++/** What a model writes has signs for bold words and headings. In a letter they are in the way. */
++export const plain = text => text.replace(/^#{1,6}[ \t]+/gm, '').replace(/\*\*([^*\n]+)\*\*/g, '$1').replace(/^[ \t]*\*[ \t]+/gm, '- ').replace(/`([^`\n]+)`/g, '$1').trim()
++/** The letter as it is saved and printed. */
++export const letter = ({ to, text, from }) => [to.trim() && `${to.trim()},`, text.trim(), from.trim()].filter(Boolean).join('\n\n') + '\n'
++/** A name for a file: letters, digits and a few signs. */
++export const nameOf = (words, otherwise) => words.normalize('NFC').replace(/[^\p{L}\p{M}\p{N} _-]+/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, 60).trim() || otherwise
++
++function save(name, text) {
++    const href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })), a = el('a', { href, download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(href), 10e3)
++}
++/** Prints the letter alone. From there every device can make a PDF. */
++function print_(text) { document.getElementById('sheet')?.remove(); const sheet = el('div', { id: 'sheet', textContent: text }); document.body.append(sheet); addEventListener('afterprint', () => sheet.remove(), { once: true }); print() }
++
++const KINDS = { letter: 'A letter', picture: 'A picture', file: 'A file' }
++let count = 0
++/** The button under an answer, and what it opens. answer: the text of the model. */
++export function turnInto(answer) {
++    const at = el('div', { className: 'turn' }), n = ++count
++    const closed = () => at.replaceChildren(button('Turn this into something', open))
++    const field = (name, words, set = {}) => { const id = `turn-${n}-${name}`, input = el(name === 'text' ? 'textarea' : 'input', { id, ...set }); return [input, el('label', { htmlFor: id, textContent: words })] }
++    function open(_, kind = 'letter', kept) {
++        const [text, textLabel] = field('text', kind === 'picture' ? 'What the picture should show' : kind === 'file' ? 'What is in the file' : 'The letter', { rows: 10, value: kept ?? plain(answer) }), says = p('', 'note'), next = el('div'); says.setAttribute('role', 'status')
++        const done = words => { says.textContent = words; next.replaceChildren(el('p', { className: 'small' }, 'To give it to somebody, encrypted: ', away('send it with SGit Send', 'https://send.sgit.ai/send/'), ', and choose the file that you saved.')) }
++        const choice = el('fieldset', {}, el('legend', { textContent: 'Turn it into' }), el('div', { className: 'row' }, ...Object.entries(KINDS).map(([k, words]) => el('label', { className: 'kind' }, el('input', { type: 'radio', name: `turn-${n}`, value: k, checked: k === kind, onchange: () => { open(null, k, text.value); at.querySelector('input:checked').focus() } }), words))))
++        const copy = then => async () => { try { await navigator.clipboard.writeText(then()); return true } catch { says.textContent = 'This browser did not let us copy it. Mark the text, and copy it yourself.'; return false } }
++        const parts = {
++            letter() {
++                const [to, toLabel] = field('to', 'To, as you greet them', { placeholder: 'Dear Tilda' }), [from, fromLabel] = field('from', 'From', { placeholder: 'Sunny Robin' }), now = () => letter({ to: to.value, text: text.value, from: from.value })
++                const name = () => `${nameOf(to.value ? `Letter ${to.value}` : '', 'Letter')}.txt`
++                return [toLabel, to, textLabel, text, fromLabel, from, el('div', { className: 'row' }, button('Save the letter', () => { save(name(), now()); done(`Saved as ${name()}.`) }, 'main'), button('Print, or save as PDF', () => { print_(now()); done('If you saved a PDF, that is your file.') }))]
++            },
++            picture() {
++                const go = copy(() => text.value)
++                return [textLabel, text, p('The page for pictures asks another company, with a price of its own, and you sign in there once more.', 'small'), el('div', { className: 'row' }, button('Copy these words', async () => { if (await go()) { says.textContent = 'Copied. Now open the page for pictures, and paste them there.'; next.replaceChildren(el('p', {}, el('a', { href: '/pictures/', target: '_blank', rel: 'noopener', textContent: 'Open the page for pictures' }))) } }, 'main'))]
++            },
++            file() {
++                const [name, nameLabel] = field('name', 'Name of the file', { value: 'From a chat' }), called = () => `${nameOf(name.value, 'From a chat')}.txt`
++                return [nameLabel, name, textLabel, text, el('div', { className: 'row' }, button('Save the file', () => { save(called(), text.value); done(`Saved as ${called()}.`) }, 'main'))]
++            },
++        }
++        at.replaceChildren(el('div', { className: 'box' }, choice, ...parts[kind](), says, next, el('div', { className: 'row' }, button('Close', () => { closed(); at.querySelector('button').focus() })), p('What you wrote in the chat went to the model. What you make of it here stays on your device until you send it.', 'small')))
++        if (_) at.querySelector('input:checked').focus()
++    }
++    closed(); return at
++}
+diff --git a/tests/chat.test.mjs b/tests/chat.test.mjs
+index 905e845..0c1d1b7 100644
+--- a/tests/chat.test.mjs
++++ b/tests/chat.test.mjs
+@@ -94,3 +94,18 @@ test('the API: all of it in one import, latest is the same, and a key is never a
+     const v = await open(), got = await v.page.evaluate(async () => { const a = await import('/api/v0/v0.2/v0.2.0/openrouter-api.mjs'), b = await import('/api/latest/openrouter-api.mjs'), bad = []; for (const x of [{}, { limit: '0' }, { limit: '1', ends: 'never' }, { limit: '1', ends: '1-day' }, { limit: '1', ends: '1-day', label: 'x', back: 'https://other.example/' }, { limit: '1', ends: '1-day', label: 'x', back: '//other.example/' }]) await a.signIn(x).then(() => bad.push('taken'), e => bad.push(e.code)); return [Object.keys(a).sort(), Object.keys(a).every(k => a[k] === b[k]) && Object.keys(b).length === Object.keys(a).length, a.VERSION, bad] })
+     assert.deepEqual(got, [['ENDS', 'Fault', 'HOST', 'KINDS', 'OURS', 'PICTURES', 'SHAPES', 'VERSION', 'about', 'after', 'chat', 'estimate', 'keyInfo', 'look', 'manageAt', 'models', 'offers', 'picture', 'signIn', 'stopSignIn', 'wording'], true, 'v0.2.0', Array(6).fill('request')]); assert.equal(v.context.pages().length, 1); await v.end()
+ })
++test('an answer becomes a letter, a file or the words for a picture: it can be changed first, nothing more is asked, and it is a file of the person', async () => {
++    const v = await open({ answers: [words('# A plan\n\n**Saturday:** walk to the mill.\n* Bring `bread`')] }); await v.ready(); await v.ask('A plan for the weekend'); await v.done(1)
++    const b = v.page.getByRole('button', { name: 'Turn this into something' }), before = v.asked.length; await b.click(); const box = v.page.locator('.turn'), text = box.locator('textarea'); assert.equal(await text.inputValue(), 'A plan\n\nSaturday: walk to the mill.\n- Bring bread')
++    const saved = async name => { const [d] = await Promise.all([v.page.waitForEvent('download'), v.page.getByRole('button', { name }).click()]); return [d.suggestedFilename(), readFileSync(await d.path(), 'utf8')] }
++    await text.fill('Come on Saturday.'); await v.page.getByLabel('To, as you greet them').fill('Dear Tilda / <b>'); await v.page.getByLabel('From', { exact: true }).fill('Sunny Robin'); assert.deepEqual(await saved('Save the letter'), ['Letter Dear Tilda b.txt', 'Dear Tilda / <b>,\n\nCome on Saturday.\n\nSunny Robin\n'])
++    assert.equal(await box.getByRole('link', { name: 'send it with SGit Send' }).getAttribute('href'), 'https://send.sgit.ai/send/')
++    await v.page.evaluate(() => { window.print = () => { window.sheet = document.querySelector('#sheet').textContent } }); await v.page.getByRole('button', { name: 'Print, or save as PDF' }).click(); assert.match(await v.page.evaluate(() => window.sheet), /^Dear Tilda[^]*Sunny Robin\n$/); await v.page.emulateMedia({ media: 'print' }); assert.ok(await v.page.locator('#sheet').isVisible()); assert.ok(!(await v.page.locator('main').isVisible())); await v.page.emulateMedia({ media: 'screen' })
++    await v.page.getByLabel('A file').check(); assert.equal(await text.inputValue(), 'Come on Saturday.'); await v.page.getByLabel('Name of the file').fill('../plan'); assert.deepEqual(await saved('Save the file'), ['plan.txt', 'Come on Saturday.'])
++    await v.context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: HERE }); await v.page.getByLabel('A picture').check(); await v.page.getByRole('button', { name: 'Copy these words' }).click(); await v.page.getByRole('link', { name: 'Open the page for pictures' }).waitFor(); assert.equal(await v.page.evaluate(() => navigator.clipboard.readText()), 'Come on Saturday.')
++    assert.equal(v.asked.length, before); assert.ok(!(await everywhere(v.page)).includes(KEY)); await v.page.getByRole('button', { name: 'Close' }).click(); assert.ok(await b.isVisible()); assert.deepEqual(v.faults, []); await v.end()
++})
++test('what the whole chat has cost: over all its questions, "at least" when one is not known, and from nothing in a new chat', async () => {
++    const v = await open({ answers: [words('One.', 0.2), words('Two.', 0.3), sse({ choices: [{ delta: { content: 'Three.' }, finish_reason: 'stop' }] })] }); await v.ready(); await v.ask('a'); await v.done(1); await v.ask('b'); await v.done(2); assert.match(await v.page.locator('#most').innerText(), /This chat has cost \$0\.50\./)
++    await v.ask('c'); await v.done(3); assert.match(await v.page.locator('#most').innerText(), /has cost at least \$0\.50\./); await v.page.getByRole('button', { name: 'New chat' }).click(); assert.doesNotMatch(await v.page.locator('#most').innerText(), /has cost/); await v.end()
++})
+diff --git a/tests/gate.test.mjs b/tests/gate.test.mjs
+index 8d4dbe9..526d16b 100644
+--- a/tests/gate.test.mjs
++++ b/tests/gate.test.mjs
+@@ -7,7 +7,7 @@ import { API, at, versions, filesOf, manifest, latest, list, sha } from '../tool
+ const SITE = new URL('../site/', import.meta.url), read = f => readFileSync(new URL(f, SITE), 'utf8'), files = readdirSync(SITE, { recursive: true }).map(String).filter(f => !lstatSync(new URL(f, SITE)).isDirectory()).sort()
+ const STILL = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'", ASKS = STILL.replace("img-src 'self'", 'connect-src https://openrouter.ai'), DRAWS = STILL.replace("img-src 'self'", "img-src 'self' blob:; connect-src https://openrouter.ai")
+ const SCRIPTS = { 'pictures/index.html': ['/pictures/pictures.mjs'], 'chat/index.html': ['/chat/chat.mjs'], 'chat/back/index.html': ['/api/v0/v0.1/v0.1.0/back.mjs'] }          // every other page has none. A new one is added here, and read by security
+-const CODE = ['chat/chat.mjs', 'pictures/pictures.mjs', 'pictures/note.mjs'], API_FILE = /^api\/(?:v(\d+)\/v\1\.(\d+)\/v\1\.\2\.\d+|latest)\/[\w-]+\.mjs$/
++const CODE = ['chat/chat.mjs', 'chat/turn.mjs', 'pictures/pictures.mjs', 'pictures/note.mjs'], API_FILE = /^api\/(?:v(\d+)\/v\1\.(\d+)\/v\1\.\2\.\d+|latest)\/[\w-]+\.mjs$/
+ /** What a page may be. Gives the faults. */
+ export function page(f, t) {
+     const bad = [], first = /<head>\s*<meta charset="utf-8">\s*<meta http-equiv="Content-Security-Policy" content="([^"]*)">/.exec(t)
+@@ -20,7 +20,7 @@ const NEVER = [[/serviceWorker|SharedWorker|\bnew Worker\b|importScripts/, 'a wo
+ /** What a script may be. */
+ export function script(f, t) {
+     const bad = NEVER.filter(([r]) => r.test(t)).map(([, w]) => w)
+-    for (const [a] of t.matchAll(/(?:https?:)?\/\/[a-z0-9.-]+\.[a-z]+[^\s"'`<)]*/g)) if (!/^https:\/\/openrouter\.ai(?:[/;:]|$)/.test(a) && !(f === 'pictures/pictures.mjs' && a === 'https://send.sgit.ai/send/')) bad.push(`another address: ${a}`)
++    for (const [a] of t.matchAll(/(?:https?:)?\/\/[a-z0-9.-]+\.[a-z]+[^\s"'`<)]*/g)) if (!/^https:\/\/openrouter\.ai(?:[/;:]|$)/.test(a) && !(['pictures/pictures.mjs', 'chat/turn.mjs'].includes(f) && a === 'https://send.sgit.ai/send/')) bad.push(`another address: ${a}`)
+     for (const [, a] of t.matchAll(/(?:^|\n)(?:import|export)[^'"\n]*from '([^']+)'/g)) if (!(f.startsWith('api/v') ? /^\.\/[\w-]+\.mjs$/ : /^\/api\/v(\d+)\/v\1\.(\d+)\/v\1\.\2\.\d+\/[\w-]+\.mjs$/).test(a) && !CODE.includes(a.slice(1))) bad.push(`not one pinned version: ${a}`); return bad
+ }
+ test('each page has the strict policy, and only the scripts on the list', () => { const pages = files.filter(f => /\.html?$/.test(f)); assert.ok(pages.length >= 8); for (const f of pages) assert.deepEqual(page(f, read(f)), [], f); for (const f of Object.keys(SCRIPTS)) assert.ok(pages.includes(f)) })
+-- 
+2.43.0
+
