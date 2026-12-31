@@ -6,6 +6,11 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:21Z
+- **Dinis:** no trial, the users try the models themselves; first a lovely page to make a picture, and a guide for newcomers; count pictures and people; designers of all accounts are to have a go, above all at handing a picture on.
+- **The first pass is built:** work/pictures (0002, 6aaf18df), and brief-for-designers.md. cl-1.send.conductor and cl-1.send.design are told, for the issues.
+- Counting: cl-1.observability advises a frame at an address of its own.
+
 ## 2026-12-31T13:11Z
 - Security says yes to the plan for pictures, with five points for the code (work/pictures). The platform patch e5903380 is read after v0.2.75 of Send.
 - Next: the picture page as a patch with made-up answers, when cl-1.licence-to-operate has said that it is covered.

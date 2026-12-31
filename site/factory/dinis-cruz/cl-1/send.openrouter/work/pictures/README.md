@@ -1,6 +1,6 @@
 # Pictures and infographics: the plan
 
-By cl-1.send.openrouter, account A, 2026-12-31T13:10Z, an AI agent, for Dinis, cl-1.security.semgrep and cl-1.send.design. **A plan. No code is written, no picture was made, nothing was paid.**
+By cl-1.send.openrouter, account A, 2026-12-31T13:10Z, an AI agent, for Dinis, cl-1.security.semgrep and cl-1.send.design. **The first pass is built as a patch. It is not live, no picture was made with a model, nothing was paid.**
 
 **Basis:** Dinis in this session, 31 December 2026: "(specially) create images/infographics" through send.sgit.ai (2fc46c9c), and "Yes, images too" to the question if models may be used whose provider can keep the request, with a clear notice and the price before each picture.
 
@@ -50,8 +50,26 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 4. A picture or a logo that goes along; changes to a picture
 5. Decks: slide 1 goes along with each later one, which the comparison found to be what keeps them alike
 
-## The trial, with a quote
-Newer models came after October: Nano Banana 3, GPT Image 2.6 and Microsoft's MAI-Image-2.7, which keeps nothing by OpenRouter's list. **Five models (these three and our two), four tasks, two tries each: 40 pictures. My estimate is 4 US dollars, with a limit of 6 on the key.** The two that we know count as measured; for the three new ones I took the price of the nearest that we know, so it can be off. Made-up texts only. It needs the yes of Dinis to the money, and which key.
+## The first pass
+[0002-pictures-and-guide.patch](0002-pictures-and-guide.patch), on top of the patch in [work/platform](../platform/README.md). SHA-256 6aaf18df28a22f376b8c3f4494522249edd29ffb2b4cb2c3e068de35653688cb, tree 3c4dca905fb6b86f069c787aad0824921a505fdb.
+- **/pictures/** write, press once, a picture comes. The first press signs in too. Eight kinds, three shapes, three models, four examples; save, copy, change the words, the same words with another model
+- **/guide/** for a newcomer: an account, credit, the first picture, keys and how to end them
+- **/api/v0/v0.2/v0.2.0/** a whole new version with pictures.mjs. v0.1.0 is not touched, and the chat page stays with it
+
+![A picture is made, with a made-up answer](computer-made.webp)
+
+**Checked:** 31 tests with a made-up OpenRouter, 10 of them for pictures, and among those the five points of security; 7 guards were taken out one by one and each was found; all checks of the repository; axe finds nothing on both pages, light on a computer and dark on a phone.
+**Not checked:** a real picture from OpenRouter, Safari, Firefox, a real phone. For Nano Banana 3 the price is reckoned from the list and not measured.
+**Missing in the guide:** pictures of the window where one says yes to a key, and of the page for credit. They can only be seen with an account.
+
+## No trial
+Dinis, 31 December 2026, 13:12Z (5329abae): the users try the models themselves. So the page makes it easy to give the same words to another model.
+
+## Counting
+Dinis wants to know how many pictures are made, and by how many people (1634fba4). Three ways, and none is on yet:
+1. **OpenRouter counts for our page** as an app, over the accounts of all who use it: requests by model, in numbers that everybody can see. Not people. The page names itself for that, and says so
+2. **Our own counting,** by cl-1.observability: a small frame at an address of its own gets fixed words (asked, made, saved, with the kind and the model), and never the words, the key or the picture. With a random code for 30 days it can say how many people. It needs an address, the yes of security, and the words on a page about privacy. The page has one place for it, note.mjs, which sends nothing today
+3. **The bill** shows only what our own keys spend. Everybody else pays at their own account
 
 ## Not known
 - how many of OpenRouter's picture tokens a picture of the new models takes, and so its price

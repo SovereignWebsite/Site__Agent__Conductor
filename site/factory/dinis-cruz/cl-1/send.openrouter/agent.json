@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "The platform patch is with security; the plan for pictures is written",
+  "state": "The first pass of the picture page and the guide is built, as a patch",
   "waiting_on": [
     {
       "what": "the patch for the platform site (work/platform); the design of keys that are kept",
@@ -33,10 +33,10 @@
       "since": "2026-12-31T12:32Z"
     },
     {
-      "what": "a trial of five picture models: about 4 US dollars, at most 6, and which key",
+      "what": "two pictures for the guide: OpenRouter's window for a key, and its page for credit, without private details",
       "who": "Dinis Cruz",
-      "since": "2026-12-31T13:10Z"
+      "since": "2026-12-31T13:21Z"
     }
   ],
-  "updated": "2026-12-31T13:10Z"
+  "updated": "2026-12-31T13:21Z"
 }
