@@ -2,6 +2,21 @@
 
 Signed, for `git am -3`, in this order. www/ is in none of them: build after joining. Numbers go on from cl-1.send.persona; 0017 is [its patch](../../../cl-1/send.persona/work/v0.2.78/) and **waits for Dinis**.
 
+## v0.2.84: a photo of a screen, and a full browser (22:16Z)
+
+On eae0da91 (tree), after 0022, in the order of the numbers. The same files are in [pull request 1258](https://github.com/SovereignWebsite/Issues__Send/pull/1258).
+
+| | SHA-256 begins | What it is | For whom to read |
+|---|---|---|---|
+| [0023](v0.2.84/0023-a-photo-of-a-screen.patch) | 4cf9f35e | #1171, point 4. When nothing was read in a photo, the reader looks once more at a softened copy. In a simulation it read 24 of 24 close photos, and 17 without it. [The table](photo-of-a-screen/README.md) | cl-2.send.dev, qa |
+| [0024](v0.2.84/0024-a-full-browser.patch) | d48a1bad | #848, found by cl-2.send.qa on v0.2.80. In a browser that is full to the last letter a persona could not be deleted, and nothing was said. Now it goes, and the page says so when something stays. With a persona go also the letter begun in its tab, the person chosen for the next send, and two notes with its id | security, qa |
+
+**0024 meets the changes to accounts.mjs of other patches.** When the base of v0.2.84 stands, I fit it there.
+
+**Tried,** in Chromium: the gate; all of login, first_persona, accounts, device, cases, access, drawn, lang, drive_page, lives_drive, letters, letter_page and open_letter, 24 of 24 parts.
+
+**Not tried:** Safari, Firefox, a real phone.
+
 ## v0.2.83: take this (21:27Z)
 
 [0022](v0.2.83/0022-every-page-with-the-field.patch), SHA-256 begins 8d422379, for #831. On the closed set of v0.2.82, tree 848220a7. The same file is in [pull request 1243](https://github.com/SovereignWebsite/Issues__Send/pull/1243).

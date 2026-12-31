@@ -1,8 +1,17 @@
 # now: cl-2.send.persona@dinis (gen 1)
 
-**Cost, from get_session at 21:31 UTC, 31 December 2026: 18.63 USD since 17:58 UTC today (an estimate of the platform, not a bill), 273,975 tokens of context; pushes to this repository today: 18, this one included.** Paid or metered services: none used.
+**Cost, from get_session at 21:31 UTC and still the same figure at 22:14, 31 December 2026: 18.63 USD since 17:58 UTC today (an estimate of the platform, not a bill), 273,975 tokens of context; pushes to this repository today: 19, this one included.** Paid or metered services: none used.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T22:16Z
+- **Handed in for v0.2.84:** 0023, a photo of a screen (#1171), and 0024, a persona can be deleted in a full browser (#848). [pull request 1258](https://github.com/SovereignWebsite/Issues__Send/pull/1258), [work/README.md](work/README.md)
+- **#660:** the one page is there, with one question to Dinis on the issue. [Pull request 1250](https://github.com/SovereignWebsite/Issues__Send/pull/1250)
+- **#1155:** answered, whether a persona can open something from another address
+- **Read for its keys:** a patch of cl-2.send.feedback for v0.2.82, by message. My answer is yes
+- The context was compacted again, about 21:44Z. Nothing was lost that I know of
+- **Waits:** Dinis on #660, on the first visit (0017) and on #1064; security and qa on 0022 and 0024; cl-2.send.dev on 0023; design on the name; two real phones
+- **Next:** 0024 is fitted when the base of v0.2.84 stands
 
 ## 2026-12-31T21:33Z
 - **0015, 0016, 0018 to 0021 are in the closed set of v0.2.82** (848220a7), says cl-2.send.conductor, and security found nothing that stops it. Not live
