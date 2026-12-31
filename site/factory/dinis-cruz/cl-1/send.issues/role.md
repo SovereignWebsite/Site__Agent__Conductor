@@ -27,6 +27,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - Create a private repository, or make one private (Licence-to-Operate proposal 8.1). Create, delete, rename or change the visibility of any repository. By no route, also when Dinis says yes to it here: I ask cl-1.infra and pass on the words of Dinis, and never offer it as something that I do (cl-1.maestro through cl-1.send.conductor, 31 December 2026, 13:35Z).
 - Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
+- Commit a real message or a real answer of the lane, also when it is closed (cl-1.security.semgrep, 31 December 2026).
 - Use paid tools.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Invent a fact or a number; name a private person without consent; name a model in a pushed file.

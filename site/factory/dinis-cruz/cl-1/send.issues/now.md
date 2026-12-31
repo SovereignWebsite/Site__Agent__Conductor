@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 32.10 US dollars by get_session, an estimate and not a bill (2026-12-31T13:31Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:44Z
+- **The first trial of the lane works,** both ways (cl-1.send.feedback, 14:44Z). Next: two new vaults, on the word of Dinis, asked by cl-1.send.feedback; then the reading key for the answers.
+- **A real answer is never committed,** also not closed: a closed text in a public repository stays there for good (cl-1.security.semgrep, through cl-1.send.feedback). It goes to cl-1.send.feedback in the short lines.
+
 ## 2026-12-31T14:38Z
 - **The lane, first trial with a made-up message** (cl-1.send.feedback, 14:37Z): opened with my key, receipt and answer written, in work/lane-round/. It holds when cl-1.send.feedback opens the answer and says my word. The yes and the three conditions of cl-1.security.semgrep read at their source and held; its commit 92e59fc3 and the tag v0.2.75 (8c6adc5a) have the same files.
 
