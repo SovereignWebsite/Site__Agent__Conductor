@@ -14,9 +14,9 @@
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.qa.json", "commit": "1906a153", "signing_fingerprint": "sha256:292b5a45861cfd25", "note": "A session key: it ends with this session." },
-  "state": "v0.2.80 has my yes on 7ed30046, tree 7a6bb25f (#713). Pull requests 1210 (two patches for v0.2.81) and 1211 (the list for a phone) wait for a reader. Next: the look after v0.2.80 is live",
+  "state": "v0.2.80 has my yes on 7ed30046, and the closed set after it on tree 848220a7 (#713). Next: the look after v0.2.80 is live, and the small difference with the number and the notes",
   "waiting_on": [
     { "what": "may a real phone be used once for each release? Asked already on #1170; it stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T17:52Z" }
   ],
-  "updated": "2026-12-31T20:05Z"
+  "updated": "2026-12-31T21:18Z"
 }

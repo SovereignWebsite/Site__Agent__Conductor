@@ -36,6 +36,10 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
   - **persona-picture.mjs** `<www> history|none`: a set-up picture of Messages for one persona
   - **letter-now.mjs** `<www> [pt]`: a letter at once, from the home page
   - **check-page.mjs** `<www> <www of a next build>`: /check/ over a real web server, with a connection that breaks or hangs, and over a release
+  - **key-along.mjs** `<www before> <www new>`: a message with the key of whoever sends, to a reader whose page is still of the version before, and back
+  - **first-line.mjs** `<www before> <www new> en|pt`: the line of the first visit, its two answers, and over a release
+  - **no-room.mjs** `<www> [pt]`: a file is sent in a browser with no room left
+  - **pair.mjs** `<www> 320 568`: a file in two pictures for two chats, on a phone in Portuguese
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 
 **Made by hand:** the key of cleo gets its end by a line of code, because a persona asks for no such key any more.
@@ -43,5 +47,9 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 Needs: Playwright for the whole machine, a checkout of the site (SITE) and of its API (SEND_API), a folder (HOME_OF).
 
 **A branch before its release:** run `python3 tools/open_tabs.py --add --history origin/dev` in its checkout first, as the deploy does, or the code of open pages is missing.
+
+**When the version before is not on dev yet** (two versions are in work at once), open_tabs.py does not know it. Copy its folder www/r/<build> into the www/r/ of the new one, and the other way round for the way back. Without it old tabs fail here, and not on the site.
+
+**After a restart of the machine** the number in HOME_OF/pid can belong to another program: look at it before open.sh, which ends what stands there.
 
 **The reader in keep.mjs** is put into the line READERS of page.mjs. Since v0.2.78 a reader has a lane and a vault there too. When that line changes again, Messages says that the set-up is "damaged": then it is this tool, and not the site.

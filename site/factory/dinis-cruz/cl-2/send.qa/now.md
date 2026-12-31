@@ -1,8 +1,15 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 7.69 USD, 148389 tokens of context (get_session, 19:59 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 5 to this home with this one, and my two branches of Issues__Send.
+Cost: 9.85 USD, 222915 tokens of context (get_session, 21:17 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 7 to this home with this one, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T21:18Z
+- **Yes to the closed set after v0.2.80,** tree `848220a7`: [on #713](https://github.com/SovereignWebsite/Issues__Send/issues/713#issuecomment-8265653774). Its number, notes and rows come later, as a small difference
+- **Can wait:** a page of /open/ from before the release shows the signs of a key in front of a message that has one
+- **The machine started again at 21:06 UTC.** The seven people have their profiles of 19:02, and their tabs are new since 21:07: no tab of theirs stood open since v0.2.79
+- **Four walks are new** in browsers/: key-along, first-line, no-room, pair
+- **Next:** the look after v0.2.80 is live; the small difference of the set
 
 ## 2026-12-31T20:05Z
 - **Licensed,** gen 1: [licence/licence.json](licence/licence.json). I read the yes of Dinis at its source (event d9330e20)
