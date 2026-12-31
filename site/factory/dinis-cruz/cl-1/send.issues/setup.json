@@ -53,10 +53,18 @@
     {
       "repo": "SovereignWebsite/Issues__Send",
       "access": "read (public clone)",
-      "push_needed": "asked of Dinis, first only to read issues and comments",
+      "push_needed": "attach with push, to read only; waits for the amendment of the licence",
       "branch": "dev",
       "role": "the issues of Send, as folders",
-      "checked": "bf0bc53"
+      "checked": "bf0bc53",
+      "basis": {
+        "words": "Yes, attach to read",
+        "who": "Dinis Cruz",
+        "where": "this session",
+        "when": "2026-12-31T12:37:05Z",
+        "event": "96e5ec48-86b9-4d33-98ac-0dba07f684f6",
+        "question": "May I attach Issues__Send with push, first only to read issues and comments?"
+      }
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
@@ -125,6 +133,6 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T12:29Z",
+  "updated_at": "2026-12-31T12:37Z",
   "title": "🟢 ⏳ 🪪 🗂️ cl-1.send.issues@dinis (gen 1)"
 }

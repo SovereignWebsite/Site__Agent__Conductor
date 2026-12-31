@@ -4,7 +4,7 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## Open now (keep this block current)
 Written 2026-12-31T11:58Z.
-- **The lane is Dinis's word** (event 591f1cad, 31 December 12:05:37Z): "hi, so you own the issues UX and workflows". **Not answered yet:** whether Issues__Send may be attached with push, first only to read. Before that: nothing on GitHub, no attach.
+- **The lane is Dinis's word** (event 591f1cad, 31 December 12:05:37Z): "hi, so you own the issues UX and workflows". **"Yes, attach to read"** (event 96e5ec48, 12:37:05Z): Issues__Send with push, only to read issues and comments, once the licence is amended. Nothing is written on GitHub.
 - **The first job from Dinis:** issues in the admin of Send. github-limits.md has the limits that Dinis asked for. view/ is a working page with live data (issues.json, graph.json). To go into the admin it needs cl-1.send.design, the reading of cl-1.security.semgrep (one more address in the policy of the page), and cl-1.send.conductor.
 - **Issues in the admin:** patches/0001-admin-issues.patch and patches/README.md. The clone of the site is /home/user/sgit-ai/site-full, the work tree /home/user/sgit-ai/wt; tests need SGit-AI__Website__Send__API beside them, and AXE as a folder. No # in an address on Send (#299).
 - **Second step, only after Dinis has said yes to the page:** a filter "For the Send team" with a button to copy, and /admin/requests/ goes (agreed with cl-1.send.conductor, 12:13Z). Some requests there are kept short on purpose: the filter never shows more than that text does today.

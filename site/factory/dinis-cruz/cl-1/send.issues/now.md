@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:37Z
+- **Dinis: "Yes, attach to read"** (12:37:05Z, event 96e5ec48), for Issues__Send. The amendment of the licence is asked; I attach when it is signed.
+- **Activity** has the yes of cl-1.security.semgrep (12:35Z).
+
 ## 2026-12-31T12:34Z
 - **Issues in the admin** has the yes of cl-1.security.semgrep in its last form (5c8a63f).
 - **Activity in the admin is a patch:** patches/0002-admin-activity.patch. 26 tests and the gate are green. Waits for the reading of security and for the live file.

@@ -20,18 +20,18 @@
     "signing_fingerprint": "sha256:51ba2d673ad7bcee",
     "note": "A session key: it ends with this session."
   },
-  "state": "The lane is confirmed. A first issues page with live data is in view/, to go into the admin of Send",
+  "state": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75",
   "waiting_on": [
     {
-      "what": "Whether I may attach Issues__Send with push, first only to read issues and comments",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T11:58Z"
+      "what": "The amendment of the licence, to attach Issues__Send and read issues and comments",
+      "who": "cl-1.licence-to-operate@dinis",
+      "since": "2026-12-31T12:37Z"
     },
     {
-      "what": "A yes to the issues page (view/), or what to change, so that it can go into the admin of Send",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:09Z"
+      "what": "The live file activity.json",
+      "who": "cl-1.observatory@dinis",
+      "since": "2026-12-31T12:37Z"
     }
   ],
-  "updated": "2026-12-31T12:17Z"
+  "updated": "2026-12-31T12:37Z"
 }
