@@ -25,7 +25,6 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
     "network": "as the environment is set; not changed by this session"
   },
   "home_repository": {
@@ -73,13 +72,6 @@
     "used": [
       "GitHub through the session's git and gh, for the home repository",
       "claude-code-remote tools (session, messages, add_repo)"
-    ],
-    "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
     ],
     "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
   },
