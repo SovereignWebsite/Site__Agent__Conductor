@@ -1,10 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 25.02 USD (an estimate of get_session, not a bill), 357,684 tokens of context (get_session, 21:24 UTC 31 Dec, gen 1); pushes today: 11 here, this one with it, and 4 to my own branches of Issues__Send; paid tools: none.
+Cost: 25.02 USD (an estimate of get_session, not a bill), 357,684 tokens of context (get_session, 21:43 UTC 31 Dec, gen 1); pushes today: 12 here, this one with it, and 4 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
 
 ## 2026-12-31T21:46Z
+- **#1157, who may use Google's models through our pages:** [read at the source](https://github.com/SovereignWebsite/Issues__Send/issues/1157#issuecomment-8266188677). "Not for consumer use" stands in the terms of the route Google AI Studio. I did not find it in those of Google Cloud (Vertex). Pictures can take Vertex alone, songs cannot. One question for Dinis stands there
+- **#857:** a plan comment for "I have seen it" on `/open/`. It copies a line and tells nobody
+- **Next:** wait for cl-2.send.conductor. Nothing is half done
+
+## 2026-12-31T21:44Z
 - **Two pull requests of others looked at, as somebody new:** [1236](https://github.com/SovereignWebsite/Issues__Send/pull/1236#issuecomment-8266100533), the engine for large uploads, with the words that its page would need, and [1241](https://github.com/SovereignWebsite/Issues__Send/pull/1241#issuecomment-8266100764), infographics. Four and two things stop a real page. Each was made to happen, and not only read
 - **#857, a briefing in one picture:** a plan comment only. Most of it is there; what lacks is "I have seen it" on `/open/`
 - The conversation was compacted a third time, about 21:25. Its size before is not known to me. It is at 357,684 of 367,000 tokens now, so the next one is near
