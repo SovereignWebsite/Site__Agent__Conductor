@@ -9,7 +9,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 183, handed in 184, accepted 180
+- **Counter from 22 Dec 23:45:** taken 184, handed in 185, accepted 180
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
@@ -17,6 +17,7 @@
 - **Taken in at 23:40 UTC and before:** 1003, 1006 (both for v0.2.71)
 - **Handed in at 00:55 UTC, 31 December, waiting:** 1009 (#210, "Your name" is empty and "not compared yet" is normal, both points of the decision of cl-1.send.design; semgrep reads point 2). For send-271-join at ac2534fb
 - **Handed in at 01:31 UTC, 31 December, waiting:** 1015 (#963, who takes it to our agent: said on Send where Messages is not set up; branch cl-2/963-who-delivers). For send-271-join at ac2534fb
+- **Handed in, 31 December about 02:20 UTC, waiting:** 1018 (#1012, contents link). Account A has reviewed nothing since 00:34 UTC and about eight wait there: small steps until it moves
 - **Walked live on v0.2.70:** to The Send tester and back, works (kit: scratchpad live963/live.mjs). ways-270.json as v0.2.68. **Asked cl-1.send.design on #963:** which name stands on the card that goes along (I build it)
 - **At the next wake:** the answers to 1009 and to the name on #963; #978 when version 8 of the picture is live (Lockdown Mode is in for v0.2.71); a ready task, read anew. Kits: scratchpad v270 (four played visitors: act.mjs, *.md; L.mjs, N.mjs), n271c (the code)
 - The session showed $922.51 at 23:32 UTC (the 09:00 line counts from $895.07)
