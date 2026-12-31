@@ -32,7 +32,7 @@ For a successor; order matters.
 - Licence questions to cl-1.maestro. Once licensed: publish it in this area, link it in setup.json `licence`, `Licence:` trailer on every commit.
 
 ## Hand-over: gen 1, at archive (2026-12-31T16:11Z, date -u)
-- Why it stops: no api.past.dev project key (Dinis, 31 Dec). Earlier, cl-1.jml PD4 and the conductor and maestro held the credential form: a key saved there would land on env_01F2eAxaGUwdBEcaY4akmuF1, shared by all account A sessions.
+- Why it stops: no api.past.dev project key (Dinis, 31 Dec). Earlier, cl-1.jml PD4 and the conductor and maestro held the credential form: a key saved there would land on account A's shared environment, shared by all account A sessions.
 - Done: key 2f2fc36 here and 7c69eab in SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev; area 3a09318; the journalist's PoC hand-over (vault2past.py, build-test-vaults.sh, tc1 and tc2 question files) committed to the delivery repository poc/ at 719adcd, with a README saying what is and is not done.
 - Not done: no call to past.dev; TC1 and TC2 not dry-run here (the local test vaults are rebuilt by poc/build-test-vaults.sh); TC3 to TC5 only as designs in https://newsroom.sgit.ai/articles/testing-past-dev-on-our-vaults.html#tests; benchmark (#benchmark) not designed in files; no disclosure written; no site or pages.yml; go-to-market copy (#gtm) not committed.
 - Vaults: none made, none held. Secrets: only this session's signing key in ~/.sw-secret, which ends with the session.
