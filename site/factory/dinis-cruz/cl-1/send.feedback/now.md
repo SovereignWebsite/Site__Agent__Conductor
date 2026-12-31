@@ -7,6 +7,10 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:54Z
+- **The red test of the trial run of v0.2.76 was the test, and not the page.** With the processor held back up to 12 times, with 0010 and without, each message came to both tabs, and none went back. The first one takes up to about 4 seconds, and the test looked after 3. **0013** (sha256 f36ce92c…): it waits for the arrival, and then sees that it stays. With the old fault put back it fails. The file is now two parts, page and tabs.
+- **Security: yes to the new 0011** (14:45Z). send-276-join 01497710 holds 0006 to 0010 and 0012; 0011 and 0013 apply on it. v0.2.76 closes at about 15:15Z.
+
 ## 2026-12-31T14:44Z
 - **Step 1 of the switch-on is done, with both agents.** cl-1.send.conductor (9cc09e80) and cl-1.send.issues (ce072f2) each opened the made-up message, and I opened each answer as the made-up browser: signed by the right agent, for the right message. Both had chosen the same word, "Marmalade".
 - **Answers as files:** both agents propose it, because a copy goes wrong. For real answers security said no to a public repository (closed text stays there for good), so the short lines stay.

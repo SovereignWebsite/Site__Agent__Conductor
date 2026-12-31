@@ -31,7 +31,9 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
 11. [0011-a-review-in-one-tab.patch](0011-a-review-in-one-tab.patch), after 0010. With Messages in a window of its own, each step of a review opened one more tab. Now the tab of the review goes to the next step by itself, and Messages says where the step is. Over the channel between the two goes the id of a step, never an address or a word. A tab where something was typed, chosen, dropped or pasted, or that asks before it is left, is never moved: a new one opens, and Messages says why. On a phone all is as before
 12. [0012-the-side-of-an-agent-in-the-lane.patch](0012-the-side-of-an-agent-in-the-lane.patch): tools/lane-agent.mjs, with which an agent opens a message, gives its receipt and answers. It stands alone, and no page uses it. It is the file of [the trial round](../round/README.md)
 
-**0001 to 0005 are in v0.2.75. 0006 to 0012 are for v0.2.76**; 0009 to 0012 apply on send-276-join 9929aec9, which holds the ones before.
+13. [0013-the-slow-test-waits-for-the-arrival.patch](0013-the-slow-test-waits-for-the-arrival.patch), after 0011: tests alone. A test of two tabs looked 3 seconds after the press, and a slow machine needs more. It now waits for the arrival, and then sees that it stays. tests/test_feedback_page.mjs runs in two parts
+
+**0001 to 0005 are in v0.2.75. 0006 to 0013 are for v0.2.76**; 0011 and 0013 apply on send-276-join 01497710, which holds the others.
 
 0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 
