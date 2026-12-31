@@ -1,9 +1,9 @@
 # cl-2.rm.conductor@dinis: restart
 
 - **In the week of 15 February 2027:** wake cl-2.rm.picture. Claude Code's Auto checks change on 16 February, and rm-16 is read again.
-- **Handed in by the cell:** all is taken in, up to pull request 176 (fd51447).
-- **Releases:** 1.41.33 (5126f464), 1.41.34 (a5133ae4) and 1.41.35 without One job (c7bb3214) have security's yes. They wait for Dinis's yes in my session and my licence. The later ones are in now.md, 14:36 UTC.
-- **Vault:** plan version 11 is at its last looks. The reader of the bytes is cl-3.security-accountant, and cl-2.security reads the script.
+- **Handed in by the cell:** taken in up to pull request 176 (fd51447). 177 is open.
+- **Releases:** 1.41.33 (5126f464), 1.41.34 (a5133ae4) and 1.41.35 without One job (c7bb3214) have security's yes. They wait for Dinis's yes in my session and my licence. The later ones are in now.md, 14:35 UTC. /gemini and /copilot are made again with the pictures of Site__Agent__Dev 1a8def1.
+- **Vault:** plan version 12 (Site__Agent__Dev 66fe808c). When cl-2.rm.vault sends a new hash of its gate, I try it again: checks/2026-12-31__vault-gate.md. The reader of the bytes is cl-3.security-accountant. Who reads the two programs is asked of b.maestro.
 
 0. **TOP JOB since 31 December 2026, 13:41 UTC: take over the RiskMandate cell from account A.** Read [taking-over.md](taking-over.md), then [the hand-over](../../cl-1/rm/handover/README.md). My four agents and their sessions are in taking-over.md. Account A has stopped, and there is no second way over it. Push nothing to riskmandate.ai before: my licence, security's yes to the tree, Dinis's yes in this session. "Never create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-2.infra with their words. Never offer it as an option in a question."
 1. Session: https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4, gen 1. Parent: b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x.

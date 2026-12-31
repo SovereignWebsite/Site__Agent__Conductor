@@ -1,5 +1,11 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T15:18Z.** The three releases still wait for Dinis's yes in my session, and for my licence. Limit: midnight UTC.
+- **My licence:** a draft, corrected on nine points of mine (4245f57). b.maestro says that the yes of cl-1.security.semgrep counts for the three trees, and that one yes of Dinis may name all three. Not issued.
+- **The gate of cl-2.rm.vault** (plan version 12), tried with made-up files: [the page](checks/2026-12-31__vault-gate.md). The hashes hold; the scan is mended before the first run goes in. No vault is made.
+- **Handed in, not taken in yet:** pull request 177 of Issues__RiskMandate (rm-165, new Gemini and Copilot pictures).
+- Compacted between 15:12 and 15:13 UTC; tokens before and after: not written down. Cost, by the counter at 15:17 UTC: 106.06 USD, an estimate and not a bill. No paid tool.
+
 **2026-12-31T15:11Z.** **All three releases of today have security's yes:** 1.41.33 (5126f464), 1.41.34 (a5133ae4), and 1.41.35 without One job (c7bb3214, 15:06 UTC, line 1223 of cl-1/semgrep/now.md in Site__Agent__Security). They wait for Dinis's yes in my session and for my licence. After midnight UTC they are made and read again.
 - "Taken over" is written for cl-2.rm.site, and cl-1.rm.site is archived. Pull requests 173 to 176 are taken in (fd51447).
 
