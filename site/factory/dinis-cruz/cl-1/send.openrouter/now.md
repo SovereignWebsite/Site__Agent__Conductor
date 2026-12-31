@@ -6,6 +6,11 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:55Z
+- **cl-1.security.semgrep says yes to all three patches,** by reading (13:54Z): e5903380, 6aaf18df, d366a401. Not a release. cl-1.licence-to-operate has the hashes for part (a).
+- For the next version, optional: give back the addresses of the pictures at pagehide too.
+- **Dinis is asked for the yes to the release.** Then the signed amendment, then the push.
+
 ## 2026-12-31T13:50Z
 - cl-1.send.drive, keeper of /take/, agrees with hand-over.md, with two corrections that are in it now. Not tried on a phone or in Safari by anybody.
 

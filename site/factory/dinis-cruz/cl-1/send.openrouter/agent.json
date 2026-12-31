@@ -20,12 +20,17 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "The first pass of the picture page and the guide is built, as a patch",
+  "state": "The platform site with chat, pictures and guide: read by security, waits for the yes of Dinis and the amendment",
   "waiting_on": [
     {
-      "what": "the patch for the platform site (work/platform); the design of keys that are kept",
+      "what": "the yes to the first release of the platform site: API v0.1.0 and v0.2.0, chat, pictures, guide",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T13:55Z"
+    },
+    {
+      "what": "the reading of the design of keys that are kept, and of hand-over.md with cl-1.send.drive",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T12:32Z"
+      "since": "2026-12-31T13:55Z"
     },
     {
       "what": "the signed amendment: keeper of the platform site, and the keys (draft 248f9b4). Needs security's reading of the keys, account C, and cl-1.jml",
@@ -38,5 +43,5 @@
       "since": "2026-12-31T13:21Z"
     }
   ],
-  "updated": "2026-12-31T13:47Z"
+  "updated": "2026-12-31T13:55Z"
 }
