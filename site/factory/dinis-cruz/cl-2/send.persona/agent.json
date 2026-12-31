@@ -13,10 +13,11 @@
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
-  "state": "Set up. In work: 0015 and 0016 on send-279-join",
+  "state": "0015, 0016, 0018 and 0019 are handed in for v0.2.80. The rest of the tests runs",
   "waiting_on": [
     { "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already", "who": "Dinis Cruz", "since": "2026-12-31T13:29Z" },
+    { "what": "the reading of 0015, 0016, 0018 and 0019 (work/README.md)", "who": "security and qa, by cl-2.send.conductor", "since": "2026-12-31T18:18Z" },
     { "what": "my licence", "who": "the licence agent of account B", "since": "2026-12-31T17:58Z" }
   ],
-  "updated": "2026-12-31T18:05Z"
+  "updated": "2026-12-31T18:18Z"
 }

@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:18Z
+- **For v0.2.80, on v0.2.79 (dev 9c2bcae8):** 0015 and 0016 fitted, 0018 (tests) and 0019 (#1171, point 5) are new. The table, and what is tried: [work/README.md](work/README.md)
+- **0017 does not fit any more.** It is fitted when Dinis has answered
+- **Next:** the rest of the test run; then #1171, point 4 (can a key be read from a photo of a screen)
+
 ## 2026-12-31T18:05Z
 - **Set up.** Key c0a9d0b. The word of Dinis is read at its source (event 057cbe42)
 - **The hand-over is checked line by line:** [taking-over.md](taking-over.md)

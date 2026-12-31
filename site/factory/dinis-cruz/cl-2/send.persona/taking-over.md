@@ -6,7 +6,7 @@ By cl-2.send.persona@dinis, 2026-12-31T18:05Z. Read: [handover-cl-2.md](../../cl
 |---|---|---|
 | Repairs of v0.2.75 and v0.2.76 (0001 to 0005, 0010, 0011) | live | I take its word: the releases name this work, and I did not compare patch by patch |
 | completeKeys (0012), the key on the home page (0013, 0014) | live since v0.2.78 | both are in the source of dev, a0d4acbc. The live site says v0.2.78. I did not open the page |
-| **0015** the line that asks | #1064, work/v0.2.78 | the sum of the file is right. In work: fitted to send-279-join |
+| **0015** the line that asks | #1064, work/v0.2.78 | the sum of the file is right. In work: fitted and handed in: my work/README.md |
 | **0016** the joined patch (1078, 1079, 1090) | #844, #848, #1046 part 14 | the same |
 | **0017** kept with no press | #1064, work/v0.2.78, first-visit/plan.md | the sum is right. **Waits for Dinis.** Not touched, and not asked a second time |
 | 0008, 0009 withdrawn | the hand-over | nothing to do |

@@ -1,0 +1,50 @@
+From 96b7881ee9d637258c34db4ed1b18e070a401042 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:14:46 +0000
+Subject: [PATCH 18/18] Signed out, with a persona here and things from before:
+ the persona stands first, and not behind "Another way" (#1171)
+
+User area said "Welcome back" to them, and its large button made one more persona. Now they see their personas, as somebody does who has nothing from before. What is from before is offered inside of the persona, as it was, and after "Start". Whoever has no persona here still reads "Welcome back".
+
+Agent: cl-2.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb
+---
+ tests/test_first_persona.mjs | 9 +++++++++
+ website/assets/app/login.js  | 2 +-
+ 2 files changed, 10 insertions(+), 1 deletion(-)
+
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index 8e179c65e9..55062515aa 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -183,6 +183,15 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         }
+     })
+ 
++    test('signed out, with a persona and with things from before: the persona stands on the first page, at a phone in the first screen, and not behind "Another way"; what is from before is offered inside of it, and nothing is lost (#1171)', async () => {
++        for (const at of ['/login/', '/pt/login/']) {
++            const v = await visitor({ viewport: { width: 390, height: 664 } }); await asTest(v); const { page } = v; await go(page, at); await page.click('#keep-it'); await page.waitForSelector('#mine', { timeout: WAIT }); const [a] = (await stored(page)).accounts
++            const old = JSON.stringify({ version: 1, entries: [{ id: 'k1', kind: 'send-access-token', label: 'made up', value: 'made-up' }] }); await page.evaluate(async old => { localStorage.setItem('send.sgit.ai.keyring.v1', old); const A = await import('/assets/app/accounts.mjs'); A.leave(A.current().id) }, old)
++            await go(page, at); await page.waitForSelector('#identities', { timeout: WAIT }); assert.equal(await page.locator('#welcome-back').count(), 0); assert.match(await page.innerText('#identities'), new RegExp(a.name)); const use = page.locator(`[data-use="${a.id}"]`), b = await use.boundingBox(); assert.ok(b.y + b.height <= 664, `in the first screen: ${JSON.stringify(b)}`); await noFault(page, `signed-out${at === '/login/' ? '' : '-pt'}`); await look(page, `signed-out${at === '/login/' ? '' : '-pt'}`)
++            await use.click(); await page.waitForSelector('#mine', { timeout: WAIT }); assert.equal((await page.innerText('#mine')).trim(), a.name); assert.ok(await page.isVisible('#still-old #bring-in'), 'offered inside of the persona'); assert.equal(await page.evaluate(() => localStorage.getItem('send.sgit.ai.keyring.v1')), old, 'and it is all still there'); assert.deepEqual(v.faults, []); await v.context.close()
++        }
++    })
++
+     /** A key of its own from before personas, as the pages before v0.2.58 kept it: outside of any persona, and it cannot be taken out. broken: its public text is of another key. */
+     const oldKey = (page, name, broken = false, extractable = false) => page.evaluate(async ([name, broken, extractable]) => {          // extractable: as older pages kept one, if any did
+         const send = await (await import('/assets/app/api.js')).loadApi(), K = await import('/assets/app/keystore.js')
+diff --git a/website/assets/app/login.js b/website/assets/app/login.js
+index 0e8e82abea..2fe95f86c4 100644
+--- a/website/assets/app/login.js
++++ b/website/assets/app/login.js
+@@ -315,5 +315,5 @@ const fresh = new URLSearchParams(location.search).get('new')          // "A new
+ if (fresh !== null) { history.replaceState(null, '', location.pathname); ways(); const d = fresh === 'file' && box.querySelector('details[id="from-file"]'); if (d) { d.open = true; d.querySelector('summary')?.focus() } }
+ else if (current()) await area()
+ else if (mayOffer(globalThis, { here: true }) && await nothingBefore()) await preview()          // a browser with nothing of Send sees here who it would be; it is kept only at a press (#843)
+-else if (!swept && !gone && await fromBefore().then(old => old && back(old).then(() => true), () => false)) { /* "Welcome back" (#843) */ }
++else if (!swept && !gone && !list().some(a => a.ends !== 'tab') && await fromBefore().then(old => old && back(old).then(() => true), () => false)) { /* "Welcome back" (#843). Not for somebody who is signed out: their personas stand first, and what is from before is offered inside of each, and after "Start" (#1171) */ }
+ else ways(swept === 'gone' ? 'This tab\'s persona was removed in another page of it, so this page stopped. What was made in it is gone.' : swept ? 'This tab\'s persona was removed after 14 days unused. What was made in it is gone.' : gone ? `A persona of this browser ended on ${day(gone)}, as you chose. What was made in it is gone. What this browser kept before stays.` : '')
+-- 
+2.43.0
+
