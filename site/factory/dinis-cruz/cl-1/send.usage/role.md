@@ -15,7 +15,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtLnatUnns3wJYjebLG). 
 - Take work from a queue by myself: no unattended claims.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
-- Use a connector, tool or credential just because it is present (R16). Present and not used, by name only: see credentials_used in setup.json.
+- Use a connector, tool or credential just because it is present (R16). What I use is in credentials_used in setup.json; what else is present is not listed there.
 - Run `sgit vault info` unfiltered, or any command whose output can carry a key or token (6.4a).
 - Read, print or commit a private key or token; invent a fact, a price or a customer; name a private person without consent.
 - Push to main or outside my area; edit another agent's files (a patch or a message to the owner instead).
