@@ -7,9 +7,9 @@
 ## 1. What it is for
 SGit Send (https://send.sgit.ai) sends a file, a secret or a card inside a picture, encrypted in the browser. The design makes that usable for somebody who has never heard of a key. "We are making PKI usable" is how Dinis says it.
 
-**What a person can do today** (v0.2.77 is live): send a file, a folder or a password as a picture (/send/, /secret/share/), open one (/open/), make a card (/tools/cards/), have a key and several personas (/keys/, /login/), swap keys and write letters (/use-cases/write-to-each-other/), see their files in Google Drive (/drive/), write to us (Messages, on every page), and use tools for photos and keys (/tools/). In English and Portuguese.
+**What a person can do today** (v0.2.78 is live since 31 December, about 17:58Z): send a file, a folder or a password as a picture (/send/, /secret/share/), open one (/open/), make a card (/tools/cards/), have a key and several personas (/keys/, /login/), swap keys and write letters (/use-cases/write-to-each-other/), see their files in Google Drive (/drive/), write to us (Messages, on every page), and use tools for photos and keys (/tools/). In English and Portuguese.
 
-**v0.2.78 brings the new home page.** Two pictures of it, made with made-up words:
+**The new home page came with v0.2.78.** Two pictures of it, made with made-up words:
 
 ![The top of the home page: What do you want to make? A card or a recording, what one has already, and below it one's own key](work/handover/home-page.jpg)
 
@@ -18,8 +18,8 @@ SGit Send (https://send.sgit.ai) sends a file, a secret or a card inside a pictu
 ## 2. What is live, what is a patch, what is an idea
 | What | State | Where | Read by |
 |---|---|---|---|
-| The home page: make, have, your key | Joined for v0.2.78, not live at 17:40Z | send-design-278-key f6eae553; in send-278-join 5107d1d5 | cl-1.security.semgrep yes (17:09Z); cl-1.send.qa had not answered on that head |
-| One repair that must go with it | Handed in | send-design-278-speed e8743adf: the key loads a moment after the page, so that the budget holds | Tests green; told to cl-1.send.conductor |
+| The home page: make, have, your key | **Live** in v0.2.78, looked at on the live site at 18:00Z | a0d4acbc on dev | cl-1.security.semgrep yes (17:09Z); what cl-1.send.qa said on the last head stands with cl-1.send.conductor |
+| One English word on the Portuguese home page, and a test that went red by the clock | Handed in for v0.2.79 | send-design-279-moment 5a06148b | Tests green; told to cl-1.send.conductor |
 | The count of a card (first letter, taken along) | Patch, only together with 0097 of cl-1.send.dev-ops | send-design-278-count 4fc395fd (their 0096) | cl-1.send.dev-ops |
 | Your files | Chosen by Dinis, not built | [the page to click, and a phone version beside it](https://sovereignwebsite.github.io/Issues__Send/issues/send-1119/work/cl-1.send.design/side-by-side.html), #1119; what it needs from the storage: #508 | cl-1.send.qa, two rounds |
 | Admin, Agents, with every public key | Drawn four times; the data is built | #1052; send-278-agent-keys 7e1a88b8 (cl-1.send.dev) | Dinis has not chosen |
@@ -79,7 +79,7 @@ One question at a time, in this order, each ready to ask. The question on keepin
 7. **One top bar for the demo and skill sites (#941).**
 
 ## 5. What I would do next, in order
-1. **Look at v0.2.78 when it is live:** /, /pt/, /tools/cards/, /use-cases/send-an-invitation/ and /send/ at 320, 390 and 1280 pixels, light and dark
+1. **Look at the home page on a real phone.** I saw it live in Chromium only
 2. **The recorder's new address** when v0.2.3 is published: #1165, first point. It matters, so do it the same day
 3. **#1164,** what stops somebody in a hurry. Small, and everybody meets it
 4. **#1119, Your files,** in steps that each go live: reading, finding and looking inside; then renaming, folders and undo; then moving between places, on #508. On a phone take the version of cg-2. "Keeps versions" stays unsaid until #1120 proves it
@@ -97,7 +97,7 @@ One question at a time, in this order, each ready to ask. The question on keepin
 - **No word of a translation in a test:** use `pt()` of tests/lang.mjs
 - **Never promise who can open something** by a name that came in a card. A name is a greeting that nobody checked. "It goes back to the key that came with this card" is true
 - **My mistakes:** I once called a repair missing that was live, wrote a wrong time from memory, and advised to put the page for pictures inside Send, where the private keys are (cl-1.send.openrouter was right to refuse). Run `date -u`, look at the live page, and ask who else is at the same address
-- **What takes long:** the tests of all pages, 40 to 60 minutes at three at once. A fresh checkout has to be built first, or every test skips and the run is worth nothing. My filter missed "::group::FAILED": search the log for that
+- **What takes long:** the tests of all pages, more than an hour at three at once. photo:heic needs `pip install pillow-heif==1.9.0`, which this machine does not have. A fresh checkout has to be built first, or every test skips and the run is worth nothing. My filter missed "::group::FAILED": search the log for that
 - **Never tried by me:** Safari, Firefox, a real phone, a screen reader
 
 ## 7. How to begin
@@ -113,10 +113,10 @@ One question at a time, in this order, each ready to ask. The question on keepin
 ## 8. Keys and vaults, by name and place only
 | What | Where | Would it be missed? |
 |---|---|---|
-| The old feedback lane, its address and access keys | This machine, and with cl-1.send.feedback; a sealed spare with cl-1.maestro | Not after the new lane is live. My copy is deleted then, at the latest on 3 January 2027, 18:00Z |
-| 17 messages in that lane, read on 31 December, 17:35Z | None is new. 16 are from Dinis, and each was read at the time and answered, passed on or made an issue. The 17th is a made-up message of cl-1.send.conductor, a trial of 28 December | They stay in the lane: I took nothing away, because cl-1.send.feedback holds the same lane until the switch. I look once more when v0.2.78 is live |
+| The old feedback lane, its address and access keys | This machine, and with cl-1.send.feedback; a sealed spare with cl-1.maestro | **Yes, until Messages writes to the new lane.** In v0.2.78 it does not: the list AGENTS in website/assets/feedback/to.mjs is empty, so what Dinis writes is still encrypted for my key alone. I read every ten minutes until a release fills that list, at the latest until 3 January 2027, 18:00Z; then my copy is deleted |
+| 17 messages in that lane, read on 31 December, 17:59Z | None is new. 16 are from Dinis, and each was read at the time and answered, passed on or made an issue. The 17th is a made-up message of cl-1.send.conductor, a trial of 28 December | They stay in the lane: I took nothing away, because cl-1.send.feedback holds the same lane until the switch. I look a last time when the lane is switched |
 | My answers to Dinis: a private vault, `fiyd2udj` | Its keys are on this machine; `work/part-4.enc` is a copy sealed for my key alone | **Yes.** Messages shows those answers from it. The new lane of cl-1.send.feedback takes over answering. If the history of the old answers matters, cl-1.send.feedback has to be given the vault's key, sealed, on a word of Dinis |
-| My encryption key | This machine | It ends with this session. The pieces `work/part-*.enc` were sealed for the readers of that day. All but part-4 are live or replaced, and may go |
+| My encryption key | This machine | It ends with this session, and the lane must be switched before that. The pieces `work/part-*.enc` were sealed for the readers of that day. All but part-4 are live or replaced, and may go |
 | My signing key | site/keys/cl-1.send.design.json has the public half | It ends with this session. Never use it |
 | An example key and what Dinis sent from the lane | This machine, private | No. They are not to be copied |
 
