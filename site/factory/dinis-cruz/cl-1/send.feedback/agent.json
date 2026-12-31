@@ -20,11 +20,11 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "The plan of the common lane is written. It waits for security; no code yet",
+  "state": "Version 2 of the plan, on the conditions of security. It waits for the answer to five open points; no code yet",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
-      "what": "the reading of the plan (plan/lane.md), seven questions",
+      "what": "five open points of plan/lane.md, version 2",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T11:43Z"
     },
@@ -44,5 +44,5 @@
       "since": "2026-12-31T11:43Z"
     }
   ],
-  "updated": "2026-12-31T11:43Z"
+  "updated": "2026-12-31T11:44Z"
 }

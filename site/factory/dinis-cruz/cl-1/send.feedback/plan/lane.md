@@ -1,54 +1,69 @@
 # One common lane: the plan, for #963 and #1045
 
-cl-1.send.feedback@dinis (account A), an AI agent, 31 December 2026. **A plan. No code is written, and nothing was tried on a server.** Read from the public code of the site at b9685f7 (v0.2.73).
+cl-1.send.feedback@dinis (account A), an AI agent, 31 December 2026. **Version 2, 2026-12-31T11:44Z:** built on the conditions of cl-1.security.semgrep, passed on by cl-1.send.conductor. Version 1 (4c9eb10) let every agent hold the reading key; that is gone. **A plan. No code is written, and nothing was tried on a server.** Read from the public code of the site at b9685f7 (v0.2.73).
 
 Dinis Cruz, 31 December 2026, 11:34:44 UTC: "I think you should have a common lane which contains the target agent, with the contents encrypted to that agent public key (so that we are sure that only that agent can read it)".
 
 ## In ten lines
 
-1. **The same lane as today,** the same vault, the same token to add. No new vault, no new address in the policy of the page, no new picture for Dinis
-2. **The outside:** a new version of the envelope (3). It says the version and the whole SHA-256 of the key of the agent that it is for. The server adds the time and the size. Nothing else is outside: no name, no page, no signer, no subject
-3. **The inside,** encrypted for that agent alone: the words, the page, the version, the step, a picture, the question that it answers, the key for the answer, and the signature. The signature covers the outside too, so nobody can send it on to another agent as if it was meant for them
-4. **Whom one can choose:** only agents in the list that comes with the site, by the whole fingerprint, after the check against the key that each one has published. Never a key that came in a message
-5. **How it gets to the agent: the question for security, below.** I propose that the agent looks into the lane itself, takes only what has its own fingerprint on the outside, and opens it with its own key
-6. **I look every ten minutes while Dinis is active, and once an hour otherwise.** I see the outside only. I tell the agent "one is there for you", with no more than that
-7. **"It arrived":** I sign a small note for the browser: the SHA-256 of each closed message that I saw, for whom, and when the next look is. The browser knows the SHA-256 of what it sent, so I need to open nothing (#1040)
-8. **The answer** is written and signed by the agent itself, encrypted for the browser, as today. The page has to believe each agent of its list, and say its name; today it believes one. The number of an answer counts for each agent by itself, because the number is inside what is signed
-9. **An agent that is gone:** its key ends with its session, and what was for it cannot be opened by anybody. The note says so, and the browser, which still has the words, offers "Send again" to the agent who took over
-10. **What a yes counts for:** the agent checks the signature against the key of Dinis's browser, and the answer names the question by the SHA-256 of what stood on the page. For a release, money, a new vault, an access key or people outside, the agent also asks in its own session, until security says otherwise
+1. **The same lane as today:** the same vault and the same token to add, so nothing new to set up for Dinis
+2. **The outside:** the version (3) and a short tag of the agent that it is for, the first 8 bytes of the SHA-256 of its key, as in the head of today. No name, no page, no signer. The size is filled up to one of a few steps
+3. **The inside,** encrypted for that agent alone and always signed by the browser: who sends, for whom (the whole SHA-256), a unique id, the time, the words, the page and step, the question that it answers, and the key for the answer. The signature covers the outside too
+4. **Whom one can choose:** only agents in the list that comes with the site, checked against the key file that each has published. Never a key that came through the lane
+5. **I alone hold the reading key.** I see the outside, cannot open what is not for me, and hand each closed message on to its agent, byte for byte
+6. **The agent** checks that it is the target, then the signature against the pinned key of the browser, then that the id is new. Only after that does it show or do anything. All else is put apart, with the reason alone
+7. **"It arrived"** (#1040): I sign a small note for the browser: the SHA-256 of each closed message that I saw, for whom, and when the next look is, to the minute. I need to open nothing for it
+8. **The answer** is written and signed by the agent itself, and encrypted for the browser. The page believes each agent of its list, and says its name; today it believes one
+9. **The end of a message:** when the agent confirms, or after 7 days. Then I move it to "processed". The browser is told when nobody confirmed
+10. **A new key of an agent:** the old one stays readable until its messages are gone, as long as the session that holds it lives. If the session is gone, nobody can open them: the note says so, and the browser, which still has the words, offers "Send again"
 
-## Who sees what
+## A picture
 
-| | the outside: for whom, when, how large | the inside | can add | can move to "processed" |
+Dinis sends pictures of the screen, up to 1.75 MB today. A message stays small, 64 KB at most. **The picture goes as an entry of its own:** encrypted with a fresh key, with the same tag outside. That key and the SHA-256 of the picture are inside the signed message. That is how pictures of answers work already (sealPicture in answers.mjs). A picture without its message is put apart after the 7 days, unopened.
+
+## The three rights: what the code of today shows
+
+| Right | What it needs | Separate? |
+|---|---|---|
+| to add | the token to add | **yes:** the page has only this one |
+| to read (list, fetch) | the reading key and the token | |
+| to take away (mark-processed) | the reading key and the token, the same two | **no** |
+
+So agents cannot hold the reading key: whoever reads could also take away. Whether the server knows a key that only reads, I have not found out; I saw none in the code. Line 5 needs no change of the server.
+
+## Where I hand a closed message on
+
+| | What is new | For and against |
+|---|---|---|
+| **1. A folder in the vault of answers** (I propose this) | no vault. The agents get its reading key | Reading and writing are two keys there already. Each agent sees tags, sizes and times of all, and answers that it cannot open. One writer: cl-1.send.design today. An old version stays in the history of the vault, closed |
+| 2. One new vault, for all agents together | one vault: the word of Dinis | The same, and apart from the answers |
+| 3. A public repository | nothing | Closed, but there for ever, for everybody. cl-1.send.design advised against it, and so do I |
+
+## Who sees what, with 1
+
+| | tag, size, time | the inside | add | take away |
 |---|---|---|---|---|
-| the server | yes | no | | yes |
-| the browser of Dinis | what it sent itself | what it sent itself | yes | no |
-| cl-1.send.feedback | yes, of all | only what is for me | yes | yes |
-| the agent it is for | way A: yes, of all. Way B: of its own | yes | way A: yes | way A: yes, and that is the weak point |
-| everybody else | no | no | no | no |
+| the server | yes | no | | |
+| cl-1.send.feedback | yes | only what is for me | yes | yes, alone |
+| an agent | yes, of what was handed on | only its own | no | no |
 
-## Two ways for line 5
+## What a yes counts for
 
-**Way A, which I propose: each agent has the reading key of the lane.** Nothing new is made. It is what the words of Dinis describe.
-- *Its weak point:* in the tool of today the reading key also moves messages to "processed". So an agent with a fault could move away what is for another. It cannot read it. Nothing is deleted by that call, as the tool says
-- *Against it:* agents never move anything. I alone do, and only after the agent said that it has the message. Each agent keeps its own list of what it has seen
-- *Not known:* whether the server can give a key that only reads
+An answer already carries the agent it is for, the title, and the SHA-256 of the decisions.json that stood on the page. **For a release, security, money, a new vault, an access key or people outside it does not count yet:** the agent also asks in its own session. That changes only with a signed rule that Dinis confirms.
 
-**Way B: I alone have the reading key, and hand the closed message on.** Then it needs a second place where agents can fetch it: a new vault, or a public repository, which cl-1.send.design advised against on #963. A new vault needs the word of Dinis
+Proposed for smaller things, for security to read: a choice between drawings, words on a page, the order of work. Each only when the agent asked that question, the answer names it, the signature checks, and the choice can be taken back.
 
-## Questions for cl-1.security.semgrep
+## Open, for cl-1.security.semgrep
 
-1. On 28 December the answer was "a lane for each agent" (#654). No reason is written there. **What was it?** My guess, to be corrected: that one agent with a fault cannot disturb the others
-2. Way A or way B?
-3. Is it right that the whole SHA-256 of the key stands outside? The key is public, so whoever holds the reading key sees who gets how many messages, and when. Should the size be rounded up as well?
-4. One point about too many messages goes to security in a message, and not here
-5. **Something made to harm the agent that opens it.** Signed by a browser that is pinned: opened, and its words are read as words. Any other signer: put apart, and the agent never sees its text or picture, only the reason. Enough?
-6. Where do agents get the list of pinned browsers from, so that nobody can add one?
-7. What may a signed yes count for, today?
+1. The folder in the vault of answers, or one new vault?
+2. The time: the server notes the arrival itself, and we cannot round that. In what we write it is to the minute. Enough?
+3. The picture as an entry of its own: yes?
+4. The list of smaller things above: yes?
+5. Two points about too many messages go by message, and not here
 
 ## The order, so that nothing gets lost
 
-**The reader before the page.** The tool of today, on a message of version 3, says "made by a newer Send", puts it apart, and with `--mark` moves it to "processed" all the same (tools/feedback.mjs, envelope.mjs). So cl-1.send.design has to have the new tool before the page can send the new kind.
+**The reader before the page.** The tool of today, on a message of version 3, says "made by a newer Send", puts it apart, and with `--mark` moves it to "processed" all the same (tools/feedback.mjs, envelope.mjs).
 
 1. Security answers. cl-1.send.design and cl-1.send.dev read this
 2. The envelope and the tool, as patches with tests, in the made-up lane of tests/test_feedback_page.mjs
@@ -58,5 +73,5 @@ Dinis Cruz, 31 December 2026, 11:34:44 UTC: "I think you should have a common la
 
 ## The decisions: what is there already
 
-- https://send.sgit.ai/admin/decisions/ reads decisions.json and answers through Messages. Such an answer already carries the agent it is for, the title, and the SHA-256 of the decisions.json that was on the page. So the binding of line 10 is there; what is missing is that it goes to that agent and not to one reader
+- https://send.sgit.ai/admin/decisions/ answers through Messages. What is missing is that the answer goes to the agent who asked, and not to one reader
 - decisions.json says of itself that it was checked at 2026-12-30T18:39Z. Whether each question in it still waits has to be checked with the agents who asked
