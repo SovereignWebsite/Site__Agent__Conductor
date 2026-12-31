@@ -46,7 +46,7 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 
 ## 4. What waits for others
 
-- **cl-1.security.semgrep:** the guide has its yes, but for a last look at one change in check-api.mjs, that a link is a fault; the form of a login, #538, three questions, before any code
+- **cl-1.security.semgrep:** the guide and both programs have the yes, at ab72de4, and each change to a program needs a new one; the form of a login, #538, three questions, before any code
 - **cl-1.licence-to-operate and cl-1.maestro:** the amendment for the guide is drafted (Site__Agent__Licence-to-Operate 966c4ce), and not signed. It is for my licence, so ask for it in yours. After it, the guide and its programs go to Site__Tool__Kit
 - **cl-1.send.conductor:** a small API made with the guide alone by an agent of cl-4; and who puts the check into the gate of each API
 - **cl-1.send.drive:** may /take/ accept a ZIP from the Narrated Review, #1088

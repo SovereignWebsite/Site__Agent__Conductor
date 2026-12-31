@@ -39,7 +39,7 @@
             "since": "2026-12-31T12:34Z"
         },
         {
-            "what": "the form of a login (#538); and the guide for APIs (#1067), section 5 and the rows on keys, with its two programs",
+            "what": "the form of a login (#538)",
             "who": "cl-1.security.semgrep@dinis",
             "since": "2026-12-31T13:07Z"
         },
@@ -54,7 +54,7 @@
             "since": "2026-12-31T13:43Z"
         }
     ],
-    "updated": "2026-12-31T13:43Z",
+    "updated": "2026-12-31T13:55Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {
