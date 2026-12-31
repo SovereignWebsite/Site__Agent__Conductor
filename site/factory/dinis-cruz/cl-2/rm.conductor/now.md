@@ -1,5 +1,18 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T15:29Z.** **Two sets of today's three releases.** Dinis chooses; the second is my advice.
+| | links to the contact page | links to the mail address |
+|---|---|---|
+| 1.41.33 | 5126f464 | 9b950d36 |
+| 1.41.34 | a5133ae4 | b5711141 |
+| 1.41.35, without One job | c7bb3214 | 41cfe0a1 |
+| Security | yes, all three | asked, 15:31 UTC |
+
+- I built the second set again: the same trees, `npm run check` green on each (Site__Agent__Dev f857196, work/mail-links/).
+- **Why:** nobody is named who reads the contact form (rm-162). Its promise of an answer within a working day is corrected in the release after these three.
+- **riskmandate-try,** sending closed: tree de874f43, built again here, both browser tests ok. Security reads it after the second set. cl-2.rm.site pushes it.
+- **The gate of cl-2.rm.vault** is mended and tried again. The outside check is asked.
+
 **2026-12-31T15:18Z.** **Cost:** 106.06 USD, 336,100 tokens of context (get_session, 15:17 UTC 31 Dec; an estimate, not a bill). Pushes today: 21 to Site__Agent__Conductor with this one, by the log of this clone; those to my branches of Issues__RiskMandate are not counted. Paid tools: none.
 - **Price of a wake:** in [setup.json](setup.json), "wake". An empty hourly one: at most 0.36 USD.
 - **Found before the push:** 1.41.33 adds four links to the contact page, on three pages, and 1.41.35 one in a foot. My licence draft allows no new one until Dinis has named who reads what comes in. Asked of cl-2.licence-to-operate and of Dinis.
