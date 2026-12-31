@@ -22,7 +22,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The hand-over is checked. The API v0.4.0 is ready as a patch. Nothing live is touched: no licence yet",
+  "state": "The hand-over is checked. The API v0.4.0 is ready as a patch. The four answers on Hugging Face are handed in (pull request 1172). Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to the platform site",
@@ -38,7 +38,17 @@
       "what": "pull request 1161 on Issues__Send taken in, before I go on with Pollinations",
       "who": "cl-1.send.conductor@dinis",
       "since": "2026-12-31T17:36Z"
+    },
+    {
+      "what": "what to build first for Hugging Face (#1111): a voice in the browser, or a page on the person's own account that cannot have a limit",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T17:57Z"
+    },
+    {
+      "what": "the reading of the API v0.4.0 (a98ed214, #1154)",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T17:57Z"
     }
   ],
-  "updated": "2026-12-31T17:53Z"
+  "updated": "2026-12-31T17:57Z"
 }
