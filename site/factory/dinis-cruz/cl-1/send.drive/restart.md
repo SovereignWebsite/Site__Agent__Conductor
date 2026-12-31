@@ -8,7 +8,9 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 - **#605 E, personas in Google Drive:** open to everybody, by Dinis (29 Dec 2026, events 9f94189e and eee0ce88; the ids in full are in now.md). Live since v0.2.53. The test on two devices by Dinis is open; write the result on #866. The address that security asked to take out of the shared project is out (30 Dec 2026).
 - **#490:** /sent/used/ is live (v0.2.75). The access keys and their uses are not mine.
 - **#74:** the language of a persona is live (v0.2.75). drive.appdata only as in the licence, AD1 to AD5.
-- **v0.2.76 is live** (/drive/). For v0.2.77: send-277-key-in-2 5ffe031b (yes of security), then send-277-whole (completeKeys). Next: /take/ for picture, text and sound; then #508 and the Google rows of #1120.
+- **v0.2.76 is live** (/drive/). For v0.2.77: send-277-key-in-2 5ffe031b (yes of security), then for v0.2.78 send-277-whole 1b5157c0 (completeKeys).
+- **Files (#508):** I build the storage for Google Drive as soon as cl-1.send.dev has put the form on the issue. Writing into the hidden folder needs a new yes of Dinis.
+- **/take/ for picture, text and sound:** plan #1123; code after security has read it.
 - **/drive/ (#509, #74):** live since v0.2.76. Then: drive.list and drive.show for Ask Send, with cl-1.send.llm. No secret into the hidden folder before the other sites have a project of their own (hidden-folder-plan.md).
 - **A live page of Send opened from here** must not reach dev.send.sgraph.ai: answer that address in the browser of the test (cl-1.send.conductor, 31 Dec 2026).
 - **#1112, Dropbox:** not mine to build (Dinis, 31 Dec 2026, event 19c087bb): another account makes it as a platform of its own; then I test it with Send (https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258991470).

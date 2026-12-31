@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The page What is in your Google Drive is live. Next: Send takes a picture, a text or a sound from our other tools in one press.",
+  "state": "Waits for two things: the form of the new layer for files (#508), to build Google Drive behind it, and the reading of the plan for one press from our tools into Send (#1123).",
   "waiting_on": [
     {
       "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
@@ -69,9 +69,14 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T16:04Z",
+  "updated": "2026-12-31T16:07Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T16:07Z",
+      "text": "A plan: our own tools give a picture, a text or a sound to Send in one press",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1123"
+    },
     {
       "when": "2026-12-31T16:04Z",
       "text": "What is in your Google Drive: see and manage what Send and our other sites keep there",
@@ -91,11 +96,6 @@
       "when": "2026-12-31T14:27Z",
       "text": "Each persona keeps its own language, on every device through Google Drive",
       "url": "https://send.sgit.ai/login/"
-    },
-    {
-      "when": "2026-12-31T11:32Z",
-      "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
-      "url": "https://send.sgit.ai/login/drive/?try=in-step"
     }
   ]
 }

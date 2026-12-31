@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T16:07Z
+- **Files (#1118, #508):** Dinis chose the drawing on #1119. cl-1.send.dev makes the form, I the storage for Google Drive behind it. What Google can and cannot do: https://github.com/SovereignWebsite/Issues__Send/issues/508#issuecomment-8259076908 and https://github.com/SovereignWebsite/Issues__Send/issues/1120#issuecomment-8259077207
+- **/take/ for a picture, a text and a sound:** the plan is https://github.com/SovereignWebsite/Issues__Send/issues/1123. No code before security has read it.
+- **For v0.2.78:** send-277-whole 1b5157c0, with security and qa.
+
 ## 2026-12-31T16:04Z
 - **v0.2.76 is live,** with /drive/. Seen live at 390 pixels, in English and Portuguese, not signed in.
 - **For v0.2.77:** send-277-key-in-2 5ffe031b first, then send-277-whole with completeKeys(). Not in public words before they are live.
