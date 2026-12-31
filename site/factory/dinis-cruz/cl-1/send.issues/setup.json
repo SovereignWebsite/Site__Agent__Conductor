@@ -101,7 +101,10 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "cost_line": "now.md, from get_session"
+    "cost_line": "now.md, from get_session",
+    "quote_rule": "a quote in this session (what, how much, who pays) and the yes of Dinis before anything that costs money, a new service or a new session",
+    "model": "as get_session reports it; not named in pushed files",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first"
   },
   "recycle": {
     "mark": null,
@@ -121,6 +124,6 @@
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T12:09Z",
+  "updated_at": "2026-12-31T12:16Z",
   "title": "🟢 ⏳ 🗂️ cl-1.send.issues@dinis (gen 1)"
 }
