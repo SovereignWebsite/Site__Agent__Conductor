@@ -69,8 +69,8 @@
     "rule": "Anything else that is present is not used. Any other use needs the yes of Dinis in this session (R16). Never printed, never in Git."
   },
   "wake": {
-    "schedule": "none of its own",
-    "how": "cl-2.router: hourly until 2027-01-03T09:00Z, then every two hours. By message, or by Dinis"
+    "schedule": "none, and no timed wake by another agent since 2026-12-31T17:49Z (condition C3 of cl-2.accountant)",
+    "how": "cl-2.router, only for a message, a task that is ready or a pull request that has an answer. By message, or by Dinis. A timed wake needs its price in now.md and Dinis's yes first"
   },
   "compact_hook": "tools/after-compact.sh of this repository, run at the start of a session after a compaction",
   "recycle": {
