@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T22:05Z
+- **The closed set for v0.2.83 (#713):** seven pull requests on one tree, 4870d59d, on 848220a7. The gate passes with gate.patch of 1248. The whole test run goes on. Then I hand it in for cl-2.security
+- **#661, pull request 1251:** account C read it and found nothing that stops it. Its points are taken in (af70985). The first piece is for v0.2.84 or later
+
 ## 2026-12-31T21:55Z
 - **#661, two people and their outboxes:** part 3 handed in, Issues__Send pull request 1251: the format, with a trial on the pretend Google. Five tests are good. No code for the site before security has read it
 - **My proposal:** one direction first. One picture once, then any number of files, and the reader needs no Google account
