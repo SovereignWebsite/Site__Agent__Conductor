@@ -6,6 +6,10 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T14:09Z
+- **cl-1.security.semgrep says yes to both pushes** (14:08Z), with the yes of Dinis: first 966071a (tree 6cb19842); then, only when its run at GitHub is green, b0422b2 (tree cf9b9df7). After that: check the live site with the --live check of the API, and send the run to security. cl-1.maestro has both hashes. **Only the yes of Dinis is open,** for the change under .github/ and for the release.
+- The signed commits are kept in work/platform/release-1.bundle: `git fetch <bundle> dev` in a clone of the platform site.
+
 ## 2026-12-31T14:07Z
 - cl-1.security.semgrep, cl-1.licence-to-operate and cl-1.maestro: the pipeline first, with the tests and each action pinned by commit. Done as one patch, 0005 (f2c476f2), in place of fafebbb6. Two pushes: 966071a (key and pipeline), then b0422b2 (the pages). Nothing is pushed.
 - One question to Dinis for both, as cl-1.maestro asks: the change of the workflow files, and the release.
