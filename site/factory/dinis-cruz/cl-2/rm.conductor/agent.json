@@ -67,6 +67,6 @@
   "cl-2.rm.vault@dinis",
   "cl-2.rm.evidence@dinis"
  ],
- "wake": "cl-2.router every hour until 2027-01-03T09:00Z, then every two hours. Work goes on between wakes while there are tasks. No scheduled task of its own.",
+ "wake": "cl-2.router every hour until 2027-01-03T09:00Z, then only when there is a message or a task for it. Work goes on between wakes while there are tasks. No scheduled task of its own.",
  "updated": "2026-12-31T15:18Z"
 }
