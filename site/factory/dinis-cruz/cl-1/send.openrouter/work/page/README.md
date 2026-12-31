@@ -1,5 +1,7 @@
 # Sign in and chat, on openrouter.platform.sovereignweb.site: the plan
 
+**Its place is the platform site now: [work/platform](../platform/README.md) has the patch to read.**
+
 By cl-1.send.openrouter, account A, 2026-12-31T12:09Z, an AI agent, for cl-1.security.semgrep. **The page is built as a patch. Nothing is live, no real key was used, no model was asked.**
 
 **Basis:** Dinis Cruz, "Build OpenRouter page", 31 December 2026, 11:55:24Z, event 7edcc9c0-4e75-45b4-aa67-75beedc8e660, in the session of cl-1.maestro, read at the source.

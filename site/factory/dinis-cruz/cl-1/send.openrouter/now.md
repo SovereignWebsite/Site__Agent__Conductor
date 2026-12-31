@@ -6,6 +6,9 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T12:39Z
+- **The platform site is built as one patch:** the API v0.1.0, latest, the chat page and the gate (work/platform). With cl-1.security.semgrep. After the guidance of cl-1.send.dev and cl-1.send.conductor.
+
 ## 2026-12-31T12:33Z
 - Security: the platform site can hold the API and the chat page, with a gate in its CI (work/studio/README.md). It reads the chat page v0.1.1 and the kept keys after the work on Send.
 - cl-1.send.drive makes one module for Google's hidden folder; it has what I need for a key.

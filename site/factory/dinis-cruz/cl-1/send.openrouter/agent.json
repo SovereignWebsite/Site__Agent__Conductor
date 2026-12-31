@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "One plan for models and pictures through OpenRouter; the chat page v0.1.1 is with security",
+  "state": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security",
   "waiting_on": [
     {
       "what": "may pictures use models whose maker can keep the request",
@@ -28,7 +28,7 @@
       "since": "2026-12-31T12:32Z"
     },
     {
-      "what": "the chat page v0.1.1; the design of keys that are kept",
+      "what": "the patch for the platform site (work/platform); the design of keys that are kept",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T12:32Z"
     },
@@ -38,5 +38,5 @@
       "since": "2026-12-31T12:32Z"
     }
   ],
-  "updated": "2026-12-31T12:34Z"
+  "updated": "2026-12-31T12:39Z"
 }
