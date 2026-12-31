@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
+Cost (get_session, 19:57Z on 31 December 2026): 13.89 USD, which it calls an estimate and not a bill; 335,511 of 400,000 tokens in the context. Pushes today: 10 (9 here with this one, 1 in Issues__Send). Paid tools: none. Sessions started: none.
 
 ## 2026-12-31T19:25Z
 - **#1108:** the counts for a recording are handed in for review, pull request 1213 of Issues__Send. It waits for the receiving side and for security

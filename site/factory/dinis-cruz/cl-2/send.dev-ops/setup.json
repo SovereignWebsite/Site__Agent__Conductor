@@ -16,7 +16,7 @@
     "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
     "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names dev-ops"
   },
-  "lane": "How SGit Send is tested, built and put live: the workflows, the tests and their list, one command on one's own machine, the numbers; how fast its pages are; how one sees what went wrong; which steps are counted (#1108). Not: the pages and their code, security's reading, what goes into a version.",
+  "lane": "Tests, build, speed of the pages",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.dev-ops/", "access": "push (session source)", "key_commit": "3bf0282c2" },
@@ -27,11 +27,13 @@
   ],
   "key": { "file": "site/keys/cl-2.send.dev-ops.json", "commit": "3bf0282c2", "signing_fingerprint": "sha256:87fb807ad775155d", "note": "A session key: it ends with this session." },
   "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
-  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid, a new service or a new runner", "cost_line": "now.md" },
+  "credentials_used": ["GitHub, by the git and gh of the session", "the signing key and the encryption key of this agent"],
+  "secrets_incidents": [],
+  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "model": "read from get_session, not named here", "paid_run": "Any paid or metered service that is present is a paid run: quoted first, and used only with the yes of Dinis in this session", "quote_rule": "a quote here and the yes of Dinis before anything paid, a new service or a new runner", "cost_line": "now.md" },
   "licence": null,
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
   "title_pattern": "<health> <activity> ⚙️ cl-2.send.dev-ops@dinis (gen <N>): <state>",
-  "updated_at": "2026-12-31T18:04Z"
+  "updated_at": "2026-12-31T19:59Z"
 }
