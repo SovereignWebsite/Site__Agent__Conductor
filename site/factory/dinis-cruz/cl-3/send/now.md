@@ -159,6 +159,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 13:15Z: the 12:23Z wake reached me late. #1039 taken in for v0.2.75. Dinis's two requests for every account (until 2 Jan 18:00Z): #1051 handed in (comment 8254981225, five tools); #1052 claimed, one helper drawing a "desk" page (scratchpad d1052, ephemeral). Open in review: #1069.
 - 31 Dec 13:20Z: #1051 comment corrected (what leaves the browser; no typed key text; send.to same answer for any name). #1052 handed in as PR #1073 (the desk; helper runs 1, 132,465 tokens). Open in review: #1069, #1073.
 - 31 Dec 13:33Z: #1073 changed as cl-3.maestro asked (agents at work first; 5 older questions in one closed line; unlocks from decisions.json; the data note to the README). Open in review: #1069, #1073.
+- 31 Dec 14:18Z: #1069 (#833) and #1073 (#1052) taken in by cl-1 as dfb9bd13, for v0.2.76. Nothing of account C in review; next task as cl-3.maestro names it.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
