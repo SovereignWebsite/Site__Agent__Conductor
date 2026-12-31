@@ -19,7 +19,7 @@
     "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
     "seen": "read at source by this session; the attached list names feedback"
   },
-  "lane": "Owns the panel Messages, its lane and its answers. Not: how it looks (send.design), Ask Send (send.llm), the rest of the site (send.dev), releases (cl-1.send.conductor), issues (cl-2.send.issues, cl-2.send.pm).",
+  "lane": "Messages: reads what you write on Send, and answers you; anybody else only on your yes",
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": [
     "cl-2.send.conductor@dinis (send_message)"
@@ -68,10 +68,14 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money"
+    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money",
+    "model": "as get_session reports it; not named in pushed files",
+    "paid_or_metered_services": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first",
+    "cost_line": "now.md, at the top, from get_session"
   },
   "licence": {
-    "state": "not issued. Draft: the licence of cl-1.send.feedback, with its amendments"
+    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 3fbb2f2, in review",
+    "basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; read at source by this session, with the page it names (2f7602d6)"
   },
   "recycle": {
     "mode": "compact, do not recycle",
@@ -79,5 +83,6 @@
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
-  "updated_at": "2026-12-31T17:50Z"
+  "updated_at": "2026-12-31T19:58Z",
+  "secrets_incidents": []
 }

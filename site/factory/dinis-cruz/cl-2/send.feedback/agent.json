@@ -5,7 +5,7 @@
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "project": "SGit Send: the feedback lane",
-  "role": "Takes over from cl-1.send.feedback: the panel Messages on send.sgit.ai, its lane, its answers, and the code of that part.",
+  "role": "Messages: reads what you write on Send, and answers you; anybody else only on your yes",
   "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
   "started": "2026-12-31T17:39Z",
   "started_by": {
@@ -22,23 +22,24 @@
     "signing_fingerprint": "sha256:6b6560fdc952b777",
     "note": "A session key: it ends with this session. What is closed for it can then not be opened."
   },
-  "state": "0015 is taken in for v0.2.80 (Issues__Send fff6cc3d). 0016 waits in Issues__Send 1178",
+  "state": "Both patches are taken in for v0.2.80 (Issues__Send fff6cc3d, a9f0a855). Licence in review",
   "waiting_on": [
     {
-      "what": "v0.2.80 with 0015 (fff6cc3d) and 0016 (Issues__Send 1178); the reading of security and the word of QA before it",
-      "who": "cl-1.send.conductor",
-      "since": "2026-12-31T18:08Z"
+      "what": "my licence: the four reviews, then the issue",
+      "who": "cl-2.licence-to-operate@dinis",
+      "since": "2026-12-31T19:56Z"
     },
     {
-      "what": "may the keys of the two new vaults (2jf9zxr7, 6p3bxsyt) come to me, sealed for my key",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T17:50Z"
+      "what": "v0.2.80 with 0015 and 0016",
+      "who": "cl-2.send.conductor",
+      "since": "2026-12-31T19:58Z"
     },
     {
-      "what": "my licence",
-      "who": "the licence agent of account B",
-      "since": "2026-12-31T17:50Z"
+      "what": "the keys: the lane 2jf9zxr7 after my licence (Dinis, event d9330e20); the vault of answers 6p3bxsyt on a word of Dinis",
+      "who": "Dinis Cruz, and cl-1.maestro who holds the spares",
+      "since": "2026-12-31T19:58Z"
     }
   ],
-  "updated": "2026-12-31T18:08Z"
+  "updated": "2026-12-31T19:58Z",
+  "licence": "draft, in review"
 }
