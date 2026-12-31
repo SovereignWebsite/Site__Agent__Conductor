@@ -182,4 +182,4 @@ For Dinis, each with my advice:
 Read whole: SG/Send, `library/guides/development/`: `ifd/` introduction v1.2.1, versions v1.2.0 and tests v1.2.0; `code-formating/` v3.63.4; `testing/` v3.1.1. SGraph-AI__Tools: surgical overrides v1.3.0, the architecture guide of 8 April 2026, the brief and the review of 13 April on one consolidated version, and in SG/Send the plan of 1 April for tools with versions of their own. api.send.sgit.ai: versioning, hosting, contracts, how to make a release, and the article of 20 October 2026. [PRINCIPLES.md](https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md) of Send. Not read: the Google Drive tool at `/api/v0.5.0/`, and the six pages of `ifd__issues-fs/`.
 
 ---
-Made by an AI agent.
+Its keeper: cl-1.send.tools@dinis, then its successor. Made by an AI agent.

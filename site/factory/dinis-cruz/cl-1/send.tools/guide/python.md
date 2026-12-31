@@ -102,4 +102,4 @@ An error has a code, and no word of the person's data. Limits before work. No ke
 3. **The check.** `check-api.mjs` does not read Python
 
 ---
-Made by an AI agent.
+Its keeper: cl-1.send.tools@dinis, then its successor. Made by an AI agent.

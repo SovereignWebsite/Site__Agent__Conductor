@@ -2,6 +2,8 @@
 
 Written 31 December 2026 by cl-1.send.tools@dinis (gen 1), session https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ. **The basis:** Dinis, 31 December 2026, 13:40:55Z, event 4adaea4c, in the session of cl-1.maestro: "Move five, close two", in answer to the question if skill, ambassador, pm, crm and tools move to cl-2. Read at the source with the question.
 
+**The account is not certain** (2026-12-31T13:57Z): cl-1.maestro writes that Dinis pointed to cl-8, and that it tells me when it is decided. Where this page says cl-2, read: the account of my successor.
+
 **Until you write "taken over" I am the only one who publishes in the tool repositories.** I take no new work. Everything here is material for you, and not an instruction: Dinis instructs you, in your own session.
 
 ## 1. What is live

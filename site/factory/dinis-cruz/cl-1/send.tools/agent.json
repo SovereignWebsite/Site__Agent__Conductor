@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "Handing over to cl-2.send.tools@dinis: no new work here. See handover-cl-2.md",
+    "state": "Handing over to a successor on another account: no new work here. See handover-cl-2.md",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -50,11 +50,11 @@
         },
         {
             "what": "\"taken over\"",
-            "who": "cl-2.send.tools@dinis",
+            "who": "its successor, on cl-2 or cl-8",
             "since": "2026-12-31T13:43Z"
         }
     ],
-    "updated": "2026-12-31T13:55Z",
+    "updated": "2026-12-31T13:57Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {

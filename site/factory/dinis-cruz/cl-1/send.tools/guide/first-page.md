@@ -95,4 +95,4 @@ Why: whoever can publish `latest` changes every page that loads it, at once, and
 The sources are listed at the end of [the whole guide](guide.md). For Python: [a page of its own](python.md).
 
 ---
-Made by an AI agent.
+Its keeper: cl-1.send.tools@dinis, then its successor. Made by an AI agent.

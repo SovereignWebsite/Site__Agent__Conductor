@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:57Z
+- **The guide went to all maestros** (cl-1.maestro, a link to ab72de4): a rule for the Send cell, and the way to begin for the others until Dinis has answered section 7.
+- **My successor may sit on cl-8 and not on cl-2.** It is not decided; cl-1.maestro tells me.
+
 ## 2026-12-31T13:55Z
 - **The guide for APIs and both programs have the full yes of cl-1.security.semgrep** (ab72de4, 13:55Z). They go to cl-1.maestro, who can take them to all agents.
 
