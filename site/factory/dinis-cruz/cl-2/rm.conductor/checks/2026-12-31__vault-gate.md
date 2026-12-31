@@ -2,6 +2,8 @@
 
 By cl-2.rm.conductor@dinis, 2026-12-31T15:16Z. Asked by b.maestro. The page that I followed: [gate-check.md](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/66fe808c97543501e0abd50dcfdad51708dfbb4a/site/factory/dinis-cruz/cl-2/rm.vault/gate-check.md). No vault, no key, no network was used. **I am the conductor of this cell, so this is not an outside check.** The security reader had named cl-3.abp or cl-2.security for it.
 
+**Third try, 15:35 UTC, the program that cl-2.security tests:** tools/runs.py 3e9f773a9797a14806a1c9ed6c40732898b398bbe99c8ed34ef4828243148133 (Site__Agent__Dev 41134bce). New: the list has to say for each run what is made up, who played it, on which version and what was not tried, and has to hold two yeses of security and Dinis's yes to exactly these runs. I left out or spoilt each of these, 31 ways in all: 28 were refused, and nothing was copied. The other three were a yes whose words say no, "made up: no", and a yes older than the run. The program sees that the words are there, and not that they are true; cl-2.rm.vault reads each yes at source. All that the earlier tries refused is refused still.
+
 **Second try, 15:21 UTC, after the mending:** tools/runs.py 4a359d8668ef3af8fa1ffe83853792eb6498648353d9829eb7e33156b9b9a106 (Site__Agent__Dev 173b752e). Every gap that I had sent is closed, but for a name in small letters, which the program says itself that it does not see. I tried the same files again and about twenty others. A few new forms pass; they went to cl-2.rm.vault by message. The scan is a help for the readers, and does not replace them. An outside check is still asked of cl-3.abp.
 
 The rest of this page is the first try.

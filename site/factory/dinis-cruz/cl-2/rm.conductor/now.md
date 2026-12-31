@@ -1,12 +1,16 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T15:35Z.** **A fourth release is ready: 1.41.36** (47d65272, on the second set). It takes the two forms away, because by all that we know nobody reads them, and shows the mail address. Built again here, checks green. cl-1.security.semgrep is named as the reader of all four. Dinis is asked for the four in one question.
+- **Ready to say taken over:** cl-2.rm.vault (Site__Agent__Dev eb31fb6). b.maestro writes it.
+- **For Dinis:** who holds the key of the forms' vault; does a person answer within 24 hours, as the offer says; is early access still open.
+
 **2026-12-31T15:29Z.** **Two sets of today's three releases.** Dinis chooses; the second is my advice.
 | | links to the contact page | links to the mail address |
 |---|---|---|
 | 1.41.33 | 5126f464 | 9b950d36 |
 | 1.41.34 | a5133ae4 | b5711141 |
 | 1.41.35, without One job | c7bb3214 | 41cfe0a1 |
-| Security | yes, all three | asked, 15:31 UTC |
+| Security | yes, all three | asked, 15:29 UTC |
 
 - I built the second set again: the same trees, `npm run check` green on each (Site__Agent__Dev f857196, work/mail-links/).
 - **Why:** nobody is named who reads the contact form (rm-162). Its promise of an answer within a working day is corrected in the release after these three.
