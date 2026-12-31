@@ -88,7 +88,7 @@
       "GitHub through the session's git and gh, for the home repository",
       "claude-code-remote tools (session, messages, add_repo)"
     ],
-    "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session",
+    "rule": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
     "others": "Other credentials are present in the environment. They are not used; any use is an incident."
   },
   "budget": {
@@ -107,7 +107,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked, 2026-12-31T11:58Z"
+    "state": "round open: Site__Agent__Licence-to-Operate licences/cl-1.send.issues/gen1/round.json (9220e43). Attaching Issues__Send with push is not in it: Dinis's yes in this session, then an amendment"
   },
   "secrets_incidents": [],
   "key_exposures": [],
