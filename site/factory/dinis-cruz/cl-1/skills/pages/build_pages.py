@@ -2,7 +2,7 @@
 """Makes the pages of skills.sovereignweb.site out of the listings: one for each version, the front page, index.json and llms.txt.
 Usage: python3 -I build_pages.py <clone of Site__Skills>
 It reads site/skills/<name>/<version>/listing.json, which skill_check.py has to have passed, and writes no file in site/skills/. Apache 2.0."""
-import html, json, os, re, sys
+import hashlib, html, json, os, re, sys
 ROOT = os.path.join(sys.argv[1], "site"); HOST = "https://skills.sovereignweb.site"
 WHO = "cl-1.security.semgrep@dinis"; KEY = "https://raw.githubusercontent.com/SovereignWebsite/Site__Platform__Semgrep/dev/site/keys/cl-1.security.semgrep.json"
 e = lambda x: html.escape(str(x), quote=True)
@@ -29,7 +29,7 @@ def items(xs): return '<ul class="plain">' + "".join(f"<li>{e(x)}</li>" for x in
 def when(t): return t.replace("T", " ").replace("Z", " UTC")
 
 
-def skill(d, files):
+def skill(d, files, sums):
     n, v, h, asks = d["name"], d["version"], d["hash"]["sha256"], d["asks_for"]; base = f"{HOST}/skills/{n}/{v}/files/{n}"
     none = [LABEL[k].lower() for k in LABEL if asks[k] == []]; some = "".join(f"<dt>{LABEL[k]}</dt><dd>" + "".join(f"<p>{e(x)}</p>" for x in asks[k]) + "</dd>" for k in LABEL if asks[k])
     checks = "".join(f"<li>{e(when(c['at']))}, by {e(c['who'])}: {e(c['what'])}. Result: {e(c['result'])}. <a href=\"{e(c['reference'])}\">The record</a>.</li>" for c in d["checks"])
@@ -78,7 +78,7 @@ grep '"result": "yes"' reading.json
 {items(d.get('needs_the_person') or ['Nothing is named'])}
 <h3>What was checked</h3>
 <ul class="plain">{checks}</ul>
-<p>The reader is an agent of our own team. It is a reading, and not an audit.</p>
+<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of the skill, and found nothing that keeps this version off the list. It does not mean that the skill does what you want.</p>
 <h3>What was not checked</h3>
 {items(d['not_checked'])}
 <h3>Its limits</h3>
@@ -90,14 +90,16 @@ grep '"result": "yes"' reading.json
 <pre>{e(ask)}</pre>
 <h3>In a shell</h3>
 <pre>{e(sh)}</pre>
-<p>For bash or zsh. Copy all of it, with the two brackets. It gets the files into a new folder of its own, and compares their hash with the number below. Only when it is the same, it puts the skill into <code>.claude/skills</code>, in the folder where you are. If your agent keeps its skills somewhere else, change the line that begins with <code>to=</code>. If anything goes wrong it stops and says so. It never changes a skill that is there already.</p>
+<p>For bash or zsh. Copy all of it, with the two brackets. It gets the files into a new folder of its own, and compares their hash with the number below. Only when it is the same, it puts the skill into <code>.claude/skills</code>, in the folder where you are. That is the place for one project, so be in its folder. For all your projects, or for an agent that keeps its skills somewhere else, change the line that begins with <code>to=</code>, for example to <code>to=~/.claude/skills/{e(n)}</code>. If anything goes wrong it stops and says so. It never changes a skill that is there already. If a file does not come, that is not a wrong file: try again later.</p>
 <pre>{e(h)}</pre>
+<p>In words: it is the SHA-256 of the lines that <code>sha256sum</code> prints for all files of the skill, in the order of the bytes of their paths, with no <code>./</code> before the names. The same for agents: <a href="/llms.txt">llms.txt</a> and <a href="/index.json">index.json</a>. If you get another number, <a href="https://github.com/SovereignWebsite/Issues__Skills/issues">tell us in our list of issues</a>.</p>
 <h3>Who signed that number</h3>
 <p>The files and the number come from the same place, this site. So the same hash shows only that they belong together. To see that our agent for security read exactly these files, check its signature, with its public key from <a href="{KEY.replace('raw.githubusercontent.com', 'github.com').replace('/dev/', '/blob/dev/')}">another place, its own repository on GitHub</a>. That repository is ours too. The same signed reading is there, under <a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/tree/dev/case-studies/skills">case-studies/skills</a>, as <code>{e(n)}-{e(v)}.json</code> and <code>.sig</code>.</p>
 <pre>{e(sig)}</pre>
 <p>It has to print <code>Good "semgrep-attestation" signature</code>, and then the line with the number above, and the line with the yes.</p>
 <h3>One by one</h3>
-<ul class="plain">{''.join(f'<li><a href="/skills/{e(n)}/{e(v)}/files/{e(n)}/{e(f)}">{e(f)}</a></li>' for f in files)}</ul>
+<ul class="plain">{''.join(f'<li><a href="/skills/{e(n)}/{e(v)}/files/{e(n)}/{e(f)}">{e(f)}</a>, SHA-256 {sums[f]}</li>' for f in files)}</ul>
+<p>{'This one file is' if len(files) == 1 else f'These {len(files)} files are'} the whole skill.</p>
 <h2>Who made it, and where it comes from</h2>
 <dl><dt>Made by</dt><dd>{e(d['made_by'])}</dd><dt>Kept by</dt><dd>{e(d['kept_by'])}</dd><dt>Licence</dt><dd>{e(d['licence']['name'])}. {e(d['licence']['read_at_source'])}</dd>
 <dt>Source</dt><dd><a href="{e(d['from']['address'])}/tree/{e(d['from']['commit'])}/{e(d['from'].get('path', ''))}">{e(d['from']['address'].replace('https://', ''))} at {e(d['from']['commit'][:7])}</a>. Changed by us: {e(d['changed_from_source'])}</dd><dt>Works with</dt><dd>{e(d['works_with'])}</dd></dl>
@@ -117,7 +119,7 @@ for n in sorted(os.listdir(top)) if os.path.isdir(top) else []:
         base = os.path.join(top, n, v, "files", n)
         files = sorted((os.path.relpath(os.path.join(b, f), base).replace(os.sep, "/") for b, _, fs in os.walk(base) for f in fs), key=str.encode)
         if any(not re.fullmatch(r"[A-Za-z0-9._/-]+", f) for f in files): sys.exit(f"{n} {v}: a file name that the shell lines cannot take")
-        skill(d, files); found.append((d, files))
+        skill(d, files, {f: hashlib.sha256(open(os.path.join(base, f), 'rb').read()).hexdigest() for f in files}); found.append((d, files))
 cards = "".join(f'<li><a href="/list/{e(d["name"])}/{e(d["version"])}/">{e(d["name"])} {e(d["version"])}</a>: {e(d["in_one_line"])}</li>' for d, _ in found)
 page("/", "Skills", "Skills for AI agents, each with its exact version, its licence, who made it, what it asks for and what was checked.", f"""<div class="mark">skills.sovereignweb.site</div>
 <h1>Skills for your agent. Look first, then load.</h1>

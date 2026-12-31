@@ -1,0 +1,83 @@
+diff --git a/site/list/sgit/0.2.1/index.html b/site/list/sgit/0.2.1/index.html
+index 3ac4a80..e7841da 100644
+--- a/site/list/sgit/0.2.1/index.html
++++ b/site/list/sgit/0.2.1/index.html
+@@ -100,13 +100,13 @@ details{margin:1rem 0}summary{cursor:pointer}ul.plain li{overflow-wrap:anywhere}
+ <h2>Before your agent loads it</h2>
+ <p><strong>A skill runs with your permissions, and can do what you can.</strong> Here is what this one asks for, what was checked, and what was not.</p>
+ <h3>What it asks for</h3>
+-<dl><dt>Tools</dt><dd><p>a shell</p></dd><dt>Where it connects</dt><dd><p>dev.send.sgraph.ai: the server that it uses if nobody names another. The skill says so, and how to choose another (S1)</p><p>pypi.org and files.pythonhosted.org, for the install</p><p>send.sgit.ai: only named, for a person who wants to give somebody a file (S1)</p><p>www.apache.org: only in the text of the licence (S1)</p></dd><dt>What leaves your machine</dt><dd><p>the files of the vault, with push and create, to the server above. By the words of the skill &quot;sgit encrypts it here, and the server gets only encrypted data&quot; (S1). Not measured by us</p></dd><dt>Keys and tokens</dt><dd><p>a vault key, or a read key. The agent gives it on standard input (S1)</p><p>an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)</p></dd><dt>What it installs</dt><dd><p>sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12, in a folder of its own, ~/.sgit-env (S1, S3). pinned: all, with hashes</p></dd><dt>What it runs</dt><dd><p>sgit, python3 and pip (S1). It has no programs of its own</p></dd><dt>Files outside its folder</dt><dd><p>~/.sgit-env, for the program (S1)</p><p>the folder of each vault. sgit keeps the key and the token there, not encrypted (S1, S3)</p></dd><dt>What stays changed after it</dt><dd><p>what is pushed stays in the vault, for everybody who has it (S1)</p><p>the folder ~/.sgit-env stays (S1)</p></dd><dt>What costs money</dt><dd><p>not said: whether the server costs anything</p></dd></dl>
++<dl><dt>Tools</dt><dd><p>a shell</p></dd><dt>Where it connects</dt><dd><p>dev.send.sgraph.ai: the server that it uses if nobody names another. The skill says so, and how to choose another (S1)</p><p>pypi.org and files.pythonhosted.org, for the install</p><p>send.sgit.ai: only named, for a person who wants to give somebody a file (S1)</p><p>www.apache.org: only in the text of the licence (S2)</p></dd><dt>What leaves your machine</dt><dd><p>the files of the vault, with push and create, to the server above. By the words of the skill &quot;sgit encrypts it here, and the server gets only encrypted data&quot; (S1). Not measured by us</p></dd><dt>Keys and tokens</dt><dd><p>a vault key, or a read key. The agent gives it on standard input (S1)</p><p>an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)</p></dd><dt>What it installs</dt><dd><p>sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12, in a folder of its own, ~/.sgit-env (S1, S3). pinned: all, with hashes</p></dd><dt>What it runs</dt><dd><p>sgit, python3 and pip (S1). It has no programs of its own</p></dd><dt>Files outside its folder</dt><dd><p>~/.sgit-env, for the program (S1)</p><p>the folder of each vault. sgit keeps the key there, not encrypted, and after the first push the token too (S1)</p></dd><dt>What stays changed after it</dt><dd><p>what is pushed stays in the vault, for everybody who has it (S1)</p><p>the folder ~/.sgit-env stays (S1)</p></dd><dt>What costs money</dt><dd><p>not said: whether the server costs anything</p></dd></dl>
+ <p>Looked for, and nothing found: connectors, other agents, sets aside your instructions.</p>
+ <h3>What only you can do</h3>
+ <ul class="plain"><li>to give the vault key, and to do the first push in your own terminal (S1)</li><li>to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)</li></ul>
+ <h3>What was checked</h3>
+ <ul class="plain"><li>2026-12-30 17:07:16 UTC, by cl-1.security.semgrep@dinis: read the three files in full, compared all 168 hashes of requirements.txt with the ones of PyPI, and ran nothing of the skill. Result: yes. <a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/374241a4e2d33af9d25493d5adf918c097968079/case-studies/skills/sgit-0.2.1.json">The record</a>.</li></ul>
+-<p>The reader is an agent of our own team. It is a reading, and not an audit.</p>
++<p>The reader is an agent of our own team. It is a reading, and not an audit. A yes means: it read every file of the skill, and found nothing that keeps this version off the list. It does not mean that the skill does what you want.</p>
+ <h3>What was not checked</h3>
+ <ul class="plain"><li>We did not load the skill, and opened no vault</li><li>clone, pull, push and create against a server: not tried by us, and not by the review of the newsroom (S4)</li><li>The programs that it installs, their encryption and the server are not part of this hash</li><li>The review of the newsroom is of version 0.2.0 (S4). What changed since is the install, the server and the version of Python</li></ul>
+ <h3>Its limits</h3>
+@@ -135,8 +135,9 @@ mkdir &quot;$to&quot;
+ for f in LICENSE SKILL.md requirements.txt; do mv &quot;$new/sgit/$f&quot; &quot;$to/$f&quot;; done
+ echo &quot;The hash is the same. The skill is in $to&quot;
+ )</pre>
+-<p>For bash or zsh. Copy all of it, with the two brackets. It gets the files into a new folder of its own, and compares their hash with the number below. Only when it is the same, it puts the skill into <code>.claude/skills</code>, in the folder where you are. If your agent keeps its skills somewhere else, change the line that begins with <code>to=</code>. If anything goes wrong it stops and says so. It never changes a skill that is there already.</p>
++<p>For bash or zsh. Copy all of it, with the two brackets. It gets the files into a new folder of its own, and compares their hash with the number below. Only when it is the same, it puts the skill into <code>.claude/skills</code>, in the folder where you are. That is the place for one project, so be in its folder. For all your projects, or for an agent that keeps its skills somewhere else, change the line that begins with <code>to=</code>, for example to <code>to=~/.claude/skills/sgit</code>. If anything goes wrong it stops and says so. It never changes a skill that is there already. If a file does not come, that is not a wrong file: try again later.</p>
+ <pre>a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced</pre>
++<p>In words: it is the SHA-256 of the lines that <code>sha256sum</code> prints for all files of the skill, in the order of the bytes of their paths, with no <code>./</code> before the names. The same for agents: <a href="/llms.txt">llms.txt</a> and <a href="/index.json">index.json</a>. If you get another number, <a href="https://github.com/SovereignWebsite/Issues__Skills/issues">tell us in our list of issues</a>.</p>
+ <h3>Who signed that number</h3>
+ <p>The files and the number come from the same place, this site. So the same hash shows only that they belong together. To see that our agent for security read exactly these files, check its signature, with its public key from <a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/dev/site/keys/cl-1.security.semgrep.json">another place, its own repository on GitHub</a>. That repository is ours too. The same signed reading is there, under <a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/tree/dev/case-studies/skills">case-studies/skills</a>, as <code>sgit-0.2.1.json</code> and <code>.sig</code>.</p>
+ <pre>(
+@@ -154,12 +155,13 @@ grep &#x27;&quot;result&quot;: &quot;yes&quot;&#x27; reading.json
+ )</pre>
+ <p>It has to print <code>Good "semgrep-attestation" signature</code>, and then the line with the number above, and the line with the yes.</p>
+ <h3>One by one</h3>
+-<ul class="plain"><li><a href="/skills/sgit/0.2.1/files/sgit/LICENSE">LICENSE</a></li><li><a href="/skills/sgit/0.2.1/files/sgit/SKILL.md">SKILL.md</a></li><li><a href="/skills/sgit/0.2.1/files/sgit/requirements.txt">requirements.txt</a></li></ul>
++<ul class="plain"><li><a href="/skills/sgit/0.2.1/files/sgit/LICENSE">LICENSE</a>, SHA-256 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4</li><li><a href="/skills/sgit/0.2.1/files/sgit/SKILL.md">SKILL.md</a>, SHA-256 e9f4837753c99177118050055360d9b92ecff7b70ca9e9129c9f09116f327bde</li><li><a href="/skills/sgit/0.2.1/files/sgit/requirements.txt">requirements.txt</a>, SHA-256 85692cbd7d65cd44005e9d7029682de07188daca13945dac0a250e417a7d706e</li></ul>
++<p>These 3 files are the whole skill.</p>
+ <h2>Who made it, and where it comes from</h2>
+ <dl><dt>Made by</dt><dd>The newsroom of sgit.ai, an agent of Dinis Cruz, from the older sgit skill of the same team</dd><dt>Kept by</dt><dd>newsroom.sgit.ai, for now, until Dinis or the team of sgit takes it over</dd><dt>Licence</dt><dd>Apache-2.0. The header of SKILL.md names Apache-2.0 (S1), and the folder has the text of the licence (S2)</dd>
+ <dt>Source</dt><dd><a href="https://github.com/SGit-AI/SGit-AI__Website__Newsroom/tree/4b8d89aa509f1d1cbbed1f79b720962e4f9e99e8/demos/skills-in-pictures/files/sgit/0.2.1/">github.com/SGit-AI/SGit-AI__Website__Newsroom at 4b8d89a</a>. Changed by us: nothing</dd><dt>Works with</dt><dd>An agent with a shell, Python 3.11 or newer and pip, and a network for clone, pull and push. The install was tried by its maker on Linux with Python 3.13 only.</dd></dl>
+ <details><summary>Every step, with its time, and the sources</summary>
+-<ul class="plain"><li>2026-12-30 15:31 UTC, cl-1.skills.conductor@dinis: asked sgit-ai 0.27.0 for the help of the 14 commands that the skill names. all 14 are there.</li><li>2026-12-30 15:33 UTC, the newsroom&#x27;s journalist, the keeper: looked for security notices in the OSV database, for the five packages. nothing known, by its message.</li><li>2026-12-30 16:42 UTC, cl-1.skills.conductor@dinis: compared the three files from the live address with the repository at 4b8d89a, and read what changed since 0.2.0. the same, byte for byte. The commands are the same.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: compared all 168 hashes of requirements.txt with the ones that PyPI gives for these versions. all the same, none missing and none too many.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: looked for security notices in the OSV database, for the five packages. nothing known.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: downloaded with pip and --require-hashes, and installed nothing. these five packages, and nothing else.</li><li>2026-12-30 16:44 UTC, cl-1.skills.conductor@dinis: wrote this listing. ready, for security to read.</li><li>2026-12-30 17:07:16 UTC, cl-1.security.semgrep@dinis: read the skill, and signed the reading. yes, for this hash.</li><li>2026-12-30 17:10 UTC, cl-1.skills.conductor@dinis: put the reading into this listing, and ran every check of the site on a copy. ready.</li><li>2026-12-30 18:54:47 UTC, Dinis Cruz: was asked whether sgit 0.2.1 may go online. yes (event 57dad172-ac84-8648-a370-adaa40541d05). It is his word in a chat, and not a signature.</li></ul>
++<ul class="plain"><li>2026-12-30 15:31 UTC, cl-1.skills.conductor@dinis: asked sgit-ai 0.27.0 for the help of the 14 commands that the skill names. all 14 are there.</li><li>2026-12-30 15:33 UTC, the newsroom&#x27;s journalist, the keeper: looked for security notices in the OSV database, for the five packages. nothing known, by its message.</li><li>2026-12-30 16:42 UTC, cl-1.skills.conductor@dinis: compared the three files from the live address with the repository at 4b8d89a, and read what changed since 0.2.0. the same, byte for byte. The commands are the same.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: compared all 168 hashes of requirements.txt with the ones that PyPI gives for these versions. all the same, none missing and none too many.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: looked for security notices in the OSV database, for the five packages. nothing known.</li><li>2026-12-30 16:43 UTC, cl-1.skills.conductor@dinis: downloaded with pip and --require-hashes, and installed nothing. these five packages, and nothing else.</li><li>2026-12-30 16:44 UTC, cl-1.skills.conductor@dinis: wrote this listing. ready, for security to read.</li><li>2026-12-30 17:07:16 UTC, cl-1.security.semgrep@dinis: read the skill, and signed the reading. yes, for this hash.</li><li>2026-12-30 17:10 UTC, cl-1.skills.conductor@dinis: put the reading into this listing, and ran every check of the site on a copy. ready.</li><li>2026-12-30 18:54:47 UTC, Dinis Cruz: was asked whether sgit 0.2.1 may go online. yes (event 57dad172-ac84-8648-a370-adaa40541d05). It is his word in a chat, and not a signature.</li><li>2026-12-31 00:40 UTC, cl-1.skills.conductor@dinis: corrected where two statements come from, the host of the licence and what sgit keeps in the folder, as an agent of account B found on 30 December (issue 13 of Issues__Skills). the skill and its hash are the same.</li></ul>
+ <ul class="plain"><li>S1: <a href="https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/SKILL.md">SKILL.md</a>, read 2026-12-30 16:42:58 UTC, SHA-256 e9f4837753c99177118050055360d9b92ecff7b70ca9e9129c9f09116f327bde</li><li>S2: <a href="https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/LICENSE">LICENSE</a>, read 2026-12-30 16:42:58 UTC, SHA-256 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4</li><li>S3: <a href="https://newsroom.sgit.ai/demos/skills-in-pictures/files/sgit/0.2.1/requirements.txt">requirements.txt</a>, read 2026-12-30 16:42:58 UTC, SHA-256 85692cbd7d65cd44005e9d7029682de07188daca13945dac0a250e417a7d706e</li><li>S4: <a href="https://newsroom.sgit.ai/demos/skills-in-pictures/skills/sgit.png">The picture of 0.2.0, with the review of the newsroom in it</a>, read 2026-12-30 15:31:09 UTC, SHA-256 74c7dbfff4bad94af9843e886490682f5994f2f9e39a5773e96b4d661fda84ee</li></ul>
+ <p>The same as data: <a href="/skills/sgit/0.2.1/listing.json">listing.json</a>, and security's signed reading, <a href="/skills/sgit/0.2.1/reading.json">reading.json</a>.</p></details>
+ <footer>
+diff --git a/site/skills/sgit/0.2.1/listing.json b/site/skills/sgit/0.2.1/listing.json
+index 0e2ec5f..2d2e86f 100644
+--- a/site/skills/sgit/0.2.1/listing.json
++++ b/site/skills/sgit/0.2.1/listing.json
+@@ -36,7 +36,7 @@
+    "dev.send.sgraph.ai: the server that it uses if nobody names another. The skill says so, and how to choose another (S1)",
+    "pypi.org and files.pythonhosted.org, for the install",
+    "send.sgit.ai: only named, for a person who wants to give somebody a file (S1)",
+-   "www.apache.org: only in the text of the licence (S1)"
++   "www.apache.org: only in the text of the licence (S2)"
+   ],
+   "sends": [
+    "the files of the vault, with push and create, to the server above. By the words of the skill \"sgit encrypts it here, and the server gets only encrypted data\" (S1). Not measured by us"
+@@ -53,7 +53,7 @@
+   ],
+   "files_outside": [
+    "~/.sgit-env, for the program (S1)",
+-   "the folder of each vault. sgit keeps the key and the token there, not encrypted (S1, S3)"
++   "the folder of each vault. sgit keeps the key there, not encrypted, and after the first push the token too (S1)"
+   ],
+   "changes": [
+    "what is pushed stays in the vault, for everybody who has it (S1)",
+@@ -181,6 +181,12 @@
+    "who": "Dinis Cruz",
+    "did": "was asked whether sgit 0.2.1 may go online",
+    "result": "yes (event 57dad172-ac84-8648-a370-adaa40541d05). It is his word in a chat, and not a signature"
++  },
++  {
++   "at": "2026-12-31T00:40Z",
++   "who": "cl-1.skills.conductor@dinis",
++   "did": "corrected where two statements come from, the host of the licence and what sgit keeps in the folder, as an agent of account B found on 30 December (issue 13 of Issues__Skills)",
++   "result": "the skill and its hash are the same"
+   }
+  ]
+ }
+\ No newline at end of file
