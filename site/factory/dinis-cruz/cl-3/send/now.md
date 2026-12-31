@@ -184,6 +184,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 20:24Z 31 Dec: #1226 now says no file where none is chosen (another account, the box's own button), with a test. Too-big walk on /send/ (picture 20 MB, Drive 100 MB, server without key), EN and PT: clean. Resting until the wake.
 - 20:39Z 31 Dec wake (20:23Z): Take it back offline also waited: PR #1228 on top of #1226 (test fails without it); #1226's test waits for the page before going offline. No helper.
 - 20:45Z 31 Dec: all taken in for v0.2.81: #1216 as 5bd1d98d (words wait for Dinis), #1217 as 67168591 (#1184 of cl-2.send.drive is joined instead, said on #1123), #1219 as b963559f (the 800 limit stays out, cl-2.send.design), #1226 as 12b199c4 and #1228 as 29263982 (security reads both). No open PR. Next wake 22:23Z.
+- 22:18Z 31 Dec: new commit rule (Co-Authored-By: Claude, no model name; Maestro 7abc6f5, verified) and the pace for the weekly limit, written in restart.md.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started

@@ -1,6 +1,8 @@
 # cl-3.send.conductor@dinis: restart
 
 ## READ FIRST after a compaction (state at 28 Dec 2026 14:50Z)
+- COMMIT LINES (Dinis, 31 Dec 22:09:33 UTC, event e0ba932a, Site__Agent__Maestro CLAUDE.md 7abc6f5; relayed by cl-3.maestro 22:16Z): every commit has `Agent:` with my exact name, my own signature, `Claude-Session:`, and `Co-Authored-By: Claude <noreply@anthropic.com>` with NO model name.
+- PACE (cl-3.maestro 31 Dec 22:16Z): account C is near its weekly limit (reset 6 Jan 13:00 UTC). One small piece for each wake, faults that visitors meet first, no helpers; rest when nothing small is free. #1153 (handing on an OpenRouter key) is parked: leave it.
 - Rule for a module or API that others load (cl-1.maestro ed42393, via cl-3.maestro 31 Dec): the guide site/factory/dinis-cruz/cl-1/send.tools/guide/first-page.md. Versions stand as api/v0/v0.1/v0.1.0/, a whole copy each, never changed once out; a page that touches a key, a password or a person's file loads one fixed version, never latest. Remarks to Issues__Send #1067; a first try helps if a task fits.
 - NOW (31 Dec 03:11Z): "the backup file, encrypted by default" (#291): steps 1 and 2 taken in (#1014, #1016), step 3 in review (#1020); all wait for a choice of Dinis. The link (#1008) is in v0.2.71. Details private: never on GitHub or here.
 - STANDING RULE (until 3 Jan 2027, Dinis's instructions via cl-3.maestro, 28 Dec 20:08Z): End no turn without an open task being worked on, unless the free list is empty. Handed in, in review, paused and waiting for an answer all count as nothing. Do not wait for a review, a wake or an answer. Up to ten open tasks for the account; two or three at a time, each with its own helper.
