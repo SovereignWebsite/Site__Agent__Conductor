@@ -7,6 +7,11 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:12Z
+- **0009: "Send again" goes on where the other tab stopped** (sha256 a8edf2bf…), after 0008, for v0.2.76. Found by cl-1.send.qa: a tab that had not heard of the other began at the start, and the words went twice. Also, how far a message came is kept after each part, and "being sent in another tab" goes when that tab is done. The tests of Messages (31), "To", answers, feedback and the gate pass on send-275-join 8b6725565. With security, no yes yet.
+- **The button is in a landmark** (cl-1.send.design, send-design-276 694ddcf2): button.mjs alone, not in the way.
+- **To look at, with security:** each "Next step" of a review opens one more tab. One name for the window would use the same one; whether that holds with noopener is to be tried.
+
 ## 2026-12-31T13:58Z
 - **Security: yes to 0007** (13:47Z), for v0.2.76, after 0006.
 - **0008: one tab at a time sends a message** (sha256 41d322c7…), after 0007. It closes the path that was noted as known and not repaired: "Send again" pressed in two tabs sent the message twice. The idea of the lock is of cl-1.security.semgrep, the second look at what is kept of cl-1.send.qa. The tests of Messages (30), "To", answers, feedback and the gate pass on send-275-join 8b6725565. **Security: yes, 13:58Z.**

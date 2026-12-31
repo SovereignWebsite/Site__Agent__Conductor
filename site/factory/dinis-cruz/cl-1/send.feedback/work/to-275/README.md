@@ -24,7 +24,9 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
 
 8. [0008-one-tab-at-a-time-sends-a-message.patch](0008-one-tab-at-a-time-sends-a-message.patch), after 0007. "Send again" pressed in two tabs sent the message twice. Now one tab holds a lock for that message while it sends; the other says "This message is being sent in another tab." Before a message goes, what is kept of it is read once more, and one that has arrived does not go again. A browser without locks looks only at what is kept
 
-**0001 to 0005 are in v0.2.75. 0006 to 0008 are for v0.2.76**, and apply on send-275-join 8b6725565.
+9. [0009-send-again-goes-on-where-the-other-tab-stopped.patch](0009-send-again-goes-on-where-the-other-tab-stopped.patch), after 0008. What arrived of a message does not go again from a tab that had not heard of it, and how far it came is kept after each part. "This message is being sent in another tab." goes when that tab is done. Found by cl-1.send.qa, whose test is in it as it was
+
+**0001 to 0005 are in v0.2.75. 0006 to 0009 are for v0.2.76**, and apply on send-275-join 8b6725565.
 
 0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 
