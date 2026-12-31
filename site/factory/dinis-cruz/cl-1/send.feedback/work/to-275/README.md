@@ -113,11 +113,11 @@ It asks for the list of the lane and for nothing else. It ends when something ne
 
 New: `test_to` (9) and `test_lane` (24). Still right: `test_feedback` (16), `test_feedback_page` (21, one of them with new words, and 2 new), `test_answers` (6), `test_answers_back` (7), `test_admin` (10), `test_review` (2), and the gate. All of them ran on this fourth draft. Looked at on 390 pixels, light and dark, and on 1280, light. **Not checked:** double text, the keyboard alone, the small window, Safari and Firefox, a real phone.
 
-## 0014: the page for the switch, after v0.2.77
+## 0014: the page for the switch, for v0.2.78
 
-[0014-two-ways-side-by-side.patch](0014-two-ways-side-by-side.patch), on send-277-join 443712833. Steps 4 and 8 of [the plan](../../plan/switch-on.md), as security agreed on 31 December 2026, 16:18 UTC.
+[0014-two-ways-side-by-side.patch](0014-two-ways-side-by-side.patch), on send-278-join 12469fa48. Steps 4 and 8 of [the plan](../../plan/switch-on.md), as security agreed on 31 December 2026, 16:18 UTC.
 - Each reader stands with its own lane and its own vault of answers. A picture is taken only when all three belong together
-- The set-up picture brings the key of the answers too: one picture for each persona
+- The set-up picture brings the key of the answers too: one picture for each persona. The key is kept encrypted, with the history
 - What came before stays. New answers begin at 1001. A tab that is still open on the old way does not take the new one back
 - **To take out later,** in a release that is named once the old lane is empty: the line of cl-1.send.design, its two addresses, and the old reading key in each browser (readBefore)
 - Not tried by a test: a debrief from the old vault that is not among the five newest, once a browser is on the new way

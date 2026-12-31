@@ -16,7 +16,7 @@ index 8c4085fb3..f5afcc7dc 100644
 -export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign) })))}`) }))
 +export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign), lane: 'lryfuxhaazw6', answers: 'fiyd2udj', from: 0, agents: true, ...b.way })))}`) }))
 diff --git a/tests/test_answers_back.mjs b/tests/test_answers_back.mjs
-index 1087d9bc9..4395ceaff 100644
+index 1087d9bc9..16ecb4148 100644
 --- a/tests/test_answers_back.mjs
 +++ b/tests/test_answers_back.mjs
 @@ -8,7 +8,7 @@ import { tmpdir } from 'node:os'
@@ -28,7 +28,7 @@ index 1087d9bc9..4395ceaff 100644
  const { go, WAIT, send } = M, load = f => import(path.join(M.ROOT, f)), E = await load('website/assets/feedback/envelope.mjs'), A = await load('website/assets/feedback/answers.mjs'), U = await load('website/assets/feedback/setup.mjs'), T = await load('tools/feedback.mjs'), W = await load('tools/answers.mjs')
  const HOST = 'https://dev.send.sgraph.ai', LANE = `${HOST}/api/vault/append/write/lryfuxhaazw6`, READ = `${HOST}/api/vault/read/${A.VAULT}/`, RSA = { name: 'RSA-OAEP', modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, EC = { name: 'ECDSA', namedCurve: 'P-256' }
  const pem = async key => `-----BEGIN PUBLIC KEY-----\n${Buffer.from(await crypto.subtle.exportKey('spki', key)).toString('base64').match(/.{1,64}/g).join('\n')}\n-----END PUBLIC KEY-----\n`, fp = async key => 'sha256:' + Buffer.from(await crypto.subtle.digest('SHA-256', await crypto.subtle.exportKey('spki', key))).subarray(0, 8).toString('hex')
-@@ -72,6 +72,33 @@ test('from a message to its answer: asked for with one press, the picture opens
+@@ -72,6 +72,35 @@ test('from a message to its answer: asked for with one press, the picture opens
      for (const width of [390, 320]) { await page.setViewportSize({ width, height: 844 }); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), String(width)) } await M.look(page, 'answers-320'); await v.context.close()
  })
  
@@ -49,14 +49,16 @@ index 1087d9bc9..4395ceaff 100644
 +    // a picture whose parts do not belong together is refused, and nothing changes
 +    for (const odd of [{ vault: 'lryfuxhaazw6' }, { read: made.fiyd2udj.read }, { bundle, vault: '2jf9zxr7' }, { bundle, vault: 'lryfuxhaazw6' }]) { await take(await draw(odd)); await M.says(page, '#fb-wrong', /names a lane that Send does not write to/) }
 +    await take(await draw({ read: 'x'.repeat(64) + ':6p3bxsyt' })).then(() => M.says(page, '#fb-wrong', /./))
++    // a browser with no Messages yet: the same picture sets it up, and brings both
++    const f = await M.visitor({ viewport: { width: 390, height: 844 } }); await readBy(f.context, newer); await go(f.page, '/secret/'); await f.page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: await draw() }); await f.page.click('#to-feedback', { timeout: WAIT }); await f.page.click('#fb-yes', { timeout: WAIT }); await f.page.waitForSelector('#fb-refresh', { timeout: WAIT }); assert.ok(!(await f.page.evaluate(() => JSON.stringify({ ...localStorage, ...sessionStorage }))).includes(made['6p3bxsyt'].read.slice(0, 64))); await f.page.reload(); await f.page.waitForSelector('#fb-refresh', { timeout: WAIT }); await f.context.close()
 +    // the new picture: one press, and both are there. What came before stays
-+    await take(await draw()); await page.waitForSelector('#fb-yes', { timeout: WAIT }); assert.match(await page.innerText('#feedback h2'), /^Change it to Newer Agent\?$/); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer', { hasText: 'Answered on the old way' }).count(), 1); assert.ok(await page.isVisible('#fb-dest'), '"To" stands on the new way'); assert.equal(await page.locator('#fb-gift').count(), 0, 'no second picture is asked for'); assert.equal(posted['2jf9zxr7'].length, 0, 'nothing goes by itself')
++    await take(await draw()); await page.waitForSelector('#fb-yes', { timeout: WAIT }); assert.match(await page.innerText('#feedback h2'), /^Change it to Newer Agent\?$/); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer', { hasText: 'Answered on the old way' }).count(), 1); assert.ok(await page.isVisible('#fb-dest'), '"To" stands on the new way'); assert.equal(await page.locator('#fb-gift').count(), 0, 'no second picture is asked for'); const bare = () => page.evaluate(() => JSON.stringify({ ...localStorage, ...sessionStorage })); assert.ok(!(await bare()).includes(made['6p3bxsyt'].read.slice(0, 64)), 'the key of the answers is nowhere as it is'); assert.equal(posted['2jf9zxr7'].length, 0, 'nothing goes by itself')
 +    await page.click('#fb-refresh'); await M.says(page, '#fb-way-says', /Nothing new/)          // an empty vault is no older list
 +    await write(page, 'Medlar, on the new way'); assert.equal(posted['2jf9zxr7'].length, 1); assert.equal(posted['2jf9zxr7'][0].append_token, 'b'.repeat(64)); assert.equal(posted.lryfuxhaazw6.length, 1); const second = await opened(posted['2jf9zxr7'][0].payload, e2); assert.ok(second.record.answers, 'the new reader gets the key for the answer'); assert.equal(second.record.answers, first.record.answers)
 +    // the tab that is still open on the old way writes, and does not take the new one back
 +    await old.fill('#fb-text', 'A draft in the old tab'); await old.waitForTimeout(900); await go(page, '/feedback/'); await page.waitForSelector('#fb-refresh', { timeout: WAIT })
 +    const n = await W.answer({ send, message: second, privateKey: s2.privateKey, vault: made['6p3bxsyt'].dir, from: 1000, body: { re: [second.record.id], state: 'done', text: 'Answered on the new way' } }); assert.equal(n, 1001); await put(made['6p3bxsyt'].own, made['6p3bxsyt'].dir); await page.click('#fb-refresh'); await page.locator('.fb-answer', { hasText: 'Answered on the new way' }).waitFor({ timeout: WAIT }); assert.equal(await page.locator('.fb-answer').count(), 2)
-+    await page.reload(); await page.waitForSelector('.fb-answer', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer').count(), 2); assert.doesNotMatch(await page.evaluate(() => Object.entries(localStorage).filter(([k]) => /feedback-kept/.test(k)).map(x => x[1]).join()), new RegExp(made['6p3bxsyt'].read.slice(0, 64))); assert.deepEqual(v.faults, []); await v.context.close(); for (const x of Object.values(made)) await rm(x.dir, { recursive: true, force: true })
++    await page.reload(); await page.waitForSelector('.fb-answer', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer').count(), 2); assert.ok(!(await bare()).includes(made['6p3bxsyt'].read.slice(0, 64)), 'nor later'); assert.deepEqual(v.faults, []); await v.context.close(); for (const x of Object.values(made)) await rm(x.dir, { recursive: true, force: true })
 +})
 +
  describe('a debrief, and several questions with one button (#857)', () => {
@@ -166,7 +168,7 @@ index c623b79e0..8a470c14b 100644
      return g.read
  }
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index c7507aa69..ef823e020 100644
+index c7507aa69..a2e298d50 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
 @@ -23,7 +23,7 @@ import { oneLine, lines } from '../briefing/reply.mjs'          // one rule for
@@ -212,7 +214,7 @@ index c7507aa69..ef823e020 100644
      const yes = button(other ? 'Change it' : change ? 'Use the new picture' : 'Set it up', async () => {
              try {
                  let account = current()
-@@ -233,11 +234,13 @@ function notHere(account) {
+@@ -233,11 +234,15 @@ function notHere(account) {
  async function write(account) {
      const kept = keptOf(account), me = kept && await signer(account)
      if (!kept || !me) return notHere(account)
@@ -223,11 +225,13 @@ index c7507aa69..ef823e020 100644
      }
      const device = await E.signerOf(me.publicKey), deviceWhole = await wholeOf(me.publicKey), mem = await memory(account), store = await pictureStore(account).catch(() => null)          // with no store everything works as before, but a picture is only small
 +    const team = my.agents ? AGENTS : []
-+    if (setup.read && mem.has.read !== setup.read) await mem.save({ read: setup.read, readBefore: mem.has.read ?? mem.has.readBefore, last: Math.max(my.from, mem.has.last ?? 0), looked: null })          // the picture brought the key of the answers too. What came before stays, and is asked for where it lies
++    /** The picture brought the key of the answers too. It is kept where the old one was, encrypted with the history, and goes out of the set-up once it stands there (security). What came before stays, and is asked for where it lies. */
++    if (setup.read) { await mem.save({ read: setup.read, readBefore: mem.has.read === setup.read ? mem.has.readBefore : mem.has.read ?? mem.has.readBefore, last: Math.max(my.from, mem.has.last ?? 0), looked: null }); if ((await memory(account)).has.read === setup.read) { delete setup.read; account.storage.setItem(U.KEY, U.kept(setup)) } }
++    if (mem.has.read && !mem.has.read.endsWith(':' + my.answers)) await mem.save({ readBefore: mem.has.read, read: null })          // of another way: an old tab wrote it back. Then this page asks for a new one
      const text = h('textarea', { id: 'fb-text', rows: '3', maxlength: String(E.LIMITS.text - 2500), placeholder: 'Write, or paste a picture', 'aria-label': 'Your message' }), says = h('p', { class: 'progress', role: 'status', id: 'fb-says' })
      const log = h('div', { id: 'fb-log', class: 'fb-log', role: 'log', 'aria-label': `What you wrote to ${who}`, tabindex: '0' }), whole = new Map(), shown = new Map()          // whole: the pictures of what is not sent yet, in this page only; shown: which details are open
      text.value = mem.has.draft; let soon = 0
-@@ -249,8 +252,8 @@ async function write(account) {
+@@ -249,8 +254,8 @@ async function write(account) {
      const forThem = a => { if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } }
      if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } a.agent ? toAgent(a) : forThem(a) })
      /** For whom the next message is (#963): the one who reads, as always, or one of our agents, and then only that one can open it. Not there while the list of to.mjs is empty. */
@@ -238,7 +242,7 @@ index c7507aa69..ef823e020 100644
      const drawTo = () => { const a = chosen(); toWhom.value = a?.id ?? ''; goesTo.textContent = a ? inside(a.name) : who; const s = R.now(); hint.textContent = !a ? 'The place, the time and the phone in a photo do not go along.' : `${!s ? '' : a.id === s.id ? 'Chosen for you: this agent makes this part. ' : `This part is made by ${inside(s.name)}. `}Only ${inside(a.name)} can open it.`; text.placeholder = !a ? 'Write, or paste a picture' : s ? 'What is good, and what is not?' : 'Write'; for (const b of [add, paste]) if (b) b.hidden = !!a; drawBand() }
      /** The band of a review (#1045): which step, Back, "Good as it is", Next step. What is begun at one step is kept there, and is there again when one comes back. */
      const band = h('section', { class: 'fb-review', id: 'fb-review', 'aria-label': 'Review', hidden: true })
-@@ -337,7 +340,7 @@ async function write(account) {
+@@ -337,7 +342,7 @@ async function write(account) {
      /** stay: the message whose details were pressed, so that nothing moves; without it, the newest is in sight. */
      function draw(stay) {
          const y = log.scrollTop, at = log.contains(document.activeElement) && document.activeElement.closest('.fb-asks') ? document.activeElement : null, list = [...mem.has.sent, ...(mem.has.answers ?? []).filter(a => a.text || a.tasks || a.ask || a.pictures || a.brief || a.asks)].sort((a, b) => a.at - b.at); let last = ''; fresh('log')
@@ -247,12 +251,12 @@ index c7507aa69..ef823e020 100644
              : list.flatMap(m => { const d = day(m.at), new_ = d !== last; last = d; return [new_ && h('p', { class: 'fb-day muted' }, d), m.n ? reply(m) : bubble(m)].filter(Boolean) }))
          log.scrollTop = stay || at ? y : log.scrollHeight; if (at?.isConnected) at.focus({ preventScroll: true })          // whoever is writing an answer stays there
          if (stay) log.querySelector(`[data-id="${stay}"] [aria-expanded]`)?.focus({ preventScroll: true })
-@@ -346,11 +349,11 @@ async function write(account) {
+@@ -346,11 +351,11 @@ async function write(account) {
      // ---------- on its way ----------
      async function part(m, words, image) {
          const step = (words, more) => { const s = [words, 0, more]; m.steps.push(s); draw(m.id); return s }, done = (s, more) => { s[1] = Date.now(); if (more) s[2] = more; draw(m.id) }
 -        const r = E.record({ on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: words, image, ...m.agent ? { to: m.agent } : {}, ...m.sent ? {} : m.agent ? { id: m.id, now: m.at } : { id: m.id, now: m.at, answers: mem.has.read ? null : await answerKeys(account).then(k => A.publicText(k.publicKey), () => null), choice: m.choice ?? null, reply: m.reply ? A.cleanReply(m.reply) : null } }), first = !account.storage.getItem(FIRST)
-+        const r = E.record({ on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: words, image, ...m.agent ? { to: m.agent } : {}, ...m.sent ? {} : m.agent ? { id: m.id, now: m.at } : { id: m.id, now: m.at, answers: mem.has.read && !setup.read ? null : await answerKeys(account).then(k => A.publicText(k.publicKey), () => null), choice: m.choice ?? null, reply: m.reply ? A.cleanReply(m.reply) : null } }), first = account.storage.getItem(FIRST) !== setup.to.fingerprint          // once for each reader: another one has to get the key of this device too
++        const r = E.record({ on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: words, image, ...m.agent ? { to: m.agent } : {}, ...m.sent ? {} : m.agent ? { id: m.id, now: m.at } : { id: m.id, now: m.at, answers: mem.has.read && !my.from ? null : await answerKeys(account).then(k => A.publicText(k.publicKey), () => null), choice: m.choice ?? null, reply: m.reply ? A.cleanReply(m.reply) : null } }), first = account.storage.getItem(FIRST) !== setup.to.fingerprint          // once for each reader: another one has to get the key of this device too
          const sealed = step(`Signing it with the key of this device, and encrypting it for ${who}`)
          const payload = await E.seal({ send, record: r, signer: me, to: setup.to, card: first ? new Uint8Array(await crypto.subtle.exportKey('spki', me.publicKey)) : null })          // the first message brings this device's key; the reader pins it after comparing
          done(sealed, `Signed: ECDSA P-256, SHA-256, ${device}. Encrypted: AES-256-GCM, its key with RSA-OAEP for ${setup.to.fingerprint}. ${Math.ceil(payload.length / 1024)} KB`)
@@ -261,7 +265,7 @@ index c7507aa69..ef823e020 100644
      }
      /** The one way into the lane, for both kinds. */
      async function bring(payload, step, done) {
-@@ -417,7 +420,7 @@ async function write(account) {
+@@ -417,7 +422,7 @@ async function write(account) {
      /** The debrief as it came, byte for byte: from this browser, or once more from the vault. The five newest stay here. */
      async function original({ n, brief }, v) {
          const had = await store?.get(`answer-${n}-brief`).catch(() => null); if (had) return had
@@ -270,7 +274,7 @@ index c7507aa69..ef823e020 100644
          const got = await A.openBrief(brief, new Uint8Array(await send.vault.readFile(v, A.PICTURES, brief.name + '.bin'))); if (!store) return got
          await store.put(`answer-${n}-brief`, got).catch(() => {}); for (const old of (mem.has.answers ?? []).filter(a => a.brief && a.n !== n).slice(0, -4)) store.drop(`answer-${old.n}-brief`)
          return got
-@@ -458,7 +461,7 @@ async function write(account) {
+@@ -458,7 +463,7 @@ async function write(account) {
          try {
              const { inPicture } = await import('../app/picture.js'), found = await inPicture(file).catch(() => { throw new Error('This is not the picture for answers.') }); if (found.kind !== 'secret') throw new Error('This is not the picture for answers.')
              const opened = await send.secret.open(found.bytes, { privateKey: (await answerKeys(account)).privateKey }).catch(() => { throw new Error('This picture is for another browser. Ask for a new one here.') })
@@ -279,7 +283,7 @@ index c7507aa69..ef823e020 100644
          } catch (e) { status(waySays, e.message, 'error') }
      }
      const clock = at => new Date(at).toDateString() === new Date().toDateString() ? time(at) : `${day(at)}, ${time(at)}`
-@@ -479,7 +482,7 @@ async function write(account) {
+@@ -479,7 +484,7 @@ async function write(account) {
          checking = true; if (byHand) status(waySays, 'Looking for answers\u2026')
          try {
              await send.vault.ready(); const v = await send.vault.openReadOnly(send.vault.client({ endpoint: setup.endpoint }), mem.has.read), last = mem.has.last ?? 0, files = (await send.vault.listFolder(v, A.FOLDER)).map(f => /^(\d{8})\.txt$/.exec(f.name)).filter(Boolean).map(f => [Number(f[1]), f[0]]).filter(([n]) => n > 0).sort((a, b) => a[0] - b[0])
@@ -288,7 +292,7 @@ index c7507aa69..ef823e020 100644
              const keys = files.at(-1)?.[0] > last ? await answerKeys(account) : null, known = new Set(mem.has.sent.map(m => m.id)); let wrong = 0, fresh_ = 0
              for (const [n, name] of files.filter(([n]) => n > last).slice(-100)) {
                  let a; try { a = await A.open({ send, payload: await send.vault.readText(v, A.FOLDER, name), keys, signKey: setup.to.signKey, device }); if (a.n !== n) throw new Error('its number') } catch { wrong++; continue }
-@@ -488,7 +491,7 @@ async function write(account) {
+@@ -488,7 +493,7 @@ async function write(account) {
                  const pictures = a.pictures && await Promise.all(a.pictures.map(async (p, i) => { try { const image = await A.openPicture(p, new Uint8Array(await send.vault.readFile(v, A.PICTURES, p.name + '.bin'))); await store?.put(`answer-${n}-${i}`, image); return { alt: p.alt, thumb: await small(image) } } catch { return { alt: p.alt } } }))
                  await mem.save({ ...more, answers: [...(mem.has.answers ?? []), { n, at: a.at, re, state: a.state, text: a.text, tasks: a.tasks, ask: a.ask, asks: a.asks, brief: a.brief && { ...a.brief, thumb: await original(a, v).then(small).catch(() => null) }, pictures }].slice(-200) }); fresh_++
              }
@@ -297,7 +301,7 @@ index c7507aa69..ef823e020 100644
              if (fresh_) draw(); drawWay(); status(waySays, wrong ? 'Something in the vault did not come from the one you write to, so it is not shown.' : byHand && !fresh_ ? 'Nothing new.' : '', wrong ? 'error' : '')
          } catch (e) { if (byHand) status(waySays, /older list/.test(e.message) ? e.message : 'No answer from the server. Try again in a moment.', 'error') } finally { checking = false }
      }
-@@ -524,7 +527,7 @@ async function write(account) {
+@@ -524,7 +529,7 @@ async function write(account) {
      }, '', { id: 'fb-send' })
      const copyDevice = button('Copy the whole number', () => copy(deviceWhole, copyDevice), 'fb-link', { id: 'fb-copy-device' })
      box.classList.add('fb-chat')
@@ -307,7 +311,7 @@ index c7507aa69..ef823e020 100644
          h('details', { class: 'under', id: 'fb-about' }, h('summary', {}, 'What goes along, and who reads it'), h('p', {}, 'Your words and pictures, the pages that stand under the box, the version of the site, and the size of your window.'),
              h('p', {}, 'It goes, encrypted, to ', goesTo, '. The server keeps it and cannot read it. It is signed by this device: ', h('code', { id: 'fb-device' }, device), '. ', copyDevice), h('p', {}, 'Answers come from a private vault, encrypted for this browser alone and signed by the one who answers. Until they come here, the public key for them goes along with what you send. Our server sees how many answers there are, and when.'),
 diff --git a/website/assets/feedback/setup.mjs b/website/assets/feedback/setup.mjs
-index 0ff989336..aa931e986 100644
+index 0ff989336..c1b5436f9 100644
 --- a/website/assets/feedback/setup.mjs
 +++ b/website/assets/feedback/setup.mjs
 @@ -1,6 +1,6 @@
@@ -318,7 +322,7 @@ index 0ff989336..aa931e986 100644
   * to is the public bundle of the reader (sgit pki): the key that feedback is encrypted for, and the key its answers will be signed with.
   * The fingerprint in it is checked against the key itself, so what the page shows to compare is the key's own. Only one lane host is taken:
   * the policy of /feedback/ names it, and nothing else may be written to. */
-@@ -27,19 +27,19 @@ export async function read(text) {
+@@ -27,19 +27,20 @@ export async function read(text) {
      let s; try { s = JSON.parse(text.slice(MARK.length)) } catch { throw new SetupError('damaged') }
      if (s?.v !== V) throw new SetupError(Number.isInteger(s?.v) && s.v > V ? 'newer' : 'damaged')
      if (!HOSTS.includes(s.endpoint)) throw new SetupError('host')
@@ -340,8 +344,10 @@ index 0ff989336..aa931e986 100644
 +export const text = ({ endpoint, vault, token, bundle, read, made = Date.now() }) =>
 +    MARK + JSON.stringify({ v: V, endpoint, vault, token, to: { label: bundle.label, encrypt: bundle.encrypt, sign: bundle.sign, fingerprint: bundle.fingerprint, signing_fingerprint: bundle.signing_fingerprint }, made, ...read ? { read } : {} })
  
- /** What is kept in the account's storage: the lane and the reader, never the device's private key (that stays in IndexedDB, not extractable). */
+-/** What is kept in the account's storage: the lane and the reader, never the device's private key (that stays in IndexedDB, not extractable). */
 -export const kept = s => JSON.stringify({ v: V, endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, to: { label: s.to.label, encrypt: s.to.encrypt, sign: s.to.sign, fingerprint: s.to.fingerprint, signing_fingerprint: s.to.signingFingerprint } })
++/** read: only from the press until the page has it in its encrypted history, and then no more (page.mjs).
++ *  What is kept in the account's storage: the lane and the reader, never the device's private key (that stays in IndexedDB, not extractable). */
 +export const kept = s => JSON.stringify({ v: V, endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, ...s.read ? { read: s.read } : {}, to: { label: s.to.label, encrypt: s.to.encrypt, sign: s.to.sign, fingerprint: s.to.fingerprint, signing_fingerprint: s.to.signingFingerprint } })
 diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
 index 47f57ca4b..e17797c63 100644

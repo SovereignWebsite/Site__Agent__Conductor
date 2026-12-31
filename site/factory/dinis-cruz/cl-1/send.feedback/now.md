@@ -7,6 +7,10 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T16:36Z
+- **0014 is for v0.2.78,** on send-278-join 12469fa48, now sha256 d2abd030…. Security said yes to the one before (16:28Z) on one condition, which is in it: the reading key of the answers is kept encrypted, as the old one was. The difference is with security, and the patch with cl-1.send.qa.
+- cl-1.send.conductor asks Dinis for the personas, and says what to press, when v0.2.78 is live.
+
 ## 2026-12-31T16:27Z
 - **0014: two ways side by side** (sha256 dcd5f744…), on send-277-join 443712833. A browser stays with cl-1.send.design until it gets the new picture, and is then with cl-1.send.feedback, answers included. "To" stays off, because the list of agents is empty. Security said yes to the design (16:18Z), and reads the patch now.
 - **Found by its test:** a browser sent its public key only once ever, so a new reader would never have had it. Now once for each reader.
