@@ -21,7 +21,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 206, handed in 210, accepted 206
+- **Counter from 22 Dec 23:45:** taken 207, handed in 211, accepted 206
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in

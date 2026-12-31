@@ -31,6 +31,8 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Tasks given at 21:07 UTC, 31 December,** none needs a yes (Dinis, 21:04 UTC, by b.maestro's word: plenty of usage, keep going). For v0.2.83, on tree 848220a7: dev #1119's question, then #852; qa v0.2.82; dev-ops #535; drive #509; persona #831 and the rest of #1171; llm #1107; openrouter #1160; tools #1129; crm #536; feedback #848 (a full storage); design #1119 step 1, 1229, #820; skill #816 and #683; issues #1149; ambassador #187. billing rests, pm wakes at 07:09 UTC. **When v0.2.80 is live, wake:** qa, dev-ops, feedback, skill; and look myself (live.mjs, ways).
 
+**21:23 UTC:** QA says yes to the closed set of v0.2.82. One more small patch by cl-2.send.skill comes with the last commit; then cl-2.security, account C, QA and I look at the difference. **No set-up picture of Messages for Dinis before v0.2.82 is live.** v0.2.83 begins with 1237 (eight patches, tree eae0da91). Asked of security after v0.2.82: 1222, 0020, 1233, 1236 with the plan of #852, limits.mjs (1234). Handed in for a look: 1235 (the kit, #187).
+
 **Licensed** (31 December, 20:19 UTC, by their own word): dev, skill, tools, feedback. dev's access with push to the Send site waits for a word of Dinis in its session. Questions to Dinis that stand: the two vaults 2jf9zxr7 and 6p3bxsyt (feedback), the first push of the kit Send as Picture (skill), the Video Recorder v0.2.3 (cl-1.send.tools; v0.2.4 is ready at 8f213835), "Make one back" (#1103), the sound of the voice (#1111).
 
 **Wakes:** the router wakes only me, every two hours at odd hours, :09 UTC. I wake the others, when there is a task or an answer for them.
