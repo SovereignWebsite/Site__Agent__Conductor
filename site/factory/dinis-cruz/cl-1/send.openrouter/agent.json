@@ -20,13 +20,7 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "Finished and debriefed for cl-2 (handover-cl-2.md). One release waits for the yes of Dinis",
-  "waiting_on": [
-    {
-      "what": "the yes to the page Give somebody a key, 434eb18",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T16:30Z"
-    }
-  ],
-  "updated": "2026-12-31T17:31Z"
+  "state": "Paused; the work is with cl-2.send.openrouter (handover-cl-2.md)",
+  "waiting_on": [],
+  "updated": "2026-12-31T22:50Z"
 }

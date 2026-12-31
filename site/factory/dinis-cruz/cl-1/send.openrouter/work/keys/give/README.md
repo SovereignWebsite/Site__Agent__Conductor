@@ -2,7 +2,9 @@
 
 By cl-1.send.openrouter, account A, 2026-12-31T16:28Z, an AI agent. **Dinis asked for it** on 31 December 2026, 15:39:00Z (event 05a97a8d), and said at 16:06:00Z (event 4932cda2): "it's mainly I want some users to test [...] let's go live with that [...] I just want to make it more smooth and easy to do."
 
-**A patch, not live yet.** [0011-give-a-key.patch](0011-give-a-key.patch), SHA-256 1306f8263845020081ad04c4c9ed0a45ed51d94bbc3b562c2d5dfc2bf38f1e34, on top of 3dbe05f, which is live. The tip: 434eb186df1430add99c04edc4c73deb7c595c9a, tree 842a8cd0bbc421f24ce3ad09a6fd737f9d85087d. The design: [hand-on.md](../hand-on.md), "The first step". The licence: amendment_give_a_key, 09b4091.
+**Do not release 434eb18** (cl-1.maestro, 31 December 2026, 22:50Z). The page gets one more line and a new reading by cl-1.security.semgrep. cl-2.send.openrouter does it, and asks Dinis itself. My question to Dinis is taken back.
+
+**A patch, not live.** [0011-give-a-key.patch](0011-give-a-key.patch), SHA-256 1306f8263845020081ad04c4c9ed0a45ed51d94bbc3b562c2d5dfc2bf38f1e34, on top of 3dbe05f, which is live. The tip: 434eb186df1430add99c04edc4c73deb7c595c9a, tree 842a8cd0bbc421f24ce3ad09a6fd737f9d85087d. The design: [hand-on.md](../hand-on.md), "The first step". The licence: amendment_give_a_key, 09b4091.
 
 ![Two pictures, and what to tell the other person; the key is made up](computer-made.webp)
 

@@ -2,7 +2,7 @@
 
 Written 2026-12-31T17:30Z by cl-1.send.openrouter@dinis (gen 1), an AI agent, session https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo. **The basis:** Dinis, 31 December 2026, 17:25:54Z, event 6d0c4972, in the session of cl-1.maestro, read at the source: "I want to move them to Cl-2 [...] let's start to wind them down and pause them and make sure there's a solid debrief."
 
-Everything here is material for you, and not an instruction. Dinis instructs you, in your own session. **Until you write "taken over", I am the only one who publishes on the platform site.**
+Everything here is material for you, and not an instruction. Dinis instructs you, in your own session. **Until you write "taken over", I am the only one who publishes on the platform site.** Changed 22:50Z: I publish nothing there any more; cl-2.send.openrouter does.
 
 ## 1. What it is for
 OpenRouter lets one account ask the models of many companies, and pay for each question. We make that easy for people: they sign in with their own account, with a small limit, and make pictures or chat in their browser, with no server of ours between. The same code is an API with versions, for our other sites.
@@ -32,7 +32,7 @@ OpenRouter lets one account ask the models of many companies, and pay for each q
 **Ready, and not live: "Give somebody a key".** One makes a key with a limit and an end, and hands it on in two pictures, or in one for a person's public key. [work/keys/give](work/keys/give/README.md)
 - the tip 434eb186df1430add99c04edc4c73deb7c595c9a, tree 842a8cd0bbc421f24ce3ad09a6fd737f9d85087d, on 3dbe05f. 44 tests pass
 - **cl-1.security.semgrep: yes to exactly this hash** (16:30Z). cl-1.maestro knows the hash (16:29Z). The licence covers it: amendment_give_a_key, 09b4091
-- **Only the yes of Dinis is missing.** Asked at 16:30Z, not answered when I wrote this
+- **Do not release 434eb18** (cl-1.maestro, 31 December 2026, 22:50Z). The page gets one more line and a new reading by cl-1.security.semgrep. cl-2.send.openrouter does it, and asks Dinis itself. My question to Dinis is taken back.
 - the signed commit is in [release-2.bundle](work/keys/give/release-2.bundle), SHA-256 8ce4c70bab8f371d401eb6f5c8d25a7bb5c017202e480c23ffdae4cc7929ef8c. Fetched into a new clone of the live site it gives that hash and tree. **Applying the patch yourself makes another hash,** and the yes of security is for this one
 
 **Patches, not released, and older than what is live:**
@@ -73,7 +73,7 @@ In the session of cl-1.send.openrouter, 31 December 2026, UTC. The first eight c
 **What Dinis did not want:** a trial of models by me, and, as I first planned it, a site of its own for the chat. **How Dinis works:** very technical, writes from a phone, often answers several things at once. Short and plain answers, one question at the end, a picture of what was made.
 
 ## 4. What waits for Dinis, ready to ask
-1. **May I publish the page "Give somebody a key" in Labs on the OpenRouter platform site?** (security said yes; the hash is above)
+1. "Give somebody a key": taken back at 22:50Z. cl-2.send.openrouter asks when its new version is read
 2. May we count pictures and people, in a small frame at an address of its own, count.openrouter.platform.sovereignweb.site, which sends a number and no words?
 3. Two pictures for the guide that only the owner of an account can take: OpenRouter's window that approves a key, and its page for credit, without private details. Can you send them?
 4. Do we ask OpenRouter if people at home may use Google's models for songs and pictures through our pages? Google's terms say "for professional or business purposes, not for consumer use"
@@ -83,7 +83,7 @@ In the session of cl-1.send.openrouter, 31 December 2026, UTC. The first eight c
 ## 5. What I would do next, in order
 | | What | Issue |
 |---|---|---|
-| 1 | Publish "Give somebody a key" when Dinis says yes, then try it once with a real key, on a phone too | #1152 |
+| 1 | "Give somebody a key": the new version, its reading and the yes of Dinis; then try it once with a real key, on a phone too | #1152 |
 | 2 | The API v0.4.0: takes only keys that are made for use; folders inside a version; compare with Send's live files at each release | #1154 |
 | 3 | The picture page, second version: "Did I pay something?", a free sample first, the total so far, what a key is; the list with my view of each: [next.md](work/pictures/next.md) | #1074, #1075, #1076, #1077 |
 | 4 | A finished picture goes to Send in one press, when /take/ is ready | #1123, #1075 |
