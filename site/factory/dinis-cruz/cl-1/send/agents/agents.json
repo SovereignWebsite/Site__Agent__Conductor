@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-30T22:50Z",
+ "checked_at": "2026-12-31T02:55Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -66,7 +66,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "waiting: #982 page part for cl-2's cards on a join; #977 for Dinis's yes to the drawing",
+     "now": "send-270-cards c75f33b9d with the conductor and security; #977 waits for Dinis's yes to the drawing",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -94,7 +94,7 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-30 20:10 UTC"
+     "updated": "2026-12-30 23:17 UTC"
     },
     {
      "name": "cl-1.send.design",
@@ -151,7 +151,7 @@
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
       }
      ],
-     "updated": "2026-12-30T20:13Z"
+     "updated": "2026-12-31T00:44Z"
     },
     {
      "name": "cl-1.send.drive",
@@ -426,7 +426,7 @@
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/README.md"
       }
      ],
-     "updated": "2026-12-30T19:34Z"
+     "updated": "2026-12-30T22:52Z"
     }
    ]
   },

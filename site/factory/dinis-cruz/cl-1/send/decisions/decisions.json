@@ -42,6 +42,21 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "The backup file of a persona: encrypted with eight words by default?",
+   "context": [
+    "Today the file opens by itself: who has it, has the keys. Encrypted, it needs eight words that nobody can bring back.",
+    "My advice: yes for the file that you save, with the open file as a named choice; no change for the copy in Google Drive."
+   ],
+   "why": "On 27 December you took words and passkeys out for Google Drive.",
+   "unlocks": "The programs that read it are written already, by cl-3.",
+   "say": "Encrypt the saved file. (Or: leave it as it is.)",
+   "issues": [
+    291
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "See what is inside a picture: shall we build the page as it is drawn?",
    "context": [
     "The drawing to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html",

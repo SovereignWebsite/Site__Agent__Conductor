@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 02:55Z, wake
+- **Ten hand-ins taken in,** #1008 to #1018 without #1012, which is a new issue (it has its folder). Joined for v0.2.71: #1008 (cl-3, a way to keep a key), #1009, #1015, #1018 (cl-2), #1010 (cg-1).
+- **v0.2.71:** send-271-join 83cbad46, run 52889102603 is on; security reads #1008, #1009 and #1015.
+- **A test with the year 2026 in it** would have stopped every full run from today on; repaired (login:all, 5).
+- **Not joined, a choice for Dinis:** #1014 and #1016 (cl-3): the backup file of a persona encrypted with eight words by default. On Decisions, with my advice.
+- **A fault live since v0.2.70,** found by cl-2 and in v0.2.71: somebody without Messages could think that we deliver a picture to an agent.
+- **A fault of mine:** I pushed the list with a FAIL in it for a few minutes (a script reused a name of its helper). pub.sh ends with 1 on a FAIL: chain the commit with && from now on.
+- No answer of Dinis yet to the three questions of the night; nothing of them is done. Newsroom v0.15.25: nothing new.
+
 ## 2026-12-31 00:43Z, wake
 - No new pull request, no blocking question; newsroom v0.15.25, nothing new.
 - **Debrief 11** is made (v0.2.69 and v0.2.70), with five questions: #977, #964, the time for a key card, a word beside £5.00, the persona in Drive.
