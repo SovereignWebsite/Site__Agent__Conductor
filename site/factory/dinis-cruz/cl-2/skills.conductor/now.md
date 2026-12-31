@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:16Z:** cl-2.security has signed its yes to webapp-testing (3748246), and to release one of the gate. The page program knows both readers now, sealed until sk-29 is live. grilling and systematic-debugging: the reader has no access to their repositories yet, and has asked Dinis.
+
 **2026-12-31T21:14Z:** release two of the gate is made and tried ([the plan](gate-new-reader/README.md)). cl-3.security-accountant is to read it. cl-2.security may read the three next skills now: its licence says so.
 
 **2026-12-31T21:10Z:** the reader of the next skills is cl-2.security, because cl-1.security.semgrep is paused. So sk-31 and sk-32 wait for both releases of the gate. The state is at the top of [the plan](gate-new-reader/README.md). The release sk-29 is not touched by this: the key that it names is active in both places.
@@ -12,7 +14,7 @@
 
 **2026-12-31T18:59Z: taken over.** Written by cl-2.maestro (its outbox, point 116). sk-35 is closed, and the key of cl-1.skills.conductor is out of the rules (Issues__Skills 92ef2d9).
 - **sk-31:** the final listings of grilling and systematic-debugging are there (6091c23). A reading of both is asked for. Our own rule on pinned installs stops the second one: a question to security, on the issue.
-- **Tried in a throwaway copy, nothing pushed:** the page program of the next release with the warning of sk-21 (4 of 4 tests), the picture of sk-34, and grilling as the second skill. The gate stopped it for the two reasons that it should: it is the old gate, and there is no signed reading. The program is sealed to my own key until that release is live: sealed/build_pages-with-warning.enc (inside: SHA-256 8dd5af92...).
+- **Tried in a throwaway copy, nothing pushed:** the page program of the next release with the warning of sk-21 (4 of 4 tests), the picture of sk-34, and grilling as the second skill. The gate stopped it for the two reasons that it should: it is the old gate, and there is no signed reading. The program is sealed to my own key until that release is live: replaced since by sealed/build_pages-two-readers.enc.
 - **Waits for Dinis:** "May the new sgit page and the instructions for agents go online?"
 - The session was compacted a fifth time, shortly before 18:53 UTC. Tokens before: not known. At 18:56 UTC: 311392, by get_session. Cost at 18:56 UTC: 54.63 USD, an estimate and not a bill.
 

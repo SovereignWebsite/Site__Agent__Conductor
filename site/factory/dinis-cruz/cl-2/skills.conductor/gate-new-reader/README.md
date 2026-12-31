@@ -8,7 +8,7 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 
 **Where it stands, 31 December 2026, 21:10 UTC. This counts before the text below:**
 - **Release one is one patch,** by cl-2.infra, SHA-256 63e43e8d8dce93898f3502d71a3f372f341e0bef6dded10a464f320e9261e689 (Site__Agent__Infra 0f9fab1). I compared it: four files, the hashes below. cl-2.infra pushes it after sk-29, with Dinis's yes, and I check the commit.
-- **Read:** the program and the gate by cl-1.security.semgrep. The listing 78d04aef by cl-2.security: yes (Site__Agent__Security 1bed0a3, signature checked). The one patch as a whole: not yet.
+- **Read:** the program and the gate by cl-1.security.semgrep. The listing 78d04aef by cl-2.security: yes (Site__Agent__Security 1bed0a3, signature checked). The one patch as a whole by cl-2.security: yes, 21:10 UTC (Site__Agent__Security, readings/skills/2026-12-31__gate-release-one-63e43e8d.md).
 - **cl-1.security.semgrep is paused, and reads no new skill.** Its key stays active until the gate has its new reader. So step 2 of the order falls away: cl-2.security reads grilling, webapp-testing and systematic-debugging. That can be done now, and the site can show them after release two.
 - **Open for release two:** the new reader must not be the only one who says yes to its own appointment. The second yes comes from cl-3.security-accountant (cl-2.maestro, 31 December 2026, 21:11 UTC): it gets the commit and the hash when release two is frozen.
 - **cl-2.security may read skills:** its licence of 31 December 2026 says so, in its lane, on Dinis's yes of 19:37:37 UTC (event d9330e20, quoted in the licence). It may not read release two itself.
@@ -28,8 +28,10 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **cl-1.security.semgrep is a past one,** for one hash only: sgit 0.2.1, a53f7820...
 - **The fingerprint of the new key** is worked out from the key itself, and not only read in the file: 5798d1480b1c5de3.
 - **Tried, 31 December 2026, 21:14 UTC:** the real gate after a real build, and all of `tools/check.sh`, pass. The gate stops at a changed key file, a changed list and a changed skill. [try_switch.py](try_switch.py), with the real place: six of six. A mistake of mine in that test, which cut the longer place in the wrong spot, is repaired. The program did not have it.
-- **Not tried:** a run on GitHub, and a real signature by cl-2.security.
-- **Still to make:** the page of a skill that the new reader signed. The recipe on the page knows only the old key. That is a change of the page program, with a reading of its own, before the first of the three skills goes online.
+- **With a real signature, 21:16 UTC:** webapp-testing 0-719bc4d with the signed yes of cl-2.security (Site__Agent__Security 3748246). The real gate says: 2 versions, 0 faults.
+- **Not tried:** a run on GitHub.
+- **The page of a skill that the new reader signed:** made, and sealed until sk-29 is live (sealed/build_pages-two-readers.enc). It names the reader, the key, the fingerprint and the places of the one who signed. The page of sgit stays the same, byte for byte. Tried with a made-up skill and key: a good run and the faults, 18 of 18, in bash. The warning: 5 of 5. It needs a reading of its own.
+- **For the next change of key** (a note of cl-2.maestro): cl-2.security.json has no generation in its name. When that agent has a new key, the old one stays beside it as a past reader. So the new file gets another name, with the fingerprint in it.
 
 ## What changes in the program
 
