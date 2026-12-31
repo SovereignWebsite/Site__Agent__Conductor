@@ -134,8 +134,8 @@
   "licence": {
     "file": "licence/licence.json",
     "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 9040cb3",
-    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send; amended 12:39Z: Issues__Send attached, to read only"
+    "commit": "Site__Agent__Maestro__Claude__1 abbd0ee",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send; amended 12:39Z: Issues__Send attached, to read; amended 12:48Z: comments, labels, opening and closing issues on GitHub"
   },
   "secrets_incidents": [],
   "key_exposures": [],
