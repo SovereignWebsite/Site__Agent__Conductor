@@ -21,7 +21,7 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "Slides of a debrief with notes and links are live and tried. No real people in the CRM yet: the licence is not complete",
+ "state": "Answers to a debrief go into Messages with one press: built, read by security, waits for v0.2.75. No real people in the CRM yet: the licence is not complete",
  "done": [
   {
    "when": "2026-12-31T11:29Z",
@@ -53,22 +53,18 @@
   {
    "what": "slides of a visitor: private or open at first (Issues__Send 889)",
    "who": "Dinis Cruz",
-   "since": "2026-12-29T23:15Z"
-  },
-  {
-   "what": "a yes to the token of the feedback lane, so that debriefs come in Messages",
-   "who": "Dinis Cruz",
-   "since": "2026-12-29"
+   "since": "2026-12-29T23:15Z",
+   "unlocks": "cl-1.security.semgrep reads the plan, and I build the page where a visitor makes slides with a question",
+   "advice": "private at first, open with one press",
+   "yes": "Slides are private at first"
   },
   {
    "what": "the names on the envelope of a letter: shown or hidden at first",
    "who": "Dinis Cruz",
-   "since": "2026-12-27T10:52Z"
-  },
-  {
-   "what": "send the three test mails to his own accounts, from Mails to send",
-   "who": "Dinis Cruz",
-   "since": "2026-12-26T14:25Z"
+   "since": "2026-12-27T10:52Z",
+   "unlocks": "the question is closed; nothing has to be built",
+   "advice": "hidden, as today: the outside of a letter names nobody, and the names are inside",
+   "yes": "Names stay hidden on the envelope"
   },
   {
    "what": "how long the server keeps backups and logs, and then the licence (real people in the CRM wait for it)",
@@ -90,5 +86,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-31T11:29Z"
+ "updated": "2026-12-31T13:00Z"
 }

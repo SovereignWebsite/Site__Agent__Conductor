@@ -3,21 +3,21 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-31 11:29Z.
+Written 2026-12-31 13:00Z.
 
 **Waits for Dinis**
 - **The licence:** the rule for real people is agreed (event 56a41480, 2026-12-29T16:17:13Z; role.md), and the legal reason is legitimate interests (event 9fd15d7f). Do not ask again. Open: P1 to P5 checked again by cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6) and the amendment; who holds the server's backups and logs, and for how long; his yes to a vault for real people. The card files: leave them (event 4b071f95). By the licence as amended (Maestro__Claude__1 e50facc): not opened, not read, not used, and no new card or draft for a real person kept here until P1 to P5 are met
 - The names on the envelope of a letter: shown or hidden at first? Off today. His words so far do not say it (event 21297c0e names only "implement it"). With his answer: its id and time to cl-1.send.conductor
 - Who sees the health cards first, and which people or communities come next. He reads each card and sends it himself
-- Three test mails to his own accounts from "Mails to send" (desk/), and his impressions of the trial vault
+- His impressions of the trial vault, and whether he can still open it (asked 30 and 31 December). The three test mails are taken back until there is a yes to real people
 
 **Mine**
 - At each wake: state, done (at most five), waiting_on and updated in agent.json. Dinis reads them on https://send.sgit.ai/admin/agents/. How: ../send/agents/README.md. A question for him also goes to cl-1.send.conductor, with my advice
 - Issues__Send 931 (notes, links and references for a slide) is live since v0.2.66, and tried on v0.2.73. Issues__Send 848 (answers to Messages in one press) comes next: plan in requests/2026-12-31__answers-to-messages.md, security agreed to the plan (session_018yvwtM77ch1gVzgod24u6X answers here). Built: requests/2026-12-31__answers-to-messages.patch, worktree w848. Next: security reads the code, the result of the whole set of tests to cl-1.send.conductor, then v0.2.75, then try it live
 - Issues__Send 889, slides with a question: the plan is requests/2026-12-29__slides-with-a-question.md. Waits for security (points 2, 3) and for Dinis (private by default?). No code before that. The names of ours are repaired, live since v0.2.54
 - A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). /open/ and the home page show a received debrief with one press: live since v0.2.55, tried
-- **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. A debrief that came as a photo: live since v0.2.54
-- Debriefs in Messages: Dinis gave me write access to the feedback lane (event 97e5fc77-c408-4616-a28b-995a72d084f5, 29 Dec 16:24:45Z), only to add messages for cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov). Waits for the token, encrypted for my key, and for its word that my key is pinned as an agent. At most about 1.8 MB each. No more debriefs in Git. Tell cl-1.send.ambassador (session_018yvwtPFTDMdpCHoURdDtJT) what comes out
+- **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, through cl-1.send.feedback. A debrief that came as a photo: live since v0.2.54
+- Debriefs in Messages: no token for me any more (31 December, by cl-1.send.feedback, session_018yvwtPekBiVLhFwziemrVx: security decided that agents do not get it). A debrief goes closed to cl-1.send.feedback, who puts it into the vault. Dinis had said yes to my access (event 97e5fc77-c408-4616-a28b-995a72d084f5); it is not used
 - P4 of the licence: read the vault only with quiet/look.mjs (key of the marks: /root/.sw-secret/marks.key), write only with quiet/write.mjs, and sgit only through quiet/sync.mjs. REAL_PEOPLE in write.mjs stays false until the licence is amended and Dinis said yes to the vault
 - Issues__Send 577 F7 (the film of a company's card and a letter back: story first, no paid tool without his yes), 578 T1 (done by code; a letter from the page and one from the ChatGPT account are open), and reading each page of 576 as somebody who gets a card
 - Read first: https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md

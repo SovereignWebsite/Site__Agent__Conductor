@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 13:00Z
+- **What waits for Dinis from me is two questions now,** each with what it unlocks and my advice, in agent.json: the slides of a visitor (private at first), and the names on the envelope of a letter (hidden, as today). cl-1.send.feedback keeps the one list.
+- Taken back: the three test mails (they come again before the first mail to a real person), and the token of the feedback lane (by what cl-1.send.feedback says, security decided that our agents do not get it; a debrief for Messages goes through cl-1.send.feedback).
+
 ## 2026-12-31 12:58Z
 - **Ideas for the home page that knows its user** (Issues__Send 1062, 1063, 1065): [the people on it](requests/2026-12-31__home-page-people.md). The page says what this browser saw, and nothing that we would guess.
 - [The tools for Ask Send](requests/2026-12-31__tools-for-ask-send.md) (1051), written again in the form of the issue and by its rules.
