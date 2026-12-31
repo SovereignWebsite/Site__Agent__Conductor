@@ -1,0 +1,120 @@
+From ac8a4bb94951bbcf44a482fcc89d20fabe8b716c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:03:54 +0000
+Subject: [PATCH] The picture page: did I pay something, what a key is, the
+ total so far, and what costs nothing
+
+Agent: cl-2.send.openrouter@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit
+---
+ site/pictures/index.html   |  1 +
+ site/pictures/pictures.css |  1 +
+ site/pictures/pictures.mjs | 20 +++++++++++++-------
+ tests/pictures.test.mjs    | 11 +++++++++++
+ 4 files changed, 26 insertions(+), 7 deletions(-)
+
+diff --git a/site/pictures/index.html b/site/pictures/index.html
+index 87f11bd..4456007 100644
+--- a/site/pictures/index.html
++++ b/site/pictures/index.html
+@@ -52,6 +52,7 @@
+ <section id="result" aria-label="Your pictures">
+ <div id="made"></div>
+ <div id="empty">
++<p><strong>Without an account and without money:</strong> look at the two pictures below. Or do you have a picture already? <a href="https://send.sgit.ai/send/" target="_blank" rel="noopener noreferrer">Send it, encrypted, with SGit Send</a>.</p>
+ <h2>Made with these models</h2>
+ <div class="gallery">
+ <figure><img src="/pictures/example-1.webp" width="610" height="758" alt="A slide with the title Re-anchoring: keep an agent&#39;s rules alive, and a small boat whose anchor holds a folder with the word rules."><figcaption>Nano Banana 2.1, a slide. A picture cost about 4 cents.</figcaption></figure>
+diff --git a/site/pictures/pictures.css b/site/pictures/pictures.css
+index f31fbdf..c56e7d7 100644
+--- a/site/pictures/pictures.css
++++ b/site/pictures/pictures.css
+@@ -15,3 +15,4 @@ dialog{border:0;padding:0;background:transparent;max-width:98vw;max-height:98vh}
+ button.chip,.chips span,summary,.button{overflow-wrap:anywhere;max-width:100%}.chips label{max-width:100%}#account{flex-wrap:wrap}#account p{flex:1 1 12rem}.gallery{grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr))}#made .row p{flex-basis:100%}
+ #made .row{flex-wrap:wrap}#made .row>button,#made .row>a{flex:none}#examples{align-items:center}button.chip{padding:.3rem .8rem}#words{min-height:7.5rem}#more{margin-top:.8rem;border:1px solid var(--line);border-radius:12px;padding:0 .9rem;background:var(--card)}#more[open]{padding-bottom:.9rem}#more fieldset{margin-top:.3rem}#kinds .chips span{padding:.45rem .75rem;font-size:.95rem}#who{font-size:.95rem}
+ main.read{max-width:46rem}
++#account .about{flex-basis:100%;font-size:.95rem}#account .about p{margin:.2rem 0 .6rem}
+diff --git a/site/pictures/pictures.mjs b/site/pictures/pictures.mjs
+index e6302b5..75f0b2f 100644
+--- a/site/pictures/pictures.mjs
++++ b/site/pictures/pictures.mjs
+@@ -19,7 +19,7 @@ const EXAMPLES = [
+ ]
+ const FAULTS = { key: 'OpenRouter does not accept the key any more. It may have ended. Press again to sign in.', refused: 'This was refused, by OpenRouter or by the model. Often it is about what the words ask for. Change them, and try again.', request: 'OpenRouter could not take this for this model. Try another model.', rate: 'Too many pictures just now. Wait a little, and try again.', late: 'No picture came in time. It may still cost something.', down: 'The model did not work just now. Try again, or another model.', network: 'OpenRouter could not be reached.', cut: 'The connection broke before the picture was here. It may still have cost something.', answer: 'What came back is no picture that we can show.' }
+ const HIDES = { key: 'a key', link: 'a link with a secret in it', words: 'the words of a backup', password: 'a password' }
+-let key = null, info = null, manage = null, spent = 0, unsure = false, busy = null, unsaved = 0
++let key = null, info = null, manage = null, spent = 0, unsure = false, busy = null, unsaved = 0, total = 0, more = false          // total: what this page has spent since it was opened, with every key. more: and perhaps something that we do not know
+ let kind = KINDS[0], shape = SHAPES[0], model = PICTURES[0]
+ 
+ /** A group of choices as radio buttons: list of { id, name }. */
+@@ -27,21 +27,27 @@ function choices(at, title, list, chosen, on, draw = x => [x.name]) {
+     const name = at; $(at).replaceChildren(el('legend', { textContent: title }), el('div', { className: 'chips' }, ...list.map(x => el('label', {}, el('input', { type: 'radio', name, value: x.id, checked: x === chosen, onchange: () => on(x) }), el('span', {}, ...draw(x))))))
+ }
+ const pick = (at, x) => { for (const i of $(at).querySelectorAll('input')) i.checked = i.value === x.id }
++const so = () => !more ? cents(total) : total ? `at least ${cents(total)}` : 'something that we do not know'
++/** What a try cost, for this key and for the page. null: not known. */
++const paid = usd => { if (usd === null) unsure = more = true; else { spent += usd; total += usd } }
+ function say() {
+     $('hint').textContent = kind.hint; $('chosen').textContent = `${shape.name}, by ${model.name}, ${about(model)}. Change`; $('who').textContent = `Your words go to OpenRouter and to ${model.who}. ${model.keeps} So write nothing private.`
+-    $('price').textContent = `One try costs ${about(model)}, ${model.seen}. Not each try is a good one.`
++    $('price').textContent = `One try costs ${about(model)}, ${model.seen}. Not each try is a good one.${total || more ? ` So far ${so()} on this page. With one more: ${more ? 'at least' : 'about'} ${cents(total + model.usd)}.` : ''}`
+     const go = $('go'); go.textContent = busy ? 'Stop' : key ? 'Make the picture' : 'Sign in and make the picture'; go.classList.toggle('main', !busy)
+     $('account').replaceChildren(...key ? [el('p', {}, el('strong', { textContent: manage ? 'Signed in. ' : 'You use a key that you were given. ' }), `${unsure ? 'At most ' : ''}$${Math.max(0, (info.left ?? info.limit) - spent).toFixed(2)} of $${info.limit.toFixed(2)} left on this key.`), button('Disconnect', () => { const at = manage; forget(); say(); tell('This page has forgotten the key.', at && away('End it at OpenRouter', at)); $('go').focus() })]
+-        : [el('p', {}, `The first time, a window of OpenRouter opens. You pay there, from your own credit. We ask for a key with a limit of $${LIMIT} that ends after one day. `, el('a', { href: '/guide/', textContent: 'No account yet? The guide shows how' }), '.'), given_])
++        : [el('p', {}, `The first time, a window of OpenRouter opens. You pay there, from your own credit. We ask for a key with a limit of $${LIMIT} that ends after one day. `, el('a', { href: '/guide/', textContent: 'No account yet? The guide shows how' }), '.'), about_, given_])
+ }
+ const tell = (text, ...more) => $('says').replaceChildren(...text ? [el('p', {}, text, ...more.filter(Boolean).flatMap(m => [' ', m]))] : [])
+ function forget() { noSignIn(); busy?.abort(); key = info = null; spent = 0; unsure = false }
+ 
++/** For the first time that one signs in: credit and a key, in plain sentences. One element, so that it stays open while the page changes. */
++const about_ = el('details', { className: 'about' }, el('summary', { textContent: 'What is credit, and what is a key?' }), p('Credit is money that you put into your own account at OpenRouter. Each picture is paid from it. We never get it.'),
++    p(`A key lets this page use that credit. What it may spend: at most $${LIMIT}, for one day.`), p('Where it is kept: in the memory of this page. It is gone when you close the page.'), p('How to end it: Disconnect makes this page forget it, and shows the way to OpenRouter, where you end it for good. After one day it ends by itself.'))
+ /** A key that somebody else made: it is used like one from the sign-in, and there is nothing here to end it with. */
+ const given_ = givenKey({ tell, free: () => !busy, taken: (got, i) => { key = got; info = i; manage = null; spent = 0; unsure = false; say(); tell('This page has the key now, in its memory.') } })
+ /** Signs in, at a press. true when there is a key that has a limit and an end. */
+ async function enter() {
+-    tell('Waiting for the window of OpenRouter…'); const got = await signIn({ limit: LIMIT, ends: ENDS, label: 'Make a picture', back: '/chat/back/' }); if (!got) { tell('You are not signed in, and nothing was made. Your words are still here.'); return false }
++    tell('Waiting for the window of OpenRouter…'); const got = await signIn({ limit: LIMIT, ends: ENDS, label: 'Make a picture', back: '/chat/back/' }); if (!got) { tell('You are not signed in, and nothing was made. Your words are still here. Did you pay something? Only if you put money into your account at OpenRouter. It is still there, and it is yours.'); return false }
+     const at = await manageAt(got); let i = null; try { i = await keyInfo({ key: got }) } catch { /* below */ } const ends = Date.parse(i?.ends), no = unfit(i)
+     if (no) { tell(no === 'use' ? 'This key is not made for asking models alone, so this page did not take it.' : i ? 'This page takes only a key that has a limit and an end. Press again, and leave both as they are.' : 'OpenRouter made a key, but did not say what limit it has. So this page did not take it.', away('End that key at OpenRouter', at)); return false }
+     key = got; info = { ...i, ends }; manage = at; spent = 0; unsure = false; tell(''); note('signed-in'); return true
+@@ -57,10 +63,10 @@ async function make(from) {
+         const time = p('', 'small'), wait = el('div', { className: `wait ${job.shape.id}`, ariaHidden: 'true' }), began = Date.now(), tick = () => { time.textContent = `${job.model.name} is at work: ${Math.round((Date.now() - began) / 1000)} seconds.${job.model.seconds ? ` It took about ${job.model.seconds} when we measured.` : ''}` }
+         card = el('article', {}, wait, time); tick(); clock = setInterval(tick, 1000); $('empty').hidden = true; $('made').prepend(card); card.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); tell(`${job.model.name} is making your picture.`); note('asked', job)
+         const got = await picture({ key, model: job.model, prompt, ratio: job.shape.ratio, signal: mine.signal, title: 'Make a picture (unofficial)' })
+-        if (got.stopped) { unsure = true; card.remove(); note('stopped', job); return tell('You stopped this. We do not know what it cost: some models finish the picture and charge for it.') }
+-        if (got.usd === null) unsure = true; else spent += got.usd; show(card, job, got); note('made', job); tell('Your picture is here.')
++        if (got.stopped) { paid(null); card.remove(); note('stopped', job); return tell('You stopped this. We do not know what it cost: some models finish the picture and charge for it.') }
++        paid(got.usd); show(card, job, got); note('made', job); tell('Your picture is here.')
+     } catch (e) {
+-        card?.remove(); note('failed', job); if (e?.cost) spent += e.cost.usd; else if (['late', 'cut', 'answer'].includes(e?.code)) unsure = true
++        card?.remove(); note('failed', job); if (e?.cost) paid(e.cost.usd); else if (['late', 'cut', 'answer'].includes(e?.code)) paid(null)
+         if (e?.code === 'credit') tell(info && (info.left ?? info.limit) - spent < job.model.usd ? 'The limit of this key is used. Disconnect, and sign in again for a new one.' : 'OpenRouter says that there is not enough credit in your account.', el('a', { href: '/guide/#credit', textContent: 'How to add credit' }))
+         else { tell(FAULTS[e?.code] ?? 'Something went wrong in this page. Nothing more is sent.', e?.code === 'key' && manage && away('Your key at OpenRouter', manage)); if (e?.code === 'key') { key = info = null } }
+     } finally { clearInterval(clock); if (busy === mine) busy = null; if (!$('made').children.length) $('empty').hidden = false; say() }
+diff --git a/tests/pictures.test.mjs b/tests/pictures.test.mjs
+index 57c8d26..03c283d 100644
+--- a/tests/pictures.test.mjs
++++ b/tests/pictures.test.mjs
+@@ -66,6 +66,17 @@ test('no key without a limit and an end, none after a closed window, and nothing
+     { const v = await open({ info: { limit: 2, expires_at: day(), is_management_key: true } }); await v.write('A fox'); await v.go.click(); await v.says('not made for asking models alone'); assert.equal(v.drawn().length, 0); await v.end() }
+     const c = await open({ auth: 'closed' }); await c.write('A fox'); await c.go.click(); await c.says('nothing was made. Your words are still here'); assert.equal(c.drawn().length, 0); await c.end(); const f = await open({ framed: true }); await f.page.frameLocator('iframe').getByRole('link', { name: 'Open it in a tab' }).waitFor(); assert.equal(await f.page.frameLocator('iframe').locator('button, textarea').count(), 0); await f.end()
+ })
++test('nobody signed in: what costs nothing, what a key is, and after a closed window whether one has paid', async () => {
++    const v = await open({ auth: 'closed' }), free = v.page.locator('#empty a').first(); assert.match(await v.page.locator('#empty').innerText(), /^Without an account and without money/); assert.deepEqual([await free.getAttribute('href'), await free.getAttribute('rel')], ['https://send.sgit.ai/send/', 'noopener noreferrer']); assert.doesNotMatch(await v.page.locator('#price').innerText(), /So far/)
++    await v.page.getByText('What is credit, and what is a key?').click(); const t = await v.page.locator('.about').innerText(); for (const x of ['at most $2, for one day', 'in the memory of this page', 'you end it for good']) assert.ok(t.includes(x), x)
++    await v.write('A fox'); await v.go.click(); await v.says('Did you pay something? Only if you put money into your account at OpenRouter'); assert.ok(await v.page.locator('.about p').first().isVisible(), 'it stays open'); assert.equal(v.drawn().length, 0); assert.deepEqual(v.faults, []); await v.end()
++})
++test('the total so far, and with one more: over two keys, with a fault that cost something, and honest when a cost is not known', async () => {
++    const price = v => v.page.locator('#price').innerText(), v = await open({ answers: [good(), good(0.18), good(0.04, SVG), { data: [{ b64_json: PNG }] }] }); await v.write('A fox'); await v.go.click(); await v.cards(1); assert.match(await price(v), /So far 4 cents on this page\. With one more: about 8 cents\./); assert.equal(await v.page.locator('.about').count(), 0)
++    await v.page.getByRole('button', { name: 'Disconnect' }).click(); assert.match(await price(v), /So far 4 cents/, 'the page has spent it, whatever the key'); await v.go.click(); await v.cards(2); assert.match(await price(v), /So far 22 cents/); assert.match(await v.page.locator('#account').innerText(), /\$1\.82 of/)
++    await v.go.click(); await v.says('no picture that we can show'); assert.match(await price(v), /So far 26 cents/); await v.go.click(); await v.cards(3); assert.match(await price(v), /So far at least 26 cents on this page\. With one more: at least 30 cents\./); await v.end()
++    const s = await open({ answers: ['wait'] }); await s.write('A fox'); await s.go.click(); await until(s.page, () => !!document.querySelector('.wait')); await s.go.click(); await s.says('You stopped this'); assert.match(await price(s), /So far something that we do not know on this page\. With one more: at least 4 cents/); await s.end()
++})
+ test('what we would count is a word of a list, and never what somebody wrote; today nothing is sent', async () => {
+     const { note, connect, WHAT } = await import('../site/pictures/note.mjs'), got = []; const job = { text: 'secret words', kind: KINDS[1], model: CHEAP, shape: SHAPES[0] }; note('made', job); connect(x => got.push(x)); note('made', job); note('opened'); note('something else', job); assert.deepEqual(got, [{ what: 'made', kind: 'summary', model: CHEAP.id }, { what: 'opened' }]); assert.ok(WHAT.length === 8)
+ })
+-- 
+2.43.0
+

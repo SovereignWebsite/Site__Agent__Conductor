@@ -22,7 +22,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The hand-over is checked. The API v0.4.0 is ready as a patch. The four answers on Hugging Face are handed in (pull request 1172). Nothing live is touched: no licence yet",
+  "state": "Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. The answers on Hugging Face are handed in (pull request 1172). Nothing live is touched: no licence yet",
   "waiting_on": [
     {
       "what": "a licence of my own, before any push to the platform site",
@@ -45,10 +45,10 @@
       "since": "2026-12-31T17:57Z"
     },
     {
-      "what": "the reading of the API v0.4.0 (a98ed214, #1154)",
+      "what": "the reading of the API v0.4.0 (a98ed214, #1154) and of the picture page (ac8a4bb9, #1074)",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T17:57Z"
     }
   ],
-  "updated": "2026-12-31T17:57Z"
+  "updated": "2026-12-31T18:04Z"
 }
