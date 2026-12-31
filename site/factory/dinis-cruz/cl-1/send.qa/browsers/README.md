@@ -17,9 +17,12 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **renewed.mjs** is for after a release: first the pages that stood open, then what was kept.
 - **old-tabs.mjs** asks if a tab from before a release writes over what a new one wrote. For twins.
 - **letter.mjs** lets anna and finn swap keys, and write to each other.
+- **menu.mjs** walks the menu and Ask Send, on twins.
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 
 **Made by hand:** the key of cleo gets its end by a line of code, because a persona asks for no such key any more.
 
 Needs: Playwright for the whole machine, a checkout of the site (SITE) and of its API (SEND_API), a folder (HOME_OF).
+
+**A branch before its release:** run `python3 tools/open_tabs.py --add --history origin/dev` in its checkout first, as the deploy does, or the code of open pages is missing.

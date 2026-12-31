@@ -4,6 +4,18 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:13Z
+- **v0.2.74, send-274-join 39e7f49b, without the panel,** on twins that began on v0.2.73:
+  - **Open pages keep working,** with the step of the deploy (tools/open_tabs.py --add) run here first: it brings back r/fb2a2c1f61 and eight older builds. The www/ of the branch alone does not have them.
+  - **Kept as before** on the computer, the phone and in Portuguese: Messages, contacts, What you sent, Keys, a persona from its file.
+  - **Tools in the menu:** good on the computer, on the phone and in Portuguese.
+  - **Ask Send:** the list of commands, the search, /show and /look work on all three. An old tab of v0.2.73 can use the new panel; with /model it still said "Opening" after 9 seconds, where the new page says that the model does not answer.
+  - **To put right before it goes live, in words only:** "Nothing leaves your browser" stands right above the new button "Ask a language model (LLM)". With that one, questions do go out, as the privacy page says.
+  - **Not new, and it loses words:** a half-typed secret on /send/ is gone after /go, without a question. Test: work/0006.
+  - Smaller: /model is the first row of the list and is chosen already, so "/" and Enter opens the model.
+- **Not tried:** the model itself. My browsers do not reach ask.send.sgit.ai.
+- **Next:** the commit with the panel.
+
 ## 2026-12-31T11:50Z
 - **work/0005:** "We compared it" counts only for the card on the page. **work/0004** has a second form that fits it. Both for v0.2.75.
 - **Waits for:** the joined commit of v0.2.74.
