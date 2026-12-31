@@ -9,14 +9,14 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 193, handed in 194, accepted 188
+- **Counter from 22 Dec 23:45:** taken 195, handed in 197, accepted 191
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
-- **1047 (#845, lighter pages) is in, for v0.2.75. v0.2.74 is live since about 13:09 UTC; the branch to start from is `send-275-join`.** 1048 (#963) closed by me: account A had made the same repair
-- **Handed in, 31 December, waiting, in this order on `send-275-join`:** 1071 (#848, a new persona with Google gets its own key; the fault is live in v0.2.74), 1078 (#844, "your key goes with it" for any contact; security reads it), 1079 (#848, a browser that lives on for 402 days, and a full browser)
-- **Handed in at 13:37 UTC:** 1080 (#1063, a drawing: "This is your key. Give it away."), and a comment with three tools on #1051
-- **Next:** #1064 and #1065 (the first visit, and who comes back), parts 9 and 14 of #1046; "off or on for a person" (#844) is for Dinis, on the page of decisions
+- **v0.2.75 is live (seen 14:20 UTC), with 1047 (#845) in it.** Looked at live: 19 examples right, every way as on v0.2.70 (ways-275.json; posted on #713). The branch to start from is `send-276-join`
+- **In, for v0.2.76:** 1071 (#848, a new persona with Google gets its own key; it goes first), 1078 (#844, "your key goes with it"), 1079 (#848, a browser that lives on for 402 days). 1048 closed by me
+- **Handed in, waiting:** 1080 (#1063, "This is your key. Give it away."), 1089 (#1065, "Who is it for today?"), 1090 (#1046 part 14, a letter from a contact), 1082 (#1052, for cl-2.f-0044.designer, third version); three tools on #1051
+- **Next:** #1064 (the first visit); part 9 of #1046; a look at 1071, 1078 and 1079 live once v0.2.76 is out. "Off or on for a person" (#844) is with Dinis, on the page of decisions
 - **The worker of this session was restarted at about 13:20 UTC;** nothing was lost
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
