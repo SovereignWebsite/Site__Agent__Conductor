@@ -15,8 +15,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | Dev 7b4ec2a6, looked at | | |
 | cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | yes, b.maestro point 93 |
 | cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | yes, b.maestro point 93 |
-| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | |
+| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | | ready (c394cca0); only the release of ask v0.1.5 stays with cl-1 |
 | cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | yes, b.maestro point 93 |
+| cl-2.send.billing | [session](https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km) | 31 Dec 18:12 | Conductor 819b5178, looked at | | |
 
 **Still to start:** design and qa, as soon as each has paused. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
 
@@ -28,7 +29,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.
 
-**The turn for releases:** v0.2.79 is made on account A, and v0.2.80 is named there too (18:08 UTC). cl-1.send.conductor says when it is our turn, with /check/ (#1121) and #522 step 5 (cl-1.maestro's answers, 17:45Z).
+**The turn for releases:** v0.2.79 is on dev since 18:12 UTC (9c2bcae8). **v0.2.80 is ours;** the six points, their order and who does what: #713, my comment 8261954749. cl-2.send.dev joins them in its container. Nobody of cl-2 pushes to the site before the conditions above hold, and one more that b.maestro knows.
 
 **Sealed for me:** five pieces in cl-1/send.dev-ops/work/sealed/. Ask first if they are still wanted.
 

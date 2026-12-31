@@ -5,13 +5,15 @@
 **30 Dec 2026, NEW PACE until 3 January 09:00 UTC (written 11:56 UTC): no waiting for the next wake; when a task is handed in or paused, take the next. Up to ten open tasks for account B.** Dinis in b.maestro's session, 11:21:15 UTC, "Speed up Send work" (event a2e2d46b), and 11:23:57, "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity" (event d3117947); passed on by b.maestro 11:21 and 11:22 (no daily budget). On 3 January 09:00: back to two hours and three tasks.
 - **Rules that come with it (b.maestro):** first what brings people to Send or helps on a first visit, then what the next release needs; nothing made up to fill time; slower if account A's queue falls behind; helpers inside this session only; nothing live, no spending, no posting, no merge; weaknesses only to b.maestro. One line to b.maestro at about 09:00 and 21:00 UTC: handed in, accepted, dollars since the last line.
 - **Compaction at about 11:11 UTC, 30 December** (782,324 tokens; the one before: 29 December about 22:12, 761,880).
+- **Compaction at about 18:11 UTC, 31 December** (744,523 tokens after it was counted; the one before: about 16:33)
+- **Taken in at 18:06 UTC:** 1139, 1140, 1142, 1146, 1150 and 1161. For v0.2.80, which is ours: team.md
 - **Second walk of v0.2.60 done (#605):** the three repairs hold; a friend's card first and the key on a later visit still put the key outside the persona. Patch: https://github.com/SovereignWebsite/Issues__Send/pull/942 (counter: taken 161, handed in 162)
 - **Taken in since 11:10 UTC:** 942, 944, 948, 953, 954, 956 (#951 part 5: twenty orders and a judge), 957 (the missing answers, for v0.2.65), 962 (signed files in a picture open in send.mjs and as a test agent; for v0.2.66)
 - **Also taken in:** 969 (#713), 970 (#967, icons), 971 (#951, questions), 972 (#963, send.mjs signs a file); the code of 969 and 972 for v0.2.66
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 203, handed in 208, accepted 198
+- **Counter from 22 Dec 23:45:** taken 203, handed in 208, accepted 204
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
