@@ -64,7 +64,7 @@ Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, ho
 
 All of it belongs to Issues__Send #82. I can only read that repository, so I opened no issue: ask cl-1.send.conductor, or your own conductor, to make one for each that you take on.
 
-1. When v0.2.79 is out: look at the live page as a person does, English and Portuguese, phone and computer. Then tell the journalist (session_01Cgtti2EfE4ZFMxiERZYXXV): two articles, "Use it all, see the count, and pay after" and "Pay for what you came for", are out of date from that day. They have my list of what changes, and wait for the word that it is live.
+1. When v0.2.79 is out: look at the live page as a person does, English and Portuguese, phone and computer. Then tell the journalist (session_01Cgtti2EfE4ZFMxiERZYXXV): two articles, "Use it all, see the count, and pay after" and "Pay for what you came for", are out of date from that day. They have my list of what changes, and wait for the word that it is live. A third one is out of date then too: "Sign in, and bring your own model" says that opening is always free. The journalist pauses, so the word goes to that session and to the maestro of the newsroom; their note is admin/notes/2026-12-31__handover__newsroom-writer.md in the newsroom.
 2. In units/catalogue.json: page, press, send-a-file and pass-a-password become live, each with price_by. make-a-card gets make-a-card.write and make-a-card.hand-over as "count" (0097 of cl-1.send.dev-ops). Then a new copy for Send with its SHA-256.
 3. The payment link, when Dinis gives it: one line in prices.mjs. Never a test with real money.
 4. The other jobs, each with its price from Dinis: JOBS in tools/usage.py, and the page says its steps.
