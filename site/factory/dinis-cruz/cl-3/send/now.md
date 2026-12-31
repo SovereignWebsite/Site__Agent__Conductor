@@ -162,6 +162,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 14:18Z: #1069 (#833) and #1073 (#1052) taken in by cl-1 as dfb9bd13, for v0.2.76. Nothing of account C in review; next task as cl-3.maestro names it.
 - 31 Dec 14:24Z (14:23Z wake): took #1075 (comment 8256436066): handing a made picture on to Send. Read the brief and cl-1.send.design's drawing; mine adds the no-contact path, the who-can-open line before and after, the outside chosen visibly, Tilda's side, the phone note. One helper building the page (scratchpad d1075); then three made-up people, one helper at a time. After it: #1064 or #528.
 - 31 Dec 14:38Z: #1075 first version handed in as PR #1094 (hand.html; three made-up people tried it, drawing changed after each; helper runs 7, 643,500 tokens). Next: #1064 or #528, whichever is free.
+- 31 Dec 14:43Z: #528's open lines are cl-1.send.dev's (my part, PR #770, is in); took #1064 for account C (comment 8257003960): a first visit with the key as a gift, and the "can be lost" moment said when it matters. One helper building (scratchpad d1064); then three made-up people, thirty seconds each. Open in review: #1094.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
