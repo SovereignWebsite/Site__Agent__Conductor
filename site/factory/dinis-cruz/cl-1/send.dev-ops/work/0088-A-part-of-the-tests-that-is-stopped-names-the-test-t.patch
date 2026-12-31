@@ -1,0 +1,194 @@
+From 188172675036aa2cee48472fccb2cf3f6dfeb166 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:48:05 +0000
+Subject: [PATCH] A part of the tests that is stopped names the test that was
+ running, and says slow or hanging
+
+"Something hangs" was said of every part that took too long. On 31 December 2026 it was wrong:
+19 of the 20 tests of feedback_page had passed. Now the line says how many had ended, what ran and
+for how long. At GitHub a good part that took more than half of its time gives a warning.
+Six parts were above half: tests/parts.json has the middle of four runs at GitHub for them.
+No test and no rule for a limit changes.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/parts.json        | 13 +++++++------
+ tests/progress.mjs      | 23 +++++++++++++++++++++++
+ tests/run.mjs           | 14 ++++++++------
+ tests/test_progress.mjs | 26 ++++++++++++++++++++++++++
+ 4 files changed, 64 insertions(+), 12 deletions(-)
+ create mode 100644 tests/progress.mjs
+ create mode 100644 tests/test_progress.mjs
+
+diff --git a/tests/parts.json b/tests/parts.json
+index ea110056b6..34d850e527 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -38,8 +38,8 @@
+   {"file": "lean", "part": "all", "seconds": 5, "about": "the code that travels is the code of the repository without its comments (Issues__Send #845)"},
+   {"file": "lang", "part": "way", "seconds": 73, "about": "/open/, /secret/ and /secret/share/ in Portuguese, and no English word on the way (Issues__Send #554)"},
+   {"file": "lang", "part": "picture", "seconds": 25, "about": "the words on a picture made on a Portuguese page, and for who cannot see it (Issues__Send #581)"},
+-  {"file": "lang", "part": "list", "seconds": 94, "about": "the list of sentences, the tool for a translator, and every page with an address of its own, also without JavaScript (#581)"},
+-  {"file": "lang", "part": "looks", "seconds": 114},
++  {"file": "lang", "part": "list", "seconds": 276, "about": "the list of sentences, the tool for a translator, and every page with an address of its own, also without JavaScript (#581)"},
++  {"file": "lang", "part": "looks", "seconds": 258},
+   {"file": "places", "part": "all", "seconds": 60, "about": "one way to talk to three places: this browser, Google Drive, a vault (Issues__Send #508)"},
+   {"file": "persona", "part": "all", "seconds": 14, "about": "the menu of the personas and their looks, with made-up ones (Issues__Send #665)"},
+   {"file": "paint", "part": "all", "seconds": 12, "about": "the colour of the persona of a tab before the first paint, and what it reads (Issues__Send #665)"},
+@@ -52,6 +52,7 @@
+   {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
+   {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
+   {"file": "memory", "part": "all", "seconds": 5, "about": "a test that takes too much memory is stopped and named, before it takes the machine"},
++  {"file": "progress", "part": "all", "seconds": 5, "about": "a part that was stopped names the test that was running, and says slow or hanging; one near its limit gives a warning"},
+   {"file": "later_run", "part": "all", "seconds": 1, "about": "the weekly run of the tests with a later date: the machines of ci.yml, every part, no right to write, and never the green run of a release (Issues__Send #535)"},
+   {"file": "missing", "part": "all", "seconds": 10, "about": "a part of our own code that does not load is counted once, with the age of the page and nothing else (Issues__Send #528)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+@@ -67,7 +68,7 @@
+   {"file": "photo", "part": "open", "seconds": 41, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "who opens a photo that says where it was taken sees one quiet line (Issues__Send #450)"},
+   {"file": "photo", "part": "heic", "seconds": 81, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "the place comes off a HEIC photo in place; made-up files from pillow-heif (Issues__Send #450, security round 80)"},
+   {"file": "keys_picture", "part": "all", "seconds": 7, "about": "the picture of a sent file, made again on /keys/ (Issues__Send #418)"},
+-  {"file": "open", "part": "open", "seconds": 101},
++  {"file": "open", "part": "open", "seconds": 238},
+   {"file": "viewers", "part": "media", "seconds": 15, "about": "what somebody sent, shown on /open/ (Issues__Send #399)"},
+   {"file": "viewers", "part": "back", "seconds": 3},
+   {"file": "viewers", "part": "zip", "seconds": 24},
+@@ -90,7 +91,7 @@
+   {"file": "read_py", "part": "answers", "seconds": 120, "about": "read.py, the reader of our pictures with nothing to install, on every test picture (Issues__Send #683)"},
+   {"file": "read_py", "part": "values", "seconds": 60, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"], "about": "its encryption and its pictures against known values and two packages (Issues__Send #683)"},
+   {"file": "agents", "part": "agents", "seconds": 116, "pip": ["cryptography", "pillow", "pillow-heif==1.9.0"]},
+-  {"file": "google", "part": "google", "seconds": 45},
++  {"file": "google", "part": "google", "seconds": 92},
+   {"file": "signin", "part": "signin", "seconds": 20, "about": "the sign-in with Google, kept in this browser (Issues__Send #658)"},
+   {"file": "take", "part": "all", "seconds": 20, "about": "a film that a tool gives to Send, from window to window (Issues__Send #858)"},
+   {"file": "used", "part": "all", "seconds": 15, "about": "what you used, and what is left (Issues__Send #490); every name is made up"},
+@@ -133,7 +134,7 @@
+   {"file": "pictures", "part": "cards", "seconds": 11},
+   {"file": "pictures", "part": "pass", "seconds": 22},
+   {"file": "pictures", "part": "looks", "seconds": 64},
+-  {"file": "cases", "part": "jobs", "seconds": 25},
++  {"file": "cases", "part": "jobs", "seconds": 70},
+   {"file": "cases", "part": "looks", "seconds": 100},
+   {"file": "board", "seconds": 41},
+   {"file": "next", "seconds": 30},
+@@ -163,7 +164,7 @@
+   {"file": "send_program", "part": "make", "seconds": 50, "about": "the same program makes a secret, with every drawing, and a persona"},
+   {"file": "send_program", "part": "sign", "seconds": 25, "about": "a secret that a persona signed: whose key it was, and each way in which it does not fit"},
+   {"file": "send_program", "part": "file", "seconds": 30, "about": "a file in a picture by the same program, and a name from a stranger that stays in its folder"},
+-  {"file": "send_program", "part": "across", "seconds": 35, "about": "made by the program and opened on the page, and the other way round; and its page, /agents/send/"},
++  {"file": "send_program", "part": "across", "seconds": 116, "about": "made by the program and opened on the page, and the other way round; and its page, /agents/send/"},
+   {"file": "letters_program", "part": "all", "seconds": 15, "about": "the program for agents writes, opens and compares letters by code alone (Issues__Send #574 A5)"},
+   {"file": "letters_way", "part": "all", "seconds": 70, "about": "letters the whole way, as the trial's try.cjs went it: two browsers and an agent (Issues__Send #574)"},
+   {"file": "two_tabs", "part": "all", "seconds": 27, "about": "two identities of one person in two tabs of one browser: they swap keys and write to each other, both ways (the principles of Send, 1, 2, 4 and 8; Issues__Send #605)"},
+diff --git a/tests/progress.mjs b/tests/progress.mjs
+new file mode 100644
+index 0000000000..0865894641
+--- /dev/null
++++ b/tests/progress.mjs
+@@ -0,0 +1,23 @@
++/* progress.mjs: what a part of the tests was doing when run.mjs stopped it. It said "something hangs" for every one, and on 31 December 2026 that was wrong: 19 of the 20 tests of
++ * feedback_page had passed, one after the other, and only the time in parts.json was old. As a reporter of node it writes one line when a test begins and one when it ends, to a file that is still there after the stop. */
++export default async function* reporter(source) {
++    for await (const { type, data } of source) if ((type === 'test:dequeue' || type === 'test:complete') && !(data.nesting === 0 && /\.mjs$/.test(data.name))) yield JSON.stringify({ at: Date.now(), ends: type === 'test:complete', suite: type === 'test:complete' && data.details?.type === 'suite', id: `${data.nesting} ${data.line}:${data.column} ${data.name}`, name: data.name }) + '\n'
++}
++/** { ended, quiet, running }: how many tests had ended, for how many seconds none had, and [name, seconds] of those that were running. text: what the reporter wrote. */
++export function progress(text, now = Date.now()) {
++    const going = new Map(); let ended = 0, last = 0
++    for (const line of text.split('\n')) {
++        let e; try { e = JSON.parse(line) } catch { continue }          // the last line can be cut off
++        last ||= e.at; if (!e.ends) going.set(e.id, e); else { going.delete(e.id); if (!e.suite) { ended++; last = e.at } }
++    }
++    const s = at => Math.round((now - at) / 1000)
++    return { ended, quiet: last ? s(last) : 0, running: [...going.values()].filter((e, i, all) => !all.slice(i + 1).some(x => parseInt(x.id) > parseInt(e.id))).map(e => [e.name, s(e.at)]) }          // not what only holds others. When a test begins node 22 can call it a suite, so only the depth counts here
++}
++const short = name => name.length > 90 ? name.slice(0, 89) + '…' : name
++/** The line for a part that took too long. Slow: tests ended until shortly before. */
++export function tooLong(p, limit, usual) {
++    const now = p.running.slice(0, 3).map(([name, s]) => `"${short(name)}" (for ${s} s)`).join(', '), slow = p.ended > 0 && p.quiet < limit / 4
++    return `it was stopped after ${limit} seconds, and ${usual} are usual. ${p.ended} tests had ended${now ? `, and this one was running: ${now}` : ''}. ${slow ? 'It was still going on, so it may only be slow: look at its seconds in tests/parts.json' : `Nothing had ended for ${p.quiet} seconds: something may hang`}`
++}
++/** A part that is good, and has used more than half of its time: before it is stopped one day. */
++export const nearLimit = (seconds, limit, usual) => seconds > limit / 2 ? `it took ${seconds} of the ${limit} seconds after which it is stopped, and tests/parts.json says ${usual}: write there what it takes now, or make it faster` : ''
+diff --git a/tests/run.mjs b/tests/run.mjs
+index ad055ab2b3..d73207b292 100644
+--- a/tests/run.mjs
++++ b/tests/run.mjs
+@@ -16,10 +16,11 @@
+  * SEND_API and AXE as in browser.mjs. A part that skips, that ran no test, or that takes five times as long as it does at GitHub (never under three minutes), or that holds more than 3 GB of memory (memory.mjs), is a failure. So is a list that is not complete: it is checked first, each time. */
+ import { spawn, spawnSync } from 'node:child_process'
+ import { createHash } from 'node:crypto'
+-import { appendFileSync, chmodSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
++import { appendFileSync, chmodSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+ import { tmpdir } from 'node:os'
+ import path from 'node:path'
+ import { watch } from './memory.mjs'
++import { nearLimit, progress, tooLong } from './progress.mjs'
+ 
+ const HERE = import.meta.dirname, end = why => { console.error(`::error::${why}`); process.exit(1) }
+ const { parts: all, apart, chromium: AT_GITHUB } = JSON.parse(readFileSync(path.join(HERE, 'parts.json'), 'utf8'))
+@@ -111,16 +112,16 @@ function versionOf(browser) {
+ }
+ function run(p) {
+     return new Promise(ok => {
+-        const began = Date.now(), env = later(days, { ...process.env, ...alone(p), PART: p.part, WHERE: p.where ?? '', ...p.browser && p.browser !== 'usual' && { ONLY_CHROMIUM: p.browser } }); let out = ''
+-        const child = spawn(process.execPath, ['--test', '--test-reporter=tap', path.join('tests', `test_${p.file}.mjs`)], { cwd: path.join(HERE, '..'), env, detached: true })
++        const began = Date.now(), env = later(days, { ...process.env, ...alone(p), PART: p.part, WHERE: p.where ?? '', ...p.browser && p.browser !== 'usual' && { ONLY_CHROMIUM: p.browser } }), notes = path.join(mkdtempSync(path.join(tmpdir(), 'part-')), 'notes'); let out = ''
++        const child = spawn(process.execPath, ['--test', '--test-reporter=tap', '--test-reporter-destination=stdout', `--test-reporter=${new URL('progress.mjs', import.meta.url).href}`, `--test-reporter-destination=${notes}`, path.join('tests', `test_${p.file}.mjs`)], { cwd: path.join(HERE, '..'), env, detached: true })
+         const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, limit = Math.max(180, 5 * p.seconds), clock = setTimeout(() => { late = true; stop() }, limit * 1000); let late = false, heavy = ''
+         const unwatch = watch(child.pid, held => { heavy = held; stop() })
+         running.add(stop); child.stdout.on('data', d => { out += d }); child.stderr.on('data', d => { out += d })
+         child.on('close', code => {
+             clearTimeout(clock); unwatch(); running.delete(stop)
+-            const count = w => Number(out.match(new RegExp(`^# ${w} (\\d+)`, 'm'))?.[1] ?? 0), skip = out.match(/^(?:# )?SKIP.*/m)?.[0]
+-            const why = heavy ? `it was stopped, because it held ${heavy} of memory, and a machine of GitHub ends when it has no more` : late ? `it was stopped after ${limit} seconds, and ${p.seconds} are usual: something hangs` : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
+-            ok({ name: `${name(p)}${p.version ? `, Chromium ${p.version}` : ''}`, again: `${again(p)}${p.browser ? ` --in ${p.browser}` : ''}${days ? ` --later ${days}` : ''}`, why, out, pass: count('pass'), seconds: Math.round((Date.now() - began) / 1000) })
++            const count = w => Number(out.match(new RegExp(`^# ${w} (\\d+)`, 'm'))?.[1] ?? 0), skip = out.match(/^(?:# )?SKIP.*/m)?.[0], did = progress(existsSync(notes) ? readFileSync(notes, 'utf8') : ''), seconds = Math.round((Date.now() - began) / 1000); rmSync(path.dirname(notes), { recursive: true, force: true })
++            const why = heavy ? `it was stopped, because it held ${heavy} of memory, and a machine of GitHub ends when it has no more` : late ? tooLong(did, limit, p.seconds) : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
++            ok({ name: `${name(p)}${p.version ? `, Chromium ${p.version}` : ''}`, again: `${again(p)}${p.browser ? ` --in ${p.browser}` : ''}${days ? ` --later ${days}` : ''}`, why, out, pass: late || heavy ? did.ended : count('pass'), seconds, near: why ? '' : nearLimit(seconds, limit, p.seconds) })
+         })
+     })
+ }
+@@ -145,6 +146,7 @@ async function runAll() {
+             const r = await run(lane === 0 && atOnce > 1 ? todo.pop() : todo.shift());          // the first of several takes the longest part that is left, the others the shortest: they end together, and a quick failure still shows soon
+             if (stopped && r.why) continue
+             done.push(r); console.log(`::group::${r.why ? 'FAILED' : 'ok'}  ${r.name}  (${r.pass} tests, ${r.seconds} s)\n${r.out}\n::endgroup::`)
++            if (r.near && process.env.GITHUB_ACTIONS) console.log(`::warning title=${r.name}::${r.near}`)          // a machine of one's own is often slower, and says nothing about it
+             if (r.why) { console.log(`::error title=${r.name}::${r.why.replace(/%/g, '%25')}  Again, on your own machine: ${r.again}`); if (!goOn) { stopped = true; for (const stop of running) stop() } }
+         }
+     }))
+diff --git a/tests/test_progress.mjs b/tests/test_progress.mjs
+new file mode 100644
+index 0000000000..35a6b13341
+--- /dev/null
++++ b/tests/test_progress.mjs
+@@ -0,0 +1,26 @@
++/* test_progress.mjs: what run.mjs says of a part that it stopped (progress.mjs), with made-up tests in a process that is really stopped.   node --test tests/test_progress.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { spawn } from 'node:child_process'
++import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
++import os from 'node:os'
++import path from 'node:path'
++import { nearLimit, progress, tooLong } from './progress.mjs'
++
++test('a process that is stopped in the middle: the tests that ended are counted, and the one that ran is named, not the suite around it', async () => {
++    const dir = mkdtempSync(path.join(os.tmpdir(), 'progress-')), notes = path.join(dir, 'notes'), env = { ...process.env }; delete env.NODE_TEST_CONTEXT          // or node takes it for a part of this test
++    writeFileSync(path.join(dir, 'made-up.mjs'), `import { describe, test } from 'node:test'\ntest('the first', () => {})\ndescribe('a suite', () => { test('the second', () => {}); test('the third', () => new Promise(ok => setTimeout(ok, 60000))) })`)
++    const child = spawn(process.execPath, ['--test', '--test-reporter=tap', '--test-reporter-destination=stdout', `--test-reporter=${new URL('progress.mjs', import.meta.url).href}`, `--test-reporter-destination=${notes}`, path.join(dir, 'made-up.mjs')], { detached: true, stdio: 'ignore', env })
++    try {
++        for (let i = 0; i < 150 && !(existsSync(notes) && readFileSync(notes, 'utf8').includes('the third')); i++) await new Promise(ok => setTimeout(ok, 100))
++        process.kill(-child.pid, 'SIGKILL'); const p = progress(readFileSync(notes, 'utf8')); assert.equal(p.ended, 2); assert.deepEqual(p.running.map(r => r[0]), ['the third'])
++    } finally { try { process.kill(-child.pid, 'SIGKILL') } catch { /* stopped */ } rmSync(dir, { recursive: true, force: true }) }
++})
++test('slow and hanging are told apart; nothing at all, and a line that is cut off, are no fault; a part above half of its limit is named', () => {
++    const line = (at, ends, name) => JSON.stringify({ at: at * 1000, ends, suite: false, id: `0 1:1 ${name}`, name }), many = Array.from({ length: 19 }, (_, i) => [line(i * 9, false, `t${i}`), line(i * 9 + 8, true, `t${i}`)]).flat()
++    assert.equal(tooLong(progress([...many, line(170, false, 'the last')].join('\n'), 180000), 180, 7), 'it was stopped after 180 seconds, and 7 are usual. 19 tests had ended, and this one was running: "the last" (for 10 s). It was still going on, so it may only be slow: look at its seconds in tests/parts.json')
++    assert.match(tooLong(progress([line(0, false, 'a'), line(5, true, 'a'), line(5, false, 'b'), '{"at": 17'].join('\n'), 180000), 180, 7), /^it was stopped after 180 .* 1 tests had ended, .*"b" \(for 175 s\)\. Nothing had ended for 175 seconds: something may hang$/)
++    assert.deepEqual(progress(''), { ended: 0, quiet: 0, running: [] }); assert.match(tooLong(progress(''), 180, 7), /something may hang$/)
++    assert.equal(nearLimit(90, 180, 7), ''); assert.match(nearLimit(113, 180, 7), /^it took 113 of the 180 seconds .* says 7/)
++})
++test('run.mjs uses both', () => { const run = readFileSync(path.join(import.meta.dirname, 'run.mjs'), 'utf8'); assert.match(run, /late \? tooLong\(did, limit, p\.seconds\)/); assert.match(run, /r\.near && process\.env\.GITHUB_ACTIONS/) })
+-- 
+2.43.0
+

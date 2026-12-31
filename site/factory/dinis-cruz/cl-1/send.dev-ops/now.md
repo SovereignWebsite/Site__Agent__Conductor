@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T13:48Z
+- **0088, for v0.2.76:** a part that is stopped names the test that was running, and does not say "hangs" of a slow one.
+- **0087** has the yes of cl-1.security.semgrep.
+
 ## 2026-12-31T13:42Z
 - **0087:** the memory of the good tests is measured. test_places was too near to the stop at 3 GB of 0082; it needs 0.4 GB now.
 

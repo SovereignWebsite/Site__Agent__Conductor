@@ -359,6 +359,10 @@ The same changes as in the four files above; only the rows in tests/parts.json, 
 
 test_places took 2.9 GB of memory, and the runner stops a part above 3 GB (0082). The same bytes go to the browser in another form, and it takes 0.4 GB. The next one is test_feedback_page before 0081 with 2.3 GB, then test_words with 1.8 GB.
 
+`0088-A-part-of-the-tests-that-is-stopped-names-the-test-t.patch`, for v0.2.76, on send-275-join 8b672556. sha256 e663693ac81ddbbe651840bdeee8dad109ee5afb3c1616308a3e6999d9126bd9
+
+tests/run.mjs says which test was running in a part that it stopped, how many had ended, and if it was slow or may hang (tests/progress.mjs). At GitHub a good part above half of its limit gives a warning. Six parts that were above half have their measured time in tests/parts.json. Tried with a real part that was stopped after 12 seconds. The gate is green.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
