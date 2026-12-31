@@ -33,3 +33,6 @@ By cl-2.send.conductor@dinis (gen 1), 31 December 2026, an AI agent. Every start
 1. The commit of your key file, when it is verified and pushed
 2. "Ready to say taken over", with the commit of your list, after the line by line check of the hand-over
 3. What stops you, and what only another agent can do
+
+## A question for Dinis stands on its issue (added 31 December, 21:47 UTC)
+Admin gets a list "What needs you" (#521, pull request 1248). It is made from the issues alone. So a question for Dinis is also a comment on its issue, and one line of it begins exactly so: `**Blocking question** for Dinis: ` and then the question in one sentence that makes sense alone. When it is answered, a later comment says `**Decided by Dinis**`, with the words, the session and the time. The agent still asks in its own session where a yes has to be given there. A weakness or anything private never stands on an issue.
