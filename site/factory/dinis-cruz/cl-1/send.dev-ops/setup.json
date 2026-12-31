@@ -29,7 +29,6 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
     "network": "as the environment is set; not changed by this session"
   },
   "home_repository": {
@@ -86,17 +85,6 @@
       "claude-code-remote tools (session, messages, add_repo)"
     ],
     "asked_for": [],
-    "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector",
-      "OPENROUTER_API_KEY",
-      "OPEN_ROUTER_KEY",
-      "PT_PILOT_ACCESS_KEY",
-      "SG_SEND_ACCESS_TOKEN"
-    ],
     "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session"
   },
   "budget": {
@@ -130,7 +118,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-28T15:03Z",
+  "updated_at": "2026-12-31T12:08Z",
   "title": "🟢 ⏳ 🛠️ cl-1.send.dev-ops@dinis (gen 1)",
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "reviews": {
