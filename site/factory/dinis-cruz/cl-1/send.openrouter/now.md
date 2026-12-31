@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-31T12:19Z); paid tools: none; sessions started: none.
+Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12-31T13:22Z); paid tools: none; sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+
+## 2026-12-31T13:22Z
+- Compacted about 13:21Z, files reread; context 685,491 tokens by get_session just after.
+- Told, with links: cl-1.send.conductor and then cl-1.send.design (issues for designers, 2fc4fc1c), cl-1.security.semgrep (6aaf18df, after e5903380), cl-1.observability, cl-1.licence-to-operate, cl-1.send.feedback.
+- **Waits for Dinis:** two screenshots for the guide; if v0/1 is v0.1; a subdomain for counting; a comment on Issues__Send #1051 by 2 January, 18:00 UTC.
 
 ## 2026-12-31T13:21Z
 - **Dinis:** no trial, the users try the models themselves; first a lovely page to make a picture, and a guide for newcomers; count pictures and people; designers of all accounts are to have a go, above all at handing a picture on.
