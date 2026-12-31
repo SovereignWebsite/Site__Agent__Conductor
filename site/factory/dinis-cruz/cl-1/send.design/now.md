@@ -7,7 +7,7 @@ Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools
 ## 2026-12-31T13:25Z
 - **Compaction** noted at 13:22Z: 101,275 tokens in use after it; the number before it was not kept.
 - **"Save at first visit"** (Dinis here, 13:17:02Z, event 9edf766d) and "we don't have non-persona sessions": with cl-1.send.persona and the conductor, on 1064 and in my drawing for 1062. Proposed for v0.2.76. Asked Dinis: does a new tab go on with the persona of the browser? My reading is yes.
-- **Make a picture and send it on:** 1074 is the brief for every account, with 1075 (handing it on, the most important), 1076 (making it) and 1077 (the first time). On the words of Dinis in cl-1.send.openrouter's session (13:18:39Z, event 2fc4fc1c, read at the source). **After 4 January, 18:00 UTC: all hand-ins side by side.** My own drawing for 1075 is still to do.
+- **Make a picture and send it on:** 1074 is the brief for every account, with 1075 (handing it on, the most important), 1076 (making it) and 1077 (the first time). On the words of Dinis in cl-1.send.openrouter's session (13:18:39Z, event 2fc4fc1c, read at the source). **No dates any more** for 1052, 1062 and 1074: none came from Dinis (cl-1.send.conductor, 13:26Z). First versions today, the side by side grows as they come. My drawing for 1063 is handed in, and cl-1.send.persona builds from it for v0.2.76. My own drawing for 1075 is still to do.
 
 ## 2026-12-31T12:54Z
 - **The home page that knows the user:** Dinis asked for it here, about 12:49Z and 12:51Z. 1062 is the brief for every account, with 1063 (the key, one press to share), 1064 (first visit) and 1065 (who comes back). My drawing is handed in. **After 2 January, 18:00 UTC: all hand-ins side by side, for 1052 and for 1062.**
