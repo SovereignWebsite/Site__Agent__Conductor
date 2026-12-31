@@ -1,0 +1,25 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 6ef5561c2..59fa5555d 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -104,6 +104,20 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await page.evaluate(async () => { const k = await new Promise(ok => { const r = indexedDB.open('made-up-away', 1); r.onsuccess = () => { r.result.transaction('k').objectStore('k').get(1).onsuccess = e => ok(e.target.result) } }); await (await import('/assets/app/keystore.js')).myKeys.put(k) })
+         await again(); for (const w of ['first', 'second', 'third']) await sees('Marmalade, the ' + w); assert.deepEqual(v.faults, [])
+     })
++    test('a tab from before a release, whose old code cannot open the history, writes its empty list over it: the history is there all the same (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v; await v.context.route(LANE, r => r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' })); await setUp(page)
++        const write = async words => { await page.fill('#fb-text', words); await page.click('#fb-send'); await page.waitForFunction(w => [...document.querySelectorAll('[data-state=server]')].some(e => e.textContent.includes(w)), words, { timeout: WAIT }) }, again = async () => { await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }) }, words = () => page.locator('.fb-words').allInnerTexts()
++        await write('Plum, the first'); await write('Plum, the second')
++        // another key comes into the persona, and stays: the newest of the list, which is the only one that the pages up to v0.2.73 try
++        await page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'), [k] = await myKeys.list(), send = await (await import('/assets/app/api.js')).loadApi(), pair = await send.keys.makeKeyPair(); await myKeys.put({ ...k, fingerprint: await send.keys.fingerprint(pair.publicKey), publicText: await send.keys.publicKeyText(pair.publicKey), privateKey: pair.privateKey, created: new Date(Date.now() + 1000).toISOString(), card: undefined, signingKey: undefined }) })
++        await again(); assert.deepEqual(await words(), ['Plum, the first', 'Plum, the second'], 'this version opens it with the older key')
++        // one letter typed in a tab of v0.2.73: it had opened nothing, so it keeps { sent: [], draft }, closed with the newest key, under the name that it knows
++        const old = () => page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'), [k] = await myKeys.list(), send = await (await import('/assets/app/api.js')).loadApi(), { current } = await import('/assets/app/accounts.mjs'), { publicKey } = await send.keys.readPublicKey(k.publicText); current().storage.setItem('send.sgit.ai.feedback-kept', send.secret.toText(await send.secret.seal({ text: JSON.stringify({ sent: [], draft: 'x' }), endsAt: null, opens: 'person', to: publicKey }))) })
++        await old(); await again(); assert.deepEqual(await words(), ['Plum, the first', 'Plum, the second'], 'nothing is lost')
++        await write('Plum, the third'); await old(); await again(); assert.deepEqual(await words(), ['Plum, the first', 'Plum, the second', 'Plum, the third'], 'nor a second time'); assert.deepEqual(v.faults, [])
++        // and what a person takes away here stays away
++        await page.locator('.fb-message', { hasText: 'Plum, the second' }).locator('button:text("Details")').click(); await page.locator('.fb-message', { hasText: 'Plum, the second' }).locator('button:text("Forget it here")').click(); await page.waitForFunction(() => document.querySelectorAll('.fb-message').length === 2); await page.waitForTimeout(300); await old(); await again(); assert.deepEqual(await words(), ['Plum, the first', 'Plum, the third'])
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
