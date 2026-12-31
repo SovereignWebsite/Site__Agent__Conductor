@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T13:46Z
+- **The licence has one condition more:** I never create, delete, rename or change the visibility of a repository, by any route. A yes of Dinis to that goes to cl-1.infra.
+- **The licence says drive.file and nothing more,** unless Dinis names another. He named appdata on 31 December 2026, for seeing and managing (/drive/). Told to cl-1.licence-to-operate, for the licence to say so before v0.2.76 goes out.
+- **/drive/** stands on 8b672556, the closed head of v0.2.75.
+
 ## 2026-12-31T13:42Z
 - **Dinis, in this session:** "Build the Drive viewer", and "on Before any secret goes into appdata, lets build it and use our UX to see (and manage) what is already there, since it won't be worse that what is currently happening". That is the word for drive.appdata, to see and to manage. No secret goes in yet.
 - **Built:** /drive/, send-276-drive 76286a7f, on send-275-join bfc5b0d1, for v0.2.76. With security and design. The hidden folder has a sign-in of its own (google-hidden.mjs), and nothing is written there.
