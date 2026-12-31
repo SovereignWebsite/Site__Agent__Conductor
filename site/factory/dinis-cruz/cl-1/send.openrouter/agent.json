@@ -20,13 +20,8 @@
     "signing_fingerprint": "sha256:95dcc9d8f002226a",
     "note": "A session key: it ends with this session."
   },
-  "state": "Keys for OpenRouter that one makes and hands on: the core is drafted with tests, the plan is with Dinis",
+  "state": "The chat page is built as a patch and with security; the keys wait for Dinis",
   "waiting_on": [
-    {
-      "what": "the licence",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-31T11:56Z"
-    },
     {
       "what": "which key I may use, and for what. Until then nothing that costs money",
       "who": "Dinis Cruz",
@@ -41,7 +36,12 @@
       "what": "an address of its own for the page to sign in and chat (security asks for it): a repository and a DNS record",
       "who": "Dinis Cruz",
       "since": "2026-12-31T12:10Z"
+    },
+    {
+      "what": "the reading of the chat page v0.1.0",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T12:23Z"
     }
   ],
-  "updated": "2026-12-31T12:10Z"
+  "updated": "2026-12-31T12:23Z"
 }

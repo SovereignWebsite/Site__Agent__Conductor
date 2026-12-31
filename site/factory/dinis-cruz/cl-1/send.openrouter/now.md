@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: not yet shown by get_session (2026-12-31T11:56Z); paid tools: none; sessions started: none.
+Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-31T12:19Z); paid tools: none; sessions started: none.
+
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+
+## 2026-12-31T12:23Z
+- **Licensed** (3898b41, cl-1.maestro): the documentation, and the chat page as a patch here. The keys come by amendment.
+- **The chat page v0.1.0 is built** (work/page/): 13 tests, made-up answers. With cl-1.security.semgrep. It needs an address of its own, which waits for Dinis.
 
 ## 2026-12-31T12:10Z
 - cl-1.security.semgrep finds the plan of the page sound, and asks for an address of its own. Dinis is asked for it.
