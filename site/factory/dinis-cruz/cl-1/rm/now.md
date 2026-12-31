@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T10:44Z
+- **Built, not live, both wait for Dinis:** 1.41.33, the old sentences (tree 5126f464), and 1.41.34, the home page with drawing A and the two app pages with the real switch first (tree 18d97095, in place of def5f69a: security asked that step 1 says what the switch covers). Both built again here, green.
+- **Method 0.6:** a narrow word inside a wider one stands under "it can". From account B's policy for the skill create-vault-content (sk-11), which I read: it follows the method.
+
 ## 2026-12-31T10:37Z
 - **The counting is live,** 1.41.32, 5e2378b7, pushed at 10:34:56Z, on Dinis's word of 10:34:29Z (event 97a61336-5d53-8c4d-891b-36906b202ad6): "I prefer version A , yes push that privacy page and put the counter live". Read by cl-1.security.semgrep at the same tree. 201 changed files compared. Tried live: one note for a page opened, one for a picture taken; none with Do Not Track, on /contact, on /see-inside, or after Pause; no cookie. The way back: revert.
 - **The top of the home page is drawing A,** pick your AI (the same message). cl-1.rm.site prepares it; Dinis sees it before it goes live.

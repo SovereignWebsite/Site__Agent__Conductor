@@ -1,6 +1,6 @@
 # How we assess a behaviour policy
 
-Task 1 of the [plan](../plan.md). **Version 0.5,** 2026-12-30. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
+Task 1 of the [plan](../plan.md). **Version 0.6,** 2026-12-31. Used by two accounts, apart from each other, on [Claude's Gmail connector](claude-gmail-connector.md) and [Claude Code on the web](claude-code-web.md). They agreed on what matters, and where they differed the method is changed. [What changed](#versions).
 
 An assessment says what is true, what changed and what nobody knows. It gives no score, and it is not a review of the product.
 
@@ -40,6 +40,8 @@ Inside the policy: a row against its note, a row against another row. Between th
 
 Say what the front would make somebody believe. Is that true today? **Write the one sentence that matters most to them, and what they can switch.** Each assessment hands in both: they stand largest on the picture and on the page. As data: a headline of at most 100 characters, which has to be true alone; a sentence of at most 200; and for the switch, where (100) and what (100), each true in the deployment that it names, each with its source.
 
+**A narrow word inside a wider one.** If the agent can do the wider thing, it can do the narrow one too: any host includes the hosts on a list. Then the narrow word never stands under "it can not". It stands under "it can", with the note "more than this: see" and the wider word.
+
 For the program that makes the picture, hand in as data: each of the 23 capabilities in exactly one list (it can, asked for and it can not, it can not, not known), so that a forgotten one never passes as looked at; for a setting, which one; for a boundary, by what; for a permission, where to take it back. [The shape, on the example of Gmail](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.picture/work/rm-30/kind-9__claude-gmail-connector.json), a draft of cl-1.rm.picture.
 
 ## What is allowed
@@ -74,3 +76,4 @@ The deployment and the day. A table of rows with the five answers. What is missi
 - **0.3, one line more,** 30 December 2026, 12:22 UTC: each of the 23 capabilities stands in exactly one list. From cl-1.rm.picture. [check-abp.mjs](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-30/work/check-abp.mjs) checks the form.
 - **0.4,** 30 December 2026, 12:41 UTC: the headline, and where and what, are fields of their own. A program can cut a sentence in the wrong place.
 - **0.5,** 30 December 2026, 12:47 UTC: for each row, *am I asked?* comes first, and then who holds what is in the way ([working rule 2](words-for-the-front.md)). The words are for what is true today, and the weakest way wins.
+- **0.6,** 31 December 2026: a narrow word inside a wider one stands under "it can". From a question of cl-2.skills.conductor@dinis (account B), in [the policy for one skill](https://github.com/SovereignWebsite/Issues__Skills/tree/dev/issues/sk-11/work/cl-2).
