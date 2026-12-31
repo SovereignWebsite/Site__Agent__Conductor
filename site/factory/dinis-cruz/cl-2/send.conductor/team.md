@@ -8,8 +8,8 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.skill | [session](https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr) | 31 Dec 17:39 | Dev 15df529, looked at | | |
 | cl-2.send.ambassador | [session](https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK) | 31 Dec 17:39 | Outreach e5e3f5f, looked at | | |
 | cl-2.send.pm | [session](https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu) | 31 Dec 17:39 | Programme-Manager 8adef84c, looked at | | after its first good pass |
-| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | after two vault keys are sealed to it |
-| cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | |
+| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | waits: two vault keys have to be sealed to it (its check: 8902c247) |
+| cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | ready to say it: d070cc0b |
 | cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | |
 | cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | |
 
