@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "about": "Pull requests that a person looked at once, because their words were changed when they were joined. landed.py does not ask about them again.",
+ "seen": {
+  "344": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "website/assets/app/as-agent.js and TEST_PRIVATE_KEYS in sitekit.py"
+  },
+  "391": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "open.js has showGiven() and #given"
+  },
+  "553": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "home.js has the paste-says line and the key card answered in the box (now with letter too)"
+  },
+  "671": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "product.css has \"@container (width < 32rem){.h-price>div{...}}\""
+  },
+  "696": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "tools/check.py LIMIT_PAGES as in the patch; pricing words reworded (\"Sending a file under 4 MB through our server needs an access key\")"
+  },
+  "797": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "pictures-in-portuguese.patch lines 93% found; the one-line fix is in another form: answers() is a declaration in open.js (line 131)"
+  },
+  "812": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "\"Copied. Paste it in a chat or an e-mail to them.\" in who.js, under the id #ask-copied"
+  },
+  "835": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "photo-data.mjs has zipButtons() and #all-top"
+  },
+  "920": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "\"Choose the price and the photos, all at once\" and \"We cannot read the price or the photos\" in data/use-cases.json"
+  },
+  "922": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "features.json: \"Send a file under 4 MB through our server, with a key, for 1, 7 or 30 days or longer\" (shortened at intake)"
+  },
+  "949": {
+   "verdict": "in",
+   "by": "cl-1.send.pm",
+   "when": "2026-12-31",
+   "why": "patch lines found in site: nfc.patch 80% (rest changed since)"
+  }
+ }
+}

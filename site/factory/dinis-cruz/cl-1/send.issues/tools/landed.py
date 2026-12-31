@@ -8,9 +8,10 @@ Read only, no network, about half a minute. It lists what is not in, or only in 
 
 What it cannot see: whether a pull request was taken in (that is a comment on GitHub), and whether a patch was overtaken or waits for a choice.
 So "not in" is a question for a person, and not yet a loss."""
-import argparse, collections, json, math, re, subprocess, sys
+import argparse, collections, json, math, os, re, subprocess, sys
 a = argparse.ArgumentParser(); a.add_argument("issues"); a.add_argument("site"); a.add_argument("--release"); a.add_argument("--json"); a.add_argument("--all", action="store_true")
 a = a.parse_args()
+SEEN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "landed-seen.json"), encoding="utf-8"))["seen"]   # looked at by a person, once
 IN, PART = .6, .25          # the share of the lines of a patch that has to be found; 60% is the mark of the audit
 CODE = re.compile(r"\.(mjs|js|py|css|html|sh)$")
 def git(repo, *w):
@@ -71,6 +72,7 @@ for ref in sorted((r for r in git(a.issues, "for-each-ref", "--format=%(refname)
         verdict = "in" if share >= IN else "part" if share >= PART else "not in"
         v = version(at[math.ceil(IN * len(use)) - 1]) if verdict == "in" else None
         if v == a.release and v: verdict = "in the release"
+        if verdict in ("not in", "part") and str(pr) in SEEN: verdict = "seen: " + SEEN[str(pr)]["verdict"]
         n = re.match(r"issues/\D*(\d+)", f)
         out.append({"pr": int(ref.split("/")[2]), "issue": int(n[1]) if n else None, "file": f, "kind": kind, "lines": len(use), "found": round(share, 2), "verdict": verdict, "version": v})
 print(len({o["pr"] for o in out}), "pull requests with something for the site,", len(out), "files:", dict(collections.Counter(f'{o["verdict"]} ({o["kind"]})' for o in out)))
