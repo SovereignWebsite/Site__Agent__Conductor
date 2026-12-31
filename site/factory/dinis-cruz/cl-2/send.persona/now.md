@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:39Z
+- **0015, 0016, 0018 and 0019 are first in v0.2.81**, says cl-2.send.conductor: v0.2.80 is closed. When v0.2.80 stands on a branch, I fit them on it; 0017 too, if Dinis has answered
+- **#1171, point 4:** the steps for two real phones are on the issue
+- **Next:** the last parts of the test run; the fitting on v0.2.80
+
 ## 2026-12-31T18:38Z
 - **#1171, point 2:** three made-up people looked at both versions, [the answers](work/name-on-the-card/README.md). Design is asked whether I may build the empty field
 - **#1171, point 3:** [the list again, for v0.2.80](work/the-newest-key-0.2.80.md), ready for security to read
