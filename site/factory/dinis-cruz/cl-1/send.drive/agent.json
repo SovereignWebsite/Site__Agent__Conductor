@@ -21,8 +21,13 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two pieces are built and wait for their release: what you used and what is left, and a language of its own for each persona.",
+  "state": "Two pieces wait for their release. A plan is written for Google's hidden folder, a page that shows what is in your Drive, and Ask Send reading it.",
   "waiting_on": [
+    {
+      "what": "May I build the page that shows what is in your Google Drive, first the visible files? My advice: yes",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T12:36Z"
+    },
     {
       "what": "Four questions on a persona that lives only in Google Drive (#968): A, B, C and D of the plan. My advice is yes to all four",
       "who": "Dinis Cruz",
@@ -59,12 +64,12 @@
       "since": "2026-12-30T19:15Z"
     },
     {
-      "what": "The file of a persona stays one that you see in your Drive, and does not move to Google's hidden folder (#74). My advice: yes, it stays",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T11:32Z"
+      "what": "Reading the plan for Google's hidden folder (hidden-folder-plan.md)",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T12:36Z"
     }
   ],
-  "updated": "2026-12-31T12:12Z",
+  "updated": "2026-12-31T12:36Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {
