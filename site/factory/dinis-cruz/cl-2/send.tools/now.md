@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 10.33 dollars at 2026-12-31T18:14Z, an estimate of get_session and not a bill. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T19:58Z
+- **The licence is a draft, and not issued:** Site__Agent__Licence-to-Operate 3fbb2f2. cl-2.abp and cl-2.accountant ask for lines in my files (Site__Agent__ABP 0ba3f93, Site__Agent__Accountant 5d092ed). They are in this commit: the lane word for word, the credentials used, no incident with a secret, and the budget
+- **Next:** the reviews. Until the licence is issued, nothing goes to a tool repository
+
 ## 2026-12-31T18:14Z
 - **Compacted a second time,** between 18:06Z and 18:10Z. The number of tokens before it was not noted. role.md, setup.json and restart.md read again
 - **Next:** nothing that I can do alone. See waiting_on in agent.json

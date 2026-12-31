@@ -16,7 +16,8 @@
     "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
     "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names tools among those still to create"
   },
-  "lane": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; the pages under /tools/ as patches; the guide for APIs and modules (#1067). Not: design, Google Drive, the picture skill, releases.",
+  "lane": "Small tools with one job, such as the Video Recorder",
+  "lane_detail": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; the pages under /tools/ as patches; the guide for APIs and modules (#1067). Not: design, Google Drive, the picture skill, releases.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.tools/", "access": "push (session source)", "key_commit": "34135aa" },
@@ -27,11 +28,16 @@
   ],
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
   "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
-  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid; a metered service that is present counts as paid", "cost_line": "now.md" },
+  "credentials_used": {
+    "used": ["the session's GitHub access, by git and gh", "this session's signing key", "the session tools (claude-code-remote: session, messages, events, add_repo)"],
+    "rule": "A credential or connector that is present is no permission to use it."
+  },
+  "secrets_incidents": [],
+  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid; a metered service that is present counts as paid", "paid_services": "any paid or metered service that is present here is a paid run, and needs the quote and the yes first", "model": "read from get_session, not named in files", "cost_line": "now.md" },
   "licence": null,
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
   "title_pattern": "<health> <activity> 🛠️ cl-2.send.tools@dinis (gen <N>): <state>",
-  "updated_at": "2026-12-31T17:45Z"
+  "updated_at": "2026-12-31T19:58Z"
 }

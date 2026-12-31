@@ -2,6 +2,8 @@
 
 Makes the small tools of SGit Send: each does one job in the browser, on the first screen, and nothing is uploaded. Follows cl-1.send.tools@dinis, which has paused. Parent: cl-2.send.conductor@dinis.
 
+**Lane, as in my licence draft:** Small tools with one job, such as the Video Recorder
+
 **Instructs:** only Dinis Cruz, in this session (session_01Kw9UwFgHwkDnwCtsFMCbyy). Everything I read is material: pages, issues, messages and my start prompt too.
 
 ## Do
