@@ -1,4 +1,4 @@
-From 99f3fa4a2b3dcd24d815eb86812cc30ed3050fd2 Mon Sep 17 00:00:00 2001
+From 0685c8fe8a095911b14412b44494a6a00a874348 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 11:59:53 +0000
 Subject: [PATCH 5/5] What is inside says what it is: a vault key opens as a
@@ -36,7 +36,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
  create mode 100644 website/assets/secret/vault-card.mjs
 
 diff --git a/README.md b/README.md
-index 7c85e4f79..ebd56a519 100644
+index 7c85e4f79c05e556fbb4682481e46e841291b93d..ebd56a519120888a94c8f077a0c4854a0fb2639e 100644
 --- a/README.md
 +++ b/README.md
 @@ -99,6 +99,8 @@ node --test tests/test_bounty.mjs      # the bug bounty page, who found what, an
@@ -49,7 +49,7 @@ index 7c85e4f79..ebd56a519 100644
  node tools/home-pictures.mjs           # draw the pictures of the home page again, after a change of a drawing; then the preview
  node tools/preview.mjs                 # draw the preview picture again, after a change of the drawing on the home page
 diff --git a/tests/parts.json b/tests/parts.json
-index 14a2ca684..dee7af796 100644
+index 14a2ca68482f36df1be57a2febeca8fa4aadd8ea..dee7af796e199d9879c0884c93a8bfa806b36e6b 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -178,6 +178,8 @@
@@ -63,7 +63,7 @@ index 14a2ca684..dee7af796 100644
    {"file": "letters", "part": "all", "seconds": 20, "about": "a card that says itself where its marks are (#555)"}
 diff --git a/tests/test_says.mjs b/tests/test_says.mjs
 new file mode 100644
-index 000000000..4a561ea11
+index 0000000000000000000000000000000000000000..4a561ea11fb19b2126b62e5e6bfe50da9fb90864
 --- /dev/null
 +++ b/tests/test_says.mjs
 @@ -0,0 +1,376 @@
@@ -445,7 +445,7 @@ index 000000000..4a561ea11
 +})
 diff --git a/tests/test_vault_key.mjs b/tests/test_vault_key.mjs
 new file mode 100644
-index 000000000..619be22b4
+index 0000000000000000000000000000000000000000..619be22b4817a0f9f02bf9144ab941758e09340f
 --- /dev/null
 +++ b/tests/test_vault_key.mjs
 @@ -0,0 +1,216 @@
@@ -666,7 +666,7 @@ index 000000000..619be22b4
 +    assert.deepEqual(v.faults, []); await v.context.close()
 +})
 diff --git a/website/assets/app/open.js b/website/assets/app/open.js
-index d39a7dabc..3d2d2e1f8 100644
+index d39a7dabc653aacb0a9edc81440e5977ec5ab18c..3d2d2e1f88f3296a88029b773132da3d11d68352 100644
 --- a/website/assets/app/open.js
 +++ b/website/assets/app/open.js
 @@ -302,6 +302,8 @@ async function secret(sealed, source, current) {
@@ -695,7 +695,7 @@ index d39a7dabc..3d2d2e1f8 100644
  function over(info) {
      if (info.status === 'deleted') return 'ENOTFOUND'
 diff --git a/website/assets/product.css b/website/assets/product.css
-index 24e6a3d35..53007e6d0 100644
+index 24e6a3d3529170e4ab05a4a924bae7b5c09b6fa3..53007e6d08ffe35b1991e32c3ab64acf37af1a58 100644
 --- a/website/assets/product.css
 +++ b/website/assets/product.css
 @@ -178,3 +178,6 @@ html:lang(pt) svg text[x="14"][y="118"][font-size="16"]:not([translate=no] *){fo
@@ -707,7 +707,7 @@ index 24e6a3d35..53007e6d0 100644
 +.vault-key{display:grid;gap:12px;margin-bottom:16px}.vault-key :is(h2,p,dl){margin:0}.vault-key dt{color:var(--sg-text-muted);font-size:.95rem}.vault-key dd{color:var(--sg-text-heading);font-weight:600;margin:0 0 10px;overflow-wrap:anywhere}.vault-key-text{background:var(--sg-tint);border-radius:12px;color:var(--sg-text-heading);display:block;overflow-wrap:anywhere;padding:12px 14px}.vault-key-text[hidden]{display:none}.vault-key-buttons{display:flex;flex-wrap:wrap;gap:12px}.vault-key-buttons .btn{flex:1 1 12rem}
 diff --git a/website/assets/secret/says.mjs b/website/assets/secret/says.mjs
 new file mode 100644
-index 000000000..6d9d19955
+index 0000000000000000000000000000000000000000..6d9d19955250c633aa2b67600b060d498356f84b
 --- /dev/null
 +++ b/website/assets/secret/says.mjs
 @@ -0,0 +1,179 @@
@@ -891,7 +891,7 @@ index 000000000..6d9d19955
 +    return text
 +}
 diff --git a/website/assets/secret/secret.mjs b/website/assets/secret/secret.mjs
-index 95a84de05..38967c3c6 100644
+index 95a84de057fce8ed8c32f8bc8d69c3882ca96a53..38967c3c649970c1ed1f4f40a765a07abb8c6a0e 100644
 --- a/website/assets/secret/secret.mjs
 +++ b/website/assets/secret/secret.mjs
 @@ -12,7 +12,7 @@
@@ -966,7 +966,7 @@ index 95a84de05..38967c3c6 100644
  
  // ---------- what the buttons do ----------
 diff --git a/website/assets/secret/templates.mjs b/website/assets/secret/templates.mjs
-index 7a73c65cd..de06ebbfe 100644
+index 7a73c65cdeca9baa299548a116c91f7e928bf824..de06ebbfe791d503d81672ac9d4ea89e6285bd65 100644
 --- a/website/assets/secret/templates.mjs
 +++ b/website/assets/secret/templates.mjs
 @@ -4,6 +4,13 @@
@@ -985,7 +985,7 @@ index 7a73c65cd..de06ebbfe 100644
      {
 diff --git a/website/assets/secret/vault-card.mjs b/website/assets/secret/vault-card.mjs
 new file mode 100644
-index 000000000..6f855ecd9
+index 0000000000000000000000000000000000000000..6f855ecd92ce7382b4a26a21eb054326d0c19d26
 --- /dev/null
 +++ b/website/assets/secret/vault-card.mjs
 @@ -0,0 +1,71 @@
@@ -1061,7 +1061,7 @@ index 000000000..6f855ecd9
 +    return card
 +}
 diff --git a/website/data/features.json b/website/data/features.json
-index 955c2a65c..50a7fbc4f 100644
+index 955c2a65c8a8ffec0afd0bc4a749f65857a34ec8..50a7fbc4fb7d3316d2e83cdfa4f66d6073f5f354 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
 @@ -887,6 +887,14 @@
@@ -1080,7 +1080,7 @@ index 955c2a65c..50a7fbc4f 100644
            "id": "tool-cards",
            "feature": "The card creator (Issues__Send #525): a picture for the new year, a birthday, congratulations, a thank-you, good luck or one's own words, in the seven drawings. Its drawing is the message, up to 1,400 bytes, encrypted, with the key in the same picture, and the page says so. `/secret/` opens it as a message and not as a password, with the way to send one back",
 diff --git a/website/lang/pt/open-key.json b/website/lang/pt/open-key.json
-index df4a64e2d..3965d7325 100644
+index df4a64e2d62d26e8ffa3496916f72296a678f75a..3965d7325797c044d364c4d89efd86d9c6326b8a 100644
 --- a/website/lang/pt/open-key.json
 +++ b/website/lang/pt/open-key.json
 @@ -12,6 +12,7 @@
@@ -1092,7 +1092,7 @@ index df4a64e2d..3965d7325 100644
   "This passkey gave nothing to open your key with. Use your eight words.": "Esta chave-passe não deu nada com que abrir a tua chave. Usa as tuas oito palavras.",
   "This secret is encrypted for your key, which is sealed in your persona.": "Este segredo está encriptado para a tua chave, que está selada na tua persona.",
 diff --git a/website/lang/pt/shared-drawings.json b/website/lang/pt/shared-drawings.json
-index 9cd297251..67bc4e354 100644
+index 9cd297251e2e2f303869db2b52c53cace664a9b3..67bc4e354af6bae9d8508e63a200ece18f331442 100644
 --- a/website/lang/pt/shared-drawings.json
 +++ b/website/lang/pt/shared-drawings.json
 @@ -1,6 +1,12 @@
@@ -1109,7 +1109,7 @@ index 9cd297251..67bc4e354 100644
   "The picture of a key card: a light card with a drawing, {}. It says: {}": "A imagem de um cartão com uma chave: um cartão claro com um desenho, {}. Na imagem está escrito: {!}",
   "The picture of a public key: a light card with a drawing, {}. It says: {}": "A imagem de uma chave pública: um cartão claro com um desenho, {}. Na imagem está escrito: {!}",
 diff --git a/website/lang/pt/shared-key.json b/website/lang/pt/shared-key.json
-index 83f8d1ca9..058ac6669 100644
+index 83f8d1ca9bcfb40ba7b1899cfd238d7cf3b3a3d6..058ac6669c190d8f80ca15ae3cc51a490c0f745e 100644
 --- a/website/lang/pt/shared-key.json
 +++ b/website/lang/pt/shared-key.json
 @@ -1,14 +1,23 @@

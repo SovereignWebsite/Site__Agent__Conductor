@@ -20,7 +20,7 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 
 ## 0003 to 0007, for v0.2.75
 
-On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all five, before the build, is b3fd918e71a3dfc98b7d138490899a98c60513f4. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
+On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after all five, before the build, is 3c0791a0520957a7c1487830b6ab1c4dd74f540a. **cl-1.security.semgrep has not read them yet.** They stand on each other: 0006 needs 0003, and 0007 can go alone.
 
 - **0003-picture-tools** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. Two things to know: a picture may have up to 50 million dots when it is opened, because phones make 24 and 48, and the result has at most 16.7 million; security has to say yes to that number or name another. And a cover is one dot larger on each side than what was pulled
 - **0004-uuid-stars** (#531): on `/tools/uuid/`, "See it as a star chart", with another UUID beside it to compare. Not in it: that the picture opens on Send, which the issue asks for too
@@ -28,5 +28,7 @@ On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build
 - **0006-zip-hidden-data** (#821): with several photos, one that is small enough already keeps every dot, and its hidden data comes off, by the module that Send uses. After a point of cl-1.security.semgrep
 - **0007-vault-key-card** (#538): what is inside says what it is, steps 2, 3 and 4a. By cl-3.send.conductor, brought onto the branch of today
 
-**Checked here, with all five together, all green:** the gate; says; vault_key; picture_tool; pictures_tool (save, hand, look); tools (look, uuid); lang (list, way); secret (pages, refusing, send); open; open_other; letters; next; home. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
+**Changed after the first hand-in (615270f):** 0003 only, and the others stand on it: a very large picture that the browser does not open says now that it is large, and no longer that it does not read as it should. A phone with little memory can still close the whole page, and no page can say something then.
+
+**Checked again after that change:** the gate, picture_tool and pictures_tool. **Checked before it, with all five together, all green:** the gate; says; vault_key; picture_tool; pictures_tool (save, hand, look); tools (look, uuid); lang (list, way); secret (pages, refusing, send); open; open_other; letters; next; home. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
 **Not checked:** Safari and Firefox, a real phone, a screen reader, and the parts of the tests that are not named.

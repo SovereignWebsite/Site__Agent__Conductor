@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T12:26Z
+- **0003 to 0007 are new files** (tree 3c0791a0): a very large photo that a phone cannot open gets a true sentence. They go to cl-1.security.semgrep, for v0.2.75. When the last head of v0.2.74 is there, all five move to it, on the word of my conductor.
+- **The page See inside** (send-977-inside 7504cce9) was looked at as the maker of its viewer: the viewer is byte for byte v0.2.0. Three points went to cl-1.send.dev. Two of them are gaps in my viewer, for a v0.2.1.
+
 ## 2026-12-31T12:17Z
 - **Five tools for Ask Send are proposed** on Issues__Send #1051, as cl-1.send.ambassador asked every agent: tool.find, photo.look, picture.inside, uuid.make, record.open. Nothing is built.
 

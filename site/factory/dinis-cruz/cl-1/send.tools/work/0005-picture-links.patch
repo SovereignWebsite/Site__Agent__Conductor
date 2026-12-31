@@ -1,4 +1,4 @@
-From 28442e87b284b2715bd37ab35d481f8a079f29c6 Mon Sep 17 00:00:00 2001
+From c6256fb90968e23beebac003f588e15fe7294072 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:00:16 +0000
 Subject: [PATCH 3/5] A picture for the links to the three picture tools
@@ -33,7 +33,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ
 
 diff --git a/tools/picture-card.mjs b/tools/picture-card.mjs
 new file mode 100644
-index 000000000..a71902dbe
+index 0000000000000000000000000000000000000000..a71902dbe0aad72aa350f9af7093f56de3bd8343
 --- /dev/null
 +++ b/tools/picture-card.mjs
 @@ -0,0 +1,26 @@
@@ -64,7 +64,7 @@ index 000000000..a71902dbe
 +    c.restore()
 +}
 diff --git a/tools/preview.mjs b/tools/preview.mjs
-index b96246653..306eaf5ef 100644
+index b96246653acbf3df1cef9a16a36a2256c79fcdfa..306eaf5efedc123e840a1c897bfabaade9a17f27 100644
 --- a/tools/preview.mjs
 +++ b/tools/preview.mjs
 @@ -63,6 +63,11 @@ for (const [image, title] of [[uuid.image, uuid.alt], [uuid.local.pt, await pt('
@@ -6589,7 +6589,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/website/lang/pages.json b/website/lang/pages.json
-index e3d763075..1c5ecb0f4 100644
+index e3d763075e6f90db17e055f575ac657655423cff..1c5ecb0f45a6a47e5dee136c9f5e60e7b9303efb 100644
 --- a/website/lang/pages.json
 +++ b/website/lang/pages.json
 @@ -46,9 +46,9 @@
@@ -6607,7 +6607,7 @@ index e3d763075..1c5ecb0f4 100644
    "/tools/key-pair/": ["every-*", "tools-every", "tools-key-pair"],
 diff --git a/website/lang/pt/tools-pictures-pages.json b/website/lang/pt/tools-pictures-pages.json
 new file mode 100644
-index 000000000..63ba4fe80
+index 0000000000000000000000000000000000000000..63ba4fe801b750b775e96c3732ade623c0e639e9
 --- /dev/null
 +++ b/website/lang/pt/tools-pictures-pages.json
 @@ -0,0 +1,35 @@
@@ -6647,7 +6647,7 @@ index 000000000..63ba4fe80
 + "“Send it, encrypted” takes the new picture to the box that sends, on this device. Nothing is sent until you send it.": "“Enviar, encriptada” leva a imagem nova para a caixa que envia, neste dispositivo. Nada é enviado até tu enviares."
 +}
 diff --git a/website/lang/pt/tools-pictures.json b/website/lang/pt/tools-pictures.json
-index 245bb4e7c..6dcd94b45 100644
+index 48382a680143858e6be264b8b3a77c033584595b..05db47ee68632201d17311ad34710baa37674627 100644
 --- a/website/lang/pt/tools-pictures.json
 +++ b/website/lang/pt/tools-pictures.json
 @@ -1,6 +1,4 @@
@@ -6725,7 +6725,7 @@ index 245bb4e7c..6dcd94b45 100644
   "This picture does not read as it should, so it was not opened.": "Esta imagem não se lê como devia, por isso não foi aberta.",
   "This picture has more than 50 million dots, or a side longer than 16,384.": "Esta imagem tem mais de 50 milhões de pontos, ou um lado com mais de 16 384.",
   "This picture is smaller than that already. Choose a smaller size.": "Esta imagem já é mais pequena do que isso. Escolhe um tamanho menor.",
-@@ -81,19 +60,10 @@
+@@ -82,19 +61,10 @@
   "Under 2 MB": "Menos de 2 MB",
   "Under 500 KB": "Menos de 500 KB",
   "Waiting…": "À espera…",
@@ -6747,7 +6747,7 @@ index 245bb4e7c..6dcd94b45 100644
 + "{}, small already. It stays as it is.": "{}, já é pequena. Fica como está."
  }
 diff --git a/website/site.json b/website/site.json
-index 4e61d00d1..e61193266 100644
+index 4e61d00d1554604f633cb86a4af7f9e07150f10d..e61193266222ad4b8d56b87cfb023ef0117b1c9c 100644
 --- a/website/site.json
 +++ b/website/site.json
 @@ -204,6 +204,9 @@
