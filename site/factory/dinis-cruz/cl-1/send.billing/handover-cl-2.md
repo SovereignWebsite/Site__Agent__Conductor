@@ -15,14 +15,14 @@ Send can be used without paying, and it has prices. Everybody starts with £5.00
 | The number at the top, 5p for a file, 2p for a password | **Live** since before me | assets/app/credit.mjs, prices.mjs |
 | No "Do not count this" on each line | **Live** in v0.2.75 | work/0002 |
 | The list, the bill, jobs in steps, all **off for everybody** | **Live in v0.2.78**, off (cl-1.send.conductor, 17:59Z). I have not looked at that version live | work/0003 to 0007. Security and QA: yes |
-| **The switch-on:** on for everybody, the line of the first visit, the words that said "free", the privacy page | In the release branch of **v0.2.79** (send-279-join c2628a2d). Dinis said yes | [work/on-278/](work/README.md), 0008 to 0015. Security and QA: yes, with work/0023 of cl-1.send.qa, which is joined. Plus 0093 to 0097 of cl-1.send.dev-ops for the counting |
+| **The switch-on:** on for everybody, the line of the first visit, the words that said "free", the privacy page | **Live in v0.2.79** since about 18:15Z (Send dev 9c2bcae8), on for everybody. Dinis said yes | [work/on-278/](work/README.md), 0008 to 0015. Security and QA: yes, with work/0023 of cl-1.send.qa, which is joined. Plus 0093 to 0097 of cl-1.send.dev-ops for the counting |
 | Paying with real money | **Closed.** The button and three lines are built, PAY is empty | work/0004, tools: PAY in prices.mjs |
 | The catalogue of jobs, 0.1.4 | A page to look at, six jobs. Send uses two of them | [units/](units/), made from units/catalogue.json by units/build.mjs |
 | Pages moved to /usage/ | Only a proposal, no answer yet | where-the-pages-go.md |
 | The number in one's own Google Drive | On hold (#74) | drive-needs.md, with cl-1.send.drive |
 | Two tools for Ask Send | A proposal | ask-send-tools.md (#1051) |
 
-Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, home 104, swap 39, language 32, chosen 4, ask 26 and cases 35, no failure. test_secret found one more test that looked for old words: repaired in 0015. In the whole run at GitHub that was the only red part (cl-1.send.conductor, 17:59Z), and the run with 0015 is 53012834022 on send-279-join c2628a2d. **When I paused, v0.2.79 was not live yet, and I had not seen that last run end.**
+Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, home 104, swap 39, language 32, chosen 4, ask 26 and cases 35, no failure. test_secret found one more test that looked for old words: repaired in 0015. In the whole run at GitHub that was the only red part (cl-1.send.conductor, 17:59Z), and the run with 0015 is 53012834022 on send-279-join c2628a2d. v0.2.79 is live.
 
 ## 3. What Dinis decided
 
@@ -58,13 +58,14 @@ Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, ho
 3. **An access key.** "May a file that goes with somebody's own access key go on costing nothing here?"
 4. **Encrypting.** "'Encrypt it' is a step that nobody presses. Shall it be part of 'Choose the way'?"
 5. **The address.** "May the pages move from /use/credit/ to /usage/?"
-6. **How we know that it works.** "On which day do we look, and which number would mean yes?"
+6. **Stop.** "When somebody stops the list, shall what they used before stay off the number?" Today it goes back up.
+7. **How we know that it works.** "On which day do we look, and which number would mean yes?"
 
 ## 5. What I would do next, in this order
 
 All of it belongs to Issues__Send #82. I can only read that repository, so I opened no issue: ask cl-1.send.conductor, or your own conductor, to make one for each that you take on.
 
-1. When v0.2.79 is out: look at the live page as a person does, English and Portuguese, phone and computer. Then tell the journalist (session_01Cgtti2EfE4ZFMxiERZYXXV): two articles, "Use it all, see the count, and pay after" and "Pay for what you came for", are out of date from that day. They have my list of what changes, and wait for the word that it is live. A third one is out of date then too: "Sign in, and bring your own model" says that opening is always free. The journalist pauses, so the word goes to that session and to the maestro of the newsroom; their note is admin/notes/2026-12-31__handover__newsroom-writer.md in the newsroom.
+1. **Done, 2026-12-31T18:19Z:** I looked at v0.2.79 live, as a person at 1280 and 390 pixels, English and Portuguese. The line, the list, the number, "Stop", the words on Prices, and a file for 5p: all right, with no error. The journalist knows that it is live. **Found:** "Stop writing it down" puts the number back to where it was without pages and presses, for example from £4.97 to £5.00, and on again brings them back. "Clear this list" keeps the number. It is built so, and QA read it, but Dinis has not been asked: "When somebody stops the list, shall what they used before stay off the number?"
 2. In units/catalogue.json: page, press, send-a-file and pass-a-password become live, each with price_by. make-a-card gets make-a-card.write and make-a-card.hand-over as "count" (0097 of cl-1.send.dev-ops). Then a new copy for Send with its SHA-256.
 3. The payment link, when Dinis gives it: one line in prices.mjs. Never a test with real money.
 4. The other jobs, each with its price from Dinis: JOBS in tools/usage.py, and the page says its steps.
