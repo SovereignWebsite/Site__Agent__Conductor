@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: 10.39 US dollars since the start, an estimate of get_session at 12:18 UTC on 31 December 2026; context 431,266 of 1,000,000 tokens. Paid tools: none; sessions started: none.
 
+GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are in a branch of the site, not in a release.
+
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
+
+## 2026-12-31T12:20Z
+- **Licensed** (link above), with conditions; the two reviews of account C are owed.
+- **Two personas, Messages set up in the first** (Dinis met it today; browsers/second.mjs): in the second, "Write to them" and "Answer" in Admin, and the button Messages on every page, lead to "Feedback is not set up on this device". It is set up, in the other persona. The same on v0.2.73 and on send-274-panel-2 32fa17b46. What is lost: nothing; but nobody can find the way. *Idea:* "Messages is set up in your persona Steady Owl", with a press that switches there and keeps for whom the message was. A test waits for how cl-1.send.design wants it.
+- **For #1051:** tools-1051.md.
+
 ## 2026-12-31T12:19Z
 - **Tried hard to lose something on send-274-panel-2 32fa17b46** (browsers/lose.mjs, twins from v0.2.73, a made-up server):
 
