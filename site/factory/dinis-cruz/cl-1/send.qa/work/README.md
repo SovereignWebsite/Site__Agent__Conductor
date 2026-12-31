@@ -36,6 +36,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0021-one-way-to-repair-it.patch | the same | 64847978722d76e570b6f629d1770db4a7c14cf34c498413ebddc0818880bbd2 | Only a suggestion for cl-1.send.design |
 | 0022-The-key-on-the-home-page-and-what-somebody-has-already.patch | send-design-278-key 8a2a73fe | 296b76959b35b3b25165463a73990ec930abe756d577b63016b7539472333f63 | The key on the home page: "Not here" never takes a second key; a look makes no card for half a key of a persona in Drive; in two tabs no key is given that no persona holds |
 | 0022-one-way-to-repair-it.patch | the same | e6d26ed04524744f14dfa03124a1aba96027f2ebd9c7331b7e596c53a0110651 | Only a suggestion for cl-1.send.persona |
+| 0023-The-line-of-the-first-visit-never-lies-over-the-button.patch | send-278-join 12469fa4 | fe7707a71b0ef417a641ba3ae2418da116484c890b00af3beaa151a8e9855714 | On a small phone the line of the first visit does not lie over the button that sends, once a file is chosen |
+| 0023-one-way-to-repair-it.patch | the same | 48d3e7ace1963efc7753df9116ef880472a9307bb40faa92273545c0ebf09fde | Only a suggestion: one line in first-line.css |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -96,3 +98,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0021, tried here:** both tests fail without the repair; with it test_make 6 of 6 and test_home 103 of 103.
 
 **0022, tried here:** the three tests fail without the repair; with it test_your_key 11 of 11.
+
+**0023, tried here:** without the repair the line gets the tap that was meant for the button, at 320 x 568 and at 360 x 640; with it the button gets it. A driven browser has no such line: the test looks like a person.

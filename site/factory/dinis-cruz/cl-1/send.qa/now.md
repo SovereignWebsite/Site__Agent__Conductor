@@ -8,6 +8,18 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T16:29Z
+- **Live since the line of the first visit is there, small, for new visitors on small phones:** "Your own key is ready ..." lies over the button that sends, wholly at 320 x 568 and in part or wholly at 360 x 640. One can scroll it free. No test saw it, because a driven browser gets no line. work/0023, one line of CSS.
+- **cl-1.send.billing for v0.2.78, on 12469fa4:** 0003 to 0007 yes, jobs are charged once now. 0008 and 0009, the list on for everybody: yes together with 0023, because the new line lies in the same place and is taller.
+
+| 0008, in a browser like a person's | |
+|---|---|
+| First visit on private pages | "a private page", no name |
+| The line, and the one of the persona | One after the other |
+| "Stop", other pages and other tabs | Holds, and the line does not come again |
+| A new visitor's first persona | As before |
+| Home and the page of the number with no storage at all | They work |
+
 ## 2026-12-31T16:24Z
 - **v0.2.77 is live and looked at, 16:23Z,** with all seven kept people, bruno and edda first, over tabs of v0.2.73, v0.2.74 and v0.2.76. Nothing is lost. /send/, /drive/, the user area, the privacy page and the versions open with no error. Not tried: a real Google account.
 - **The key on the new home page, send-design-278-key 8a2a73fe: not yet.** Three things touch what somebody has already; tests in work/0022.
