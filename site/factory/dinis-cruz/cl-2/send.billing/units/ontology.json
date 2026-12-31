@@ -1,0 +1,26 @@
+{
+ "schema": "billing.ontology/1",
+ "about": "What the graph of billable units speaks of. The same form as Issues__Send/ontology.",
+ "node_types": {
+  "site": {"description": "A website with a catalogue of its own."},
+  "area": {"description": "What a job is about. The values are in the taxonomy."},
+  "value": {"description": "What the person has at the end, in their words. This is what they pay for."},
+  "job": {"description": "Something that somebody came for, made of steps. A job can be a step of another job, as deep as one likes."},
+  "step": {"description": "One thing that somebody does on the way.", "is_a": "part"},
+  "unit": {"description": "A small thing around the jobs, as a page or a press."},
+  "proof": {"description": "How the page knows that the job worked."},
+  "count": {"description": "A word that our counting may send, once, apart from everything else. Never a price."},
+  "page": {"description": "A page of the site."}
+ },
+ "link_types": {
+  "offers": {"inverse_verb": "offered-by", "source_types": ["site"], "target_types": ["job", "unit"]},
+  "in": {"inverse_verb": "has", "source_types": ["job"], "target_types": ["area"]},
+  "gives": {"inverse_verb": "given-by", "source_types": ["job"], "target_types": ["value"]},
+  "made-of": {"inverse_verb": "part-of", "source_types": ["job"], "target_types": ["job", "step"]},
+  "then": {"description": "The step that comes after.", "inverse_verb": "after", "source_types": ["job", "step"], "target_types": ["job", "step"]},
+  "proven-by": {"inverse_verb": "proves", "source_types": ["job"], "target_types": ["proof"]},
+  "begins-as": {"inverse_verb": "begin-of", "source_types": ["job"], "target_types": ["count"]},
+  "finishes-as": {"inverse_verb": "finish-of", "source_types": ["job"], "target_types": ["count"]},
+  "happens-on": {"inverse_verb": "hosts", "source_types": ["job"], "target_types": ["page"]}
+ }
+}

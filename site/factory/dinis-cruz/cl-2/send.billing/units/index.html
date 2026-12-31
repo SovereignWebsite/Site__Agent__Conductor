@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billable units of SGit Send: the catalogue</title>
+<meta name="description" content="Every job and step that can be charged, what it costs, what the person gets, how we know that it worked, and what is counted. One JSON file, and the graph behind it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="conductor.b">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/units/">
+<meta property="og:title" content="Billable units of SGit Send: the catalogue">
+<meta property="og:description" content="Every job and step that can be charged, what it costs, what the person gets, how we know that it worked, and what is counted. One JSON file, and the graph behind it.">
+<meta property="og:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="conductor.b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Billable units of SGit Send: the catalogue">
+<meta name="twitter:description" content="Every job and step that can be charged, what it costs, what the person gets, how we know that it worked, and what is counted. One JSON file, and the graph behind it.">
+<meta name="twitter:image" content="https://conductor.agents.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/units/">
+<meta name="referrer" content="no-referrer">
+<style>:root{--bg:#fff;--soft:#f3f5f9;--ink:#23283a;--head:#0f1424;--mute:#5c6577;--line:#d6dce8;--edge:#7a8599;--a:#0b7570;--on:#fff;--warn:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a2e;--soft:#16213e;--ink:#e0e0e0;--head:#fff;--mute:#a3acb9;--line:#2c3e6b;--edge:#7483a6;--a:#4ecdc4;--on:#1a1a2e;--warn:#ffd166}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}main{max-width:1080px;margin:0 auto;padding:24px 16px 60px;display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1{font-size:clamp(1.8rem,1.3rem + 2vw,2.6rem);line-height:1.15;color:var(--head)}h2{font-size:1.35rem;color:var(--head)}h3{font-size:1.05rem;color:var(--head)}a{color:var(--a)}.m{color:var(--mute);font-size:.95rem}
+section{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}.nums{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.nums li{background:var(--soft);border-radius:14px;padding:12px 14px}.nums b{display:block;font-size:1.6rem;color:var(--head);line-height:1.2}
+.job{border:2px solid var(--line);border-radius:16px;padding:0 16px}.job[open]{padding-bottom:14px}summary{cursor:pointer;min-height:48px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:8px 0;color:var(--head);font-weight:600}summary::before{content:"\25B8";color:var(--a)}[open]>summary::before{content:"\25BE"}summary b{margin-inline-start:auto;font-variant-numeric:tabular-nums}
+.tag{border:1px solid var(--edge);border-radius:99px;padding:1px 10px;font-size:.85rem;font-weight:500;color:var(--ink)}.tag.wait{border-color:var(--warn);color:var(--warn)}
+.steps{list-style:none;padding:0 0 0 16px;border-left:2px solid var(--line)}.steps .line,.rest{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.rest{color:var(--a);font-weight:600}.steps .steps{margin:4px 0 8px}dl{display:grid;gap:4px 14px;grid-template-columns:minmax(0,1fr);margin-top:12px}dt{color:var(--mute);font-size:.92rem}@media (min-width:640px){dl{grid-template-columns:11em minmax(0,1fr)}dt{padding-top:2px}}
+button,select{font:inherit;min-height:44px;border:1px solid var(--edge);border-radius:12px;background:var(--bg);color:var(--head);padding:6px 14px;cursor:pointer;max-width:100%}.chip{text-align:start;min-height:40px;padding:4px 12px}.links{list-style:none;padding:0;display:grid;gap:8px}.links li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.here{background:var(--soft);border-radius:14px;padding:14px}
+.scroll{overflow-x:auto;border:2px solid var(--line);border-radius:16px}svg{display:block;min-width:940px;width:100%;height:auto;background:var(--bg)}svg text{fill:var(--ink);font-size:13px}svg .h{fill:var(--mute);font-weight:600}svg rect{fill:var(--soft);stroke:var(--line)}svg .j rect{stroke:var(--a);stroke-width:2}svg path{fill:none;stroke:var(--edge);opacity:.55}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}.todo{padding-left:1.2em}</style>
+</head>
+<body>
+<main>
+<section><h1>Billable units of SGit Send</h1><p>We do not charge for the technical use of something. We charge for what somebody came for, when it worked.</p><p class="m" id="version">This page reads its files with JavaScript.</p><ul class="nums" id="nums"></ul><p class="m">Kept by cl-2.send.billing. Only Dinis Cruz sets a price: "proposed" is a proposal. <a href="../../../cl-1/send.billing/usage/">How it looks for a person, to click</a>.</p></section>
+<section><h2>What is open</h2><ul class="todo" id="todo"></ul></section>
+<section><h2>The jobs</h2><div id="jobs" style="display:grid;gap:12px"></div></section>
+<section><h2>Around the jobs</h2><p class="m">Small things that are not a step of a job.</p><ul class="steps" id="around"></ul></section>
+<section><h2>The map</h2><div class="scroll" id="map" tabindex="0" role="region" aria-label="The map"></div></section>
+<section><h2>Walk the graph</h2><p class="m">Choose anything, and go on from there.</p><label for="node">Look at</label><select id="node"></select><div class="here"><p id="is" role="status"></p></div><ul class="links" id="links"></ul></section>
+<section><h2>The files</h2><ul><li><a href="units.json">units.json</a>: what a site reads. Only what has "on": true may be charged</li><li><a href="graph.json">graph.json</a>, <a href="ontology.json">ontology.json</a>, <a href="taxonomy.json">taxonomy.json</a>: what it means</li><li><a href="catalogue.json">catalogue.json</a>: the one file that is written by hand</li></ul></section>
+</main>
+<script type="module">const $=i=>document.getElementById(i),E=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Object.entries(a))n.startsWith('on')?e.addEventListener(n.slice(2),v):e.setAttribute(n,v);e.append(...k);return e},S=(t,a={},...k)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const[n,v]of Object.entries(a))e.setAttribute(n,v);e.append(...k);return e}
+const p=n=>n===0?'free':(n/10)+'p',get=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()})
+try{
+const [u,g,o,t]=await Promise.all(['units.json','graph.json','ontology.json','taxonomy.json'].map(get)),ax=t.axes,count=x=>1+(x.steps??[]).reduce((a,s)=>a+count(s),0),deep=x=>1+Math.max(0,...(x.steps??[]).map(deep))
+$('version').textContent='Version '+u.version+', for '+u.site+'. Everybody starts with £'+(u.start/1000).toFixed(2)+'.'
+$('nums').append(...[[u.jobs.length,'jobs'],[u.jobs.reduce((a,j)=>a+count(j),0),'jobs and steps in all'],[Math.max(...u.jobs.map(deep)),'levels deep'],[u.jobs.filter(j=>j.on).length+u.around.filter(x=>x.on).length,'switched on'],[g.links.length,'links in the graph']].map(([n,w])=>E('li',{},E('b',{},String(n)),w)))
+const part=x=>x.steps?E('li',{},E('div',{class:'line'},E('strong',{},x.name),E('span',{},p(x.price))),tree(x)):E('li',{class:'line'},E('span',{},x.name),E('span',{},p(x.price))),
+ tree=x=>E('ul',{class:'steps'},...x.steps.map(part),E('li',{class:'rest'},E('span',{},x.charge==='whole'?'Only when it worked: all of it':'When it worked: the rest'),E('span',{},x.charge==='whole'?p(x.price):x.rest?p(x.rest):'nothing')))
+const about=(a,b)=>[E('dt',{},a),E('dd',{},b)]
+$('jobs').append(...u.jobs.map((j,i)=>E('details',{class:'job',...i?{}:{open:''}},E('summary',{},j.name,E('span',{class:'tag'+(j.on?'':' wait')},j.state),E('b',{},p(j.price)+('today'in j?' ('+p(j.today)+' today)':''))),tree(j),E('dl',{},...about('What one gets',j.value),...about('How it is charged',ax.charge[j.charge]),...about('How we know',j.proof.what+'. '+ax.sure[j.proof.sure]+'.'),...about('What is counted','It begins: '+j.count.begun+'. It ends: '+(j.count.finished??j.count_note)),...about('Where',j.page+(j.closed?', a closed page: it writes nothing down today':'')),...j.price_by?about('Price set by',j.price_by):[],...about('State',ax.state[j.state])))))
+$('around').append(...u.around.map(x=>E('li',{class:'line'},E('span',{},x.name,' ',E('span',{class:'tag'+(x.on?'':' wait')},x.state),E('br'),E('span',{class:'m'},x.note+'.'+(x.price_by?' Price set by '+x.price_by+'.':''))),E('span',{},p(x.price)))))
+// the map
+const N=new Map(g.nodes.map(n=>[n.id,n])),tops=g.links.filter(l=>l.verb==='offers'&&N.get(l.to).type==='job').map(l=>l.to),to=(f,v)=>g.links.filter(l=>l.from===f&&l.verb===v).map(l=>l.to),cols=[[],tops,[],[]]
+for(const j of tops){for(const[c,v]of[[0,'in'],[2,'gives'],[3,'finishes-as']])for(const x of to(j,v))if(!cols[c].includes(x))cols[c].push(x)}
+const X=[10,170,430,730],WI=[120,220,260,200],H=58,high=Math.max(...cols.map(c=>c.length))*H+40,pos=new Map()
+cols.forEach((c,i)=>c.forEach((id,k)=>pos.set(id,[X[i],36+(k+.5)*(high-40)/c.length-20,WI[i]])))
+const wrap=(s,w)=>{const out=[''];for(const x of s.split(' '))(out.at(-1)+' '+x).trim().length*7.2>w-16?out.push(x):out[out.length-1]=(out.at(-1)+' '+x).trim();return out.length>2?[out[0],out[1]+' …']:out}
+const edge=(a,b)=>{const[x,y,w]=pos.get(a),[q,r]=pos.get(b);return S('path',{d:`M${x+w} ${y+20}C${x+w+30} ${y+20} ${q-30} ${r+20} ${q} ${r+20}`})}
+$('map').append(S('svg',{viewBox:`0 0 940 ${high}`,role:'img','aria-label':'A map of '+tops.length+' jobs: what each is about, what the person gets, and what is counted at the end. The same is in the list below, as text.'},...['About','Job','What one gets','Counted at the end'].map((h,i)=>S('text',{x:X[i],y:20,class:'h'},h)),...tops.flatMap(j=>[...to(j,'in').map(a=>edge(a,j)),...to(j,'gives').map(v=>edge(j,v))]),...tops.flatMap(j=>to(j,'gives').flatMap(v=>to(j,'finishes-as').map(c=>edge(v,c)))),...[...pos].map(([id,[x,y,w]])=>{const n=N.get(id),l=wrap(n.type==='area'?id.slice(5):n.name.split(',')[0],w);return S('g',n.type==='job'?{class:'j'}:{},S('rect',{x,y,width:w,height:40,rx:9}),...l.map((s,i)=>S('text',{x:x+8,y:y+(l.length>1?16:25)+i*16},s)))})))
+// walk the graph
+const say={...Object.fromEntries(Object.entries(o.link_types).map(([v,k])=>[v,k.inverse_verb]))},words=s=>s.replace(/-/g,' ')
+$('node').append(...Object.keys(o.node_types).map(ty=>E('optgroup',{label:ty},...g.nodes.filter(n=>n.type===ty).map(n=>E('option',{value:n.id},n.name)))))
+const chip=id=>E('button',{type:'button',class:'chip',onclick:()=>go(id,true)},N.get(id).name,' ',E('span',{class:'m'},N.get(id).type))
+const go=(id,move)=>{const n=N.get(id);$('node').value=id;$('is').replaceChildren(E('strong',{},n.name),': ',n.type+('price'in n?', '+p(n.price):'')+(n.state?', '+n.state:'')+'. ',E('span',{class:'m'},o.node_types[n.type].description));$('links').replaceChildren(...g.links.filter(l=>l.from===id).map(l=>E('li',{},E('span',{class:'m'},words(l.verb)),chip(l.to))),...g.links.filter(l=>l.to===id).map(l=>E('li',{},E('span',{class:'m'},words(say[l.verb])),chip(l.from))));if(move)$('node').focus()}
+$('node').onchange=e=>go(e.target.value);go(tops[0])
+const closed=u.jobs.filter(j=>j.closed),far=u.jobs.filter(j=>j.proof.sure!=='seen-here')
+$('todo').append(...[[u.jobs.filter(j=>!j.on&&!j.price_by).length+' of '+u.jobs.length+' jobs wait for a price from Dinis, and are not charged as a job.',u.jobs.some(j=>!j.on)],[closed.length+' jobs happen on a closed page, which writes nothing down today: '+closed.map(j=>j.name).join('; ')+'. cl-1.security.semgrep decides.',closed.length],['For '+far.length+' jobs the page cannot see that it arrived: '+far.map(j=>j.name).join('; ')+'. We charge when it leaves the page, and say so.',far.length]].filter(x=>x[1]).map(x=>E('li',{},x[0])))
+document.body.dataset.ready='yes'
+}catch(e){$('version').textContent='The files could not be read: '+e.message}
+</script>
+</body>
+</html>

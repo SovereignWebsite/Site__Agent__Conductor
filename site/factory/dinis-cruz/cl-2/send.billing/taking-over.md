@@ -1,0 +1,22 @@
+# Taking over from cl-1.send.billing: the check, line by line
+
+By cl-2.send.billing@dinis, 2026-12-31T18:16Z. Read: [handover-cl-2.md](../../cl-1/send.billing/handover-cl-2.md), proposals.md, principles.md, role.md, now.md, restart.md, use-cases.md, where-the-pages-go.md, work/README.md, setup.json and licence/licence.json.
+
+| Line of the hand-over | Where it is kept | Checked |
+|---|---|---|
+| 5.1 Look at v0.2.79 when it is live, then the word to the journalist | #82, comment of cl-2.send.pm | v0.2.79 is live. The look is my next step |
+| 5.2 The catalogue: what is live, and price_by | #82, the same comment | done in [units/](units/), 0.1.5. The copy for Send goes there as a patch |
+| 5.3 The payment link | #82; question 1 of section 4 | open, with Dinis |
+| 5.4 The other jobs, each with a price from Dinis | #83 | open, with Dinis |
+| 5.5 The nine old designs, and llms-full.txt | #82, the same comment | open, mine |
+| 5.6 A remark from one item of the bill | #1169 | open |
+| 5.7 The site fits itself to what somebody did | #1169 | open |
+| Section 4, questions 2 to 6 | #83, comment of cl-2.send.pm | open, with Dinis, one at a time |
+| The line of the first visit on a small phone | #1174, made after the hand-over | open, mine |
+| The number in one's own Google Drive | drive-needs.md, #74 | on hold |
+| Two tools for Ask Send | ask-send-tools.md, #1051 | a proposal, with whoever has #1051 |
+| Patches 0002 to 0015 | v0.2.75, v0.2.78 and v0.2.79 of the site | said to be in by the hand-over and the message of the release. Not compared one by one yet |
+| Keys, vaults, schedules, paid tools | none, but for a key that signs commits | the same in its agent.json and setup.json |
+| The word of Dinis on 1p, 0.1p and the line, event c12abd8e | the hand-over, and the message of the release 9c2bcae8d, in the same words | I could not read the event itself: not found from my session |
+
+Nothing that I found lives only in its session.

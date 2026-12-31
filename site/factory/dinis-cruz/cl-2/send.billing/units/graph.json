@@ -1,0 +1,823 @@
+{
+ "schema": "billing.graph/1",
+ "version": "0.1.5",
+ "ontology": "ontology.json",
+ "taxonomy": "taxonomy.json",
+ "nodes": [
+  {
+   "id": "site:send.sgit.ai",
+   "type": "site",
+   "name": "send.sgit.ai"
+  },
+  {
+   "id": "job:send-a-file",
+   "type": "job",
+   "name": "Send a file",
+   "price": 50,
+   "charge": "steps",
+   "state": "live"
+  },
+  {
+   "id": "area:send",
+   "type": "area",
+   "name": "Send something to somebody"
+  },
+  {
+   "id": "proof:send-a-file",
+   "type": "proof",
+   "name": "The picture or the link was copied, shared or saved",
+   "sure": "left-here"
+  },
+  {
+   "id": "count:file.chosen",
+   "type": "count",
+   "name": "file.chosen"
+  },
+  {
+   "id": "count:file.sent",
+   "type": "count",
+   "name": "file.sent"
+  },
+  {
+   "id": "value:it-arrived-private",
+   "type": "value",
+   "name": "Somebody has my file, and nobody else could read it on the way"
+  },
+  {
+   "id": "page:/send/",
+   "type": "page",
+   "name": "/send/"
+  },
+  {
+   "id": "step:send-a-file.open",
+   "type": "step",
+   "name": "Open Send",
+   "price": 5
+  },
+  {
+   "id": "step:send-a-file.choose",
+   "type": "step",
+   "name": "Choose the file",
+   "price": 5
+  },
+  {
+   "id": "step:send-a-file.way",
+   "type": "step",
+   "name": "Choose the way: in a picture, or through Google Drive",
+   "price": 5
+  },
+  {
+   "id": "step:send-a-file.encrypt",
+   "type": "step",
+   "name": "Encrypt it",
+   "price": 5
+  },
+  {
+   "id": "step:send-a-file.hand-over",
+   "type": "step",
+   "name": "Hand it over: copy, share or save",
+   "price": 5
+  },
+  {
+   "id": "job:pass-a-password",
+   "type": "job",
+   "name": "Send a password",
+   "price": 20,
+   "charge": "steps",
+   "state": "live"
+  },
+  {
+   "id": "proof:pass-a-password",
+   "type": "proof",
+   "name": "The picture was copied, shared, saved or dragged",
+   "sure": "left-here"
+  },
+  {
+   "id": "count:pass-a-password.type",
+   "type": "count",
+   "name": "pass-a-password.type"
+  },
+  {
+   "id": "count:secret.made",
+   "type": "count",
+   "name": "secret.made"
+  },
+  {
+   "id": "value:a-secret-passed",
+   "type": "value",
+   "name": "A password went to somebody, and does not stay readable in a chat"
+  },
+  {
+   "id": "step:pass-a-password.type",
+   "type": "step",
+   "name": "Type it",
+   "price": 5
+  },
+  {
+   "id": "step:pass-a-password.picture",
+   "type": "step",
+   "name": "Put it in a picture",
+   "price": 5
+  },
+  {
+   "id": "step:pass-a-password.hand-over",
+   "type": "step",
+   "name": "Hand it over: copy, share or save",
+   "price": 5
+  },
+  {
+   "id": "job:make-a-card",
+   "type": "job",
+   "name": "Make a card with a message inside",
+   "price": 20,
+   "charge": "steps",
+   "state": "proposed"
+  },
+  {
+   "id": "proof:make-a-card",
+   "type": "proof",
+   "name": "The card was copied, shared or saved",
+   "sure": "left-here"
+  },
+  {
+   "id": "count:make-a-card.write",
+   "type": "count",
+   "name": "make-a-card.write"
+  },
+  {
+   "id": "count:make-a-card.hand-over",
+   "type": "count",
+   "name": "make-a-card.hand-over"
+  },
+  {
+   "id": "value:something-nice",
+   "type": "value",
+   "name": "Somebody got a card that I made for them"
+  },
+  {
+   "id": "page:/tools/cards/",
+   "type": "page",
+   "name": "/tools/cards/",
+   "closed": true
+  },
+  {
+   "id": "step:make-a-card.choose",
+   "type": "step",
+   "name": "Choose a card",
+   "price": 5
+  },
+  {
+   "id": "step:make-a-card.write",
+   "type": "step",
+   "name": "Write on it",
+   "price": 5
+  },
+  {
+   "id": "step:make-a-card.hand-over",
+   "type": "step",
+   "name": "Hand it over: copy, share or save",
+   "price": 5
+  },
+  {
+   "id": "job:write-to-each-other",
+   "type": "job",
+   "name": "Write to each other, in private",
+   "price": 100,
+   "charge": "steps",
+   "state": "proposed"
+  },
+  {
+   "id": "area:people",
+   "type": "area",
+   "name": "Between people: keys, letters, asking"
+  },
+  {
+   "id": "proof:write-to-each-other",
+   "type": "proof",
+   "name": "A letter was handed over, and the number was compared",
+   "sure": "person-says"
+  },
+  {
+   "id": "value:we-can-write",
+   "type": "value",
+   "name": "The two of us can write to each other, and nobody else can read it"
+  },
+  {
+   "id": "page:/use-cases/write-to-each-other/",
+   "type": "page",
+   "name": "/use-cases/write-to-each-other/",
+   "closed": true
+  },
+  {
+   "id": "job:swap-cards",
+   "type": "job",
+   "name": "Swap cards, once",
+   "price": 40
+  },
+  {
+   "id": "job:write-a-letter",
+   "type": "job",
+   "name": "Write a letter",
+   "price": 30
+  },
+  {
+   "id": "value:i-know-it-is-you",
+   "type": "value",
+   "name": "I know that it is really them"
+  },
+  {
+   "id": "page:/contacts/",
+   "type": "page",
+   "name": "/contacts/",
+   "closed": true
+  },
+  {
+   "id": "step:swap-cards.mine",
+   "type": "step",
+   "name": "Give them the picture of my card",
+   "price": 10
+  },
+  {
+   "id": "step:swap-cards.theirs",
+   "type": "step",
+   "name": "Take in theirs",
+   "price": 10
+  },
+  {
+   "id": "job:compare-a-number",
+   "type": "job",
+   "name": "Compare a number on a call",
+   "price": 15
+  },
+  {
+   "id": "step:compare-a-number.read",
+   "type": "step",
+   "name": "Read it out",
+   "price": 5
+  },
+  {
+   "id": "step:compare-a-number.same",
+   "type": "step",
+   "name": "Say that it is the same",
+   "price": 5
+  },
+  {
+   "id": "step:write-a-letter.who",
+   "type": "step",
+   "name": "Choose who it is for",
+   "price": 5
+  },
+  {
+   "id": "step:write-a-letter.write",
+   "type": "step",
+   "name": "Write it",
+   "price": 10
+  },
+  {
+   "id": "step:write-a-letter.hand-over",
+   "type": "step",
+   "name": "Hand it over",
+   "price": 5
+  },
+  {
+   "id": "job:ask-for-a-secret",
+   "type": "job",
+   "name": "Ask somebody for a password",
+   "price": 40,
+   "charge": "whole",
+   "state": "idea"
+  },
+  {
+   "id": "proof:ask-for-a-secret",
+   "type": "proof",
+   "name": "Their answer was opened here",
+   "sure": "seen-here"
+  },
+  {
+   "id": "value:somebody-can-answer",
+   "type": "value",
+   "name": "Somebody could give me a secret, without an account"
+  },
+  {
+   "id": "page:/use-cases/ask-for-a-secret/",
+   "type": "page",
+   "name": "/use-cases/ask-for-a-secret/",
+   "closed": true
+  },
+  {
+   "id": "step:ask-for-a-secret.key",
+   "type": "step",
+   "name": "Make my public key",
+   "price": 10
+  },
+  {
+   "id": "step:ask-for-a-secret.give",
+   "type": "step",
+   "name": "Give it to them",
+   "price": 10
+  },
+  {
+   "id": "step:ask-for-a-secret.open",
+   "type": "step",
+   "name": "Open what they sent back",
+   "price": 10
+  },
+  {
+   "id": "job:clean-a-photo",
+   "type": "job",
+   "name": "Take the place out of a photo",
+   "price": 10,
+   "charge": "steps",
+   "state": "proposed"
+  },
+  {
+   "id": "area:protect",
+   "type": "area",
+   "name": "Make something safer before it goes"
+  },
+  {
+   "id": "proof:clean-a-photo",
+   "type": "proof",
+   "name": "The clean photo was saved",
+   "sure": "seen-here"
+  },
+  {
+   "id": "value:nothing-extra",
+   "type": "value",
+   "name": "My photo went without the place where it was taken"
+  },
+  {
+   "id": "page:/tools/photo-data/",
+   "type": "page",
+   "name": "/tools/photo-data/",
+   "closed": true
+  },
+  {
+   "id": "step:clean-a-photo.choose",
+   "type": "step",
+   "name": "Choose the photo",
+   "price": 2
+  },
+  {
+   "id": "step:clean-a-photo.save",
+   "type": "step",
+   "name": "Save it without the place",
+   "price": 3
+  },
+  {
+   "id": "unit:page",
+   "type": "unit",
+   "name": "A page opened, or opened again",
+   "price": 10,
+   "state": "live"
+  },
+  {
+   "id": "unit:press",
+   "type": "unit",
+   "name": "A press",
+   "price": 1,
+   "state": "live"
+  },
+  {
+   "id": "unit:ask-send",
+   "type": "unit",
+   "name": "A question to Ask Send",
+   "price": 10,
+   "state": "idea"
+  },
+  {
+   "id": "unit:open-what-was-sent",
+   "type": "unit",
+   "name": "Something opened that somebody sent you",
+   "price": 10,
+   "state": "proposed"
+  }
+ ],
+ "links": [
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:send-a-file"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "in",
+   "to": "area:send"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "proven-by",
+   "to": "proof:send-a-file"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "begins-as",
+   "to": "count:file.chosen"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "finishes-as",
+   "to": "count:file.sent"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "gives",
+   "to": "value:it-arrived-private"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "happens-on",
+   "to": "page:/send/"
+  },
+  {
+   "from": "step:send-a-file.open",
+   "verb": "then",
+   "to": "step:send-a-file.choose"
+  },
+  {
+   "from": "step:send-a-file.choose",
+   "verb": "then",
+   "to": "step:send-a-file.way"
+  },
+  {
+   "from": "step:send-a-file.way",
+   "verb": "then",
+   "to": "step:send-a-file.encrypt"
+  },
+  {
+   "from": "step:send-a-file.encrypt",
+   "verb": "then",
+   "to": "step:send-a-file.hand-over"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "made-of",
+   "to": "step:send-a-file.open"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "made-of",
+   "to": "step:send-a-file.choose"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "made-of",
+   "to": "step:send-a-file.way"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "made-of",
+   "to": "step:send-a-file.encrypt"
+  },
+  {
+   "from": "job:send-a-file",
+   "verb": "made-of",
+   "to": "step:send-a-file.hand-over"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:pass-a-password"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "in",
+   "to": "area:send"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "proven-by",
+   "to": "proof:pass-a-password"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "begins-as",
+   "to": "count:pass-a-password.type"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "finishes-as",
+   "to": "count:secret.made"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "gives",
+   "to": "value:a-secret-passed"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "happens-on",
+   "to": "page:/send/"
+  },
+  {
+   "from": "step:pass-a-password.type",
+   "verb": "then",
+   "to": "step:pass-a-password.picture"
+  },
+  {
+   "from": "step:pass-a-password.picture",
+   "verb": "then",
+   "to": "step:pass-a-password.hand-over"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "made-of",
+   "to": "step:pass-a-password.type"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "made-of",
+   "to": "step:pass-a-password.picture"
+  },
+  {
+   "from": "job:pass-a-password",
+   "verb": "made-of",
+   "to": "step:pass-a-password.hand-over"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:make-a-card"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "in",
+   "to": "area:send"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "proven-by",
+   "to": "proof:make-a-card"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "begins-as",
+   "to": "count:make-a-card.write"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "finishes-as",
+   "to": "count:make-a-card.hand-over"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "gives",
+   "to": "value:something-nice"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "happens-on",
+   "to": "page:/tools/cards/"
+  },
+  {
+   "from": "step:make-a-card.choose",
+   "verb": "then",
+   "to": "step:make-a-card.write"
+  },
+  {
+   "from": "step:make-a-card.write",
+   "verb": "then",
+   "to": "step:make-a-card.hand-over"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "made-of",
+   "to": "step:make-a-card.choose"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "made-of",
+   "to": "step:make-a-card.write"
+  },
+  {
+   "from": "job:make-a-card",
+   "verb": "made-of",
+   "to": "step:make-a-card.hand-over"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:write-to-each-other"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "in",
+   "to": "area:people"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "proven-by",
+   "to": "proof:write-to-each-other"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "gives",
+   "to": "value:we-can-write"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "happens-on",
+   "to": "page:/use-cases/write-to-each-other/"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "then",
+   "to": "job:write-a-letter"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "made-of",
+   "to": "job:swap-cards"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "gives",
+   "to": "value:i-know-it-is-you"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "happens-on",
+   "to": "page:/contacts/"
+  },
+  {
+   "from": "step:swap-cards.mine",
+   "verb": "then",
+   "to": "step:swap-cards.theirs"
+  },
+  {
+   "from": "step:swap-cards.theirs",
+   "verb": "then",
+   "to": "job:compare-a-number"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "made-of",
+   "to": "step:swap-cards.mine"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "made-of",
+   "to": "step:swap-cards.theirs"
+  },
+  {
+   "from": "job:swap-cards",
+   "verb": "made-of",
+   "to": "job:compare-a-number"
+  },
+  {
+   "from": "step:compare-a-number.read",
+   "verb": "then",
+   "to": "step:compare-a-number.same"
+  },
+  {
+   "from": "job:compare-a-number",
+   "verb": "made-of",
+   "to": "step:compare-a-number.read"
+  },
+  {
+   "from": "job:compare-a-number",
+   "verb": "made-of",
+   "to": "step:compare-a-number.same"
+  },
+  {
+   "from": "job:write-to-each-other",
+   "verb": "made-of",
+   "to": "job:write-a-letter"
+  },
+  {
+   "from": "step:write-a-letter.who",
+   "verb": "then",
+   "to": "step:write-a-letter.write"
+  },
+  {
+   "from": "step:write-a-letter.write",
+   "verb": "then",
+   "to": "step:write-a-letter.hand-over"
+  },
+  {
+   "from": "job:write-a-letter",
+   "verb": "made-of",
+   "to": "step:write-a-letter.who"
+  },
+  {
+   "from": "job:write-a-letter",
+   "verb": "made-of",
+   "to": "step:write-a-letter.write"
+  },
+  {
+   "from": "job:write-a-letter",
+   "verb": "made-of",
+   "to": "step:write-a-letter.hand-over"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:ask-for-a-secret"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "in",
+   "to": "area:people"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "proven-by",
+   "to": "proof:ask-for-a-secret"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "gives",
+   "to": "value:somebody-can-answer"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "happens-on",
+   "to": "page:/use-cases/ask-for-a-secret/"
+  },
+  {
+   "from": "step:ask-for-a-secret.key",
+   "verb": "then",
+   "to": "step:ask-for-a-secret.give"
+  },
+  {
+   "from": "step:ask-for-a-secret.give",
+   "verb": "then",
+   "to": "step:ask-for-a-secret.open"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "made-of",
+   "to": "step:ask-for-a-secret.key"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "made-of",
+   "to": "step:ask-for-a-secret.give"
+  },
+  {
+   "from": "job:ask-for-a-secret",
+   "verb": "made-of",
+   "to": "step:ask-for-a-secret.open"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "job:clean-a-photo"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "in",
+   "to": "area:protect"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "proven-by",
+   "to": "proof:clean-a-photo"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "gives",
+   "to": "value:nothing-extra"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "happens-on",
+   "to": "page:/tools/photo-data/"
+  },
+  {
+   "from": "step:clean-a-photo.choose",
+   "verb": "then",
+   "to": "step:clean-a-photo.save"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "made-of",
+   "to": "step:clean-a-photo.choose"
+  },
+  {
+   "from": "job:clean-a-photo",
+   "verb": "made-of",
+   "to": "step:clean-a-photo.save"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "unit:page"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "unit:press"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "unit:ask-send"
+  },
+  {
+   "from": "site:send.sgit.ai",
+   "verb": "offers",
+   "to": "unit:open-what-was-sent"
+  }
+ ]
+}

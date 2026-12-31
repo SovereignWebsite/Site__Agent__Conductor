@@ -1,0 +1,82 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.billing@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "started_at": "2026-12-31T18:12Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.billing.md (68ba8f1a)",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at source by this session; the attached list names billing"
+  },
+  "lane": "The number, the prices as data, the page of what was used, the way to pay and back, and the words around them. Not: access keys and their limits, OpenRouter's credits (send.openrouter), the look (send.design), the counting, releases (cl-1.send.conductor, cl-2.send.conductor).",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": [
+    "cl-2.send.conductor@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.billing/",
+    "access": "push",
+    "key_commit": "819b5178"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "access": "attached with push; own branches, pull requests and comments only, never dev",
+      "role": "where work is handed in: #82"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev, and the join branch that the conductor names",
+      "access": "read (public clone)",
+      "role": "the site"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "access": "read (public clone)",
+      "role": "beside the site, for its tests"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.send.billing.json",
+    "commit": "819b5178",
+    "signing_fingerprint": "sha256:67306dd42aa5c2b0",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools"
+    ],
+    "rule": "Credentials and connectors that are present and that this work does not need are not used."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money. Never a test with real money"
+  },
+  "licence": {
+    "state": "not issued. Draft: the licence of cl-1.send.billing, with its amendment"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md"
+  },
+  "role_file": "role.md",
+  "wake": "by cl-2.send.conductor; no schedule of its own",
+  "updated_at": "2026-12-31T18:16Z"
+}

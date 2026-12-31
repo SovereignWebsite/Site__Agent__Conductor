@@ -114,6 +114,12 @@
           "path": "/factory/dinis-cruz/cl-2/send.crm/agent.json"
         },
         {
+          "agent": "cl-2.send.billing@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: the prices, and the bill that a person sees",
+          "path": "/factory/dinis-cruz/cl-2/send.billing/agent.json"
+        },
+        {
           "agent": "cl-2.skills.conductor@dinis",
           "account": "cl-2",
           "project": "Skills (skills.sovereignweb.site): account B's seat",

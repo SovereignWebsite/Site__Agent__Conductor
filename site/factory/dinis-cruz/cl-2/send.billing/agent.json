@@ -1,0 +1,39 @@
+{
+  "agent": "cl-2.send.billing@dinis",
+  "name": "cl-2.send.billing",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: our own billing, pay after the value",
+  "role": "The prices of Send and the bill that a person sees: https://send.sgit.ai/use/credit/. Prices, words about money and everything at Stripe are Dinis's.",
+  "session": "https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km",
+  "started": "2026-12-31T18:12Z",
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "follows": "cl-1.send.billing@dinis (paused 2026-12-31T18:03Z)",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.send.billing.json",
+    "commit": "819b5178",
+    "signing_fingerprint": "sha256:67306dd42aa5c2b0",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "Set up. v0.2.79 is live with billing on: looking at it, then the line on a small phone (Issues__Send 1174)",
+  "waiting_on": [
+    {
+      "what": "the payment link of £5.00 at Stripe, its public address only",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T12:13Z"
+    },
+    {
+      "what": "my licence",
+      "who": "the licence agent of account B",
+      "since": "2026-12-31T18:16Z"
+    }
+  ],
+  "updated": "2026-12-31T18:16Z"
+}
