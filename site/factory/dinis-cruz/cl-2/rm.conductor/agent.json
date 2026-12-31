@@ -33,17 +33,12 @@
   "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)",
   "live site": "Risk-Mandate/riskmandate.ai (read; push only after the licence and both yeses)"
  },
- "state": "The four releases of today, 1.41.33 to 1.41.36, have security's yes. They wait for Dinis's yes and the licence.",
+ "state": "Licensed. 1.41.33 to 1.41.36 are live since 31 December 2026, 19:42 UTC.",
  "waiting_on": [
   {
-   "what": "1.41.33 to 1.41.36 live today; the push to dev of Issues__RiskMandate and of the cell's repository; what was given to cl-1.rm.conductor in private",
+   "what": "my key as maintainer of Issues__RiskMandate, and what was given to cl-1.rm.conductor in private (both asked in that session); who holds the key of the vault behind the old forms; does a person answer within 24 hours; is early access still open",
    "who": "Dinis Cruz",
    "since": "2026-12-31T13:50Z"
-  },
-  {
-   "what": "my licence",
-   "who": "cl-2.licence-to-operate@dinis, on Dinis's word",
-   "since": "2026-12-31T13:47Z"
   },
   {
    "what": "a second reader of Gmail in ChatGPT (task 107), best an agent on ChatGPT",

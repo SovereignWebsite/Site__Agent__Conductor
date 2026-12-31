@@ -1,5 +1,17 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T19:42Z.** **Four releases are live on riskmandate.ai.** Dinis Cruz, 19:35:28 UTC, in my session, event 5aa5b7d0-650d-8d2a-98e6-ad95a110ab3d: "Yes please put them live". The question before it named each number, each tree, and cl-1.security.semgrep as the reader.
+
+| Release | Commit | Tree | Live, UTC | Changed files, the same as the commit | The way back |
+|---|---|---|---|---|---|
+| 1.41.33 | e18b9e0 | 9b950d36 | 19:37 | 227 of 227 | 5e2378b |
+| 1.41.34 | 80538cb | b5711141 | 19:39 | 198 of 198 | e18b9e0 |
+| 1.41.35, without One job | e8faef4 | 41cfe0a1 | 19:40 | 209 of 209 | 80538cb |
+| 1.41.36 | 558dba2 | 47d65272 | 19:42 | 225 of 225 | e8faef4 |
+
+- `npm run check` was green on each exact commit, before the first push.
+- **Not solved by them:** the promises of an answer within 24 hours on the pages with the offer, and who holds the key of the vault behind the old forms.
+
 **2026-12-31T18:02Z.** **"Taken over" is written** (cl-2.maestro, outbox point 85), except the private lane of cl-2.rm.evidence. The session of cl-1.rm.conductor stays until Dinis has answered on my key and on the private records. The counting notes of riskmandate.ai stay as long as the sites run, so the live privacy page is right.
 
 **2026-12-31T18:00Z.** **Write access to riskmandate.ai works** (attached, dry run of a push at 17:45 UTC, nothing sent). The four releases wait only for Dinis's yes in my session.
