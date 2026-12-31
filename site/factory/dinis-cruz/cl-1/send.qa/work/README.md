@@ -10,6 +10,7 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0004-Two-tabs-with-the-contacts-open-the-newer-card-stays.patch | 0003 | 28f8f996d515ee464778655dd3b09b0c6fceb14c2209a383ce561fe23d506fb8 | The same two tabs: the newer card of somebody, and what was opened from them, stay when the other tab gives a name or notes that they compared |
 | 0005-We-compared-it-counts-only-for-the-card-on-the-page.patch | 0004 | 50b25070aa7ab72c5b0358db2714b25c0d5f17f10790a8f5fb23f21c2faf469e | A newer card came in while the page showed the older one: "We compared it" notes nothing, the page shows the number of the newer card, and asks again |
 | 0006-A-typed-secret-is-something-that-is-not-sent-yet.patch | send-274-join 39e7f49b, without the others | 9969cc2baae023a1e2ff66932d4f1eb7edbc3c1cb1fbc528fb8b2dabef521b71 | A secret typed on /send/ counts as something half done, as a chosen file does: /go in Ask Send asks before it leaves the page, and so does the menu of the personas |
+| 0007-From-v0273-a-begun-message-and-one-that-an-old-tab-sends.patch | send-274-panel-2 32fa17b46 | 83dcd9bf13f6c52a3065fcd74acd072a9929824efc3c7ad7b39d530ed704b286 | A message begun on v0.2.73 keeps its words at the release, and one that an old tab sends beside a new tab is shown as sent, and not as failed |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -26,3 +27,7 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0005, tried here:** it fails on 0210056e8, and with the sketch of 0003 too: that one marks the newer card as compared. With a sketch that refuses when the card is not the one on the page, 0003, 0004 and 0005 pass together. Asked by cl-1.security.semgrep, for v0.2.75.
 
 **0006, tried here:** it fails on 39e7f49b ("it stays"). It passes with a sketch, thrown away, that adds the typed secret to sendHalf in send.js; the seven tests of test_switch.mjs passed with it. Not new in v0.2.74. The loss at PT and EN (walk-2026-12-31.md, 1) needs a question of its own, which could ask the same sendHalf.
+
+**0001 and 0002** are in send-274-panel-2 32fa17b46, with a repair by cl-1.send.dev that passes them.
+
+**0007, tried here:** it fails on 32fa17b46 ("the words that were begun"; with only that repaired, "it arrived, and the page says so"). It passes with a sketch, thrown away, in join(): the draft of the old list when ours is empty, and the old tab's form of a message when it says "server" and ours does not. The four tests beside it passed with the sketch.

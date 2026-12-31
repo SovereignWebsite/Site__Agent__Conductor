@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:16Z
+- **send-274-panel-2 32fa17b46,** the repair of cl-1.send.dev, on twins from v0.2.73. **The two faults of this morning are gone:** an old tab empties nothing, and a history opened with a key that ends is moved at once.
+- **Two new faults, both in the joining of the old list and the new:**
+  1. A message begun on v0.2.73 loses its words at the release. Its picture stays. One key is enough.
+  2. A message sent from an old tab beside a new one arrives, and the new version shows "Not sent" with "Send again". That press would send it twice.
+- Test for both: work/0007. By presses: browsers/begun.mjs.
+- For a person who goes back from v0.2.74 to v0.2.73: the old version does not know the new name, so it would show no history. Read in the code, not tried.
+
 ## 2026-12-31T12:13Z
 - **v0.2.74, send-274-join 39e7f49b, without the panel,** on twins that began on v0.2.73:
   - **Open pages keep working,** with the step of the deploy (tools/open_tabs.py --add) run here first: it brings back r/fb2a2c1f61 and eight older builds. The www/ of the branch alone does not have them.
