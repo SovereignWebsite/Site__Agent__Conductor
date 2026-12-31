@@ -78,5 +78,23 @@
     "SG_SEND_ACCESS_TOKEN: to make and update vaults (Dinis, 16 December, event fe38cd10, for every agent of account B)",
     "ElevenLabs connector: the voice of one film, on Dinis's words of 23 and 27 December; not used since"
   ],
-  "secrets_incidents": []
+  "secrets_incidents": [],
+  "vaults": [
+    {
+      "id": "eot59wqj",
+      "what": "reports of made-up users (send-232), public to read",
+      "words": "Dinis, 16 December, event fe38cd10: every agent of account B may use the access token to make and push vaults"
+    },
+    {
+      "id": "3yf4c6df",
+      "what": "drafts of films and carousels, public to read",
+      "words": "Dinis, 16 December, event fe38cd10: every agent of account B may use the access token to make and push vaults; and Dinis here, 23 December, event dfc49e3a: drafts may stand in vaults with a public read key"
+    },
+    {
+      "id": "ab03xw0i",
+      "what": "the examples of the site (#493), public to read",
+      "words": "Dinis, 16 December, event fe38cd10: every agent of account B may use the access token to make and push vaults"
+    }
+  ],
+  "vaults_note": "The write keys are sealed for b.maestro in sealed/. No other vault."
 }
