@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "Security said yes to the plan and the draft as a direction. Waits for the licence, and for the head of send-274-panel",
+  "state": "The page \"To\" is a draft that works from end to end with made-up people. Waits for the licence, and for v0.2.74",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
@@ -29,10 +29,10 @@
       "since": "2026-12-31T11:54Z"
     },
     {
-      "what": "send-274-panel finished, then send-design-275 on top of it, to draft the page on",
-      "who": "cl-1.send.dev@dinis, cl-1.send.design@dinis",
-      "since": "2026-12-31T12:00Z"
+      "what": "v0.2.74 joined, with send-design-303 on top, as the base of the final patch",
+      "who": "cl-1.send.conductor@dinis, cl-1.send.design@dinis",
+      "since": "2026-12-31T12:23Z"
     }
   ],
-  "updated": "2026-12-31T12:00Z"
+  "updated": "2026-12-31T12:23Z"
 }

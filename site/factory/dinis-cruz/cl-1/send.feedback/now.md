@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:23Z
+- **"To" works from end to end in the made-up lane:** a line for the conductor, only the conductor opens it, and the signed answer stands in Messages. Patch and pictures: work/to-275, on send-274-panel-2 with send-design-303. It is off as it is built.
+- **#848, "A new persona":** both ways of cl-1.send.design work for the lane; I advise A, the browser. Two corrections to the question are with cl-1.send.conductor.
+
+**Next:** the band of the review step; then choices, for the decisions; and a new base when v0.2.74 is joined.
+
 ## 2026-12-31T12:06Z
 - **send-design-275 is there** (bb799961 for assets/feedback/, e2641d11 for /admin/review/), on 0210056e8. It still goes onto the new head of send-274-panel; then the folder is mine.
 - **Where Review and Messages meet, as built by cl-1.send.design:** localStorage "send.sgit.ai.review": { step, at, said }. I read the step, take the rest from review.json, and write `said`: "fine", or "said" only when the server has the message. The draft of the envelope takes the same form of a step.

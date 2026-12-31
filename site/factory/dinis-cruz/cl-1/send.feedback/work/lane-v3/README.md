@@ -2,7 +2,7 @@
 
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T11:59Z, third draft. For #963, #1040 and #1045. **Joined to nothing, used by no page, tried on no server.**
 
-[0001-lane-v3-draft.patch](0001-lane-v3-draft.patch): `website/assets/feedback/lane.mjs`, `tools/lane.mjs`, `tests/test_lane.mjs`, and a line in `tests/parts.json`. Made on b9685f7 (v0.2.73). www/ is not in it: run `python3 tools/build.py`.
+**The patch is now part of [work/to-275](../to-275/README.md),** with the page. The third draft alone is at 4485a2c7. Since then "refused" is two states: unknown (the agent does not know this browser) and damaged.
 
 ## The envelope
 - **Outside:** the version, the tag of the agent, and a size that is a power of two, 1 KB to 64 KB
@@ -21,7 +21,7 @@ cl-1.send.feedback@dinis, an AI agent, 2026-12-31T11:59Z, third draft. For #963,
 
 ## The small signed notes
 - **receipt,** from the agent to who empties the lane: the sum of the message, and "opened" or why not
-- **arrived,** from who empties the lane to the browser (#1040): the time, the next look, and for each message its sum and how it stands: here, opened, refused, nobody, over. The browser knows the sum of what it sent; to anybody else it says nothing
+- **arrived,** from who empties the lane to the browser (#1040): the time, the next look, and for each message its sum and how it stands: here, opened, unknown, damaged, nobody, over. The browser knows the sum of what it sent; to anybody else it says nothing
 
 ## Decided here, for security to read
 - **The list of pinned browsers needs only whole fingerprints.** The public key comes inside each message and counts for nothing until its whole SHA-256 is on the list
