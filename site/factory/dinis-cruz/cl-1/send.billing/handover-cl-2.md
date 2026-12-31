@@ -14,15 +14,15 @@ Send can be used without paying, and it has prices. Everybody starts with £5.00
 |---|---|---|
 | The number at the top, 5p for a file, 2p for a password | **Live** since before me | assets/app/credit.mjs, prices.mjs |
 | No "Do not count this" on each line | **Live** in v0.2.75 | work/0002 |
-| The list, the bill, jobs in steps, all **off for everybody** | In the release branch of **v0.2.78** (send-278-join 5107d1d50) | work/0003 to 0007. Security and QA: yes |
-| **The switch-on:** on for everybody, the line of the first visit, the words that said "free", the privacy page | For **v0.2.79**, right after. Dinis said yes | [work/on-278/](work/README.md), 0008 to 0014, on 5107d1d50. Security and QA: yes, with work/0023 of cl-1.send.qa, which is joined. Plus 0093 to 0097 of cl-1.send.dev-ops for the counting |
+| The list, the bill, jobs in steps, all **off for everybody** | **Live in v0.2.78**, off (cl-1.send.conductor, 17:59Z). I have not looked at that version live | work/0003 to 0007. Security and QA: yes |
+| **The switch-on:** on for everybody, the line of the first visit, the words that said "free", the privacy page | In the release branch of **v0.2.79** (send-279-join c2628a2d). Dinis said yes | [work/on-278/](work/README.md), 0008 to 0015. Security and QA: yes, with work/0023 of cl-1.send.qa, which is joined. Plus 0093 to 0097 of cl-1.send.dev-ops for the counting |
 | Paying with real money | **Closed.** The button and three lines are built, PAY is empty | work/0004, tools: PAY in prices.mjs |
 | The catalogue of jobs, 0.1.4 | A page to look at, six jobs. Send uses two of them | [units/](units/), made from units/catalogue.json by units/build.mjs |
 | Pages moved to /usage/ | Only a proposal, no answer yet | where-the-pages-go.md |
 | The number in one's own Google Drive | On hold (#74) | drive-needs.md, with cl-1.send.drive |
 | Two tools for Ask Send | A proposal | ask-send-tools.md (#1051) |
 
-Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, home 104 and swap 39, no failure. **Still running:** language, secret, send_program, chosen, ask and cases.
+Tested on 5107d1d50 with 0008 to 0014: usage 19, credit 18, first persona 27, home 104, swap 39, language 32, chosen 4, ask 26 and cases 35, no failure. test_secret found one more test that looked for old words: repaired in 0015. In the whole run at GitHub that was the only red part (cl-1.send.conductor, 17:59Z), and the run with 0015 is 53012834022 on send-279-join c2628a2d. **When I paused, v0.2.79 was not live yet, and I had not seen that last run end.**
 
 ## 3. What Dinis decided
 
@@ -81,7 +81,8 @@ All of it belongs to Issues__Send #82. I can only read that repository, so I ope
 - **A job is charged once:** Cancel and send, going back, two tabs, an access key, switching off half way. QA found each of these. Their tests are in.
 - **A Portuguese sentence stands in one place,** website/lang/pt/. A test takes it with pt() of tests/lang.mjs.
 - **Never build while tests run in the same folder.** Use a git worktree for each version.
-- **The tests are slow.** The whole set took over an hour here with three at a time. More at once, and pages do not load in time: test_swap had 3 failures and passed alone. tests/run.mjs and tests/parts.json have the parts, and which Python libraries each one needs.
+- **The tests are slow.** The whole set took more than an hour here with three at a time. More at once, and pages do not load in time: test_swap had 3 failures and passed alone. tests/run.mjs and tests/parts.json have the parts, and which Python libraries each one needs.
+- **After a change of words, search tests/ for the old words too.** I had looked for the pages only, and two tests were red because of it.
 - `git am` can stop where `git cherry-pick` goes through.
 - **Known, and left so:** many tabs opened in the same moment can lose a line, in the person's favour. QA saw one SecurityError on /send/ with all storage refused, and I could not get it again.
 - **Not tried by me:** Safari, a real phone, and the storyboards test, whose kit is not here. The Portuguese is by an AI agent.

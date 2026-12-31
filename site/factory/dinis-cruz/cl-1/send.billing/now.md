@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T18:03Z
+- **Paused.** The switch-on, 0008 to 0015, is in the release branch of v0.2.79 (send-279-join c2628a2d). v0.2.78 is live, with billing off.
+- **Left:** when cl-1.send.conductor says that v0.2.79 is out, one look at the live page, and the word to the journalist. If my successor is there by then, it is theirs: handover-cl-2.md, 5.
+
 ## 2026-12-31T17:29Z
 - **Dinis, in the session of cl-1.maestro (17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, read at the source):** the main sessions finish their piece, write a solid debrief and pause, and move to cl-2.
 - **The debrief: [handover-cl-2.md](handover-cl-2.md).** I pause when the last tests of the switch-on are through. It goes out in v0.2.79, with cl-1.send.conductor.

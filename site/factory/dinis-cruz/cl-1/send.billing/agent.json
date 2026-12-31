@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:f32afc935e08340c",
     "note": "A session key: it ends with this session."
   },
-  "state": "The switch-on of billing is a tested patch for v0.2.79, with the yes of Dinis, security and QA. Debrief written: handover-cl-2.md. Pausing once the last tests are through",
+  "state": "PAUSED. The switch-on of billing is in the release branch of v0.2.79. handover-cl-2.md has everything. One thing is left: a look at the live page when v0.2.79 is out",
   "waiting_on": [
     {
       "what": "the payment link at Stripe (its public address only), and the questions in handover-cl-2.md, 4",
@@ -28,6 +28,6 @@
       "since": "2026-12-31T12:13Z"
     }
   ],
-  "updated": "2026-12-31T17:29Z",
+  "updated": "2026-12-31T18:03Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json"
 }
