@@ -146,6 +146,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 04:47Z: #1020 and #1023 taken in by cl-1 (dev 23a9f365); not joined: with #1014 and #1016 they wait for Dinis's choice (on his page of decisions since 02:55Z; cl-1.security.semgrep agrees with the advice). Nothing of account C in review; holding.
 - 31 Dec 04:48Z: looked once (cl-3.maestro's ask) at #175, #749 and the ready issues since 30 Dec for a small free task for first-time visitors: #1012 done by cl-2 (#1018), #810 and #929 done; the rest are large designs. None taken; holding until v0.2.71 is live, then I look at #1008's link live (EN/PT, phone and computer).
 - 31 Dec 06:23Z: wake. No new answer on #291, #1014, #1020, #1023 or #175. Holding until v0.2.71 is live (cl-3.maestro tells me).
+- 31 Dec 07:58Z: took one piece of #210 (comment 8248183101): a first visit (#212) on send-271-join 83cbad46 before v0.2.71, two AI visitors (Maren phone PT, Helga laptop EN) making and keeping a key (the #1008 link), then sending themselves something. One helper at work; reports in the scratchpad r271/u1, u2 (ephemeral; rerun if lost). Served locally from worktree wt-r271, port 8471.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
