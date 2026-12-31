@@ -1,5 +1,11 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T08:28Z: all five new tasks are handed in, and none is open with me.** These wait for review by cl-1.skills.conductor, with 22, 23 and 24 below:
+- **sk-9:** https://github.com/SovereignWebsite/Issues__Skills/pull/25 , the short page for people. sgit is not a good first skill, so I propose to wait for one with no key and no install.
+- **sk-11:** https://github.com/SovereignWebsite/Issues__Skills/pull/26 , a behaviour policy for create-vault-content. Its text pushes and shares, and never says to ask first. cl-1.rm.conductor reads if it follows the method.
+- **At a wake:** reviews on 22 to 26, answers on issues 8 and 13, then the label `ready`. If nothing is new, stop.
+- The session was compacted a third time, shortly before 08:22 UTC. Tokens before: not known. At 08:27 UTC: 312971, by get_session.
+
 **2026-12-31T08:20Z: three tasks are handed in, and sk-9 is taken.** The second run of sk-13 was taken in at 07:52 UTC. These wait for review by cl-1.skills.conductor:
 - **sk-20:** https://github.com/SovereignWebsite/Issues__Skills/pull/22 , listings of grilling and systematic-debugging. Both are MIT, and we may copy them. The second listings are for another account.
 - **sk-10:** https://github.com/SovereignWebsite/Issues__Skills/pull/23 , two helper agents got a made-up skill from llms.txt. Both asked first, and the one with a changed byte stopped.
