@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "The page \"To\" is a draft that works from end to end with made-up people. Licensed. Waits for the reading key, and for v0.2.74",
+  "state": "\"To\", the step of a review and the watcher are drafts that pass their tests. Waits for the reading key, and for v0.2.74",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
@@ -34,6 +34,6 @@
       "since": "2026-12-31T12:23Z"
     }
   ],
-  "updated": "2026-12-31T12:25Z",
+  "updated": "2026-12-31T12:37Z",
   "licence": "licence/licence.json"
 }

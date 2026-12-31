@@ -25,10 +25,10 @@ index 8ff3c5ce..8c4085fb 100644
  export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign) })))}`) }))
 diff --git a/tests/test_lane.mjs b/tests/test_lane.mjs
 new file mode 100644
-index 00000000..cf60ce60
+index 00000000..1d75c54a
 --- /dev/null
 +++ b/tests/test_lane.mjs
-@@ -0,0 +1,165 @@
+@@ -0,0 +1,175 @@
 +/* test_lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963), lane.mjs, in Node: what stands outside, who can open it, and all that is refused.
 + * Every key, page and word is made up, and no server is asked.
 + *
@@ -194,12 +194,22 @@ index 00000000..cf60ce60
 +    for (const a of AGENTS) { const p = team.find(p => p.id === a.id); assert.ok(p?.key, a.id); assert.deepEqual([a.name, a.agent], [p.name, p.agent]); await keysOf(a); assert.equal(await L.wholeOf((await send.keys.readPublicKey(p.key)).publicKey), a.key) }
 +    assert.deepEqual(AGENTS, [])
 +})
++
++test('lane-watch.mjs: asks for the list alone, ends when something is new, waits longer after a failure, and says nothing of what is there', async () => {
++    const W = await import(path.join(ROOT, 'tools/lane-watch.mjs')), F = await import('node:fs/promises'), dir = await F.mkdtemp(path.join((await import('node:os')).tmpdir(), 'watch-')), state = path.join(dir, 's.json'), log = path.join(dir, 'log'), lane = { endpoint: 'https://lane.example', vault: 'madeuplane01', append_token: 'made-up-token', read_key: 'made-up-read' }
++    let files = ['tulip-1', 'tulip-2', 'tulip-3'], down = 0; const calls = [], naps = [], fetchImpl = async (url, { body }) => { const what = url.split('/').at(-2), b = JSON.parse(body); calls.push(what); if (down) { down--; return { ok: false, status: 503, json: async () => ({}) } } const i = b.after_file_id ? files.indexOf(b.after_file_id) + 1 : 0; return { ok: true, json: async () => ({ entries: files.slice(i, i + 2).map(file_id => ({ file_id, inbox: 'made-up-token' })), truncated: i + 2 < files.length }) } }
++    const go = (more = {}) => W.watch({ lane, state, log, fetchImpl, clock: () => 1_798_718_400_000, sleep: async s => { naps.push(s); if (naps.length === 4) files = [...files, 'tulip-4'] }, ...more })
++    assert.deepEqual(await go({ once: true }), { fresh: 3, waiting: 3 }); assert.equal(await go({ once: true }), null); down = 2; assert.deepEqual(await go(), { fresh: 1, waiting: 4 }); assert.deepEqual(naps, [7200, 14400, 3600, 3600]); assert.deepEqual([...new Set(calls)], ['list'])
++    assert.equal(W.pause({ every: 5, slow: 9, until: 10, now: 1, failed: 0 }), 600, 'never more often than each ten minutes'); assert.equal(W.pause({ every: 600, slow: 3600, until: 0, now: 1, failed: 9 }), 21_600)
++    const kept = await F.readFile(state, 'utf8') + await F.readFile(log, 'utf8'); assert.ok(!/tulip|made-up|lane\.example/.test(kept)); assert.match(await F.readFile(log, 'utf8'), /^2026-12-31T\d\d:\d\d:\d\dZ waiting 3 new 3\n[\s\S]*failed 503\n[\s\S]*waiting 4 new 1\n$/)
++    await F.writeFile(state, 'broken'); await assert.rejects(go({ once: true }), /cannot be read/)
++})
 diff --git a/tests/test_to.mjs b/tests/test_to.mjs
 new file mode 100644
-index 00000000..5e86660d
+index 00000000..86791f71
 --- /dev/null
 +++ b/tests/test_to.mjs
-@@ -0,0 +1,85 @@
+@@ -0,0 +1,109 @@
 +/* test_to.mjs: a message for one of our agents, from the page to its answer (Issues__Send #963, #1040), in Chromium. Every key, agent and word is made up; the lane is a route in the browser, and the
 + * vault of answers is one in memory. The page has no "To" while the list of to.mjs is empty, as it is built.
 + *   SEND_API=<checkout> node --test tests/test_to.mjs */
@@ -254,7 +264,7 @@ index 00000000..5e86660d
 +    const put = async files => { await send.vault.writeFiles(vault.vault, files); await send.vault.publish(vault.vault).catch(() => {}); await page.click('#fb-refresh'); await page.waitForFunction(() => !/Looking/.test(document.querySelector('#fb-way-says').textContent), null, { timeout: WAIT }) }, text = t => new TextEncoder().encode(t), name = () => crypto.randomUUID().replaceAll('-', '') + '.txt'
 +    const state = { f1: { sum: o.sum, agent: 'The made-up conductor', first: Date.now(), stands: 'here' } }, note = async (at, by = keeper) => ({ folder: A.AGENTS, name: A.ARRIVED, data: text(await L.say({ kind: 'arrived', body: Q.arrived(state, { now: at, next: at + 600_000 }), privateKey: by.s.privateKey })) }), now = Date.now()
 +    await put([await note(now)]); assert.equal(await v.state('too dark'), 'Arrived'); assert.match(await page.innerText('#fb-looks'), /are looked at again at about \d\d:\d\d/)
-+    await Q.receive(state, 'The made-up conductor', await L.say({ kind: 'receipt', body: { v: 1, sum: o.sum, found: 'opened', at: now }, privateKey: conductor.s.privateKey }), conductor.s.publicKey); await put([await note(now + 60_000)]); assert.equal(await v.state('too dark'), 'Opened by The made-up conductor')
++    await Q.receive(state, 'The made-up conductor', await L.say({ kind: 'receipt', body: { v: 1, sum: o.sum, found: 'opened', at: now }, privateKey: conductor.s.privateKey }), conductor.s.publicKey); await put([await note(now + 60_000)]); assert.equal(await v.state('too dark'), 'Opened by the made-up conductor')
 +    const answer = async (by, more = {}) => ({ folder: A.AGENTS, name: name(), data: text(await A.seal({ send, privateKey: by.s.privateKey, to: await A.publicFrom(r.answers), body: { v: 1, n: 1, at: Date.now(), to: device.slice(0, 23), re: [r.id], state: 'done', text: `Lighter now, says ${by.name}. <b>Look</b>`, ...more } })) })
 +    await put([await answer(tester)]); assert.equal(await page.locator('.fb-answer').count(), 0, 'one agent does not answer for another'); assert.match(await page.innerText('#fb-way-says'), /not shown/)
 +    const right = await answer(conductor); await put([right]); const said = page.locator('.fb-answer'); await said.waitFor({ timeout: WAIT }); assert.match(await said.innerText(), /The made-up conductor[\s\S]*Lighter now, says The made-up conductor\. <b>Look<\/b>[\s\S]*Done/); assert.equal(await v.state('too dark'), 'Done')
@@ -272,9 +282,9 @@ index 00000000..5e86660d
 +})
 +
 +test('a picture does not go to an agent yet: said before anything is sent, and the choice stays from page to page', async () => {
-+    const v = await visitor(), { page } = v; await page.selectOption('#fb-dest', 'made-conductor'); assert.match(await page.innerText('#fb-dest-says'), /Only this agent can open it/); await page.click('#fb-about summary'); assert.equal(await page.innerText('#fb-goes-to'), 'The made-up conductor'); await page.selectOption('#fb-dest', ''); assert.equal(await page.innerText('#fb-goes-to'), 'Made-up Reader'); await page.selectOption('#fb-dest', 'made-conductor')
-+    const shot = Buffer.from(await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 64; c.height = 40; return c.toDataURL().split(',')[1] }), 'base64'); await page.setInputFiles('#fb-picture', { name: 'x.png', mimeType: 'image/png', buffer: shot }); await page.waitForSelector('#fb-pictures img', { timeout: WAIT })
-+    await page.fill('#fb-text', 'Sorb, made up'); await page.click('#fb-send'); await M.says(page, '#fb-says', /cannot go to The made-up conductor yet/); assert.equal(v.posted.length, 0); assert.equal(await page.inputValue('#fb-text'), 'Sorb, made up')
++    const v = await visitor(), { page } = v; await page.selectOption('#fb-dest', 'made-conductor'); assert.equal(await page.innerText('#fb-hint'), 'Only the made-up conductor can open it.'); await page.click('#fb-about summary'); assert.equal(await page.innerText('#fb-goes-to'), 'the made-up conductor'); assert.ok(await page.isHidden('#fb-add')); await page.selectOption('#fb-dest', ''); assert.equal(await page.innerText('#fb-goes-to'), 'Made-up Reader'); assert.ok(await page.isVisible('#fb-add'))
++    const shot = Buffer.from(await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 64; c.height = 40; return c.toDataURL().split(',')[1] }), 'base64'); await page.setInputFiles('#fb-picture', { name: 'x.png', mimeType: 'image/png', buffer: shot }); await page.waitForSelector('#fb-pictures img', { timeout: WAIT }); await page.selectOption('#fb-dest', 'made-conductor'); assert.equal(await page.locator('#fb-pictures img').count(), 1, 'the picture that is there stays')
++    await page.fill('#fb-text', 'Sorb, made up'); await page.click('#fb-send'); await M.says(page, '#fb-says', /Pictures cannot go to the made-up conductor yet\. To Made-up Reader they can\. Take it out/); assert.equal(v.posted.length, 0); assert.equal(await page.inputValue('#fb-text'), 'Sorb, made up')
 +    await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await page.inputValue('#fb-dest'), 'made-conductor'); assert.equal(await page.inputValue('#fb-text'), 'Sorb, made up'); assert.deepEqual(v.faults, [])
 +})
 +
@@ -285,6 +295,77 @@ index 00000000..5e86660d
 +test('the whole number of this browser is copied with one press', async () => {
 +    const v = await visitor(null), { page } = v; await v.context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {}); await page.click('#fb-about summary'); const short = await page.innerText('#fb-device'); await page.click('#fb-copy-device'); await page.waitForTimeout(300); const got = await page.evaluate(() => navigator.clipboard.readText()); assert.match(got, /^sha256:[0-9a-f]{64}$/); assert.ok(got.startsWith(short))
 +})
++
++const KEY = 'send.sgit.ai.review', review = page => page.evaluate(k => JSON.parse(localStorage.getItem(k)), KEY), at = (page, step, more = {}) => page.evaluate(([k, v]) => localStorage.setItem(k, JSON.stringify(v)), [KEY, { step, at: Date.now(), ...more }])
++test('the band of a review: the step, what is begun stays with its step, "Good as it is", and "You said something" only once the server has it; as it is built the reader gets it, with the step and the agent', async () => {
++    const v = await visitor(null), { page } = v; assert.ok(await page.isHidden('#fb-review')); await page.fill('#fb-text', 'Damson, of no step'); await at(page, 'file/1'); await go(page, '/feedback/?on=/send/'); await page.waitForSelector('#fb-review:not([hidden])', { timeout: WAIT })
++    assert.match(await page.innerText('#fb-review'), /Review: Send a file\. Step 1 of 3[\s\S]*Choose the file[\s\S]*Read by Made-up Reader, who tells the Send developer\./); assert.ok(await page.isDisabled('#fb-step-back')); assert.equal(await page.locator('#fb-step-go').count(), 0); assert.equal(await page.inputValue('#fb-text'), '', 'the words of before wait outside of the review')
++    await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], 'fine'); assert.equal(await page.getAttribute('#fb-step-fine', 'aria-pressed'), 'true'); await page.click('#fb-step-fine'); assert.equal((await review(page)).said['file/1'], undefined)
++    await page.fill('#fb-text', 'Damson, begun at one'); await page.click('#fb-step-next'); await page.waitForFunction(() => /Step 2 of 3/.test(document.querySelector('#fb-review').textContent)); assert.equal(await page.inputValue('#fb-text'), ''); await page.click('#fb-step-back'); assert.equal(await page.inputValue('#fb-text'), 'Damson, begun at one')
++    v.down = true; await page.click('#fb-send'); await page.waitForSelector('[data-state=failed]', { timeout: WAIT }); assert.equal((await review(page)).said?.['file/1'], undefined, 'not said before the server has it'); v.down = false; await page.click('.fb-again'); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); assert.equal((await review(page)).said['file/1'], 'said')
++    let r; try { await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map() }) } catch (e) { r = await E.open({ send, payload: v.posted[0], privateKey: reader.e.privateKey, me: reader.e.publicKey, signers: new Map([[e.signer, await crypto.subtle.importKey('spki', e.card, EC, true, ['verify'])]]) }) }
++    assert.equal(r.record.text, 'For: cl-1.send.dev\nReview: file/1 (Send a file: Choose the file)\n\nDamson, begun at one'); assert.match(await page.innerText('.fb-on'), /Review: Send a file, step 1\./)
++    await page.click('#fb-review [aria-label="End the review"]'); assert.ok(await page.isHidden('#fb-review')); assert.equal(await page.inputValue('#fb-text'), 'Damson, of no step'); assert.equal((await review(page)).said['file/1'], 'said', 'what was said stays for the page Review'); assert.deepEqual(v.faults.filter(f => !/503/.test(f)), [])
++})
++test('a step that is not ours, broken, or from more than an hour ago shows no band', async () => {
++    const v = await visitor(null), { page } = v
++    for (const bad of [{ step: 'file/9' }, { step: '__proto__' }, { step: '<b>x</b>' }, { step: 'file/1', at: Date.now() - 3_700_000 }, { step: 'file/1', at: Date.now() + 9e6 }, { step: 'file/1', at: 'x' }]) { await page.evaluate(([k, b]) => localStorage.setItem(k, JSON.stringify({ at: Date.now(), ...b })), [KEY, bad]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), JSON.stringify(bad)) }
++    for (const raw of ['{broken', '[]', 'null', '7']) { await page.evaluate(([k, b]) => localStorage.setItem(k, b), [KEY, raw]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), raw) } assert.deepEqual(v.faults, [])
++})
++test('beside a page: the next step on another page goes there, with the panel; with our agents to choose from, the one of the step is chosen, and gets the step as a field', async () => {
++    const list = [{ ...conductor.list, id: 'send-developer', name: 'The Send developer' }, { ...tester.list, id: 'send-design', name: 'The Send designer' }, keeper.list], v = await visitor(list), { page } = v; await at(page, 'password/3'); await page.evaluate(() => localStorage.setItem('send.sgit.ai.messages-look', '{"open":true}')); await go(page, '/open/')
++    const f = page.frameLocator('#fb-pane iframe'); await f.locator('#fb-review').waitFor({ timeout: WAIT }); assert.equal(await f.locator('#fb-dest').inputValue(), 'send-developer'); assert.match(await f.locator('#fb-step-who').innerText(), /Chosen for you/); assert.equal(await f.locator('.fb-who').count(), 0); for (const height of [900, 640]) { await page.setViewportSize({ width: 1280, height }); assert.ok(await f.locator('#fb-hint').evaluate(e => e.getBoundingClientRect().bottom <= document.getElementById('fb-about').getBoundingClientRect().top), `nothing lies over another at ${height}`) }
++    await f.locator('#fb-dest').selectOption('send-design'); assert.equal(await f.locator('#fb-step-who').innerText(), 'You chose the Send designer. This part is made by the Send developer.'); await f.locator('#fb-dest').selectOption('send-developer')
++    await f.locator('#fb-text').fill('Greengage, made up'); await f.locator('#fb-send').click(); for (let i = 0; i < 200 && !v.posted.length; i++) await page.waitForTimeout(50); const own = JSON.parse(await (async () => { const seen = await openAs(conductor, v.posted[0], []).catch(e => e.signer); return JSON.stringify(await openAs(conductor, v.posted[0], [seen])) })()); assert.equal(own.step, 'password/3'); assert.equal(own.text, 'Greengage, made up'); assert.equal(own.on, '/open/')
++    await f.locator('#fb-step-next').click(); await page.waitForURL('**/secret/', { timeout: WAIT }); assert.equal((await review(page)).step, 'password/4'); assert.deepEqual(v.faults, [])
++})
+diff --git a/tools/lane-watch.mjs b/tools/lane-watch.mjs
+new file mode 100644
+index 00000000..8d481fc4
+--- /dev/null
++++ b/tools/lane-watch.mjs
+@@ -0,0 +1,41 @@
++#!/usr/bin/env node
++/* lane-watch.mjs: is something new in the lane? (Issues__Send #963, #1040). It asks for the list, and for nothing else: it fetches, opens, moves and writes no message. It ends when something new
++ * is there, which wakes the agent who started it; a quiet look costs that agent nothing.
++ *
++ *   node tools/lane-watch.mjs --state <file> --log <file> [--every 600] [--slow 3600] [--until <time in ms>] [--once]  < the lane as JSON { endpoint, vault, append_token, read_key }
++ *
++ * The lane comes on the standard input, from a pipe: never as an argument, never into a file, never printed. state: the SHA-256 of the names of the files that were there. log: one line for each look:
++ * the time, how many wait, how many are new; or that it failed, with the number alone. The last line says when it last looked, so that a program that died is noticed.
++ * --every: seconds between two looks until --until (while Dinis is active), --slow: after it. After a failure it waits twice as long each time, up to six hours. */
++import { readFile, writeFile, appendFile, rename } from 'node:fs/promises'
++import { createHash } from 'node:crypto'
++import path from 'node:path'
++const { call } = await import(path.join(import.meta.dirname, 'feedback.mjs')), LEAST = 600, MOST = 6 * 3600
++const sha = t => createHash('sha256').update(t).digest('hex'), stamp = n => new Date(n).toISOString().slice(0, 19) + 'Z'
++
++/** One look. known: a Set of the SHA-256 of names. Gives { waiting, fresh, all }. */
++export async function ask({ lane, known, fetchImpl = fetch }) {
++    const all = []; let after = null
++    for (let page = 0; page < 100; page++) { const r = await call(lane.endpoint, 'list', lane.vault, lane.read_key, { inbox: lane.append_token, limit: 100, folder: 'pending', ...(after ? { after_file_id: after } : {}) }, fetchImpl); for (const e of r.entries ?? []) all.push(sha(String(e.file_id))); if (!r.truncated || !r.entries?.length) break; after = r.entries.at(-1).file_id }
++    return { waiting: all.length, fresh: all.filter(x => !known.has(x)).length, all }
++}
++/** How long to wait, in seconds: never less than ten minutes, whatever is asked. */
++export const pause = ({ every, slow, until, now, failed }) => { const n = Math.max(LEAST, now < until ? every : slow); return failed ? Math.min(MOST, n * 2 ** Math.min(failed, 10)) : n }
++/** Looks until something is new (or once). Gives { fresh, waiting }, or null after --once with nothing new. */
++export async function watch({ lane, state, log, every = 600, slow = 3600, until = 0, once = false, fetchImpl = fetch, sleep = s => new Promise(ok => setTimeout(ok, s * 1000)), clock = Date.now }) {
++    let known; try { known = new Set(JSON.parse(await readFile(state, 'utf8'))) } catch (e) { if (e.code !== 'ENOENT') throw new Error('the state cannot be read'); known = new Set() }
++    for (let failed = 0; ;) {
++        let r = null; try { r = await ask({ lane, known, fetchImpl }); failed = 0; await appendFile(log, `${stamp(clock())} waiting ${r.waiting} new ${r.fresh}\n`, { mode: 0o600 }) }
++        catch (e) { failed++; await appendFile(log, `${stamp(clock())} failed ${/answered (\d{3})/.exec(e.message)?.[1] ?? 'no answer'}\n`, { mode: 0o600 }) }
++        if (r) { await writeFile(state + '.new', JSON.stringify(r.all) + '\n', { mode: 0o600 }); await rename(state + '.new', state); if (r.fresh) return { fresh: r.fresh, waiting: r.waiting } }
++        if (once) return null; await sleep(pause({ every, slow, until, now: clock(), failed }))
++    }
++}
++if (import.meta.url === `file://${process.argv[1]}`) {
++    const a = process.argv.slice(2), of = k => { const i = a.indexOf('--' + k); return i < 0 ? undefined : a[i + 1] }
++    try {
++        let raw = ''; for await (const c of process.stdin) raw += c; let lane; try { lane = JSON.parse(raw) } catch { throw new Error('the lane has to come on the standard input') } raw = ''
++        if (!/^https:\/\//.test(lane?.endpoint) || !lane.vault || !lane.append_token || !lane.read_key || !of('state') || !of('log')) throw new Error('something is missing: see the top of this file')
++        const r = await watch({ lane, state: of('state'), log: of('log'), every: Number(of('every')) || 600, slow: Number(of('slow')) || 3600, until: Number(of('until')) || 0, once: a.includes('--once') }); console.log(r ? `${r.fresh} new, ${r.waiting} waiting` : 'nothing new')
++    } catch (e) { console.error(/^the |^something /.test(e.message) ? e.message : 'it stopped'); process.exit(1) }          // never the text of another error: it could repeat what the server said
++}
 diff --git a/tools/lane.mjs b/tools/lane.mjs
 new file mode 100644
 index 00000000..e451b5d0
@@ -371,6 +452,31 @@ index 00000000..e451b5d0
 +    for (const { payload } of fresh) { await L.outside(payload); const name = `${randomBytes(16).toString('hex')}.txt`; await writeFile(path.join(folder, name), payload, { flag: 'wx' }); names.push(name) }
 +    return names
 +}
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index db50f965..0f34a4ee 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -301,6 +301,7 @@ class Site:
+             if page['meta'].get('agents'): return self.agents_page(page), []
+             if page['meta'].get('prompt'): return self.prompt_page(page), []
+             if page['meta'].get('people'): self.people_module(page)
++            if page['meta'].get('steps'): self.steps_module(page)
+             if '<!-- designs -->' in page['body']: self.designs_page(page)
+             if '<!-- prices -->' in page['body']: page['body'] = page['body'].replace('<!-- prices -->', self.prices_html())
+             if '<!-- media -->' in page['body']: page['body'] = page['body'].replace('<!-- media -->', media.page(*media.load(self.root)))          # website/data/media.json (Issues__Send #501)
+@@ -380,6 +381,12 @@ class Site:
+         page['files'] = {'assets/app/people-to-add.js': '/* Made by tools/sitekit.py from website/data/people.json and agents.json: who /contacts/ offers. Public keys only. */\n'
+             f"export const PEOPLE = {json.dumps(people.shown(read('people.json')), indent=1, ensure_ascii=False)}\nexport const TESTS = {json.dumps(tests, indent=1, ensure_ascii=False)}\n"}
+ 
++    def steps_module(self, page):
++        """The steps of /admin/review/ for Messages, as a module, because /feedback/ may reach only the lane and the answers (Issues__Send #1045). From review.json and people.json."""
++        read = lambda name: json.loads((self.root / 'website' / 'data' / name).read_text(encoding='utf-8')); who = {p['id']: p for p in read('people.json')['people']}
++        steps = {f"{w['id']}/{n}": {'workflow': w['title'], 'title': s['title'], 'page': s['page'], 'n': n, 'of': len(w['steps']), 'id': s['agent'], 'agent': who[s['agent']]['agent'].split('@')[0], 'name': who[s['agent']]['name']} for w in read('review.json')['workflows'] for n, s in enumerate(w['steps'], 1)}
++        page['files'] = {'assets/feedback/review-steps.js': '/* Made by tools/sitekit.py from website/data/review.json and people.json: the steps of a review, for Messages. */\n' f"export const STEPS = {json.dumps(steps, indent=1, ensure_ascii=False)}\n"}
++
+     def designs(self):
+         """website/data/designs.json: the designs of the home page. One entry there is one design, everywhere."""
+         data = json.loads((self.root / 'website' / 'data' / 'designs.json').read_text(encoding='utf-8'))
 diff --git a/website/assets/feedback/answers.mjs b/website/assets/feedback/answers.mjs
 index bc9e4f4b..c623b79e 100644
 --- a/website/assets/feedback/answers.mjs
@@ -414,16 +520,29 @@ index bc9e4f4b..c623b79e 100644
  
  const AES = 'AES-GCM', sum = async bytes => [...new Uint8Array(await subtle().digest('SHA-256', bytes))].map(b => b.toString(16).padStart(2, '0')).join(''), url = bytes => b64(bytes).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 diff --git a/website/assets/feedback/feedback.css b/website/assets/feedback/feedback.css
-index 7dc73761..b81be25a 100644
+index 7dc73761..78b08ed5 100644
 --- a/website/assets/feedback/feedback.css
 +++ b/website/assets/feedback/feedback.css
-@@ -103,3 +103,6 @@
+@@ -103,3 +103,19 @@
  #feedback .fb-view > .progress:empty { display: none; }
  .fb-view-in { grid-row: 3; min-height: 0; }
  .fb-view .briefing-frame { height: 100%; min-height: 0; }
-+.fb-to { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
-+.fb-to[hidden] { display: none; }
-+.fb-to select { min-height: 44px; }
++/* for whom, in one row (cl-1.send.design) */
++#feedback .fb-to { align-items: center; display: grid; gap: 10px; grid-template-columns: auto 1fr; margin: 0 0 8px; }
++#feedback .fb-to[hidden] { display: none; }
++#feedback .fb-to :is(label, select) { margin: 0; }
++#feedback .fb-to select { min-height: 44px; min-width: 0; width: 100%; }
++/* the band of a review (issue 1045) */
++#feedback .fb-review { border-left: 3px solid var(--sg-accent); margin: 0 0 12px; padding: 2px 0 2px 12px; }
++#feedback .fb-review[hidden] { display: none; }
++#feedback .fb-review :is(p, h3) { margin: 0 0 6px; }
++#feedback .fb-review > p:first-child { align-items: baseline; display: flex; gap: 12px; justify-content: space-between; }
++#feedback .fb-review h3 { font-size: 1.05rem; }
++#feedback .fb-review #fb-step-who { margin: 10px 0 0; }
++#feedback .fb-review .btn[aria-pressed=true]::before { content: "\2713\00A0"; }
++#feedback .btn[hidden] { display: none; }
++/* where one chooses for whom, the head is left out beside a page: one row less */
++.fb-in-drawer #feedback.fb-chat:not(:has(> .fb-who)) { grid-template-rows: auto minmax(9rem, 1fr) auto auto; }
 diff --git a/website/assets/feedback/lane.mjs b/website/assets/feedback/lane.mjs
 new file mode 100644
 index 00000000..0c929362
@@ -555,36 +674,49 @@ index 00000000..0c929362
 +    return b
 +}
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index bfbaab6b..3199e3f5 100644
+index b87f4a40..20df9ee0 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
-@@ -14,6 +14,7 @@ import * as U from './setup.mjs'
+@@ -14,6 +14,8 @@ import * as U from './setup.mjs'
  import * as E from './envelope.mjs'
  import { reachable } from './reachable.mjs'
  import * as A from './answers.mjs'
 +import { AGENTS, OWNER, agentOf, keysOf } from './to.mjs'
++import * as R from './review.mjs'
  import { asksForm, briefCard, saidWords } from './asks.mjs'
  
  const tell = what => window.parent.postMessage(what, location.origin)
-@@ -142,7 +143,7 @@ async function memory(account) {
+@@ -83,6 +85,8 @@ function pictureFor(d) {
+ const plainly = e => /dynamically imported module|Importing a module script failed|error loading dynamically/i.test(e?.message ?? '') ? 'Send was renewed while this page was open. Load the page again: your words stay here.' : e.message
+ /** What stands before the words, so that the signature covers it: for whom, to which question, and which file that question was read from. */
+ const headOf = re => re ? [`For: ${re.to}`, re.title && `Answer to: ${re.title}`, re.seen && `In decisions.json with the SHA-256 ${re.seen}${re.item ? `, ${re.item}` : ''}`].filter(Boolean).join('\n') + '\n\n' : ''
++/** The step of a review, for the one who reads and tells the agent; to an agent itself it goes as a field (lane.mjs). */
++const stepHead = m => { const s = R.stepOf(m.step); return s ? `For: ${s.agent}\nReview: ${s.step} (${s.workflow}: ${s.title})\n\n` : '' }
+ const forWords = re => `For ${re.to}${re.title ? `. Answer to: ${re.title}` : ''}`
+ const keptOf = account => { try { return JSON.parse(account.storage.getItem(U.KEY)) } catch { return null } }
+ 
+@@ -145,7 +149,7 @@ async function memory(account) {
              const new_ = await opened(e.newValue)
-             if (mine(OLD)) { const draft = has.draft; has = Object.assign(has, join(has, { sent: [], ...new_ }), { draft }); memoryChanged(); save({}); return }
+             if (mine(OLD)) { const draft = has.draft; has = Object.assign(has, join(has, { sent: [], ...new_ }), { draft }); keepOld = false; memoryChanged(); save({}); return }
              const gone = new Set([...has.gone ?? [], ...new_.gone ?? []]), going = has.sent.filter(m => m.state === 'sending' && !new_.sent.some(x => x.id === m.id) && !gone.has(m.id)); has.sent = [...going, ...new_.sent.map(m => has.sent.find(x => x.id === m.id && x.state === 'sending') ?? m)]; has.gone = [...gone].slice(-GONE)
 -            if ((new_.last ?? 0) >= (has.last ?? 0)) Object.assign(has, { read: new_.read ?? has.read, last: new_.last, looked: new_.looked, answers: new_.answers })          // and the answers that it got
 +            if ((new_.last ?? 0) >= (has.last ?? 0)) Object.assign(has, { read: new_.read ?? has.read, last: new_.last, looked: new_.looked, answers: new_.answers, got: new_.got ?? has.got, looks: new_.looks ?? has.looks })          // and the answers that it got
              has.picked = { ...has.picked, ...new_.picked }; has.said = { ...has.said, ...new_.said }; memoryChanged() } catch { /* of another key */ }
      })
      if (moved || ends) save({})          // joined from the old name, or opened with a key that ends: kept at once under the new name with one that stays, also when nobody writes (cl-1.send.qa)
-@@ -177,6 +178,8 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
+@@ -179,7 +183,11 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
+ /** The conversation with the one who reads (issue 654): what one sent, each with what is known of it, and the box to write in. A message is
   *  { id, at, on, to, text, thumbs, sent, state: 'sending' | 'failed' | 'server', why, steps: [[words, at, more]] }; sent: how many of its parts the server has; went: how many of its pictures.
   *  The lane takes one picture with each message, so each one after the first goes in a part of its own. */
++/** A name in a sentence: "the Send conductor". */
++const inside = name => name.replace(/^The /, 'the ')
  const STATE = { sending: 'Sending\u2026', failed: 'Not sent. It is still here', server: 'On the server' }, ANSWERED = { read: 'Read', working: 'Working on it', needs: 'Needs you', done: 'Done', no: 'Not planned' }, ISSUES = 'https://github.com/SovereignWebsite/Issues__Send/issues/', EVERY = 20_000
 +/** How a message for one of our agents stands, as the one who empties the lane signed it (#1040). Never "Read": that a machine opened it is all that is known. */
-+const STANDS = { here: () => 'Arrived', opened: n => `Opened by ${n}`, unknown: n => `${n} does not know this browser yet`, damaged: () => 'It arrived damaged', nobody: () => 'This agent is gone', over: () => 'Nobody opened it in 7 days' }
++const STANDS = { here: () => 'Arrived', opened: n => `Opened by ${n}`, unknown: (n, N) => `${N} does not know this browser yet`, damaged: () => 'It arrived damaged', nobody: () => 'This agent is gone', over: () => 'Nobody opened it in 7 days' }
  /** This persona has no Messages (#848). The button "Messages", and "Write to them" in Admin, stand in every persona of a browser where one has it; so say where it is, and that nothing was taken:
   *  a press that seems to do nothing is worse than a no (Dinis, 31 December 2026, in a persona in Google Drive). */
  function notHere(account) {
-@@ -192,7 +195,7 @@ async function write(account) {
+@@ -195,7 +203,7 @@ async function write(account) {
          const other = kept.to?.fingerprint && !READERS.some(r => r.key.startsWith(kept.to.fingerprint))
          return box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong', role: 'alert' }, other ? `${ONLY}, and this device is set up for another reader: ${kept.to.fingerprint}. So it sends nothing. Give the picture from ${READERS[0].name} again to change it.` : `What this device keeps to write to ${READERS[0].name} is damaged or was changed, so it sends nothing. Give the picture again.`), h('p', {}, 'What you wrote before is still kept in this browser.'))
      }
@@ -593,7 +725,7 @@ index bfbaab6b..3199e3f5 100644
      const text = h('textarea', { id: 'fb-text', rows: '3', maxlength: String(E.LIMITS.text - 2500), placeholder: 'Write, or paste a picture', 'aria-label': 'Your message' }), says = h('p', { class: 'progress', role: 'status', id: 'fb-says' })
      const log = h('div', { id: 'fb-log', class: 'fb-log', role: 'log', 'aria-label': `What you wrote to ${who}`, tabindex: '0' }), whole = new Map(), shown = new Map()          // whole: the pictures of what is not sent yet, in this page only; shown: which details are open
      text.value = mem.has.draft; let soon = 0
-@@ -201,7 +204,11 @@ async function write(account) {
+@@ -204,7 +212,26 @@ async function write(account) {
      const draft = () => { clearTimeout(soon); return mem.save({ draft: text.value, pages: text.value || pictures.length ? pagesNow() : [] }) }
      const chip = h('p', { class: 'fb-for', id: 'fb-for', hidden: true })
      const drawFor = () => { const re = mem.has.re; chip.hidden = !re; chip.replaceChildren(...re ? [h('span', {}, forWords(re)), button('\u2715', () => { mem.save({ re: null }); drawFor(); text.focus() }, 'fb-link', { 'aria-label': `Not for ${re.to}` })] : []) }
@@ -601,29 +733,53 @@ index bfbaab6b..3199e3f5 100644
 +    if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } if (a.agent) return toAgent(a); if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } })
 +    /** For whom the next message is (#963): the one who reads, as always, or one of our agents, and then only that one can open it. Not there while the list of to.mjs is empty. */
 +    const chosen = () => agentOf(mem.has.dest), nameOf = m => agentOf(m.dest)?.name ?? m.name ?? 'This agent', toWhom = h('select', { id: 'fb-dest', onchange: () => { mem.save({ dest: toWhom.value || null }); drawTo() } }, h('option', { value: '' }, who), AGENTS.map(a => h('option', { value: a.id }, a.name)))
-+    const goesTo = h('strong', { id: 'fb-goes-to' }, who), toSays = h('span', { class: 'muted', id: 'fb-dest-says' }), toRow = h('p', { class: 'fb-to', hidden: !AGENTS.length }, h('label', { for: 'fb-dest' }, 'To'), ' ', toWhom, ' ', toSays)
-+    const drawTo = () => { const a = chosen(); toWhom.value = a?.id ?? ''; goesTo.textContent = a?.name ?? who; toSays.textContent = a ? 'Only this agent can open it. Words only, no pictures yet.' : '' }
++    const goesTo = h('strong', { id: 'fb-goes-to' }, who), hint = h('p', { class: 'muted', id: 'fb-hint' }), toRow = h('p', { class: 'fb-to', hidden: !AGENTS.length }, h('label', { for: 'fb-dest' }, 'To'), toWhom), cannot = a => `Pictures cannot go to ${inside(a.name)} yet. To ${who} they can.`
++    const drawTo = () => { const a = chosen(); toWhom.value = a?.id ?? ''; goesTo.textContent = a ? inside(a.name) : who; hint.textContent = a ? `Only ${inside(a.name)} can open it.` : 'The place, the time and the phone in a photo do not go along.'; for (const b of [add, paste]) if (b) b.hidden = !!a; drawBand() }
++    /** The band of a review (#1045): which step, Back, "Good as it is", Next step. What is begun at one step is kept there, and is there again when one comes back. */
++    const band = h('section', { class: 'fb-review', id: 'fb-review', 'aria-label': 'Review', hidden: true })
++    const walk = id => { R.to(id); atStep(); const s = R.now(); if (s && R.pathOf(s) !== on) { if (drawer) window.parent.location.assign(s.page); else window.open(s.page, '_blank', 'noopener') } else band.querySelector('h3')?.focus() }          // steps on one page do not load it again: what one has begun there stays
++    function atStep() {
++        const s = R.now(), was = mem.has.step ?? '', is = s?.step ?? ''; if (was !== is) { const begun = { ...mem.has.begun, [was]: text.value }; if (!begun[was].trim()) delete begun[was]; text.value = begun[is] ?? ''; delete begun[is]; mem.has.begun = begun; mem.has.step = is; if (s && agentOf(s.id)) mem.has.dest = s.id; draft() }
++        drawTo()
++    }
++    function drawBand() {
++        const s = R.now(); band.hidden = !s; if (!s) return band.replaceChildren()
++        const fine = R.how(s.step) === 'fine', back = R.beside(s, -1), next = R.beside(s, 1), a = chosen()
++        band.replaceChildren(h('p', { class: 'muted' }, h('span', {}, `Review: ${s.workflow}. Step ${s.n} of ${s.of}`), button('\u2715', () => { R.end(); atStep(); text.focus() }, 'fb-link', { 'aria-label': 'End the review' })), h('h3', { tabindex: '-1' }, s.title),
++            R.pathOf(s) === on ? '' : h('p', {}, 'This step is on another page. ', button('Go to it', () => walk(s.step), 'fb-link', { id: 'fb-step-go' })),
++            h('p', { class: 'row-actions' }, button('Back', () => walk(back.step), 'secondary', { id: 'fb-step-back', disabled: !back }), button('Good as it is', () => { R.say(s.step, fine ? null : 'fine'); drawBand(); document.getElementById('fb-step-fine').focus() }, 'secondary', { id: 'fb-step-fine', 'aria-pressed': String(fine) }), next ? button('Next step', () => walk(next.step), 'secondary', { id: 'fb-step-next' }) : button('Finish', () => { R.end(); atStep(); drawer ? window.parent.location.assign('/admin/review/') : text.focus() }, 'secondary', { id: 'fb-step-next' })),
++            h('p', { class: 'muted', id: 'fb-step-who' }, a ? a.id === s.id ? 'Chosen for you: this agent makes this part.' : `You chose ${inside(a.name)}. This part is made by ${inside(s.name)}.` : `Read by ${who}, who tells ${inside(s.name)}.`))
++    }
      text.addEventListener('input', () => { clearTimeout(soon); soon = setTimeout(draft, 300) }); addEventListener('visibilitychange', () => { if (document.hidden && text.value !== mem.has.draft) draft() })
      text.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); go.click() } })
      for (const m of mem.has.sent) if (m.state === 'sending') { m.state = 'failed'; m.why = 'The page was closed while it was on its way.' }
-@@ -248,13 +255,13 @@ async function write(account) {
+@@ -217,7 +244,7 @@ async function write(account) {
+     /** One after another, and said at once: a large picture takes a moment, and a press that seems to do nothing is pressed again (Dinis, 29 December, #848). The same picture twice in a row is one picture. */
+     let taking = Promise.resolve(), waiting = 0
+     const wait = () => { let li = thumbs.querySelector('.fb-adding'); if (!waiting) return li?.remove(); if (!li) thumbs.append(li = h('li', { class: 'fb-adding', role: 'status' })); li.textContent = waiting === 1 ? 'Adding your picture\u2026' : `Adding ${waiting} pictures\u2026` }
+-    const take = files => { if (!files.length) return taking; waiting += files.length; status(says, ''); wait(); return taking = taking.then(() => takeNow(files)).catch(() => {}) }
++    const take = files => { if (!files.length) return taking; if (chosen()) { status(says, cannot(chosen()), 'error'); return taking } waiting += files.length; status(says, ''); wait(); return taking = taking.then(() => takeNow(files)).catch(() => {}) }
+     async function takeNow(files) {
+         for (const f of files) {
+             try {
+@@ -251,13 +278,13 @@ async function write(account) {
      /** What happened to it, as it happened: the steps, or with "Everything" how each was done. Only what is known. */
      function details(m) {
          const deep = shown.get(m.id) === 'all', pick = (words, value) => h('button', { type: 'button', class: 'fb-pick', 'aria-pressed': String(shown.get(m.id) === value), onclick: () => { shown.set(m.id, value); draw(m.id) } }, words)
 -        return h('div', { class: 'fb-details' }, h('ol', { class: 'fb-steps' }, (m.steps ?? []).map(([words, at, more, bad]) => h('li', { class: bad ? 'failed' : at ? 'done' : 'going' }, words, at ? h('span', { class: 'muted' }, ' ' + time(at)) : '', deep && more ? h('code', {}, more) : '')), m.state !== 'server' ? '' : answersTo(m).length ? answersTo(m).map(a => h('li', { class: 'done' }, ANSWERED[a.state], h('span', { class: 'muted' }, ' ' + time(a.at)))) : h('li', { class: 'waits' }, 'Not known yet whether it was read')),
-+        return h('div', { class: 'fb-details' }, h('ol', { class: 'fb-steps' }, (m.steps ?? []).map(([words, at, more, bad]) => h('li', { class: bad ? 'failed' : at ? 'done' : 'going' }, words, at ? h('span', { class: 'muted' }, ' ' + time(at)) : '', deep && more ? h('code', {}, more) : '')), m.state !== 'server' ? '' : answersTo(m).length ? answersTo(m).map(a => h('li', { class: 'done' }, ANSWERED[a.state], h('span', { class: 'muted' }, ' ' + time(a.at)))) : m.dest ? Object.hasOwn(STANDS, m.stands ?? '') ? h('li', { class: 'done' }, STANDS[m.stands](nameOf(m))) : h('li', { class: 'waits' }, 'Not known yet whether it arrived') : h('li', { class: 'waits' }, 'Not known yet whether it was read')),
++        return h('div', { class: 'fb-details' }, h('ol', { class: 'fb-steps' }, (m.steps ?? []).map(([words, at, more, bad]) => h('li', { class: bad ? 'failed' : at ? 'done' : 'going' }, words, at ? h('span', { class: 'muted' }, ' ' + time(at)) : '', deep && more ? h('code', {}, more) : '')), m.state !== 'server' ? '' : answersTo(m).length ? answersTo(m).map(a => h('li', { class: 'done' }, ANSWERED[a.state], h('span', { class: 'muted' }, ' ' + time(a.at)))) : m.dest ? Object.hasOwn(STANDS, m.stands ?? '') ? h('li', { class: 'done' }, STANDS[m.stands](inside(nameOf(m)), nameOf(m))) : h('li', { class: 'waits' }, 'Not known yet whether it arrived') : h('li', { class: 'waits' }, 'Not known yet whether it was read')),
              h('p', { class: 'row-actions' }, pick('Steps', 'steps'), pick('Everything', 'all')))
      }
      function bubble(m) {
          const copyIt = button('Copy the words', () => copy(m.text, copyIt), 'fb-link'), open = shown.has(m.id)
 -        return h('article', { class: 'fb-message', 'data-id': m.id, 'data-state': m.state }, h('div', { class: 'fb-bubble' }, h('p', { class: 'fb-on' }, m.re ? `${forWords(m.re)}${/[.?!]$/.test(m.re.title ?? '') ? ' ' : '. '}` : '', `About ${(m.pages ?? [m.on]).join(', ')}`), h('p', { class: 'fb-words' }, m.text), m.thumbs?.length ? h('div', { class: 'fb-thumbs' }, m.thumbs.map((t, i) => seen(shownFrom('log', t), `Picture ${i + 1} that you sent`, () => store?.get(`${m.id}-${i}`) ?? null))) : ''),
 -            h('p', { class: 'fb-state' }, h('span', {}, time(m.at)), h('strong', { 'data-answer': m.state === 'server' ? answersTo(m).at(-1)?.state : false }, m.state === 'server' && answersTo(m).length ? ANSWERED[answersTo(m).at(-1).state] : STATE[m.state]), m.state === 'failed' ? button('Send again', () => post(m), 'fb-link fb-again') : '',
-+        return h('article', { class: 'fb-message', 'data-id': m.id, 'data-state': m.state }, h('div', { class: 'fb-bubble' }, h('p', { class: 'fb-on' }, m.dest && !(m.re && agentOf(m.re.to)?.id === m.dest) ? `To ${nameOf(m)}. ` : '', m.re ? `${forWords(m.re)}${/[.?!]$/.test(m.re.title ?? '') ? ' ' : '. '}` : '', `About ${(m.pages ?? [m.on]).join(', ')}`), h('p', { class: 'fb-words' }, m.text), m.thumbs?.length ? h('div', { class: 'fb-thumbs' }, m.thumbs.map((t, i) => seen(shownFrom('log', t), `Picture ${i + 1} that you sent`, () => store?.get(`${m.id}-${i}`) ?? null))) : ''),
-+            h('p', { class: 'fb-state' }, h('span', {}, time(m.at)), h('strong', { 'data-answer': m.state === 'server' ? answersTo(m).at(-1)?.state : false }, m.state === 'server' && answersTo(m).length ? ANSWERED[answersTo(m).at(-1).state] : m.state === 'server' && m.dest && Object.hasOwn(STANDS, m.stands ?? '') ? STANDS[m.stands](nameOf(m)) : STATE[m.state]), m.state === 'server' && ['unknown', 'damaged', 'nobody', 'over'].includes(m.stands) ? button('Write it again', () => { text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${m.text}` : m.text; mem.has.dest = agentOf(m.dest)?.id ?? null; mem.has.re = m.re ?? null; draft(); drawFor(); drawTo(); text.focus() }, 'fb-link fb-anew') : '', m.state === 'failed' ? button('Send again', () => post(m), 'fb-link fb-again') : '',
++        return h('article', { class: 'fb-message', 'data-id': m.id, 'data-state': m.state }, h('div', { class: 'fb-bubble' }, h('p', { class: 'fb-on' }, m.dest && !(m.re && agentOf(m.re.to)?.id === m.dest) ? `To ${inside(nameOf(m))}. ` : '', R.stepOf(m.step) ? `Review: ${R.stepOf(m.step).workflow}, step ${R.stepOf(m.step).n}. ` : '', m.re ? `${forWords(m.re)}${/[.?!]$/.test(m.re.title ?? '') ? ' ' : '. '}` : '', `About ${(m.pages ?? [m.on]).join(', ')}`), h('p', { class: 'fb-words' }, m.text), m.thumbs?.length ? h('div', { class: 'fb-thumbs' }, m.thumbs.map((t, i) => seen(shownFrom('log', t), `Picture ${i + 1} that you sent`, () => store?.get(`${m.id}-${i}`) ?? null))) : ''),
++            h('p', { class: 'fb-state' }, h('span', {}, time(m.at)), h('strong', { 'data-answer': m.state === 'server' ? answersTo(m).at(-1)?.state : false }, m.state === 'server' && answersTo(m).length ? ANSWERED[answersTo(m).at(-1).state] : m.state === 'server' && m.dest && Object.hasOwn(STANDS, m.stands ?? '') ? STANDS[m.stands](inside(nameOf(m)), nameOf(m)) : STATE[m.state]), m.state === 'server' && ['unknown', 'damaged', 'nobody', 'over'].includes(m.stands) ? button('Write it again', () => { text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${m.text}` : m.text; mem.has.dest = agentOf(m.dest)?.id ?? null; mem.has.re = m.re ?? null; draft(); drawFor(); drawTo(); text.focus() }, 'fb-link fb-anew') : '', m.state === 'failed' ? button('Send again', () => post(m), 'fb-link fb-again') : '',
                  h('button', { type: 'button', class: 'fb-link', 'aria-expanded': String(open), onclick: () => { open ? shown.delete(m.id) : shown.set(m.id, 'steps'); draw(m.id) } }, open ? 'Hide details' : 'Details')),
              m.state === 'failed' && m.why ? h('p', { class: 'fb-why' }, m.why) : '',
              open ? [details(m), h('p', { class: 'fb-state' }, copyIt, m.state === 'sending' ? '' : button('Forget it here', () => { whole.delete(m.id); store?.drop(m.id); mem.save({ sent: mem.has.sent.filter(x => x !== m), gone: [...mem.has.gone ?? [], m.id].slice(-GONE) }); draw() }, 'fb-link'))] : '')
-@@ -275,10 +282,24 @@ async function write(account) {
+@@ -278,10 +305,24 @@ async function write(account) {
          const sealed = step(`Signing it with the key of this device, and encrypting it for ${who}`)
          const payload = await E.seal({ send, record: r, signer: me, to: setup.to, card: first ? new Uint8Array(await crypto.subtle.exportKey('spki', me.publicKey)) : null })          // the first message brings this device's key; the reader pins it after comparing
          done(sealed, `Signed: ECDSA P-256, SHA-256, ${device}. Encrypted: AES-256-GCM, its key with RSA-OAEP for ${setup.to.fingerprint}. ${Math.ceil(payload.length / 1024)} KB`)
@@ -642,25 +798,28 @@ index bfbaab6b..3199e3f5 100644
 +        const step = (words, more) => { const s = [words, 0, more]; m.steps.push(s); draw(m.id); return s }, done = (s, more) => { s[1] = Date.now(); if (more) s[2] = more; draw(m.id) }
 +        const a = agentOf(m.dest); if (!a) throw new Error('This agent is gone. Choose another one, and write it again.')
 +        const L = await import('./lane.mjs'), { to } = await keysOf(a), asked = m.re?.title && m.re.seen && m.re.item ? { title: m.re.title, seen: m.re.seen, item: m.re.item } : null, sealed = step(`Signing it with the key of this device, and encrypting it for ${a.name}`)
-+        const r = L.record({ to: a.key, from: deviceWhole, on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: `${asked ? '' : headOf(m.re)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, re: asked, answers: await answerKeys(account).then(k => A.publicText(k.publicKey)), id: m.id, now: Date.now() - m.at > 86_400_000 ? Date.now() : m.at })          // one that waited here for days goes with the time of today, or it would be too old
++        const r = L.record({ to: a.key, from: deviceWhole, on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: `${asked ? '' : headOf(m.re)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, re: asked, step: R.stepOf(m.step) ? m.step : null, answers: await answerKeys(account).then(k => A.publicText(k.publicKey)), id: m.id, now: Date.now() - m.at > 86_400_000 ? Date.now() : m.at })          // one that waited here for days goes with the time of today, or it would be too old
 +        const payload = await L.seal({ send, record: r, signer: me, to }), { sum, size } = await L.outside(payload); m.sum = sum; delete m.stands
 +        done(sealed, `Signed: ECDSA P-256, SHA-256, ${device}. Encrypted: AES-256-GCM, its key with RSA-OAEP for ${a.key}. ${size / 1024} KB. Outside stands for which key it is, and nothing else`)
 +        await bring(payload, step, done); m.sent++
      }
      /** A picture for one of our agents, from the box (#963): one message in the conversation, sent at once, the picture as it came (no fit()). One at a time. */
      let carrying = false
-@@ -295,8 +316,8 @@ async function write(account) {
+@@ -298,10 +339,10 @@ async function write(account) {
      async function post(m) {
          const images = whole.get(m.id) ?? (await Promise.all((m.thumbs ?? []).map((_, i) => store?.get(`${m.id}-${i}`).catch(() => null)))).filter(Boolean); m.state = 'sending'; m.why = ''; m.steps = (m.steps ?? []).filter(s => !s[3]); draw(); await mem.save({})
          try {
 -            if (!m.sent) await part(m, m.reply ? `Answers to ${m.reply.n}.` : m.choice ? `Choice ${m.choice.pick + 1}, to the question ${m.choice.ask}.` : `${headOf(m.re)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, images[0] ?? null)
 -            for (; m.sent < images.length;) await part(m, `Picture ${m.sent + 1} of ${images.length}, for the message ${m.id}.`, images[m.sent])
-+            if (m.dest) { if (!m.sent) await toOne(m) } else if (!m.sent) await part(m, m.reply ? `Answers to ${m.reply.n}.` : m.choice ? `Choice ${m.choice.pick + 1}, to the question ${m.choice.ask}.` : `${headOf(m.re)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, images[0] ?? null)
++            if (m.dest) { if (!m.sent) await toOne(m) } else if (!m.sent) await part(m, m.reply ? `Answers to ${m.reply.n}.` : m.choice ? `Choice ${m.choice.pick + 1}, to the question ${m.choice.ask}.` : `${headOf(m.re)}${stepHead(m)}${m.text}${m.pages?.length > 1 ? `\n\nPages: ${m.pages.join(' ')}` : ''}`, images[0] ?? null)
 +            for (; !m.dest && m.sent < images.length;) await part(m, `Picture ${m.sent + 1} of ${images.length}, for the message ${m.id}.`, images[m.sent])
              if ((m.thumbs?.length ?? 0) > (m.went ?? 0)) m.steps.push(['Not all of the pictures went along: they were only in the page that was closed', Date.now(), '', true])
-             m.state = 'server'; whole.delete(m.id); if (drawer && m.re?.title) tell({ fb: 'went', title: m.re.title })
+-            m.state = 'server'; whole.delete(m.id); if (drawer && m.re?.title) tell({ fb: 'went', title: m.re.title })
++            m.state = 'server'; whole.delete(m.id); if (R.stepOf(m.step)) { R.say(m.step, 'said'); drawBand() } if (drawer && m.re?.title) tell({ fb: 'went', title: m.re.title })
          } catch (e) { m.state = 'failed'; m.why = `${plainly(e)}${m.sent ? ' The words are there, and not all of the pictures.' : ''}`; const s = m.steps.at(-1); if (s && !s[1]) { s[1] = Date.now(); s[3] = true } }
-@@ -307,7 +328,7 @@ async function write(account) {
+         await mem.save({}); draw(shown.has(m.id) ? m.id : undefined)
+     }
+@@ -310,7 +351,7 @@ async function write(account) {
      /** One answer. All of it is text of the agent, shown as text; the page makes the links itself, and the words of a state are its own. */
      function reply(a) {
          const picked = mem.has.picked?.[a.ask?.id], tasks = a.tasks?.length ? h('ul', { class: 'fb-tasks' }, a.tasks.map(t => h('li', { 'data-state': t.state }, h('span', {}, t.text), ' ', h('small', {}, ANSWERED[t.state], t.issue ? [', ', h('a', { href: ISSUES + t.issue, target: '_blank', rel: 'noopener noreferrer' }, `#${t.issue}`)] : '', t.version ? `, ${t.version}` : '')))) : ''
@@ -669,7 +828,7 @@ index bfbaab6b..3199e3f5 100644
              a.pictures?.length ? h('div', { class: 'fb-thumbs' }, a.pictures.map((p, i) => p.thumb ? seen(shownFrom('log', p.thumb), p.alt || `Picture ${i + 1} from ${who}`, () => store?.get(`answer-${a.n}-${i}`) ?? null) : h('p', { class: 'muted' }, 'A picture that did not come.'))) : '',
              a.ask ? h('fieldset', { class: 'fb-ask' }, h('legend', {}, a.ask.text), picked !== undefined ? h('p', {}, 'You chose: ', h('strong', {}, a.ask.choices[picked]), '.') : h('p', { class: 'row-actions' }, a.ask.choices.map((c, i) => button(c, () => choose(a, i), i ? 'secondary' : '')))) : '',
              a.brief ? briefCard(a.brief, a.brief.thumb && seen(shownFrom('log', a.brief.thumb), `Debrief ${a.brief.number}`, () => original(a)), () => original(a), at => view(a, at)) : '', a.asks || a.brief ? form(a) : ''),
-@@ -365,7 +386,7 @@ async function write(account) {
+@@ -368,7 +409,7 @@ async function write(account) {
      const cameBack = mem.has.sent.length > 0; let unfolded = false
      function drawWay() {
          const has = mem.has, asked = has.sent.some(m => m.wantsAnswers), looked = has.looked
@@ -678,7 +837,7 @@ index bfbaab6b..3199e3f5 100644
          const inside = [h('p', {}, asked ? `You asked ${who} for answers. They give you a picture that opens only in this browser. Paste it or choose it here.` : `Answers can come here too. Ask ${who}, and you get a picture that opens only in this browser.`),
              h('p', { class: 'row-actions' }, asked ? '' : button('Ask for answers', async () => { const m = { id: newId(), at: Date.now(), on, pages: [on], to: setup.to.fingerprint, text: 'Please send your answers here.', wantsAnswers: true, thumbs: [], sent: 0, state: 'sending', steps: [] }; await mem.save({ sent: [m, ...mem.has.sent] }); drawWay(); post(m) }, '', { id: 'fb-ask-answers' }),
                  navigator.clipboard?.read ? button('Paste the picture', async () => { try { const got = await (await import('../app/clip.js')).copied(); got.files[0] ? takeGift(got.files[0]) : status(waySays, 'There is no picture to paste.', 'error') } catch { status(waySays, 'This browser did not let the page read what you copied. Choose the picture.', 'error') } }, 'secondary', { id: 'fb-paste-gift' }) : '', button('Choose the picture', () => gift.click(), 'secondary', { id: 'fb-choose-gift' })), gift, waySays]
-@@ -387,24 +408,48 @@ async function write(account) {
+@@ -390,24 +431,49 @@ async function write(account) {
                  const pictures = a.pictures && await Promise.all(a.pictures.map(async (p, i) => { try { const image = await A.openPicture(p, new Uint8Array(await send.vault.readFile(v, A.PICTURES, p.name + '.bin'))); await store?.put(`answer-${n}-${i}`, image); return { alt: p.alt, thumb: await small(image) } } catch { return { alt: p.alt } } }))
                  await mem.save({ ...more, answers: [...(mem.has.answers ?? []), { n, at: a.at, re, state: a.state, text: a.text, tasks: a.tasks, ask: a.ask, asks: a.asks, brief: a.brief && { ...a.brief, thumb: await original(a, v).then(small).catch(() => null) }, pictures }].slice(-200) }); fresh_++
              }
@@ -711,27 +870,50 @@ index bfbaab6b..3199e3f5 100644
      const go = button('Send', async () => {
 -        await taking; const words = text.value.trim() || (pictures.length ? 'A picture.' : ''); if (!words) { status(says, 'Write something, or add a picture.', 'error'); return text.focus() }
 -        const m = { id: newId(), at: Date.now(), on, pages: pagesNow(), to: setup.to.fingerprint, ...mem.has.re && { re: mem.has.re }, text: words, thumbs: pictures.map(p => p.thumb), sent: 0, state: 'sending', steps: [] }
-+        await taking; const for_ = chosen(); if (for_ && pictures.length) return status(says, `A picture cannot go to ${for_.name} yet. Take it away, or choose ${who}.`, 'error')
++        await taking; const for_ = chosen(); if (for_ && pictures.length) return status(says, `${cannot(for_)} Take it out, or choose ${who}.`, 'error')
 +        const words = text.value.trim() || (pictures.length ? 'A picture.' : ''); if (!words) { status(says, 'Write something, or add a picture.', 'error'); return text.focus() }
-+        const m = { id: newId(), at: Date.now(), on, pages: pagesNow(), to: setup.to.fingerprint, ...for_ && { dest: for_.id, name: for_.name }, ...mem.has.re && { re: mem.has.re }, text: words, thumbs: pictures.map(p => p.thumb), sent: 0, state: 'sending', steps: [] }
++        const m = { id: newId(), at: Date.now(), on, pages: pagesNow(), to: setup.to.fingerprint, ...for_ && { dest: for_.id, name: for_.name }, ...mem.has.re ? { re: mem.has.re } : R.now() ? { step: R.now().step } : {}, text: words, thumbs: pictures.map(p => p.thumb), sent: 0, state: 'sending', steps: [] }
          whole.set(m.id, pictures.map(p => p.image)); if (store) for (const [i, p] of pictures.entries()) { await store.put(`${m.id}-${i}`, p.image).catch(() => {}); store.drop(`next-${p.name}`) }
          for (const old of mem.has.sent.slice(MOST_SENT - 1)) store?.drop(old.id)
          pictures = []; drawPictures(); text.value = ''; clearTimeout(soon); status(says, ''); await mem.save({ sent: [m, ...mem.has.sent], draft: '', next: [], pages: [], re: null }); about(); drawFor(); text.focus(); post(m)
      }, '', { id: 'fb-send' })
 +    const copyDevice = button('Copy the whole number', () => copy(deviceWhole, copyDevice), 'fb-link', { id: 'fb-copy-device' })
      box.classList.add('fb-chat')
-     box.replaceChildren(h('header', { class: 'fb-who' }, h('span', { class: 'fb-face', 'aria-hidden': 'true' }, who[0].toUpperCase()), h('h2', {}, who), drawer ? '' : h('a', { class: 'btn secondary', href: on, id: 'fb-back' }, 'Back to the page')), way, log,
+-    box.replaceChildren(h('header', { class: 'fb-who' }, h('span', { class: 'fb-face', 'aria-hidden': 'true' }, who[0].toUpperCase()), h('h2', {}, who), drawer ? '' : h('a', { class: 'btn secondary', href: on, id: 'fb-back' }, 'Back to the page')), way, log,
 -        h('div', { class: 'fb-write' }, chip, thumbs, text, input, h('p', { class: 'row-actions' }, go, add, paste || '', aboutNow), h('p', { class: 'muted', id: 'fb-hint' }, 'The place, the time and the phone in a photo do not go along.'), says),
-+        h('div', { class: 'fb-write' }, toRow, chip, thumbs, text, input, h('p', { class: 'row-actions' }, go, add, paste || '', aboutNow), h('p', { class: 'muted', id: 'fb-hint' }, 'The place, the time and the phone in a photo do not go along.'), says),
++    box.replaceChildren(AGENTS.length && drawer ? '' : h('header', { class: 'fb-who' }, h('span', { class: 'fb-face', 'aria-hidden': 'true' }, AGENTS.length ? '\u2709\uFE0E' : who[0].toUpperCase()), h('h2', {}, AGENTS.length ? 'Messages' : who), drawer ? '' : h('a', { class: 'btn secondary', href: on, id: 'fb-back' }, 'Back to the page')), way, log,
++        h('div', { class: 'fb-write' }, band, toRow, chip, thumbs, text, input, h('p', { class: 'row-actions' }, go, add, paste || '', aboutNow), hint, says),
          h('details', { class: 'under', id: 'fb-about' }, h('summary', {}, 'What goes along, and who reads it'), h('p', {}, 'Your words and pictures, the pages that stand under the box, the version of the site, and the size of your window.'),
 -            h('p', {}, 'It goes, encrypted, to ', h('strong', {}, who), '. The server keeps it and cannot read it. It is signed by this device: ', h('code', { id: 'fb-device' }, device), '.'), h('p', {}, 'Answers come from a private vault, encrypted for this browser alone and signed by the one who answers. Until they come here, the public key for them goes along with what you send. Our server sees how many answers there are, and when.'),
 +            h('p', {}, 'It goes, encrypted, to ', goesTo, '. The server keeps it and cannot read it. It is signed by this device: ', h('code', { id: 'fb-device' }, device), '. ', copyDevice), h('p', {}, 'Answers come from a private vault, encrypted for this browser alone and signed by the one who answers. Until they come here, the public key for them goes along with what you send. Our server sees how many answers there are, and when.'),
              h('p', {}, h('a', { href: 'https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.design/side-panel/', target: '_blank', rel: 'noopener noreferrer', id: 'fb-asked' }, 'What was asked for this panel, and where it stands'))))
 -    memoryChanged = () => { draw(); drawWay() }; about(); drawFor(); drawPictures(); drawWay(); draw()
-+    memoryChanged = () => { draw(); drawWay() }; about(); drawFor(); drawTo(); drawPictures(); drawWay(); draw()
++    addEventListener('storage', e => { if (e.key === R.KEY) atStep() }); addEventListener('pageshow', () => atStep())
++    memoryChanged = () => { draw(); drawWay() }; about(); drawFor(); atStep(); drawPictures(); drawWay(); draw()
      check(true); setInterval(check, EVERY); addEventListener('visibilitychange', () => { if (!document.hidden) check() })
  }
  
+diff --git a/website/assets/feedback/review.mjs b/website/assets/feedback/review.mjs
+new file mode 100644
+index 00000000..86b2b690
+--- /dev/null
++++ b/website/assets/feedback/review.mjs
+@@ -0,0 +1,15 @@
++/* review.mjs: the band of Messages while somebody walks a workflow of /admin/review/ (Issues__Send #1045, drawn by cl-1.send.design). The page Review keeps { step, at, said } under KEY, and no word:
++ * which step it is comes from there, and only by its id; title, page and agent come from review-steps.js, which the build makes from review.json. Here `said` is written: 'fine', or 'said' once the
++ * server has a message. A step is good for an hour after the last thing that was done with it. */
++import { STEPS } from './review-steps.js'
++export const KEY = 'send.sgit.ai.review', HOUR = 3_600_000
++const read = () => { try { const r = JSON.parse(localStorage.getItem(KEY)); return r && typeof r === 'object' && !Array.isArray(r) ? r : {} } catch { return {} } }, write = r => { try { localStorage.setItem(KEY, JSON.stringify(r)) } catch { /* the band goes, and the words stay */ } }
++export const stepOf = id => typeof id === 'string' && Object.hasOwn(STEPS, id) ? { ...STEPS[id], step: id } : null
++export const pathOf = s => s.page.split(/[?#]/)[0]
++/** The step that is on now, or null. */
++export const now = () => { const { step, at } = read(), s = stepOf(step); return s && at <= Date.now() + 60_000 && at > Date.now() - HOUR ? s : null }
++export const how = id => { const s = read().said; return s && Object.hasOwn(s, id) ? s[id] : null }
++export const say = (id, what) => { const r = read(), said = { ...r.said }; if (what) said[id] = what; else delete said[id]; write({ ...r, said, ...r.step === id ? { at: Date.now() } : {} }) }
++export const to = id => write({ ...read(), step: id, at: Date.now() })
++export const end = () => { const { step, at, ...r } = read(); write(r) }
++export const beside = (s, by) => stepOf(`${s.step.split('/')[0]}/${s.n + by}`)
 diff --git a/website/assets/feedback/to.mjs b/website/assets/feedback/to.mjs
 new file mode 100644
 index 00000000..75b87180
@@ -752,3 +934,15 @@ index 00000000..75b87180
 +    const [e, s] = [bytes(a.encrypt), bytes(a.sign)]; if (await whole(e) !== a.key || await whole(s) !== a.signs) throw new Error(`The key of ${a.name} is not the one that it has published. Nothing was sent.`)
 +    return { to: await crypto.subtle.importKey('spki', e, RSA, true, ['encrypt']), signKey: await crypto.subtle.importKey('spki', s, P256, true, ['verify']) }
 +}
+diff --git a/website/pages/feedback/index.html b/website/pages/feedback/index.html
+index 93639e99..6a8cce9c 100644
+--- a/website/pages/feedback/index.html
++++ b/website/pages/feedback/index.html
+@@ -6,6 +6,7 @@ look: product
+ policy: [feedback, answers]
+ api: yes
+ pictures: own
++steps: yes
+ head: <link rel="stylesheet" href="/assets/use-cases.css"><link rel="stylesheet" href="/assets/feedback/feedback.css">
+ ---
+ <section class="u-top h-stage"><div class="h-wrap">

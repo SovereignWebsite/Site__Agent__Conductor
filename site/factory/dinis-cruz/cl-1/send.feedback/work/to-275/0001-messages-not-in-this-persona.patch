@@ -1,8 +1,8 @@
 diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
-index 39a0f987..653a1e25 100644
+index dbec5e82..11828794 100644
 --- a/tests/test_feedback_page.mjs
 +++ b/tests/test_feedback_page.mjs
-@@ -146,6 +146,12 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+@@ -158,6 +158,12 @@ describe('feedback on a device: the picture, the page, the button and the lane',
          await page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'); for (const k of await myKeys.list()) if (k.until) await myKeys.remove(k.fingerprint) })          // its day is over
          await again(); assert.deepEqual(await words(), ['Fig, the first'], 'and after its end'); assert.deepEqual(v.faults, [])
      })
@@ -16,7 +16,7 @@ index 39a0f987..653a1e25 100644
          const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
          await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index 40ad4418..bfbaab6b 100644
+index 03c299ae..b87f4a40 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
 @@ -5,7 +5,7 @@
@@ -28,7 +28,7 @@ index 40ad4418..bfbaab6b 100644
  import { myKeys } from '../app/keystore.js'
  import { firstKey } from '../app/mykey.js'
  import { takeNote } from '../secret/pass-on.mjs'
-@@ -177,9 +177,17 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
+@@ -180,9 +180,17 @@ function shownFrom(where, text) { const u = URL.createObjectURL(fromData(text) ?
   *  { id, at, on, to, text, thumbs, sent, state: 'sending' | 'failed' | 'server', why, steps: [[words, at, more]] }; sent: how many of its parts the server has; went: how many of its pictures.
   *  The lane takes one picture with each message, so each one after the first goes in a part of its own. */
  const STATE = { sending: 'Sending\u2026', failed: 'Not sent. It is still here', server: 'On the server' }, ANSWERED = { read: 'Read', working: 'Working on it', needs: 'Needs you', done: 'Done', no: 'Not planned' }, ISSUES = 'https://github.com/SovereignWebsite/Issues__Send/issues/', EVERY = 20_000
@@ -47,7 +47,7 @@ index 40ad4418..bfbaab6b 100644
      let setup, who; try { setup = await U.read(U.text({ ...kept, bundle: { ...kept.to } })); who = await readerOf(setup) } catch (e) {          // a device that was set up for somebody else, or whose set-up was changed
          const other = kept.to?.fingerprint && !READERS.some(r => r.key.startsWith(kept.to.fingerprint))
          return box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong', role: 'alert' }, other ? `${ONLY}, and this device is set up for another reader: ${kept.to.fingerprint}. So it sends nothing. Give the picture from ${READERS[0].name} again to change it.` : `What this device keeps to write to ${READERS[0].name} is damaged or was changed, so it sends nothing. Give the picture again.`), h('p', {}, 'What you wrote before is still kept in this browser.'))
-@@ -402,5 +410,5 @@ async function write(account) {
+@@ -405,5 +413,5 @@ async function write(account) {
  
  const note = drawer ? null : takeNote(['feedback'])          // the drawer shares the notes of this tab with the page beside it: one that is there is for that page
  if (note) { try { await offer(await U.read(note.sealed)) } catch (e) { box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong' }, e.message)) } }

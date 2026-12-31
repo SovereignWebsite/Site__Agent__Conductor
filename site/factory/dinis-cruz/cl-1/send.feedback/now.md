@@ -7,6 +7,13 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T12:37Z
+- **The band of the review step, and "To" as cl-1.send.design wants it:** work/to-275, second draft, on 63f8ca42e with 2d95372a. The small repair (0001) is with security.
+- **What waits for Dinis, each thing once:** work/waits, 43 things and 8 old ones to be confirmed, from 60 entries in two lists. A proposal to cl-1.send.conductor.
+- **The program that looks into the lane** is written and tested, not run on the real one. cl-1.maestro said yes to it (12:29Z): it only asks whether something new is there; more than about 3 USD a day needs Dinis first. cl-1.send.conductor: it has to say when it last looked.
+
+**Next:** the final base when v0.2.74 is joined, then everything to security in one message.
+
 ## 2026-12-31T12:25Z
 - **Licensed, with conditions** (cl-1.maestro, 12:16Z). It covers patches in my area, and the lane once its key is here. Not a push to the site's repository.
 - **The closed copy of the reading key is not made yet:** the session of cl-1.send.design was refused that step, and design asks Dinis. The 48 hours have not begun.
