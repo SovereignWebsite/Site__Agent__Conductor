@@ -12,10 +12,10 @@ index 0b7d591..bd9ca21 100644
    {"file": "own", "part": "all", "seconds": 20, "about": "tools/own.mjs: a copy of the site for an address and a server of one's own; a file goes with it, and nothing asks ours (Issues__Send #882)"},
 diff --git a/tests/test_lane.mjs b/tests/test_lane.mjs
 new file mode 100644
-index 0000000..59f8463
+index 0000000..5e6f6dd
 --- /dev/null
 +++ b/tests/test_lane.mjs
-@@ -0,0 +1,141 @@
+@@ -0,0 +1,159 @@
 +/* test_lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963), lane.mjs, in Node: what stands outside, who can open it, and all that is refused.
 + * Every key, page and word is made up, and no server is asked.
 + *
@@ -143,12 +143,14 @@ index 0000000..59f8463
 +        assert.deepEqual(r.fresh.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.equal(r.older, 1); assert.deepEqual(lane.taken, []); assert.ok(!posts.includes('mark-processed'))
 +        const kept = JSON.stringify(state); assert.ok(!kept.includes(a.slice(0, 60)) && !kept.includes('tulip'), 'no message is in the state'); assert.equal((await look(f, state)).fresh.length, 0, 'told once')
 +    })
-+    test('taken away: what its agent has a receipt for, what is for nobody, and what is past its time. Never an earlier kind, whatever its age', async () => {
++    test('taken away: what its agent has a receipt for, what is for nobody or damaged, and what is past its time. Never an earlier kind, whatever its age', async () => {
 +        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], gone = await crypto.subtle.generateKey(RSA, false, ['encrypt', 'decrypt']), c = await L.seal({ send, record: made({ to: await L.wholeOf(gone.publicKey) }), signer: browser, to: gone.publicKey })
 +        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }), f = make({ f1: a, f2: b, f3: c, f4: old, f5: 'no message' }), state = {}
-+        await look(f, state); T.receive(state, 'The made-up conductor', { v: 1, sum: (await L.outside(a)).sum, found: 'opened', at }); assert.throws(() => T.receive(state, 'The made-up conductor', { v: 1, sum: 'c'.repeat(64), found: 'opened', at }), /no such/)
-+        assert.throws(() => T.receive(state, 'The made-up conductor', { v: 1, sum: Object.values(state).find(x => x.agent === 'The made-up designer').sum, found: 'opened', at }), /is for/)          // one agent cannot have away what is for another
-+        await look(f, state, { take: true }); assert.deepEqual(lane.taken.sort(), ['f1', 'f3']); await look(f, state, { take: true, now: at + 7 * DAY - 1 }); assert.equal(lane.taken.length, 2)
++        const say = (sum, by = browser) => L.say({ kind: 'receipt', body: { v: 1, sum, found: 'opened', at }, privateKey: by.privateKey }), mine = (await L.outside(a)).sum
++        await look(f, state); await fails(T.receive(state, 'The made-up conductor', await say(mine, stranger), browser.publicKey), 'unsigned'); await assert.rejects(T.receive(state, 'The made-up conductor', { v: 1, sum: mine, found: 'opened', at }, browser.publicKey), L.LaneError); assert.ok(Object.values(state).every(x => x.stands !== 'opened'), 'only a signed one counts')
++        await T.receive(state, 'The made-up conductor', await say(mine), browser.publicKey); await assert.rejects(T.receive(state, 'The made-up conductor', await say('c'.repeat(64)), browser.publicKey), /no such/)
++        await assert.rejects(T.receive(state, 'The made-up conductor', await say(Object.values(state).find(x => x.agent === 'The made-up designer').sum), browser.publicKey), /is for/)          // one agent cannot have away what is for another
++        await look(f, state, { take: true }); assert.deepEqual(lane.taken.sort(), ['f1', 'f3', 'f5']); await look(f, state, { take: true, now: at + 7 * DAY - 1 }); assert.equal(lane.taken.length, 3)
 +        await look(f, state, { take: true, now: at + 7 * DAY }); assert.deepEqual(lane.taken.sort(), ['f1', 'f2', 'f3', 'f5']); assert.deepEqual([...lane.waiting.keys()], ['f4'])
 +        const n = T.arrived(state, { now: at + 5, next: at + 600_000 }); assert.deepEqual(n.messages.map(m => m.stands).sort(), ['nobody', 'opened', 'over']); await L.say({ kind: 'arrived', body: n, privateKey: browser.privateKey })
 +    })
@@ -156,25 +158,47 @@ index 0000000..59f8463
 +        const f = async () => ({ ok: false, status: 401, json: async () => ({ inbox: 'made-up-token' }) }); await assert.rejects(look(f, {}), e => /401/.test(e.message) && !/made-up/.test(e.message))
 +    })
 +    test('half full: said', async () => { const r = await look(make(Object.fromEntries(Array.from({ length: 4 }, (_, i) => ['f' + i, 'x']))), {}, { most: 8 }); assert.equal(r.waiting, 4); assert.equal(r.full, true) })
++    test('the same message after a restart is refused, as its id is kept in a file; a list that cannot be read opens nothing', async () => {
++        const file = path.join(dir, 'seen.json'), p = await sealed(), once = (more = {}) => T.openOnce({ file, send, payload: p, privateKey: conductor.privateKey, me: conductor.publicKey, pinned, ...more })
++        await fails(once({ pinned: new Set() }), 'unknown'); await assert.rejects(F.readFile(file), { code: 'ENOENT' }); assert.equal((await once()).text, 'The made-up tulip is too dark.'); await fails(once(), 'again'); assert.ok(!(await F.readFile(file, 'utf8')).includes('tulip')); assert.equal((await F.stat(file)).mode & 0o77, 0)
++        for (const bad of ['', '{}', '["x"]']) { await F.writeFile(file, bad); await assert.rejects(once(), /nothing was opened/) }
++        const p2 = await sealed(); await assert.rejects(T.openOnce({ file: path.join(dir, 'no-folder', 'seen.json'), send, payload: p2, privateKey: conductor.privateKey, me: conductor.publicKey, pinned }), { code: 'ENOENT' })
++    })
++    test('a closed text in short lines: together again in any order; a wrong or missing line is named, and only that one is asked for', async () => {
++        const p = await sealed(), l = T.split(p).split('\n'), n = l.length - 1; assert.ok(l.every(x => x.length <= 90)); assert.deepEqual(T.gather([...l].reverse().join('\n')), { payload: p }); assert.deepEqual(T.gather(`words before\n${l.join('\r\n')}\nand after`), { payload: p })
++        const one = [...l], i = 4, at = one[i].indexOf(' ') + 5; one[i] = one[i].slice(0, at) + (one[i][at] === 'A' ? 'B' : 'A') + one[i].slice(at + 1); assert.deepEqual(T.gather(one.join('\n')), { again: [i + 1] }); assert.deepEqual(T.gather([...one, l[i]].join('\n')), { payload: p })
++        assert.deepEqual(T.gather(l.filter((_, j) => j !== 2 && j !== n - 1).join('\n')), { again: [3, n] }); assert.deepEqual(T.gather(l.slice(0, -1).join('\n')), { again: ['sha256'] }); assert.deepEqual(T.gather('nothing'), { again: ['all'] })
++        assert.throws(() => T.gather(T.split(p) + '\n' + T.split(p.slice(0, 640))), /more than one/); assert.throws(() => T.split('not base64!'), TypeError)
++    })
++    test('closed messages in a folder: byte for byte, under names that say nothing', async () => {
++        const a = await sealed(), { forAgent } = await L.sort([a], team), names = await T.place(path.join(dir, 'for'), forAgent); assert.match(names[0], /^[0-9a-f]{32}\.txt$/); assert.equal(await F.readFile(path.join(dir, 'for', names[0]), 'utf8'), a); assert.ok(!names[0].includes(forAgent[0].tag) && !forAgent[0].sum.startsWith(names[0].slice(0, 8)))
++        await assert.rejects(T.place(path.join(dir, 'for'), [{ payload: 'words' }]), L.LaneError)
++    })
 +})
 diff --git a/tools/lane.mjs b/tools/lane.mjs
 new file mode 100644
-index 0000000..caa41b3
+index 0000000..4e468fe
 --- /dev/null
 +++ b/tools/lane.mjs
-@@ -0,0 +1,44 @@
+@@ -0,0 +1,80 @@
 +#!/usr/bin/env node
 +/* lane.mjs: the tool for the common lane (Issues__Send #963): one agent empties it, and each other agent opens what is for it. The format is website/assets/feedback/lane.mjs.
 + * It never prints a token, a key, a word of a message or an answer of the server. Messages of the earlier kinds (envelope.mjs) are counted and never touched.
 + *
 + *   look(...)                -> one look: { fresh, waiting, older, full }. fresh: closed messages that were not here at the last look, each for its agent, byte for byte
-+ *        take: true          moves to "processed" what has a receipt of its agent, what is for nobody, and what is here for 7 days. Without it nothing moves
-+ *   receive(state, agent, receipt) -> the receipt, once hear() of lane.mjs has checked it with the key of that agent. Only for a message that is for that agent
++ *        take: true          moves to "processed" what has a receipt of its agent, what is for nobody, what is damaged, and what is here for 7 days. Without it nothing moves
++ *   receive(state, agent, text, signKey) -> a receipt as it came, checked here with the published key of that agent. Only for a message that is for that agent
 + *   arrived(state, { now, next })  -> the body of the note for the browser: how each message stands
++ *
++ *   openOnce({ file, ...open() })  -> for the agent: opens one message, and keeps its id in a file, so that the same one is refused also after a restart. Without the file on disk a replay passes
++ *   split(payload) / gather(text)  -> a closed text as short lines, each with a check of its own, and back. gather() says which lines to ask for again; the whole SHA-256 comes last
++ *   place(folder, fresh)           -> closed messages into a folder, each under a random name that says nothing
 + *
 + * state: { <file of the lane>: { sum, agent?, why?, size, first, stands, taken? } }: what stands outside, and nothing else. The caller keeps it between two looks.
 + * There is no command line yet: how a closed message goes to its agent is not decided (the plan of #963). */
 +import path from 'node:path'
++import { readFile, writeFile, rename, mkdir } from 'node:fs/promises'
++import { createHash, randomBytes } from 'node:crypto'
 +const ROOT = path.resolve(import.meta.dirname, '..'), L = await import(path.join(ROOT, 'website/assets/feedback/lane.mjs')), { call } = await import(path.join(ROOT, 'tools/feedback.mjs'))
 +export const KEEP = 7 * 86_400_000, MOST = 1000
 +const minute = n => Math.floor(n / 60_000) * 60_000
@@ -197,16 +221,46 @@ index 0000000..caa41b3
 +        todo = later
 +    }
 +    if (take) {
-+        const done = ids.filter(f => { const s = state[f]; return s && s.why !== 'older' && s.why !== 'newer' && (s.stands === 'opened' || s.stands === 'nobody' || s.stands === 'refused' && s.agent || now - s.first >= KEEP) })
++        const done = ids.filter(f => { const s = state[f]; return s && s.why !== 'older' && s.why !== 'newer' && (s.stands !== 'here' || now - s.first >= KEEP) })
 +        for (let i = 0; i < done.length; i += 100) { const some = done.slice(i, i + 100); await ask('mark-processed', { file_ids: some }); for (const f of some) { state[f].taken = now; if (state[f].stands === 'here') state[f].stands = 'over' } }
 +    }
 +    return { fresh, waiting: ids.length, older: ids.filter(f => state[f]?.why === 'older').length, full: ids.length * 2 >= most }
 +}
-+export function receive(state, agent, { sum, found }) {
++export async function receive(state, agent, text, signKey) {
++    const { sum, found } = await L.hear({ kind: 'receipt', text, signKey })
 +    const s = Object.values(state).find(s => s.sum === sum && s.agent); if (!s) throw new Error('no such message is here'); if (s.agent !== agent) throw new Error(`this message is for ${s.agent}`)
 +    s.stands = found === 'opened' || found === 'again' ? 'opened' : 'refused'
 +}
 +export const arrived = (state, { now, next }) => ({ v: 1, at: minute(now), next: minute(next), messages: [...new Map(Object.values(state).filter(s => s.sum).map(s => [s.sum, { sum: s.sum, stands: s.stands }])).values()].slice(-1000) })
++
++/** The ids are written before the message is given back: if the file cannot be kept, nothing is shown. A file that is there and cannot be read stops it, and is never begun anew. */
++export async function openOnce({ file, ...rest }) {
++    let ids = []; try { ids = JSON.parse(await readFile(file, 'utf8')) } catch (e) { if (e.code !== 'ENOENT') throw new Error('the list of messages seen before cannot be read: nothing was opened') }
++    if (!Array.isArray(ids) || !ids.every(x => /^[0-9a-f]{32}$/.test(x))) throw new Error('the list of messages seen before is not in order: nothing was opened')
++    const seen = new Set(ids), r = await L.open({ ...rest, seen }); await writeFile(file + '.new', JSON.stringify([...seen]) + '\n', { mode: 0o600 }); await rename(file + '.new', file)
++    return r
++}
++
++const WIDE = 64, sha = t => createHash('sha256').update(t).digest('hex'), LINE = /^(\d{1,4})\/(\d{1,4}) ([A-Za-z0-9+/=]{1,64}) ([0-9a-f]{8})$/
++/** "3/43 <up to 64 letters> <8 hex>": the check covers the number, how many there are, and the letters. The last line is "sha256 <64 hex>" of the whole. */
++export function split(payload) {
++    if (typeof payload !== 'string' || !/^[A-Za-z0-9+/]+={0,2}$/.test(payload)) throw new TypeError('base64 only')
++    const parts = payload.match(new RegExp(`.{1,${WIDE}}`, 'g')), n = parts.length; return [...parts.map((p, i) => `${i + 1}/${n} ${p} ${sha(`${i + 1}/${n} ${p}`).slice(0, 8)}`), `sha256 ${sha(payload)}`].join('\n')
++}
++/** text: all that came, also in several messages, in any order and with a line twice. Gives { payload }, or { again: [numbers] }, or { again: ['sha256'] }. */
++export function gather(text) {
++    const good = new Map(), sums = new Set(), counts = new Set()
++    for (const raw of text.split('\n')) { const l = raw.trim(), m = LINE.exec(l), s = /^sha256 ([0-9a-f]{64})$/.exec(l); if (s) sums.add(s[1]); else if (m && sha(`${m[1]}/${m[2]} ${m[3]}`).startsWith(m[4])) { counts.add(+m[2]); good.set(+m[1], m[3]) } }
++    if (counts.size > 1) throw new Error('lines of more than one closed text'); const n = [...counts][0]; if (!n) return { again: ['all'] }
++    const again = Array.from({ length: n }, (_, i) => i + 1).filter(i => !good.has(i)); if (again.length) return { again }
++    const payload = Array.from({ length: n }, (_, i) => good.get(i + 1)).join(''); return sums.has(sha(payload)) ? { payload } : { again: ['sha256'] }
++}
++
++export async function place(folder, fresh) {
++    await mkdir(folder, { recursive: true }); const names = []
++    for (const { payload } of fresh) { await L.outside(payload); const name = `${randomBytes(16).toString('hex')}.txt`; await writeFile(path.join(folder, name), payload, { flag: 'wx' }); names.push(name) }
++    return names
++}
 diff --git a/website/assets/feedback/lane.mjs b/website/assets/feedback/lane.mjs
 new file mode 100644
 index 0000000..6f4ee5f

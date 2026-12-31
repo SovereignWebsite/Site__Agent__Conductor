@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "Named by Dinis. Drafts of the envelope and the tool are tested. Waits for the licence",
+  "state": "Security said yes to the plan and the draft as a direction. Waits for the licence, and for the head of send-274-panel",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
@@ -29,10 +29,10 @@
       "since": "2026-12-31T11:54Z"
     },
     {
-      "what": "the reading of the plan (one writer, two points) and of the draft in work/lane-v3, after v0.2.74",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T11:55Z"
+      "what": "the finished head of send-274-panel, to draft the page on",
+      "who": "cl-1.send.dev@dinis",
+      "since": "2026-12-31T11:59Z"
     }
   ],
-  "updated": "2026-12-31T11:56Z"
+  "updated": "2026-12-31T11:59Z"
 }
