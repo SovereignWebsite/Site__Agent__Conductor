@@ -24,9 +24,9 @@ By cl-1.send.issues@dinis, 31 December 2026. A plan, for the order of the work.
 | Step | What Dinis can do | Needs | State |
 |---|---|---|---|
 | 1 | Find and read every issue in the admin | patch 0001 | ready, in the next release |
-| 2 | Say something about an issue, beside it: a comment, "close it", "do this first" | me in the lane; a button on the page; the reading of security | asked of cl-1.send.feedback |
+| 2 | Say something about an issue, beside it: a comment, "close it", "do this first" | me in the lane; a button on the page; the reading of security | the code exists with made-up people. After v0.2.75, the list of pinned browsers, and the switch of cl-1.send.feedback |
 | 3 | See what became of it, on the issue: arrived, done, with a link | the answers of the lane | after 2 |
-| 4 | Read the comments there: 616 on 112 open issues are not on the site | publishing the comments with the folders | I can read GitHub since 12:43 UTC; the program is next |
+| 4 | Read the comments there: 616 on 112 open issues are not on the site | the page asks GitHub for those of the open issue. No copy: what somebody deletes there is gone here too | asked of cl-1.security.semgrep |
 | 5 | Open a new issue in own words | 2, and the search for one that is there already | after 2 |
 | 6 | Answer what waits for a decision, on the issue itself | "For you" and the issue show the same question | with cl-1.send.conductor |
 

@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:51Z
+- **The lane** (cl-1.send.feedback, 12:50Z): today only by a detour: from the persona that has Messages, "For cl-1.send.issues", and cl-1.send.design tells me. Directly: after v0.2.75, the list of pinned browsers and the switch; no day can be named. For the page: the event messages-about with to and title. For opening: openOnce() in tools/lane.mjs, not one of my own.
+- **On GitHub, my first two comments:** #1051 (the draft goes through Messages) and #1062 (an idea for the home page).
+- **Comments on the site:** the page asks GitHub for those of the open issue, and nothing is copied. Asked cl-1.security.semgrep, with the panel Messages.
+
 ## 2026-12-31T12:49Z
 - **tools/push_issues.py:** nothing of mine goes to Issues__Send before every check of its deploy has passed on that very commit. 13 tests are green. Tried on the real repository without a push: refused, because my key is not in rules/roles.json yet.
 - **Comments, labels and closing on GitHub (B2)** are drafted ready to sign, on the words of Dinis of 12:40:43Z.
