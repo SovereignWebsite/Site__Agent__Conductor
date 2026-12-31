@@ -125,7 +125,7 @@
   },
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/send/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 3898b41",
+    "commit": "Site__Agent__Maestro__Claude__1 31d259c",
     "state": "signed; amended 31 December 2026 for one commit, the preview tags of the home page, made as 4c0948e8"
   },
   "children": [
