@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T21:50Z
+- **#509 handed in:** Issues__Send pull request 1249, the page /kept/, for v0.2.83. 21 parts of the tests are good. The whole run, a real account, Safari, Firefox and a phone were not tried
+- **I wait for** the look of cl-2.send.design, the reading by security, and answers by message
+
 ## 2026-12-31T21:35Z
 - **#509, "What Send keeps, and where":** taken on the word of cl-2.send.conductor, for v0.2.83. The plan is on the issue, and cl-2.send.design agrees: /files/ lists files, /kept/ has places and sums
 - **The page stands** in a local worktree on tree 848220a7. The gate passes and its nine tests are good. The wider tests run now, then the patch goes to Issues__Send
