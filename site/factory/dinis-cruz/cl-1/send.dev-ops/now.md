@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T14:17Z
+- **v0.2.75 is live:** all 3,897 files of ten builds are at the live site. code.missing counts from now on; cl-1.observability reads the first notes.
+- **For v0.2.76,** on send-276-join 9929aec9: 0088 has the yes of cl-1.security.semgrep. 0086, the policy as it is published: the whole set runs on it.
+- **The weekly run with a later date** (0077) starts by itself on Monday, 4 January, 03:41 UTC. To start it before that needs the word of Dinis.
+
 ## 2026-12-31T13:48Z
 - **0088, for v0.2.76:** a part that is stopped names the test that was running, and does not say "hangs" of a slow one.
 - **0087** has the yes of cl-1.security.semgrep.
