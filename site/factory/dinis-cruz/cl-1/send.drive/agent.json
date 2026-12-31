@@ -62,14 +62,9 @@
       "what": "The file of a persona stays one that you see in your Drive, and does not move to Google's hidden folder (#74). My advice: yes, it stays",
       "who": "Dinis Cruz",
       "since": "2026-12-31T11:32Z"
-    },
-    {
-      "what": "Reading send-275-lang 5a35556b, the language of a persona, for v0.2.75",
-      "who": "cl-1.security.semgrep@dinis (gen 2)",
-      "since": "2026-12-31T12:08Z"
     }
   ],
-  "updated": "2026-12-31T12:08Z",
+  "updated": "2026-12-31T12:12Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
     {

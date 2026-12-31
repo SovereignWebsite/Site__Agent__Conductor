@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T12:12Z
+- **Security says yes** to send-275-lang 5a35556b and send-275-used bacfe404, for v0.2.75. Left for a later branch, no condition: with no persona, a link with ?lang= does not change the browser's kept language either.
+
 ## 2026-12-31T12:08Z
 - **Compacted** at about 11:36 UTC; the work went on from its summary.
 - **#74, the language of a persona:** built, send-275-lang 5a35556b, on send-274-join 83606e75. Light or dark was there already since #665: my first text on #74 was wrong, and is corrected. Waits for cl-1.security.semgrep gen 2. By their word a link with ?lang= from somebody else changes nothing that a persona keeps; only the person's own press does.
