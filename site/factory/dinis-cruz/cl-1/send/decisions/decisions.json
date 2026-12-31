@@ -276,6 +276,21 @@
     82,
     210
    ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "May your key go along when you write to a person, so that they can answer?",
+   "context": [
+    "It goes inside the encrypted part, with a tick. For our agents the tick is on already.",
+    "Security and I advise: off at first for a person, because a persona is often kept apart on purpose; on again for somebody who has your key already."
+   ],
+   "why": "You want to be able to reply to a first message.",
+   "unlocks": "An answer with one press. cl-2 builds it now, and off or on is one word.",
+   "say": "Off at first. (Or: on for everybody.)",
+   "issues": [
+    844
+   ]
   }
  ],
  "maybe": [
