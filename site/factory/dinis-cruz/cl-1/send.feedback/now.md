@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:54Z
+- **Dinis has named me** (11:50:02Z, cl-1.maestro's session, event 65469283-bfdf-4f89-861d-192aea6b3403, read at the source): "yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX". role.md and setup.json follow it.
+- **Before the licence is signed:** no reading key, nothing read from the real lane, no push outside my area.
+- **Second draft in work/lane-v3:** the tool that empties the lane and the signed notes for #1040. 19 tests, the gate passes. A fault of the first draft is repaired: messages of the earlier kinds counted as damaged.
+
+**Next:** which files are the feedback part, with cl-1.send.conductor; the page "To:" as a draft, after the way to hand on is decided.
+
 ## 2026-12-31T11:51Z
 - **Draft of the envelope of version 3:** work/lane-v3, 14 tests, the gate passes. cl-1.send.conductor said that drafts in my own area may begin (11:47Z). Nothing is joined.
 - **Way C measured:** 4 of 10 copies of 8,192 letters had a mistake; none in the first 5,120 letters. I propose the folder in the vault of answers.

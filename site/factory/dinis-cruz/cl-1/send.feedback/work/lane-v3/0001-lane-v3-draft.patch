@@ -12,10 +12,10 @@ index 0b7d591..bd9ca21 100644
    {"file": "own", "part": "all", "seconds": 20, "about": "tools/own.mjs: a copy of the site for an address and a server of one's own; a file goes with it, and nothing asks ours (Issues__Send #882)"},
 diff --git a/tests/test_lane.mjs b/tests/test_lane.mjs
 new file mode 100644
-index 0000000..faa0b1f
+index 0000000..59f8463
 --- /dev/null
 +++ b/tests/test_lane.mjs
-@@ -0,0 +1,104 @@
+@@ -0,0 +1,141 @@
 +/* test_lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963), lane.mjs, in Node: what stands outside, who can open it, and all that is refused.
 + * Every key, page and word is made up, and no server is asked.
 + *
@@ -52,7 +52,7 @@ index 0000000..faa0b1f
 +
 +describe('the common lane: one message for one agent', () => {
 +    test('the agent that it is for opens it, the same; no other agent can, and neither can who empties the lane', async () => {
-+        const r = made({ answers: Buffer.from(await crypto.subtle.exportKey('spki', answers.publicKey)).toString('base64'), re: { title: 'A made-up question?', seen: 'ab'.repeat(32), item: 'waiting 3' } }), p = await sealed(r)
++        const r = made({ step: 'password/2', answers: Buffer.from(await crypto.subtle.exportKey('spki', answers.publicKey)).toString('base64'), re: { title: 'A made-up question?', seen: 'ab'.repeat(32), item: 'waiting 3' } }), p = await sealed(r)
 +        assert.deepEqual(await opened(p), r)
 +        await fails(opened(p, { privateKey: designer.privateKey, me: designer.publicKey }), 'forOther')
 +        const b = bytes(p); (await send.crypto.fingerprintBytes(designer.publicKey)).forEach((x, i) => { b[1 + i] = x }); await fails(opened(b.toString('base64'), { privateKey: designer.privateKey, me: designer.publicKey }), 'damaged')          // its tag changed to another agent
@@ -71,7 +71,7 @@ index 0000000..faa0b1f
 +    })
 +    test('sort() needs no key: each agent gets its own, byte for byte; what is for nobody or damaged is named with the reason alone', async () => {
 +        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], c = flip(a, 2), s = await L.sort([a, b, c, 'no message', flip(a, 0)], team)
-+        assert.deepEqual(s.forAgent.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.deepEqual(s.nobody.map(x => x.why), ['forNobody', 'damaged', 'damaged']); assert.ok(!s.nobody.some(x => 'payload' in x))
++        assert.deepEqual(s.forAgent.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.deepEqual(s.nobody.map(x => x.why), ['forNobody', 'damaged', 'older']); assert.ok(!s.nobody.some(x => 'payload' in x))
 +        await assert.rejects(L.sort([], new Map([[ids.conductor, 'A'], [ids.conductor.slice(0, 23) + '0'.repeat(48), 'B']])), /one tag/); await assert.rejects(L.sort([], new Map([[ids.conductor.slice(0, 23), 'A']])), TypeError)
 +    })
 +    test('one wrong letter in what was handed on is found by its sum, before anything is opened', async () => {
@@ -108,7 +108,7 @@ index 0000000..faa0b1f
 +    })
 +    test('a record of another form, also when it is signed by a pinned browser: a field more, a link, a page with a key in it, spaces, words after the end', async () => {
 +        const r = made(), as = (x, o) => forged(typeof x === 'string' ? x : E.canonical(x), o)
-+        for (const bad of [{ ...r, more: 1 }, { ...r, on: 'https://example.com/' }, { ...r, on: '/open/#k' }, { ...r, text: '' }, { ...r, v: 2 }, { ...r, id: 'x' }, { ...r, at: '1' }, { ...r, re: { title: 'x', seen: 'y', item: 'waiting 1' } }, { ...r, re: { title: 'x', seen: 'ab'.repeat(32), item: 'waiting 1', more: 1 } }, { ...r, answers: 'x' }, [], 'null', '{', JSON.stringify(r, null, 1), '\ufeff' + E.canonical(r)]) await fails(opened(await as(bad)), 'damaged')
++        for (const bad of [{ ...r, more: 1 }, { ...r, on: 'https://example.com/' }, { ...r, on: '/open/#k' }, { ...r, text: '' }, { ...r, v: 2 }, { ...r, id: 'x' }, { ...r, at: '1' }, { ...r, re: { title: 'x', seen: 'y', item: 'waiting 1' } }, { ...r, re: { title: 'x', seen: 'ab'.repeat(32), item: 'waiting 1', more: 1 } }, { ...r, answers: 'x' }, { ...r, step: 'tulip <b>' }, { ...r, step: '../x/1' }, [], 'null', '{', JSON.stringify(r, null, 1), '\ufeff' + E.canonical(r)]) await fails(opened(await as(bad)), 'damaged')
 +        await fails(opened(await as(r, { tail: 7 })), 'damaged'); await fails(opened(await as(r, { over: 60_000 })), 'damaged')
 +    })
 +    test('the page cannot make one that the agent would refuse', async () => {
@@ -117,24 +117,113 @@ index 0000000..faa0b1f
 +    })
 +    test('the reader of today refuses it as newer, and this one refuses a message of today', async () => {
 +        await assert.rejects(E.open({ send, payload: await sealed(), privateKey: conductor.privateKey, me: conductor.publicKey, signers: new Map() }), e => e.code === 'newer')
-+        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }); await fails(opened(old), 'damaged')
++        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }); await fails(opened(old), 'older')
 +    })
 +})
++
++describe('the common lane: the small signed notes, and the tool of who empties it', () => {
++    const at = 1_798_718_400_000, sums = ['a', 'b'].map(x => x.repeat(64)); let T, lane, dir, F, agents, posts
++    before(async () => { T = await import(path.join(ROOT, 'tools/lane.mjs')); F = await import('node:fs/promises'); dir = await F.mkdtemp(path.join((await import('node:os')).tmpdir(), 'lane-')); agents = team })
++    /** The made-up lane, with the calls of the real one: list by pages of two, fetch, mark-processed. */
++    const make = files => { posts = []; const waiting = new Map(Object.entries(files)); lane = { waiting, taken: [] }
++        return async (url, { body, headers }) => { const what = url.split('/').at(-2), b = JSON.parse(body); posts.push(what); assert.equal(headers['x-sgraph-vault-enum-key'], 'made-up-read'); assert.equal(b.inbox, 'made-up-token'); const ids = [...waiting.keys()].sort()
++            const j = what === 'list' ? (() => { const i = b.after_file_id ? ids.indexOf(b.after_file_id) + 1 : 0; return { entries: ids.slice(i, i + 2).map(file_id => ({ file_id, inbox: 'made-up-token' })), truncated: i + 2 < ids.length } })()
++                : what === 'fetch' ? { files: b.file_ids.map(file_id => ({ file_id, content: waiting.get(file_id) })) } : (b.file_ids.forEach(f => { lane.taken.push(f); waiting.delete(f) }), { status: 'ok' })
++            return { ok: true, json: async () => j } } }
++    const look = (fetchImpl, state, more = {}) => T.look({ endpoint: 'https://lane.example', vault: 'madeuplane01', token: 'made-up-token', readKey: 'made-up-read', team: agents, state, now: at, fetchImpl, ...more })
++
++    test('a note is believed only from its signer, for its kind, in its one form', async () => {
++        const b = { v: 1, at, next: at + 600_000, messages: [{ sum: sums[0], stands: 'here' }, { sum: sums[1], stands: 'opened' }] }, t = await L.say({ kind: 'arrived', body: b, privateKey: browser.privateKey })
++        assert.deepEqual(await L.hear({ kind: 'arrived', text: t, signKey: browser.publicKey }), b); await fails(L.hear({ kind: 'arrived', text: t, signKey: stranger.publicKey }), 'unsigned'); await fails(L.hear({ kind: 'receipt', text: t, signKey: browser.publicKey }), 'unsigned'); await fails(L.hear({ kind: 'arrived', text: t + 'x', signKey: browser.publicKey }), 'damaged')
++        for (const bad of [{ ...b, at: at + 1 }, { ...b, next: at }, { ...b, words: 'x' }, { ...b, messages: [{ sum: sums[0], stands: 'maybe' }] }, { ...b, messages: [b.messages[0], b.messages[0]] }]) await assert.rejects(L.say({ kind: 'arrived', body: bad, privateKey: browser.privateKey }), TypeError)
++    })
++    test('a look: each agent gets its own, closed and byte for byte, once; nothing is taken away; messages of the earlier kinds are left alone', async () => {
++        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } })
++        const f = make({ f1: a, f2: b, f3: old, f4: 'no message' }), state = {}, r = await look(f, state)
++        assert.deepEqual(r.fresh.map(x => [x.agent, x.payload]), [['The made-up conductor', a], ['The made-up designer', b]]); assert.equal(r.older, 1); assert.deepEqual(lane.taken, []); assert.ok(!posts.includes('mark-processed'))
++        const kept = JSON.stringify(state); assert.ok(!kept.includes(a.slice(0, 60)) && !kept.includes('tulip'), 'no message is in the state'); assert.equal((await look(f, state)).fresh.length, 0, 'told once')
++    })
++    test('taken away: what its agent has a receipt for, what is for nobody, and what is past its time. Never an earlier kind, whatever its age', async () => {
++        const [a, b] = [await sealed(), await sealed(made({ to: ids.designer }), browser, designer)], gone = await crypto.subtle.generateKey(RSA, false, ['encrypt', 'decrypt']), c = await L.seal({ send, record: made({ to: await L.wholeOf(gone.publicKey) }), signer: browser, to: gone.publicKey })
++        const old = await E.seal({ send, record: E.record({ on: '/', version: '', w: 1, h: 1, text: 'tulip' }), signer: browser, to: { encryptKey: conductor.publicKey } }), f = make({ f1: a, f2: b, f3: c, f4: old, f5: 'no message' }), state = {}
++        await look(f, state); T.receive(state, 'The made-up conductor', { v: 1, sum: (await L.outside(a)).sum, found: 'opened', at }); assert.throws(() => T.receive(state, 'The made-up conductor', { v: 1, sum: 'c'.repeat(64), found: 'opened', at }), /no such/)
++        assert.throws(() => T.receive(state, 'The made-up conductor', { v: 1, sum: Object.values(state).find(x => x.agent === 'The made-up designer').sum, found: 'opened', at }), /is for/)          // one agent cannot have away what is for another
++        await look(f, state, { take: true }); assert.deepEqual(lane.taken.sort(), ['f1', 'f3']); await look(f, state, { take: true, now: at + 7 * DAY - 1 }); assert.equal(lane.taken.length, 2)
++        await look(f, state, { take: true, now: at + 7 * DAY }); assert.deepEqual(lane.taken.sort(), ['f1', 'f2', 'f3', 'f5']); assert.deepEqual([...lane.waiting.keys()], ['f4'])
++        const n = T.arrived(state, { now: at + 5, next: at + 600_000 }); assert.deepEqual(n.messages.map(m => m.stands).sort(), ['nobody', 'opened', 'over']); await L.say({ kind: 'arrived', body: n, privateKey: browser.privateKey })
++    })
++    test('a call that fails says the call and the number, and never the token, the key or what the server said', async () => {
++        const f = async () => ({ ok: false, status: 401, json: async () => ({ inbox: 'made-up-token' }) }); await assert.rejects(look(f, {}), e => /401/.test(e.message) && !/made-up/.test(e.message))
++    })
++    test('half full: said', async () => { const r = await look(make(Object.fromEntries(Array.from({ length: 4 }, (_, i) => ['f' + i, 'x']))), {}, { most: 8 }); assert.equal(r.waiting, 4); assert.equal(r.full, true) })
++})
+diff --git a/tools/lane.mjs b/tools/lane.mjs
+new file mode 100644
+index 0000000..caa41b3
+--- /dev/null
++++ b/tools/lane.mjs
+@@ -0,0 +1,44 @@
++#!/usr/bin/env node
++/* lane.mjs: the tool for the common lane (Issues__Send #963): one agent empties it, and each other agent opens what is for it. The format is website/assets/feedback/lane.mjs.
++ * It never prints a token, a key, a word of a message or an answer of the server. Messages of the earlier kinds (envelope.mjs) are counted and never touched.
++ *
++ *   look(...)                -> one look: { fresh, waiting, older, full }. fresh: closed messages that were not here at the last look, each for its agent, byte for byte
++ *        take: true          moves to "processed" what has a receipt of its agent, what is for nobody, and what is here for 7 days. Without it nothing moves
++ *   receive(state, agent, receipt) -> the receipt, once hear() of lane.mjs has checked it with the key of that agent. Only for a message that is for that agent
++ *   arrived(state, { now, next })  -> the body of the note for the browser: how each message stands
++ *
++ * state: { <file of the lane>: { sum, agent?, why?, size, first, stands, taken? } }: what stands outside, and nothing else. The caller keeps it between two looks.
++ * There is no command line yet: how a closed message goes to its agent is not decided (the plan of #963). */
++import path from 'node:path'
++const ROOT = path.resolve(import.meta.dirname, '..'), L = await import(path.join(ROOT, 'website/assets/feedback/lane.mjs')), { call } = await import(path.join(ROOT, 'tools/feedback.mjs'))
++export const KEEP = 7 * 86_400_000, MOST = 1000
++const minute = n => Math.floor(n / 60_000) * 60_000
++
++/** team: Map of whole fingerprint -> name. most: how many the lane holds; full is said at half of it (security). */
++export async function look({ endpoint, vault, token, readKey, team, state, take = false, most = MOST, now = Date.now(), fetchImpl = fetch }) {
++    const ids = [], ask = (what, body) => call(endpoint, what, vault, readKey, { inbox: token, ...body }, fetchImpl); let after = null
++    for (let page = 0; page < 100; page++) { const r = await ask('list', { limit: 100, folder: 'pending', ...(after ? { after_file_id: after } : {}) }); for (const e of r.entries ?? []) ids.push(e.file_id); if (!r.truncated || !r.entries?.length) break; after = r.entries.at(-1).file_id }
++    const fresh = []; let todo = ids.filter(f => !Object.hasOwn(state, f))
++    for (let round = 0; round < 4 && todo.length; round++) {
++        const later = []
++        for (let i = 0; i < todo.length; i += 100) {
++            const r = await ask('fetch', { file_ids: todo.slice(i, i + 100) }); later.push(...(r.deferred ?? []))
++            for (const { file_id, content } of r.files ?? []) {
++                const { forAgent: [one], nobody: [none] } = await L.sort([content], team)
++                state[file_id] = one ? { sum: one.sum, agent: one.agent, size: one.size, first: now, stands: 'here' } : { ...none, first: now, stands: none.why === 'forNobody' ? 'nobody' : 'refused' }
++                if (one) fresh.push({ file: file_id, ...one })
++            }
++        }
++        todo = later
++    }
++    if (take) {
++        const done = ids.filter(f => { const s = state[f]; return s && s.why !== 'older' && s.why !== 'newer' && (s.stands === 'opened' || s.stands === 'nobody' || s.stands === 'refused' && s.agent || now - s.first >= KEEP) })
++        for (let i = 0; i < done.length; i += 100) { const some = done.slice(i, i + 100); await ask('mark-processed', { file_ids: some }); for (const f of some) { state[f].taken = now; if (state[f].stands === 'here') state[f].stands = 'over' } }
++    }
++    return { fresh, waiting: ids.length, older: ids.filter(f => state[f]?.why === 'older').length, full: ids.length * 2 >= most }
++}
++export function receive(state, agent, { sum, found }) {
++    const s = Object.values(state).find(s => s.sum === sum && s.agent); if (!s) throw new Error('no such message is here'); if (s.agent !== agent) throw new Error(`this message is for ${s.agent}`)
++    s.stands = found === 'opened' || found === 'again' ? 'opened' : 'refused'
++}
++export const arrived = (state, { now, next }) => ({ v: 1, at: minute(now), next: minute(next), messages: [...new Map(Object.values(state).filter(s => s.sum).map(s => [s.sum, { sum: s.sum, stands: s.stands }])).values()].slice(-1000) })
 diff --git a/website/assets/feedback/lane.mjs b/website/assets/feedback/lane.mjs
 new file mode 100644
-index 0000000..47186e3
+index 0000000..6f4ee5f
 --- /dev/null
 +++ b/website/assets/feedback/lane.mjs
-@@ -0,0 +1,97 @@
+@@ -0,0 +1,124 @@
 +/* lane.mjs: one message in the common lane, for one of our agents (Issues__Send #963, #1045). Version 3 of envelope.mjs, and a file of its own: 1 and 2 stay as they are, and
 + * an older reader says "made by a newer Send" to this one. Outside stands for which agent it is, as a tag of its key, and nothing else that we write. Everything else is
 + * encrypted for that agent and signed by the browser. Whoever empties the lane needs outside() and no key.
 + *
-+ *   record({ to, from, on, version, w, h, text, re, answers }) -> the record, with a fresh id and the time. to, from: the whole fingerprints (wholeOf)
++ *   record({ to, from, on, version, w, h, text, re, step, answers }) -> the record, with a fresh id and the time. to, from: the whole fingerprints (wholeOf)
 + *   seal({ send, record, signer, to })                          -> the payload for the lane: base64 text. to: the agent's public RSA key
 + *   outside(payload)                                            -> { v, tag, size, sum }: all that can be seen without a key. sum: the SHA-256 of the payload
 + *   sort(payloads, team)                                        -> { forAgent: [{ agent, tag, size, sum, payload }], nobody: [{ why, tag?, size?, sum? }] }
 + *   open({ send, payload, sum, privateKey, me, pinned, seen })  -> the record after every check, or a LaneError. Only then may anything of it be shown
++ *   say({ kind, body, privateKey }) / hear({ kind, text, signKey }) -> a small signed note about a message, with none of its words: 'receipt', from the agent to who empties the lane;
++ *                                                                  'arrived', from who empties the lane to the browser (#1040)
 + *
 + * Bytes: [3][8 tag][512 wrapped key][AES-GCM of: 64 signature, 65 public key of the signer, 4 length, the record as canonical JSON, zeros]. The whole is a power of two,
 + * 1 KB to 64 KB, so its size says little of what is in it. The signature: ECDSA P-256 with SHA-256 over DOMAIN, the 9 bytes outside and the record's bytes.
@@ -145,7 +234,7 @@ index 0000000..47186e3
 +const P256 = { name: 'ECDSA', namedCurve: 'P-256' }, SIG = 64, POINT = 65, HEAD = 9, WHOLE = /^sha256:[0-9a-f]{64}$/, ID = /^[0-9a-f]{32}$/, TEXT = 20_000
 +const subtle = () => globalThis.crypto.subtle, hex = bytes => [...bytes].map(b => b.toString(16).padStart(2, '0')).join('')
 +const sha256 = async bytes => hex(new Uint8Array(await subtle().digest('SHA-256', bytes)))
-+const LINES = { ...SAY, again: 'This message was here before.', copied: 'This is not the message that was handed on: a letter of it is wrong. Ask for it again.' }
++const LINES = { ...SAY, older: 'This message is of an earlier kind: envelope.mjs opens it.', again: 'This message was here before.', copied: 'This is not the message that was handed on: a letter of it is wrong. Ask for it again.' }
 +export class LaneError extends EnvelopeError { constructor(code, more = {}) { super(code); this.message = LINES[code] ?? code; this.name = 'LaneError'; Object.assign(this, more) } }
 +const no = (code, more) => { throw new LaneError(code, more) }
 +
@@ -156,13 +245,14 @@ index 0000000..47186e3
 +const line = (x, most) => typeof x === 'string' && x.length <= most && !/[\p{Cc}\p{Cf}\p{Co}\p{Cs}\u2028\u2029]/u.test(x), size = n => Number.isSafeInteger(n) && n >= 0 && n < 100_000
 +/** re: the question that this answers: { title, seen, item }, seen the SHA-256 of the file that stood on the page. The same check where it is made and where it is read. */
 +const about = re => !!re && typeof re === 'object' && !Array.isArray(re) && Object.keys(re).every(k => ['title', 'seen', 'item'].includes(k)) && line(re.title, 300) && !!re.title.trim() && /^[0-9a-f]{64}$/.test(re.seen) && /^(waiting|review) \d{1,3}$/.test(re.item)
-+const FIELDS = ['v', 'id', 'at', 'for', 'from', 'on', 'version', 'w', 'h', 'text', 're', 'answers']
++/** step: the step of a workflow that is reviewed (#1045): its id in review.json and the number of the step, never free text from an address (security). */
++const STEP = /^[a-z0-9-]{1,40}\/\d{1,2}$/, FIELDS = ['v', 'id', 'at', 'for', 'from', 'on', 'version', 'w', 'h', 'text', 're', 'step', 'answers']
 +const good = r => !!r && typeof r === 'object' && !Array.isArray(r) && Object.keys(r).every(k => FIELDS.includes(k)) && r.v === V && ID.test(r.id) && Number.isSafeInteger(r.at) && WHOLE.test(r.for) && WHOLE.test(r.from)
 +    && line(r.on, 300) && r.on.startsWith('/') && !/[?#]/.test(r.on) && line(r.version, 40) && size(r.w) && size(r.h) && typeof r.text === 'string' && !!r.text.trim() && r.text.length <= TEXT
-+    && (!('re' in r) || about(r.re)) && (!('answers' in r) || typeof r.answers === 'string' && /^[A-Za-z0-9+/]{700,800}={0,2}$/.test(r.answers))
++    && (!('re' in r) || about(r.re)) && (!('step' in r) || typeof r.step === 'string' && STEP.test(r.step)) && (!('answers' in r) || typeof r.answers === 'string' && /^[A-Za-z0-9+/]{700,800}={0,2}$/.test(r.answers))
 +
-+export function record({ to, from, on, version = '', w = 0, h = 0, text, re = null, answers = null, now = Date.now(), id = hex(globalThis.crypto.getRandomValues(new Uint8Array(16))) }) {
-+    const r = { v: V, id, at: Math.floor(now), for: to, from, on, version: String(version), w: Math.round(w), h: Math.round(h), text, ...(re ? { re } : {}), ...(answers ? { answers } : {}) }
++export function record({ to, from, on, version = '', w = 0, h = 0, text, re = null, step = null, answers = null, now = Date.now(), id = hex(globalThis.crypto.getRandomValues(new Uint8Array(16))) }) {
++    const r = { v: V, id, at: Math.floor(now), for: to, from, on, version: String(version), w: Math.round(w), h: Math.round(h), text, ...(re ? { re } : {}), ...(step ? { step } : {}), ...(answers ? { answers } : {}) }
 +    if (!good(r)) throw new TypeError('record: a field is missing, too long or of another form')
 +    return r
 +}
@@ -185,7 +275,7 @@ index 0000000..47186e3
 +    if (typeof payload !== 'string') no('damaged'); if (payload.length > Math.ceil(MOST / 3) * 4) no('big')
 +    let bytes; try { bytes = unb64(payload) } catch { no('damaged') }
 +    if (!bytes.length) no('damaged')
-+    if (bytes[0] !== V) no(bytes[0] > V && bytes[0] < 32 ? 'newer' : 'damaged')
++    if (bytes[0] !== V) no(bytes[0] === 1 || bytes[0] === 2 ? 'older' : bytes[0] > V && bytes[0] < 32 ? 'newer' : 'damaged')
 +    if (bytes.length < LEAST || bytes.length > MOST || bytes.length & bytes.length - 1 || b64(bytes) !== payload) no('damaged')          // the last: one way to write one message, so that its sum is its name
 +    return bytes
 +}
@@ -222,4 +312,28 @@ index 0000000..47186e3
 +    if (r.at > now + TIMES.future || r.at < now - TIMES.past) no('time', { signer })
 +    if (seen.has(r.id)) no('again', { signer }); seen.add(r.id)
 +    return r
++}
++
++const SUM = /^[0-9a-f]{64}$/, when = n => Number.isSafeInteger(n) && n > 0, only = (o, ...names) => !!o && typeof o === 'object' && !Array.isArray(o) && Object.keys(o).sort().join() === names.sort().join()
++/** receipt: what the agent found: opened, or why not. arrived: at, and the next look, to the minute; each message by its sum, so the browser finds its own and nobody else learns a word:
++ *  here (waits for its agent), opened, refused (its agent does not know this browser, or it is not in order), nobody (no such agent), over (nobody opened it in time). */
++export const FOUND = ['opened', 'unknown', 'unsigned', 'damaged', 'forOther', 'time', 'again'], STANDS = ['here', 'opened', 'refused', 'nobody', 'over']
++const NOTES = {
++    receipt: b => only(b, 'v', 'sum', 'found', 'at') && b.v === 1 && SUM.test(b.sum) && FOUND.includes(b.found) && when(b.at),
++    arrived: b => only(b, 'v', 'at', 'next', 'messages') && b.v === 1 && when(b.at) && when(b.next) && b.at % 60_000 === 0 && b.next % 60_000 === 0 && b.next > b.at && Array.isArray(b.messages) && b.messages.length <= 1000
++        && b.messages.every(m => only(m, 'sum', 'stands') && SUM.test(m.sum) && STANDS.includes(m.stands)) && new Set(b.messages.map(m => m.sum)).size === b.messages.length,
++}
++const noted = (kind, bytes) => join(encode(`send.sgit.ai lane note ${kind} v1\n`), bytes)
++export async function say({ kind, body, privateKey }) {
++    if (!Object.hasOwn(NOTES, kind) || !NOTES[kind](body)) throw new TypeError(`${kind}: not in its form`)
++    const bytes = encode(canonical(body)); return `${b64(bytes)}.${b64(new Uint8Array(await subtle().sign(SIGN, privateKey, noted(kind, bytes))))}`
++}
++export async function hear({ kind, text, signKey }) {
++    if (!Object.hasOwn(NOTES, kind)) throw new TypeError(kind); if (typeof text !== 'string' || text.length > 200_000) no('damaged')
++    const parts = text.split('.'); if (parts.length !== 2) no('damaged')
++    let bytes, sig; try { [bytes, sig] = parts.map(unb64) } catch { no('damaged') }
++    if (!await subtle().verify(SIGN, signKey, sig, noted(kind, bytes)).catch(() => false)) no('unsigned')
++    let b, plain; try { plain = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes); b = JSON.parse(plain) } catch { no('damaged') }
++    if (!NOTES[kind](b) || canonical(b) !== plain) no('damaged')
++    return b
 +}

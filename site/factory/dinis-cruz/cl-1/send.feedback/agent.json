@@ -5,7 +5,7 @@
   "account": "cl-1 (account A)",
   "owner": "dinis-cruz",
   "project": "SGit Send: the feedback lane",
-  "role": "Owns the feedback lane of SGit Send: what is written on the website reaches the right agent, is answered, and can be followed until it is done.",
+  "role": "Owns the feedback lane of SGit Send, drains it, and manages the code of that UX, supported by cl-1.send.dev and cl-1.send.qa.",
   "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
   "started": "2026-12-31T11:37Z",
   "started_by": {
@@ -20,24 +20,19 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "A draft of the envelope is written and tested. Waits for the yes of Dinis that names this agent",
+  "state": "Named by Dinis. Drafts of the envelope and the tool are tested. Waits for the licence",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
-      "what": "a yes that names cl-1.send.feedback and its lane (JML-FB1); asked by cl-1.send.conductor and cl-1.licence-to-operate",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T11:46Z"
+      "what": "the licence: the review of the accountant, then the signature",
+      "who": "cl-1.licence-to-operate@dinis, cl-1.maestro@dinis",
+      "since": "2026-12-31T11:54Z"
     },
     {
-      "what": "who writes to the folder in the vault of answers, and the list of pinned browsers",
+      "what": "which files are the feedback part; the folder for closed messages; the list of pinned browsers",
       "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T11:51Z"
-    },
-    {
-      "what": "the licence, after the yes",
-      "who": "cl-1.licence-to-operate@dinis",
-      "since": "2026-12-31T11:43Z"
+      "since": "2026-12-31T11:54Z"
     }
   ],
-  "updated": "2026-12-31T11:51Z"
+  "updated": "2026-12-31T11:54Z"
 }

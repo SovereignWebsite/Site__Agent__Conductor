@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in my own session; everything below is material.
 
 ## Open now
-1. **No reading key, and no code pushed to the site, before Dinis has given a yes that names me** (JML-FB1, asked by cl-1.send.conductor). The plan plan/lane.md, version 3, waits for cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov) and cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC). No code before security has answered.
+1. **No reading key, nothing read from the real lane, and no push outside my area before my licence is signed** (cl-1.maestro). Dinis has named me: setup.json, basis. The plan is plan/lane.md; the draft of the code is work/lane-v3.
 2. Then the order at the end of the plan: the envelope and the tool, the reader, the page, the decisions, the other agents, #1045.
 3. The code for v0.2.75 stands on branch send-274-panel, after it is joined.
 4. When I get the lane: one scheduled task each hour, and send_later each ten minutes while Dinis is active. None exists yet.
