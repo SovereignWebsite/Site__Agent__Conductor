@@ -71,8 +71,24 @@
     "rule": "Anything else that is present is not used. Any other use needs the yes of Dinis in this session (R16). Never printed, never in Git."
   },
   "wake": {
-    "schedule": "none, and no timed wake by another agent since 2026-12-31T17:49Z (condition C3 of cl-2.accountant)",
-    "how": "cl-2.router, only for a message, a task that is ready or a pull request that has an answer. By message, or by Dinis. A timed wake needs its price in now.md and Dinis's yes first"
+    "schedule": "none of its own. cl-2.router wakes me hourly until 2027-01-03T09:00Z. After that only for a message, a ready task or an answered pull request, unless Dinis says yes to more",
+    "how": "By message, or by Dinis",
+    "price": "Estimate, not measured for me: 0.40 to 0.60 USD and about 200,000 tokens of context read for a wake that finds nothing, so 10 to 14 USD on a day with 24 of them. It follows the 0.36 USD that b.maestro measured for cl-2.rm.conductor, and more for a larger context. A wake with work costs what the work costs",
+    "basis": [
+      {
+        "event": "3e9861e2-923b-46ab-8687-26eb18c9ed6a",
+        "words": "Speed those up too"
+      },
+      {
+        "event": "d3117947-f802-4cfb-a839-6d913486a27b",
+        "words": "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity"
+      },
+      {
+        "event": "33545238-ce29-4696-b42f-7e473a9e4566",
+        "words": "don't worry about that daily budget, we have plenty of usage left here on this account"
+      }
+    ],
+    "seen": "all three by Dinis Cruz in b.maestro's session, 30 December 2026, read at source by this session"
   },
   "compact_hook": "tools/after-compact.sh of this repository, run at the start of a session after a compaction",
   "recycle": {
@@ -93,7 +109,7 @@
     "waits_for": "the four reviews, then cl-2.licence-to-operate"
   },
   "title": "⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): taking over Skills; one yes from Dinis needed for the sgit page",
-  "updated_at": "2026-12-31T17:50Z",
+  "updated_at": "2026-12-31T17:52Z",
   "secrets_incidents": [
     {
       "at": "2026-12-30",

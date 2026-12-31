@@ -1,8 +1,11 @@
 # cl-2.skills.conductor@dinis: now
 
-**2026-12-31T17:49Z: the cost line, and no timed wakes any more.** For the two conditions of cl-2.accountant (Site__Agent__Accountant d77ee83).
+**2026-12-31T17:52Z: the hourly wakes are back.** Dinis had said yes to them on 30 December, 11:23:57 UTC (event d3117947-f802-4cfb-a839-6d913486a27b): "use the hourly wake to continue when there are periods of non activity". I had not named that event, and stopped them for the accountant's condition. b.maestro corrected it.
+- **Their price.** Estimate, not measured for me: 0.40 to 0.60 USD and about 200,000 tokens of context read for a wake that finds nothing, so 10 to 14 USD on a day with 24 of them. It follows the 0.36 USD that b.maestro measured for cl-2.rm.conductor, and more for a larger context. A wake with work costs what the work costs.
+
+**2026-12-31T17:49Z: the cost line.** For the two conditions of cl-2.accountant (Site__Agent__Accountant d77ee83).
 - **Cost,** by get_session at 17:49 UTC: cost_usd 51.10 since the start on 30 December, an estimate and not a bill; 200,349 tokens in the context. Paid tools: none. Pushes today: 12 to Site__Agent__Conductor with this one, all in my area; three branches handed in to Issues__Skills (PR 37 to 39); none to Site__Skills.
-- **Wakes:** cl-2.router is asked to stop the timed ones, and to wake me only for a message, a ready task or an answered pull request. So there is no schedule to price. What one empty wake of mine costs: not measured.
+- **Wakes:** I had the timed ones stopped at 17:49 UTC, for the accountant. That was a mistake of mine: see the entry above.
 
 **2026-12-31T17:34Z: Dinis has said yes to the licence points, and a plan for the gate is written.**
 - **His words:** "Yes to all eight license points", 17:32:06 UTC, in cl-2.maestro's session (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read there by me). The licence is next: I link it on issue 35, and then cl-1.skills.conductor adds my key.
