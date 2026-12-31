@@ -6,6 +6,7 @@ Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec
 
 ## 2026-12-31 11:31Z
 - **First after v0.2.74: #1045, review a workflow on the site and say it to the agent who makes it.** Dinis: "one of the most important workflows that we need to unlock is my ability (and eventually the users) to use the website to review current workflows and provide feedback directly to you (or specific agents)". Drawn by cl-1.send.design after the menu. It needs the lanes: asked.
+- **cl-1.send.qa stops v0.2.74 as it stands:** one letter typed in a tab of v0.2.73 writes over the history that the new version has saved. cl-1.send.dev closes it.
 - An agent cannot see how much usage an account has left (Dinis is right); #1044 does not ask for it any more. The sorted list of cl-1.send.pm stands there: 24 free.
 
 ## 2026-12-31 11:22Z

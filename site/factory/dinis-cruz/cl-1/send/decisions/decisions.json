@@ -245,6 +245,22 @@
    "issues": [
     844
    ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A real Google account for tests of Send's storage?",
+   "context": [
+    "Some questions on Google Drive only a real account can answer: how much fits, sharing between two accounts, and what Google shows the owner.",
+    "Today the agents test with made-up data and no account of their own."
+   ],
+   "why": "An account at Google is a new service in your name.",
+   "unlocks": "The Drive parts of the user area, tried on the real thing.",
+   "say": "Yes, one test account with no real data. Or: no, go on as today.",
+   "issues": [
+    511,
+    605
+   ]
   }
  ],
  "maybe": [
