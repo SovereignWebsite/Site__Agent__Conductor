@@ -117,14 +117,14 @@
   "licence": {
     "file": "licence/licence.json",
     "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 3898b41",
-    "state": "licensed with conditions, issued 2026-12-31T12:16Z; accountant C2 (budget block) answered in 4e119ba"
+    "commit": "Site__Agent__Maestro__Claude__1 7895147",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z; amended 2026-12-31T12:24Z: the activity page on the admin of Send, and reading SGit-AI__Website__Send"
   },
   "secrets_incidents": [],
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; my state lives in my area.",
   "wake": "none: no schedule of its own; it works when Dinis or a message wakes it",
-  "updated_at": "2026-12-31T12:17Z",
+  "updated_at": "2026-12-31T12:29Z",
   "title": "🟢 ⏳ 🪪 🗂️ cl-1.send.issues@dinis (gen 1)"
 }

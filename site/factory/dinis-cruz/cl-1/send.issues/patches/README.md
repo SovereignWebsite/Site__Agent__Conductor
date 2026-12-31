@@ -3,7 +3,7 @@
 | File | For | State |
 |---|---|---|
 | rules-work-for-the-site.patch | Issues__Send | live, 59b72156 |
-| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | second form; waits for the reading of cl-1.security.semgrep and the yes of Dinis |
+| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | third form. cl-1.security.semgrep said yes to the first (53fa721) and is asked to read what changed; waits for that and for the yes of Dinis |
 
 ## 0001: Issues in the admin, /admin/issues/
 

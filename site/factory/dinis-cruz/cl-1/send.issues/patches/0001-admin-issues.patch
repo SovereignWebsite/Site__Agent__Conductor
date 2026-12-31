@@ -12,7 +12,7 @@ index 8f995d22f..7c5973238 100644
    {"file": "badges", "part": "looks", "seconds": 16},
 diff --git a/tests/test_issues.mjs b/tests/test_issues.mjs
 new file mode 100644
-index 000000000..ed8f8ef0c
+index 000000000..a1d430525
 --- /dev/null
 +++ b/tests/test_issues.mjs
 @@ -0,0 +1,70 @@
@@ -60,7 +60,7 @@ index 000000000..ed8f8ef0c
 +    })
 +    test('one issue: its words, what it belongs to and waits for, and the two ways on; the way back; an address that leads to it', async () => {
 +        const v = await open(), { page } = v; await page.waitForSelector('.a-row'); await page.locator('.a-row[href="?issue=3"]').click(); await page.waitForFunction(() => /What the leaf is about/.test(document.querySelector('#i-one').textContent)); assert.equal(await page.evaluate(() => document.activeElement.id), 'i-one')
-+        assert.match(await page.innerText('#i-one'), /Issue 3\s+A made-up leaf\s+Ready\s*Next\s+What the leaf is about\.\s+Read all of it\s*Comment on GitHub\s+Part of\s+2: A made-up middle \(closed\)\s+Waits for\s+4: Asks for a word/); assert.deepEqual(await page.$$eval('.i-go a', a => a.map(x => x.href)), [AT + 'issues/send-3/', HUB + 3]); assert.equal(v.read.at(-1), 'GET issues/send-3/issue.json')
++        assert.match(await page.innerText('#i-one'), /Issue 3\s+A made-up leaf\s+Ready\s*Next\s+What the leaf is about\.\s+Read all of it\s*Comment on GitHub\s+Part of\s+2: A made-up middle \(closed\)\s+Waits for\s+4: Asks for a word/); assert.deepEqual(await page.$$eval('.i-go a', a => a.map(x => x.href)), [AT + 'issues/send-3/', HUB + 3]); assert.equal(await page.locator('.i-go a[rel=noreferrer]').count(), 2); assert.equal(v.read.at(-1), 'GET issues/send-3/issue.json')
 +        assert.match(page.url(), /\/admin\/issues\/\?issue=3$/); await page.getByRole('link', { name: /^4: / }).click(); await page.waitForFunction(() => /Issue 4/.test(document.querySelector('#i-one').textContent)); await page.goBack(); await page.waitForFunction(() => /Issue 3/.test(document.querySelector('#i-one').textContent))
 +        assert.ok(await page.getByRole('button', { name: 'Back to the list' }).isHidden(), 'beside the list there is no way back to it'); await page.setViewportSize({ width: 390, height: 844 }); assert.ok(await page.isHidden('#i-rows')); await press(page, 'Back to the list'); await page.waitForSelector('#i-one', { state: 'hidden' }); assert.match(page.url(), /\/admin\/issues\/$/); assert.equal(await page.evaluate(() => document.activeElement.id), 'i-find'); await v.context.close()
 +        const w = await open('/admin/issues/?issue=1'); await w.page.waitForSelector('#i-one h2'); assert.match(await w.page.innerText('#i-one'), /Issue 1\s[^]*short text did not load[^]*Its open parts: 1\s+30: Another leaf\s+Its closed parts: 1/); assert.deepEqual(w.faults, []); await w.context.close()
@@ -135,7 +135,7 @@ index 7135f2e52..909d57b7d 100644
 +#i-one li a{display:inline-block;padding:4px 0}.i-go{display:flex;flex-wrap:wrap;gap:6px 18px}.a-back{justify-self:start}
 diff --git a/website/assets/app/issues.js b/website/assets/app/issues.js
 new file mode 100644
-index 000000000..e29b7450a
+index 000000000..ca2383335
 --- /dev/null
 +++ b/website/assets/app/issues.js
 @@ -0,0 +1,95 @@
@@ -203,7 +203,7 @@ index 000000000..e29b7450a
 +    const about = el('p', {}, 'Reading what it is about.'), part = (title, ns) => ns.length ? [el('h3', {}, title), el('ul', {}, ns.map(m => el('li', {}, link(m))))] : [], open = i.kids.filter(k => ALL.get(k).open), shut = i.kids.filter(k => !ALL.get(k).open)
 +    const joins = [[AHEAD, i.ahead], [BACK, i.back]].flatMap(([names, of]) => Object.entries(names).flatMap(([verb, title]) => part(title, of.filter(e => e[0] === verb).map(e => e[1]))))
 +    at.replaceChildren(...[el('button', { type: 'button', className: 'a-back', onclick: () => to(0) }, 'Back to the list'), el('small', {}, `Issue ${n}`), el('h2', {}, i.title), tags(i).length ? el('p', {}, tags(i)) : null, about,
-+        el('p', { className: 'i-go' }, el('a', { href: `${AT}issues/send-${n}/` }, 'Read all of it'), el('a', { href: HUB + n }, 'Comment on GitHub')), part('Part of', ALL.has(i.parent) ? [i.parent] : []), part(`Its open parts: ${open.length}`, open), joins,
++        el('p', { className: 'i-go' }, el('a', { href: `${AT}issues/send-${n}/`, rel: 'noreferrer' }, 'Read all of it'), el('a', { href: HUB + n, rel: 'noreferrer' }, 'Comment on GitHub')), part('Part of', ALL.has(i.parent) ? [i.parent] : []), part(`Its open parts: ${open.length}`, open), joins,
 +        shut.length ? el('details', {}, el('summary', {}, `Its closed parts: ${shut.length}`), el('ul', {}, shut.map(m => el('li', {}, link(m))))) : null].flat().filter(Boolean))
 +    if (moved) { at.focus({ preventScroll: true }); if (matchMedia('(max-width:899px)').matches) at.scrollIntoView() }
 +    if (!i.folder) return about.replaceChildren('It has no folder yet, so its text is on GitHub only.')
