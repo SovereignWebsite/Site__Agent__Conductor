@@ -1,0 +1,4 @@
+Copyright 2026 Dinis Cruz.
+The texts, the data and the pictures are under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Any code is under the Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+The name and the logo of RiskMandate are not part of these licences.

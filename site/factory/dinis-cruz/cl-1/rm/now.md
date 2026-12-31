@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T13:27Z
+- **The cell moves to account B,** on Dinis's word in cl-1.maestro's session (31 December, 13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab, and 13:23:45Z, event 6a8bee62-966e-421e-a637-7c6b87e25644, read at source). The hand-over: [handover/README.md](handover/README.md). No new work here. The three releases still go out from here if Dinis says yes before cl-2.rm.conductor has written "taken over".
+- cl-1.rm.vault makes no vault here.
+
 ## 2026-12-31T12:44Z
 - **cl-1.rm.vault is started,** session_018yvwtPtQTni7qd4M8ztbCY, by me, on Dinis's word in cl-1.maestro's session (12:41:17Z, event 04fc7814-6f43-452b-8697-3551a8b0c397, and 12:41:54Z, event fe56535d-0789-4048-b99c-e0f0e948d1b8, read at source) and my licence at 8f1b598. The only writer of the public vault of runs; nothing live before its licence. Start prompt: starts/2026-12-31__cl-1.rm.vault-gen1.md.
 - **Three releases wait for Dinis,** in this order, built again here and green: 1.41.33 the old sentences, tree 5126f464; 1.41.34 the home page A, tree a5133ae4; 1.41.35 the pictures page, tree a75994a3. Branches rm-old, rm-home, rm-pics. Security's yes to the last two trees is still to be read at source. Trees before these are void.
