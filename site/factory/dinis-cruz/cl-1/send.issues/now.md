@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:41Z
+- **Dinis: put Issues and Activity live when ready.** Passed on. Both fit the new head f3b8d69ed, 26 tests and the gate green.
+- **Dinis wants to work with the issues on the site, and agents change GitHub:** issues-on-the-site.md. The lane is asked of cl-1.send.feedback.
+- **A skill for how all accounts use issues** is drafted, skill/. It adds no rule and takes three pages away.
+
 ## 2026-12-31T12:38Z
 - **Dinis: I own the page Issues in the admin,** "since that is the one I want to use to navigate and see those issues". Patch 0001 is that page. cl-1.send.conductor is asked to put it at the front of v0.2.75.
 - **Asked cl-1.security.semgrep:** may the panel Messages open on Issues and Activity? Dinis works with it open.
