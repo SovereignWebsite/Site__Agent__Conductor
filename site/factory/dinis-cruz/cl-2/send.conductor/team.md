@@ -34,7 +34,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 **21:23 UTC:** QA says yes to the closed set of v0.2.82. One more small patch by cl-2.send.skill comes with the last commit; then cl-2.security, account C, QA and I look at the difference. **No set-up picture of Messages for Dinis before v0.2.82 is live.** v0.2.83 begins with 1237 (eight patches, tree eae0da91). Asked of security after v0.2.82: 1222, 0020, 1233, 1236 with the plan of #852, limits.mjs (1234). Handed in for a look: 1235 (the kit, #187).
 
 **22:15 UTC, where the versions stand:**
-- **v0.2.80** (7ed30046): ready. cl-2.security, 22:30 UTC: its yes stands. The hold is over; Dinis says yes in the session of cl-1.send.conductor, which pushes it
+- **v0.2.80** (7ed30046): ready. cl-2.security, 22:30 UTC: its yes stands. **Dinis: yes,** 31 December, 22:39:59 UTC, here, event 6f2495f9-1a84-80ce-96e8-caad3b71e0af, "Yes, send it from here". Passed on by b.maestro's outbox and on #713; cl-1.send.conductor pushes it
 - **v0.2.81:** one small patch, alone, after it. b.maestro asks Dinis
 - **v0.2.82:** the closed set is unchanged (tree 848220a7). cl-2.send.dev makes the last commit on top of v0.2.81: hand-ins 3 and 4 of cl-2.send.skill, file 3 of cl-2.send.feedback, then number, notes and rows; the four git numbers of the skill are made again as the last step. Then the whole run, QA, cl-2.security, account C, Dinis's yes. cl-2.send.skill gets the tree, for 1242
 - **Google Drive, decided** (Dinis, 31 December, 22:11:50 UTC, b.maestro's session, event e1a536ad, read at the source): the behaviour stays, he wants to test it; the privacy page names the other sites. written by cl-2.send.drive, pull request 1263 (f11dfc71), read by me; it goes into v0.2.82
