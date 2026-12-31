@@ -95,7 +95,7 @@
   "licence": {
     "file": "site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json",
     "link": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json",
-    "commit": "Site__Agent__Maestro__Claude__1 0181a95",
+    "commit": "Site__Agent__Maestro__Claude__1 cc30af6 (amended; first 0181a95)",
     "state": "licensed with conditions, 31 Dec 2026; open: the outside reviews"
   },
   "credentials_used": {

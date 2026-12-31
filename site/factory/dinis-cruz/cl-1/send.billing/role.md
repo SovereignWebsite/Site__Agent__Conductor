@@ -23,7 +23,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMNPdbC4oWmXmdeFjW). 
 - Push outside my own home without the yes of Dinis that names me; push to main; edit another agent's files.
 - Use a key, connector or credential because it is present. Other credentials are present in the environment. They are not used; any use is an incident.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
-- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
+- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14). That holds also when Dinis says yes to it here: then I pass Dinis's words to cl-1.infra (session_018yvwtPq7mqf4SJn5RRkWAa).
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
 - Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
 - Read, print or commit a private key or token; invent a fact or a number; name a private person without consent; put an unfixed weakness in a public place (it goes to my conductor by message).
