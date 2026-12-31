@@ -1,0 +1,12 @@
+// SITE=<a built checkout of the site> SEND_API=<the API> OUT=<an empty folder> node run.mjs
+const M = await import(process.env.SITE + '/tests/browser.mjs')
+import { writeFileSync, readdirSync, readFileSync } from 'node:fs'; import { execFileSync } from 'node:child_process'
+const d = process.env.OUT, HERE = import.meta.dirname
+await M.start(); const v=await M.visitor({viewport:{width:1280,height:900}}); await v.context.addInitScript(()=>{try{localStorage.setItem('send.sgit.ai.first.test','1')}catch{}}); const {page}=v
+await M.go(page,'/'); await page.waitForSelector('#your-key[data-state=ready]',{timeout:20000})
+const b=await page.evaluate(async()=>{const i=document.querySelector('#k-pic'),c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);return c.toDataURL('image/png').split(',')[1]})
+writeFileSync(d+'/card.png',Buffer.from(b,'base64')); const want=await page.evaluate(()=>btoa(String.fromCharCode(...sendFirst.card())))
+execFileSync('python3',[HERE+'/shoot.py',d])
+const out={},files=readdirSync(d).filter(f=>/#\d\.jpg$/.test(f)&&!/^(far|shaky|steep)/.test(f)).sort(),p2=await v.context.newPage();await M.go(p2,'/');
+const one=async(pg,f)=>{const r=await pg.evaluate(async([b,w])=>{const f=new File([Uint8Array.from(atob(b),c=>c.charCodeAt(0))],'x',{type:'image/jpeg'}),P=await import('/assets/app/picture.js'),bmp=await createImageBitmap(f),got=[];for(const r of ([0,1,1.5,2,2.5,3])){let g=f;const t=performance.now();if(r){const c=new OffscreenCanvas(bmp.width,bmp.height),x=c.getContext('2d');x.filter='blur('+r+'px)';x.drawImage(bmp,0,0);g=await c.convertToBlob({type:'image/png'});g=new File([g],'y.png',{type:'image/png'})}try{const o=await P.inPicture(g);got.push(o.card&&btoa(String.fromCharCode(...o.card))===w?'READ':'OTHER')}catch(e){got.push(e.code||e.message.slice(0,30))}got[got.length-1]+=':'+Math.round(performance.now()-t)}return got},[readFileSync(d+'/'+f).toString('base64'),want]);(out[f.split('#')[0]]??=[]).push(r)}
+await Promise.all([page,p2].map(async pg=>{while(files.length)await one(pg,files.shift())}));const R=['plain','1','1.5','2','2.5','3'];for(const[k,x]of Object.entries(out).sort())console.log(k.padEnd(22),R.map((n,i)=>n+': '+x.filter(y=>y[i].startsWith('READ')).length).join(' | '),'of',x.length,'| other key',x.flat().filter(z=>z.startsWith('OTHER')).length,'| plain says',x.map(y=>y[0].split(':')[0]).filter(z=>z!=='READ').join(' '));process.exit(0)

@@ -2,7 +2,15 @@
 
 Signed, for `git am -3`, in this order. www/ is in none of them: build after joining. Numbers go on from cl-1.send.persona; 0017 is [its patch](../../../cl-1/send.persona/work/v0.2.78/) and **waits for Dinis**.
 
-## v0.2.81: take these (19:33Z)
+## v0.2.83: take this (21:27Z)
+
+[0022](v0.2.83/0022-every-page-with-the-field.patch), SHA-256 begins 8d422379, for #831. On the closed set of v0.2.82, tree 848220a7. The same file is in [pull request 1243](https://github.com/SovereignWebsite/Issues__Send/pull/1243).
+
+**What it is:** the field for a public key takes a key card since v0.2.53. This adds a test on every page that has the field, in English and Portuguese, and one for the picture of an access key. It repairs one dead end: on /keys/access-card/, the answer to a card said "Open it", with nothing to open it with. **For whom to read:** security (three lines in `inField()` of swap.js), qa.
+
+**Tried,** in Chromium: the gate; all parts of cases, access, swap, openlock, contacts and who_reads. **Not tried:** Safari, Firefox, a real phone.
+
+## v0.2.81: these are in the closed set of v0.2.82 (handed in 19:33Z)
 
 [work/v0.2.81/](v0.2.81/): 0015, 0016, 0018, 0019 and **0020, which is new**. On all-so-far.patch of cl-2.send.dev ([1212](https://github.com/SovereignWebsite/Issues__Send/pull/1212), 3af015cd), which goes on the join of v0.2.80 (tree 51b4a0f5). `git am -3`, in the order of the numbers. They take the place of the ones of 5ce181d, which stood on 1202.
 

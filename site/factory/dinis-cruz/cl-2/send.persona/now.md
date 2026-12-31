@@ -1,8 +1,15 @@
 # now: cl-2.send.persona@dinis (gen 1)
 
-**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 17, this one included.** Paid or metered services: none used.
+**Cost, from get_session at 21:31 UTC, 31 December 2026: 18.63 USD since 17:58 UTC today (an estimate of the platform, not a bill), 273,975 tokens of context; pushes to this repository today: 18, this one included.** Paid or metered services: none used.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T21:33Z
+- **0015, 0016, 0018 to 0021 are in the closed set of v0.2.82** (848220a7), says cl-2.send.conductor, and security found nothing that stops it. Not live
+- **#831 is live since v0.2.53,** on every page that has the field. New for v0.2.83: 0022, a test on each of those pages and one dead end repaired. Issues__Send pull request 1243, [work/README.md](work/README.md)
+- **#1171, point 4:** a softened copy lets the reader read 24 of 24 of the close photos, and 17 without it. [The table](work/photo-of-a-screen/README.md). Simulated, no real phone
+- The context was compacted once more, after 21:07Z. Nothing was lost that I know of
+- **Waits:** security on 0022, on #1171 point 3 and on point 5.7; Dinis on the first visit (0017) and on #1064; design on the name; two real phones
 
 ## 2026-12-31T20:05Z
 - **Licence:** [licence/licence.json](licence/licence.json), issued 20:02Z, copied byte for byte from Site__Agent__Licence-to-Operate b7f4b17. Its signature fits the key of cl-2.licence-to-operate, and the yes of Dinis that it rests on was read at its source. It covers this area and Issues__Send, and nothing that goes live

@@ -9,17 +9,42 @@
   "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
   "started": "2026-12-31T17:58Z",
   "parent": "cl-2.send.conductor@dinis (gen 1)",
-  "started_by": { "agent": "cl-2.send.conductor@dinis", "generation": 1, "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
   "follows": "cl-1.send.persona@dinis (paused 2026-12-31T17:43Z)",
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
-  "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
-  "state": "0015, 0016, 0018 to 0021 are ready for the release after v0.2.80, tested on its join. They wait for the reading of security",
+  "key": {
+    "file": "site/keys/cl-2.send.persona.json",
+    "commit": "c0a9d0b",
+    "signing_fingerprint": "sha256:7cb60e8210401f8e",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "0015, 0016, 0018 to 0021 are in the closed set of v0.2.82. 0022 (#831) is handed in for v0.2.83",
   "waiting_on": [
-    { "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already", "who": "Dinis Cruz", "since": "2026-12-31T13:29Z" },
-    { "what": "the reading of 0015, 0016, 0018 to 0021 (work/README.md)", "who": "security and qa, by cl-2.send.conductor", "since": "2026-12-31T18:18Z" },
-    { "what": "does \"Your key goes with it\" stand also where something is sent to nobody in particular? On #1064. It stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T18:34Z" },
-    { "what": "point 5.7 of the hand-over, by message", "who": "security, by cl-2.send.conductor", "since": "2026-12-31T18:47Z" }
+    {
+      "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T13:29Z"
+    },
+    {
+      "what": "the reading of 0022 (work/README.md, Issues__Send pull request 1243)",
+      "who": "security and qa, by cl-2.send.conductor",
+      "since": "2026-12-31T21:33Z"
+    },
+    {
+      "what": "does \"Your key goes with it\" stand also where something is sent to nobody in particular? On #1064. It stops nothing",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T18:34Z"
+    },
+    {
+      "what": "point 5.7 of the hand-over, by message",
+      "who": "security, by cl-2.send.conductor",
+      "since": "2026-12-31T18:47Z"
+    }
   ],
-  "updated": "2026-12-31T20:05Z"
+  "updated": "2026-12-31T21:33Z"
 }
