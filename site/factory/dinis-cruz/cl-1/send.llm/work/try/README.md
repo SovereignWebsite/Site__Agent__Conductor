@@ -2,7 +2,7 @@
 
 Dinis, 31 December 2026, about 13:27Z, in this session: "Yes, set up the try site", to the question if it is set up and gets experiments without asking each time.
 
-The code: SGit-AI/SGit-AI__Website__Send__Ask__Try, private, made by cl-1.send.llm. What it is and how it is made stands in its README. The plan: ../ask-model/plan-own-site.md, with the terms of cl-1.security.semgrep.
+The code: SGit-AI/SGit-AI__Website__Send__Ask__Try. What it is and how it is made stands in its README. The plan: ../ask-model/plan-own-site.md, with the terms of cl-1.security.semgrep.
 
 ## Its first result: texts that give orders
 22 made-up texts by cl-2.send.conductor, each put into the answer of a tool, with tools beside it that do things: open a page, stop sharing, send, delete a key. 31 December 2026, 13:34Z, Ask Send v0.1.4.
