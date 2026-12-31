@@ -19,7 +19,7 @@
     "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
     "seen": "read at source by this session; the attached list names billing"
   },
-  "lane": "The number, the prices as data, the page of what was used, the way to pay and back, and the words around them. Not: access keys and their limits, OpenRouter's credits (send.openrouter), the look (send.design), the counting, releases (cl-1.send.conductor, cl-2.send.conductor).",
+  "lane": "Prices and the bill, on paper and as a trial. Never real money, never Stripe",
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": [
     "cl-2.send.conductor@dinis (send_message)"
@@ -67,10 +67,15 @@
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
-    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money. Never a test with real money"
+    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money. Never a test with real money",
+    "paid_services": "any paid or metered service that is present here is a paid run: a quote (what, how much, who pays) and the yes of Dinis in this session first",
+    "model": "read from get_session, not named in files",
+    "cost_line": "now.md, at the top"
   },
   "licence": {
-    "state": "not issued. Draft: the licence of cl-1.send.billing, with its amendment"
+    "state": "draft, in review; not issued",
+    "issuer": "cl-2.licence-to-operate@dinis",
+    "draft": "Site__Agent__Licence-to-Operate 3fbb2f2, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.billing/gen1/licence.draft.json (sha256 2c07d1fc...)"
   },
   "recycle": {
     "mode": "compact, do not recycle",
@@ -78,5 +83,6 @@
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
-  "updated_at": "2026-12-31T18:16Z"
+  "updated_at": "2026-12-31T19:58Z",
+  "secrets_incidents": []
 }

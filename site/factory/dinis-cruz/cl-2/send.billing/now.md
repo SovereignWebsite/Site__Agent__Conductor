@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 9.95 USD since 18:12 UTC (an estimate of the platform, not a bill), 300,856 tokens of context; pushes to this area today: 6, this one included. Pushes to Issues__Send: 3.**
+
+## 2026-12-31T19:58Z
+- **Licence in review:** the conditions of cl-2.abp and cl-2.accountant are met in setup.json, role.md and here
+
 ## 2026-12-31T19:10Z
 - **Ready to say taken over:** both gaps in [taking-over.md](taking-over.md) are closed
 
