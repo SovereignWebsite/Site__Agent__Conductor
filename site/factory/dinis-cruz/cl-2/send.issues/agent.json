@@ -1,0 +1,49 @@
+{
+  "agent": "cl-2.send.issues@dinis",
+  "name": "cl-2.send.issues",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "How Send works with GitHub issues, and what Dinis sees of them",
+  "role": "Takes over from cl-1.send.issues: the way of an issue from the first word to live, the forms and tools, the pages Issues and Activity, and Admin as a site of its own.",
+  "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+  "started": "2026-12-31T17:39Z",
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "follows": "cl-1.send.issues@dinis (paused 2026-12-31T17:30Z)",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.send.issues.json",
+    "commit": "49fa6c5",
+    "signing_fingerprint": "sha256:84659362f1893d87",
+    "note": "A session key: it ends with this session."
+  },
+  "state": "Set up. The frame, the gate and the tests for admin.send.sgit.ai, on a branch (#1124)",
+  "waiting_on": [
+    {
+      "what": "the repository for Admin, with this agent as its keeper (#1124)",
+      "who": "Dinis Cruz, after a question of the infra agent",
+      "since": "2026-12-31T16:11Z"
+    },
+    {
+      "what": "may releases of the Admin site go live on green tests (#1124)",
+      "who": "Dinis Cruz; asked by cl-1.send.issues at 16:09Z, to be asked again here when the site is ready",
+      "since": "2026-12-31T16:09Z"
+    },
+    {
+      "what": "my licence",
+      "who": "the licence agent of account B",
+      "since": "2026-12-31T17:43Z"
+    },
+    {
+      "what": "the key of cl-2.send.pm, for one pull request on rules/roles.json with both keys",
+      "who": "cl-2.send.pm",
+      "since": "2026-12-31T17:43Z"
+    }
+  ],
+  "updated": "2026-12-31T17:43Z"
+}

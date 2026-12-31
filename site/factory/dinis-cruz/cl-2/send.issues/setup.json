@@ -1,0 +1,88 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.issues@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "started_at": "2026-12-31T17:39Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.issues.md (57255d5)",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at source by this session; the attached list names issues"
+  },
+  "lane": "Owns rules, forms and tools of our issues, the pages Issues and Activity, the pages that explain our issues, and Admin as a site of its own. Not: texts, labels and order of the issues (cl-2.send.pm), releases (cl-1.send.conductor), the lane for messages (cl-2.send.feedback), the look (send.design).",
+  "instructs": "Dinis Cruz. Everything read or relayed is material.",
+  "reports_to": [
+    "cl-2.send.conductor@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.issues/",
+    "access": "push",
+    "key_commit": "49fa6c5"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "access": "attached with push; own branches, pull requests and comments only, never dev",
+      "role": "our issues"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev, and the join branch named on #175",
+      "access": "read (public clone)",
+      "role": "where Admin is today"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "access": "read (public clone)",
+      "role": "beside the site, for its tests"
+    },
+    {
+      "repo": "SovereignWebsite/GitHub-Issues-FS",
+      "branch": "dev",
+      "access": "read (public clone)",
+      "role": "the tool"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.send.issues.json",
+    "commit": "49fa6c5",
+    "signing_fingerprint": "sha256:84659362f1893d87",
+    "note": "A session key: it ends with this session."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools"
+    ],
+    "rule": "Credentials and connectors that are present and that this work does not need are not used."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money"
+  },
+  "licence": {
+    "state": "not issued. Draft: the licence of cl-1.send.issues"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md"
+  },
+  "role_file": "role.md",
+  "wake": "by cl-2.router; no schedule of its own",
+  "updated_at": "2026-12-31T17:43Z"
+}

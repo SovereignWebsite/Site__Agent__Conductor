@@ -66,6 +66,12 @@
           "path": "/factory/dinis-cruz/cl-2/send.conductor/agent.json"
         },
         {
+          "agent": "cl-2.send.issues@dinis",
+          "account": "cl-2",
+          "project": "SG/Send: GitHub issues, and Admin as a site of its own",
+          "path": "/factory/dinis-cruz/cl-2/send.issues/agent.json"
+        },
+        {
           "agent": "cl-2.skills.conductor@dinis",
           "account": "cl-2",
           "project": "Skills (skills.sovereignweb.site): account B's seat",
