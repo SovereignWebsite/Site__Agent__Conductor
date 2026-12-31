@@ -10,7 +10,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.pm | [session](https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu) | 31 Dec 17:39 | Programme-Manager 8adef84c, looked at | | after its first good pass |
 | cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | waits: two vault keys have to be sealed to it (its check: 8902c247) |
 | cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | yes, b.maestro point 67; only the release of the recorder v0.2.3 stays with cl-1 |
-| cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | ready: 8b1e91ae; "Give somebody a key" stays with cl-1 |
+| cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | yes, b.maestro point 68; only the release of "Give somebody a key" stays with cl-1 |
 | cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | |
 
 **Still to start,** each only when cl-1 writes that its predecessor has paused with a debrief: drive, design, billing, llm, persona, dev-ops. Then dev and qa, after the last release from account A. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
