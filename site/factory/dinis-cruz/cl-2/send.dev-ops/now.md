@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost (get_session, 19:57Z on 31 December 2026): 13.89 USD, which it calls an estimate and not a bill; 335,511 of 400,000 tokens in the context. Pushes today: 12 (11 here with this one, 1 in Issues__Send). Paid tools: none. Sessions started: none.
+Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T22:42Z
+- **#535, how Send is tested:** a run here now has the letters, zone and language of GitHub, reaches no other site, and lists every red line at its end. Two red tests of today that our machines did not show come here too. All 219 parts run with it now: 151 done, none red. The patch comes after that
+- **The scan of v0.2.83:** the scanner reads the test of the lane now, pull request 1264 of Issues__Send. cl-2.send.drive has it in the set. Security has to scan once more
+- **The context was compacted** at about 21:10Z
+- **Next:** hand in #535; then the look at v0.2.80 when it is live
 
 ## 2026-12-31T20:05Z
 - **Licensed:** [licence/licence.json](licence/licence.json), checked at the source: the signature of the one who issued it, my key and session, the ledger, and the yes of Dinis it rests on. All four reviews passed
