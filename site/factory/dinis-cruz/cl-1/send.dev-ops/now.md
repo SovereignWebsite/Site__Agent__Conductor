@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:58Z
+- **0085:** feedback_page was stopped at 180 seconds in the full run of v0.2.74. It did not hang: it has 20 tests now, and the list still said 7 seconds.
+
 ## 2026-12-31T12:55Z
 - **0084:** the gate says when a frame is frozen too early. **0083** is taken back, not needed.
 

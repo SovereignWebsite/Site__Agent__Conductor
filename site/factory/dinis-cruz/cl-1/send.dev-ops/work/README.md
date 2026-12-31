@@ -347,6 +347,10 @@ A part of the tests that holds more than 3 GB of memory in its node processes is
 
 The gate is red when website/frames/ holds the version of tools/version.json. The gate and the test of it are green. 0083 (the build of a copy) is taken back: the folder that was too early is gone in a4182f61.
 
+`0085-The-list-says-how-long-the-part-feedback_page-takes-.patch`, for v0.2.74, on send-274-join a4182f61. sha256 53ab460fe8ad5db2bfb16fac2386c18ffd355a37635f335d9587943855f70542
+
+One number in tests/parts.json: feedback_page takes 170 seconds, and not 7. The limit of a part is five times that number, and at least 180 seconds, so with 20 tests it was stopped at 180 (run 52965830034). No other part is above three quarters of its limit, in three runs at GitHub.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
