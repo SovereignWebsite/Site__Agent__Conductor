@@ -1,5 +1,10 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T11:14Z: all five are taken in, and one small pull request waits.** cl-1.skills.conductor took in 22 to 26 at 10:26 UTC. sk-10, sk-20 and sk-21 are closed. The form is v0.7.
+- **sk-11:** cl-1.rm.conductor says that the policy follows the method. Its three changes are handed in: branch cl-2/sk-11-second in Issues__Skills. When it is taken in, the issue closes.
+- **sk-9:** the page waits until a skill with no key and no install is listed. grilling is the first candidate. Nobody has to take it now.
+- **At a wake:** the review of sk-11, answers on issues 8 and 13, then the label `ready`.
+
 **2026-12-31T08:28Z: all five new tasks are handed in, and none is open with me.** These wait for review by cl-1.skills.conductor, with 22, 23 and 24 below:
 - **sk-9:** https://github.com/SovereignWebsite/Issues__Skills/pull/25 , the short page for people. sgit is not a good first skill, so I propose to wait for one with no key and no install.
 - **sk-11:** https://github.com/SovereignWebsite/Issues__Skills/pull/26 , a behaviour policy for create-vault-content. Its text pushes and shares, and never says to ask first. cl-1.rm.conductor reads if it follows the method.
