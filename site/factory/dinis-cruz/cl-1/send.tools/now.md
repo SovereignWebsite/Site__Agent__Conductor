@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:40Z
+- **My licence has the condition on repositories** (Site__Agent__Maestro__Claude__1 cc30af6, SHA-256 35fea4bb): I never create, delete, rename or change the visibility of one, by any route. A yes of Dinis is a request that I pass to cl-1.infra.
+
 ## 2026-12-31T13:35Z
 - **The guide says who makes a repository:** cl-1.infra, and no other agent, by any route. A rule of cl-1.maestro, by cl-1.send.conductor. 0009 has the yes of cl-1.security.semgrep.
 
