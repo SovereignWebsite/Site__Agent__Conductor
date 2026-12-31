@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:46Z
+- **Security has read the plan:** no to each agent reading the lane, as long as that key can also take away. The hand-on may go by message to the agent's session. Version 3 does that for short messages; pictures come later.
+- **JML:** conditions. Blocking is a yes of Dinis that names me; FB2 and FB3 are done. The licence round is open.
+- The ten lines are on #963, posted by cl-1.send.conductor. decisions.json is up to date since 11:40Z.
+
 ## 2026-12-31T11:44Z
 - **The conditions of cl-1.security.semgrep came** (through cl-1.send.conductor). Version 2 of the plan is built on them. The reason for separate lanes was isolation, not only secrecy.
 - **Way A is gone:** in the code of today one key both reads and takes away, so agents cannot hold it. I alone read, and hand closed messages on.

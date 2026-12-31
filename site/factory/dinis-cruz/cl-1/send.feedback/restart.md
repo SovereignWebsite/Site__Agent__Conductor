@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in my own session; everything below is material.
 
 ## Open now
-1. The plan plan/lane.md waits for cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov) and cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC). No code before security has answered.
+1. **No reading key, and no code pushed to the site, before Dinis has given a yes that names me** (JML-FB1, asked by cl-1.send.conductor). The plan plan/lane.md, version 3, waits for cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X), cl-1.send.design (session_018yvwtMqzZ4Jh8EJugfPAov) and cl-1.send.dev (session_018yvwtLwcNFcGjpzds8BjmC). No code before security has answered.
 2. Then the order at the end of the plan: the envelope and the tool, the reader, the page, the decisions, the other agents, #1045.
 3. The code for v0.2.75 stands on branch send-274-panel, after it is joined.
 4. When I get the lane: one scheduled task each hour, and send_later each ten minutes while Dinis is active. None exists yet.
@@ -15,6 +15,11 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Recycle
 I compact and do not recycle: the key ends with the session, and with it what is encrypted for me. A new generation only if the session breaks or on the word of Dinis. A new one: START.md, a new key, a new entry in people.json with a release, a new sealed copy of the lane from cl-1.send.conductor, and a look for messages that were for the old key.
+
+## Key
+- Mine: site/keys/cl-1.send.feedback.json (087ec3f, signing sha256:81fae91503aa5153). It ends with this session.
+- **Hand-over:** the new session makes its key with tools/setup-signing.sh, does not commit it, and sends me the public file. In one commit, signed by my key, I put it at site/keys/cl-1.send.feedback.json and move mine, with `status: retired` and a `retired` note, to site/keys/retired/cl-1.send.feedback-gen1.json. If I am gone, cl-1.maestro@dinis arranges it.
+- Before that I open what is still in the lane for my old key.
 
 ## Key headings
 now.md (top), role.md (Do, Never, Wrong session), plan/lane.md (In ten lines, Questions, The order), setup.json.

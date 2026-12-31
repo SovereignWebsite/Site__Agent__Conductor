@@ -28,7 +28,6 @@
     "cl-1.send.conductor@dinis (send_message)"
   ],
   "environment": {
-    "id": "env_01F2eAxaGUwdBEcaY4akmuF1",
     "network": "as the environment is set; not changed by this session"
   },
   "home_repository": {
@@ -44,13 +43,17 @@
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "role": "the site",
       "access": "read (public clone)",
-      "push_needed": "not now: patches. A push needs the yes of Dinis that names this agent"
+      "push_needed": "not now: patches. A push needs the yes of Dinis that names this agent",
+      "branch": "dev",
+      "checked": "b9685f7"
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
       "role": "#1045, #963, #654, #848, #1040, #228",
       "access": "read (public clone; comments on the public pages)",
-      "push_needed": "to comment and to hand in work: asked of the conductor"
+      "push_needed": "to comment and to hand in work: asked of the conductor",
+      "branch": "dev",
+      "checked": "efe68c7"
     }
   ],
   "key": {
@@ -66,14 +69,7 @@
       "claude-code-remote tools (session, messages, add_repo)"
     ],
     "asked_for": [],
-    "present_not_used": [
-      "the services that the network proxy signs in to: api.mistral.ai, dev.send.sgraph.ai",
-      "Google Drive connector",
-      "Claude Docs connector",
-      "Claude artifacts connector",
-      "Higgsfield connector"
-    ],
-    "rule": "by name only; never printed or in Git; any use needs the yes of Dinis in this session"
+    "rule": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -91,11 +87,14 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "asked"
+    "state": "round open (97b81ab)"
   },
   "wake": "on messages and on the word of Dinis. Planned, and not made yet: one scheduled task each hour, and send_later each ten minutes while Dinis is active; both start when this agent may look into the lane",
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "secrets_incidents": [],
-  "updated_at": "2026-12-31T11:43Z"
+  "updated_at": "2026-12-31T11:46Z",
+  "reviews": {
+    "jml": "conditions at 4c9eb10 (Site__Agent__JML b585403): FB1 open, blocking, a yes of Dinis that names this agent and its lane; FB2 and FB3 done in the commit of this line"
+  }
 }
