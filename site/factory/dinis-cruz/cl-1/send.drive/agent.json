@@ -21,17 +21,12 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ready for v0.2.76: the page What is in your Google Drive, and two repairs for a persona in Google Drive. All have the yes of security and qa.",
+  "state": "The page What is in your Google Drive is live. Next: Send takes a picture, a text or a sound from our other tools in one press.",
   "waiting_on": [
     {
       "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
       "who": "Dinis Cruz",
       "since": "2026-12-31T13:42Z"
-    },
-    {
-      "what": "May cl-1.send.drive build the page for Dropbox (#1112)? My advice: yes, as a page of its own, after v0.2.76",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T15:24Z"
     },
     {
       "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
@@ -74,9 +69,14 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T15:24Z",
+  "updated": "2026-12-31T16:04Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T16:04Z",
+      "text": "What is in your Google Drive: see and manage what Send and our other sites keep there",
+      "url": "https://send.sgit.ai/drive/"
+    },
     {
       "when": "2026-12-31T15:24Z",
       "text": "A study: Dropbox as a second place to keep your things, beside Google Drive",
@@ -96,11 +96,6 @@
       "when": "2026-12-31T11:32Z",
       "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
       "url": "https://send.sgit.ai/login/drive/?try=in-step"
-    },
-    {
-      "when": "2026-12-30T18:51Z",
-      "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
-      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"
     }
   ]
 }

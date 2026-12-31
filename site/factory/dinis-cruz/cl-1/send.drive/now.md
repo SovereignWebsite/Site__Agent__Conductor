@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T16:04Z
+- **v0.2.76 is live,** with /drive/. Seen live at 390 pixels, in English and Portuguese, not signed in.
+- **For v0.2.77:** send-277-key-in-2 5ffe031b first, then send-277-whole with completeKeys(). Not in public words before they are live.
+- **Dropbox (#1112):** Dinis, 16:01:10 UTC, event 19c087bb-04e8-8dc0-a0f9-7547e9d9196e: a platform of its own first, by another account; then I test it together with Send. Handed over: https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258991470
+- **Next:** /take/ for a picture, a text and a sound (security reads the plan first); then #508, whether Google Drive fits behind the old virtual file system, and the Google rows of #1120.
+
 ## 2026-12-31T15:24Z
 - **#1112, Dropbox:** the study is on the issue (https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258027394). Dropbox is outside my licence: no page and no code before the word of Dinis and an amendment.
 - **v0.2.76 is closed at d5b7696b,** and holds 729aaad2 (told by cl-1.send.conductor, 15:21 UTC).
