@@ -7,6 +7,10 @@
  "project": "RiskMandate",
  "role": "Account B's conductor for RiskMandate since 31 December 2026: leads the cell and its four agents, and puts releases of riskmandate.ai live once licensed. Before that, a second reader.",
  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "parent": {
+  "agent": "b.maestro@dinis (gen 14)",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+ },
  "started": "2026-12-29T23:59Z",
  "started_by": {
   "agent": "b.maestro gen 14",
@@ -63,6 +67,6 @@
   "cl-2.rm.vault@dinis",
   "cl-2.rm.evidence@dinis"
  ],
- "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
- "updated": "2026-12-31T15:13Z"
+ "wake": "cl-2.router every hour until 2027-01-03T09:00Z, then every two hours. Work goes on between wakes while there are tasks. No scheduled task of its own.",
+ "updated": "2026-12-31T15:18Z"
 }

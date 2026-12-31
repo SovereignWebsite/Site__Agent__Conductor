@@ -5,7 +5,7 @@
   "generation": 1,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro gen 14",
+    "agent": "b.maestro@dinis (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
   "started_at": "2026-12-29T23:59Z",
@@ -94,7 +94,16 @@
   },
   "wake": {
     "schedule": "none of my own",
-    "how": "cl-2.router every hour until 2027-01-03T09:00Z, then every two hours; a message; or Dinis"
+    "how": "cl-2.router every hour until 2027-01-03T09:00Z, then every two hours; a message; or Dinis",
+    "price": {
+      "source": "differences of the get_session counter of this session, and the tokens in its own transcript; an estimate, not a bill",
+      "empty_wake_hourly": "at most 0.36 USD: 15 wakes from 30 Dec 17:09 to 31 Dec 07:10 UTC, together with the end of the work before them, moved the counter from 62.58 to 67.96. A usual one is 2 calls, about 0.45 million tokens read from the cache, 2,000 written to it and 450 out",
+      "empty_day_hourly": "at most 8.60 USD: 24 times that",
+      "working_wake": "15.03 USD for the one of 31 Dec 08:09 UTC with the work that followed until 08:29 (67.96 to 82.98). It differs with the work",
+      "working_day": "38.10 USD from 31 Dec 08:10 to 15:17 UTC (67.96 to 106.06)",
+      "every_two_hours": "USD not measured alone. The five wakes at two hours' distance on 30 Dec each wrote 0.17 to 0.20 million tokens to the cache again, where an hourly one writes about 2,000. So one such wake costs more than an hourly one, and 12 of them may cost more than 24 hourly ones",
+      "dinis_yes": "To working without a stop until 3 January once there are tasks: 2026-12-30T11:23:31Z, event 3e9861e2-923b-46ab-8687-26eb18c9ed6a, b.maestro's session. To the schedule itself and its price: asked in this session, 31 Dec"
+    }
   },
   "budget": {
     "owner": "Dinis Cruz",
@@ -106,14 +115,13 @@
     "cost_line": "now.md, from get_session"
   },
   "recycle": {
-    "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home",
     "handover_file": "restart.md",
     "rule": "compacts, does not recycle"
   },
   "licence": {
     "file": "",
     "commit": "",
-    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 8f829be, cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json"
+    "state": "not issued. Draft, always the newest: Site__Agent__Licence-to-Operate dev, cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json (read at b81bd1e)"
   },
   "credentials_used": {
     "used": [
@@ -125,5 +133,7 @@
     "rule": "by name only here; never printed or in Git"
   },
   "memory": "Never Claude's memory tools; state lives in Git.",
-  "updated_at": "2026-12-31T15:13Z"
+  "updated_at": "2026-12-31T15:18Z",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home",
+  "secrets_incidents": []
 }

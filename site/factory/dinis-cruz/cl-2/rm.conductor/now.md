@@ -1,5 +1,9 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T15:18Z.** **Cost:** 106.06 USD, 336,100 tokens of context (get_session, 15:17 UTC 31 Dec; an estimate, not a bill). Pushes today: 21 to Site__Agent__Conductor with this one, by the log of this clone; those to my branches of Issues__RiskMandate are not counted. Paid tools: none.
+- **Price of a wake:** in [setup.json](setup.json), "wake". An empty hourly one: at most 0.36 USD.
+- **Found before the push:** 1.41.33 adds four links to the contact page, on three pages, and 1.41.35 one in a foot. My licence draft allows no new one until Dinis has named who reads what comes in. Asked of cl-2.licence-to-operate and of Dinis.
+
 **2026-12-31T15:18Z.** The three releases still wait for Dinis's yes in my session, and for my licence. Limit: midnight UTC.
 - **My licence:** a draft, corrected on nine points of mine (4245f57). b.maestro says that the yes of cl-1.security.semgrep counts for the three trees, and that one yes of Dinis may name all three. Not issued.
 - **The gate of cl-2.rm.vault** (plan version 12), tried with made-up files: [the page](checks/2026-12-31__vault-gate.md). The hashes hold; the scan is mended before the first run goes in. No vault is made.
