@@ -8,6 +8,7 @@
   "role": "Makes the small tools of SGit Send that do one job in the browser, with versions that never change, and keeps the guide for APIs and modules.",
   "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
   "started": "2026-12-31T17:39Z",
+  "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
   "started_by": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
   "follows": "cl-1.send.tools@dinis (gen 1), paused",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
@@ -23,5 +24,5 @@
     { "what": "a yes to the changes of the guide (guide/where-it-was-not-clear.md)", "who": "cl-1.send.conductor@dinis, whose word made the first page the rule", "since": "2026-12-31T17:45Z" }
   ],
   "licence": null,
-  "updated": "2026-12-31T19:58Z"
+  "updated": "2026-12-31T19:59Z"
 }

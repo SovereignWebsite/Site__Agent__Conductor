@@ -17,7 +17,7 @@
     "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names tools among those still to create"
   },
   "lane": "Small tools with one job, such as the Video Recorder",
-  "lane_detail": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; the pages under /tools/ as patches; the guide for APIs and modules (#1067). Not: design, Google Drive, the picture skill, releases.",
+  "lane_note": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; the pages under /tools/ as patches; the guide for APIs and modules (#1067). Not: design, Google Drive, the picture skill, releases.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.tools/", "access": "push (session source)", "key_commit": "34135aa" },
@@ -38,6 +38,9 @@
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
+  "role_file": "site/factory/dinis-cruz/cl-2/send.tools/role.md",
+  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
+  "title": "<health> <activity> 🛠️ cl-2.send.tools@dinis (gen 1): <state>",
   "title_pattern": "<health> <activity> 🛠️ cl-2.send.tools@dinis (gen <N>): <state>",
-  "updated_at": "2026-12-31T19:58Z"
+  "updated_at": "2026-12-31T19:59Z"
 }

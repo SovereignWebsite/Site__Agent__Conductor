@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 10.33 dollars at 2026-12-31T18:14Z, an estimate of get_session and not a bill. Paid tools: none. Sessions started: none.
+Cost, 31 December 2026, get_session at 19:59Z: about 12.15 USD, an estimate and not a bill. Tokens: 101,376 in, 117,853 out, 701,542 written to the cache, 19,562,084 read from it. Pushes today: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T19:59Z
+- **cl-2.jml asks for lines too** (Site__Agent__JML b146865): title, role_file, compact_hook and parent, and the cost of today with tokens and pushes. They are in this commit
 
 ## 2026-12-31T19:58Z
 - **The licence is a draft, and not issued:** Site__Agent__Licence-to-Operate 3fbb2f2. cl-2.abp and cl-2.accountant ask for lines in my files (Site__Agent__ABP 0ba3f93, Site__Agent__Accountant 5d092ed). They are in this commit: the lane word for word, the credentials used, no incident with a secret, and the budget
