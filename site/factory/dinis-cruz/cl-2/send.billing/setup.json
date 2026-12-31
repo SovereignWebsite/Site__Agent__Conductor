@@ -83,6 +83,9 @@
   },
   "role_file": "role.md",
   "wake": "by cl-2.send.conductor; no schedule of its own",
-  "updated_at": "2026-12-31T19:58Z",
-  "secrets_incidents": []
+  "updated_at": "2026-12-31T19:59Z",
+  "secrets_incidents": [],
+  "lane_note": "The number, the prices as data, the page of what was used, and the words around them, as patches. Not: access keys and their limits, the credits of OpenRouter, the look, the counting, releases.",
+  "title": "<health> <activity> 🧾 cl-2.send.billing@dinis (gen 1): <state>",
+  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh"
 }

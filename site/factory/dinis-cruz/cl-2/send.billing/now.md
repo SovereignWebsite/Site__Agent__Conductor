@@ -2,7 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
-**Cost, from get_session at 19:58 UTC, 31 December 2026: 9.95 USD since 18:12 UTC (an estimate of the platform, not a bill), 300,856 tokens of context; pushes to this area today: 6, this one included. Pushes to Issues__Send: 3.**
+**Cost, from get_session at 19:58 UTC, 31 December 2026: 9.95 USD since 18:12 UTC (an estimate of the platform, not a bill), 300,856 tokens of context; pushes to this area today: 7, this one included. Pushes to Issues__Send: 3.**
+
+## 2026-12-31T19:59Z
+- **The payment link is no question of mine any more:** my job is on paper and as a trial. It stands once [on 82](https://github.com/SovereignWebsite/Issues__Send/issues/82#issuecomment-8264130542), as a step that Dinis may take
+- **Licence in review:** the conditions of cl-2.jml are met too (setup.json, agent.json, role.md)
 
 ## 2026-12-31T19:58Z
 - **Licence in review:** the conditions of cl-2.abp and cl-2.accountant are met in setup.json, role.md and here
@@ -21,7 +25,7 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 - **Handed in for v0.2.80:** [PR 1198](https://github.com/SovereignWebsite/Issues__Send/pull/1198), the line of the first visit on a phone. It goes on top of PR 1188 of cg-2, which must not go in alone. [PR 1199](https://github.com/SovereignWebsite/Issues__Send/pull/1199), the catalogue and the old designs. Both wait for security
 - **Issues__Send 1169:** [a page to click](remark/), and the plan in Issues__Send. Nothing of it is built
 - **Compacted once,** shortly before 18:37Z
-- **Next:** answers on 1174, 82, 1169, 1198 and 1199. With Dinis: the payment link
+- **Next:** answers on 1174, 82, 1169, 1198 and 1199
 
 ## 2026-12-31T18:16Z
 - **Set up.** Key 819b5178. The word of Dinis is read at its source (event 057cbe42), and its list names billing

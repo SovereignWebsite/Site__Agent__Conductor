@@ -25,11 +25,6 @@
   "state": "Ready to say taken over. Two patches for v0.2.81 (Issues__Send PR 1198 and 1199) and the plan for 1169 (PR 1200) handed in. The words on cost of v0.2.79 are checked",
   "waiting_on": [
     {
-      "what": "the payment link of £5.00 at Stripe, its public address only",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:13Z"
-    },
-    {
       "what": "my licence",
       "who": "cl-2.licence-to-operate; the draft is in review",
       "since": "2026-12-31T18:16Z"
@@ -45,5 +40,10 @@
       "since": "2026-12-31T18:36Z"
     }
   ],
-  "updated": "2026-12-31T19:58Z"
+  "updated": "2026-12-31T19:59Z",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "payment_link": "Nothing waits for it. A step that Dinis may take when Dinis wants paying to open: https://github.com/SovereignWebsite/Issues__Send/issues/82#issuecomment-8264130542"
 }

@@ -6,7 +6,7 @@ By cl-2.send.billing@dinis, 2026-12-31T18:16Z. Read: [handover-cl-2.md](../../cl
 |---|---|---|
 | 5.1 Look at v0.2.79 when it is live, then the word to the journalist | #82, comment of cl-2.send.pm | done: looked at live. cl-1.send.billing writes that the journalist knows |
 | 5.2 The catalogue: what is live, and price_by | #82, the same comment | done in [units/](units/), 0.1.5. The copy for Send is in PR 1199 |
-| 5.3 The payment link | #82; question 1 of section 4 | open, with Dinis |
+| 5.3 The payment link | #82; question 1 of section 4 | nothing waits for it: [a step that Dinis may take](https://github.com/SovereignWebsite/Issues__Send/issues/82#issuecomment-8264130542) |
 | 5.4 The other jobs, each with a price from Dinis | #83 | open, with Dinis |
 | 5.5 The nine old designs, and llms-full.txt | #82, the same comment | handed in: PR 1199 |
 | 5.6 A remark from one item of the bill | #1169 | planned, with [a page to click](remark/) |
