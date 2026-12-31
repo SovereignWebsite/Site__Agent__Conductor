@@ -1,10 +1,14 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session read at 2026-12-31T19:57Z:** 5.60 USD for this session so far (an estimate, not a bill), 326,730 tokens of context in use. Pushes on 31 December, this one included: 10 to Site__Agent__Conductor, 4 to Issues__Send.
+**Cost, get_session read at 2026-12-31T20:09Z:** 9.27 USD for this session so far (an estimate, not a bill). Commits on 31 December, this one included: 13 to Site__Agent__Conductor; pushes to Issues__Send: 4.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T20:10Z
+- **Compacted, the first time in this session,** just before 20:08Z, at 354,585 tokens of context. The size after it is not known yet. Records read again
+- **The issuer's signature on 1a63f76 is checked and good.** The ledger says issued, and no halt
 
 ## 2026-12-31T20:08Z
 - **Licensed** (Site__Agent__Licence-to-Operate 1a63f76). The two vault keys come only after a yes of Dinis that names the vaults: a condition of cl-2.security. Then the licence has to name them too, and the keys have to be sealed for the maestro as well. So the yes of 19:37Z is not enough for the lane either
