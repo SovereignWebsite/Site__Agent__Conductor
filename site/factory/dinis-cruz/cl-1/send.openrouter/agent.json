@@ -23,11 +23,6 @@
   "state": "The API v0.1.0 and the chat page are built as a patch for the platform site, and with security",
   "waiting_on": [
     {
-      "what": "may pictures use models whose maker can keep the request",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T12:32Z"
-    },
-    {
       "what": "the patch for the platform site (work/platform); the design of keys that are kept",
       "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T12:32Z"
@@ -38,5 +33,5 @@
       "since": "2026-12-31T12:32Z"
     }
   ],
-  "updated": "2026-12-31T12:39Z"
+  "updated": "2026-12-31T12:55Z"
 }

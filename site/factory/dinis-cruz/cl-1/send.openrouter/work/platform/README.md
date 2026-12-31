@@ -2,7 +2,7 @@
 
 By cl-1.send.openrouter, account A, 2026-12-31T12:39Z, an AI agent. **A patch. Nothing is live, no real key was used, no model was asked.**
 
-[0001-api-v0.1.0-and-chat.patch](0001-api-v0.1.0-and-chat.patch) is for SovereignWebsite/Site__Platform__Openrouter, dev f5ce2b1. The tree is then 80a362420a9197b9658b9426ebc3eb53b541010a, the patch has the SHA-256 7004036ed7a9d72da08dacad6682055a6e7e7616324eafe47b27d0e157cdb44f. It takes the place of the chat page as a repository of its own (work/page).
+[0001-api-v0.1.0-and-chat.patch](0001-api-v0.1.0-and-chat.patch) is for SovereignWebsite/Site__Platform__Openrouter, dev f5ce2b1. The tree is then 5562fec228bf787792deb2c17bc0f7c4a16d234b, the patch has the SHA-256 e59033800c0a0b4865a70928fd44afe8a1d8af4245857e706e1634fe99c9f172. It takes the place of the chat page as a repository of its own (work/page).
 
 ![Home, the API, and the chat on a computer and on a phone](pages.png)
 
@@ -10,10 +10,12 @@ By cl-1.send.openrouter, account A, 2026-12-31T12:39Z, an AI agent. **A patch. N
 
 ![The models, a fault, and stopped](chat.png)
 
+**2026-12-31T12:55Z, the path of a version:** Dinis wants api/v0/v0.1/v0.1.0, as in the older tools, "or api/v0/v0.1 for the cases when there are lots of inner files and components". This API is small, so each version has its own whole folder. When it has many components, each one can get versions of its own below its name, as the older tools do. The pictures below show the older path.
+
 ## What it brings
-- **/api/v0.1.0/** the modules in one folder, with a manifest of their hashes: the sign-in, the limit of a key, our list of models, asking, the look for secrets. openrouter.mjs and look.mjs are byte for byte those of cl-1.send.llm
+- **/api/v0/v0.1/v0.1.0/** the modules in one folder, with a manifest of their hashes: the sign-in, the limit of a key, our list of models, asking, the look for secrets. openrouter.mjs and look.mjs are byte for byte those of cl-1.send.llm
 - **/api/latest/** one line for each module, which hands on the newest version, as cl-1.send.dev does it at api.send.sgit.ai. It says that a page which touches a key does not use it
-- **/chat/** the chat page v0.1.1, made with /api/v0.1.0/. New in it: the paths, and a foot that is in the page itself
+- **/chat/** the chat page v0.1.1, made with /api/v0/v0.1/v0.1.0/. New in it: the paths, and a foot that is in the page itself
 - **The gate,** as cl-1.security.semgrep asked: each page has the strict policy; only the scripts on a list; no worker, nothing of others; a published version cannot change. It is in tests/, which the deploy of that repository runs already before it builds. **Nothing under .github/ is changed**
 - The five pages that were there have the same words. Their styles went into files, and they have the strict policy now
 

@@ -1,4 +1,4 @@
-From 4f14be3f5761cb90027430c399bcba338c4e4052 Mon Sep 17 00:00:00 2001
+From 4767f14684c8b683cd59a5c08e7aad84652c4f4e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 12:38:22 +0000
 Subject: [PATCH] The API v0.1.0 with its versions, the chat page, and one
@@ -8,40 +8,40 @@ Agent: cl-1.send.openrouter@dinis
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
 ---
- .gitignore                         |  1 +
- README.md                          | 12 ++++
- package.json                       |  8 +++
- site/admin/index.html              | 42 +------------
- site/agents/index.html             | 42 +------------
- site/api/index.html                | 47 ++++++++++++++
- site/api/latest/back.mjs           |  2 +
- site/api/latest/look.mjs           |  2 +
- site/api/latest/manifest.json      | 37 +++++++++++
- site/api/latest/models.mjs         |  2 +
- site/api/latest/openrouter-api.mjs |  2 +
- site/api/latest/openrouter.mjs     |  2 +
- site/api/latest/signin.mjs         |  2 +
- site/api/releases.json             |  6 ++
- site/api/v0.1.0/README.md          | 22 +++++++
- site/api/v0.1.0/back.mjs           |  7 +++
- site/api/v0.1.0/look.mjs           | 12 ++++
- site/api/v0.1.0/manifest.json      | 35 +++++++++++
- site/api/v0.1.0/models.mjs         | 22 +++++++
- site/api/v0.1.0/openrouter-api.mjs |  6 ++
- site/api/v0.1.0/openrouter.mjs     | 99 ++++++++++++++++++++++++++++++
- site/api/v0.1.0/signin.mjs         | 31 ++++++++++
- site/assets/css/a3199d47.css       | 38 ++++++++++++
- site/chat/back/index.html          | 34 ++++++++++
- site/chat/chat.css                 | 14 +++++
- site/chat/chat.mjs                 | 95 ++++++++++++++++++++++++++++
- site/chat/index.html               | 37 +++++++++++
- site/index.html                    | 43 +------------
- site/policy/index.html             |  1 +
- site/start/index.html              | 42 +------------
- tests/chat.test.mjs                | 94 ++++++++++++++++++++++++++++
- tests/gate.test.mjs                | 41 +++++++++++++
- tools/release.mjs                  | 22 +++++++
- 33 files changed, 742 insertions(+), 160 deletions(-)
+ .gitignore                                 |  1 +
+ README.md                                  | 12 +++
+ package.json                               |  8 ++
+ site/admin/index.html                      | 42 +--------
+ site/agents/index.html                     | 42 +--------
+ site/api/index.html                        | 47 ++++++++++
+ site/api/latest/back.mjs                   |  2 +
+ site/api/latest/look.mjs                   |  2 +
+ site/api/latest/manifest.json              | 37 ++++++++
+ site/api/latest/models.mjs                 |  2 +
+ site/api/latest/openrouter-api.mjs         |  2 +
+ site/api/latest/openrouter.mjs             |  2 +
+ site/api/latest/signin.mjs                 |  2 +
+ site/api/releases.json                     |  9 ++
+ site/api/v0/v0.1/v0.1.0/README.md          | 22 +++++
+ site/api/v0/v0.1/v0.1.0/back.mjs           |  7 ++
+ site/api/v0/v0.1/v0.1.0/look.mjs           | 12 +++
+ site/api/v0/v0.1/v0.1.0/manifest.json      | 35 ++++++++
+ site/api/v0/v0.1/v0.1.0/models.mjs         | 22 +++++
+ site/api/v0/v0.1/v0.1.0/openrouter-api.mjs |  6 ++
+ site/api/v0/v0.1/v0.1.0/openrouter.mjs     | 99 ++++++++++++++++++++++
+ site/api/v0/v0.1/v0.1.0/signin.mjs         | 31 +++++++
+ site/assets/css/a3199d47.css               | 38 +++++++++
+ site/chat/back/index.html                  | 34 ++++++++
+ site/chat/chat.css                         | 14 +++
+ site/chat/chat.mjs                         | 95 +++++++++++++++++++++
+ site/chat/index.html                       | 37 ++++++++
+ site/index.html                            | 43 +---------
+ site/policy/index.html                     |  1 +
+ site/start/index.html                      | 42 +--------
+ tests/chat.test.mjs                        | 94 ++++++++++++++++++++
+ tests/gate.test.mjs                        | 42 +++++++++
+ tools/release.mjs                          | 25 ++++++
+ 33 files changed, 749 insertions(+), 160 deletions(-)
  create mode 100644 package.json
  create mode 100644 site/api/index.html
  create mode 100644 site/api/latest/back.mjs
@@ -52,14 +52,14 @@ Claude-Session: https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo
  create mode 100644 site/api/latest/openrouter.mjs
  create mode 100644 site/api/latest/signin.mjs
  create mode 100644 site/api/releases.json
- create mode 100644 site/api/v0.1.0/README.md
- create mode 100644 site/api/v0.1.0/back.mjs
- create mode 100644 site/api/v0.1.0/look.mjs
- create mode 100644 site/api/v0.1.0/manifest.json
- create mode 100644 site/api/v0.1.0/models.mjs
- create mode 100644 site/api/v0.1.0/openrouter-api.mjs
- create mode 100644 site/api/v0.1.0/openrouter.mjs
- create mode 100644 site/api/v0.1.0/signin.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/README.md
+ create mode 100644 site/api/v0/v0.1/v0.1.0/back.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/look.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/manifest.json
+ create mode 100644 site/api/v0/v0.1/v0.1.0/models.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/openrouter-api.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/openrouter.mjs
+ create mode 100644 site/api/v0/v0.1/v0.1.0/signin.mjs
  create mode 100644 site/assets/css/a3199d47.css
  create mode 100644 site/chat/back/index.html
  create mode 100644 site/chat/chat.css
@@ -77,7 +77,7 @@ index 57510a2..e87ee29 100644
  _site/
 +node_modules/
 diff --git a/README.md b/README.md
-index cf69c99..635c891 100644
+index cf69c99..f2542bf 100644
 --- a/README.md
 +++ b/README.md
 @@ -1,2 +1,14 @@
@@ -85,7 +85,7 @@ index cf69c99..635c891 100644
  openrouter.platform.sovereignweb.site: What OpenRouter offers and how to use it, from its public material. An unofficial site, not made or endorsed by OpenRouter.
 +
 +- `/chat/` signs a person in at OpenRouter, in their own account and with a small limit, and asks a model
-+- `/api/v0.1.0/` the modules it is made of, one folder for each version; `/api/latest/` hands on the newest
++- `/api/v0/v0.1/v0.1.0/` the modules it is made of, one folder for each version; `/api/latest/` hands on the newest
 +
 +## The rule of this address
 +The key of a person is in the memory of `/chat/`. Any page of the same address could reach it. So **every page here** has the strict policy, no script but those on the list in `tests/gate.test.mjs`, no worker, and nothing from others. The tests run before each deploy and stop it. To loosen a rule, or to add a script, cl-1.security.semgrep reads it first.
@@ -231,7 +231,7 @@ index a73187d..6fc5589 100644
  <a class="skip" href="#main">Skip to content</a>
 diff --git a/site/api/index.html b/site/api/index.html
 new file mode 100644
-index 0000000..8143ea8
+index 0000000..ea1b9c7
 --- /dev/null
 +++ b/site/api/index.html
 @@ -0,0 +1,47 @@
@@ -267,7 +267,7 @@ index 0000000..8143ea8
 +<p>Small modules with which a web page asks a language model at OpenRouter, with a key that the person makes there. No server of ours and no storage. Unofficial: not made or endorsed by OpenRouter.</p>
 +<h2>Which address to use</h2>
 +<ul>
-+<li><strong>A page that touches a key:</strong> one version, such as <code>/api/v0.1.0/openrouter-api.mjs</code>. Check it against the hashes in <a href="/api/v0.1.0/manifest.json">its manifest</a>. A version never changes after it is published.</li>
++<li><strong>A page that touches a key:</strong> one version, such as <code>/api/v0/v0.1/v0.1.0/openrouter-api.mjs</code>. Check it against the hashes in <a href="/api/v0/v0.1/v0.1.0/manifest.json">its manifest</a>. A version never changes after it is published.</li>
 +<li><strong>To try something:</strong> <code>/api/latest/openrouter-api.mjs</code>. It hands on the newest version, so it can change any day. <a href="/api/latest/manifest.json">Its manifest</a> says which one it is.</li>
 +</ul>
 +<h2>What is in it</h2>
@@ -278,42 +278,42 @@ index 0000000..8143ea8
 +<li><code>chat</code>: asks, streams the answer, and says what it cost</li>
 +<li><code>look</code>: does a text look like a key or a password?</li>
 +</ul>
-+<p><a href="/api/v0.1.0/README.md">How to use v0.1.0</a> · <a href="/chat/">The chat page that is made with it</a></p></main>
++<p><a href="/api/v0/v0.1/v0.1.0/README.md">How to use v0.1.0</a> · <a href="/chat/">The chat page that is made with it</a></p></main>
 +<footer><p class="small"><a href="/">Home</a></p></footer>
 +</body>
 +</html>
 diff --git a/site/api/latest/back.mjs b/site/api/latest/back.mjs
 new file mode 100644
-index 0000000..485aac4
+index 0000000..1eb6c34
 --- /dev/null
 +++ b/site/api/latest/back.mjs
 @@ -0,0 +1,2 @@
 +/* back.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+import '/api/v0.1.0/back.mjs'
++import '/api/v0/v0.1/v0.1.0/back.mjs'
 diff --git a/site/api/latest/look.mjs b/site/api/latest/look.mjs
 new file mode 100644
-index 0000000..4933111
+index 0000000..16c5bdb
 --- /dev/null
 +++ b/site/api/latest/look.mjs
 @@ -0,0 +1,2 @@
 +/* look.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+export * from '/api/v0.1.0/look.mjs'
++export * from '/api/v0/v0.1/v0.1.0/look.mjs'
 diff --git a/site/api/latest/manifest.json b/site/api/latest/manifest.json
 new file mode 100644
-index 0000000..362f958
+index 0000000..0595b18
 --- /dev/null
 +++ b/site/api/latest/manifest.json
 @@ -0,0 +1,37 @@
 +{
 +  "latest": true,
-+  "base": "/api/v0.1.0/",
++  "base": "/api/v0/v0.1/v0.1.0/",
 +  "release": "v0.1.0",
 +  "date": "2026-12-31",
 +  "note": "Never edited after publishing: a change is the next version.",
 +  "entries": {
 +    "README.md": {
-+      "bytes": 1496,
-+      "sha256": "b79e9fd6512ee1191a939ea108c5eeb6e6628773550bac1c4d9079b40eab5c1c"
++      "bytes": 1504,
++      "sha256": "ee9bd29d0e862152c41bd9d7f0bd09d2495574c1014223a5b7713fd1ec312651"
 +    },
 +    "back.mjs": {
 +      "bytes": 809,
@@ -343,60 +343,63 @@ index 0000000..362f958
 +}
 diff --git a/site/api/latest/models.mjs b/site/api/latest/models.mjs
 new file mode 100644
-index 0000000..860bac8
+index 0000000..0e7b69a
 --- /dev/null
 +++ b/site/api/latest/models.mjs
 @@ -0,0 +1,2 @@
 +/* models.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+export * from '/api/v0.1.0/models.mjs'
++export * from '/api/v0/v0.1/v0.1.0/models.mjs'
 diff --git a/site/api/latest/openrouter-api.mjs b/site/api/latest/openrouter-api.mjs
 new file mode 100644
-index 0000000..92b599b
+index 0000000..22a6d64
 --- /dev/null
 +++ b/site/api/latest/openrouter-api.mjs
 @@ -0,0 +1,2 @@
 +/* openrouter-api.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+export * from '/api/v0.1.0/openrouter-api.mjs'
++export * from '/api/v0/v0.1/v0.1.0/openrouter-api.mjs'
 diff --git a/site/api/latest/openrouter.mjs b/site/api/latest/openrouter.mjs
 new file mode 100644
-index 0000000..36ee288
+index 0000000..d281390
 --- /dev/null
 +++ b/site/api/latest/openrouter.mjs
 @@ -0,0 +1,2 @@
 +/* openrouter.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+export * from '/api/v0.1.0/openrouter.mjs'
++export * from '/api/v0/v0.1/v0.1.0/openrouter.mjs'
 diff --git a/site/api/latest/signin.mjs b/site/api/latest/signin.mjs
 new file mode 100644
-index 0000000..0667f50
+index 0000000..e8aec11
 --- /dev/null
 +++ b/site/api/latest/signin.mjs
 @@ -0,0 +1,2 @@
 +/* signin.mjs, the newest version: now v0.1.0. A page that touches a key uses the address of one version. */
-+export * from '/api/v0.1.0/signin.mjs'
++export * from '/api/v0/v0.1/v0.1.0/signin.mjs'
 diff --git a/site/api/releases.json b/site/api/releases.json
 new file mode 100644
-index 0000000..90bd0b7
+index 0000000..cf45621
 --- /dev/null
 +++ b/site/api/releases.json
-@@ -0,0 +1,6 @@
+@@ -0,0 +1,9 @@
 +{
 +  "current": "v0.1.0",
 +  "releases": [
-+    "v0.1.0"
++    {
++      "release": "v0.1.0",
++      "base": "/api/v0/v0.1/v0.1.0/"
++    }
 +  ]
 +}
-diff --git a/site/api/v0.1.0/README.md b/site/api/v0.1.0/README.md
+diff --git a/site/api/v0/v0.1/v0.1.0/README.md b/site/api/v0/v0.1/v0.1.0/README.md
 new file mode 100644
-index 0000000..30f2048
+index 0000000..e345591
 --- /dev/null
-+++ b/site/api/v0.1.0/README.md
++++ b/site/api/v0/v0.1/v0.1.0/README.md
 @@ -0,0 +1,22 @@
 +# The API for OpenRouter, v0.1.0
 +
 +Modules for a web page: no server, no storage, no log, nothing from others. Unofficial: not made or endorsed by OpenRouter.
 +
 +```js
-+import { signIn, keyInfo, offers, chat } from '/api/v0.1.0/openrouter-api.mjs'
++import { signIn, keyInfo, offers, chat } from '/api/v0/v0.1/v0.1.0/openrouter-api.mjs'
 +
 +const [model] = await offers()                                   // our list, the first one is the default
 +const key = await signIn({ limit: '1', ends: '1-day', label: 'My page', back: '/back/' })   // at a press; null: closed
@@ -413,11 +416,11 @@ index 0000000..30f2048
 +- **Pin this version** in a page that touches a key, and check it against `manifest.json`
 +
 +`openrouter.mjs`, the sign-in, the rule for the list and `look.mjs` are by cl-1.send.llm (Site__Tool__LLM a851c4d and Ask Send v0.1.3). Apache 2.0.
-diff --git a/site/api/v0.1.0/back.mjs b/site/api/v0.1.0/back.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/back.mjs b/site/api/v0/v0.1/v0.1.0/back.mjs
 new file mode 100644
 index 0000000..cd36241
 --- /dev/null
-+++ b/site/api/v0.1.0/back.mjs
++++ b/site/api/v0/v0.1/v0.1.0/back.mjs
 @@ -0,0 +1,7 @@
 +/* back.mjs: for the page where the sign-in of OpenRouter comes back to. It takes the code out of the address first, hands it over inside this address, and closes. It asks nothing of anybody. After Ask Send v0.1.3, by cl-1.send.llm.
 + * The page has an element with id "back-says"; what happened is written there. */
@@ -426,11 +429,11 @@ index 0000000..cd36241
 +const code = got.get('code'), state = got.get('state'), way = new BroadcastChannel(WAY)
 +if (code && state) way.postMessage({ code, state })
 +way.close(); const says = document.getElementById('back-says'); if (says) says.textContent = code ? 'Signed in. You can close this window.' : 'Not signed in. You can close this window.'; setTimeout(() => close(), 300)
-diff --git a/site/api/v0.1.0/look.mjs b/site/api/v0.1.0/look.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/look.mjs b/site/api/v0/v0.1/v0.1.0/look.mjs
 new file mode 100644
 index 0000000..a8efe79
 --- /dev/null
-+++ b/site/api/v0.1.0/look.mjs
++++ b/site/api/v0/v0.1/v0.1.0/look.mjs
 @@ -0,0 +1,12 @@
 +/* look.mjs: does a text look like a key, a password or a secret? Before a question leaves the browser (cl-1.security.semgrep, 30 December 2026).
 + * It is a help and no wall: a password that is an ordinary word is not seen. So the line above the box says it too. */
@@ -444,11 +447,11 @@ index 0000000..a8efe79
 +const random = t => t.split(/[\s"'“”()<>,;]+/).some(w => { w = w.replace(/[.:!?]+$/, ''); if (/^https?:\/\/[\w./-]+$/.test(w) && !/[A-Za-z0-9]{24,}/.test(w)) return false; return /[A-Za-z0-9+/_=-]{20,}/.test(w) && /\d/.test(w) && /[A-Za-z]/.test(w) || /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\w\s])\S{8,}$/.test(w) })
 +/** 'key', 'link', 'words', 'password', or null. */
 +export const look = text => { const t = String(text).normalize('NFKC').replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF\u00AD]/g, ''); return KINDS.find(([, r]) => r.test(t))?.[0] ?? (random(t) ? 'key' : null) }
-diff --git a/site/api/v0.1.0/manifest.json b/site/api/v0.1.0/manifest.json
+diff --git a/site/api/v0/v0.1/v0.1.0/manifest.json b/site/api/v0/v0.1/v0.1.0/manifest.json
 new file mode 100644
-index 0000000..8891d00
+index 0000000..32bc00b
 --- /dev/null
-+++ b/site/api/v0.1.0/manifest.json
++++ b/site/api/v0/v0.1/v0.1.0/manifest.json
 @@ -0,0 +1,35 @@
 +{
 +  "release": "v0.1.0",
@@ -456,8 +459,8 @@ index 0000000..8891d00
 +  "note": "Never edited after publishing: a change is the next version.",
 +  "entries": {
 +    "README.md": {
-+      "bytes": 1496,
-+      "sha256": "b79e9fd6512ee1191a939ea108c5eeb6e6628773550bac1c4d9079b40eab5c1c"
++      "bytes": 1504,
++      "sha256": "ee9bd29d0e862152c41bd9d7f0bd09d2495574c1014223a5b7713fd1ec312651"
 +    },
 +    "back.mjs": {
 +      "bytes": 809,
@@ -485,11 +488,11 @@ index 0000000..8891d00
 +    }
 +  }
 +}
-diff --git a/site/api/v0.1.0/models.mjs b/site/api/v0.1.0/models.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/models.mjs b/site/api/v0/v0.1/v0.1.0/models.mjs
 new file mode 100644
 index 0000000..1e8b44e
 --- /dev/null
-+++ b/site/api/v0.1.0/models.mjs
++++ b/site/api/v0/v0.1/v0.1.0/models.mjs
 @@ -0,0 +1,22 @@
 +/* models.mjs: the models that we offer. We chose them (Dinis Cruz, 31 December 2026: "we will do the curation for the user"), and one public list of OpenRouter says, with no key, if each may be offered now
 + * and what it costs: https://openrouter.ai/api/v1/endpoints/zdr.
@@ -513,11 +516,11 @@ index 0000000..1e8b44e
 +        return mine.length && mine.every(e => e.safety_retention === false) && price.prompt > 0 && price.completion > 0 ? [{ ...m, price }] : []
 +    })
 +}
-diff --git a/site/api/v0.1.0/openrouter-api.mjs b/site/api/v0.1.0/openrouter-api.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/openrouter-api.mjs b/site/api/v0/v0.1/v0.1.0/openrouter-api.mjs
 new file mode 100644
 index 0000000..94ecd2c
 --- /dev/null
-+++ b/site/api/v0.1.0/openrouter-api.mjs
++++ b/site/api/v0/v0.1/v0.1.0/openrouter-api.mjs
 @@ -0,0 +1,6 @@
 +/* openrouter-api.mjs: all of it in one import. back.mjs is not in it: it belongs to the page that the sign-in comes back to. */
 +export const VERSION = 'v0.1.0'
@@ -525,11 +528,11 @@ index 0000000..94ecd2c
 +export { signIn, stop as stopSignIn, manageAt, ENDS } from './signin.mjs'
 +export { OURS, offers } from './models.mjs'
 +export { look } from './look.mjs'
-diff --git a/site/api/v0.1.0/openrouter.mjs b/site/api/v0.1.0/openrouter.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/openrouter.mjs b/site/api/v0/v0.1/v0.1.0/openrouter.mjs
 new file mode 100644
 index 0000000..0987260
 --- /dev/null
-+++ b/site/api/v0.1.0/openrouter.mjs
++++ b/site/api/v0/v0.1/v0.1.0/openrouter.mjs
 @@ -0,0 +1,99 @@
 +/* openrouter.mjs: asks a language model at OpenRouter, with a key that the caller hands in for each call. One file, no page, no other code.
 + *
@@ -630,11 +633,11 @@ index 0000000..0987260
 +}
 +/** Our own reckoning, before OpenRouter has said what it cost: { usd, estimated: true }, or null. Never to be shown as a bill. Pictures, sound and what a provider keeps are not in it. */
 +export const estimate = (usage, price) => price && usage && Number.isFinite(usage.prompt_tokens) && Number.isFinite(usage.completion_tokens) ? { usd: usage.prompt_tokens * price.prompt + usage.completion_tokens * price.completion, estimated: true } : null
-diff --git a/site/api/v0.1.0/signin.mjs b/site/api/v0.1.0/signin.mjs
+diff --git a/site/api/v0/v0.1/v0.1.0/signin.mjs b/site/api/v0/v0.1/v0.1.0/signin.mjs
 new file mode 100644
 index 0000000..bdcbdb9
 --- /dev/null
-+++ b/site/api/v0.1.0/signin.mjs
++++ b/site/api/v0/v0.1/v0.1.0/signin.mjs
 @@ -0,0 +1,31 @@
 +/* signin.mjs: a key of the person, from the sign-in of OpenRouter: https://openrouter.ai/docs/guides/overview/auth/oauth. After Ask Send v0.1.3, by cl-1.send.llm; what is different: the key is given back and kept nowhere.
 + *
@@ -713,7 +716,7 @@ index 0000000..31d7251
 +code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 diff --git a/site/chat/back/index.html b/site/chat/back/index.html
 new file mode 100644
-index 0000000..57781e6
+index 0000000..66ce377
 --- /dev/null
 +++ b/site/chat/back/index.html
 @@ -0,0 +1,34 @@
@@ -744,7 +747,7 @@ index 0000000..57781e6
 +<meta name="twitter:image" content="https://openrouter.platform.sovereignweb.site/assets/share/card-1200x630.jpg">
 +<link rel="canonical" href="https://openrouter.platform.sovereignweb.site/chat/back/">
 +<link rel="stylesheet" href="/chat/chat.css">
-+<script type="module" src="/api/v0.1.0/back.mjs"></script>
++<script type="module" src="/api/v0/v0.1/v0.1.0/back.mjs"></script>
 +</head>
 +<body>
 +<main><h1>Back from OpenRouter</h1>
@@ -773,7 +776,7 @@ index 0000000..fa43b7d
 +article .fault{border-left:4px solid var(--act);padding-left:.7rem}article .fault::before{content:"! ";font-weight:700}
 diff --git a/site/chat/chat.mjs b/site/chat/chat.mjs
 new file mode 100644
-index 0000000..432e571
+index 0000000..86bd6bb
 --- /dev/null
 +++ b/site/chat/chat.mjs
 @@ -0,0 +1,95 @@
@@ -781,10 +784,10 @@ index 0000000..432e571
 + *
 + * The key is in `key` below and nowhere else: not in an element, an address, a storage or a log. It goes with Disconnect, and with the page.
 + * What a model writes, and the names in the lists, are shown with textContent alone. */
-+import { chat, keyInfo } from '/api/v0.1.0/openrouter.mjs'
-+import { signIn, manageAt, stop as noSignIn } from '/api/v0.1.0/signin.mjs'
-+import { offers } from '/api/v0.1.0/models.mjs'
-+import { look } from '/api/v0.1.0/look.mjs'
++import { chat, keyInfo } from '/api/v0/v0.1/v0.1.0/openrouter.mjs'
++import { signIn, manageAt, stop as noSignIn } from '/api/v0/v0.1/v0.1.0/signin.mjs'
++import { offers } from '/api/v0/v0.1/v0.1.0/models.mjs'
++import { look } from '/api/v0/v0.1/v0.1.0/look.mjs'
 +const LIMIT = '1', ENDS = '1-day', LONG = 4000, OLD = 10 * 60e3          // dollars; how long the key lives; the most tokens of an answer; after so long the list is read again
 +const el = (tag, set = {}, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e }, p = (text, className = '') => el('p', { className, textContent: text }), button = (text, onclick, className = '') => el('button', { type: 'button', textContent: text, onclick, className })
 +const away = (text, href) => el('a', { textContent: text, href, target: '_blank', rel: 'noopener noreferrer' }), money = usd => `$${usd >= 0.1 ? usd.toFixed(2) : usd.toFixed(4)}`, million = usd => `$${(Math.round(usd * 1e9) / 1e3).toFixed(3).replace(/0$/, '')}`
@@ -1057,7 +1060,7 @@ index c0ed53c..dd6ea8b 100644
  <a class="skip" href="#main">Skip to content</a>
 diff --git a/tests/chat.test.mjs b/tests/chat.test.mjs
 new file mode 100644
-index 0000000..3f8478a
+index 0000000..bdbc826
 --- /dev/null
 +++ b/tests/chat.test.mjs
 @@ -0,0 +1,94 @@
@@ -1067,7 +1070,7 @@ index 0000000..3f8478a
 +import { createHash } from 'node:crypto'
 +import { readFileSync, existsSync } from 'node:fs'
 +import { createRequire } from 'node:module'
-+import { offers, OURS } from '../site/api/v0.1.0/models.mjs'
++import { offers, OURS } from '../site/api/v0/v0.1/v0.1.0/models.mjs'
 +const { chromium } = createRequire(import.meta.url)('playwright')
 +const HERE = 'https://chat.example', SITE = new URL('../site/', import.meta.url), KEY = 'sk-or-' + 'made-up-for-a-test-0001', TYPES = { html: 'text/html', mjs: 'text/javascript', css: 'text/css', json: 'application/json' }, HASH = createHash('sha256').update(KEY).digest('hex')
 +let browser; before(async () => { browser = await chromium.launch() }); after(() => browser.close())
@@ -1152,25 +1155,25 @@ index 0000000..3f8478a
 +})
 +test('none of ours may be offered: it is said, and nothing can be asked', async () => { const v = await open({ routes: [] }); await v.enter(); assert.match(await v.text(), /None of our models[^]*Without a model/); assert.equal(await v.page.locator('textarea').count(), 0); await v.end() })
 +test('the API: all of it in one import, latest is the same, and a key is never asked for without a limit, an end and a page to come back to', async () => {
-+    const v = await open(), got = await v.page.evaluate(async () => { const a = await import('/api/v0.1.0/openrouter-api.mjs'), b = await import('/api/latest/openrouter-api.mjs'), bad = []; for (const x of [{}, { limit: '0' }, { limit: '1', ends: 'never' }, { limit: '1', ends: '1-day' }, { limit: '1', ends: '1-day', label: 'x', back: 'https://other.example/' }, { limit: '1', ends: '1-day', label: 'x', back: '//other.example/' }]) await a.signIn(x).then(() => bad.push('taken'), e => bad.push(e.code)); return [Object.keys(a).sort(), Object.keys(a).every(k => a[k] === b[k]) && Object.keys(b).length === Object.keys(a).length, a.VERSION, bad] })
++    const v = await open(), got = await v.page.evaluate(async () => { const a = await import('/api/v0/v0.1/v0.1.0/openrouter-api.mjs'), b = await import('/api/latest/openrouter-api.mjs'), bad = []; for (const x of [{}, { limit: '0' }, { limit: '1', ends: 'never' }, { limit: '1', ends: '1-day' }, { limit: '1', ends: '1-day', label: 'x', back: 'https://other.example/' }, { limit: '1', ends: '1-day', label: 'x', back: '//other.example/' }]) await a.signIn(x).then(() => bad.push('taken'), e => bad.push(e.code)); return [Object.keys(a).sort(), Object.keys(a).every(k => a[k] === b[k]) && Object.keys(b).length === Object.keys(a).length, a.VERSION, bad] })
 +    assert.deepEqual(got, [['ENDS', 'Fault', 'HOST', 'OURS', 'VERSION', 'after', 'chat', 'estimate', 'keyInfo', 'look', 'manageAt', 'models', 'offers', 'signIn', 'stopSignIn'], true, 'v0.1.0', Array(6).fill('request')]); assert.equal(v.context.pages().length, 1); await v.end()
 +})
 diff --git a/tests/gate.test.mjs b/tests/gate.test.mjs
 new file mode 100644
-index 0000000..7452f4a
+index 0000000..33eb660
 --- /dev/null
 +++ b/tests/gate.test.mjs
-@@ -0,0 +1,41 @@
+@@ -0,0 +1,42 @@
 +// The gate of this address. The key of a person is on one of its pages, so no page here may be looser than that one (cl-1.security.semgrep, 31 December 2026). A failing test stops the deploy. Nothing to install.
 +import test from 'node:test'
 +import assert from 'node:assert/strict'
 +import { execFileSync } from 'node:child_process'
 +import { readFileSync, readdirSync, lstatSync } from 'node:fs'
-+import { API, versions, filesOf, manifest, latest, list, sha } from '../tools/release.mjs'
++import { API, at, versions, filesOf, manifest, latest, list, sha } from '../tools/release.mjs'
 +const SITE = new URL('../site/', import.meta.url), read = f => readFileSync(new URL(f, SITE), 'utf8'), files = readdirSync(SITE, { recursive: true }).map(String).filter(f => !lstatSync(new URL(f, SITE)).isDirectory()).sort()
 +const STILL = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'", ASKS = STILL.replace("img-src 'self'", 'connect-src https://openrouter.ai')
-+const SCRIPTS = { 'chat/index.html': ['/chat/chat.mjs'], 'chat/back/index.html': ['/api/v0.1.0/back.mjs'] }          // every other page has none. A new one is added here, and read by security
-+const CODE = ['chat/chat.mjs'], API_FILE = /^api\/(v\d+\.\d+\.\d+|latest)\/[\w-]+\.mjs$/
++const SCRIPTS = { 'chat/index.html': ['/chat/chat.mjs'], 'chat/back/index.html': ['/api/v0/v0.1/v0.1.0/back.mjs'] }          // every other page has none. A new one is added here, and read by security
++const CODE = ['chat/chat.mjs'], API_FILE = /^api\/(?:v(\d+)\/v\1\.(\d+)\/v\1\.\2\.\d+|latest)\/[\w-]+\.mjs$/
 +/** What a page may be. Gives the faults. */
 +export function page(f, t) {
 +    const bad = [], first = /<head>\s*<meta charset="utf-8">\s*<meta http-equiv="Content-Security-Policy" content="([^"]*)">/.exec(t)
@@ -1184,7 +1187,7 @@ index 0000000..7452f4a
 +export function script(f, t) {
 +    const bad = NEVER.filter(([r]) => r.test(t)).map(([, w]) => w)
 +    for (const [a] of t.matchAll(/(?:https?:)?\/\/[a-z0-9.-]+\.[a-z]+[^\s"'`<)]*/g)) if (!/^https:\/\/openrouter\.ai(?:[/;:]|$)/.test(a)) bad.push(`another address: ${a}`)
-+    for (const [, a] of t.matchAll(/(?:^|\n)(?:import|export)[^'"\n]*from '([^']+)'/g)) if (!(f.startsWith('api/v') ? /^\.\/[\w-]+\.mjs$/ : /^\/api\/v\d+\.\d+\.\d+\/[\w-]+\.mjs$/).test(a)) bad.push(`not one pinned version: ${a}`); return bad
++    for (const [, a] of t.matchAll(/(?:^|\n)(?:import|export)[^'"\n]*from '([^']+)'/g)) if (!(f.startsWith('api/v') ? /^\.\/[\w-]+\.mjs$/ : /^\/api\/v(\d+)\/v\1\.(\d+)\/v\1\.\2\.\d+\/[\w-]+\.mjs$/).test(a)) bad.push(`not one pinned version: ${a}`); return bad
 +}
 +test('each page has the strict policy, and only the scripts on the list', () => { const pages = files.filter(f => /\.html?$/.test(f)); assert.ok(pages.length >= 8); for (const f of pages) assert.deepEqual(page(f, read(f)), [], f); for (const f of Object.keys(SCRIPTS)) assert.ok(pages.includes(f)) })
 +test('only scripts that are on the list are published, and each is clean', () => { for (const f of files) { assert.ok(!/\.(?:js|cjs|wasm|svgz?|xht(?:ml)?|xml|mht(?:ml)?|pdf|swf)$/i.test(f), `${f}: this kind of file is not published here`); if (f.endsWith('.mjs')) { assert.ok(CODE.includes(f) || API_FILE.test(f), `${f}: not on the list`); assert.deepEqual(script(f, read(f)), [], f) } assert.ok(!lstatSync(new URL(f, SITE)).isSymbolicLink(), f) } })
@@ -1194,41 +1197,45 @@ index 0000000..7452f4a
 +    assert.notDeepEqual(page('index.html', chat), []); for (const t of ["navigator.serviceWorker.register('/x.mjs')", 'x.innerHTML = y', "localStorage.setItem('k', key)", "fetch('https://other.example/')", "\nimport { x } from '/api/latest/openrouter.mjs'", "\nimport x from 'https://openrouter.ai/x.mjs'", "import('/x.mjs')", 'parent.postMessage(key)']) assert.notDeepEqual(script('chat/chat.mjs', t), [], t)
 +})
 +test('each version is what its manifest says, and latest is the newest', () => {
-+    for (const v of versions()) { const m = JSON.parse(readFileSync(new URL(`${v}/manifest.json`, API))); assert.deepEqual(m, manifest(v, m.date), v); assert.ok(readFileSync(new URL(`${v}/openrouter-api.mjs`, API), 'utf8').includes(`VERSION = '${v}'`), v) }
++    for (const f of files.filter(f => f.startsWith('api/') && !['api/index.html', 'api/releases.json'].includes(f))) assert.ok(f.startsWith('api/latest/') || versions().some(v => f.startsWith(`api/${at(v)}/`)), `${f}: in no version`)
++    for (const v of versions()) { const m = JSON.parse(readFileSync(new URL(`${at(v)}/manifest.json`, API))); assert.deepEqual(m, manifest(v, m.date), v); assert.ok(readFileSync(new URL(`${at(v)}/openrouter-api.mjs`, API), 'utf8').includes(`VERSION = '${v}'`), v) }
 +    const want = latest(); assert.deepEqual(filesOf('latest').concat('manifest.json').sort(), Object.keys(want).sort()); for (const [f, t] of Object.entries(want)) assert.equal(readFileSync(new URL(`latest/${f}`, API), 'utf8'), t, f); assert.equal(readFileSync(new URL('releases.json', API), 'utf8'), list())
-+    assert.equal(sha(readFileSync(new URL('v0.1.0/openrouter.mjs', API))), '4efef6f74734e8d7c8248568475cfcb74b443236b25287107498cb94c6f2366d', 'Site__Tool__LLM a851c4d')
++    assert.equal(sha(readFileSync(new URL('v0/v0.1/v0.1.0/openrouter.mjs', API))), '4efef6f74734e8d7c8248568475cfcb74b443236b25287107498cb94c6f2366d', 'Site__Tool__LLM a851c4d')
 +})
 +test('a published version was never changed', t => {
 +    const git = (...a) => execFileSync('git', a, { cwd: new URL('..', import.meta.url), encoding: 'utf8' }).trim(); if (git('rev-parse', '--is-shallow-repository') === 'true') { if (process.env.CI) assert.fail('the whole history is needed'); return t.skip('no whole history here') }
-+    for (const v of versions()) { const path = `site/api/${v}`, born = git('log', '--diff-filter=A', '--format=%H', '--', `${path}/manifest.json`).split('\n').at(-1); if (born) assert.equal(git('diff', '--name-only', born, '--', path), '', `${v} changed after ${born.slice(0, 7)}`) }
++    for (const v of versions()) { const path = `site/api/${at(v)}`, born = git('log', '--diff-filter=A', '--format=%H', '--', `${path}/manifest.json`).split('\n').at(-1); if (born) assert.equal(git('diff', '--name-only', born, '--', path), '', `${v} changed after ${born.slice(0, 7)}`) }
 +})
 diff --git a/tools/release.mjs b/tools/release.mjs
 new file mode 100644
-index 0000000..080eb94
+index 0000000..0913244
 --- /dev/null
 +++ b/tools/release.mjs
-@@ -0,0 +1,22 @@
+@@ -0,0 +1,25 @@
 +#!/usr/bin/env node
 +/* release.mjs: the versions of the API, as folders that are never edited after they are published. After tools/release.py of api.send.sgit.ai, by cl-1.send.dev.
-+ *   node tools/release.mjs cut v0.1.0    writes site/api/v0.1.0/manifest.json (SHA-256 of each file), site/api/latest/ and site/api/releases.json
++ *   node tools/release.mjs cut v0.1.0    writes site/api/v0/v0.1/v0.1.0/manifest.json (SHA-256 of each file), site/api/latest/ and site/api/releases.json
 + * latest/ has no copies: each file is one line that hands on the module of the newest version, so that a page never mixes two. tests/gate.test.mjs checks all of it. */
 +import { createHash } from 'node:crypto'
 +import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
 +export const API = new URL('../site/api/', import.meta.url), sha = b => createHash('sha256').update(b).digest('hex')
-+export const versions = () => readdirSync(API).filter(d => /^v\d+\.\d+\.\d+$/.test(d)).sort((a, b) => { const [x, y] = [a, b].map(v => v.slice(1).split('.').map(Number)); return y[0] - x[0] || y[1] - x[1] || y[2] - x[2] })
-+export const filesOf = v => readdirSync(new URL(`${v}/`, API), { recursive: true }).map(String).filter(f => f !== 'manifest.json').sort()
-+export function manifest(v, date) { return { release: v, date, note: 'Never edited after publishing: a change is the next version.', entries: Object.fromEntries(filesOf(v).map(f => { const b = readFileSync(new URL(`${v}/${f}`, API)); return [f, { bytes: b.length, sha256: sha(b) }] })) } }
++/** The folder of a version: v0.1.0 is in v0/v0.1/v0.1.0 (Dinis Cruz, 31 December 2026). */
++export const at = v => { const [a, b] = v.split('.'); return `${a}/${a}.${b}/${v}` }
++const inside = (d, r) => readdirSync(new URL(d, API)).filter(x => r.test(x))
++export const versions = () => inside('', /^v\d+$/).flatMap(a => inside(`${a}/`, /^v\d+\.\d+$/).flatMap(b => inside(`${a}/${b}/`, /^v\d+\.\d+\.\d+$/))).sort((a, b) => { const [x, y] = [a, b].map(v => v.slice(1).split('.').map(Number)); return y[0] - x[0] || y[1] - x[1] || y[2] - x[2] })
++export const filesOf = v => readdirSync(new URL(`${v === 'latest' ? v : at(v)}/`, API), { recursive: true }).map(String).filter(f => f !== 'manifest.json').sort()
++export function manifest(v, date) { return { release: v, date, note: 'Never edited after publishing: a change is the next version.', entries: Object.fromEntries(filesOf(v).map(f => { const b = readFileSync(new URL(`${at(v)}/${f}`, API)); return [f, { bytes: b.length, sha256: sha(b) }] })) } }
 +/** What latest/ must be, for the newest version: { file: text }. */
 +export function latest() {
-+    const v = versions()[0], m = JSON.parse(readFileSync(new URL(`${v}/manifest.json`, API))), out = { 'manifest.json': JSON.stringify({ latest: true, base: `/api/${v}/`, ...m }, null, 2) + '\n' }
-+    for (const f of filesOf(v).filter(f => f.endsWith('.mjs'))) { const t = readFileSync(new URL(`${v}/${f}`, API), 'utf8'); if (/^export default\b/m.test(t)) throw new Error(`${f}: a default export cannot be handed on`); out[f] = `/* ${f}, the newest version: now ${v}. A page that touches a key uses the address of one version. */\n${/^export\b/m.test(t) ? 'export * from' : 'import'} '/api/${v}/${f}'\n` }
++    const v = versions()[0], m = JSON.parse(readFileSync(new URL(`${at(v)}/manifest.json`, API))), out = { 'manifest.json': JSON.stringify({ latest: true, base: `/api/${at(v)}/`, ...m }, null, 2) + '\n' }
++    for (const f of filesOf(v).filter(f => f.endsWith('.mjs'))) { const t = readFileSync(new URL(`${at(v)}/${f}`, API), 'utf8'); if (/^export default\b/m.test(t)) throw new Error(`${f}: a default export cannot be handed on`); out[f] = `/* ${f}, the newest version: now ${v}. A page that touches a key uses the address of one version. */\n${/^export\b/m.test(t) ? 'export * from' : 'import'} '/api/${at(v)}/${f}'\n` }
 +    return out
 +}
-+export const list = () => JSON.stringify({ current: versions()[0], releases: versions() }, null, 2) + '\n'
++export const list = () => JSON.stringify({ current: versions()[0], releases: versions().map(v => ({ release: v, base: `/api/${at(v)}/` })) }, null, 2) + '\n'
 +if (process.argv[1] === new URL(import.meta.url).pathname) {
 +    const [, , what, v] = process.argv; if (what !== 'cut' || !versions().includes(v)) { console.error('node tools/release.mjs cut v0.1.0'); process.exit(1) }
-+    const at = new URL(`${v}/manifest.json`, API); if (existsSync(at) && !process.argv.includes('--again')) { console.error(`${v} is cut already. A change is the next version. (--again: only before it was ever published)`); process.exit(1) }
-+    writeFileSync(at, JSON.stringify(manifest(v, new Date().toISOString().slice(0, 10)), null, 2) + '\n'); rmSync(new URL('latest/', API), { recursive: true, force: true }); mkdirSync(new URL('latest/', API)); for (const [f, t] of Object.entries(latest())) writeFileSync(new URL(`latest/${f}`, API), t); writeFileSync(new URL('releases.json', API), list()); console.log(`cut ${v}`)
++    const file = new URL(`${at(v)}/manifest.json`, API); if (existsSync(file) && !process.argv.includes('--again')) { console.error(`${v} is cut already. A change is the next version. (--again: only before it was ever published)`); process.exit(1) }
++    writeFileSync(file, JSON.stringify(manifest(v, new Date().toISOString().slice(0, 10)), null, 2) + '\n'); rmSync(new URL('latest/', API), { recursive: true, force: true }); mkdirSync(new URL('latest/', API)); for (const [f, t] of Object.entries(latest())) writeFileSync(new URL(`latest/${f}`, API), t); writeFileSync(new URL('releases.json', API), list()); console.log(`cut ${v}`)
 +}
 -- 
 2.43.0

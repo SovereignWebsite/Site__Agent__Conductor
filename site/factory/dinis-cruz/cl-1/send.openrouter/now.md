@@ -6,6 +6,10 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T12:55Z
+- **Dinis:** versions stand at api/v0/v0.1/v0.1.0/. Done: the patch is e5903380 now, in place of 7004036e.
+- **Dinis: yes** to picture models whose maker may keep the request, with a clear notice and the price first. Next: the plan of the picture page.
+
 ## 2026-12-31T12:45Z
 - The patch for the platform site has the words of cl-1.send.design: 7004036e, in place of dd34528b. With cl-1.security.semgrep.
 
