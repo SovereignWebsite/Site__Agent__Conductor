@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "readers": [
+    {
+      "agent": "cl-1.security.semgrep@dinis",
+      "state": "current",
+      "key": "cl-1.security.semgrep.json",
+      "key_sha256": "b3823fb7d0e4c2fbb978668d8e1c9d93862d1036deca45f8b2fd2592a1ee28c4",
+      "label": "semgrep-attestation",
+      "readings": "SovereignWebsite/Site__Platform__Semgrep/case-studies/skills",
+      "only": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+--- a/.github/ci/skills-gate.sh
++++ b/.github/ci/skills-gate.sh
+@@ -7,11 +7,11 @@
+ cd "$(dirname "$0")/../.."
+ stop() { echo "::error::skills: $1"; exit 1; }
+ [ -d _site ] || stop "there is no _site: build first"
+-# The reviewed program, and the public key whose yes counts, byte for byte. A new version of either is a new hash here,
+-# read by security.
+-sha256sum --check --quiet --strict <<'HASHES' || stop "skill_check.py or the key of security is not the reviewed one"
+-97c6c805a258aa6812397ce09d54f57b5d3def0e8803c62dab61f0f334a0b48b  .github/ci/skill_check.py
+-b3823fb7d0e4c2fbb978668d8e1c9d93862d1036deca45f8b2fd2592a1ee28c4  .github/ci/skills-keys/cl-1.security.semgrep.json
++# The reviewed program, and the list of the readers whose yes counts, byte for byte. The list names each reader's key by
++# its hash, and the program checks that. A new version of either is a new hash here, read by security.
++sha256sum --check --quiet --strict <<'HASHES' || stop "skill_check.py or readers.json is not the reviewed one"
++4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317  .github/ci/skill_check.py
++55d5512f5b77cb93da1e4f9081b64d8cdc60c84d29ee5345b9b9f0f654220617  .github/ci/skills-keys/readers.json
+ HASHES
+ # A skill, or a package that could hold one, anywhere else on the site would not be checked, so it stops the run. A ZIP can
+ # hide behind a picture, so each file is opened, whatever its name.

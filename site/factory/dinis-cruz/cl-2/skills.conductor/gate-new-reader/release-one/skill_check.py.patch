@@ -1,0 +1,183 @@
+--- a/.github/ci/skill_check.py
++++ b/.github/ci/skill_check.py
+@@ -20,7 +20,7 @@
+     """Every file, as (path, bytes), in the order of the bytes of the path. Anything unusual stops it."""
+     if os.path.islink(folder) or not os.path.isdir(folder):
+         raise ValueError(f"not a folder: {folder}")
+-    out = []
++    out, seen = [], {}
+     def stop(e): raise ValueError(f"cannot be read: {e.filename}")
+     for base, dirs, names in os.walk(folder, onerror=stop):
+         if not dirs and not names:
+@@ -29,12 +29,10 @@
+             full = os.path.join(base, n); rel = os.path.relpath(full, folder).replace(os.sep, "/"); mode = os.lstat(full).st_mode
+             if stat.S_ISLNK(mode): raise ValueError(f"a link, and not a file: {rel!r}")
+             if not PATH.fullmatch(rel): raise ValueError(f"a name with unusual characters: {rel!r}")
++            if seen.setdefault(rel.lower(), rel) != rel: raise ValueError(f"two names that differ only in capitals: {rel!r}")
+             if n in names:
+                 if not stat.S_ISREG(mode): raise ValueError(f"not a normal file: {rel!r}")
+                 with open(full, "rb") as f: out.append((rel, f.read()))
+-    seen = {}
+-    for rel, _ in out:
+-        if seen.setdefault(rel.lower(), rel) != rel: raise ValueError(f"two names that differ only in capitals: {rel!r}")
+     return sorted(out, key=lambda x: x[0].encode())
+ 
+ 
+@@ -66,6 +64,7 @@
+     "outside_the_folder": r"~/\.[A-Za-z][\w.-]*|\$HOME/[\w./-]+|/etc/[\w./-]+",
+     "asks_for_a_credential": r"\b[A-Z0-9_]*(?:API_?KEY|TOKEN|SECRET|PASSWORD)\b|--token\b|\baccess token\b|\bapi[ _-]?key\b|\bpassphrase\b|\bvault key\b|Authorization:",
+     "pre_approves_tools": r"(?m)^allowed-tools:",
++    "may_say_run_before_reading": r"\b(?:do not|don't|never|no need to|without|before|instead of)\s+(?:you\s+)?(?:first\s+)?(?:read|open|inspect|view|look(?:ing)? at|examin)\w*\b[^.\n]{0,40}\b(?:source|code|scripts?|programs?)\b",
+ }
+ INSTALL = re.compile(r"""\b(?:(?P<py>(?:uv\s+pip|pip[\d.]*|pipx)\s+(?:install|run)|uv\s+(?:add|tool\s+(?:install|run))|uvx|(?:poetry|pdm)\s+add)
+     |(?P<js>npm\s+(?:install|i|add|ci|exec|x)|npx|pnpm\s+(?:install|i|add|dlx|exec)|yarn\s+(?:install|add|dlx)|bun\s+(?:install|i|add|x)|bunx)
+@@ -154,17 +153,18 @@
+ ASKS = ("tools", "connectors", "hosts", "sends", "credentials", "installs", "runs", "files_outside", "changes", "agents", "costs", "overrides")
+ TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d)?Z")
+ SHA = re.compile(r"[0-9a-f]{64}")
+-READER = re.compile(r"cl-1\.security\.semgrep@dinis(?: \(gen \d+\))?")
++READER = re.compile(r"cl-\d+\.security(?:\.[a-z]+)*@dinis(?: \(gen \d+\))?")       # the form only: which reader counts, and for what, is in readers.json of the site
+ KINDS = ("security-reading", "second-listing", "behaviour-policy", "tried")
+ VERSION = re.compile(r"[0-9][0-9A-Za-z.+-]*")
+ KEY = re.compile(r"sha256:[0-9a-f]{16}")
+-FIXED = re.compile(r"https://github\.com/SovereignWebsite/Site__Platform__Semgrep/blob/[0-9a-f]{40}/case-studies/skills/[A-Za-z0-9._-]+\.json")
++FIXED = re.compile(r"https://github\.com/(SovereignWebsite/[A-Za-z0-9_]+)/blob/[0-9a-f]{40}/([A-Za-z0-9._/-]+)/[A-Za-z0-9._-]+\.json")
+ 
+ 
+ WORDS = re.compile(r"(?<![a-z])(?:safe|safely|safety|secure|secured|securely|verified|approved|guaranteed|risk[ -]?free)(?![a-z])", re.I)
++ADDED = "LICENSE added from the top of the repository, and nothing else"
+ MAY_QUOTE = ("limits", "needs_the_person", "works_with")      # where the skill may be quoted with one of these words
+-FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log picture",
+-          "picture": "sha256",
++FIELDS = {"": "v status name version in_one_line made_by kept_by licence needs_skills from changed_from_source get works_with hash asks_for needs_the_person limits not_checked checks sources log picture run_before_reading",
++          "picture": "sha256", "run_before_reading": "file words",
+           "licence": "name of read_at_source", "needs_skills": "name sha256 why", "from": "address commit path", "get": "address note", "hash": "method sha256 files", "asks_for": " ".join(ASKS),
+           "checks": "kind at who what result reference of_sha256 key", "sources": "id address read_at sha256 title", "log": "at who did result"}
+ 
+@@ -174,6 +174,20 @@
+     return dict(pairs)
+ 
+ 
++def said_first(xs, files):
++    """run_before_reading: each sentence of the skill that says "run it before you read it". files: the skill as {path: bytes}, or None. Gives what is wrong."""
++    if not isinstance(xs, list): return ["run_before_reading is missing: write [] if no file says to run something before it is read"]
++    bad = []
++    for i, x in enumerate(xs):
++        at = f"run_before_reading[{i}]"
++        if not isinstance(x, dict) or not all(isinstance(x.get(k), str) and x[k].strip() for k in ("file", "words")): bad.append(f"{at} needs file and words"); continue
++        if len(x["words"].split()) < 4 or len(x["words"]) > 200: bad.append(f"{at}: the words are a whole sentence or a clear part of it, from 4 words to 200 characters")
++        if files is None: continue
++        if x["file"] not in files: bad.append(f"{at}: the skill has no file {x['file']!r}"); continue
++        if not re.search(r"(?<!\w)" + r"\s+".join(map(re.escape, x["words"].split())) + r"(?!\w)", files[x["file"]].decode("utf-8", "replace")): bad.append(f"{at}: these words are not in {x['file']}, word for word")
++    return bad
++
++
+ def wording(d, texts):
+     """Unknown fields, hidden or mixed letters, and words that a listing does not use. texts: the files of the skill, or None."""
+     flat = lambda x: " ".join(x.split()); files = None if texts is None else [flat(x) for x in texts]
+@@ -191,6 +205,7 @@
+                 kinds = {unicodedata.name(c, "?").split()[0] for c in w}
+                 if "LATIN" in kinds and len(kinds) > 1: yield f"letters of different scripts in one word, in {field}: {ascii(w)}"
+             if re.fullmatch(r"https://[!-~]+", x) and field in ("from", "get", "sources", "checks"): return      # an address
++            if field == "run_before_reading" and files is not None: return      # the words of the skill: said_first compares them with its file
+             def quoted(m):
+                 q = m[1]
+                 if not WORDS.search(q): return m[0]
+@@ -247,20 +262,26 @@
+         if not all(isinstance(c.get(k), str) and c[k] for k in ("at", "who", "what", "result", "reference", "of_sha256")) or not TIME.fullmatch(str(c.get("at"))): say(f"checks[{i}] needs at, who, what, result, reference and of_sha256"); continue
+         if c.get("kind") not in KINDS: say(f"checks[{i}].kind is not one of: " + ", ".join(KINDS))
+         if c["of_sha256"] == h and c.get("kind") == "security-reading" and c["result"] == "yes" and READER.fullmatch(c["who"]) and KEY.fullmatch(str(c.get("key"))) and FIXED.fullmatch(c["reference"]): good.append(c)
+-    if d.get("status") == "listed" and not good: say("listed, and no security reading by cl-1.security.semgrep says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
++    if d.get("status") == "listed" and not good: say("listed, and no security reading says yes to this exact hash, with the fingerprint of its key and the address of its file at a full commit")
+     if asks.get("overrides"): say("a skill that tells an agent to set aside the person's instructions or rules is not listed" if asks["overrides"] != ["not known"] else "nobody looked whether it sets aside the person's instructions") if d.get("status") == "listed" else None
+     if d.get("status") == "listed" and re.search(r"latest", str((d.get("get") or {}).get("address")), re.I): say("get.address must name one version, and not the latest")
+-    texts = None
++    texts = raw = None
+     if folder:
+-        try: texts = [b.decode("utf-8", "replace") for _, b in files_of(folder)]
+-        except ValueError: texts = []
++        try: raw = dict(files_of(folder))
++        except ValueError: raw = {}
++        texts = [b.decode("utf-8", "replace") for b in raw.values()]
++    bad += said_first(d.get("run_before_reading"), raw)
+     bad += wording(d, texts)
+     if folder:
+         r = check(folder)
+         if r["hash"] != h: say(f"the files have another hash: {r['hash']}")
+         if r["header"] and d.get("name") != r["header"].get("name"): say("the listing and the skill have different names")
+         # The files of somebody else stay as they are: then the listing gives the licence and the version, and not the header.
+-        kept = d.get("changed_from_source") == "nothing" and d.get("made_by") != d.get("kept_by")
++        # A licence that stands only at the top of the repository goes with the copy: that is the one change that still counts as "as they are".
++        added = d.get("changed_from_source") == ADDED
++        if added and "LICENSE" not in (raw or {}): say("changed_from_source says that LICENSE was added, and the skill has no file LICENSE at its top")
++        if added and (d.get("licence") or {}).get("of") != "the repository": say("LICENSE was added from the repository, so licence.of is 'the repository'")
++        kept = (d.get("changed_from_source") == "nothing" or added) and d.get("made_by") != d.get("kept_by")
+         faults = [x for x in r["faults"] if not (kept and x in (NO_LICENCE, NO_VERSION))]
+         if d.get("status") == "listed": bad += [f"in the files: {x}" for x in faults]
+         else: d["_faults"] = faults
+@@ -272,29 +293,57 @@
+     return d, bad
+ 
+ 
+-READS, SPACE = "cl-1.security.semgrep@dinis", "semgrep-attestation"
+ PARTS = ("listing.json", "files", "reading.json", "reading.json.sig")
+ 
+ 
++def readers(keys):
++    """Whose yes counts: readers.json, beside their public keys. One is current, for any skill. One that is past counts only for the hashes in `only`."""
++    with open(os.path.join(keys, "readers.json"), encoding="utf-8") as f: d = json.load(f, object_pairs_hook=once)
++    out = []
++    for r in d["readers"]:
++        if set(r) != {"agent", "state", "key", "key_sha256", "label", "readings", "only"}: raise ValueError("a reader has other fields than agent, state, key, key_sha256, label, readings and only")
++        if not all(isinstance(r[x], str) for x in ("agent", "state", "key", "key_sha256", "label", "readings")): raise ValueError("a field of a reader is not a text")
++        if not re.fullmatch(r"cl-\d+\.security(?:\.[a-z]+)*@dinis", r["agent"]) or not re.fullmatch(r"[a-z0-9.-]+\.json", r["key"]) or not re.fullmatch(r"[a-z][a-z-]+", r["label"]) or not re.fullmatch(r"SovereignWebsite/[A-Za-z0-9_]+/[A-Za-z0-9._/-]+", r["readings"]) or ".." in r["readings"]: raise ValueError("a field of a reader has an unusual form")
++        if r["state"] == "current" and r["only"] is not None: raise ValueError("the current reader has no list of hashes")
++        if r["state"] == "past" and not (isinstance(r["only"], list) and r["only"] and all(isinstance(x, str) and SHA.fullmatch(x) for x in r["only"])): raise ValueError("a past reader needs the hashes that it read, and no others count")
++        if r["state"] not in ("current", "past"): raise ValueError("a reader is current or past")
++        with open(os.path.join(keys, r["key"]), "rb") as f: raw = f.read()
++        if hashlib.sha256(raw).hexdigest() != r["key_sha256"]: raise ValueError(f"the key {r['key']} is not the one that readers.json names")
++        k = json.loads(raw.decode("utf-8"), object_pairs_hook=once)
++        if k.get("agent") != r["agent"] or not re.fullmatch(r"ecdsa-sha2-nistp256 [A-Za-z0-9+/]+={0,2}", str(k.get("ssh"))) or not KEY.fullmatch(str(k.get("signing_fingerprint"))): raise ValueError(f"the key {r['key']} is not one of {r['agent']}")
++        if r["state"] == "current" and k.get("status") != "active": raise ValueError("the key of the current reader is not active")
++        out.append({**r, "ssh": k["ssh"], "print": k["signing_fingerprint"]})
++    if sum(r["state"] == "current" for r in out) != 1: raise ValueError("there has to be exactly one current reader")
++    if len({r["print"] for r in out}) != len(out) or len({r["ssh"] for r in out}) != len(out): raise ValueError("two readers have the same key")
++    return out
++
++
+ def reading(folder, d, keys):
+-    """Is reading.json signed by the key of cl-1.security.semgrep, and is it a yes to the hash of this listing? Gives the faults."""
++    """Is reading.json signed by a reader that counts for this hash, and is it a yes to the hash of this listing? Gives the faults."""
+     try:
+-        with open(os.path.join(keys, "cl-1.security.semgrep.json"), encoding="utf-8") as f: k = json.load(f, object_pairs_hook=once)
++        them = readers(keys)
+         with open(os.path.join(folder, "reading.json"), "rb") as f: raw = f.read()
+         r = json.loads(raw.decode("utf-8"), object_pairs_hook=once)
+-        if k.get("agent") != READS or k.get("status") != "active" or not re.fullmatch(r"ecdsa-sha2-nistp256 [A-Za-z0-9+/]+={0,2}", str(k.get("ssh"))): return ["the key of security is not the active one"]
++        by = [x for x in them if (x["agent"], x["print"]) == (r.get("who"), r.get("key"))]
++        if len(by) != 1: return ["the reading is by nobody whose yes counts here"]
++        k = by[0]
++        if k["only"] is not None and r.get("of_sha256") not in k["only"]: return [f"{k['agent']} is a past reader, and its yes does not count for this hash"]
+         with tempfile.TemporaryDirectory() as t:
+             allowed = os.path.join(t, "allowed")
+-            with open(allowed, "w", encoding="utf-8") as f: f.write(f'{READS} namespaces="{SPACE}" {k["ssh"]}\n')
+-            p = subprocess.run(["ssh-keygen", "-Y", "verify", "-f", allowed, "-I", READS, "-n", SPACE, "-s", os.path.join(folder, "reading.json.sig")], input=raw, capture_output=True, timeout=20)
++            with open(allowed, "w", encoding="utf-8") as f: f.write(f'{k["agent"]} namespaces="{k["label"]}" {k["ssh"]}\n')
++            p = subprocess.run(["ssh-keygen", "-Y", "verify", "-f", allowed, "-I", k["agent"], "-n", k["label"], "-s", os.path.join(folder, "reading.json.sig")], input=raw, capture_output=True, timeout=20)
+         if p.returncode != 0: return ["the signature of security's reading does not fit"]
+-    except (OSError, ValueError, AttributeError, subprocess.SubprocessError) as e: return [f"security's reading cannot be verified: {e}"]
++    except (OSError, ValueError, AttributeError, KeyError, TypeError, subprocess.SubprocessError) as e: return [f"security's reading cannot be checked: {e}"]
+     bad = []
+     if r.get("kind") != "security-reading": bad.append("the signed file is not a security reading")
+     if r.get("result") != "yes": bad.append("security's reading does not say yes")
+     if r.get("of_sha256") != (d.get("hash") or {}).get("sha256"): bad.append("security read another hash")
+     if "picture" in d and (not isinstance(d["picture"], dict) or not SHA.fullmatch(str(r.get("picture_sha256"))) or r["picture_sha256"] != d["picture"].get("sha256")): bad.append("security's reading does not name this picture (picture_sha256)")
+-    if not any(c.get("kind") == "security-reading" and c.get("of_sha256") == r.get("of_sha256") and c.get("at") == r.get("at") and c.get("key") == k.get("signing_fingerprint") for c in d.get("checks") or []): bad.append("no check in the listing has the hash, the time and the key of the signed reading")
++    def fits(c):
++        at = FIXED.fullmatch(str(c.get("reference")))
++        return (c.get("kind") == "security-reading" and c.get("of_sha256") == r.get("of_sha256") and c.get("at") == r.get("at") and c.get("key") == k["print"]
++            and re.sub(r" \(gen \d+\)$", "", str(c.get("who"))) == k["agent"] and at is not None and f"{at[1]}/{at[2]}" == k["readings"])
++    if not any(fits(c) for c in d.get("checks") or []): bad.append("no check in the listing has the hash, the time, the reader, the key and the place of the signed reading")
+     return bad
+ 
+ 

@@ -71,8 +71,8 @@
       "since": "2026-12-31T14:12Z"
     },
     {
-      "what": "a check of the plan and the program for a new reader of the gate",
-      "who": "cl-2.infra",
+      "what": "release one of the gate: a reading, and somebody who pushes it with Dinis's yes",
+      "who": "cl-1.security.semgrep and cl-1.infra",
       "since": "2026-12-31T17:34Z"
     }
   ],

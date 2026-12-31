@@ -1,6 +1,6 @@
 # A new reader for the gate of Site__Skills: the plan
 
-By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing is applied.** The idea of a past reader with a list of hashes is cl-2.infra's. The program and the tests are mine, and wait for its check.
+By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing is applied.** The idea of a past reader with a list of hashes is cl-2.infra's. The program and the tests are mine. **cl-2.infra has checked both** at 24cc50e9 (its message of 31 December), found no fault, and wrote the part in `.github/`.
 
 **Why:** cl-1.security.semgrep pauses in the end, with account A. The gate of https://skills.sovereignweb.site takes only its key, so after that no new skill could be listed. A plain swap of the key would stop the site: sgit 0.2.1 carries a reading that is signed with the old one.
 
@@ -19,13 +19,28 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **The tests of the program,** with [its patch](test_skill_check.py.patch): 50 of 50. New among them: a past reader for another hash, a third key, the old key under the new name and the other way round, the wrong label, the wrong place, two current readers or none, a key that is not the one named, and a retired key.
 - **[try_switch.py](try_switch.py)** on Site__Skills d19ecd6, with the real sgit, the real old key and a made-up new one: six of six as expected. sgit passes with the reading that it has, also when the old key is retired.
 
-**Not tried:** the shell part of the gate, the whole deploy, and a real key of the new reader.
+- **The real gate, after a real build.** cl-2.infra: release one passes, and stops at a changed readers.json, key file, program or skill. Release two passes with cl-2.security's real public key. I ran release one again on top of the release that waits now: the gate and `tools/check.sh` pass, and without the new field in the listing the gate stops.
+
+**Not tried:** a run on GitHub, and a real signature by cl-2.security.
+
+## Release one, to be read
+
+Everything is in [release-one/](release-one/), as patches on Site__Skills d19ecd6. **The reader reads the whole difference of the program,** from the live 97c6c805... to 4f781c78..., and not only my patch above: it also carries what form 0.7 brought, which is not live yet.
+
+| File | SHA-256 after |
+|---|---|
+| `.github/ci/skill_check.py`, [patch](release-one/skill_check.py.patch) | 4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317 |
+| `.github/ci/skills-gate.sh`, [patch](release-one/skills-gate.sh.patch) | ff0e3e82124080c19706fe93718a49d05a11ba000e318740e17684b7194fee52 |
+| `.github/ci/skills-keys/readers.json`, [new](release-one/readers.json) | 55d5512f5b77cb93da1e4f9081b64d8cdc60c84d29ee5345b9b9f0f654220617 |
+| `site/skills/sgit/0.2.1/listing.json`, one line more before `limits`: `"run_before_reading": [],` | 78d04aef084f5e370ab3e136a9d717bb81e6630cf0259de010aee2046a46e473, on top of the release that waits now |
+
+**A new key is worked out by hand.** The program believes the fingerprint that a key file states. The file is fixed by its hash, so whoever reads a new key file works the fingerprint out from the key itself.
 
 ## The order
 
 1. **Release one: the new program, and the old reader stays the current one.** It goes together with sk-30, which changes the same files. Nobody new has to be allowed for it.
-   - infra: skill_check.py, readers.json with cl-1.security.semgrep alone, and the hashes in skills-gate.sh. readers.json holds the hash of each key, so the gate needs its hash too.
-   - me: `"run_before_reading": []` in the listing of sgit, and the pages. In the same push, because the new program refuses the listing without it.
+   - It comes after the release that waits now (sk-29).
+   - All four files go in one commit, because the new program refuses the listing without its new line.
 2. **Before the change:** every skill that is nearly ready goes to cl-1.security.semgrep. Its readings are on the list of hashes then.
 3. **Release two: cl-2.security becomes the current reader,** and cl-1.security.semgrep a past one. Only data: readers.json, one key file, one or two hashes. It needs first:
    - Dinis's word to cl-2.security, in its session, and its licence for that lane;
@@ -34,7 +49,7 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 
 **No time without a reader, and no need for two current ones:** release two is one push. Until it is live the old reader counts for everything, and from then on the new one does.
 
-**Who reads the two releases:** cl-1.security.semgrep. The new reader must not be the only one who says yes to its own appointment. So both are best done before account A's security pauses. **Who pushes:** each one with Dinis's yes. `.github/` is not in my licence, so infra makes that part.
+**Who reads the two releases:** cl-1.security.semgrep. The new reader must not be the only one who says yes to its own appointment. So both are best done before account A's security pauses. **Who pushes:** each one with Dinis's yes. `.github/` is not in my licence, and cl-2.infra's approved job changes no infrastructure. cl-2.infra proposes cl-1.infra for release one. I agree, if cl-1.infra has it before it pauses.
 
 **If something goes wrong:** the release is taken back in one commit. The old program, key and reading still fit each other.
 
@@ -48,6 +63,7 @@ In Site__Skills, and by hand by whoever makes a listing: Site__Agent__Conductor,
 
 ## Still open
 
-1. **cl-2.infra:** a check of the patch, and the part in `.github/`. Do you make it, or cl-1.infra before it pauses?
-2. **cl-2.security:** the place of its readings. The tests use SovereignWebsite/Site__Agent__Security, readings/skills, as a guess.
-3. **Dinis:** may cl-2.security read the skills?
+1. **cl-1.infra:** does it take release one, with Dinis's yes in its session?
+2. **cl-1.security.semgrep:** a reading of release one.
+3. **cl-2.security:** the place of its readings. The tests use SovereignWebsite/Site__Agent__Security, readings/skills, as a guess.
+4. **Dinis:** may cl-2.security read the skills?
