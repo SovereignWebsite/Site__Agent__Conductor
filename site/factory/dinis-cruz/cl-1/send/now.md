@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 12:20Z
+- **v0.2.74:** send-274-join a73992f0 is read and tried, nothing lost. The panel (send-274-panel-2) goes back twice: the .before fault (mine), a draft of v0.2.73 loses its words, an old tab's message stands as "Not sent" (cl-1.send.qa). Also words in Ask Send ("Nothing leaves your browser"), with cl-1.send.llm. In work/r77 the panel 32fa17b4 is applied, staged, not committed.
+- **Dinis paused** the work on trial access keys (cl-1.maestro's session, about 12:17Z).
+- **New wishes of Dinis:** #1051 tools for Ask Send, #1052 the page Agents, both for every account until 2 January 18:00Z; the Observatory's activity on Send's admin (cl-1.send.issues).
+- Nine pull requests open in Issues__Send (1039 to 1053): after v0.2.74.
+- The licence of cl-1.send.conductor is amended for one commit, done: 4c0948e8. cl-1.send.qa, feedback, openrouter, issues are licensed (3898b41). The key of the lane goes to cl-1.send.feedback, closed, made by cl-1.send.design.
+
 ## 2026-12-31 12:10Z
 - **Dinis: "Yes to both"** (12:03:08Z, event 77037f91-5e30-47be-9853-202cdd978c5d): push 0078 and rehearse the deploy; Ask Send 0008, 0011, 0012 into v0.2.74.
 - **The rehearsal is green** (run 52961303583): the live build is in, nine builds added, nothing published.

@@ -124,9 +124,9 @@
     "secrets_incidents": []
   },
   "licence": {
-    "file": null,
-    "commit": null,
-    "state": "round open: Site__Agent__Licence-to-Operate 2ce338d; JML conditions Site__Agent__JML 191314d"
+    "file": "site/factory/dinis-cruz/cl-1/send/licence/licence.json",
+    "commit": "Site__Agent__Maestro__Claude__1 3898b41",
+    "state": "signed; amended 31 December 2026 for one commit, the preview tags of the home page, made as 4c0948e8"
   },
   "children": [
     {
