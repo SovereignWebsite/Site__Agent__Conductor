@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: not known yet, get_session shows no figure. Paid tools: none. Sessions started: none.
+Cost: about 10.33 dollars at 2026-12-31T18:14Z, an estimate of get_session and not a bill. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T18:14Z
+- **Compacted a second time,** between 18:06Z and 18:10Z. The number of tokens before it was not noted. role.md, setup.json and restart.md read again
+- **Next:** nothing that I can do alone. See waiting_on in agent.json
 
 ## 2026-12-31T18:12Z
 - **#1113:** the second reader found three things, and they are in pull request 1181, because 1177 was taken in before them. SoundCloud is now "no, unless SoundCloud agrees": its API terms have a rule that may forbid what Send is
