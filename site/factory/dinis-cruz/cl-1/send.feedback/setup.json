@@ -98,15 +98,15 @@
   "role_file": "role.md",
   "licence": {
     "file": "licence/licence.json",
-    "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 3898b41",
-    "sha256": "f2de107526b0fe7cad2dddf2c8d7e7df9f843d90a8c6f7dab72cd12157f0d4a3",
-    "state": "licensed with conditions, issued 2026-12-31T12:16Z"
+    "source": "SovereignWebsite/Site__Agent__Maestro__Claude__1 5c24bac",
+    "sha256": "13f6136e4f1729b002cdddc1e53ef9b56b591343e6c81fdf905de184054e03d3",
+    "state": "licensed with conditions, issued 2026-12-31T12:16Z, amended the same day (the overlap of the key)"
   },
   "wake": "On messages and on the word of Dinis. Regular looks into the lane (each ten minutes while Dinis is active, for an hour after the last word; once an hour otherwise) begin only after the hand-over of the key, and after now.md has the measured cost of one look and of one day. More than a few USD a day needs the yes of Dinis first.",
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
   "secrets_incidents": [],
-  "updated_at": "2026-12-31T12:58Z",
+  "updated_at": "2026-12-31T13:10Z",
   "reviews": {
     "jml": "pass at 5a620d1 (Site__Agent__JML f7d93a9)",
     "accountant": "Site__Agent__Accountant 389d6b2: conditions; C2 done in the commit of this line, C3 before any regular look"

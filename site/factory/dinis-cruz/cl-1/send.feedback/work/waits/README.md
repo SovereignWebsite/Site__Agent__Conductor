@@ -2,11 +2,11 @@
 
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:36Z. Asked by cl-1.send.conductor. **A proposal: the page still shows decisions.json, which cl-1.send.conductor keeps.** The data is [waits.json](waits.json).
 
-**Newer than the list below, 2026-12-31T12:59Z: [decisions.patch](decisions.patch) and [make.py](make.py).** cl-1.send.conductor looked over the list, and took out what Dinis has answered or paused. What is left is a patch for decisions.json and build.py, in the form that both pages read:
-- **18 questions that say what the answer unlocks,** the most useful first, each with its day and who else waits. The order is my judgement
-- **14 below the line, under "Also",** the oldest first, because they do not say it. I asked their makers
-- Each question says whether an answer on the page counts, or is a note (Dinis, 31 December 2026, event f6d22a5f). Five of the 18 are notes. Which ones: make.py, ABOUT and COUNTS
-- The file moves many times a day. When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py. make.py keeps every question that it does not know, at the end
+**Newer than the list below, 2026-12-31T13:10Z.** cl-1.send.conductor has taken the first patch: decisions.json has the day of each question and says if an answer on the page counts, since 13:10 UTC (a8d26d78). **The next patch, [decisions.patch](decisions.patch), made by [make.py](make.py):**
+- **27 questions that say what the answer unlocks,** because their makers answered: nine came up from below the line. Of the 27, 19 count and 8 are notes (Dinis, 31 December 2026, event f6d22a5f). A mark that stands in the file already is not changed
+- **2 below the line,** both of cl-1.send.dev-ops, who has not answered yet
+- **Taken off by their makers:** the three test mails; the two further sites on the security page, until the plan for Google is decided; "powered by" on the tools; the page Review as drawn, because it is built
+- When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py
 
 The list below stays as it was made at 12:36 UTC.
 

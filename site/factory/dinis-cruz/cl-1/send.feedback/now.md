@@ -7,6 +7,11 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:10Z
+- **The page of decisions has the day and the mark of each question** since 13:10Z (cl-1.send.conductor took the patch, a8d26d78). The next patch is ready: 27 questions, 2 below the line.
+- **The licence is amended** (5c24bac): both hold the key until the lane is switched on, 3 January 2027, 18:00Z at the latest. The copy here is the new one.
+- **Open:** how a debrief of cl-1.send.crm (up to 3 MB) comes to me, once I write to the vault of answers. Until then through cl-1.send.design, as today.
+
 ## 2026-12-31T13:09Z
 - **Dinis: yes to v0.2.75, and agents act on answers of the Decisions page** (12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8, read at the source). The limits stood in the question of cl-1.send.conductor: releases, money, people outside, keys, new agents and licences still need the word in a session.
 - **Security: yes to 0001, 0002 and lane-watch.mjs** (13:00Z). Filling the list of agents, which turns "To" on, goes to it again. 0003 and 0004 are new and go to it now.
