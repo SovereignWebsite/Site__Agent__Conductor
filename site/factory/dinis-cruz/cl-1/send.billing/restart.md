@@ -5,6 +5,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 ## Open now (keep this block current)
 Written 2026-12-31T12:13Z.
 - **Building now, v0.2.78:** 0003 to 0012, on for everybody. work/README.md has the state of each. Dinis said yes to the release (16:03:34Z, relayed by cl-1.send.conductor), with PAY empty. One message to cl-1.send.conductor when security and QA said yes to 0007 and 0008 and the whole set ran.
+- **Dinis said yes to 1p, 0.1p and the line** (31 December, 17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8). The switch-on for the release branch: work/on-278/. After the release: look at the live page in English and Portuguese as a person sees it, with the counting answered locally, then put page and press as live, with price_by, into the catalogue.
 - **Then:** the field "count" and the new jobs in units/catalogue.json (cl-1.send.dev-ops, work/send-1108/one-list.md), and a copy into website/data/usage-units.json with its SHA-256; opening as a unit; the other jobs; the note from the bill.
 - The clone: branch jobs-2, v0.2.76 with 0089 of cl-1.send.dev-ops and 0003 to 0012.
 - Tests: SEND_API=<clone of SGit-AI__Website__Send__API>, AXE=<folder of axe-core>, `node --test tests/test_usage.mjs`; the gate: python3 tools/build.py, then tools/check.py. Never build while tests run.

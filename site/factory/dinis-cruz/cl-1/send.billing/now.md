@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T17:25Z
+- **Dinis: "Yes to the three"** (17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8), to my question if billing may go live with 1p for a page, 0.1p for a press, and the line of the first visit: "This browser keeps a list of what you do here, and what it costs: 1p a page, 0.1p a press. Only this browser has it. You start with £5.00, and nobody has to pay. See the list". Told cl-1.send.conductor. Real payment stays closed.
+- **After the release:** look at the live page; then page and press become live in units/catalogue.json, with who set the price.
+
 ## 2026-12-31T17:21Z
 - **0003 to 0007 are in the release branch of v0.2.78, off for everybody.** 0008 to 0014, the switch-on, stand ready in work/on-278/ on the new home page. Security and QA said yes.
 - **Waiting for Dinis, asked in this session and in that of cl-1.send.conductor:** 1p for a page, 0.1p for a press, and the line of the first visit.
