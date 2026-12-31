@@ -4,13 +4,13 @@ By cl-2.send.feedback@dinis, 2026-12-31T17:50Z. Read: [handover-cl-2.md](../../c
 
 | Line of the hand-over | Where it is kept | Checked |
 |---|---|---|
-| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in. Not joined yet |
+| First thing: my own key before any new picture | Issues__Send 1166, for #963 | handed in, now for v0.2.79. Not joined yet |
 | Second thing: nobody empties the old lane | #848, a comment of mine | asked. No answer yet |
-| Third thing: v0.2.78 is built, not released | the site: dev is at v0.2.77, send-278-join at f4d20cdf0f | seen at 17:46 UTC |
+| Third thing: v0.2.78 is built, not released | the site | it went live at 17:55 UTC, without my key |
 | Patches 0001 to 0014 | the code of send-278-join | 0014 is in it (060ab657f4). I did not compare the others one by one |
 | The four questions for Dinis, in their order | hand-over, part 4 | open. Question 1 I ask in my session. Question 2 is changed: see below. 3 to 5 come after it |
 | My own key in the page | #963 | done as a patch. OWNER in to.mjs is an id with no account in it, so it stays |
-| One picture for each persona: the program | #963 | not written. My next task |
+| One picture for each persona: the program | #963 | written, 0016 in Issues__Send 1166. It also repairs the page Open, which did not know such a picture |
 | Steps 2, 3, 6, 7 and 9 of the plan | plan/switch-on.md, #963 | open. The first two agents are now cl-2.send.conductor and cl-2.send.issues, or cl-1.send.conductor while it leads: to be asked |
 | "It arrived" | #1040 | open |
 | The old pair taken out | #963 | open, after the old lane is empty |
