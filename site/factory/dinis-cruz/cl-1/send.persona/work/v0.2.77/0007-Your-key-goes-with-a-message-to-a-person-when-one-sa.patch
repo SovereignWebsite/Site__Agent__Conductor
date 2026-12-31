@@ -1,10 +1,10 @@
-From 87951a4f7ca042b90dc560e9b2930538b29598af Mon Sep 17 00:00:00 2001
+From 8736d656daa65f6a9e97f6316aa5a5c9fdf89449 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Thu, 31 Dec 2026 14:29:11 +0000
-Subject: [PATCH 7/7] Your key goes with a message to a person, when one says
+Date: Thu, 31 Dec 2026 15:07:34 +0000
+Subject: [PATCH 7/8] Your key goes with a message to a person, when one says
  so; the tick starts off (#844, #1078)
 
-Made by cl-2.send.conductor@dinis (Issues__Send 6553daa8, issues/send-844/work/cl-2.send.conductor/card-along/along.patch).
+Made by cl-2.send.conductor@dinis (Issues__Send 6553daa8, issues/send-844/work/cl-2.send.conductor/card-along/along.patch). Fitted by cl-1.send.persona to contacts.update() and shape() of cl-1.send.dev, and to signed.js mineOf(): both changes stay.
 
 Agent: cl-1.send.persona@dinis
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
@@ -34,7 +34,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
  create mode 100644 website/assets/app/brought.js
 
 diff --git a/tests/parts.json b/tests/parts.json
-index cfbe4d9..8aa4019 100644
+index 1f4d17ea..3719269b 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -34,6 +34,7 @@
@@ -47,7 +47,7 @@ index cfbe4d9..8aa4019 100644
    {"file": "vault_list", "part": "all", "seconds": 1, "about": "one row for the two ways to open a vault (Issues__Send #1046)"},
 diff --git a/tests/test_along.mjs b/tests/test_along.mjs
 new file mode 100644
-index 0000000..7ae232d
+index 00000000..7ae232d2
 --- /dev/null
 +++ b/tests/test_along.mjs
 @@ -0,0 +1,97 @@
@@ -149,7 +149,7 @@ index 0000000..7ae232d
 +    })
 +})
 diff --git a/website/assets/app/along.js b/website/assets/app/along.js
-index 0ce922f..57e013f 100644
+index 0ce922f0..57e013f7 100644
 --- a/website/assets/app/along.js
 +++ b/website/assets/app/along.js
 @@ -1,4 +1,4 @@
@@ -187,7 +187,7 @@ index 0ce922f..57e013f 100644
  }
 diff --git a/website/assets/app/brought.js b/website/assets/app/brought.js
 new file mode 100644
-index 0000000..50f5546
+index 00000000..50f55460
 --- /dev/null
 +++ b/website/assets/app/brought.js
 @@ -0,0 +1,27 @@
@@ -219,37 +219,36 @@ index 0000000..50f5546
 +    return h('div', { id: 'brought' }, h('p', {}, 'Their key came with it, so you can answer.'), warn || '', row(back, save), says, place)
 +}
 diff --git a/website/assets/app/keystore.js b/website/assets/app/keystore.js
-index 3219285..56184d2 100644
+index 62feab3f..a4bfbd35 100644
 --- a/website/assets/app/keystore.js
 +++ b/website/assets/app/keystore.js
-@@ -82,10 +82,10 @@ const stay = () => { navigator.storage?.persist?.().catch(() => {}) }
- const others = place('contacts')
- export const contacts = {
-     ...others,
--    async put({ fingerprint, publicText, name, from, created, compared, card = null, expect = null, echo = null, seen = [], last = 0, together = false, comparedCard = null, mineCard = null, early = false }) {          // early: kept while this browser had no persona yet, by a page that knows personas: it goes into the persona with the first key (first-persona.mjs)          // comparedCard: the id of the card that was compared (hex): "compared" belongs to a card; mineCard: the id of my card that was used with them in the swap          // card: their key card, version 2 (issue 410); expect, echo: the numbers of the round trip; seen: hashes of their records
-+    async put({ fingerprint, publicText, name, from, created, compared, card = null, expect = null, echo = null, seen = [], last = 0, together = false, comparedCard = null, mineCard = null, gave = null, early = false }) {          // early: kept while this browser had no persona yet, by a page that knows personas: it goes into the persona with the first key (first-persona.mjs)          // gave: the id of the card of mine that they have, by what this browser gave them (#844). comparedCard: the id of the card that was compared (hex): "compared" belongs to a card; mineCard: the id of my card that was used with them in the swap          // card: their key card, version 2 (issue 410); expect, echo: the numbers of the round trip; seen: hashes of their records
-         if (!/^to\.[\w-]+$/.test(publicText) || !name) throw new TypeError('a contact is a name and a public key')
-         const entry = { fingerprint, publicText, name, from, created, compared }
--        for (const [k, v] of Object.entries({ card, expect, echo, seen: seen.slice(-50), last, together, comparedCard, mineCard, early })) if (Array.isArray(v) ? v.length : v) entry[k] = v          // only what a contact from a key card has
-+        for (const [k, v] of Object.entries({ card, expect, echo, seen: seen.slice(-50), last, together, comparedCard, mineCard, gave, early })) if (Array.isArray(v) ? v.length : v) entry[k] = v          // only what a contact from a key card has
-         await others.put(entry)
-         stay()
-         return entry
+@@ -104,9 +104,9 @@ export const contacts = {
+     update: (fingerprint, change) => others.update(fingerprint, now => { const more = change(now); return more ? shape({ ...now, ...more }) : null }),
+ }
+ /** A contact with only the fields of a contact. */
+-function shape({ fingerprint, publicText, name, from, created, compared, card = null, expect = null, echo = null, seen = [], last = 0, together = false, comparedCard = null, mineCard = null, early = false }) {          // early: kept while this browser had no persona yet, by a page that knows personas: it goes into the persona with the first key (first-persona.mjs)          // comparedCard: the id of the card that was compared (hex): "compared" belongs to a card; mineCard: the id of my card that was used with them in the swap          // card: their key card, version 2 (issue 410); expect, echo: the numbers of the round trip; seen: hashes of their records
++function shape({ fingerprint, publicText, name, from, created, compared, card = null, expect = null, echo = null, seen = [], last = 0, together = false, comparedCard = null, mineCard = null, gave = null, early = false }) {          // early: kept while this browser had no persona yet, by a page that knows personas: it goes into the persona with the first key (first-persona.mjs)          // gave: the id of the card of mine that they have, by what this browser gave them (#844). comparedCard: the id of the card that was compared (hex): "compared" belongs to a card; mineCard: the id of my card that was used with them in the swap          // card: their key card, version 2 (issue 410); expect, echo: the numbers of the round trip; seen: hashes of their records
+     if (!/^to\.[\w-]+$/.test(publicText) || !name) throw new TypeError('a contact is a name and a public key')
+     const entry = { fingerprint, publicText, name, from, created, compared }
+-    for (const [k, v] of Object.entries({ card, expect, echo, seen: seen.slice(-50), last, together, comparedCard, mineCard, early })) if (Array.isArray(v) ? v.length : v) entry[k] = v          // only what a contact from a key card has
++    for (const [k, v] of Object.entries({ card, expect, echo, seen: seen.slice(-50), last, together, comparedCard, mineCard, gave, early })) if (Array.isArray(v) ? v.length : v) entry[k] = v          // only what a contact from a key card has
+     return entry
+ }
 diff --git a/website/assets/app/letter-write.js b/website/assets/app/letter-write.js
-index 5b9b88c..9ee49c5 100644
+index 371bbcc2..4e35eef8 100644
 --- a/website/assets/app/letter-write.js
 +++ b/website/assets/app/letter-write.js
 @@ -33,7 +33,7 @@ export async function writeBox({ send, place, contact, name = '', made = () => {
              const me = await kc.readCard(fromB64(k.card)), now = await contacts.get(contact.fingerprint) ?? contact, to = await kc.readCard(fromB64(now.card))
              const echo = now.echo && now.mineCard === hexOf(me.id) ? fromB64(now.echo) : null
              const { bytes, ask } = await L.writeLetter({ send, kc, mine: { card: fromB64(k.card), signingKey: k.signingKey }, to, text: text.value, echo })
--            await contacts.put({ ...now, expect: b64(ask), mineCard: hexOf(me.id) })          // their answer brings this number back
-+            await contacts.put({ ...now, expect: b64(ask), mineCard: hexOf(me.id), gave: hexOf(me.id) })          // their answer brings this number back
+-            await contacts.update(now.fingerprint, () => ({ expect: b64(ask), mineCard: hexOf(me.id) }))          // their answer brings this number back
++            await contacts.update(now.fingerprint, () => ({ expect: b64(ask), mineCard: hexOf(me.id), gave: hexOf(me.id) }))          // their answer brings this number back
              const names = shown.checked ? { from: k.name, to: now.name } : {}, [{ drawCard, own }, { envelope }, { toPng }] = await Promise.all([import('../secret/drawn/engine.mjs'), import('../secret/drawn/stamp.mjs'), import('../secret/drawn/png.mjs')])
              const canvas = h('canvas', { role: 'img', id: 'letter-picture', 'aria-label': `The picture of your letter${shown.checked ? ` to ${now.name}` : ''}: an envelope with a stamp and a seal. Its small marks are the encrypted letter.` })
              const drawing = envelope({ key: shown.checked ? me.id : true, turn: s => own({ s }).s }); drawCard(canvas, { bytes: L.toStrip(bytes), drawing, mood: 0, words: own({ says: drawing.says, ...letterWords(names) }) })          // in the language of the page, as every picture that one makes (#820)
 diff --git a/website/assets/app/open-file.js b/website/assets/app/open-file.js
-index bc54578..4e71e50 100644
+index bc54578a..4e71e504 100644
 --- a/website/assets/app/open-file.js
 +++ b/website/assets/app/open-file.js
 @@ -29,7 +29,7 @@ export async function openFile({ send, el, head, current, words = WORDS, keyPart
@@ -300,7 +299,7 @@ index bc54578..4e71e50 100644
      pressRow.classList.remove('hidden')
      if (asked || pressed) await openIt()                       // the press was the one that opened the key, or it came before our code
 diff --git a/website/assets/app/open.js b/website/assets/app/open.js
-index 8b7a7a4..3302fce 100644
+index 8b7a7a4a..3302fce4 100644
 --- a/website/assets/app/open.js
 +++ b/website/assets/app/open.js
 @@ -296,7 +296,7 @@ async function secret(sealed, source, current) {
@@ -313,7 +312,7 @@ index 8b7a7a4..3302fce 100644
      if (got.template === 'access-key') return el.box.replaceChildren(h('p', { class: 'sg-warn' }, 'There is an access key for sending files in this, but it did not come in one of our pictures for that. We did not take it, and we kept nothing. Ask for a new picture.'))
      tally('secret.opened')
 diff --git a/website/assets/app/picture-file.js b/website/assets/app/picture-file.js
-index fed1d40..dab81b9 100644
+index fed1d406..dab81b97 100644
 --- a/website/assets/app/picture-file.js
 +++ b/website/assets/app/picture-file.js
 @@ -29,9 +29,9 @@ export async function make({ send, file, how, view }) {
@@ -347,7 +346,7 @@ index fed1d40..dab81b9 100644
      }
      const shown = h('img', { src: url, alt: made.alt, id: 'file-picture', class: 'file-picture' }), note = h('p', { class: 'muted', id: 'picture-note' }), sized = () => { note.textContent = `The picture is ${bytesLabel(made.png.size)}. A chat that makes pictures smaller, or turns them into photos, loses the file. Nothing left this browser: no server has the file or its key.` }
 diff --git a/website/assets/app/send.js b/website/assets/app/send.js
-index be362d6..24fa642 100644
+index 14c6d21f..6c6e2d80 100644
 --- a/website/assets/app/send.js
 +++ b/website/assets/app/send.js
 @@ -447,7 +447,7 @@ function feed(soon) { if (!finding && live && what() === 'secret' && !el.form.cl
@@ -369,7 +368,7 @@ index be362d6..24fa642 100644
      const secretNow = what() === 'secret' && who.now(), gone = secretNow && secretNow.words !== '' && secretNow.person !== null && !both() && start(to)
      if (what() === 'file' && google.radio.checked && !google.signedIn()) { google.signIn().then(() => { if (google.signedIn()) el.form.requestSubmit() }, () => {}); return }      // the window opens in this press; then it goes on by itself
 diff --git a/website/assets/app/signed.js b/website/assets/app/signed.js
-index 52697cb..eb0ec80 100644
+index d6096c08..8f88ba18 100644
 --- a/website/assets/app/signed.js
 +++ b/website/assets/app/signed.js
 @@ -9,7 +9,7 @@
@@ -389,7 +388,7 @@ index 52697cb..eb0ec80 100644
 +    if (!c?.card) return {}
 +    if (!c.passing || c.mineCard) { const got = await mineFor(c, true); if (got.mine || got.several || c.mineCard || !press) return got; await (await import('./swap.js')).mine(send).catch(() => null); return mineFor(c, true) }          // a contact, and no key of mine yet: made at this press, as for an agent (#844)
      if (press) return { mine: await (await import('./swap.js')).mine(send).catch(() => null) }
-     return { mine: (await mineWithCards().catch(() => []))[0] }
+     const all = await mineWithCards().catch(() => []); return { mine: all.find(k => !k.until) ?? all[0] }          // a key that stays, as Keys shows it now: an answer to a key for one exchange would come after that key is gone (cl-1.send.persona)
  }
  const KEYLESS = 'This browser could not make a key for you, so none went with it, and they cannot answer you here.'
 -/** Does somebody who writes to this key write to an agent of ours that can answer? For the box "Your key goes with it". */
@@ -404,7 +403,7 @@ index 52697cb..eb0ec80 100644
 +    const known = !!mine && (!!c.echo && !!c.mineCard || !!c.gave && c.gave === await cardId(mine.card).catch(() => null)); return { ours: false, on: known || PERSON_STARTS_ON, known, key: !!mine }
 +}
 +/** My card has left this page, to this contact: the next time the tick starts on. Only when it is out, never for a draft. */
-+const gave = async (fingerprint, cardB64) => { const now = await contacts.get(fingerprint).catch(() => null); if (now?.card) await contacts.put({ ...now, gave: await cardId(cardB64) }).catch(() => {}) }
++const gave = async (fingerprint, cardB64) => { const now = await contacts.get(fingerprint).catch(() => null); if (!now?.card) return; const id = await cardId(cardB64); await contacts.update(fingerprint, () => ({ gave: id })).catch(() => {}) }
  export const LONGEST = 800          // bytes of a text with which my card still fits in a drawing, which holds 2,600
  export async function comparing(r, contact) {
      const kc = await card(), theirs = await kc.readCard(fromB64(contact.card)), { mine, several } = await mineFor(contact), over = async k => (await kc.pairCompare(await kc.readCard(fromB64(k.card)), theirs)).join(' ')
@@ -428,7 +427,7 @@ index 52697cb..eb0ec80 100644
 +        out: () => { if (went) gave(fingerprint, mine.card) },
          async wrap(text, template = '') {
              const now = await contacts.get(fingerprint), { bytes, ask } = await kc.signRecord({ send, signer: { privateKey: mine.signingKey }, from: me, to, content: enc(`${template}\n${text}`), purpose: 'secret', echo: now?.echo ? fromB64(now.echo) : null })
-             if (now) contacts.put({ ...now, expect: b64(ask) }).catch(() => {})          // the number that their next message gives back
+             if (now) contacts.update(fingerprint, () => ({ expect: b64(ask) })).catch(() => {})          // the number that their next message gives back
 -            return c.ours && along() && enc(text).length <= LONGEST ? { text: `${b64(bytes)}\n${mine.card}\n${template}\n${text}`, template: WITH_CARD } : { text: `${b64(bytes)}\n${template}\n${text}`, template: TEMPLATE }
 +            went = along() && enc(text).length <= LONGEST
 +            return went ? { text: `${b64(bytes)}\n${mine.card}\n${template}\n${text}`, template: WITH_CARD } : { text: `${b64(bytes)}\n${template}\n${text}`, template: TEMPLATE }
@@ -450,7 +449,7 @@ index 52697cb..eb0ec80 100644
      const { bytes, ask } = await kc.signRecord({ send, signer: { privateKey: mine.signingKey }, from: me, to, content: stored, purpose: 'file', name: cutName(name, 255), kind: cutName(kind, 100), echo: c.echo ? fromB64(c.echo) : null })
 -    if (c.ours) along?.(mine.card)
 +    along?.(mine.card, () => gave(fingerprint, mine.card))
-     const now = await contacts.get(fingerprint).catch(() => null); if (now) await contacts.put({ ...now, expect: b64(ask) }).catch(() => {})
+     await contacts.update(fingerprint, () => ({ expect: b64(ask) })).catch(() => {})
      return b64(bytes)
  }
  /** For /open/: a file whose key came with a record. stored: what was downloaded, before it was opened; name: the name inside it, after.
@@ -496,7 +495,7 @@ index 52697cb..eb0ec80 100644
 +    if (brought) return { state: 'brought', name: brought.card.name, brought, odd: got.time > Date.now() + 2 * 86400e3, got }
      const repeat = (contact.seen ?? []).includes(got.hash), odd = got.time > Date.now() + 2 * 86400e3 || got.time < (contact.last ?? 0)
      const together = !!contact.together || !!(got.echo && contact.expect && b64(got.echo) === contact.expect)
-     if (!as) await contacts.put({ ...contact, echo: b64(got.ask), seen: [...(contact.seen ?? []), got.hash], last: Math.max(contact.last ?? 0, got.time), together }).catch(() => {})
+     if (!as) await contacts.update(contact.fingerprint, now => ({ echo: b64(got.ask), seen: [...(now.seen ?? []), got.hash], last: Math.max(now.last ?? 0, got.time), together: together || !!now.together })).catch(() => {})          // with what another tab kept meanwhile
 @@ -144,13 +162,15 @@ async function verify(send, bytes, content, purpose, as = null) {
  }
  
@@ -533,7 +532,7 @@ index 52697cb..eb0ec80 100644
              s.state === 'compared' ? 'You compared the key with them.' : 'Compare the number beside their name in your contacts with them, on a call or in person, to be sure that it is them.')))
  }
 diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
-index 6abd291..9be02e7 100644
+index fc8402f9..8c278c71 100644
 --- a/website/assets/app/swap.js
 +++ b/website/assets/app/swap.js
 @@ -287,7 +287,7 @@ export async function cardGiven({ send, bytes, place, sendTo }) {
@@ -546,7 +545,7 @@ index 6abd291..9be02e7 100644
              screen(place, { step: 2, role: 'answerer', title: 'Your answer, with your key', intro: 'Send this picture back to them. It is encrypted for their key, and it carries yours.' },
                  beside(made, { share: 'share-answer', copy: 'copy-answer', save: 'save-answer' }, says, h('p', {}, line), warn || '', res.conflict ? replaceBox(res.conflict, bytes, expect, c => { kept = c }) : h('p', { id: 'swap-kept' }, 'Kept in your contacts.'), kept ? letterOffer(send, kept.name, keep) : '', await compareBox({ read, me, keep, open: !!warn, done: () => { line.textContent = `${read.name}, compared` } }), stays(), backupLine(send)))
 diff --git a/website/assets/app/unlock.js b/website/assets/app/unlock.js
-index 84b816e..b4520af 100644
+index 465372ee..e577297f 100644
 --- a/website/assets/app/unlock.js
 +++ b/website/assets/app/unlock.js
 @@ -17,7 +17,7 @@ export async function unlockKeyPart({ send, box, keyPart }) {
@@ -559,7 +558,7 @@ index 84b816e..b4520af 100644
      } catch (e) { throw e.code === 'EDAMAGED' ? damaged() : e }
  }
 diff --git a/website/assets/app/who.js b/website/assets/app/who.js
-index b29b233..91eea0b 100644
+index b29b2334..91eea0b8 100644
 --- a/website/assets/app/who.js
 +++ b/website/assets/app/who.js
 @@ -79,7 +79,7 @@ export function whoCanOpen({ send, onChange, onEdit = () => {}, onText = () => {
@@ -572,7 +571,7 @@ index b29b233..91eea0b 100644
      function nobody() { latest++; along?.gone(); recipient = null; pick.value = ''; keepBox.classList.add('hidden'); shut(false); onEdit() }
      /** A chosen contact closes the question (Issues__Send #844): "To: (name)" and "Change", and no box for a key on the page, where a message could be typed by mistake. */
 diff --git a/website/lang/pt/open-letters.json b/website/lang/pt/open-letters.json
-index a395db8..a788931 100644
+index a395db87..a788931f 100644
 --- a/website/lang/pt/open-letters.json
 +++ b/website/lang/pt/open-letters.json
 @@ -20,6 +20,7 @@
@@ -593,7 +592,7 @@ index a395db8..a788931 100644
   "This letter is damaged or incomplete. Ask for it again, as a file.": "Esta carta está estragada ou incompleta. Pede-a outra vez, como ficheiro.",
   "This letter is for another key, not for yours. Nothing was opened.": "Esta carta é para outra chave, não para a tua. Nada foi aberto.",
 diff --git a/website/lang/pt/send-agents.json b/website/lang/pt/send-agents.json
-index fc3df56..5f30d15 100644
+index fc3df56a..5f30d15e 100644
 --- a/website/lang/pt/send-agents.json
 +++ b/website/lang/pt/send-agents.json
 @@ -16,8 +16,14 @@
@@ -612,7 +611,7 @@ index fc3df56..5f30d15 100644
   "Your key goes with it, so they can answer": "A tua chave vai junto, para que possam responder"
  }
 diff --git a/website/static/test-agents/agent.mjs b/website/static/test-agents/agent.mjs
-index 765a48c..e5f376f 100644
+index 765a48c5..e5f376ff 100644
 --- a/website/static/test-agents/agent.mjs
 +++ b/website/static/test-agents/agent.mjs
 @@ -103,8 +103,8 @@ export function openMessage(m, { key, passphrase }) {
@@ -627,7 +626,7 @@ index 765a48c..e5f376f 100644
      if (/^(key|file)(-\w{4})?$/.test(name)) fail('This is the key of a file, not a message. It is not printed.')          // also from two pictures, whose name ends in their four letters
      return { text, signed }
 diff --git a/website/static/test-agents/agent.py b/website/static/test-agents/agent.py
-index cf445b1..6ab4c5d 100644
+index cf445b13..6ab4c5d7 100644
 --- a/website/static/test-agents/agent.py
 +++ b/website/static/test-agents/agent.py
 @@ -101,8 +101,9 @@ def open_message(m, key=None, passphrase=None):  # the text, and whether a signa
@@ -643,7 +642,7 @@ index cf445b1..6ab4c5d 100644
      if len(rest) < 2 or name == 'signed': raise ValueError('damaged or incomplete')  # cut, or signed twice
      text = rest[0]
 diff --git a/website/static/test-agents/letters.mjs b/website/static/test-agents/letters.mjs
-index 1931b26..379059e 100644
+index 1931b26f..379059e2 100644
 --- a/website/static/test-agents/letters.mjs
 +++ b/website/static/test-agents/letters.mjs
 @@ -67,7 +67,7 @@ const DO = {

@@ -1,0 +1,101 @@
+From c431fc30226d2b6dd788563f4be61e881d407b92 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 15:10:16 +0000
+Subject: [PATCH 8/8] Half a key of a persona takes its other half from Google
+ Drive before one is made, and each own key is made whole
+
+completeKeys() is for cl-1.send.drive. wholeKeys() left the persona's own key half when a key from before was given out first (found by cl-1.send.drive): now each is made whole by itself.
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_login.mjs                | 12 ++++++++++++
+ website/assets/app/persona-save.mjs | 22 +++++++++++++++++-----
+ website/assets/app/swap.js          | 10 ++++++++++
+ 3 files changed, 39 insertions(+), 5 deletions(-)
+
+diff --git a/tests/test_login.mjs b/tests/test_login.mjs
+index 1a61a58f..e1e2869d 100644
+--- a/tests/test_login.mjs
++++ b/tests/test_login.mjs
+@@ -181,6 +181,18 @@ test('a file saved before the first card was given out brings the same card back
+     assert.deepEqual(await number(w.page), given); assert.equal(given[0], 1); clean(v); clean(w); await v.context.close(); await w.context.close()
+ })
+ 
++test('half a key takes its other half from the whole copy, only for the same key and never over one that is here; each own key is made whole, also beside a key from before that is given out first', async () => {
++    const v = await visitor(), w = await visitor(), x = await visitor(), P = v.page, Q = w.page, start = async page => { await go(page, '/login/'); await page.click('#start'); await page.waitForSelector('#take-file', { timeout: WAIT }) }
++    const text = page => page.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(), F = await import('/assets/app/identity-file.mjs'), I = await import('/assets/app/identity-store.mjs'), a = (await import('/assets/app/accounts.mjs')).current(); return F.asText(await F.write({ send, account: a, keys: await I.keysIn(a.keys), contacts: [], ring: { entries: [] } })) })
++    const complete = (page, whole = null) => page.evaluate(async whole => { const send = await (await import('/assets/app/api.js')).loadApi(), F = await import('/assets/app/identity-file.mjs'), S = await import('/assets/app/persona-save.mjs'), a = (await import('/assets/app/accounts.mjs')).current(), kc = await import('/assets/secret/key-card.mjs'), theirs = whole ? (await F.read({ send, text: whole })).keys : [], all = (await S.completeKeys(send, a.keys, theirs)).filter(k => !k.before); return Promise.all(all.map(async k => (await kc.readCard(Uint8Array.from(atob(k.card.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)))).compare)) }, whole)
++    await start(P); const half = await text(P); await go(P, '/keys/'); await P.waitForSelector('#save-card', { timeout: WAIT }); const whole = await text(P), [number] = await complete(P)
++    await go(Q, '/login/?new=file'); await Q.setInputFiles('#from-file-input', { name: 'half.txt', mimeType: 'text/plain', buffer: Buffer.from(half) }); await says(Q, '#progress', /is here, from its file/); assert.deepEqual(await complete(Q, whole), [number], 'the half from the whole copy: the same number'); assert.deepEqual(await complete(Q), [number], 'and it stays')
++    await start(x.page); const own = await complete(x.page, whole); assert.equal(own.length, 1); assert.notEqual(own[0], number, 'another key takes nothing of it, and gets a card of its own'); assert.deepEqual(await complete(x.page, whole), own, 'never over one that is here')
++    const y = await visitor(), Y = y.page; await start(Y); await Y.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(), K = await import('/assets/app/keystore.js'), pair = await send.keys.makeKeyPair(), k = await send.keys.importPrivateKey(await send.keys.privateKeyPem(pair.privateKey), { extractable: false }); await K.myKeys.put({ fingerprint: k.fingerprint, privateKey: k.privateKey, publicText: await send.keys.publicKeyText(k.publicKey), created: new Date(Date.now() + 5000).toISOString(), backup: false, before: true, name: 'From before' }); await (await import('/assets/app/swap.js')).mine(send) })
++    const file = String((await M.saved(Y, () => Y.click('#take-file'))).body), keys = JSON.parse(file.slice(file.indexOf('\n{') + 1)).keys; assert.equal(keys.length, 1, 'the one from before is in no file'); assert.ok(keys[0].sign?.private && keys[0].card, "the persona's own is whole in the file, although the one from before is given out first")
++    for (const q of [v, w, x, y]) { clean(q); await q.context.close() }
++})
++
+ test('a file from before its key was whole says so to who brings it in, and who may have one is told until a file is saved again', async () => {
+     const v = await visitor(), w = await visitor(), P = v.page, Q = w.page, text = page => page.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(), F = await import('/assets/app/identity-file.mjs'), I = await import('/assets/app/identity-store.mjs'), a = (await import('/assets/app/accounts.mjs')).current(); return F.asText(await F.write({ send, account: a, keys: await I.keysIn(a.keys), contacts: [], ring: { entries: [] } })) })
+     const bring = async (page, body) => { await go(page, '/login/?new=file'); await page.setInputFiles('#from-file-input', { name: 'made-up.txt', mimeType: 'text/plain', buffer: Buffer.from(body) }) }, made = (page, day) => page.evaluate(day => { const k = 'send.sgit.ai.accts'; localStorage.setItem(k, JSON.stringify(JSON.parse(localStorage.getItem(k)).map(a => ({ ...a, made: day })))) }, day), area = async page => { await go(page, '/login/'); await page.waitForSelector('#take-file', { timeout: WAIT }) }
+diff --git a/website/assets/app/persona-save.mjs b/website/assets/app/persona-save.mjs
+index 02d71f75..34633abf 100644
+--- a/website/assets/app/persona-save.mjs
++++ b/website/assets/app/persona-save.mjs
+@@ -3,15 +3,27 @@
+  * and an entry is left out only when the person says so. /login/ and Keys (after a first key, where the backup of a key was offered before) use it.
+  * Gives true when the file was saved: then the key would outlive this browser, and that is the badge "Key holder" (cl-1.send.conductor, 30 Dec 2026). */
+ import { status, saveAs, sure } from './ui.js'
+-import { keysIn, contactsIn, tellParts } from './identity-store.mjs'
++import { keysIn, contactsIn, tellParts, db, ask, done } from './identity-store.mjs'
+ import { current, RING, SAVED_AT } from './accounts.mjs'
+ 
+ /** The keys of this persona, whole, for a file or a copy in Google Drive: with the key that signs and the card. "Start" makes only the half that encrypts, and the rest came with the
+  *  first card that was given out; a file saved before that brought back another card, with another number than the one that people had compared. So the rest is made before the file is written. */
+-export async function wholeKeys(send, db) {
+-    const keys = await keysIn(db), half = k => !k.until && !k.before && !(k.signingKey && k.card)
+-    if (!keys.some(half)) return keys
+-    await (await import('./swap.js')).mine(send); return keysIn(db)          // a fault here stops the saving: no file is better than half a one that says it is whole
++const half = k => !k.until && !k.before && !(k.signingKey && k.card)
++export async function wholeKeys(send, name) {
++    const lack = (await keysIn(name)).filter(half); if (!lack.length) return keysIn(name)
++    const { makeWhole } = await import('./swap.js'); for (const k of lack) await makeWhole(send, k.fingerprint)          // each one by itself, and not the one that is given out now: that can be a key from before, and then the persona's own stayed half (cl-1.send.drive)
++    const now = await keysIn(name); if (now.some(half)) throw new Error('The key of this persona could not be made whole, so nothing was saved.'); return now          // no file is better than one that lacks a half
++}
++
++/** The same for a persona that is in Google Drive too: the half that is missing here comes from there first, and is made only when Drive has none. Else a device that took a half copy would make a second card, although
++ *  the right one lies in Drive. theirs: the keys that read() of identity-file.mjs gave, checked there. Only for the same key, only what is missing, and never over a key that signs or a card that is here. */
++export async function completeKeys(send, name, theirs = []) {
++    const full = new Map(theirs.filter(k => k.signingKey && k.signingPublic && k.card).map(k => [k.fingerprint, k])), lacks = k => half(k) && !k.signingKey && !k.card && full.has(k.fingerprint)
++    if ((await keysIn(name)).some(lacks)) {
++        const d = await db(name); if (!d) throw new Error('The keys of this persona cannot be read.')
++        try { const t = d.transaction('mine', 'readwrite'), s = t.objectStore('mine'); for (const k of await ask(s.getAll())) if (lacks(k)) { const { filed: _, ...was } = k, { signingKey, signingPublic, card, name: said } = full.get(k.fingerprint); s.put({ ...was, signingKey, signingPublic, card, name: said }) } await done(t) } finally { d.close() }
++    }
++    return wholeKeys(send, name)
+ }
+ 
+ export async function saveFile(place) {
+diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
+index 8c278c71..42b147da 100644
+--- a/website/assets/app/swap.js
++++ b/website/assets/app/swap.js
+@@ -51,6 +51,16 @@ export async function mine(send, name, once = false) {
+     await myKeys.put(entry)
+     return entry
+ }
++/** One key of a persona made whole: its key that signs, when it has none, and its card, with the name of the persona. What is there already stays. Read again just before it is written, so that two tabs do not make two. */
++export async function makeWhole(send, fingerprint) {
++    const make = async () => {
++        const k = await myKeys.get(fingerprint); if (!k || k.signingKey && k.card) return k
++        const { filed: _, ...was } = k, entry = { ...was, name: fits(accountNow()?.name ?? '') || k.name || madeUpName() }
++        if (!k.signingKey) { const s = await kc.makeSigningKey(); entry.signingKey = await crypto.subtle.importKey('pkcs8', await crypto.subtle.exportKey('pkcs8', s.privateKey), P256, leaves(), ['sign']); entry.signingPublic = s.publicKey; entry.signingBackup = false }
++        entry.card = b64(await cardOf(send, entry, entry.name)); await myKeys.put(entry); return entry
++    }
++    return navigator.locks ? navigator.locks.request('send.sgit.ai.whole-key', make) : make()
++}
+ const cardOf = async (send, entry, name) => kc.makeCard({ encryptKey: (await send.keys.readPublicKey(entry.publicText)).publicKey, signing: { publicKey: entry.signingPublic, privateKey: entry.signingKey }, name })
+ 
+ /** The same key with another name on its card. */
+-- 
+2.43.0
+

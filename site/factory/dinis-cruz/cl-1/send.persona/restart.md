@@ -9,7 +9,7 @@ The "## Key" and "## Recycle" sections are the fixed rules, so keep open items a
 - Licensed: licence/licence.json. A `Licence:` trailer on every commit. Pull requests on Issues__Send only after a yes of Dinis in this session.
 - The border with cl-1.send.dev is agreed: border.md. "A persona today" (today/index.html) has three proposals: Dinis chooses.
 - The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
-- Patches for v0.2.76: the table in work/v0.2.76/README.md. Next: completeKeys() for cl-1.send.drive, then 1063 with cl-1.send.design (Dinis is asked which drawing).
+- Patches for v0.2.77: work/v0.2.77/README.md. Next: the list of what is closed with "the newest key"; then 1063 once Dinis has chosen a drawing.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

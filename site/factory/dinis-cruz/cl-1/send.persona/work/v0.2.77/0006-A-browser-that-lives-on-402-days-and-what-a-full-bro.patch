@@ -1,7 +1,7 @@
-From d9f177aacb8a1bae67c613734103646f2d0163b3 Mon Sep 17 00:00:00 2001
+From b4904d4078aca00d1e876a65406ce61f9256467a Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Thu, 31 Dec 2026 14:29:11 +0000
-Subject: [PATCH 6/7] A browser that lives on: 402 days, and what a full
+Date: Thu, 31 Dec 2026 15:07:34 +0000
+Subject: [PATCH 6/8] A browser that lives on: 402 days, and what a full
  browser says (#848, #1079)
 
 Made by cl-2.send.conductor@dinis (Issues__Send 6553daa8, issues/send-848/work/cl-2.send.conductor/lives-on/lives.patch).
@@ -23,7 +23,7 @@ Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
  create mode 100644 website/assets/app/no-room.js
 
 diff --git a/tests/parts.json b/tests/parts.json
-index 51a5f02..cfbe4d9 100644
+index b2679384..1f4d17ea 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
 @@ -33,6 +33,7 @@
@@ -36,7 +36,7 @@ index 51a5f02..cfbe4d9 100644
    {"file": "vault_list", "part": "all", "seconds": 1, "about": "one row for the two ways to open a vault (Issues__Send #1046)"},
 diff --git a/tests/test_lives_on.mjs b/tests/test_lives_on.mjs
 new file mode 100644
-index 0000000..fd9ca70
+index 00000000..fd9ca700
 --- /dev/null
 +++ b/tests/test_lives_on.mjs
 @@ -0,0 +1,66 @@
@@ -107,7 +107,7 @@ index 0000000..fd9ca70
 +    test('what the page says then is there in Portuguese too', async () => { await go(page, '/pt/send/'); await page.waitForLoadState('networkidle'); await page.evaluate(() => import('/assets/app/no-room.js').then(m => m.tell())); await says(page, '#no-room', new RegExp(pt('This browser has no room left for what Send keeps.').replace(/[.?]/g, '\\$&'))); assert.deepEqual([...v.faults, ...friend.faults].filter(f => !/quota/i.test(f)), []) })
 +})
 diff --git a/website/assets/app/api.js b/website/assets/app/api.js
-index b4a2518..7816557 100644
+index b4a2518c..78165579 100644
 --- a/website/assets/app/api.js
 +++ b/website/assets/app/api.js
 @@ -14,7 +14,17 @@ export const DEFAULT_ENDPOINT = ENDPOINTS[0].endpoint
@@ -130,7 +130,7 @@ index b4a2518..7816557 100644
  /** Once for the page, however many ask: nobody gets the API before the identity of this tab is known. After a fault the next one tries again. */
  export const loadApi = () => loading ??= load().catch(e => { loading = null; throw e })
 diff --git a/website/assets/app/hand-over.js b/website/assets/app/hand-over.js
-index ed7a3e4..351c111 100644
+index ed7a3e4d..351c1119 100644
 --- a/website/assets/app/hand-over.js
 +++ b/website/assets/app/hand-over.js
 @@ -16,7 +16,7 @@ import { lockKey } from './lock.js'
@@ -153,7 +153,7 @@ index ed7a3e4..351c111 100644
              before, steps.node, again, sides,
 diff --git a/website/assets/app/no-room.js b/website/assets/app/no-room.js
 new file mode 100644
-index 0000000..340c9bc
+index 00000000..340c9bc0
 --- /dev/null
 +++ b/website/assets/app/no-room.js
 @@ -0,0 +1,10 @@
@@ -168,7 +168,7 @@ index 0000000..340c9bc
 +        h('p', {}, 'To make room, forget what you do not need any more in ', h('a', { href: '/sent/', target: '_blank', rel: 'noopener' }, 'What you sent'), '.')))
 +}
 diff --git a/website/assets/app/send.js b/website/assets/app/send.js
-index 8afd338..be362d6 100644
+index 89ecd0b7..14c6d21f 100644
 --- a/website/assets/app/send.js
 +++ b/website/assets/app/send.js
 @@ -9,7 +9,7 @@
@@ -190,7 +190,7 @@ index 8afd338..be362d6 100644
  
  async function sendVault(picked, view) {
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
-index 4fb9224..40dca2e 100644
+index c7507aa6..392c5da4 100644
 --- a/website/assets/feedback/page.mjs
 +++ b/website/assets/feedback/page.mjs
 @@ -150,7 +150,7 @@ async function memory(account) {
@@ -203,7 +203,7 @@ index 4fb9224..40dca2e 100644
       *  What a tab of before writes under the old name is joined in, never put in the place of this list, and kept under the new name at once. */
      addEventListener('storage', async e => {
 diff --git a/website/lang/pt/every-page.json b/website/lang/pt/every-page.json
-index 22043f2..528fa45 100644
+index 22043f26..528fa450 100644
 --- a/website/lang/pt/every-page.json
 +++ b/website/lang/pt/every-page.json
 @@ -43,6 +43,8 @@

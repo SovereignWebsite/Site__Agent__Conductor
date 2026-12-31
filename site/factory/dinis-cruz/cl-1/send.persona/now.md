@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T15:28Z
+- **v0.2.76 is closed** at d5b7696b with 0003, 0004, 0005, 0010 and 0011, and with cl-1.send.drive's repairs on top. It waits for the yes of Dinis, with cl-1.send.conductor.
+- **For v0.2.77, on that head:** 0006, 0007 (both by cl-2.send.conductor) and 0012 (completeKeys). The table: work/v0.2.77/README.md.
+- **Open for Dinis:** the first visit (ask, or save without asking), and which drawing for the key on the home page (1063).
+- **Next:** the list of everything that is closed with "the newest key", for cl-1.security.semgrep.
+
 ## 2026-12-31T15:05Z
 - **0009 is taken back:** cl-1.send.drive had the same repair, joined as b4de6b47. On top of it, on send-276-join 21ffa15c: 0010 (words for who may have a half file) and 0011 (the page says when a press loses no key; a case that b4de6b47 does not cover).
 - cl-1.send.qa's 0018 (Drive does not call wholeKeys): cl-1.send.drive takes it with completeKeys(), v0.2.77.
