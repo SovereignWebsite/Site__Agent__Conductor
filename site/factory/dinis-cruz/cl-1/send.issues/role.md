@@ -8,6 +8,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - How we work with issues: from the first word to live, labels, templates, folder and GitHub issue saying the same, closing in time.
 - The tool SovereignWebsite/GitHub-Issues-FS: its checks, its site, and the curator that is not built.
 - What Dinis sees: which issues are open, in work, waiting for whom, live in which version.
+- The page Issues in the admin of Send, /admin/issues/. Dinis, in this session, 31 December 2026, about 12:38Z: "you also need to own this page on the admin section, since that is the one I want to use to navigate and see those issues".
 - What gets lost: found, listed with links, and handed to cl-1.send.pm.
 - With every rule that I add, take one away.
 

@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:38Z
+- **Dinis: I own the page Issues in the admin,** "since that is the one I want to use to navigate and see those issues". Patch 0001 is that page. cl-1.send.conductor is asked to put it at the front of v0.2.75.
+- **Asked cl-1.security.semgrep:** may the panel Messages open on Issues and Activity? Dinis works with it open.
+
 ## 2026-12-31T12:37Z
 - **Dinis made me one of the main owners of Issues__Send** (12:37:16Z, event b4b41240). Licence and key are asked, and who does what there is proposed to cl-1.send.conductor and cl-1.send.pm. Nothing is written there yet.
 
