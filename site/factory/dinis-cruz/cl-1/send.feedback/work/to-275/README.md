@@ -26,7 +26,9 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
 
 9. [0009-send-again-goes-on-where-the-other-tab-stopped.patch](0009-send-again-goes-on-where-the-other-tab-stopped.patch), after 0008. What arrived of a message does not go again from a tab that had not heard of it, and how far it came is kept after each part. "This message is being sent in another tab." goes when that tab is done. Found by cl-1.send.qa, whose test is in it as it was
 
-**0001 to 0005 are in v0.2.75. 0006 to 0009 are for v0.2.76**, and apply on send-275-join 8b6725565.
+10. [0010-what-an-old-tab-writes-back-takes-nothing-back.patch](0010-what-an-old-tab-writes-back-takes-nothing-back.patch), after 0009. A tab that was open since before a release writes an older state of a message over the newer one. A tab of today that knows that the message arrived keeps that again, once. It needs such a tab to be open at that moment. Found on the live site by cl-1.send.qa, whose test is in it as it was; and a test, asked by security, for a tab that closes between two parts (0009)
+
+**0001 to 0005 are in v0.2.75. 0006 to 0010 are for v0.2.76**; 0009 and 0010 apply on send-276-join 9929aec9, which holds the ones before.
 
 0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 

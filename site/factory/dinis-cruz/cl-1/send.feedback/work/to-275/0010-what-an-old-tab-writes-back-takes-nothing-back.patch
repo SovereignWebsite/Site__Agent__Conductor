@@ -1,0 +1,40 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index af2871ef8..1d2afe502 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -256,6 +256,20 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         const two = await v.context.newPage(); await open(two); most = 0; await page.fill('#fb-text', 'Medlar, slow'); await page.click('#fb-send'); await is(page, 'Medlar, slow', 'failed'); await is(two, 'Medlar, slow', 'failed'); most = 99; wait = 2000
+         await again(page, 'Medlar, slow'); const b = at(two, 'Medlar, slow').locator('button:text("Send again")'); await page.waitForTimeout(300); if (await b.count()) await b.click(); await is(two, 'Medlar, slow', 'server'); await two.waitForFunction(() => !/being sent in another tab/.test(document.querySelector('#feedback').innerText), null, { timeout: 4000 }); assert.equal(taken, 3); await v.context.close()
+     })
++    test('a tab from before a release still has a message as "sending" and writes that back later: Messages says that it arrived, also when it is opened again, and does not offer to send it twice (cl-1.send.qa, seen on the live site, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v, cors = { 'access-control-allow-origin': '*' }; let taken = 0; v.lost = true; await v.context.route(LANE, async r => { taken++; await new Promise(ok => setTimeout(ok, 1500)); await r.fulfill({ contentType: 'application/json', headers: cors, body: '{"ok":true}' }) }); await setUp(page)
++        const old = await v.context.newPage(); await go(old, '/learn/'); const kept = p => p.evaluate(() => Object.keys(localStorage).filter(k => k.endsWith('send.sgit.ai.feedback-kept.2')).map(k => [k, localStorage.getItem(k)])), is = (p, state) => p.waitForFunction(s => [...document.querySelectorAll('.fb-message')].find(m => m.textContent.includes('Bullace, sent'))?.dataset.state === s, state, { timeout: WAIT })
++        await page.fill('#fb-text', 'Bullace, sent'); await page.click('#fb-send'); await is(page, 'sending'); await page.waitForTimeout(500); const then = await kept(old); assert.equal(then.length, 1); await is(page, 'server'); await page.waitForTimeout(500); assert.notDeepEqual(await kept(old), then)
++        await old.evaluate(l => l.forEach(([k, x]) => localStorage.setItem(k, x)), then); await page.waitForTimeout(1000); await is(page, 'server')          // what a tab of v0.2.74 does at the next letter typed in it
++        await go(old, '/feedback/'); await old.waitForSelector('.fb-message', { timeout: WAIT }); assert.equal(await old.locator('.fb-message', { hasText: 'Bullace, sent' }).getAttribute('data-state'), 'server', 'opened again'); assert.equal(await old.locator('.fb-again').count(), 0); assert.equal(taken, 1); await v.context.close()
++    })
++    test('a tab that closes on the way: "Send again" in another one goes on after the part that arrived (asked by cl-1.security.semgrep)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v, cors = { 'access-control-allow-origin': '*' }; let taken = 0, hang = true; v.lost = true
++        await v.context.route(LANE, async r => { if (taken && hang) return; taken++; await r.fulfill({ contentType: 'application/json', headers: cors, body: '{"ok":true}' }) }); await setUp(page); const two = await v.context.newPage()
++        await page.locator('#fb-picture').setInputFiles([{ name: 'a.png', mimeType: 'image/png', buffer: picture }, { name: 'b.png', mimeType: 'image/png', buffer: await readFile(path.join(M.ROOT, 'website/assets/app-icon-180.png')) }]); await page.waitForFunction(() => document.querySelectorAll('#fb-pictures img').length === 2, null, { timeout: WAIT })
++        await page.fill('#fb-text', 'Sloe, closed on the way'); await page.click('#fb-send'); for (let i = 0; i < 200 && !taken; i++) await page.waitForTimeout(50); await page.waitForTimeout(800); assert.equal(taken, 1); await page.close(); hang = false
++        await go(two, '/feedback/'); const at = two.locator('.fb-message', { hasText: 'Sloe, closed on the way' }); await at.locator('button:text("Send again")').click({ timeout: WAIT }); await two.waitForFunction(() => document.querySelector('.fb-message')?.dataset.state === 'server', null, { timeout: WAIT }); assert.equal(taken, 2, 'two parts, each once'); await v.context.close()
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index 06747421e..ea1417dc9 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -161,7 +161,9 @@ async function memory(account) {
+             if (mine(OLD)) { const draft = has.draft; has = Object.assign(has, join(has, { sent: [], ...new_ })); if (draft) has.draft = draft; keepOld = false; memoryChanged(); save({}); return }          // the words here stay; with none here, the old tab's
+             const gone = new Set([...has.gone ?? [], ...new_.gone ?? []]), going = has.sent.filter(m => m.state === 'sending' && !new_.sent.some(x => x.id === m.id) && !gone.has(m.id)); has.sent = [...going, ...new_.sent.map(m => { const mine = has.sent.find(x => x.id === m.id); return !mine ? m : POSTING.has(m.id) || mine.state === 'sending' && m.state === 'sending' ? mine : further(m, mine) })]; has.gone = [...gone].slice(-GONE)
+             if ((new_.last ?? 0) >= (has.last ?? 0)) Object.assign(has, { read: new_.read ?? has.read, last: new_.last, looked: new_.looked, answers: new_.answers, got: new_.got ?? has.got, looks: new_.looks ?? has.looks })          // and the answers that it got
+-            has.picked = { ...has.picked, ...new_.picked }; has.said = { ...has.said, ...new_.said }; memoryChanged() } catch { /* of another key */ }
++            has.picked = { ...has.picked, ...new_.picked }; has.said = { ...has.said, ...new_.said }; memoryChanged()
++            if (new_.sent.some(m => m.state !== 'server' && has.sent.find(x => x.id === m.id)?.state === 'server')) save({})          // a tab from before a release wrote an older state over it: what arrived is kept again. That tab does not answer, so it ends here (cl-1.send.qa)
++        } catch { /* of another key */ }
+     })
+     if (moved || ends) save({})          // joined from the old name, or opened with a key that ends: kept at once under the new name with one that stays, also when nobody writes (cl-1.send.qa)
+     /** One message as it is kept now, also when this tab has not heard yet what another one wrote. */

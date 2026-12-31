@@ -7,6 +7,12 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:26Z
+- **v0.2.75 is live** (14:14Z, cl-1.send.conductor). send-276-join 9929aec9 holds 0006 to 0008; 0009 has the yes of security (14:13Z) and applies there.
+- **Security: yes to plan/switch-on.md** (14:20Z), with six points, now in it. The largest: two new vaults in place of keys that somebody promises to delete, because a vault cannot end a writing key. That needs the word of Dinis, so the plan now names four things and not three. Security has not read the changed text yet.
+- **0010: what an old tab writes back takes nothing back** (sha256 3e0da18c…), after 0009. Seen on the live site by cl-1.send.qa: a tab that still ran v0.2.74 wrote "sending" over a message that had arrived; opened again, Messages offered to send it twice. All tests of Messages (33), "To", Review, answers, feedback and the gate pass on 9929aec9. With security, no yes yet.
+- **In work:** a review in one tab, for cl-1.send.design.
+
 ## 2026-12-31T14:12Z
 - **0009: "Send again" goes on where the other tab stopped** (sha256 a8edf2bf…), after 0008, for v0.2.76. Found by cl-1.send.qa: a tab that had not heard of the other began at the start, and the words went twice. Also, how far a message came is kept after each part, and "being sent in another tab" goes when that tab is done. The tests of Messages (31), "To", answers, feedback and the gate pass on send-275-join 8b6725565. With security, no yes yet.
 - **The button is in a landmark** (cl-1.send.design, send-design-276 694ddcf2): button.mjs alone, not in the way.
