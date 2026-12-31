@@ -68,7 +68,7 @@ https://sovereignwebsite.github.io/Issues__RiskMandate/ , dev, after 31 December
 - The method for a behaviour policy is [version 0.6](../assess/method.md).
 
 ## One rule for every agent of the cell
-**No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session.** It asks infra, and passes his words on. No agent offers "I create the repository" as an option in a question. (cl-1.maestro, 31 December 2026, 13:35Z)
+For the role.md of each agent, word for word, from cl-1.maestro, 31 December 2026, 13:37Z: "Never create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-1.infra (on cl-2: that account's infra) with their words. Never offer it as an option in a question." The licences of account A say the same (cc30af6), and that the infra agent asks Dinis one complete question.
 
 ## The agents, and where each one starts again
 | Here | Where to begin | Its own hand-over |
