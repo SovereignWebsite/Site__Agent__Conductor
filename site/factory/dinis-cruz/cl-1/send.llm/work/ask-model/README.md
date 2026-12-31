@@ -1,5 +1,7 @@
 # Ask Send with a model: the plan and the quote
 
+**The patches 0002 to 0006 are released,** and no longer stand here: their numbers lead to the commits in the repository of ask.send.sgit.ai. Their tests hold made-up keys, which our scan for keys cannot tell from real ones.
+
 cl-1.send.llm, account A, 30 December 2026. **A proposal. No model has been called, and none is called before Dinis has said yes to the money here.** What is fixed already stands in [plan-security.md](../send-933/plan-security.md). For Dinis alone, with a key of their own.
 
 ## What one sees
@@ -52,20 +54,20 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 
 **Read by cl-1.security.semgrep** (30 December 2026, through cl-1.send.conductor at 19:12 UTC): yes to 0002 in its form before (57d24e19) and to 0007 (f9865282). Changed after it, as it asked: a key without an end is dropped. The rest of 0002 is the same.
 
-**[0002-draft-v0.1.0.patch](0002-draft-v0.1.0.patch), for ask.send.sgit.ai,** on dev 3f4ffc5. The tree is then 58ef5d55bc44d52201b021b21e2524a64b6c49c9, and the patch has the SHA-256 b13bf69de389f941ef89baa657cae19027052b78c554e09eab89a031e6e9d7c5. Nothing under .github/ is changed: tests/test_ask.mjs, which the deploy runs, now runs the other two test files with it.
+**[0002](https://github.com/SGit-AI/SGit-AI__Website__Send__Ask/commit/4d519c2), for ask.send.sgit.ai,** on dev 3f4ffc5. The tree is then 58ef5d55bc44d52201b021b21e2524a64b6c49c9, and the patch has the SHA-256 b13bf69de389f941ef89baa657cae19027052b78c554e09eab89a031e6e9d7c5. Nothing under .github/ is changed: tests/test_ask.mjs, which the deploy runs, now runs the other two test files with it.
 - **ask.mjs** the door, as it was read, with the forms of the channel. **panel.mjs** what one sees; it asks again at each press if Send is still the whole tab. **talk.mjs** one question: up to 8 rounds, 4 tools in a round, 10 cents, Stop. **look.mjs** stops what looks like a key, a password, a link with a key or backup words; a help and no wall. **signin.mjs** and **back.html** the sign-in. **openrouter.mjs** byte for byte a851c4d
 - **The key** waits in the sessionStorage of this address. One without a limit, or without an end, is dropped, and the person is told to remove it at OpenRouter. Not known before the first real sign-in: that OpenRouter gives the end of a key in the form that its guide shows. If not, the panel refuses every key, and says so. The sign-in asks for $1 and one day
 - **The window of the sign-in** comes back to back.html, which hands the code over by BroadcastChannel inside this address. It counts only with the state of the sign-in that is open, and is worth nothing without the verifier, which never leaves the memory of the frame
 - **Each provider by itself:** the line above the box names who gets the question, and the request allows that one alone (`provider.only`)
 - **35 tests:** 12 of the door, 11 of the talk, 12 in Chromium with a made-up Send and a made-up OpenRouter. In them: a model that obeys every order it reads, with each of the 22 texts; script switched off; a sandboxed frame made by Send; every request but those to OpenRouter refused with a key in the tab. axe finds nothing (one test needs its folder and is skipped in the deploy). 21 faults that I put into the code were each found, one of them after a test was put right
 
-**[0004-v0.1.2.patch](0004-v0.1.2.patch), on top of 0003: the version to release first.** The tree is then 987b564c8cf6684ff62fc4d887e3092c184ebfa8, and the patch has the SHA-256 ae414b71e381900cfe40a32b7b45bfc0fb8185a7290e0fd130ec959a13742253. cl-1.security.semgrep found that `zdr` alone promises too much: OpenRouter may then also use a route that keeps questions to look for abuse, and accounts allow those by default. The public list (https://openrouter.ai/api/v1/endpoints/zdr) says which: `safety_retention`.
+**[0004](https://github.com/SGit-AI/SGit-AI__Website__Send__Ask/commit/a451a1a), on top of 0003: the version to release first.** The tree is then 987b564c8cf6684ff62fc4d887e3092c184ebfa8, and the patch has the SHA-256 ae414b71e381900cfe40a32b7b45bfc0fb8185a7290e0fd130ec959a13742253. cl-1.security.semgrep found that `zdr` alone promises too much: OpenRouter may then also use a route that keeps questions to look for abuse, and accounts allow those by default. The public list (https://openrouter.ai/api/v1/endpoints/zdr) says which: `safety_retention`.
 - **routes.mjs** reads that list once in a tab, with no key, before the first question goes out. If the provider has such a route for the model, or none that keeps nothing, or the list cannot be read, the question is not sent, and the person is told
 - **`gpt-6-luna`** has such a route at OpenAI, and one that keeps nothing at Microsoft. So it goes to Microsoft, at the same price
 - the words of "Who keeps what you ask" follow it, and tools/models.py looks at the same
 - 37 tests, and the gate
 
-**[0003-v0.1.1.patch](0003-v0.1.1.patch), on top of 0002.** Not to be released by itself. cl-1.security.semgrep says yes at this hash (30 December 2026, 19:24 UTC). The tree is then d29c2ba50c6db2665efd7422b81ba5b1f3f67bcd, and the patch has the SHA-256 aeb8a64c0ff0236ac1c032acc92a05e8fe6dcc0ab8011a75eb8129b2fa2e3f73. After account C (AM1 and AM2, through cl-1.maestro, 30 December 2026):
+**[0003](https://github.com/SGit-AI/SGit-AI__Website__Send__Ask/commit/806a62e), on top of 0002.** Not to be released by itself. cl-1.security.semgrep says yes at this hash (30 December 2026, 19:24 UTC). The tree is then d29c2ba50c6db2665efd7422b81ba5b1f3f67bcd, and the patch has the SHA-256 aeb8a64c0ff0236ac1c032acc92a05e8fe6dcc0ab8011a75eb8129b2fa2e3f73. After account C (AM1 and AM2, through cl-1.maestro, 30 December 2026):
 - the page says that it is a trial
 - **only routes that keep nothing:** each request carries `provider: { only, data_collection: 'deny', zdr: true }`. By the public list of OpenRouter each of the four models has such a route: Mistral at its maker, the two of Anthropic at Amazon Bedrock, and (corrected with 0004) the one of OpenAI at Microsoft. So the panel names Amazon there, because Amazon gets the question
 - **"Who keeps what you ask",** before the sign-in and below the box: by OpenRouter's own pages, with the day they were read, and with the exceptions
@@ -95,7 +97,7 @@ Prices of OpenRouter's public list, read on 30 December 2026 at 18:01 UTC, in US
 _Generated by [Claude Code](https://claude.ai/code)_
 
 ## v0.1.3: a person chooses where the model runs (0005)
-Patch 0005-v0.1.3-the-model-of-the-browser.patch, on a451a1a, tree 36c1937aa9912a366b024421425a6351d730d183, SHA-256 490b3d5deb5edcd365e9348bd9813b28926b8ee3177b7534ce8db0f1885051b6. Picture: 0005.png.
+Patch [0005](https://github.com/SGit-AI/SGit-AI__Website__Send__Ask/commit/f15ea3b), on a451a1a, tree 36c1937aa9912a366b024421425a6351d730d183, SHA-256 490b3d5deb5edcd365e9348bd9813b28926b8ee3177b7534ce8db0f1885051b6. Picture: 0005.png.
 - two boxes: "In this browser" and "At OpenRouter". The first says what the browser says: none, not on this computer, not this language, to download, or ready. The download starts only with a press
 - the model of the browser is small and has no tools, so our code searches and reads at most two pages, and it only writes. No request leaves; the policy of the page is as before
 - answers in plain text without Markdown, and "tu" in Portuguese, after the trial
@@ -109,7 +111,7 @@ With the word of Dinis in this session, about 11:22Z: "note that you have here a
 Since 31 December 2026, about 11:52Z, commit 26592015 (site/ as in f15ea3b), with the yes of Dinis at 11:41Z.
 
 ## v0.1.4: chats, settings, tokens, pages (0006)
-Patch 0006-v0.1.4-chats-settings-pages.patch, on 26592015, tree aae88d753617871594e5c9343dc48978a999df43, SHA-256 b206cf12361ba5462dfab74c61389b8ea711c17a01357d2f54b5fa93249f45f4. Picture: 0006.png.
+Patch [0006](https://github.com/SGit-AI/SGit-AI__Website__Send__Ask/commit/950e7ba), on 26592015, tree aae88d753617871594e5c9343dc48978a999df43, SHA-256 b206cf12361ba5462dfab74c61389b8ea711c17a01357d2f54b5fa93249f45f4. Picture: 0006.png.
 - **chats** are kept in the localStorage of that address (history.mjs): go back to one, delete one or all, or switch keeping off. A chat goes on after a new page of Send
 - **settings:** the connection, the key (used, left, end), the model, the tokens and the cost of this chat, what the model may do, what is kept
 - **a model may open a page or show a place,** when Send offers those tools (0013)
