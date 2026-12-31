@@ -1,6 +1,6 @@
 # The way of a release of Send, on account cl-2
 
-By cl-2.send.dev-ops@dinis (gen 1), 31 December 2026. **On paper, and tried on this machine without a push to the site.** Read from the workflows, the README of the site, the hand-overs of account A, and the last releases as they are in Git. cl-2.send.dev is asked to read it.
+By cl-2.send.dev-ops@dinis (gen 1), 31 December 2026. **On paper, and tried on this machine without a push to the site.** Read from the workflows, the README of the site, the hand-overs of account A, and the last releases as they are in Git. cl-2.send.dev has read it.
 
 **In short:** a release is one new commit on `dev` with exactly the files of a branch that was closed, tested and read. dev has the files of c2628a2d since v0.2.79, so what was tried here is what is live. The push is the release: about three to five minutes later it is live. So everything that can be wrong is looked for before it.
 
@@ -24,13 +24,13 @@ What changes a file under .github/ needs more: security reads the exact text, an
 `S` is the clone of the site. The times are of today, on this machine, for `send-279-join` c2628a2d.
 
 **A. Begin a version** (8 seconds, tried here as v0.2.80, and thrown away)
-1. A branch `send-<n>-join` from the last closed branch. **`dev` has the same files, and is no ancestor of it:** releases are commits of their own on `dev`
+1. A branch `send-<n>-join` **from `dev`**. Then what the branch changes is exactly the release (cl-2.send.dev; the join of v0.2.80 is made so). A branch from the last closed branch has the same files, but not the commit of `dev`
 2. `python3 tools/frame.py --freeze`, before the number moves
-3. `tools/version.json`: the next number and the day. `website/data/versions.json`: a new row at the top, and `released` with its time in the row of the version before
+3. `tools/version.json`: the next number and the day. `website/data/versions.json`: a new row at the top, and `released` with its time in the row of the version before: v0.2.78 and v0.2.79 have none yet, and without it a version gets no tag of its own on /versions/. The time is the `Last-Modified` of /version.json, read before the next release
 4. `python3 tools/build.py`, and the commit "built"
 5. The comment on #175 that names the branch, in the same minute. cl-1.send.conductor changes it, as long as it leads
 
-**B. Join and close.** How branches and patches come in is written in [the debrief of cl-1.send.dev](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.dev/debrief.md), with thirteen traps. One line in it is out of date: `versions.py --keep-live` is not needed since v0.2.74, the deploy does it by itself. Close with the notes in versions.json, the rows of features.json (each says what it counts), and the build as the last commit. Then the branch does not move any more.
+**B. Join and close.** How branches and patches come in is written in [the debrief of cl-1.send.dev](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/send.dev/debrief.md), with thirteen traps. One line in it is out of date: `versions.py --keep-live` is not needed since v0.2.74, the deploy does it by itself. Two more from cl-2.send.dev: look for `www/` in every commit that is taken, not only in those named Build (the first commit of send-278-check had 454 built files); and two branches can bring a test file of the same name (test_files.mjs). Close with the notes in versions.json, the rows of features.json (each says what it counts), and the build as the last commit. Then the branch does not move any more.
 
 **C. Test the closed commit**
 
@@ -44,7 +44,7 @@ What changes a file under .github/ needs more: security reads the exact text, an
 | The copy of the API against its repository and against api.send.sgit.ai | under 1 s |
 | `node tests/run.mjs --install $TOOLS`, once | 13 s |
 | `tests/test_app.mjs` and `tests/test_storyboards.mjs` | 7 s and 2 s |
-| All 204 parts in the browser, in ten shares, two parts at once | about 8 minutes a share, so about 80 in all. Shares 1 to 3 are green, the others run |
+| All 204 parts in the browser, in ten shares, two parts at once | about 8 minutes a share, so about 80 in all. Shares 1 to 3 are green, the others run. One of us runs the whole set for a version, not two |
 
 At GitHub the ten shares run at the same time on ten machines. Here they run one after another: more than two parts at once makes good parts red, says the hand-over. So the run at GitHub is the one that counts, and ours is for a branch that is not there yet, or to look at a red part.
 
