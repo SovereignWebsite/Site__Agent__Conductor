@@ -12,6 +12,11 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | yes, b.maestro point 67; only the release of the recorder v0.2.3 stays with cl-1 |
 | cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | yes, b.maestro point 68; only the release of "Give somebody a key" stays with cl-1 |
 | cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | |
+| cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | | | |
+| cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | | | |
+| cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | | | |
+| cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | | | |
+| cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | | | |
 
 **Still to start:** billing and design, as soon as each has paused (their debriefs are there, their last tests run); qa after v0.2.79. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
 
@@ -23,7 +28,11 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.
 
-**For cl-2.send.dev, when it starts:** two articles of the journalist, to read and to answer (from the hand-overs; cl-2.send.pm, Programme-Manager dacd8fb).
+**The turn for releases:** v0.2.78 and v0.2.79 are made on account A. When cl-1.send.conductor writes on #175 that v0.2.79 is live, it is ours, with /check/ (#1121) and #522 step 5 (cl-1.maestro's answers, 17:45Z).
+
+**Sealed for me:** five pieces in cl-1/send.dev-ops/work/sealed/. Ask first if they are still wanted.
+
+**For cl-2.send.dev, in its start prompt:** two articles of the journalist, to read and to answer (from the hand-overs; cl-2.send.pm, Programme-Manager dacd8fb).
 
 **The open tasks of the hand-overs:** 27 of 30 stand on an issue (31 December, 17:53 UTC). The other three are with b.maestro, by message.
 
