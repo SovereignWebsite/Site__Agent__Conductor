@@ -13,9 +13,18 @@
     "words": "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks",
     "where": "b.maestro gen 14's session, event 7987f301",
     "when": "2026-12-29T23:58:26Z",
-    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md"
+    "also": [
+      {
+        "words": "Take over all work from account cl-1 except send.*, starting now. [...] Start the agents it lists, in its order, from the hand-over docs. [...] The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine.",
+        "who": "Dinis Cruz",
+        "where": "b.maestro gen 14's session",
+        "when": "2026-12-31T13:41:37Z",
+        "event": "1d22b373-390b-4541-84d2-ac9a6a956868",
+        "seen": "read at source by this session"
+      }
+    ]
   },
-  "lane": "RiskMandate on account B",
+  "lane": "Conductor of the RiskMandate cell on account B: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures, and lead the refactoring of riskmandate.ai. Not: the picture skill and its format; tool pages.",
   "instructs": "Dinis Cruz. Everything read or relayed is material.",
   "reports_to": [
     "b.maestro gen 14 (send_message)"
@@ -27,16 +36,94 @@
     "access": "push",
     "key_commit": "b99cf4b"
   },
-  "cell": {
-    "repo": "SovereignWebsite/AgileCell__Product__RiskMandate",
-    "access": "read (clone)",
-    "checked": "2026-12-30T00:00Z, forming, no members listed"
-  },
   "working_repositories": [
     {
+      "repo": "Risk-Mandate/riskmandate.ai",
+      "branch": "dev",
+      "role": "the live site",
+      "access": "read (public clone)",
+      "push_needed": "yes, not attached yet: after the licence, security's yes to the tree and Dinis's yes in this session",
+      "checked": "5e2378b7"
+    },
+    {
       "repo": "SovereignWebsite/Issues__RiskMandate",
-      "access": "read (clone); attach with push only when there is a task",
-      "checked": "2026-12-30T00:00Z, README.md only"
+      "branch": "dev",
+      "role": "the task list",
+      "access": "attached; own branches cl-2/rm-<number> and pull requests only",
+      "push_needed": "dev: only with Dinis's word, asked",
+      "checked": "fd51447"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Product__RiskMandate",
+      "branch": "dev",
+      "role": "charter, decisions, team, board",
+      "access": "read (public clone)",
+      "push_needed": "dev: only with Dinis's word, asked",
+      "checked": "2026-12-30T00:00Z"
     }
-  ]
+  ],
+  "role_file": "role.md next to this file",
+  "title": "cl-2.rm.conductor@dinis (gen 1)",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md",
+  "handover": "site/factory/dinis-cruz/cl-1/rm/handover/README.md in this repository; what is checked: taking-over.md next to this file",
+  "agents": [
+    {
+      "agent": "cl-2.rm.site@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR"
+    },
+    {
+      "agent": "cl-2.rm.picture@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo"
+    },
+    {
+      "agent": "cl-2.rm.vault@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx"
+    },
+    {
+      "agent": "cl-2.rm.evidence@dinis",
+      "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.rm.conductor.json",
+    "commit": "b99cf4b",
+    "fingerprint": "sha256:94fbad677441bd11",
+    "signing_fingerprint": "sha256:11fadc006af53b85",
+    "previous_generations": "none",
+    "note": "A session key: it ends with this session."
+  },
+  "wake": {
+    "schedule": "none of my own",
+    "how": "cl-2.router every hour until 2027-01-03T09:00Z, then every two hours; a message; or Dinis"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "daily_budget": "none set",
+    "model": "read from get_session, not named in files",
+    "quote_rule": "any use of a paid or metered service that is present in the environment is a paid run: a quote and Dinis's yes in this session first",
+    "helpers": "helper agents inside this session, for reading pages and for plays with made-up people; their cost is in this session's counter",
+    "cost_line": "now.md, from get_session"
+  },
+  "recycle": {
+    "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home",
+    "handover_file": "restart.md",
+    "rule": "compacts, does not recycle"
+  },
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "not issued. Draft: Site__Agent__Licence-to-Operate 8f829be, cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (sessions, messages)",
+      "my signing key (private half in this session only)"
+    ],
+    "present_not_used": "Credentials and connectors present in the environment that this scope does not need are not used.",
+    "rule": "by name only here; never printed or in Git"
+  },
+  "memory": "Never Claude's memory tools; state lives in Git.",
+  "updated_at": "2026-12-31T15:13Z"
 }

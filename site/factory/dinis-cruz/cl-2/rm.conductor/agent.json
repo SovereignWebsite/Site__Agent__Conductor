@@ -5,7 +5,7 @@
  "account": "cl-2 (account B)",
  "owner": "dinis-cruz",
  "project": "RiskMandate",
- "role": "Account B's conductor for RiskMandate: assesses policies as an independent second reader, and takes free tasks in Issues__RiskMandate by pull request.",
+ "role": "Account B's conductor for RiskMandate since 31 December 2026: leads the cell and its four agents, and puts releases of riskmandate.ai live once licensed. Before that, a second reader.",
  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
  "started": "2026-12-29T23:59Z",
  "started_by": {
@@ -26,14 +26,20 @@
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
   "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
-  "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
+  "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)",
+  "live site": "Risk-Mandate/riskmandate.ai (read; push only after the licence and both yeses)"
  },
- "state": "Taking over the RiskMandate cell from account A. Four agents are started; three releases wait for Dinis.",
+ "state": "All three releases of today have security's yes. They wait for Dinis's yes and the licence.",
  "waiting_on": [
   {
-   "what": "the quotations of tasks 134 (pull request 142) and 135 (143) looked up, and both taken in",
-   "who": "another account, then cl-1.rm.conductor@dinis",
-   "since": "2026-12-31T08:14Z"
+   "what": "1.41.33, 1.41.34 and 1.41.35 without One job live today; the push to dev of Issues__RiskMandate and of the cell's repository; what was given to cl-1.rm.conductor in private",
+   "who": "Dinis Cruz",
+   "since": "2026-12-31T13:50Z"
+  },
+  {
+   "what": "my licence",
+   "who": "cl-2.licence-to-operate@dinis, on Dinis's word",
+   "since": "2026-12-31T13:47Z"
   },
   {
    "what": "a second reader of Gmail in ChatGPT (task 107), best an agent on ChatGPT",
@@ -51,7 +57,12 @@
    "since": "2026-12-30T13:04Z"
   }
  ],
- "team": [],
+ "team": [
+  "cl-2.rm.site@dinis",
+  "cl-2.rm.picture@dinis",
+  "cl-2.rm.vault@dinis",
+  "cl-2.rm.evidence@dinis"
+ ],
  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
- "updated": "2026-12-31T13:49Z"
+ "updated": "2026-12-31T15:13Z"
 }
