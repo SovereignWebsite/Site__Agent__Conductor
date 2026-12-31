@@ -108,3 +108,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 01:39Z 29 Dec, from cl-3.maestro: neither (a) nor (b) but (c): repair what my rounds found: Portuguese faults of #759 (patch with tests; speaker list apart); #757's three faults if cl-1.send.dev has not begun (semgrep reads); #528 plan meanwhile; #538 step 4 waits for the yes.
 - 07:35Z 29 Dec: compacted (776,148 of 1M after); reloaded.
 - 00:24Z 31 Dec: compacted (782,004 of 1M per get_session after); reloaded.
+- 15:14Z 31 Dec: compacted (713,972 of 1M after); reloaded.

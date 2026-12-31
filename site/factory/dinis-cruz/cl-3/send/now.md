@@ -164,6 +164,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 14:38Z: #1075 first version handed in as PR #1094 (hand.html; three made-up people tried it, drawing changed after each; helper runs 7, 643,500 tokens). Next: #1064 or #528, whichever is free.
 - 31 Dec 14:43Z: #528's open lines are cl-1.send.dev's (my part, PR #770, is in); took #1064 for account C (comment 8257003960): a first visit with the key as a gift, and the "can be lost" moment said when it matters. One helper building (scratchpad d1064); then three made-up people, thirty seconds each. Open in review: #1094.
 - 31 Dec 14:50Z: #1094 taken in (630a3774, v0.2.76). #1064 withdrawn (cg-2 has it; helper stopped, nothing handed in). cl-3.maestro's three changes to #1075 (plain cover without the name, optional name, folds on the phone; presses counted for three paths) as PR #1095, no helper. Rule from now: at most three helper runs for a drawing. Next: #528.
+- 15:14Z 31 Dec: compacted (713,972 of 1M after, get_session); reloaded. #528 points 4 and 5 made again on send-276-join with security's two conditions: Issues__Send PR #1098 (branch cl-3/send-528-again). Gate passed; 4/4 and 7/7 test parts good; not tried on a phone. Cost: helper runs 0; CI weigh only.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
