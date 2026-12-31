@@ -1,0 +1,12 @@
+diff --git a/website/data/admin.json b/website/data/admin.json
+index 1d5f5d4609..544a791b0b 100644
+--- a/website/data/admin.json
++++ b/website/data/admin.json
+@@ -8,6 +8,7 @@
+         { "title": "Media", "href": "/admin/media/", "count": "media" },
+         { "title": "Status", "href": "/admin/status/" },
+         { "title": "Agents", "href": "/admin/agents/" },
++        { "title": "Activity", "href": "/admin/activity/" },
+         { "title": "Numbers", "href": "/admin/numbers/" }
+       ]
+     },
