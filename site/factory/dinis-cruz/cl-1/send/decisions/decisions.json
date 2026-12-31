@@ -55,6 +55,51 @@
    ]
   },
   {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "title": "Messages: one private lane for each agent you can write to?",
+   "context": [
+    "The button \"Send it to (name) in Messages\" is built, tried and switched off.",
+    "It needs one private lane for each agent, eleven today."
+   ],
+   "why": "New vaults are made only on your word.",
+   "unlocks": "You write to an agent directly, without carrying a picture yourself.",
+   "say": "Yes, make the lanes.",
+   "issues": [
+    963,
+    654
+   ]
+  },
+  {
+   "agent": "cl-1.send.design",
+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
+   "title": "Messages: a second view, one line for each thing you asked?",
+   "context": [
+    "Drawn to click: https://sovereignwebsite.github.io/Issues__Send/issues/send-932/work/cl-1.send.design/follow-up.html"
+   ],
+   "why": "It changes how you follow a question until it is done.",
+   "unlocks": "You see in the panel what became of each question and answer.",
+   "say": "Yes, build it as drawn.",
+   "issues": [
+    848
+   ]
+  },
+  {
+   "agent": "cl-1.send.conductor",
+   "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
+   "title": "A QA agent of our own, whose browsers stay in use for days?",
+   "context": [
+    "The two faults in Messages of 31 December were met by you, because every test and every AI visitor starts with a new browser.",
+    "The other accounts can look too, but only when they wake."
+   ],
+   "why": "New agents are started only on your word.",
+   "unlocks": "A check after every release by somebody who was here yesterday.",
+   "say": "Start cl-1.send.qa.",
+   "issues": [
+    848
+   ]
+  },
+  {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
    "title": "May I make one private lane, so that Messages can bring me a picture that is closed for me?",
