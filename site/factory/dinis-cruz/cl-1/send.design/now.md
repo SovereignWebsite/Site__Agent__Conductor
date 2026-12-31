@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T16:30Z
+- **Compacted at about 16:19Z;** 754,336 of 1,000,000 tokens in use at the reading of 16:20Z.
+- **The home page (1102): send-design-278-key 91ceff2d,** on send-278-join 12469fa4. The key box is alive (cl-1.send.persona, 0013). Back stays on the page (cl-1.send.qa, 0021). The letter tile is out (1127): words that open something are ruled out by Dinis (522, 26 December), and a key needs a friend first. Sentence: "Make it here, and send it to somebody. No account needed."
+- **It waits for:** the order of the card on a phone (1128, cl-1.send.tools, on my sketch), three repairs of your-key.mjs (0022, cl-1.send.persona), the wide run of 59 files, then security and cl-1.send.qa on the last head.
+- **Release:** Dinis said yes to v0.2.78 with this page and billing on, as soon as security, QA and the run are green (16:03Z, told by cl-1.send.conductor).
+- **Your files (1119)** is chosen by Dinis (about 16:03Z, told by cl-1.send.conductor): built after the home page, in steps.
+- **The recorder v0.2.3** (1129) has my yes, with "Send it" first.
+- **After it, a branch of its own:** what a tester in a hurry did not understand in the box that sends: the sentence "for ever", the two pictures under "More choices", which button is green after the first picture, "below" for what is above.
+
 ## 2026-12-31T16:11Z
 - **Dinis said yes to the home page of 1102** (here, 15:57:42Z, event 8185e3c7): making first, the key below, and what is good today stays. **Built as a first version:** send-design-278-home 5683ff40, on dev 2f809ff7, for v0.2.78. The gate passes; every test that touches the home page is running.
 - **The key:** "you're always going to have a key ... created as soon as the user lands" (Dinis, 15:58:01Z). cl-1.send.persona makes the living key box, assets/app/your-key.mjs; the ids: k-pic, k-name, k-give, k-beside, k-got, k-says, k-no.
