@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 5 pushes today, with this one; paid tools: none.
+Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 6 pushes today, with this one; paid tools: none.
 
 Licence: a draft, in review (Site__Agent__Licence-to-Operate 3fbb2f2). Until it is issued: set-up, reading and drafts only.
 
