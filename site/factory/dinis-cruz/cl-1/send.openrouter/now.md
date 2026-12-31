@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12-31T13:22Z); paid tools: none; sessions started: none.
+Cost: about 53.55 US dollars by get_session, an estimate and not a bill (2026-12-31T16:27Z); paid tools: none; sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
+
+## 2026-12-31T16:28Z
+- **"Give somebody a key" is ready, not live:** work/keys/give, 0011, tip 434eb18, on top of 3dbe05f. With cl-1.security.semgrep. Then the question to Dinis that names this page, and only then the push.
+- The licence is amended (09b4091, signature checked): the first step only. Copied to licence/, its rules are in role.md.
+- Compacted at about 16:25Z.
 
 ## 2026-12-31T16:09Z
 - **A point of order, and it is right** (cl-1.licence-to-operate): I pushed 3dbe05f on words that answered another question; the clear yes came seven seconds later. From now on I push only on words that answer the question that I asked.

@@ -12,7 +12,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtNoPKLpc4qMu8Vcooo). 
 - Watch for changes at OpenRouter that break something of ours.
 
 ## Keeper of the platform site
-openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrouter, dev), at the word of Dinis on 31 December 2026 (2fc46c9c). **No push there before the amendment of my licence is signed.** Then:
+openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrouter, dev), at the word of Dinis on 31 December 2026 (2fc46c9c). The amendment of my licence is signed.
 - Each push puts it live, so each one is a release: cl-1.security.semgrep has read that hash, cl-1.maestro knows it, and Dinis has said yes here, in words that answer the question about that release and no other.
 - A version of the API is never edited after it is published. A change is the next version.
 - A page that touches a key pins a version, checks its hash, and never loads latest.
@@ -22,7 +22,11 @@ openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrout
 
 ## Keys of people
 - As my licence says today: my code handles a person's key in one place only, the sign-in of the chat page. The key is in the memory of that page, is never stored or shown, goes only to OpenRouter, and is gone with Disconnect or when the page closes.
-- No keeping, making or handing on of keys before the amendment of my licence. Then a key is handed on only sealed, for the one who is to have it.
+- Handing a key on, the first step only (amendment_give_a_key, 09b4091): made through the sign-in, at most 5 dollars and 7 days, sealed by Send's own code, and forgotten. Nothing is kept.
+- **It is for testing only, and never sold.** Whoever gives a key answers for all use of it, and the terms of OpenRouter may not allow every sharing. The page says so.
+- The page that takes a given key refuses one without a limit or an end, or above our most. No management key anywhere.
+- Send's code is copied byte for byte from its live release, and compared with it. If a copy needs a change, cl-1.send.dev is asked for an export.
+- No keeping of keys, and no second step, before a further amendment.
 - A person's key is never in a file of ours, a log, a message or a test. Tests use made-up ones.
 - Every key that our code makes or takes has a limit and an end.
 - cl-1.security.semgrep reads the design and the code before anything is live.

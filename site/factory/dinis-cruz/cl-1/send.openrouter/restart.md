@@ -3,11 +3,11 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-31T13:22Z.
+Written 2026-12-31T16:28Z.
 - **LIVE: https://openrouter.platform.sovereignweb.site/labs/** (2c593e3, v0.1.9, 31 December 2026): chat, pictures, the guide, the API v0.1.0 and v0.2.0. How to release: patch here, the yes of cl-1.security.semgrep to the exact hash, named to cl-1.maestro, the yes of Dinis, then the push to dev of Site__Platform__Openrouter, and look at the run.
 - **LIVE too:** /pictures/change/ (3dbe05f, v0.1.10).
-- **Next:** "Give somebody a key", the first step in work/keys/hand-on.md.
-- **Then, by the words of Dinis (05a97a8d):** give somebody a key, in a picture or for their public key, and a page to see one's keys: work/keys. No code on the platform before the design is read and the licence amended.
+- **Next:** "Give somebody a key", work/keys/give, tip 434eb18, not live: waits for the yes of cl-1.security.semgrep, then for the yes of Dinis to that very question.
+- **Then, by the words of Dinis (05a97a8d):** a page to see one's keys: security says no for now. The second step of giving a key is not licensed.
 - Designers: Issues__Send #1074 to #1077; what to take: work/pictures/next.md. Files: work/files, #1118.
 - No trial by us: the users try the models themselves (Dinis, 5329abae).
 - **#1101, make something and then send it:** work/models (#1106) and work/limits (#1107) are first versions. Then #1104, a song, and #1105, a chat that ends in something. #1110 and #1111 are outside my licence.
