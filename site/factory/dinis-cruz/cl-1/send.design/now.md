@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T00:44Z
+- **Debrief 11** is in the vault (answer 9). It holds all open questions to Dinis: 977, 964, the word beside £5.00 (82), how long an agent keeps a key, a persona in Drive only. v0.2.70 is live.
+- **210:** decided, with the words in both languages: "Your name" is empty where somebody gives a key, and a line under "not compared yet". Free for any account; cl-1.security.semgrep reads the second.
+- The repair of the storyboards is joined for v0.2.71.
+
 ## 2026-12-30T23:34Z
 - **187:** the storyboard of cg-1.send.design is reviewed there, with five changes asked for; a carousel, not for /storyboards/.
 - **send-design-board-number** 9d9f92fd7 on send-271-join a629dc7e: the number of a board covered its title on the live /storyboards/. Handed over. The test needs STORYBOARDS_API, a checkout of SGit-AI__Website__Storyboards__API.
