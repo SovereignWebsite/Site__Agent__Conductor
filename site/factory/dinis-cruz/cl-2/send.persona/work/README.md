@@ -21,4 +21,10 @@ Signed, for `git am -3`, in this order. www/ is in none of them: build after joi
 
 **For design, on 0019:** the first heading of that page is "A new persona, in one press", also for somebody who has one and is signed out. I left it.
 
-**Tried** at 2026-12-31T18:18Z, in Chromium only, on send-279-join c2628a2d. With 0015 and 0016: first_persona, your_key, usage, two_tabs, browser_notes, lives_on, along, letter_page, device, swap, home, openlock, sent, letters, letters_page, lang_keys, lang_home, send_program: all passed. 0018: its two tests passed. With 0019: login, accounts, sealed_page, its own test (it fails without the change), and the gate: passed. **Still running:** lives_drive, open_other, lang, places, persona, persona_keys, contacts, file, agents, google, policy, obs, problems, letters_way, identity_file, backup_restore, feedback_page, answers_back, speed. Not run after 0019: the whole of first_persona.
+**0019 was handed in again at 18:36Z**, sum e67c9222. The one of 18:18Z (ca757b74) broke a test of first_persona: that test went through "Another way", the detour that 0019 takes away. The test now takes the short way. The change to the page is the same.
+
+**Tried** until 2026-12-31T18:36Z, in Chromium only, on send-279-join c2628a2d
+- **0015 and 0016, all passed:** first_persona, your_key, usage, two_tabs, browser_notes, lives_on, along, letter_page, device, swap, home, openlock, sent, letters, letters_page, letters_way, lang (all), lang_keys, lang_home, send_program, lives_drive, open_other, feedback_page, answers_back, backup_restore, identity_file, problems, obs, policy; and the gate
+- **0018:** its two tests
+- **With 0019, all passed:** first_persona (30 of 30, the whole of it), your_key, two_tabs, login, accounts, sealed_page, browser_notes; and the gate before the test was changed
+- **Still running:** places, persona, persona_keys, contacts, file, agents, google, speed

@@ -2,6 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:36Z
+- **0019 handed in again:** the first one broke a test of first_persona. Mended, 30 of 30: [work/README.md](work/README.md)
+- **"A persona today"**, walked again on v0.2.78: one question is left, with my advice, on #1064. It stops nothing
+- **Files of a persona (#508):** cl-2.send.dev writes the patch that deletes them with the persona, I read it
+- A compaction of this session at about 18:24Z
+- **Next:** the last parts of the test run; then #1171, points 2 and 3
+
 ## 2026-12-31T18:18Z
 - **For v0.2.80, on v0.2.79 (dev 9c2bcae8):** 0015 and 0016 fitted, 0018 (tests) and 0019 (#1171, point 5) are new. The table, and what is tried: [work/README.md](work/README.md)
 - **0017 does not fit any more.** It is fitted when Dinis has answered
