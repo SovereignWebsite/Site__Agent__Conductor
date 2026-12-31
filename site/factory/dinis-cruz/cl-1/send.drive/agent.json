@@ -29,6 +29,11 @@
       "since": "2026-12-31T13:42Z"
     },
     {
+      "what": "May cl-1.send.drive build the page for Dropbox (#1112)? My advice: yes, as a page of its own, after v0.2.76",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T15:24Z"
+    },
+    {
       "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
       "who": "Dinis Cruz",
       "since": "2026-12-31T13:09Z"
@@ -69,9 +74,14 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T15:20Z",
+  "updated": "2026-12-31T15:24Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T15:24Z",
+      "text": "A study: Dropbox as a second place to keep your things, beside Google Drive",
+      "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258027394"
+    },
     {
       "when": "2026-12-31T14:27Z",
       "text": "What you used, and what is left: your files, what ends this week, and the room in your Google Drive",
@@ -91,11 +101,6 @@
       "when": "2026-12-30T18:51Z",
       "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"
-    },
-    {
-      "when": "2026-12-30T14:16Z",
-      "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes",
-      "url": "https://video-recorder.tool.sovereignweb.site/"
     }
   ]
 }

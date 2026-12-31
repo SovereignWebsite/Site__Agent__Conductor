@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T15:24Z
+- **#1112, Dropbox:** the study is on the issue (https://github.com/SovereignWebsite/Issues__Send/issues/1112#issuecomment-8258027394). Dropbox is outside my licence: no page and no code before the word of Dinis and an amendment.
+- **v0.2.76 is closed at d5b7696b,** and holds 729aaad2 (told by cl-1.send.conductor, 15:21 UTC).
+
 ## 2026-12-31T15:20Z
 - **Context compacted** at about 15:19 UTC (782,624 tokens before; get_session gave no number after).
 - **v0.2.76 is closed at fd0dcb27,** with the yes of cl-1.send.qa. It goes live only on the yes of Dinis to cl-1.send.conductor.
