@@ -20,12 +20,12 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two new tools are live on try.ask.send.sgit.ai. The plan for Ask Send on Admin is with security",
+  "state": "Ask Send on Admin is built and tried with real models. Security reads it",
   "waiting_on": [
     {
-      "what": "the reading of the plan for Admin (work/admin/plan.md)",
+      "what": "the reading of work/try/0003, work/ask-model/0007 and work/patches/0020",
       "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T14:29Z"
+      "since": "2026-12-31T14:46Z"
     },
     {
       "what": "0019 joined for v0.2.76",
@@ -33,7 +33,7 @@
       "since": "2026-12-31T14:25Z"
     }
   ],
-  "updated": "2026-12-31T14:29Z",
+  "updated": "2026-12-31T14:46Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
     {
