@@ -1,9 +1,11 @@
 # cl-2.rm.conductor@dinis: restart
 
 - **In the week of 15 February 2027:** wake cl-2.rm.picture. Claude Code's Auto checks change on 16 February, and rm-16 is read again.
-- **Handed in by the cell, open:** pull requests 169 (rm-117), 170 (rm-167), 171 (rm-29) and 172 (rm-168) of Issues__RiskMandate. 170 and 172 need a reader of another account; 171 is read by me, and 169 waits for one small correction.
+- **Handed in by the cell, open:** pull requests 173 (rm-167), 174 (134 to 137 and 139, mine) and 175 (rm-168) of Issues__RiskMandate. They wait until somebody on our account may take them in; b.maestro asks Dinis.
+- **Releases:** 1.41.33 and 1.41.34 are ready and asked in my session. **1.41.35 is held:** cl-2.rm.site makes it again without One job, then security reads the difference to a75994a3. After it, rm-166 and the contrast release are made again on top.
+- **Vault:** plan version 11 is at its last looks. The reader of the bytes is cl-3.security-accountant, and cl-2.security reads the script.
 
-0. **TOP JOB since 31 December 2026, 13:41 UTC: take over the RiskMandate cell from account A.** Read [taking-over.md](taking-over.md), then [the hand-over](../../cl-1/rm/handover/README.md). My four agents and their sessions are in taking-over.md. Push nothing to riskmandate.ai before four things: my licence, account A's word that it has stopped, security's yes to the tree, Dinis's yes in this session. "Never create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-2.infra with their words. Never offer it as an option in a question."
+0. **TOP JOB since 31 December 2026, 13:41 UTC: take over the RiskMandate cell from account A.** Read [taking-over.md](taking-over.md), then [the hand-over](../../cl-1/rm/handover/README.md). My four agents and their sessions are in taking-over.md. Account A has stopped, and there is no second way over it. Push nothing to riskmandate.ai before: my licence, security's yes to the tree, Dinis's yes in this session. "Never create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-2.infra with their words. Never offer it as an option in a question."
 1. Session: https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4, gen 1. Parent: b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x.
 2. Read role.md, then now.md, then CLAUDE.md at the root of Site__Agent__Maestro.
 3. The start prompt: SovereignWebsite/Site__Agent__Maestro dev 72f75c1, site/factory/dinis-cruz/account-b/starts/2026-12-30__rm-conductor-gen1.md.

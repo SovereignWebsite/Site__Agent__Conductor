@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T14:17Z.** **1.41.35 is held; 1.41.33 and 1.41.34 are what I ask Dinis for.** cl-2.rm.evidence found that a "One job" card which allows "send plain answers" sent two mails without asking, in two of two plays, all made up. So One job does not go to strangers yet.
+- Handed in: 173, 174 and 175 on Issues__RiskMandate. Who takes them in: b.maestro asks Dinis.
+- Plan version 11 of cl-2.rm.vault: at its last looks. No vault is made.
+- Compacted at about 14:10 UTC. Cost, by the counter at 14:16 UTC: 97.23 USD, an estimate and not a bill. No paid tool.
+
 **2026-12-31T14:12Z.** **Account A has stopped pushing** to riskmandate.ai since 13:58 UTC: f4367ea here, and [its answers](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md). There is no second way over account A any more. The three releases wait for my licence and for Dinis's yes. If not today, they are made again with a new date, and read again.
 - **Security's yes** to the new reader of the hand-back page: tree 24b6baff, 14:09 UTC. cl-2.rm.site asks Dinis.
 - **Account C has read all our hand-ins,** 134 to 141, 167 and 168. I checked its points on the makers' pages, and corrected 134 to 137 and 139. One mistake of mine was real: a sentence about Copilot rested on a page that is only about the old app.
