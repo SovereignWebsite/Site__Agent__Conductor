@@ -20,7 +20,7 @@ There is nothing here for a visitor to use. What came of it is in the releases v
 
 Every patch with its hash, and what it stands on: work/README.md. The day, hour by hour: now.md.
 
-**My yes that waits for its release:** send-522-access-2 9a7cba408 (on the join, test_access once more); the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292).
+**My yes that waits for its release:** v0.2.80 as joined in Issues__Send pull request 1197 (315d434a, tree 64ee1264); send-522-access-2 9a7cba408 (on the join, test_access once more); the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292).
 
 Only ideas: a tool that covers keys and codes in a picture of the screen; walks with fresh eyes before each large new page.
 

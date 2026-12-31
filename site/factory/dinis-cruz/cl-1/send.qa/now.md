@@ -8,6 +8,21 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T19:04Z: one last look, then paused again
+- **v0.2.80, the join of cl-2.send.dev (Issues__Send pull request 1197, 315d434a): yes.** Built here on 9c2bcae8: the same tree, 64ee1264. Not live; it is account B's to release. Chromium only.
+
+| Looked at | What came of it |
+|---|---|
+| Copies of the kept people, begun on the live v0.2.79 | Nothing lost; old tabs send messages and files; phone, Portuguese, all 219 pages |
+| The access card (#522) | test_access 28 of 28, my 0025 in it; tried by hand before the join, on 9a7cba408 |
+| A set-up picture for one persona (pull request 1178) | On a browser with history: an unread answer, a draft and the history stay; the token stands on no page and stays in no storage; another persona of the browser, and another browser, cannot take it |
+| The letter at once | The draft lives through a reload; the friend opens it, "Write one back" opens an empty letter |
+| /check/ | Names the changed file and the one that was cut; its number is the SHA-256 of the list |
+| Eight files of tests, access, answers_back and home among them | 175 of 175 |
+
+- **To know:** the new way of Messages has another reader now. Whoever had taken a set-up picture of cl-1.send.feedback would have to take a new one, and would never see an answer of the first that was not read. By the handover of cl-1.send.feedback nobody has one, so it costs nothing today. It is the same at the next change of that key.
+- For round.sh: commit the build in the checkout first, and then run open_tabs.py. Else it says "there" for the version before, and its files are missing.
+
 ## 2026-12-31T18:21Z: paused
 - **v0.2.79 is live and looked at, 18:18 to 18:21Z.** All seven kept people have everything: messages, drafts, contacts, files, keys. A person from before is told of the list, their number goes on from where it was, and "Stop" gives it back.
 - This machine was started again at 18:18Z, so no tab of v0.2.78 stood open. In their place: copies begun on the files of v0.2.78, then the live site under them. Nothing lost; the old tabs send messages and files.

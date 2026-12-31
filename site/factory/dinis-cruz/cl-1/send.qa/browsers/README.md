@@ -35,6 +35,6 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 
 Needs: Playwright for the whole machine, a checkout of the site (SITE) and of its API (SEND_API), a folder (HOME_OF).
 
-**A branch before its release:** run `python3 tools/open_tabs.py --add --history origin/dev` in its checkout first, as the deploy does, or the code of open pages is missing.
+**A branch before its release:** run `python3 tools/open_tabs.py --add --history origin/dev` in its checkout first, as the deploy does, or the code of open pages is missing. Where www/ is not in the commit yet, as after a patch, commit the build in that checkout first: open_tabs.py asks the last commit, and not the folder.
 
 **The reader in keep.mjs** is put into the line READERS of page.mjs. Since v0.2.78 a reader has a lane and a vault there too. When that line changes again, Messages says that the set-up is "damaged": then it is this tool, and not the site.
