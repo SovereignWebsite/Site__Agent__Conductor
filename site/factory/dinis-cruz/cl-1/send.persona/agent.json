@@ -20,7 +20,7 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "The key box for the home page is built (1063), for v0.2.78",
+ "state": "The key box of the home page is repaired (0014), the line of the first visit is next, for v0.2.78",
  "waiting_on": [
   {
    "what": "the reading of first-visit/plan.md",
@@ -38,7 +38,7 @@
    "since": "2026-12-31T16:11Z"
   }
  ],
- "updated": "2026-12-31T16:11Z",
+ "updated": "2026-12-31T16:50Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",

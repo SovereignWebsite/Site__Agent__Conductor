@@ -1,0 +1,264 @@
+From 7f5dcb6a6a8f2eb2122a79cc55de0e2dbda11996 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:47:10 +0000
+Subject: [PATCH] The key on the home page, and what somebody has already
+ (cl-1.send.qa, 0022); "Make my key" where there is none (#1063)
+
+A second key in the persona: "Not here" leads to the user area, which says what goes. A look makes no key, and does not complete half of one in a persona that is in Google Drive. Another tab started the persona: it is taken up before a key is read, so none is made outside of it. The three tests of cl-1.send.qa are in.
+
+After a no, and where there is no key, the heading is "Your key: make it, and give it away", with "Make my key" (words agreed with cl-1.send.design). With a key from before, on Keys, the words of the page stay: they are true.
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_first_persona.mjs    | 16 +++++------
+ tests/test_your_key.mjs         | 29 +++++++++++++++-----
+ website/assets/app/your-key.mjs | 47 +++++++++++++++++++++------------
+ website/lang/pt/home-key.json   |  5 ++--
+ 4 files changed, 63 insertions(+), 34 deletions(-)
+
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index c2b75218..e38638b3 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -18,30 +18,30 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+ 
+     test('looking around stores nothing: the bar says "Your persona", one line says it is kept at the first use, and nothing is in the browser or in any request', async () => {
+         const v = await visitor(); await asTest(v); const { page } = v
+-        await go(page, '/'); await offered(page)
++        await go(page, '/learn/'); await offered(page)
+         assert.equal(await page.innerText('#first-line span'), 'Your own key is ready, with no account. Kept here once you use it.')
+         assert.equal((await page.innerText('a.nl.sign')).trim(), 'You')
+         await go(page, '/use-cases/'); await offered(page)
+         const s = await stored(page); assert.deepEqual(s.accounts, []); assert.deepEqual(s.dbs, [], 'no database of keys'); assert.equal(s.ring, null)
+         const name = await page.evaluate(() => globalThis.sendFirst?.name()); assert.match(name, /^[A-Z][a-z]+ [A-Z][a-z]+$/)
+         assert.ok(!v.sent.some(r => r.includes(name) || r.includes('BEGIN PUBLIC KEY')), 'nothing of it in any request')
+-        await page.click('#first-close'); assert.equal(await page.locator('#first-line').count(), 0); await go(page, '/'); await page.waitForFunction(() => globalThis.sendFirst?.pending, null, { timeout: WAIT }); assert.equal(await page.locator('#first-line').count(), 0, 'closed: it does not come back on the next page of this tab'); assert.deepEqual((await stored(page)).accounts, [])
++        await page.click('#first-close'); assert.equal(await page.locator('#first-line').count(), 0); await go(page, '/learn/'); await page.waitForFunction(() => globalThis.sendFirst?.pending, null, { timeout: WAIT }); assert.equal(await page.locator('#first-line').count(), 0, 'closed: it does not come back on the next page of this tab'); assert.deepEqual((await stored(page)).accounts, [])
+         assert.deepEqual(v.faults, [])
+     })
+ 
+     test('the line moves nothing and hides no button of the page: at the lower edge of the window, two lines at most on a phone and one slim row on a wide window, clear of the feedback button; its two buttons are large enough, axe', async () => {
+         for (const [width, height] of [[1280, 800], [761, 800], [390, 664], [320, 568]]) for (const colorScheme of ['light', 'dark']) {
+-            const v = await visitor({ viewport: { width, height }, colorScheme }); await asTest(v); const { page } = v; await page.addInitScript(() => { window.moved = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) window.moved += e.value }).observe({ type: 'layout-shift', buffered: true }) }); await go(page, '/'); await offered(page); await page.waitForTimeout(200)
++            const v = await visitor({ viewport: { width, height }, colorScheme }); await asTest(v); const { page } = v; await page.addInitScript(() => { window.moved = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) window.moved += e.value }).observe({ type: 'layout-shift', buffered: true }) }); await go(page, '/use-cases/'); await offered(page); await page.waitForTimeout(200)
+             const r = await page.evaluate(() => { const b = s => document.querySelector(s).getBoundingClientRect(), l = b('#first-line'), h = b('.sg-header'), m = b('main'); return { height: l.height, foot: Math.abs(l.bottom - innerHeight) < 2, main: Math.round(m.top - h.bottom), wide: document.documentElement.scrollWidth <= innerWidth, small: ['#first-change', '#first-close'].filter(s => b(s).height < 44 || b(s).width < 44), high: l.height / innerHeight, moved: window.moved } })
+             assert.ok(r.foot, JSON.stringify(r)); assert.ok(r.main <= 1 && r.wide && r.high < .16 && r.moved < .02, JSON.stringify(r)); assert.ok(r.height <= (width > 760 ? 48 : width === 390 ? 66 : 88), `short: ${JSON.stringify(r)}`)
+             const clear = await page.evaluate(() => { const f = Object.assign(document.createElement('a'), { className: 'fb-button', textContent: 'Feedback', href: '#' }); const s = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: document.querySelector('script[src*="nav.js"]').src.replace(/nav\.js.*/, 'feedback/drawer.css') }); return new Promise((ok, no) => { s.onerror = () => no(new Error('no drawer.css')); s.onload = () => { document.body.append(f); const a = f.getBoundingClientRect(), b = document.querySelector('#first-line').getBoundingClientRect(); f.remove(); s.remove(); ok(a.height > 10 && (a.bottom <= b.top || a.right <= b.left)) }; document.head.append(s) }) }); assert.ok(clear, `${width}: the feedback button is not under it`); assert.deepEqual(r.small, []); await noFault(page, `first-line-${width}-${colorScheme}`); await look(page, `first-line-${width}-${colorScheme}`); await v.context.close()
+         }
+     })
+ 
+-    test('the line in Portuguese on a phone: two lines too, and the three buttons of the home page stand clear of it (390 by 664, as Safari leaves it)', async () => {
+-        for (const at of ['/', '/pt/']) { const v = await visitor({ viewport: { width: 390, height: 664 } }); await asTest(v); const { page } = v; await go(page, at); await offered(page); await page.waitForTimeout(200)
+-            const r = await page.evaluate(() => { const l = document.querySelector('#first-line').getBoundingClientRect(); return { high: l.height, under: [...document.querySelectorAll('main :is(a, button)')].filter(e => e.checkVisibility()).slice(0, 3).filter(e => e.getBoundingClientRect().bottom > l.top - 8).map(e => e.textContent.trim()) } })
+-            assert.ok(r.high <= 66, `${at} ${JSON.stringify(r)}`); assert.deepEqual(r.under, [], `${at}: cut by the line`); await look(page, `first-line-phone${at === '/' ? '' : '-pt'}`); await v.context.close() }
++    test('the line in Portuguese on a phone: two lines too, and the first button of the page that sends stands clear of it (390 by 664, as Safari leaves it)', async () => {
++        for (const at of ['/send/', '/pt/send/']) { const v = await visitor({ viewport: { width: 390, height: 664 } }); await asTest(v); const { page } = v; await go(page, at); await offered(page); await page.waitForTimeout(200)
++            const r = await page.evaluate(() => { const l = document.querySelector('#first-line').getBoundingClientRect(); return { high: l.height, under: [...document.querySelectorAll('main :is(a, button)')].filter(e => e.checkVisibility()).slice(0, 1).filter(e => e.getBoundingClientRect().bottom > l.top - 8).map(e => e.textContent.trim()) } })
++            assert.ok(r.high <= 66, `${at} ${JSON.stringify(r)}`); assert.deepEqual(r.under, [], `${at}: cut by the line`); await look(page, `first-line-phone${at === '/send/' ? '' : '-pt'}`); await v.context.close() }
+     })
+ 
+     test('sending is the first act: the persona that was shown is kept, with its key and card, and the bar names it', async () => {
+@@ -300,7 +300,7 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+ 
+     test('an empty store of keys, which /keys/ makes by a look, is nothing from before: the persona is offered there when its code comes late, on the next page and on /login/, and nobody without anything reads "Log in"', async () => {
+         const v = await visitor(), { page } = v; await asTest(v); await v.context.route('**/app/first-persona.mjs', async r => { await page.waitForFunction(async () => (await indexedDB.databases()).some(d => d.name === 'send.sgit.ai.keys'), null, { timeout: WAIT }); await r.continue() }, { times: 1 })
+-        const bar = () => page.textContent('a.nl.sign'); await go(page, '/keys/'); await offered(page); assert.equal(await bar(), 'You'); for (const at of ['/keys/', '/']) { await go(page, at); await offered(page); assert.equal(await bar(), 'You', at); assert.equal(await page.locator('#first-line').count(), at === '/' ? 1 : 0, 'Keys says that it keeps no key yet, so nothing beside it says that one is ready') }
++        const bar = () => page.textContent('a.nl.sign'); await go(page, '/keys/'); await offered(page); assert.equal(await bar(), 'You'); for (const at of ['/keys/', '/', '/use-cases/']) { await go(page, at); await offered(page); assert.equal(await bar(), 'You', at); assert.equal(await page.locator('#first-line').count(), at === '/use-cases/' ? 1 : 0, 'Keys says that it keeps no key yet, and the home page shows the key itself') }
+         await go(page, '/login/'); await page.waitForLoadState('networkidle'); assert.doesNotMatch(await page.innerText('main'), /Welcome back/); assert.deepEqual((await stored(page)).accounts, [], 'and nothing is kept')
+         // one contact in it is something, as before; and a store that does not open here is taken for full
+         await page.evaluate(async () => { const I = await import('/assets/app/identity-store.mjs'), d = await I.db('send.sgit.ai.keys'), w = d.transaction('contacts', 'readwrite'); w.objectStore('contacts').put({ fingerprint: 'sha256:0123456789abcdef', name: 'Made up' }); await I.done(w); d.close() }); await go(page, '/'); await page.waitForFunction(() => document.querySelector('a.nl.sign').textContent === 'Log in', null, { timeout: WAIT }); assert.equal(await page.locator('#first-line').count(), 0)
+diff --git a/tests/test_your_key.mjs b/tests/test_your_key.mjs
+index 1600d4c8..2a86631d 100644
+--- a/tests/test_your_key.mjs
++++ b/tests/test_your_key.mjs
+@@ -52,24 +52,41 @@ describe('the key on the home page (#1063)', { concurrency: 2 }, () => {
+             if (o === phone) assert.deepEqual(await page.evaluate(() => gave), []); else assert.equal((await onClipboard(page)).png.length, 0); await v.context.close()
+         }
+     })
+-    test('"I do not want it": in memory it is dropped and stays away; "Make a new one" brings another; a kept one goes after a question, and one with something in it is left to the user area', async () => {
++    test('"I do not want it": in memory it is dropped and stays away; "Make my key" brings another; a kept one goes after a question, and one with something in it is left to the user area', async () => {
+         const v = await visitor(phone); await asTest(v); await menu(v); const { page } = v; await go(page, '/'); await ready(page); const one = await name(page); await page.click('#k-no'); await says(page, '#k-says', /^Deleted\. No key is kept here\.$/); assert.equal((await kept(page)).no, '1'); assert.deepEqual((await kept(page)).personas, [])
+-        await go(page, '/'); await page.waitForSelector('#your-key[data-state=none]', { timeout: WAIT }); await page.waitForTimeout(1500); assert.equal(await page.getAttribute('#your-key', 'data-state'), 'none', 'it stays away'); assert.equal(await page.innerText('#k-no'), 'Make a new one'); await page.click('#k-no'); await ready(page); assert.notEqual(await name(page), one)
++        await go(page, '/'); await page.waitForSelector('#your-key[data-state=none]', { timeout: WAIT }); await page.waitForTimeout(1500); assert.equal(await page.getAttribute('#your-key', 'data-state'), 'none', 'it stays away'); assert.equal(await page.isVisible('#k-no'), false); assert.equal(await page.innerText('#your-key h2'), 'Your key: make it, and give it away'); assert.equal(await page.innerText('#k-give'), 'Make my key'); await page.click('#k-give'); await ready(page); assert.equal(await page.innerText('#your-key h2'), 'This is your key. Give it away.'); assert.notEqual(await name(page), one)
+         await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); v.accept = false; await page.click('#k-no'); await page.waitForTimeout(500); assert.match(v.asked, /^Delete this key from this browser\?/); assert.equal((await kept(page)).personas.length, 1, 'no, after all'); v.accept = true; await page.click('#k-no'); await says(page, '#k-says', /^Deleted\./); assert.deepEqual((await kept(page)).personas, [])
+-        await page.click('#k-no'); await ready(page); await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); await page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.current().storage.setItem('made-up', '1'))); await page.click('#k-no'); await page.waitForURL('**/login/', { timeout: WAIT }); assert.equal((await kept(page)).personas.length, 1); assert.deepEqual(v.faults, []); await v.context.close()
++        await page.click('#k-give'); await ready(page); await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); await page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.current().storage.setItem('made-up', '1'))); await page.click('#k-no'); await page.waitForURL('**/login/', { timeout: WAIT }); assert.equal((await kept(page)).personas.length, 1); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('theirs: the picture of a key goes to the box that sends; any other picture is told apart; and another persona in this tab is never given by an old picture', async () => {
+         const a = await visitor(phone), b = await visitor(phone); await asTest(a); await asTest(b); await menu(a); await menu(b); await go(a.page, '/'); await ready(a.page); await a.page.click('#k-give'); await says(a.page, '#k-says', /^Shared\./); const theirs = Buffer.from(await a.page.evaluate(() => gave[0].png), 'base64'), from = await name(a.page), { page } = b
+         await go(page, '/'); await ready(page); const choose = async f => { const [c] = await Promise.all([page.waitForEvent('filechooser', { timeout: WAIT }), page.click('#k-got')]); await c.setFiles(f) }
+         await choose({ name: 'dot.gif', mimeType: 'image/gif', buffer: Buffer.from('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7', 'base64') }); await says(page, '#k-says', /^This is not the picture of a key\./)
+-        await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); const mine = await name(page); await page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.start('never', { name: 'Other Made-Up' }))); await page.click('#k-give'); await says(page, '#k-says', /^You are somebody else here by now/); const g = await page.evaluate(() => gave); assert.equal(g.length, 1, 'not given'); assert.notEqual(mine, 'Other Made-Up')
++        await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); const mine = await name(page); await page.evaluate(async () => { (await import('/assets/app/accounts.mjs')).start('never', { name: 'Other Made-Up' }); const api = await import('/assets/app/api.js'); await api.rebind(); (await import('/assets/app/keystore.js')).reopen(); await (await import('/assets/app/swap.js')).mine(await api.loadApi()) }); await page.click('#k-give'); await says(page, '#k-says', /^You are somebody else here by now/); const g = await page.evaluate(() => gave); assert.equal(g.length, 1, 'not given'); assert.notEqual(mine, 'Other Made-Up')
+         await choose(picture(theirs)); await page.waitForURL('**/send/', { timeout: WAIT }); await says(page, 'main', new RegExp(`Calls themselves ${from}, not compared yet`)); assert.deepEqual([...a.faults, ...b.faults], []); await a.context.close(); await b.context.close()
+     })
+     test('a press before the key is there: it waits, and gives it; nothing is given twice', async () => {
+-        const v = await visitor(phone); await asTest(v); await menu(v); const { page } = v; await page.goto((await import('./browser.mjs')).origin + '/'); await page.waitForSelector('#your-key[data-state]', { timeout: WAIT }); await page.evaluate(() => { const g = document.querySelector('#k-give'); g.click(); g.click() }); await says(page, '#k-says', /^Shared\./); assert.equal(await page.evaluate(() => gave.length), 1); assert.equal((await kept(page)).keys.length, 1); assert.deepEqual(v.faults, []); await v.context.close()
++        const v = await visitor(phone); await asTest(v); await menu(v); const { page } = v; await page.goto((await import('./browser.mjs')).origin + '/'); await page.waitForSelector('#k-give[role=button]', { timeout: WAIT }); await page.evaluate(() => { const g = document.querySelector('#k-give'); g.click(); g.click() }); await says(page, '#k-says', /^Shared\./); assert.equal(await page.evaluate(() => gave.length), 1); assert.equal((await kept(page)).keys.length, 1); assert.deepEqual(v.faults, []); await v.context.close()
++    })
++    // cl-1.send.qa, 31 December 2026: what somebody has already
++    const all = page => page.evaluate(async () => { const A = await import('/assets/app/accounts.mjs'), S = await import('/assets/app/identity-store.mjs'), a = A.current(); return a ? (await S.keysIn(a.keys)).map(k => ({ print: k.fingerprint, card: k.card ?? null })) : [] })
++    test('"Not here" with two keys in the persona: neither goes after a question about one of them; the user area says what goes', async () => {
++        const v = await visitor({ accept: true }); await asTest(v); const { page } = v; await go(page, '/login/?new'); await page.waitForSelector('#start', { timeout: WAIT }); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT })
++        await page.evaluate(async () => { const api = await import('/assets/app/api.js'), send = await api.loadApi(), { myKeys } = await import('/assets/app/keystore.js'), pair = await send.keys.makeKeyPair(), k = await send.keys.importPrivateKey(await send.keys.privateKeyPem(pair.privateKey), { extractable: true }); await myKeys.put({ fingerprint: k.fingerprint, privateKey: k.privateKey, publicText: await send.keys.publicKeyText(k.publicKey), created: '2026-12-01T10:00:00.000Z', backup: true }) })
++        assert.equal((await all(page)).length, 2); await go(page, '/'); await ready(page); await page.click('#k-no'); await page.waitForTimeout(1200); assert.equal((await all(page)).length, 2, 'both keys are there'); assert.match(new URL(page.url()).pathname, /\/login\/$/); await v.context.close()
++    })
++    test('a look at the home page makes no card for a persona that is in Google Drive and has half a key here: the other half may lie there', async () => {
++        const v = await visitor(); await asTest(v); const { page } = v; await go(page, '/login/?new'); await page.waitForSelector('#start', { timeout: WAIT }); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }); await page.evaluate(async () => { const A = await import('/assets/app/accounts.mjs'); A.setDrive(A.current().id, { fileId: 'made-up-file', revision: '1' }) })
++        assert.equal((await all(page))[0].card, null); await go(page, '/'); await page.locator('#your-key').scrollIntoViewIfNeeded(); await page.waitForTimeout(2500); assert.equal((await all(page))[0].card, null, 'only looked at'); await v.context.close()
++    })
++    test('two tabs, each with a key in memory: when one was given, the other gives that one too, and never a key that no persona holds', async () => {
++        const v = await visitor({ clipboard: true }); await asTest(v); const { page } = v, other = await v.context.newPage(); await go(page, '/'); await ready(page); await go(other, '/'); await ready(other); await page.bringToFront(); await page.click('#k-give'); await says(page, '#k-says', /^The picture is copied/); await other.bringToFront()
++        for (let i = 0; i < 2; i++) { await other.click('#k-give'); await other.waitForTimeout(1800) } await says(other, '#k-says', /^The picture is copied/); const got = await inside(other, (await onClipboard(other)).png); assert.ok((await all(other)).some(k => k.card === got.card), `${got.name} is given, and no persona here has it`); assert.equal(await other.evaluate(async () => (await indexedDB.databases()).filter(d => d.name === 'send.sgit.ai.keys').length), 0, 'no key outside of a persona'); await v.context.close()
+     })
+     test('in Portuguese; a persona that is there already is shown; and with no key here the button leads to Keys', async () => {
+         const v = await visitor(); await asTest(v); const { page } = v; await go(page, '/login/?new'); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }); const n = await page.innerText('#mine'); await go(page, '/pt/'); await ready(page); assert.equal(await name(page), n); await says(page, '#k-give', new RegExp(`^Dar a chave de ${n}$`)); assert.ok(pt('Deleted. No key is kept here.'))
+-        const w = await visitor(); await asTest(w); await w.context.addInitScript(() => self.origin !== 'null' && localStorage.setItem('send.sgit.ai.first.no', '1')); await go(w.page, '/'); await w.page.waitForSelector('#your-key[data-state=none]', { timeout: WAIT }); await w.page.click('#k-give'); await w.page.waitForURL('**/keys/', { timeout: WAIT }); assert.deepEqual([...v.faults, ...w.faults], []); await v.context.close(); await w.context.close()
++        const make = 'Your key: make it, and give it away', yours = 'This is your key. Give it away.', state = p => p.waitForSelector('#your-key[data-state=link]', { timeout: WAIT }), head = p => p.innerText('#your-key h2')
++        const w = await visitor(); await asTest(w); await go(w.page, '/404.html'); await w.page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.start('never', { name: 'No Key Made-Up' }))); await go(w.page, '/'); await state(w.page); await w.page.waitForTimeout(500); assert.deepEqual((await kept(w.page)).keys, [], 'none is made by a look'); assert.equal(await head(w.page), make); assert.equal(await w.page.innerText('#k-give'), 'Make my key'); await go(w.page, '/pt/'); await state(w.page); await says(w.page, '#your-key h2', new RegExp(`^${pt(make)}$`)); await w.page.click('#k-give'); await w.page.waitForURL('**/keys/', { timeout: WAIT }); await w.context.close()
++        const o = await visitor(); await go(o.page, '/404.html'); await o.page.evaluate(async () => { const send = await (await import('/assets/app/api.js')).loadApi(); await (await import('/assets/app/swap.js')).mine(send, 'Before Made-Up', true) }); await asTest(o); await go(o.page, '/'); await state(o.page); assert.equal(await head(o.page), yours, 'a key from before, and no persona: it is on Keys'); await o.page.click('#k-give'); await o.page.waitForURL('**/keys/', { timeout: WAIT }); assert.deepEqual([...v.faults, ...w.faults, ...o.faults], []); await v.context.close(); await o.context.close()
+     })
+ })
+diff --git a/website/assets/app/your-key.mjs b/website/assets/app/your-key.mjs
+index 901c301a..0e4a45bf 100644
+--- a/website/assets/app/your-key.mjs
++++ b/website/assets/app/your-key.mjs
+@@ -6,53 +6,64 @@
+  *   #your-key, and in it: k-pic an <img>, k-name a field, k-give the large button (an <a>), k-got a button, k-no a button, k-says a line with role=status. k-beside: hidden, until it does something
+  * It starts when the place comes near the screen. Nothing is sent to us, and nothing is counted. */
+ import { status, saveAs, sure } from './ui.js'
+-import { DECLINED, mayOffer } from './first-persona.mjs'
++import { DECLINED, mayOffer, oldHere } from './first-persona.mjs'
+ import { fits } from '../secret/name-rule.mjs'
+ 
+ const LANG = /^\/[a-z]{2}(?=\/)/.exec(location.pathname)?.[0] ?? '', at = id => document.getElementById(id)
+ const un = text => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0))
+ const WORDS = 'This is my key for SGit Send. Give this picture to send.sgit.ai, and you can send me things that only I can open. Send me yours back.'
+-let who = null, made = null, drawing = null, round = 0, busy = false, noWords = ''          // who: { id, name, card }, id null while it is in memory only. made: the picture of just that card, or null
++let who = null, made = null, drawing = null, round = 0, busy = false          // who: { id, name, card }, id null while it is in memory only. made: the picture of just that card, or null
+ const says = (text, kind = '') => status(at('k-says'), text, kind)
+ 
+ /** Whose key it is now: the persona of this tab, with its card, or the one in memory. null: none here. */
+ async function whose() {
+     const A = await import('./accounts.mjs'), a = A.current()
+-    if (a) { const api = await import('./api.js'), send = await api.loadApi(), k = await (await import('./swap.js')).mine(send); return { id: a.id, name: k.name, card: un(k.card) } }
++    if (a) {
++        const api = await import('./api.js'); await api.rebind(); (await import('./keystore.js')).reopen()          // another tab may have started this persona since this page was loaded: else a key would be made outside of it, and given (cl-1.send.qa, #848)
++        const all = (await (await import('./identity-store.mjs')).keysIn(a.keys)).filter(k => !k.until), half = k => !k.before && !(k.signingKey && k.card), last = all.sort((x, y) => String(y.created).localeCompare(String(x.created)))[0]
++        if (!last || a.drive && all.some(half)) return { a, last }          // a look makes no key. Half of one, as "Start" on /login/ leaves it, is completed as Keys does it; but not when the other half may lie in their Google Drive
++        if (!half(last) && last.card && last.name === a.name) return { id: a.id, name: last.name, card: un(last.card) }
++        const send = await api.loadApi(), k = await (await import('./swap.js')).mine(send); return { id: a.id, name: k.name, card: un(k.card) }
++    }
+     const f = globalThis.sendFirst; return f?.pending && f.card() ? { id: null, name: f.name(), card: f.card() } : null
+ }
+ async function draw() {
+     const mine = ++round; made = null; const next = await whose(); if (mine !== round) return
+-    who = next; if (!who) return none()
++    who = next?.card ? next : null; if (!who) return none(next?.last || !next && await oldHere())
+     const [{ makePicture }, kc] = await Promise.all([import('./paper.js'), import('../secret/key-card.mjs')]), { compare } = await kc.readCard(who.card)
+     const plain = who.name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase().slice(0, 40)
+     const p = await makePicture({ which: 'drawKeyCard', bytes: kc.toStrip(kc.CARD, who.card), name: who.name, compare, filename: `public-key${plain && '-of-' + plain}.png`, image: true }); if (mine !== round) return
+     made = p; const img = at('k-pic'), old = img.src; img.src = p.canvas.src; img.alt = p.canvas.alt; img.removeAttribute('aria-label'); if (old.startsWith('blob:')) URL.revokeObjectURL(old)
+     const field = at('k-name'); if (document.activeElement !== field) field.value = who.name
+-    const go = at('k-give'); go.textContent = `Give the key of ${who.name}`; go.setAttribute('role', 'button'); at('k-no').textContent = noWords; at('k-no').hidden = false; at('your-key').dataset.state = 'ready'
++    const go = at('k-give'); go.textContent = `Give the key of ${who.name}`; go.setAttribute('role', 'button'); at('k-no').hidden = false; at('your-key').dataset.state = 'ready'; words()
+ }
+ const redraw = () => drawing = draw().catch(e => { made = null; says(e.message, 'error') })
+-/** No key here: 'waiting', the one in memory is not made yet; 'none', the person said no; 'link', this browser has something from before that only they can answer for. In the last two the large button is a link to Keys. */
+-function none() {
++/** No key to give here: 'waiting', the one in memory is not made yet; 'none', the person said no, and the large button makes another; 'link', the large button leads to Keys. there: a key of theirs is on Keys, so the words of the page
++ *  are true; without one they ask to make it. */
++function none(there = false) {
+     let no = false; try { no = !!localStorage.getItem(DECLINED) } catch { /* no storage */ }
+-    at('your-key').dataset.state = no ? 'none' : mayOffer() ? 'waiting' : 'link'; if (no) at('k-no').textContent = 'Make a new one'; at('k-no').hidden = !no
++    const state = no ? 'none' : mayOffer() && !there ? 'waiting' : 'link', give = at('k-give'); at('your-key').dataset.state = state; at('k-no').hidden = true; if (state === 'link') give.removeAttribute('role'); else give.setAttribute('role', 'button')          // a press before the key is there waits for it
++    if (state === 'waiting' || there) return words(); at('your-key').querySelector('h2').textContent = 'Your key: make it, and give it away'; give.textContent = 'Make my key'
+ }
++/** The words of the page, as they were before a no: they are true again. */
++let first = null
++function words() { const h = at('your-key').querySelector('h2'); if (first && h.textContent !== first[0]) h.textContent = first[0]; if (first && at('your-key').dataset.state !== 'ready') at('k-give').textContent = first[1] }
+ 
+ /** The persona is kept before its key is given to anybody. Gives false when it is another one by now, as after a change in another tab: then the picture is drawn again, and it wants a new press. */
+ async function kept() {
+     const A = await import('./accounts.mjs')
+-    if (!who.id) { const a = globalThis.sendFirst?.pending ? await globalThis.sendFirst.keep() : A.current(); if (!a) throw new Error('This browser did not keep your key, so it was not given to anybody. A private window can be the reason.'); const is = await whose(); if (is.card.length !== who.card.length || is.card.some((x, i) => x !== who.card[i])) return false; who = { ...who, id: a.id }; return true }
++    if (!who.id) { const a = globalThis.sendFirst?.pending ? await globalThis.sendFirst.keep() : A.current(); if (!a) throw new Error('This browser did not keep your key, so it was not given to anybody. A private window can be the reason.'); const is = await whose(); if (is?.card?.length !== who.card.length || is.card.some((x, i) => x !== who.card[i])) return false; who = { ...who, id: a.id }; return true }
+     return A.current()?.id === who.id
+ }
+ async function give(e) {
+-    const state = at('your-key').dataset.state; if (state === 'none' || state === 'link') return          // the link goes to Keys
+-    e.preventDefault(); if (busy) return; busy = true
++    const state = at('your-key').dataset.state; if (state === 'link') return          // it goes to Keys
++    e.preventDefault(); if (state === 'none') return anew(); if (busy) return; busy = true
+     try {
+         if (!made || other()) {          // pressed before the key was there, or right after a letter of the name: never the picture of before
+             says('One moment. Your key is being drawn…'); if (!who) await Promise.race([new Promise(ok => document.addEventListener('send-first', ok, { once: true })), new Promise(ok => setTimeout(ok, 10000))])
+             await rename(); await drawing; if (!made) return location.assign(at('k-give').href); says('')
+         }
+-        const file = made.file, ok = kept(), changed = async () => { await redraw(); says('You are somebody else here by now. This is that key: press once more to give it.') }
++        const file = made.file, ok = kept(), changed = async () => { await redraw(); says(who ? 'You are somebody else here by now. This is that key: press once more to give it.' : '') }
+         if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
+             if (!await ok) return await changed()
+             try { await navigator.share({ files: [file], text: WORDS }); says('Shared. We cannot see whether it arrived. When they send you theirs, give it to Send here.', 'ok') }
+@@ -80,18 +91,20 @@ async function rename() {
+     await redraw()
+ }
+ 
+-/** "I do not want it". In memory: dropped. Kept, and nothing in it but its key: deleted, after a question. With anything else in it, the user area says what goes, and deletes it there. */
++/** After a no, the person asks for a key: the no goes, and the empty list that the last persona left, which says to first-persona.mjs that somebody was here. */
++async function anew() { const A = await import('./accounts.mjs'); try { localStorage.removeItem(DECLINED); if (localStorage.getItem(A.ACCOUNTS) === '[]') localStorage.removeItem(A.ACCOUNTS) } catch { /* no storage */ } location.reload() }
++
++/** "Not here". In memory: dropped. Kept, and nothing in it but its key: deleted, after a question. With anything else in it, or a second key, the user area says what goes, and deletes it there. */
+ async function no() {
+-    if (at('your-key').dataset.state === 'none') { const A = await import('./accounts.mjs'); try { localStorage.removeItem(DECLINED); if (localStorage.getItem(A.ACCOUNTS) === '[]') localStorage.removeItem(A.ACCOUNTS) } catch { /* none */ } return location.reload() }          // an empty list, left by the last persona that was deleted, says to first-persona.mjs that somebody was here: this press asks for a new one
+     if (!who) return
+     const A = await import('./accounts.mjs'), a = A.current()
+     if (a) {
+-        const more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await (await import('./identity-store.mjs')).contactsIn(a.keys)).length
++        const S = await import('./identity-store.mjs'), more = a.drive || a.ends === 'tab' || A.names(localStorage, a.id).some(k => !k.endsWith('/' + A.LOOK)) || (await S.contactsIn(a.keys)).length || (await S.keysIn(a.keys)).length > 1
+         if (more) return location.assign(`${LANG}/login/`)
+         if (!sure('Delete this key from this browser? If you gave it to somebody, what they send you with it opens nowhere any more.')) return
+         A.end(a.id); try { localStorage.setItem(DECLINED, '1') } catch { /* then for this page */ } globalThis.sendBar?.(null)
+     } else globalThis.sendFirst?.decline()
+-    round++; who = made = drawing = null; const img = at('k-pic'); if (img.src.startsWith('blob:')) URL.revokeObjectURL(img.src); img.removeAttribute('src'); img.alt = ''; at('k-name').value = ''; const go = at('k-give'); go.textContent = 'To Keys'; go.removeAttribute('role'); none(); says('Deleted. No key is kept here.', 'ok')
++    round++; who = made = drawing = null; const img = at('k-pic'); if (img.src.startsWith('blob:')) URL.revokeObjectURL(img.src); img.removeAttribute('src'); img.alt = ''; at('k-name').value = ''; none(); says('Deleted. No key is kept here.', 'ok')
+ }
+ 
+ /** Their key, as a picture: read here, and answered in the box that sends. */
+@@ -109,7 +122,7 @@ function got() {
+ }
+ 
+ function start() {
+-    noWords = at('k-no').textContent
++    first = [at('your-key').querySelector('h2')?.textContent, at('k-give').textContent]
+     at('k-give').addEventListener('click', give); at('k-give').addEventListener('keydown', e => { if (e.key === ' ' && at('k-give').getAttribute('role') === 'button') { e.preventDefault(); at('k-give').click() } })
+     at('k-name').addEventListener('input', () => { clearTimeout(typed); typed = setTimeout(() => rename().catch(e => says(e.message, 'error')), 500) }); at('k-name').addEventListener('change', () => rename().catch(e => says(e.message, 'error')))
+     at('k-got').addEventListener('click', got); at('k-no').addEventListener('click', () => no().catch(e => says(e.message, 'error'))); if (at('k-beside')) at('k-beside').hidden = true
+diff --git a/website/lang/pt/home-key.json b/website/lang/pt/home-key.json
+index cab462d9..6f0ec11e 100644
+--- a/website/lang/pt/home-key.json
++++ b/website/lang/pt/home-key.json
+@@ -2,16 +2,15 @@
+  "Delete this key from this browser? If you gave it to somebody, what they send you with it opens nowhere any more.": "Apagar esta chave deste navegador? Se a deste a alguém, o que te enviarem com ela já não abre em lado nenhum.",
+  "Deleted. No key is kept here.": "Apagada. Nenhuma chave está guardada aqui.",
+  "Give the key of {}": "Dar a chave de {!}",
+- "Make a new one": "Fazer uma nova",
+  "One moment. Your key is being drawn…": "Um momento. A tua chave está a ser desenhada…",
+  "Shared. We cannot see whether it arrived. When they send you theirs, give it to Send here.": "Partilhada. Não conseguimos ver se chegou. Quando te enviarem a deles, dá-a ao Send aqui.",
+  "The picture is copied. Paste it in your chat. We cannot see whether it was sent.": "A imagem está copiada. Cola-a no teu chat. Não conseguimos ver se foi enviada.",
+  "The picture was not copied, so it is saved. Attach it in your chat.": "A imagem não foi copiada, por isso ficou guardada. Anexa-a no teu chat.",
+  "This browser did not keep your key, so it was not given to anybody. A private window can be the reason.": "Este navegador não guardou a tua chave, por isso não foi dada a ninguém. Uma janela privada pode ser a razão.",
+  "This is not the picture of a key. If it is something that you got from Send, open it with \"Open what I got\".": "Esta não é a imagem de uma chave. Se é algo que recebeste do Send, abre-a com \"Abrir o que recebi\".",
+- "To Keys": "Para as chaves",
+  "You are somebody else here by now. This is that key: press once more to give it.": "Entretanto és outra persona aqui. Esta é essa chave: carrega mais uma vez para a dar.",
+  "Your browser did not share it, so the picture is saved. Send it from your chat.": "O teu navegador não a partilhou, por isso a imagem ficou guardada. Envia-a a partir do teu chat.",
+  "Your browser keeps no notes, so this page cannot pass the picture on. Give it to the page that sends.": "O teu navegador não guarda notas, por isso esta página não consegue passar a imagem. Dá-a à página que envia.",
+- "Your key is ready. Press once more to share it.": "A tua chave está pronta. Carrega mais uma vez para a partilhar."
++ "Your key is ready. Press once more to share it.": "A tua chave está pronta. Carrega mais uma vez para a partilhar.",
++ "Your key: make it, and give it away": "A tua chave: faz uma, e dá-a"
+ }
+-- 
+2.43.0
+

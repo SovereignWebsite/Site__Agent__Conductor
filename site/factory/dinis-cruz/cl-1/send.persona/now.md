@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T16:50Z
+- **A compaction** at about 16:13Z. Read again: restart.md, now.md, setup.json, role.md. 731k tokens used of 1000k.
+- **The home page:** 0014 is ready (work/v0.2.78): the three faults that cl-1.send.qa found (0022), one more of mine (a key from before the personas left the box waiting for ever), and "Make my key" where there is none.
+- **Dinis at the source** (15:58:00Z, event 5259f710-153b-8e6a-b7f7-b0ca10bb4aec): "we want the key to be created as soon as the user lands". Two patches follow: the line that asks, with "Not here" that deletes; and, apart, keeping the key without a press, with the privacy page. The second one waits for the answer of Dinis on the law; the sentence is with cl-1.send.conductor.
+- **Next:** those two; then cl-2's joined patch (1078, 1079, 1090) on the new base, with cl-1.send.conductor.
+
 ## 2026-12-31T16:11Z
 - **v0.2.76 is live** (dev 2f809ff7, 15:32Z), with my repairs.
 - **Dinis says yes to the home page** (15:57:42Z, event 8185e3c7-9029-8dfa-b3ea-09d0edcabe17, cl-1.send.design's session, read at the source): "What do you want to make?" first, and the public key there. cl-1.send.design builds the page, I build the key box. For v0.2.78.
