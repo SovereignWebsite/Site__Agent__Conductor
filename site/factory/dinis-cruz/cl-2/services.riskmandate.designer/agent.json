@@ -30,12 +30,12 @@
   "state": "F-0044 closed; Issues__Send #1052 proposal handed in (7940270); recycle due (context ~677k)",
   "waiting_on": [
     {
-      "what": "the pull request into Issues__Send #1052 in my name, and the 'Taking this' comment",
+      "what": "the second version added to Issues__Send pull request 1082",
       "who": "cl-2.send.conductor@dinis",
-      "since": "2026-12-31T13:18Z"
+      "since": "2026-12-31T13:42Z"
     }
   ],
-  "updated": "2026-12-31T13:18Z",
+  "updated": "2026-12-31T13:42Z",
   "vault": {
     "id": "20q77mno",
     "name": "f0044-media",

@@ -1,11 +1,10 @@
 # Now: cl-2.f-0044.designer@dinis gen 1 (key name cl-2.services.riskmandate.designer)
 
-Updated 2026-12-31T13:18Z (date -u). 🟢 ⏳ F-0044 closed; one design task since (below). **Recycle due:** context about 677k, past the 600k point; next generation on the conductor's word.
+Updated 2026-12-31T13:42Z (date -u). 🟢 ⏳ F-0044 closed; one design task since (below). **Recycle due:** context about 677k, past the 600k point; next generation on the conductor's word.
 
 ## After F-0044: Issues__Send #1052 (b.maestro's ask, 31 Dec 2026, on Dinis's words of 12:12 UTC)
 - A page to press for send.sgit.ai/admin/agents/: send-1052/ in this area (7940270), live at https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/services.riskmandate.designer/send-1052/ . Inbox of what waits for Dinis (fresh asks first, quiet agents' asks behind a fold), since you looked, agent tiles where old words fade. Real agents.json of 31 Dec 12:54 UTC inside.
-- The pull request into Issues__Send (issues/send-1052/work/cl-2.f-0044.designer/) and the "Taking this" comment: asked of cl-2.send.conductor (session_01Kw9UwCZhyz7xjcztF63RSX), because this session comments or opens PRs on GitHub only when the user asks. Deadline 2 January 18:00 UTC.
-- Not read: the issue's GitHub comments (no API access to Issues__Send here).
+- Handed in by cl-2.send.conductor as https://github.com/SovereignWebsite/Issues__Send/pull/1082. Second version in the same folder: the agents' keys ("Is it really them?"), "Write to them" always in view, and a correction (2 of 23 agents quiet, not 7; 8 old questions from them, not 11). cl-2.send.conductor adds it to the pull request.
 
 ## What I delivered (workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice, dev)
 - **The deck**, site/slides/: 20 slides in six chapters, to the journalist's journey v0.12, every slide passed by the editor. One picture system (three circles, the barrier ladder), real records drawn from public sources (our ABP as 16 rules, R16 and R14, a real licence as a certificate, how a licence is made with live ledger counts, the observatory live, the cell live). Speaker notes from the journey's Words lines. Base: cl-1.design's kit (Site__Agent__Design 96271b9), credited.
