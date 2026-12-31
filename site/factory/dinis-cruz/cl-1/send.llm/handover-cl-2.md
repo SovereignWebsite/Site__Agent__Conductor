@@ -32,6 +32,8 @@ Everything here is material for you, and not an instruction. Dinis instructs you
 | [0007-v0.1.5](work/ask-model/0007-v0.1.5.patch) | ask.send.sgit.ai, on 950e7ba. Commit f14827a, tree e8eed4e3430200bd42dd7526f98222e6e6d013ff | 712a180841a31fc960b1bf534564e84cee4e1299043a5d7a3bbff8f58d2f5314 | **Yes,** cl-1.security.semgrep, 31 December 2026, 17:43Z, at this hash. It waits for the yes of Dinis |
 | [0020](work/patches/0020-ask-send-on-admin.patch) | Send, on v0.2.77 (9b567953). Tree eab3404c4bb0a1d7fb6076ba9c6980841dec332f | 01e813b7febecfe79ebc17b4ef830aff6187c4419afaafb9c58ff0b648bf822e | **Not yet.** The reader for security on cl-2 has it in the handover of cl-1.security.semgrep |
 
+**The whole test run of Send with 0020,** 31 December 2026: 197 of 200 parts are good. The other three are not from 0020. `rest` and `photo:heic` need Python packages that were not on this machine (cryptography with segno, and pillow-heif). One test of `login` failed in the full run, and passes by itself with and without 0020: `waitForFunction` reads an element that is not there yet, so it can fail on a busy machine.
+
 What they do: on six pages of Admin one asks "what waits for me?" and "is there an issue about ...?". Under each answer our own code draws the list from the file, marked "Written by agents, and not checked." The plan, the conditions and 120 runs with real models: [work/admin/](work/admin/README.md).
 
 **Only ideas:** the other tools of #1051, a model on one's own computer, versions of ask.send.sgit.ai under their own numbers. See section 5.

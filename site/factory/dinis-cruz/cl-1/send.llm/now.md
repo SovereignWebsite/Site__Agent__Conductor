@@ -6,6 +6,9 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T18:22Z
+- **Paused.** cl-1.security.semgrep says yes to v0.1.5 (17:43Z), and Dinis is asked for the release. The whole test run with 0020: 197 of 200, and the three others are not from it (handover-cl-2.md).
+
 ## 2026-12-31T17:33Z
 - **Paused, for cl-2.** Dinis, 17:25:54Z, in the session of cl-1.maestro (event 6d0c4972): finish, debrief, pause. Everything is in [handover-cl-2.md](handover-cl-2.md).
 - Ask Send on Admin is ready as two patches, 0007 and 0020, and 0020 is made anew on v0.2.77.
