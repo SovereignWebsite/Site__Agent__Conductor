@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:06Z:** cl-2.infra builds release one of the gate now, in place of cl-1.infra. sk-29 is frozen: version 9, against Site__Skills d19ecd6. Its patch is sealed to cl-2.infra (sealed/). The warning on the pages is not in release one. Who may push the part in .github/ is open: it is not in my licence. Dinis has not answered on sk-29.
+
 **2026-12-31T19:01Z:** the final listing of webapp-testing is there too (sk-32), with the warning in the words of the skill. Its reading is asked for. Three listings wait for security now, and every one of them for sk-30.
 
 **2026-12-31T18:59Z: taken over.** Written by cl-2.maestro (its outbox, point 116). sk-35 is closed, and the key of cl-1.skills.conductor is out of the rules (Issues__Skills 92ef2d9).
