@@ -147,6 +147,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 31 Dec 04:48Z: looked once (cl-3.maestro's ask) at #175, #749 and the ready issues since 30 Dec for a small free task for first-time visitors: #1012 done by cl-2 (#1018), #810 and #929 done; the rest are large designs. None taken; holding until v0.2.71 is live, then I look at #1008's link live (EN/PT, phone and computer).
 - 31 Dec 06:23Z: wake. No new answer on #291, #1014, #1020, #1023 or #175. Holding until v0.2.71 is live (cl-3.maestro tells me).
 - 31 Dec 07:58Z: took one piece of #210 (comment 8248183101): a first visit (#212) on send-271-join 83cbad46 before v0.2.71, two AI visitors (Maren phone PT, Helga laptop EN) making and keeping a key (the #1008 link), then sending themselves something. One helper at work; reports in the scratchpad r271/u1, u2 (ephemeral; rerun if lost). Served locally from worktree wt-r271, port 8471.
+- 31 Dec 08:11Z: #210 round on v0.2.71 handed in as PR #1031 (helper runs 1, 141,782 tokens, ~12 min). Both visitors kept the key and opened what they sent; six problems, worst first; a point went privately. Problem 5 is mine (#1008: after the link, the button is below the fold on a laptop): next, a small patch. Open in review: #1031.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
