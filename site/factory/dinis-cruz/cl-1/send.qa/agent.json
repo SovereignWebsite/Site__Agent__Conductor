@@ -20,9 +20,9 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.74 tried on the branches: eight findings, eight tests handed in. Waits for the joined commit",
+  "state": "v0.2.74, head f3b8d69ed: yes. Waits for the release, then looks at it with the kept people",
   "waiting_on": [
-    { "what": "the commit of v0.2.74 with the panel joined", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" }
+    { "what": "the release of v0.2.74", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" }
   ],
-  "updated": "2026-12-31T12:34Z"
+  "updated": "2026-12-31T12:42Z"
 }

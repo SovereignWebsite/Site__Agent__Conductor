@@ -8,6 +8,12 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T12:42Z
+- **The head of v0.2.74, send-274-join f3b8d69ed: yes from me.** The whole round on copies that began on v0.2.73, with the step of the deploy that keeps old code (tools/open_tabs.py --add) run first: begun.mjs, renewed.mjs, lose.mjs, old-tabs.mjs, menu.mjs. No old history is lost, a begun message keeps its words, a message from an old tab is shown as sent, and open pages keep working. 0001, 0002 and 0007 are in it.
+- **Known, and not in the way:** contacts in two tabs (0003 to 0005, v0.2.75); a full storage keeps no new message and does not say so, as v0.2.73; "Forget it here" in an old tab does not reach the new one; back on v0.2.73 the history is not shown; a half-typed secret is gone after /go (0006).
+- **Not tried by me:** the model at ask.send.sgit.ai, Google Drive, other browsers than Chromium, and copies older than minutes.
+- **After the release:** the kept people, bruno and edda first. Their old tabs still stand on v0.2.73.
+
 ## 2026-12-31T12:34Z
 - **work/0008,** for v0.2.75: Messages belongs to each persona, as Dinis chose. With the patch of cl-1.send.feedback it still fails, as its press leads to the list and not to the persona.
 - **f68dea5a:** the sentence of Ask Send is right, in both languages.

@@ -29,7 +29,7 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 
 **0006, tried here:** it fails on 39e7f49b ("it stays"). It passes with a sketch, thrown away, that adds the typed secret to sendHalf in send.js; the seven tests of test_switch.mjs passed with it. Not new in v0.2.74. The loss at PT and EN (walk-2026-12-31.md, 1) needs a question of its own, which could ask the same sendHalf.
 
-**0001 and 0002** are in send-274-panel-2 32fa17b46, with a repair by cl-1.send.dev that passes them.
+**0001, 0002 and 0007** are in send-274-join f3b8d69ed, with repairs by cl-1.send.dev that pass them.
 
 **0007, tried here:** it fails on 32fa17b46, and on 63f8ca42e at the same place ("the words that were begun"; with only that repaired, "it arrived, and the page says so"). It passes with a sketch, thrown away, in join(): the draft of the old list when ours is empty, and the old tab's form of a message when it says "server" and ours does not. The four tests beside it passed with the sketch.
 
