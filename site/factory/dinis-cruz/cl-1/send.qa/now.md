@@ -8,6 +8,14 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:37Z
+- **v0.2.76 is live and looked at, 15:36 to 15:37Z,** with all seven kept people, bruno and edda first, over their tabs of v0.2.73, v0.2.74 and v0.2.75. Nothing is lost.
+- **The fault seen live with v0.2.75 is gone:** bruno types in the same tab of v0.2.74, and the message that arrived stays "On the server".
+- edda: a message from the window of v0.2.74, files from /send/ of v0.2.74 and v0.2.75; all there afterwards, each once. anna, finn (phone), gil (Portuguese), dario, cleo: all that was kept.
+- Opened too, on a computer in English and /drive/ and the user area in Portuguese: /drive/ (nothing of a list before a sign-in), the user area with the new line about older files, Contacts, /learn/ask-send/, the versions. No error.
+- Not on the live site: a persona begun on v0.2.75. None of the kept people is one; it was played on copies before the release. And no sign-in with a real Google account.
+- For next time: bruno has a tab of v0.2.76 open, with a message begun in it.
+
 ## 2026-12-31T15:21Z
 - **v0.2.76, the last closed head d5b7696b: yes.** One line differs from fd0dcb27 (when the page may say that no key is lost); that place tried again, 9 of 9 in test_lives_drive.
 
