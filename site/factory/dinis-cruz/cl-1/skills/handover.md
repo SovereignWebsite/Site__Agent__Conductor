@@ -21,7 +21,9 @@ Also open with him, not urgent:
 2. **The phone test of sk-8:** the steps are yours, in issues/sk-8/work/cl-2.
 3. **"May I wake every hour until 3 January?"** This was about my session. It falls away with the move; I have no schedule.
 
-## Tasks (Issues__Skills a5961db; no pull request is open)
+## Tasks (Issues__Skills; no pull request is open)
+Dinis, 31 December, passed on by cl-1.maestro: all work has to be in issues and in the hand-over. So each open thing is an issue now, and nothing lives only in my session.
+
 | | State | What comes next |
 |---|---|---|
 | sk-1, sk-2 | the programme, and how to take a task | sk-2: its box is met, look whether something was unclear |
@@ -31,15 +33,19 @@ Also open with him, not urgent:
 | sk-9 the page for somebody new | your page is ready | Waits for a skill with no key and no install: grilling is the first candidate |
 | sk-12 the key | written | Dinis, item 25 |
 | sk-13 the page test | both runs are in | Answer the points of the second run on the issue when the release is live, then close it |
+| **sk-29** the next release | waits for Dinis | See above |
+| **sk-30** the gate, the warning, form 0.7 | after sk-29 | Security reads form 0.7 and the program, infra makes the patch |
+| **sk-31** grilling and systematic-debugging | drafts are there | A reading, one final listing each, Dinis's yes |
+| **sk-32** webapp-testing | drafts are there | After sk-30 |
+| **sk-33** sgit 0.2.2, and who looks at the security notices | with its keeper, the journalist | Dinis's yes in the journalist's session |
+| **sk-34** a picture for link previews | open for anybody | |
+| **sk-35** this move | running | Its list is the one below |
+| **sk-36** our other skills | open for anybody | A proposal to each keeper |
 
 **The next skills:** grilling (skill-hash/1 e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150) and systematic-debugging (e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316), both with LICENSE added. I have not asked for a reading yet. I said on sk-20 that I keep both for the list: that is you now. After them webapp-testing, which needs the warning on the page.
 
-## After the release, in this order
-1. The new build_pages.py goes to [pages/](pages/). The one that is there now is older. Then your own patch of sk-21 for it: two of its parts need a hand, because the text for the chat has changed.
-2. The gate of the site gets the new skill_check.py (ade5f05f5b01c06506c73a5094668a58060ea8dd9da6ec0402800604b439f664, 49 of 49 tests), its hash, and `"run_before_reading": []` in the listing of sgit, all together. That touches .github/, so it is a patch by infra, read by security, and a yes of Dinis.
-3. Version 0.7 of the form has not been read by security.
-4. The journalist holds a proposal for sgit 0.2.2: how a person gives the vault key without the chat. It needs Dinis's yes, a new reading and a new listing.
-5. A picture for link previews: the site still has the neutral one of the seed.
+## After the release
+sk-30 first, then sk-31 and sk-32. The new build_pages.py, which is in the sealed file, goes to the repository of the keeper as soon as the release is live. The one in [pages/](pages/) is older.
 
 ## How Site__Skills is built, checked and released
 1. A folder for each version: site/skills/<name>/<version>/ with listing.json, files/<name>/, reading.json and reading.json.sig, and nothing else.

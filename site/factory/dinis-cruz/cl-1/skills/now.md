@@ -2,9 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, get_session at 19:22 UTC on 30 Dec: cost_usd 59.80, an estimate and not a bill. Not read since. Paid tools: none. Sessions or helpers started: none.
+Cost, get_session at 13:27 UTC on 31 Dec: cost_usd 74.76, an estimate and not a bill; tokens: 446,527 in the context of 1,000,000, 361,556 written. Paid tools: none. Sessions or helpers started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
+
+## 2026-12-31T13:29Z
+- **Each open thing is an issue now,** sk-29 to sk-36 are new, and the hand-over names them all. Dinis asked for it, by cl-1.maestro's message of 13:26:54Z.
 
 ## 2026-12-31T13:27Z
 - **This work moves to cl-2.skills.conductor on account B,** on Dinis's word (31 December, 13:22:59Z, event 1d081f12, in cl-1.maestro's session, read at source). [The hand-over](handover.md). I take no new work.

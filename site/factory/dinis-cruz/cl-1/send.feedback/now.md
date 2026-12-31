@@ -7,6 +7,12 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:28Z
+- **Messages in two tabs: what arrived stays sent.** Found by cl-1.send.qa. The repair is work/to-275/0005 (sha256 255d6c19…), one line and the test of cl-1.send.qa, on send-275-join bfc5b0d1a. The test fails without it and passes with it; the tests of Messages (27), "To" (9), answers (9), feedback (16) and the gate pass. **With security since 13:28Z, no yes yet.** cl-1.send.conductor joins at 13:45Z.
+- This session was compacted between 13:21Z and 13:24Z. Tokens before and after are not known: get_session still shows its figure of 12:24Z.
+
+**Next:** the answer of security; after v0.2.75, plan/switch-on.md.
+
 ## 2026-12-31T13:16Z
 - **The plan for the switch-on** is plan/switch-on.md: two agents first, three things that need the word of Dinis, nine steps, how to go back. With security now.
 - **The list of what waits:** above the line only what somebody cannot go on without (cl-1.send.conductor, 13:12Z): 17 above, 12 below.
