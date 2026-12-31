@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: 4.34 USD by get_session (an estimate, read 13:32Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:20Z
+- **Found and repaired, for v0.2.76:** a file saved with "Take it with you" before the first key card was given out held only the half that encrypts. Brought back, it made another card with another number. Live today, tried on the build. work/v0.2.76/0004, on send-276-patches 90775c3c: the file is written only when the key is whole. With security.
+- Files that people saved before this repair cannot be mended by it: whoever saved early saves once more.
+- The same can happen with a first copy in Google Drive (drive-step.mjs), told to cl-1.send.drive.
+- **1039** (cl-3.send.conductor, applied by cl-1.send.dev on send-276-patches): read, good, and 0004 goes on top.
+- 0003 stands in work/v0.2.76/ now.
+
 ## 2026-12-31T13:52Z
 - **The border with cl-1.send.drive is agreed** (border.md); persona-lang.mjs comes to me. My two remarks on /drive/ are in send-276-drive, with a test.
 - cl-1.send.dev carries one line in login.js on send-276-check, with my yes; I build on that head.

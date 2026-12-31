@@ -1,0 +1,92 @@
+From e2274d741c0f0532f7c71bdc5f73f8db31d19020 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 14:20:06 +0000
+Subject: [PATCH] The file of a persona holds its whole key: the half that
+ signs and the card are made before it is saved
+
+A file saved before the first card was given out brought back another card, with another number to compare. Keys says "in the file" only of what the file holds.
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_login.mjs                |  8 ++++++++
+ website/assets/app/mykey.js         |  2 +-
+ website/assets/app/persona-save.mjs | 10 +++++++++-
+ website/assets/app/swap.js          |  3 ++-
+ 4 files changed, 20 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_login.mjs b/tests/test_login.mjs
+index 447d34c..102f3c4 100644
+--- a/tests/test_login.mjs
++++ b/tests/test_login.mjs
+@@ -173,6 +173,14 @@ for (const lang of ['', '/pt']) test(`${lang || 'English'}, 1366 x 768: a first
+     clean(v); await v.context.close()
+ })
+ 
++test('a file saved before the first card was given out brings the same card back: the same number, and the key that signs, in another browser', async () => {
++    const v = await visitor(), w = await visitor(), number = page => page.evaluate(async () => { await (await import('/assets/app/api.js')).loadApi(); const all = await (await import('/assets/app/keystore.js')).myKeys.list(), kc = await import('/assets/secret/key-card.mjs'); return [all.length, all[0].fingerprint, (await kc.readCard(Uint8Array.from(atob(all[0].card.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)))).compare] })
++    await go(v.page, '/login/'); await v.page.click('#start'); await v.page.waitForSelector('#take-file', { timeout: WAIT }); const file = await M.saved(v.page, () => v.page.click('#take-file'))          // at once: no card was shown yet
++    await go(v.page, '/keys/'); await v.page.waitForSelector('#save-card', { timeout: WAIT }); const given = await number(v.page)
++    await go(w.page, '/login/'); await w.page.click('#from-file summary'); await w.page.setInputFiles('#from-file-input', { name: file.name, mimeType: 'text/plain', buffer: file.body }); await w.page.waitForSelector('#mine', { timeout: WAIT }); await go(w.page, '/keys/'); await w.page.waitForSelector('#save-card', { timeout: WAIT })
++    assert.deepEqual(await number(w.page), given); assert.equal(given[0], 1); clean(v); clean(w); await v.context.close(); await w.context.close()
++})
++
+ for (const lang of ['', '/pt']) test(`${lang || 'English'}, 390 px: Keys says what it knows of the file of the persona; the backup form there sends a persona file to the user area and keeps nothing; "Try it" to one's own key says it is one's own (#1031, problems 1, 2, 3, 4)`, async () => {
+     const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, say = (t, ...x) => lang ? pt(t, ...x) : x.reduce((a, y) => a.replace('{}', y), t), backup = () => page.locator('#about-my-key [data-backup]').innerText()
+     await go(page, `${lang}/keys/`); await page.click('#make-key', { timeout: WAIT }); await page.waitForSelector('#about-my-key', { timeout: WAIT }); await page.click('#about-my-key summary')
+diff --git a/website/assets/app/mykey.js b/website/assets/app/mykey.js
+index 6cbaf65..65ade44 100644
+--- a/website/assets/app/mykey.js
++++ b/website/assets/app/mykey.js
+@@ -71,7 +71,7 @@ export async function myKey({ send, box, counted = () => {}, saved = () => {}, j
+ 
+     function facts(k, offered = false) {
+         return h('dl', { class: 'kv' }, h('dt', {}, 'Fingerprint'), h('dd', { class: 'mono' }, k.fingerprint), h('dt', {}, 'In this browser since'), h('dd', {}, String(k.created).slice(0, 10)),
+-            h('dt', {}, 'Backup'), h('dd', { 'data-backup': k.fingerprint }, k.before ? 'From before, in this browser only. It is not in the file of your persona, nor in Google Drive.' : k.backup === false ? offered ? NOW : tabOnly ? 'None' : identity ? inFile(k) : NEVER : SAVED))          // a key from "Swap keys" (issue 410) is made with no backup first
++            h('dt', {}, 'Backup'), h('dd', { 'data-backup': k.fingerprint }, k.before ? 'From before, in this browser only. It is not in the file of your persona, nor in Google Drive.' : k.backup === false ? offered ? NOW : tabOnly ? 'None' : identity ? k.until ? 'None' : inFile(k) : NEVER : SAVED))          // a key from "Swap keys" (issue 410) is made with no backup first
+     }
+ 
+     /** A key of a persona leaves only in the file of the persona. The page knows only whether such a file was saved from this browser, and when (#1031, problem 2). */
+diff --git a/website/assets/app/persona-save.mjs b/website/assets/app/persona-save.mjs
+index c12bee6..02d71f7 100644
+--- a/website/assets/app/persona-save.mjs
++++ b/website/assets/app/persona-save.mjs
+@@ -6,11 +6,19 @@ import { status, saveAs, sure } from './ui.js'
+ import { keysIn, contactsIn, tellParts } from './identity-store.mjs'
+ import { current, RING, SAVED_AT } from './accounts.mjs'
+ 
++/** The keys of this persona, whole, for a file or a copy in Google Drive: with the key that signs and the card. "Start" makes only the half that encrypts, and the rest came with the
++ *  first card that was given out; a file saved before that brought back another card, with another number than the one that people had compared. So the rest is made before the file is written. */
++export async function wholeKeys(send, db) {
++    const keys = await keysIn(db), half = k => !k.until && !k.before && !(k.signingKey && k.card)
++    if (!keys.some(half)) return keys
++    await (await import('./swap.js')).mine(send); return keysIn(db)          // a fault here stops the saving: no file is better than half a one that says it is whole
++}
++
+ export async function saveFile(place) {
+     try {
+         const account = current(), [{ loadApi }, F] = await Promise.all([import('./api.js'), import('./identity-file.mjs')]), send = await loadApi()
+         let ring = { entries: [] }; try { ring = JSON.parse(account.storage.getItem(RING)) ?? ring } catch { /* nothing */ }
+-        const keys = await keysIn(account.keys), file = await F.write({ send, account, keys, contacts: await contactsIn(account.keys).catch(() => []), ring })
++        const keys = await wholeKeys(send, account.keys), file = await F.write({ send, account, keys, contacts: await contactsIn(account.keys).catch(() => []), ring })
+         let text = await F.asText(file)
+         for (;;) {
+             try { await F.read({ send, text }); break } catch (e) {
+diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
+index 6abd291..5958c33 100644
+--- a/website/assets/app/swap.js
++++ b/website/assets/app/swap.js
+@@ -37,7 +37,8 @@ export async function mine(send, name, once = false) {
+     const out = leaves() && !(once && !k)          // an identity's keys can be taken out as a file; a key for one exchange never (#605)
+     const signing = await kc.makeSigningKey(), keptSign = await crypto.subtle.importKey('pkcs8', await crypto.subtle.exportKey('pkcs8', signing.privateKey), P256, out, ['sign'])
+     let entry
+-    if (k) { entry = { ...k, signingBackup: false }; fresh = { fingerprint: k.fingerprint, sign: signing.privateKey } }
++    if (k) { const { filed: _, ...was } = k; entry = { ...was, signingBackup: false };          // filed: a file saved before now does not have what is made here (#1031)
++        fresh = { fingerprint: k.fingerprint, sign: signing.privateKey } }
+     else {
+         const pair = await send.keys.makeKeyPair(), kept = await send.keys.importPrivateKey(await send.keys.privateKeyPem(pair.privateKey), { extractable: out })          // outside an identity, what is kept cannot be taken out
+         entry = { fingerprint: kept.fingerprint, privateKey: kept.privateKey, publicText: await send.keys.publicKeyText(kept.publicKey), created: new Date().toISOString(), backup: false }
+-- 
+2.43.0
+

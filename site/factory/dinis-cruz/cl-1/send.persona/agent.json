@@ -31,9 +31,14 @@
    "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
    "who": "Dinis Cruz",
    "since": "2026-12-31T13:29Z"
+  },
+  {
+   "what": "the reading of work/v0.2.76/0004",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-31T14:20Z"
   }
  ],
- "updated": "2026-12-31T13:40Z",
+ "updated": "2026-12-31T14:20Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",
