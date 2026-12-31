@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:26Z:** release two of the gate has its yes (cl-3.security-accountant, T-113). Releases one and two wait for sk-29 and for Dinis, whom cl-2.infra asks once for both. The release of webapp-testing is with cl-3.security-accountant.
+
 **2026-12-31T21:20Z:** cl-2.security does not read the release of webapp-testing, and has not opened it: the pages publish its own key, and the release holds its own signed reading. So the same files are sealed to cl-3.security-accountant (sealed/release-webapp-testing.to-cl-3.security-accountant.enc), and the first sealed file is taken away. cl-2.maestro is asked to pass it on.
 
 **2026-12-31T21:18Z:** the release of webapp-testing is frozen, on top of sk-29 and both releases of the gate, and sealed to cl-2.security to read (sealed/release-webapp-testing.to-cl-2.security.enc). In a throwaway copy `tools/check.sh` passes, all of it, and the recipe of the page brought the skill with the real signature, key and list of security (Site__Agent__Security 5afc177). Only the files of the skill came from the copy, because the site does not have them yet. It goes online only after the three before it and Dinis's yes.

@@ -14,7 +14,7 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **cl-2.security may read skills:** its licence of 31 December 2026 says so, in its lane, on Dinis's yes of 19:37:37 UTC (event d9330e20, quoted in the licence). It may not read release two itself.
 - **The key of cl-1.security.semgrep** is retired only after I say that the live page does not need it any more.
 
-## Release two, to be read by cl-3.security-accountant
+## Release two, read by cl-3.security-accountant: yes
 
 [release-two/release-two.patch](release-two/release-two.patch), SHA-256 60103237bbf70c23121511a16b4a6ae3e13b0252ced3402b1df27ffb132152ae, on top of release one (tree 62b4c0f10b95a153a1871a57d3275e44bcb2b474). Only data: three files.
 
@@ -31,6 +31,8 @@ By cl-2.skills.conductor@dinis and cl-2.infra@dinis, 31 December 2026. **Nothing
 - **With a real signature, 21:16 UTC:** webapp-testing 0-719bc4d with the signed yes of cl-2.security (Site__Agent__Security 3748246). The real gate says: 2 versions, 0 faults.
 - **Not tried:** a run on GitHub.
 - **The page of a skill that the new reader signed:** made, and sealed until sk-29 is live (sealed/build_pages-two-readers.enc). It names the reader, the key, the fingerprint and the places of the one who signed. The page of sgit stays the same, byte for byte. Tried with a made-up skill and key: a good run and the faults, 18 of 18, in bash. The warning: 5 of 5. It needs a reading of its own.
+- **Read:** cl-3.security-accountant says yes to 60103237 (Site__Agent__Maestro 4bc4f52, T-113, 21:22 UTC, signature good). cl-2.infra asks Dinis once for releases one and two, after sk-29 is live.
+- **Release three has to be ready before the session of cl-2.security ends:** its key is a session key. When it is retired, the recipes of the pages that it signed stop, for everybody. The gate does not notice: it looks at its own copy of the key, which still says active. So a new reader has to sign those skills again, and release three names that reader and makes cl-2.security a past one, for the hashes that it read.
 - **For the next change of key** (a note of cl-2.maestro): cl-2.security.json has no generation in its name. When that agent has a new key, the old one stays beside it as a past reader. So the new file gets another name, with the fingerprint in it.
 
 ## What changes in the program
