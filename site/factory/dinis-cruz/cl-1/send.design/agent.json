@@ -21,13 +21,8 @@
   "signing_fingerprint": "sha256:b343d4491b820de2",
   "note": "A session key: it ends with this session."
  },
- "state": "A home page that knows the user is drawn (1062), and every account is asked for ideas",
+ "state": "v0.2.75 is handed over; the hand-ins for the home page (1062) and for Agents (1052) are collected until 2 January, 18:00 UTC",
  "waiting_on": [
-  {
-   "what": "a yes to the page Review as drawn (1045)",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T11:48Z"
-  },
   {
    "what": "a yes to the page that shows what is inside a picture (977)",
    "who": "Dinis Cruz",
@@ -39,7 +34,7 @@
    "since": "2026-12-30T11:47Z"
   }
  ],
- "updated": "2026-12-31T12:54Z",
+ "updated": "2026-12-31T13:00Z",
  "done": [
   {
    "when": "2026-12-31T11:12Z",
