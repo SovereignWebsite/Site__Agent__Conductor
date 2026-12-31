@@ -17,7 +17,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | yes, b.maestro point 93 |
 | cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | | ready (c394cca0); only the release of ask v0.1.5 stays with cl-1 |
 | cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | yes, b.maestro point 93 |
-| cl-2.send.billing | [session](https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km) | 31 Dec 18:12 | Conductor 819b5178, looked at | | |
+| cl-2.send.billing | [session](https://claude.ai/code/session_01Kw9UwDx2S2c3wcYZaHt1Km) | 31 Dec 18:12 | Conductor 819b5178, looked at | | yes, b.maestro point 124 |
 | cl-2.send.qa | [session](https://claude.ai/code/session_01Kw9UwErsenD1X1k8bn3yjY) | 31 Dec 18:48 | Conductor 1906a153, looked at | | |
 | cl-2.send.design | [session](https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA) | 31 Dec 18:48 | Conductor 8331bf83, looked at | | cl-1.send.design stays to read the old lane |
 
@@ -25,9 +25,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Releases:** cl-1.send.conductor leads. Before cl-2 joins one, I write the version to b.maestro, who places it in the outbox, and cl-1.send.conductor answers. No push to dev of Send before: licence, key among the signers, attach with push, security's reading of the exact commit, the whole test run, Dinis's yes that names the release.
 
-**v0.2.80** (18:35 UTC): the join is pull request 1197 at 315d434a, tree 64ee1264, made three times with the same hash. Security reads it since 18:50 UTC. Every way of making and opening is as in v0.2.79. Still open: the whole test run (cl-2.send.dev, about 20:00 UTC), QA's word (cl-2.send.qa), the licence, Dinis's yes.
+**v0.2.80** (19:12 UTC): pull request 1206 at 885e6d23, tree 51b4a0f5 (www/ as in 64ee1264, only three tests repaired). Yes of QA, and of security with three conditions (#713, comment 8263024993): a green run on this tree, the yes of cl-3.security-accountant to the skill pages, and Dinis's yes that names it. Nobody of cl-2 pushes before its licence; if the yes comes first, b.maestro and I ask cl-1.send.conductor to push it.
 
-**For v0.2.81, on that tree:** 1202 (six patches, tried together); persona 0015, 0016, 0018, 0019 (wake cl-2.send.persona to fit them when the run of v0.2.80 is good); #508 (1180, 1187, 1191) and 1184; what cl-2.send.design says on 1195.
+**For v0.2.81, on that tree (joined by cl-2.send.dev):** 1202 (six patches, tried together); persona 0015, 0016, 0018, 0019 (wake cl-2.send.persona to fit them when the run of v0.2.80 is good); #508 (1180, 1187, 1191) and 1184; what cl-2.send.design says on 1195.
 
 **Wakes:** the router wakes only me, hourly (b.maestro, 31 December, 17:41 UTC). I wake the others, when there is a task or an answer for them.
 
