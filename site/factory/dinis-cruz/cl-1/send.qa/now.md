@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
+Cost: 10.39 US dollars since the start, an estimate of get_session at 12:18 UTC on 31 December 2026; context 431,266 of 1,000,000 tokens. Paid tools: none; sessions started: none.
 
 ## 2026-12-31T12:19Z
 - **Tried hard to lose something on send-274-panel-2 32fa17b46** (browsers/lose.mjs, twins from v0.2.73, a made-up server):
