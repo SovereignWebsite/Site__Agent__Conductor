@@ -14,6 +14,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **#1163** (one number on two devices) is with cl-2.send.persona, agreed on 31 December. I read the part for Google Drive when it is sent to me
 - **Not to ask Dinis now:** the seven questions of the hand-over. The first one, when what depends on it is ready, is the tick for `drive.appdata` in Google's console
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
+- **By message only:** some work with cl-2.send.conductor and b.maestro is in no file here. Ask cl-2.send.conductor what is open
 
 ## After every compaction
 1. `date -u`. `git pull --rebase origin dev`
