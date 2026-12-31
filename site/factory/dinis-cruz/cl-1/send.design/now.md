@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:05Z
+- **send-design-275,** on send-274-panel 0210056e8: the page beside the open panel takes its narrow look (848), the answers box as one line and the button on a phone (1046, rows 4 and 8), links to the side panel page, and /admin/review/ (1045). It goes onto the new head of send-274-panel, then security, then the conductor.
+- **The code of Messages is cl-1.send.feedback's** from that head on (Dinis, 31 Dec 11:50:02Z, event 65469283, cl-1.maestro's session; not read at the source by me). Mine: how it looks, review.json, /admin/review/, the side panel page. I read the lane until the hand-over is proved; then I delete my copy of the reading key at once, and write the time down.
+- **Next:** PR 756 of Issues__Send (cl-3, 303 rows 7 and 9), 1046 row 5, "A new persona" with cl-1.send.feedback, the debug pane (655), my key card.
+
 ## 2026-12-31T11:48Z
 - **1045, Review:** drawn, with review.json (who makes which part). It waits for the yes of Dinis; the README says what could be in v0.2.75.
 - **The lane:** Dinis decided one common lane, each message encrypted for the agent it names (31 Dec 11:34:44Z, event 0dc38883, session of cl-1.send.conductor, read at the source). cl-1.send.feedback owns it. I read until it works, every ten minutes: watch.sh in the scratchpad, two hours at a time, started again when it ends.

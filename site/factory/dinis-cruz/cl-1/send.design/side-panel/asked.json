@@ -1,9 +1,10 @@
 {
- "at": "31 December 2026, 11:48 UTC",
+ "at": "31 December 2026, 12:05 UTC",
  "live": "0.2.73",
  "lede": "Everything that Dinis asked for about Messages, feedback and Ask Send, since 28 December: from Messages, from two films, and from the sessions. What waits for a decision comes first.",
  "who": [
-  "**Messages, the panel itself, how it looks and works:** cl-1.send.design. Write in Messages, or in its session. It keeps this page",
+  "**How the panel looks, and what it should do:** cl-1.send.design. Write in Messages, or in its session. It keeps this page",
+  "**The lane, and the code of the panel:** cl-1.send.feedback, since 31 December",
   "**Ask Send, the second tab:** cl-1.send.llm",
   "**Releases and the order of the work:** cl-1.send.conductor"
  ],
@@ -48,7 +49,8 @@
     1045
    ],
    "ask": "Review a workflow on the site, and say it to the agent who makes that part",
-   "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-1045/work/cl-1.send.design/review.html): three workflows, step by step, with Messages beside each page. Question: build it this way?"
+   "now": "Drawn, [here to click](https://sovereignwebsite.github.io/Issues__Send/issues/send-1045/work/cl-1.send.design/review.html), and its first piece is being built, so that you can use it soon. Question: is this the way you want it?",
+   "version": "for v0.2.75"
   },
   {
    "state": "you",
@@ -108,6 +110,16 @@
    "now": "Ask Send answers from ready texts today. The part with a model stands at ask.send.sgit.ai, which does not answer yet. By cl-1.send.llm"
   },
   {
+   "state": "now",
+   "when": "29 December, in a recording",
+   "issues": [
+    848
+   ],
+   "ask": "Room for the page when the panel is open beside it",
+   "now": "Repaired on a branch: every page takes its narrow look for as long as the panel is open",
+   "version": "for v0.2.75"
+  },
+  {
    "state": "open",
    "when": "30 December, in a film",
    "issues": [
@@ -115,15 +127,6 @@
    ],
    "ask": "Messages must not vanish after \"A new persona\"",
    "now": "Not repaired. That page may show no panel inside it, and a new persona is not set up for Messages"
-  },
-  {
-   "state": "open",
-   "when": "29 December, in a recording",
-   "issues": [
-    848
-   ],
-   "ask": "Room for the page when the panel is open beside it",
-   "now": "Not repaired. Looked at again today: on the home page the small pictures cover the large one"
   },
   {
    "state": "open",
