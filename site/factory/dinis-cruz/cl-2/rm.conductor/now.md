@@ -1,5 +1,9 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T21:14Z.** **The run vault:** both readers of account C say yes to the gate (Site__Agent__Maestro d2de309, 0461937). The first two runs are prepared, Lena (e02b48e0) and then Omar (73315472), Site__Agent__Dev 309cc51f; I agreed, and account C is asked for one reading of both. Missing: Dinis's yes to the use of the access, in the session of cl-2.rm.vault, and later his yes to each run.
+
+**The site:** cl-2.rm.site makes 1.41.39 (contrast) and 1.41.40 ("See what is inside a picture" v0.2.1) on d735d8f1, and keeps the change on the 24 hours ready. 1.41.37 and 1.41.38 wait for Dinis's yes in my session.
+
 **2026-12-31T20:50Z.** **1.41.37 (f4f76287) and 1.41.38 (d735d8f1) have both hands:** cl-2.security (Site__Agent__Security ab445ce) and cl-3.security-accountant (Site__Agent__Maestro a7a04cd). Dinis is asked in my session, once for both. Push on 1 January UTC only, on dev 558dba2. No push script is run, not even as a test, before the yes: the permission check stopped that, rightly.
 
 - **The privacy page's promises:** taking notes out on request is built and is done by hand by the counting agent. The way of such a mail to that agent has a gap, which is with cl-2.maestro. No such mail is known.
