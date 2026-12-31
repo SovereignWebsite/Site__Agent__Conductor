@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31 11:31Z
+- The plan for the narrower control key is with cl-1.security.semgrep and cl-1.maestro, by message (a private matter). It is only a plan: nothing is built in the service.
+- Open: the server, who builds it, and Dinis's yes.
+
 ## 2026-12-31 11:28Z
 - **Dinis confirmed this lane by name:** event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 11:26:32Z, in cl-1.maestro's session, "I confirm all eight". Read at source, with the question that it answers. The limits in it: at most 10 keys, 20 uses each, 30 days; making, changing or ending a key needs his word in this session; nothing changes before there is a narrower control key.
 - This is no yes to a batch or a number. yes.json stays empty.
