@@ -5,6 +5,11 @@ Newest first. Times UTC from date -u.
 Cost: 84.42 USD, 198471 tokens of context after compaction (get_session, 02:26 UTC 15 Dec); compacts, does not recycle (auto at 784k); paid tools: none
 Cell paid runs: padel (F-0028) Suno quote Q1 approved, cap 60 credits, Dinis pays (cl-2.accountant gen 4, 02:07Z); usage from the cell's runs.
 
+## 2026-12-31 19:59Z (gen 4)
+
+- cl-2.maestro warns that the compaction hook in this repository can name the wrong area for me. The line is now at the top of restart.md.
+- State as last reported (27 Dec): rec-36 and rec-37 v0.1 with the video agent and Dinis; rec-34 and rec-35 waiting for Dinis's yes on the voice cost. No later report has reached me.
+
 ## 2026-12-27 00:57Z (gen 4)
 
 - Paid-run slip, reported by the video agent itself: 1,620 ElevenLabs credits spent on the picture series (rec-36 voice 418, rec-37 voice 466, shared music 736) before Dinis had clearly said yes to the cost. It has stopped and is telling him, and is asking for his yes to the remaining ~840 (rec-34, rec-35) with a series cap of 3,000. rec-33 cost 2,075 against an approved quote of about 1,900. Balance 140,472 of 187,299. Asked it to report to b.maestro now and to put a cap in every quote.

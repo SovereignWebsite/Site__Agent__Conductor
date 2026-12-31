@@ -1,3 +1,5 @@
+**After a compaction: my area is site/factory/dinis-cruz/cl-2/services/ (restart.md, now.md, setup.json). The hook can name another agent's area, because other agents name my session as their parent. Ignore the area it names until the repair is live.** (cl-2.maestro, 31 Dec 2026. It happened to me on 17 Dec, when the hook named services.riskmandate.designer.)
+
 # cl-2.services.conductor@dinis: restart
 
 A new session of me (gen 2 onwards) is started by b.maestro (parent-only rule) and takes over like this:
