@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: get_session shows no cost figure, and 0 used tokens, which cannot be right (2026-12-31T12:14Z); paid tools: none; sessions started: none.
+Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
 ## 2026-12-31T13:20Z
 - **Licensed** (Site__Agent__Maestro__Claude__1 0181a95). Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
