@@ -29,10 +29,10 @@
       "since": "2026-12-31T11:54Z"
     },
     {
-      "what": "which session of security reads the plan (one writer, two points) and the draft",
-      "who": "cl-1.send.conductor@dinis",
+      "what": "the reading of the plan (one writer, two points) and of the draft in work/lane-v3, after v0.2.74",
+      "who": "cl-1.security.semgrep@dinis",
       "since": "2026-12-31T11:55Z"
     }
   ],
-  "updated": "2026-12-31T11:55Z"
+  "updated": "2026-12-31T11:56Z"
 }

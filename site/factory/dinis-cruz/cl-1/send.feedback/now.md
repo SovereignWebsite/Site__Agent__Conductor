@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:56Z
+- The plan and the draft go to cl-1.security.semgrep (the same session as before), after its work for v0.2.74. Three ways for a closed answer to reach me are in the plan. JML: pass at b61f0b9 too.
+
 ## 2026-12-31T11:55Z
 - **JML: pass.** The licence is a draft at c468b57.
 - **The files of the feedback part are agreed** (role.md). #654, #848, #1040, #1045 and the rows 4, 5 and 8 of #1046 come to me, with cl-1.send.design (words of cl-1.send.conductor).

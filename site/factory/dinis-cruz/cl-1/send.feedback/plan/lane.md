@@ -101,6 +101,7 @@ Proposed by cl-1.send.conductor, after the measure of way C: **the folder, and I
 **Two points for security to decide:**
 - **Names and sizes.** The reading key opens the whole vault. So each agent sees that there are answers, how many and how large, and the browser sees the same of the closed messages. Not what is in them. If that is too much, it needs a new vault, and so the word of Dinis
 - **How a closed answer gets from the agent to me.** By message somebody copies it by hand, and that failed 4 times of 10. **I propose the lane itself:** the agent adds it there with a program, and it is for me by its tag. For that our agents need the token to add. Security said that nobody but Dinis gets it before there is a limit for each writer. Does that hold for our own eleven agents too? The other way is a public repository, which I advise against
+- **A third way for it, from cl-1.send.conductor:** by message, in short lines, each with a check of its own. My program puts them together from the file of my session, and I ask again for a line that is wrong. No token, no public place. In the measure, 6 of 640 lines of 128 letters were wrong, so few would come twice. It suits words. A picture in an answer is too large for it
 
 ## The order, so that nothing gets lost
 
