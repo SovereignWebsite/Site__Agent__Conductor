@@ -1,0 +1,25 @@
+From 1e72ac89a486fe134b6a5b91694016641a52c6f9 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:26:09 +0000
+Subject: [PATCH] Pictures: the lines that open have their arrow again
+
+---
+ site/pictures/pictures.css | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/site/pictures/pictures.css b/site/pictures/pictures.css
+index 4c6e0e8..f31fbdf 100644
+--- a/site/pictures/pictures.css
++++ b/site/pictures/pictures.css
+@@ -9,7 +9,7 @@ button.chip{border-radius:999px;font-weight:400;font-size:.92rem}#examples{displ
+ #made article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;margin:0 0 1.2rem}#made img{display:block;max-width:100%;max-height:75vh;margin:0 auto;border-radius:8px}button.large{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+ .button{display:inline-flex;align-items:center;min-height:44px;border-radius:8px;padding:.4rem 1.2rem;border:1px solid var(--act);text-decoration:none;font-weight:600}.button.main{background:var(--act);color:var(--on)}
+ .wait{border-radius:8px;background:linear-gradient(100deg,var(--line) 30%,var(--bg) 50%,var(--line) 70%) 0/300% 100%;animation:wait 2.2s linear infinite;max-height:60vh;margin:0 auto}.wide{aspect-ratio:16/9}.square{aspect-ratio:1}.tall{aspect-ratio:4/5}@keyframes wait{from{background-position:100% 0}to{background-position:-50% 0}}@media (prefers-reduced-motion:reduce){.wait{animation:none}}
+-summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--act);font-weight:600}.gallery{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}figure{margin:0}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}figcaption{font-size:.9rem;color:var(--low);margin-top:.3rem}
++summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--act);font-weight:600}summary::before{content:"";flex:none;width:.45em;height:.45em;margin:0 .7em 0 .2em;border:solid;border-width:0 .14em .14em 0;transform:rotate(-45deg)}details[open]>summary::before{transform:rotate(45deg)}.gallery{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}figure{margin:0}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}figcaption{font-size:.9rem;color:var(--low);margin-top:.3rem}
+ dialog{border:0;padding:0;background:transparent;max-width:98vw;max-height:98vh}dialog::backdrop{background:rgba(0,0,0,.85)}dialog img{display:block;max-width:96vw;max-height:88vh;margin:auto}dialog button{display:block;margin:.5rem auto;background:var(--card)}
+ .steps{counter-reset:s;list-style:none;padding:0}.steps>li{counter-increment:s;border-top:1px solid var(--line);padding:1rem 0}.steps h2::before{content:counter(s) ". "}.side{display:grid;gap:1rem}@media (min-width:44rem){.side{grid-template-columns:1fr 17rem}}
+ button.chip,.chips span,summary,.button{overflow-wrap:anywhere;max-width:100%}.chips label{max-width:100%}#account{flex-wrap:wrap}#account p{flex:1 1 12rem}.gallery{grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr))}#made .row p{flex-basis:100%}
+-- 
+2.43.0
+

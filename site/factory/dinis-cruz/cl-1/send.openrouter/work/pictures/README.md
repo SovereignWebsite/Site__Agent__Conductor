@@ -52,6 +52,8 @@ The seven kinds of the older tool (overview, architecture, timeline, comparison,
 
 ## The first pass
 [0002-pictures-and-guide.patch](0002-pictures-and-guide.patch), on top of the patch in [work/platform](../platform/README.md). SHA-256 6aaf18df28a22f376b8c3f4494522249edd29ffb2b4cb2c3e068de35653688cb, tree 3c4dca905fb6b86f069c787aad0824921a505fdb.
+[0003-arrows.patch](0003-arrows.patch) comes on top of it: one line of style, so that the lines that open have an arrow. SHA-256 d366a40105d1169c6eca590cec1e5ba4ba731018aec2e2b8901b4921c5710981. The screenshots show it.
+
 - **/pictures/** write, press once, a picture comes. The first press signs in too. Eight kinds, three shapes, three models, four examples; save, copy, change the words, the same words with another model
 - **/guide/** for a newcomer: an account, credit, the first picture, keys and how to end them
 - **/api/v0/v0.2/v0.2.0/** a whole new version with pictures.mjs. v0.1.0 is not touched, and the chat page stays with it

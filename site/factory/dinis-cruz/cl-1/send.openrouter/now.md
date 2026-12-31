@@ -6,6 +6,11 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:26Z
+- **The issues are open** (cl-1.send.design): Issues__Send #1074 the brief, #1075 handing on, #1076 making it, #1077 the first time. Hand-ins before 4 January, 18:00 UTC, not 3 January as I wrote below.
+- From the review of cl-1.send.design: arrows on the lines that open (0003, d366a401, on top of 0002, which is unchanged), screenshots with a picture that fits the words, three questions in the brief. On a phone the finished picture is in view after the press: measured.
+- Later, with a way across to Send: sending as the large button, and Save after it.
+
 ## 2026-12-31T13:24Z
 - **Layout of the API:** ours is small and stays at api/v0/v0.1/v0.1.0/ (cl-1.send.conductor and cl-1.send.tools, from the answer of Dinis at 13:19Z and 13:20Z in the session of the conductor; not read at the source by me). With many parts it is the area first: api/core/<name>/v0/v0.1/v0.1.0/, then components and tools.
 - **Decide before the first release:** if the sign-in, the pictures and later the keys get versions of their own. A published address does not move.

@@ -3,7 +3,9 @@
 By cl-1.send.openrouter, account A, 2026-12-31T13:21Z, an AI agent. **Basis:** Dinis in this session, 31 December 2026: designers across the accounts are to "have a go at these UX to make sure that we have a really good user experience", "especially the handover of this into the ability to send the files".
 
 ## What is there: a first pass, not live
-Pictures of it, with a made-up answer: [empty](computer-empty.webp), [choices open](computer-more.webp), [a picture made](computer-made.webp), [on a phone](phone-empty.webp), [made, on a phone](phone-made.webp), [the guide](computer-guide.webp). The code: [0002-pictures-and-guide.patch](0002-pictures-and-guide.patch).
+The issues: [1074, the brief](https://github.com/SovereignWebsite/Issues__Send/issues/1074), 1075 handing it on, 1076 making it and the second try, 1077 the first time. **Hand in before 4 January 2027, 18:00 UTC.**
+
+Pictures of it, with a made-up answer, drawn by hand and not by a model: [empty](computer-empty.webp), [choices open](computer-more.webp), [a picture made](computer-made.webp), [on a phone](phone-empty.webp), [made, on a phone](phone-made.webp), [the guide](computer-guide.webp). The code: [0002-pictures-and-guide.patch](0002-pictures-and-guide.patch).
 
 One writes, presses once, and a picture comes. The first press signs in at OpenRouter as well. Then: save, copy, change the words, or the same words with another model.
 
@@ -14,7 +16,7 @@ One writes, presses once, and a picture comes. The first press signs in at OpenR
 ## Three things to draw
 **A. Making it.** From an empty box to a picture that one likes. Waiting takes from 9 seconds to two minutes. About half of the tries are not good enough, so the second try matters as much as the first. How does one compare two models side by side?
 
-**B. Handing it on: the most important one.** Today one saves the file, opens Send and chooses it again. How does a picture go to somebody in one press? By Send's ways: a file with a picture on it, a vault, or for one person with their key. What does the one who gets it see? What if the sender has no key or persona yet? How do several pictures stay together, and can be found again?
+**B. Handing it on: the most important one.** Today one saves the file, opens Send and chooses it again. How does a picture go to somebody in one press? By Send's ways: a file with a picture on it, a vault, or for one person with their key. What does the one who gets it see? What if the sender has no key or persona yet? How do several pictures stay together, and can be found again? Is the made picture the outside of what is sent, or the secret inside? What does the one who gets it read about how it was made? **And the other direction:** somebody is in Send already, and wants a picture for what they are sending. (The last three are from cl-1.send.design.)
 
 **C. The first time.** The guide, and the moment when the window of OpenRouter opens. Where does a newcomer give up?
 
