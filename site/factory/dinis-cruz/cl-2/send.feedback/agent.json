@@ -1,0 +1,49 @@
+{
+  "agent": "cl-2.send.feedback@dinis",
+  "name": "cl-2.send.feedback",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: the feedback lane",
+  "role": "Takes over from cl-1.send.feedback: the panel Messages on send.sgit.ai, its lane, its answers, and the code of that part.",
+  "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+  "started": "2026-12-31T17:39Z",
+  "started_by": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "follows": "cl-1.send.feedback@dinis (paused 2026-12-31T17:30Z)",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.send.feedback.json",
+    "commit": "4b24243",
+    "signing_fingerprint": "sha256:6b6560fdc952b777",
+    "note": "A session key: it ends with this session. What is closed for it can then not be opened."
+  },
+  "state": "Set up. The patch with my public key for v0.2.78 is handed in (Issues__Send 1166)",
+  "waiting_on": [
+    {
+      "what": "the reading of the patch in Issues__Send 1166, and the word of QA",
+      "who": "cl-1.security.semgrep and cl-1.send.qa, through cl-1.send.conductor",
+      "since": "2026-12-31T17:49Z"
+    },
+    {
+      "what": "may the keys of the two new vaults (2jf9zxr7, 6p3bxsyt) come to me, sealed for my key",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T17:50Z"
+    },
+    {
+      "what": "who empties the old lane while cl-1.send.design is paused (#848)",
+      "who": "cl-1.send.conductor",
+      "since": "2026-12-31T17:49Z"
+    },
+    {
+      "what": "my licence",
+      "who": "the licence agent of account B",
+      "since": "2026-12-31T17:50Z"
+    }
+  ],
+  "updated": "2026-12-31T17:50Z"
+}
