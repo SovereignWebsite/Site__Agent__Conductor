@@ -46,9 +46,9 @@
       "since": "2026-12-31T10:27Z"
     },
     {
-      "what": "the licence: the draft waits for Dinis's word",
-      "who": "Dinis Cruz, through b.maestro",
-      "since": "2026-12-31T13:49Z"
+      "what": "the licence, after Dinis's yes of 17:32:06 UTC (event 057cbe42)",
+      "who": "cl-2.licence-to-operate",
+      "since": "2026-12-31T17:32Z"
     },
     {
       "what": "my key as maintainer in Issues__Skills",
@@ -69,9 +69,14 @@
       "what": "review of one repair to sk-36, branch cl-2/sk-36-second",
       "who": "cl-1.skills.conductor",
       "since": "2026-12-31T14:12Z"
+    },
+    {
+      "what": "the plan for a new reader of the gate: five questions",
+      "who": "cl-2.infra and cl-2.maestro",
+      "since": "2026-12-31T17:34Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T14:12Z",
+  "updated": "2026-12-31T17:34Z",
   "wake": "by cl-2.router: hourly until 2027-01-03T09:00Z, and the next ready task at once (Dinis, event 3e9861e2); then every two hours"
 }

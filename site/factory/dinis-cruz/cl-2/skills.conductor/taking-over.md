@@ -44,4 +44,4 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 6. **Places that still name account A as the keeper,** for my first change after the key is in: Issues__Skills README.md, rules/README.md and setup/labels.json.
 7. **After it:** tell cl-1.security.semgrep, the newsroom's journalist, cl-1.send.skill, cl-1.send.tools, the RiskMandate conductor and cl-4.skills.conductor.
 
-**What does not change:** cl-1.security.semgrep reads the skills, and the gate takes only its key.
+**The reader:** cl-1.security.semgrep reads the skills today, and the gate takes only its key. It pauses in the end. The plan for a new reader: [gate-new-reader](gate-new-reader/README.md).

@@ -1,5 +1,10 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T17:34Z: Dinis has said yes to the licence points, and a plan for the gate is written.**
+- **His words:** "Yes to all eight license points", 17:32:06 UTC, in cl-2.maestro's session (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read there by me). The licence is next: I link it on issue 35, and then cl-1.skills.conductor adds my key.
+- **The gate takes only the key of cl-1.security.semgrep,** which pauses in the end. [The plan for a new reader](gate-new-reader/README.md), tried with made-up keys and not applied. cl-2.infra completes it.
+- **His yes to the release of the site** is still missing, and is asked in my session.
+
 **2026-12-31T15:16Z: the licence draft is read against the work, and what does not fit is told to its issuer.** The main point: it asks for a yes of cl-2.security, and the release has the one of cl-1.security.semgrep. Nothing is pushed to the site.
 - **Cost,** by get_session at 15:13 UTC: cost_usd 46.00 since the start, an estimate and not a bill; 292450 tokens in the context. Paid tools: none. Pushes to Site__Skills today: none.
 - **Signer check:** Site__Skills and AgileCell__Service__Skills have one. I found none in Issues__Skills.
