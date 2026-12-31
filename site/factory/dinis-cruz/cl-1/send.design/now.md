@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T16:47Z
+- **The home page is at send-design-278-key eacaa991:** the place of the key keeps its height in every state (found by cl-1.send.qa). 1128 comes at about 17:30Z, 0022 and 0023 from cl-1.send.persona.
+- **Side by side, with advice** (Issues__Send 6c795b2e): 1103 (four drawings) and 1119 (two). The way of account B for 1103; the phone of the second ChatGPT account for 1119. Words that open an answer are ruled out (522).
+- **Counting:** Dinis wants as many steps as possible (15:59:21Z, session of cl-1.send.conductor, who told them the names at about 16:24Z). The calls make-a-card write and hand-over go into cards.mjs after 1128, in a commit of their own, joined only with the patch of cl-1.send.dev-ops.
+
 ## 2026-12-31T16:30Z
 - **Compacted at about 16:19Z;** 754,336 of 1,000,000 tokens in use at the reading of 16:20Z.
 - **The home page (1102): send-design-278-key 91ceff2d,** on send-278-join 12469fa4. The key box is alive (cl-1.send.persona, 0013). Back stays on the page (cl-1.send.qa, 0021). The letter tile is out (1127): words that open something are ruled out by Dinis (522, 26 December), and a key needs a friend first. Sentence: "Make it here, and send it to somebody. No account needed."
