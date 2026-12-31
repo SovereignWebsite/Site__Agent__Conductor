@@ -24,11 +24,11 @@
    "steps": [
     {"id": "pass-a-password.type", "name": "Type it", "price": 5}, {"id": "pass-a-password.picture", "name": "Put it in a picture", "price": 5}, {"id": "pass-a-password.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
   {"id": "make-a-card", "name": "Make a card with a message inside", "area": "send", "value": "something-nice", "price": 20, "state": "proposed", "page": "/tools/cards/", "closed": true,
-   "proof": {"what": "The card was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "make-a-card", "finished": "make-a-card"},
+   "proof": {"what": "The card was copied, shared or saved", "sure": "left-here"}, "count": {"begun": "make-a-card", "finished": "/count/job-make-a-card.htm"},
    "steps": [
     {"id": "make-a-card.choose", "name": "Choose a card", "price": 5}, {"id": "make-a-card.write", "name": "Write on it", "price": 5}, {"id": "make-a-card.hand-over", "name": "Hand it over: copy, share or save", "price": 5}]},
   {"id": "write-to-each-other", "name": "Write to each other, in private", "area": "people", "value": "we-can-write", "price": 100, "state": "proposed", "page": "/use-cases/write-to-each-other/", "closed": true,
-   "proof": {"what": "A letter was handed over, and the number was compared", "sure": "person-says"}, "count": {"begun": "write-to-each-other", "finished": "write-to-each-other"},
+   "proof": {"what": "A letter was handed over, and the number was compared", "sure": "person-says"}, "count": {"begun": "write-to-each-other", "finished": "/count/job-write-to-each-other.htm"},
    "steps": [
     {"id": "swap-cards", "name": "Swap cards, once", "price": 40, "value": "i-know-it-is-you", "page": "/contacts/", "closed": true, "steps": [
       {"id": "swap-cards.mine", "name": "Give them the picture of my card", "price": 10}, {"id": "swap-cards.theirs", "name": "Take in theirs", "price": 10},
@@ -36,11 +36,11 @@
     {"id": "write-a-letter", "name": "Write a letter", "price": 30, "steps": [
       {"id": "write-a-letter.who", "name": "Choose who it is for", "price": 5}, {"id": "write-a-letter.write", "name": "Write it", "price": 10}, {"id": "write-a-letter.hand-over", "name": "Hand it over", "price": 5}]}]},
   {"id": "ask-for-a-secret", "name": "Ask somebody for a password", "area": "people", "value": "somebody-can-answer", "price": 40, "charge": "whole", "state": "idea", "page": "/use-cases/ask-for-a-secret/", "closed": true,
-   "proof": {"what": "Their answer was opened here", "sure": "seen-here"}, "count": {"begun": "ask-for-a-secret", "finished": "secret.opened"},
+   "proof": {"what": "Their answer was opened here", "sure": "seen-here"}, "count": {"begun": "ask-for-a-secret"}, "count_note": "No end is counted yet: secret.opened counts every secret that is opened, also one that nobody asked for",
    "steps": [
     {"id": "ask-for-a-secret.key", "name": "Make my public key", "price": 10}, {"id": "ask-for-a-secret.give", "name": "Give it to them", "price": 10}, {"id": "ask-for-a-secret.open", "name": "Open what they sent back", "price": 10}]},
   {"id": "clean-a-photo", "name": "Take the place out of a photo", "area": "protect", "value": "nothing-extra", "price": 10, "state": "proposed", "page": "/tools/photo-data/", "closed": true,
-   "proof": {"what": "The clean photo was saved", "sure": "seen-here"}, "count": {"begun": "clean-a-photo", "finished": "clean-a-photo"},
+   "proof": {"what": "The clean photo was saved", "sure": "seen-here"}, "count": {"begun": "clean-a-photo", "finished": "/count/job-clean-a-photo.htm"},
    "steps": [
     {"id": "clean-a-photo.choose", "name": "Choose the photo", "price": 2}, {"id": "clean-a-photo.save", "name": "Save it without the place", "price": 3}]}
  ],

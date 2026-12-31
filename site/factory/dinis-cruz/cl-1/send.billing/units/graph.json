@@ -145,9 +145,9 @@
    "name": "job.begun make-a-card"
   },
   {
-   "id": "count:finished make-a-card",
+   "id": "count:/count/job-make-a-card.htm",
    "type": "count",
-   "name": "job.finished make-a-card"
+   "name": "a view of /count/job-make-a-card.htm"
   },
   {
    "id": "value:something-nice",
@@ -203,9 +203,9 @@
    "name": "job.begun write-to-each-other"
   },
   {
-   "id": "count:finished write-to-each-other",
+   "id": "count:/count/job-write-to-each-other.htm",
    "type": "count",
-   "name": "job.finished write-to-each-other"
+   "name": "a view of /count/job-write-to-each-other.htm"
   },
   {
    "id": "value:we-can-write",
@@ -309,11 +309,6 @@
    "name": "job.begun ask-for-a-secret"
   },
   {
-   "id": "count:secret.opened",
-   "type": "count",
-   "name": "secret.opened, which is counted today"
-  },
-  {
    "id": "value:somebody-can-answer",
    "type": "value",
    "name": "Somebody could give me a secret, without an account"
@@ -367,9 +362,9 @@
    "name": "job.begun clean-a-photo"
   },
   {
-   "id": "count:finished clean-a-photo",
+   "id": "count:/count/job-clean-a-photo.htm",
    "type": "count",
-   "name": "job.finished clean-a-photo"
+   "name": "a view of /count/job-clean-a-photo.htm"
   },
   {
    "id": "value:nothing-extra",
@@ -587,7 +582,7 @@
   {
    "from": "job:make-a-card",
    "verb": "finishes-as",
-   "to": "count:finished make-a-card"
+   "to": "count:/count/job-make-a-card.htm"
   },
   {
    "from": "job:make-a-card",
@@ -647,7 +642,7 @@
   {
    "from": "job:write-to-each-other",
    "verb": "finishes-as",
-   "to": "count:finished write-to-each-other"
+   "to": "count:/count/job-write-to-each-other.htm"
   },
   {
    "from": "job:write-to-each-other",
@@ -771,11 +766,6 @@
   },
   {
    "from": "job:ask-for-a-secret",
-   "verb": "finishes-as",
-   "to": "count:secret.opened"
-  },
-  {
-   "from": "job:ask-for-a-secret",
    "verb": "gives",
    "to": "value:somebody-can-answer"
   },
@@ -832,7 +822,7 @@
   {
    "from": "job:clean-a-photo",
    "verb": "finishes-as",
-   "to": "count:finished clean-a-photo"
+   "to": "count:/count/job-clean-a-photo.htm"
   },
   {
    "from": "job:clean-a-photo",

@@ -33,7 +33,7 @@ This is the hard question, because we have no server that sees it. The catalogue
 
 - **units/catalogue.json** is written by hand, by me. units/build.mjs checks it, and makes the rest: units.json for the site, graph.json with what it means, and the page.
 - **Only what has `"on": true` may be charged.** That needs the state "approved" or "live", and only Dinis gives it. Today nothing is on.
-- **How Send gets it:** the build of Send takes one version of units.json along, with its fingerprint, and serves it from its own address. So the page asks no other server, and a price changes only with a release. That is a proposal for cl-1.send.dev and cl-1.security.semgrep.
+- **How Send gets it:** the build of Send takes one version of units.json along, with its fingerprint, and serves it from its own address. So the page asks no other server, and a price changes only with a release. cl-1.security.semgrep agrees (31 December): the gate checks the copy against its SHA-256, so a change of prices is a change that somebody reviews.
 - **An admin page on Send,** /admin/billing/, can show the same file. The five pages of Admin that read our public files today do it in that way. Until then the page is here.
 - **Another site** writes its own catalogue, with its own jobs and prices, and uses the same rule, the same page and the same words.
 
@@ -45,7 +45,9 @@ This is the hard question, because we have no server that sees it. The catalogue
 
 Agreed with them on 31 December; cl-1.security.semgrep decides:
 - **job.begun and job.finished,** each with one word of a fixed list. An unknown word sends nothing.
-- **Where something is counted at the end already, it is not counted twice:** file.sent ends "Send a file", secret.made ends "Send a password", and secret.opened ends "Ask somebody for a password". No step of today marks a card.
+- **Where something is counted at the end already, it is not counted twice:** file.sent ends "Send a file", and secret.made ends "Send a password".
+- **On a closed page a sealed frame counts the end,** as for the secret pages today: one address for each job, as /count/job-make-a-card.htm, loaded when the job is finished. Three jobs, and the page about counting names the three.
+- **Better no end than a wrong one:** "Ask somebody for a password" has none yet, because secret.opened counts every secret that is opened.
 - **Apart, without the random number of the browser,** so that nobody can join them to a visit. We see how many of the begun ones finish, and not who.
 - **Never a price, a balance, an amount, or how much one browser did.** The bill stays in the browser. A number under 5 is shown as "fewer than 5".
 

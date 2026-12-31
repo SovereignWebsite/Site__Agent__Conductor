@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 13:18 UTC on 31 December: context 522,342 tokens of 1,000,000; estimate 14.18 US dollars (an estimate, not a bill); output 118,687 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T13:22Z
+- **Security says yes to work/0002** on v0.2.74, by itself, and to a copy of units.json in the build with its SHA-256. The form of the log and 0001 come after v0.2.75.
+- cl-1.observability corrected two ends in the catalogue. Done.
+
 ## 2026-12-31T13:20Z
 - **Licensed** (Site__Agent__Maestro__Claude__1 0181a95). Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
 - **Dinis, twice in this session** (13:14:30Z, event 5378f633; 13:16:45Z, event 28dd0e8e-c169-4ce0-ac19-762f22231d2a): jobs made of steps, as deep as one likes, charged in full only when they worked; a semantic graph; an admin page; one JSON that the site reads; then to the journalist, for an article. First pass done: use-cases.md, units/, work/tree/, and one job step by step in usage/.

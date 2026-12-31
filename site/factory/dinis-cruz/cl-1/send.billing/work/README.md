@@ -2,7 +2,7 @@
 
 | Patch | What | State |
 |---|---|---|
-| 0002 | No "Do not count this" on each line of /use/credit/ (#82) | Dinis: "Take it off now", 31 December 2026, 13:13:07Z, event 11934656-b60c-45e2-8cf0-60cd4f2e3fdb. For cl-1.security.semgrep to read, and then for the next release |
+| 0002 | No "Do not count this" on each line of /use/credit/ (#82) | Dinis: "Take it off now", 31 December 2026, 13:13:07Z, event 11934656-b60c-45e2-8cf0-60cd4f2e3fdb. **cl-1.security.semgrep says yes** (31 December, 13:21Z). For the next release of cl-1.send.conductor |
 | 0001 | Paying: three plain lines beside the button, said from PAY alone (#82) | "Prepare the change", 12:18:41Z, event d31df8d8-853b-4e02-a774-9553a5bceffd. No yes to release it. Waits for the link of Stripe too |
 
 Both on v0.2.74 (8c0a78d31). **First 0002, then 0001;** 0002 stands alone.

@@ -127,7 +127,7 @@
    },
    "count": {
     "begun": "make-a-card",
-    "finished": "make-a-card"
+    "finished": "/count/job-make-a-card.htm"
    }
   },
   {
@@ -212,7 +212,7 @@
    },
    "count": {
     "begun": "write-to-each-other",
-    "finished": "write-to-each-other"
+    "finished": "/count/job-write-to-each-other.htm"
    }
   },
   {
@@ -249,9 +249,9 @@
     "sure": "seen-here"
    },
    "count": {
-    "begun": "ask-for-a-secret",
-    "finished": "secret.opened"
-   }
+    "begun": "ask-for-a-secret"
+   },
+   "count_note": "No end is counted yet: secret.opened counts every secret that is opened, also one that nobody asked for"
   },
   {
    "id": "clean-a-photo",
@@ -283,7 +283,7 @@
    },
    "count": {
     "begun": "clean-a-photo",
-    "finished": "clean-a-photo"
+    "finished": "/count/job-clean-a-photo.htm"
    }
   }
  ],
