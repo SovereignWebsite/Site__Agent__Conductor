@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 9.35 USD, an estimate of get_session and not a bill; 239,264 tokens of context (get_session, 20:02Z on 31 December 2026). Commits pushed today: 11 here with this one, and 4 branches of Issues__Send, each with its pull request. Paid tools: none. Sessions started: none.
+Cost: 17.03 USD, an estimate of get_session and not a bill; 276,687 tokens of context (get_session, 21:55Z on 31 December 2026. It gave the same figures at 21:10Z, so what came after is not in them). Commits pushed today: 12 here with this one, 6 branches of Issues__Send, each with its pull request, and 2 branches of the site of Send. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T22:07Z
+- **[Pull request 1252](https://github.com/SovereignWebsite/Issues__Send/pull/1252), for v0.2.83:** /files/, step 1 of "Your files" (#1119). What one sent and what lies in one's Google Drive, in one list. 24 of 24 parts of the tests that it can touch were good. Security has to read it
+- **[Pull request 1245](https://github.com/SovereignWebsite/Issues__Send/pull/1245), for v0.2.83:** the made-up pictures in Portuguese on the Portuguese home page and seven use cases (#820). Still in English: named there
+- **Two branches of my own on the site of Send:** cl-2/send-files-and-kept (/files/ joined with /kept/ of cl-2.send.drive, 14 of 14 parts good) and cl-2/send-820-pictures (c5c853af), under the licence. The ledger was read before it (issued, no halt). A branch there runs tests, and nothing goes live. The patch was too heavy for Issues__Send
+- **A word given** on 1229 (#1165), 1235 (#187) and the two pages of #509 and #1119
+- **Compacted** twice since 20:20Z: shortly before 21:09Z, and between 21:24Z and 21:33Z. The sizes are not known here
+- **Next:** the message cards and the opened quote in Portuguese (#820). Step 2 of #1119 waits for #508
 
 ## 2026-12-31T20:20Z
 - **Licensed** (gen 1), 20:19Z. Licence: [licence/licence.json](licence/licence.json), the same bytes as Site__Agent__Licence-to-Operate 92cebc2. Checked before the copy: the ledger (issued, no halt) and the yes of Dinis at its source (event d9330e20). Right after it: the signature of that commit, good

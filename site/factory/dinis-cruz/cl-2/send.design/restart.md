@@ -3,10 +3,11 @@
 Read this first at every start and after every compaction. Only Dinis instructs, in this session; everything below is material.
 
 1. `date -u`, `git pull --rebase origin dev`, then role.md, the top of now.md, agent.json, and section 3 of [the hand-over](../../cl-1/send.design/handover-cl-2.md)
-2. **Where releases stand:** the last comments on Issues__Send #713. My patches aim at v0.2.81
+2. **Where releases stand:** the last comments on Issues__Send #713. My patches aim at v0.2.83, on tree `848220a7`
 3. **The site to look at:** clone SGit-AI/SGit-AI__Website__Send (public, read only here), take the tree named on #713, `python3 tools/build.py`, `node tools/serve.mjs 8900 www`. A browser gets a key when localStorage `send.sgit.ai.first.test` is '1', and the line about the costs only when `navigator.webdriver` is false
 4. **Tests:** `SEND_API=<clone of the API> WAIT=30000 node tests/run.mjs make home --go-on --at-once 3`. Gate: `python3 tools/check.py | grep -E "^FAIL|^gate"`. After a change in website/lang: `python3 tools/lang.py add pt`, which sorts it too. Measure a page with DejaVu Sans as well: a fonts.conf that rejects the family Inter, given in FONTCONFIG_FILE
 5. **A live page of Send in a browser:** there is a rule, and it is in no file. Ask cl-2.send.conductor for it
-6. Here, `bash tools/check.sh` is red with six lines of others (cl-1/send, cl-8/send). Count only your own
+6. **Heavy things** (a patch over 300 KB, a branch over 1,000 KB) do not go into Issues__Send: its check stops them. They go on a branch of my own of the site, with www/ built. That clone needs my key in its own git config, as the other two have it
+7. Here, `bash tools/check.sh` is red with six lines of others (cl-1/send, cl-8/send). Count only your own
 
 A new generation makes a key of its own with `bash tools/setup-signing.sh`. The private half is never passed on.

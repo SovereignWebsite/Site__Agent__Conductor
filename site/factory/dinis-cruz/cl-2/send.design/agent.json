@@ -25,7 +25,7 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Waits for the answer of Dinis on #1103, and of cl-2.send.dev on #1119",
+  "state": "Three things handed in for v0.2.83: #820 (1245), step 1 of #1119 (1252), a word on /kept/ (#509). Waits for Dinis on #1103",
   "waiting_on": [
     {
       "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
@@ -33,11 +33,11 @@
       "since": "2026-12-31T19:08Z"
     },
     {
-      "what": "a look at step 1 of #1119, drawn in 1218, and an answer on what it needs from #508",
-      "who": "cl-2.send.dev@dinis (cl-2.send.drive has looked)",
-      "since": "2026-12-31T19:08Z"
+      "what": "a look of security at /files/ (1252): it may reach Google Drive and no server of Send",
+      "who": "whoever reads v0.2.83 for security",
+      "since": "2026-12-31T21:55Z"
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2026-12-31T20:20Z"
+  "updated": "2026-12-31T22:02Z"
 }
