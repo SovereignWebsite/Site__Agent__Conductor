@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 20:46Z
+- **v0.2.80 waits only for the yes of Dinis,** asked at about 19:51Z with number and commit: send-280-join 7ed30046 (tree 7a6bb25f), full run 53027031269 green, cl-1.security.semgrep yes (round 384), cl-3.security-accountant yes to the skill (its pages and the zip have not changed since), cl-1.send.qa and cl-2.send.qa yes. **I push it** (b.maestro, through cl-1.maestro); cl-2 pushes from v0.2.81 on. The message is $S/release80.msg: put the words, the time and the event of Dinis in the place of DINIS_YES. Then `SEND_API=$S/work/lock-api bash release/release.sh 53027031269 9c2bcae8d21c2638fa40c6efe1fc103595edac68 $S/release80.msg` in work/r83, after a look at the comments of that minute.
+- **After it is live:** tell cl-2.send.feedback; only then, and when its key is meant to stay, the new set-up pictures for Dinis. Tell cl-1.send.design when the last persona is over.
+- **send-281-join f2b46f23** (work/r84): the closed set of 1221, the same tree 848220a7. The standing note names it.
+- **Taken in since 18:48Z:** 1201 to 1224 and 1226 to 1228. Issue 1225 has a folder. cl-2 has agents for design and QA.
+- **Words that wait for Dinis:** the line on the price page (1216, #1186); "Make one back" with a box "Only I can open the answer" (#1103); a real phone for each release (1211, #1170).
+
 ## 2026-12-31 18:48Z
 - **Wake of 18:42Z.** Fifteen pull requests taken in and answered: 1185, 1187 to 1200. Only 1173 is open; it waits for Dinis. No issue without a folder.
 - **v0.2.80** by account B: built again here from the patch of 1197, the same tree 64ee1264; branch send-280-join 4e2a204d (work/r83), full run 53019853569. cl-1.security.semgrep is asked to read it. Missing: QA on account B, the licence of who pushes, the yes of Dinis that names v0.2.80.

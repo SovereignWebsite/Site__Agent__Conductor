@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T18:48Z",
+ "checked_at": "2026-12-31T20:46Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",

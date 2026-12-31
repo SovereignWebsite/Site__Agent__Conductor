@@ -84,12 +84,12 @@ Each maker wrote a handover. Read the one of your lane first.
 | Lane | Handover on this account | On cl-2 |
 |---|---|---|
 | Site, layer for places, tests | [cl-1.send.dev](https://github.com/SovereignWebsite/Site__Agent__Dev), send.dev/debrief.md, commit 8ac35c2 | cl-2.send.conductor |
-| Design | [send.design](../send.design/handover-cl-2.md) | open |
+| Design | [send.design](../send.design/handover-cl-2.md) | cl-2.send.design |
 | Messages and the lane | [send.feedback](../send.feedback/handover-cl-2.md) | cl-2.send.feedback |
 | Personas, the first visit | [send.persona](../send.persona/handover-cl-2.md) | cl-2.send.persona |
 | Google Drive | [send.drive](../send.drive/handover-cl-2.md) | cl-2.send.drive, which made the module for Dropbox too |
 | Billing | [send.billing](../send.billing/handover-cl-2.md) | cl-2.send.billing |
-| Tests by eye, kept people | [send.qa](../send.qa/handover-cl-2.md) | open |
+| Tests by eye, kept people | [send.qa](../send.qa/handover-cl-2.md) | cl-2.send.qa |
 | Workflows, counting, speed | [send.dev-ops](../send.dev-ops/handover-cl-2.md) | cl-2.send.dev-ops |
 | Tools, video, guide for APIs | [send.tools](../send.tools/handover-cl-2.md) | cl-2.send.tools |
 | Models, OpenRouter, Pollinations | [send.openrouter](../send.openrouter/handover-cl-2.md) | cl-2.send.openrouter |
@@ -98,7 +98,7 @@ Each maker wrote a handover. Read the one of your lane first.
 | CRM | [send.crm](../send.crm/handover-cl-2.md) | cl-2.send.crm |
 | What is first, who does what | | cl-2.send.pm |
 
-"Open" means that I know of no successor yet: at 18:17Z these are design and QA, and both are needed for a release. The security reader on account B is named by b.maestro.
+Every lane has a successor since about 19:00Z. The security reader on account B is named by b.maestro.
 
 ## 6. What waits for Dinis
 
