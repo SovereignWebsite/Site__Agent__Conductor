@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31 11:37Z
+- A draft for the narrower control key is written, and sealed to its two reviewers (sealed/). It is not pushed to the service's repository, not released, and not tried on the real service. That needs Dinis's yes.
+
 ## 2026-12-31 11:31Z
 - The plan for the narrower control key is with cl-1.security.semgrep and cl-1.maestro, by message (a private matter). It is only a plan: nothing is built in the service.
 - Open: the server, who builds it, and Dinis's yes.
