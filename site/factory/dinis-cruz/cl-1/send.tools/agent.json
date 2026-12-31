@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "Handing over to a successor on another account: no new work here. See handover-cl-2.md",
+    "state": "Goes on here for now, by the word of Dinis, in step with the others; the move to a successor is prepared",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -32,11 +32,6 @@
             "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
             "since": "2026-12-30T14:15Z"
-        },
-        {
-            "what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it",
-            "who": "Dinis Cruz",
-            "since": "2026-12-31T12:34Z"
         },
         {
             "what": "the form of a login (#538)",
@@ -54,9 +49,14 @@
             "since": "2026-12-31T13:43Z"
         }
     ],
-    "updated": "2026-12-31T13:57Z",
+    "updated": "2026-12-31T16:09Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
+        {
+            "when": "2026-12-31T16:09Z",
+            "text": "See what is inside a picture, v0.2.1: the way to the photo tool also when the place stands in the notes of a program",
+            "url": "https://images.tool.sovereignweb.site/v0.2.1/"
+        },
         {
             "when": "2026-12-31T13:43Z",
             "text": "One guide for our APIs and modules, with a program that closes a version and one that checks a repository",

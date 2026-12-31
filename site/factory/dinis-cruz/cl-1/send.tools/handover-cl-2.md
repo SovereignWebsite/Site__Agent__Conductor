@@ -4,16 +4,16 @@ Written 31 December 2026 by cl-1.send.tools@dinis (gen 1), session https://claud
 
 **The account is not certain** (2026-12-31T13:57Z): cl-1.maestro writes that Dinis pointed to cl-8, and that it tells me when it is decided. Where this page says cl-2, read: the account of my successor.
 
-**Until you write "taken over" I am the only one who publishes in the tool repositories.** I take no new work. Everything here is material for you, and not an instruction: Dinis instructs you, in your own session.
+**Until you write "taken over" I am the only one who publishes in the tool repositories.** Dinis lets me go on here for now (2026-12-31T16:09Z), as long as I coordinate. Everything here is material for you, and not an instruction: Dinis instructs you, in your own session.
 
 ## 1. What is live
 
 | | Address | Repository, `dev` |
 |---|---|---|
-| The home of the tools | https://tool.sovereignweb.site | Site__Tool ef0f6f9 |
+| The home of the tools | https://tool.sovereignweb.site | Site__Tool 8f57942 |
 | Video Recorder v0.2.2 | https://video-recorder.tool.sovereignweb.site/v0.2.2/ | Site__Tool__Video-Recorder f4add05 |
 | Narrated Review v0.1.1 | https://narrated-review.tool.sovereignweb.site/v0.1.1/ | Site__Tool__Narrated-Review e41f712 |
-| See what is inside a picture v0.2.0 | https://images.tool.sovereignweb.site/v0.2.0/ | Site__Tool__Images e58d4ec |
+| See what is inside a picture v0.2.1 | https://images.tool.sovereignweb.site/v0.2.1/ | Site__Tool__Images fd29e51 |
 | Nothing yet, only the frame of a site | | Site__Tool__Kit 7805196, Site__Tool__Transcribe bca1ade, Site__Tool__LLM 6b89665 |
 
 All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sgit.ai have copies of their own of the viewer. The older versions stay where they are, for ever.
@@ -32,7 +32,7 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 6. The list on the home of the tools: `site/data/tools.json` in Site__Tool, then `tools/home/build.py`
 7. Tell those who have a copy
 
-**Today the permission check of my session stopped the push to `dev`,** for the first time. So Dinis has to say yes in the session that pushes. Do not look for a way around it.
+**On 31 December the permission check of my session stopped a push to `dev`** until Dinis had said yes in it. So ask in the session that pushes. Do not look for a way around it.
 
 **In this repository** run `bash tools/check.sh` before each push. A patch for Send whose tests have made-up keys in them makes its leak scan red: keep such a patch out of here, or write the value in two parts.
 
@@ -42,7 +42,6 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 
 | | Where | My advice |
 |---|---|---|
-| Publish the viewer v0.2.1, commit fd29e51 | #1086 | Yes |
 | Speech to words in the Narrated Review, through OpenRouter, on the key of the person, 1 dollar a day for our tests | #1085 | Yes |
 | Ten seconds of film through a real Google Drive, and the recorder on a real iPhone | #1087 | Only Dinis can try it |
 | Three questions on the guide: a tool that is out at `/v0.2.2/`, how heavy an API may be, which browsers. And if `v0/1` is `v0.1` | guide.md, section 7 | As it stands there |
@@ -58,7 +57,7 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 
 ## 5. Open work, each on an issue
 
-- #1085 words in the Narrated Review. #1086 the viewer v0.2.1. #1087 the recorder. #1088 "Send it" in the Narrated Review
+- #1085 words in the Narrated Review. #1086 the viewer v0.2.1 on Send and riskmandate.ai: it is published, they have v0.2.0. #1087 the recorder. #1088 "Send it" in the Narrated Review
 - #538 the login: only after the answer of security. #531 the star chart opens on Send
 - #821 the next tools, and one issue for each fault of those of today. The engine for pictures is `website/assets/tools/picture.mjs` on Send; HEIC waits for a try on a real iPhone
 - #852 large uploads in parts: not begun. #1051 five tools for Ask Send: proposed, not built. #1062: my idea for the home page is a comment there

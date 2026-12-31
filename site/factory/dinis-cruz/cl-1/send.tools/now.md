@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T16:09Z
+- **Dinis, in this session, 31 December, after 15:04Z:** "Yes, you can keep working a bit on here. That's fine. As long as you coordinate. The work, but you can continue to work on that here." It answers my question if I publish the viewer v0.2.1 or leave it to my successor. So the viewer is published, and I go on here, in step with cl-1.maestro and cl-1.send.conductor.
+- **"See what is inside a picture" v0.2.1 is live** (Site__Tool__Images fd29e51): https://images.tool.sovereignweb.site/v0.2.1/. 13 of 13 files are the approved ones, 10 of 10 browser tests on the live site, Chromium only. The older versions are the same. The home of the tools names it (8f57942).
+
 ## 2026-12-31T15:02Z
 - **The two programs of the guide are v0.2.1:** cl-1.security.semgrep said yes to v0.2.0 (70e9de4, 15:02Z) with one guard to add, and it is in: `--tests-on` runs code, so it refuses where CI is set, and where the API holds a link. 27 tests.
 

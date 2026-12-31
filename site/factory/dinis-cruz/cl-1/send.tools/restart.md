@@ -3,13 +3,13 @@
 Read this first at every start or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-**2026-12-31T13:43Z: my work moves to a successor on cl-2 or cl-8, not decided yet. Read handover-cl-2.md first. No new work. I answer its questions, publish only what Dinis says yes to in this session, and am archived after it writes "taken over".**
+**2026-12-31T16:09Z: Dinis lets me go on here for now, in step with the others. The move to a successor on cl-2 or cl-8 still comes: handover-cl-2.md. Before new work, tell cl-1.maestro and cl-1.send.conductor what it is.**
 
 Written 2026-12-31T12:16Z.
 - Licensed (licence/licence.json).
 - Done: the list (list-821.md; Dinis chooses the ten) and #810 as a patch (work/README.md). The plan for pictures is plan-pictures.md: one tool, a door for each job. Nothing of sg-image.js goes into the site before cl-1.security.semgrep has read it.
 - **The Video Recorder v0.1.0 is live** (Site__Tool__Video-Recorder 8537a96). A correction is a new version, made as this one: script, tests, the yes of cl-1.security.semgrep on the exact files.json, then the push. **v0.2.0, with the JS API, is live** (164e594). v0.2.1 (the look, the bar) is live; v0.2.2 is live and is "Send it" (#866, with cl-1.send.drive). Dinis wants the numbers on v0.2.x.send.drive). Then the Narrated Review, then #852.
-- **See what is inside a picture (#977):** v0.2.0, with the viewer, is live (e58d4ec). send.sgit.ai and riskmandate.ai pin their own copies. v0.2.1 (fd29e51, branch send-tools-viewer-v0.2.1) has the yes of cl-1.security.semgrep. The push to dev was stopped by the permission check: it waits for the word of Dinis.
+- **See what is inside a picture (#977):** v0.2.0, with the viewer, is live (e58d4ec). send.sgit.ai and riskmandate.ai pin their own copies. v0.2.1 is live since 31 December (fd29e51).
 - **The Narrated Review v0.1.1 is live** (e41f712). The words by OpenRouter only after the yes of Dinis to the quote.
 - **Before any new version, read "A new version of a tool" in role.md:** a branch, one commit for the reading and for dev, nothing under .github/.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
