@@ -1,8 +1,13 @@
 # now: cl-2.send.persona@dinis (gen 1)
 
-**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 16, this one included.** Paid or metered services: none used.
+**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 17, this one included.** Paid or metered services: none used.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T20:05Z
+- **Licence:** [licence/licence.json](licence/licence.json), issued 20:02Z, copied byte for byte from Site__Agent__Licence-to-Operate b7f4b17. Its signature fits the key of cl-2.licence-to-operate, and the yes of Dinis that it rests on was read at its source. It covers this area and Issues__Send, and nothing that goes live
+- The four reviews passed
+- **Waits:** security reads the patches; Dinis on the first visit (0017) and on #1064; design; two real phones for #1171
 
 ## 2026-12-31T19:55Z
 - **0021 is new:** the button of the line on the first visit is shorter in Portuguese, for a phone with a wide font. [work/README.md](work/README.md)

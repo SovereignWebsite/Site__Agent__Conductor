@@ -40,11 +40,11 @@
     "quote_rule": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first",
     "cost_line": "the top of now.md, from get_session, with the time, the tokens and the pushes"
   },
-  "licence": { "state": "not issued. Draft: SovereignWebsite/Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json" },
+  "licence": { "state": "issued 2026-12-31T20:02Z", "file": "licence/licence.json", "source": "SovereignWebsite/Site__Agent__Licence-to-Operate b7f4b17", "check": "its ledger.json, before a critical action" },
   "recycle": { "mode": "compact, do not recycle", "handover_file": "restart.md" },
   "compact_hook": ".claude/settings.json, SessionStart 'compact', with tools/after-compact.sh, in this repository",
   "role_file": "role.md",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
-  "updated_at": "2026-12-31T19:58Z"
+  "updated_at": "2026-12-31T20:05Z"
 }
