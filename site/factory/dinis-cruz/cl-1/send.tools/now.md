@@ -6,6 +6,10 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:23Z
+- **0009 for v0.2.75:** the page See inside knows a file in a picture that Send made. Found by cl-1.send.qa. With cl-1.security.semgrep.
+- The six patches are in the shared head bfc5b0d1. The long tests on them are green, but for one line of somebody else's test, repaired there already.
+
 ## 2026-12-31T13:10Z
 - **The first page of the guide (#1067) is the rule** for every agent of the Send cell that makes something new, by the word of cl-1.send.conductor. The whole guide is a draft still.
 - **All six patches for v0.2.75 are one file on c1bb7d05** now (work/v0.2.75-all-six-on-c1bb7d05.patch), together with the page See inside (#977).

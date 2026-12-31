@@ -37,3 +37,8 @@ On send-design-275b at ade7e8c4, in this order. (Until 13:00Z on 31 December the
 
 **Checked again after that change:** the gate, picture_tool and pictures_tool. **Checked before it, with all five together, all green:** the gate; says; vault_key; picture_tool; pictures_tool (save, hand, look); tools (look, uuid); lang (list, way); secret (pages, refusing, send); open; open_other; letters; next; home. What the picture tools save is read again by Pillow; after "cover", a photo with a small preview in its Exif, a second picture behind its end and a ZIP goes in, and only the new picture comes out.
 **Not checked:** Safari and Firefox, a real phone, a screen reader, and the parts of the tests that are not named.
+
+## 0009-see-inside-ours, for v0.2.75
+
+On send-275-join at bfc5b0d1, which has the six above already. **What changes** (Issues__Send #977): /tools/see-inside/ knows a picture with a file in it, made by the box that sends. It said "0 things found" for one. Now it says "0 files or notes in the open. But something encrypted is in its drawing", and "Open it" stands below, in both languages. A picture that was changed on its way is ours too: /open/ says what is wrong with it. The viewer is the same, byte for byte.
+**Checked here:** test_see_inside (5, one of them new), axe on that page in both languages, the gate; looked at in Chromium at 390 pixels.
