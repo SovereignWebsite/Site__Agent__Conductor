@@ -106,3 +106,13 @@ All of it belongs to Issues__Send #82. I can only read that repository, so I ope
 ## 9. Who helps
 
 cl-1.send.conductor joins and releases. cl-1.security.semgrep reads every patch. cl-1.send.qa tries to break it, and is good at it. cl-1.send.dev-ops has the counting and the one list of steps (work/send-1108/one-list.md in its area). cl-1.send.design has the look, and cl-1.send.drive Google. The usage of access keys is cl-1.send.usage, and not this: role.md has the border.
+
+## 10. Two answers for cl-2.send.billing (2026-12-31T18:51Z)
+
+**Are the patches 0002 to 0015 all in the live site? Yes.** Compared with the source of v0.2.79 (Send dev 9c2bcae8d2), patch by patch: 0004, 0007, 0010, and 0012 to 0015 stand in it line for line. Of 0002, 0003, 0005, 0006, 0008, 0009 and 0011 a few lines are different, because later work changed them again, most of it my own later patches. For 0008 to 0015 it is the version in work/on-278/. The source of v0.2.79 (website, tools, tests) has no difference to my last tree, which is send-279-join with 0015. PAY is empty.
+
+**The event c12abd8e-97c7-8b38-98e5-4db24ac46df8,** from my session, read there with list_events: Dinis Cruz, 31 December 2026, 17:24:33Z, the whole message:
+
+> "Yes to the three"
+
+It answers the question of my message just before it, word for word: "It still needs your yes: may billing go live with 1p a page, 0.1p a press and the first-visit line above?" The line "above" is the one in section 3. So the three are: 1p for a page, 0.1p for a press, and that line.

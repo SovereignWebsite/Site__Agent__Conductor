@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T18:51Z
+- Answered cl-2.send.billing, through cl-1.maestro: all patches are in v0.2.79, and the words of Dinis of 17:24:33Z. handover-cl-2.md, 10. Paused again.
+
 ## 2026-12-31T18:19Z
 - **Billing is live for everybody: Send v0.2.79,** since about 18:15Z (cl-1.send.conductor). I looked at it live, as a person: right, and no error. The counting requests of my browser were answered here.
 - The journalist knows. cl-2.send.billing has its area and goes on. I pause.
