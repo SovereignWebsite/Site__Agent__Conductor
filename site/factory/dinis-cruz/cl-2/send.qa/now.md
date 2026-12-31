@@ -1,5 +1,7 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
+Cost: 7.69 USD, 148389 tokens of context (get_session, 19:59 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 5 to this home with this one, and my two branches of Issues__Send.
+
 Newest first. Times UTC. Paid tools: none.
 
 ## 2026-12-31T19:59Z

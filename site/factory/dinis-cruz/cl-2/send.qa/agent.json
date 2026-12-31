@@ -3,6 +3,7 @@
   "name": "cl-2.send.qa",
   "generation": 1,
   "account": "cl-2 (account B)",
+  "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
   "owner": "dinis-cruz",
   "project": "SGit Send: tested as somebody who was here yesterday",
   "role": "Before each release of Send: yes or not yet, with what stops it and what can wait. Made-up people whose browsers live on through releases, and a test for each fault.",
@@ -18,5 +19,5 @@
     { "what": "may a real phone be used once for each release? Asked already on #1170; it stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T17:52Z" },
     { "what": "my licence", "who": "the licence agent of account B", "since": "2026-12-31T18:48Z" }
   ],
-  "updated": "2026-12-31T19:59Z"
+  "updated": "2026-12-31T20:03Z"
 }

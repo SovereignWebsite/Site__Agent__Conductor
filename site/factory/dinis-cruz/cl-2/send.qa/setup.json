@@ -3,6 +3,9 @@
   "agent": "cl-2.send.qa@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwErsenD1X1k8bn3yjY",
   "generation": 1,
+  "title": "🟣 ▶️ 🧪 cl-2.send.qa@dinis (gen 1): <state>",
+  "lane": "Walks through each version as a person would, and says yes or no",
+  "lane_note": "Before each release of Send: yes or not yet, with what stops it and what can wait; made-up people whose browsers live on through releases; a test for each fault. Builds no version, releases nothing",
   "account": "cl-2 (account B)",
   "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
   "follows": { "agent": "cl-1.send.qa@dinis (gen 1)", "handover": "site/factory/dinis-cruz/cl-1/send.qa/handover-cl-2.md" },
@@ -26,11 +29,14 @@
   ],
   "key": { "file": "site/keys/cl-2.send.qa.json", "commit": "1906a153", "signing_fingerprint": "sha256:292b5a45861cfd25" },
   "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
-  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid", "cost_line": "now.md" },
-  "licence": { "state": "not issued. Draft: the licence of cl-1.send.qa" },
+  "credentials_used": ["GitHub, by the git and gh of this session", "the signing key of this agent", "the session tools (get_session, get_event, send_message, add_repo)"],
+  "secrets_incidents": [],
+  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "model": "read from get_session, not named here", "paid_run": "Any paid or metered service that is present is a paid run: quoted first, and used only with the yes of Dinis in this session", "quote_rule": "a quote here and the yes of Dinis before anything paid", "cost_line": "now.md" },
+  "licence": { "state": "not issued. Draft: SovereignWebsite/Site__Agent__Licence-to-Operate 3fbb2f2, cl-2.send.qa/gen1/licence.draft.json. Three reviews ask for conditions in these files, met in the commit of 2026-12-31T20:03Z" },
+  "compact_hook": "root .claude/settings.json: SessionStart, matcher compact, runs tools/after-compact.sh",
   "recycle": { "mode": "compact, do not recycle", "handover_file": "restart.md" },
   "role_file": "role.md",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
-  "updated_at": "2026-12-31T19:03Z"
+  "updated_at": "2026-12-31T20:03Z"
 }
