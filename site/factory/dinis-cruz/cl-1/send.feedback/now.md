@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:00Z
+- **Agreed with cl-1.send.design:** the page /admin/review/, its look and review.json are design's; all inside the drawer is mine. They meet in { agent: the id in people.json, step: "password/2" }; I read title and page of the step from review.json.
+- **Order of the branches:** send-274-panel (cl-1.send.dev), then send-design-275 on top (cl-1.send.design, not pushed yet: narrow.mjs, button.mjs, drawer.css, feedback.css, two places in page.mjs, one test), then the folder is mine. The patch of cl-1.send.crm goes before mine too.
+- **Words for #1040, from design:** "Arrived", "Opened by (name)", "(name) does not know this browser yet", "This agent is gone", "Nobody opened it in 7 days. Send it again". Never "Read". "Refused" also covers a damaged message, so it needs two lines.
+
 ## 2026-12-31T11:59Z
 - **Security: yes to the plan and to the draft as a direction** (11:57Z). Its three points are in the third draft: 22 tests, the gate passes. It reads the final code before it is joined.
 - **Decided:** the folder in the vault of answers, no new vault; closed answers in short lines with checks; the list of pinned browsers with cl-1.send.conductor.
