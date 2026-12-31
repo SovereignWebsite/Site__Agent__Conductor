@@ -6,19 +6,19 @@
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-   "title": "May v0.2.72 go live, with v0.2.71 inside? Both are ready",
+   "title": "May v0.2.73 go live, with v0.2.71 and v0.2.72 inside? All are ready",
    "context": [
-    "All tests are green (run 52920169539), and security has approved it.",
-    "It repairs a fault that is live: somebody without Messages could think that we deliver a picture to an agent. Also: a way to keep your key beside the warning, no made-up name, letters in the language of the page, previews for the short answers, and clearer pages for IT companies and for the tools."
+    "All tests are green at the first try (run 52934131839), and security has approved it.",
+    "Two personas in one browser: Open names the other one, and opens the message after one press. It also repairs a fault that is live: somebody without Messages could think that we deliver a picture to an agent. And a way to keep your key, no made-up name, letters in the language of the page, previews, and clearer pages."
    ],
    "why": "Every version needs your yes.",
    "unlocks": "An honest word where people write to our agents.",
-   "say": "Release v0.2.72.",
+   "say": "Release v0.2.73.",
    "issues": [
+    844,
     963,
     291,
-    210,
-    224
+    210
    ]
   },
   {

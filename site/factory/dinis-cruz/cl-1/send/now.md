@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 09:01Z
+- **v0.2.73 is ready, with v0.2.71 and v0.2.72 inside:** send-273-join c71979c9, run 52934131839 green at its first try, security yes (round 368). release73.sh and release73.msg are prepared (@TIME@, @EVENT@, @WORDS@).
+
 ## 2026-12-31 08:48Z, wake
 - **Seven hand-ins taken in,** #1027 to #1033: cl-2 (two personas in one browser; the tests 45 days ahead: no date stops us, the change of year among them), cl-3 (a first visit on v0.2.71; the key link on a laptop), cg-1 (the Boardroom).
 - **v0.2.73 is the base:** send-273-join c71979c9, run 52934131839 is on; security reads #1033.
