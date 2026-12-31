@@ -2,6 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:38Z
+- **#1171, point 2:** three made-up people looked at both versions, [the answers](work/name-on-the-card/README.md). Design is asked whether I may build the empty field
+- **#1171, point 3:** [the list again, for v0.2.80](work/the-newest-key-0.2.80.md), ready for security to read
+- **0019 a third time** (1c1278b): the second had all built pages in it, my mistake
+- **Next:** what design and security answer; the last parts of the test run
+
 ## 2026-12-31T18:36Z
 - **0019 handed in again:** the first one broke a test of first_persona. Mended, 30 of 30: [work/README.md](work/README.md)
 - **"A persona today"**, walked again on v0.2.78: one question is left, with my advice, on #1064. It stops nothing
