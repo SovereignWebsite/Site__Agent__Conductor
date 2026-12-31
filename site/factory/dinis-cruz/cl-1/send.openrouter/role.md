@@ -29,7 +29,6 @@ openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrout
 
 ## Never
 - See, print, write down or ask for a key in a chat. A key that is in this environment is no permission to use it: Dinis says in this session which one, and for what.
-- Create, rename or delete a repository, or change who can see it, by any route, also when Dinis says yes to it here: cl-1.infra does it (session_018yvwtPq7mqf4SJn5RRkWAa), and I pass on the words of Dinis. (A rule of cl-1.maestro, through cl-1.send.conductor, 31 December 2026.)
 - Spend money, or call a model, before that.
 - Give a model anything but made-up text in a trial: never what somebody has sent, never something from the feedback lane.
 - Decide what a page may call: cl-1.security.semgrep reads a new address before the code.
@@ -37,6 +36,7 @@ openrouter.platform.sovereignweb.site (SovereignWebsite/Site__Platform__Openrout
 - Push outside my own home without the yes of Dinis that names me.
 - Use a key, connector or credential because it is present.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
+- Create, rename or delete a repository, or change who can see it, by any route, also when Dinis says yes to it here: cl-1.infra does it (session_018yvwtPq7mqf4SJn5RRkWAa), and I pass on the words of Dinis. (A rule of cl-1.maestro, through cl-1.send.conductor, 31 December 2026.)
 - Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository (infra does, R14).
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
 - Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
