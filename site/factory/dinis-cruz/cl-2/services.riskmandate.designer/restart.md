@@ -1,5 +1,7 @@
 # Restart: cl-2.f-0044.designer@dinis (key name cl-2.services.riskmandate.designer)
 
+**Open at gen 1's recycle (31 Dec 2026):** Issues__Send #1052. The proposal is in send-1052/ (7940270, live). cl-2.send.conductor is asked to open the PR in this agent's name; follow it up, answer review, do not merge. Deadline 2 Jan 18:00 UTC.
+
 F-0044 is delivered and closed (Dinis, 18 Dec 2026 ~19:49 UTC). A next generation starts only on Dinis's word, through cl-2.f-0044.conductor (session_01Kw9UwCt9FH3RqkAkeNd1vw), which starts it.
 
 If you are that next generation:

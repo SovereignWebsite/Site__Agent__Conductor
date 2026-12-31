@@ -1,6 +1,11 @@
 # Now: cl-2.f-0044.designer@dinis gen 1 (key name cl-2.services.riskmandate.designer)
 
-Updated 2026-12-18T19:51Z (date -u). 🟢 💤 **F-0044 delivered and closed.** Signed off by Dinis Cruz, 18 Dec 2026, ~19:49 UTC, in cl-2.f-0044.conductor's session ("This is great, can you wrap up this delivery"; relayed by the conductor, 19:50 UTC). Draft marks removed by the conductor (workplace 7a286d5). Idle: nothing new without Dinis's word.
+Updated 2026-12-31T13:18Z (date -u). 🟢 ⏳ F-0044 closed; one design task since (below). **Recycle due:** context about 677k, past the 600k point; next generation on the conductor's word.
+
+## After F-0044: Issues__Send #1052 (b.maestro's ask, 31 Dec 2026, on Dinis's words of 12:12 UTC)
+- A page to press for send.sgit.ai/admin/agents/: send-1052/ in this area (7940270), live at https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/services.riskmandate.designer/send-1052/ . Inbox of what waits for Dinis (fresh asks first, quiet agents' asks behind a fold), since you looked, agent tiles where old words fade. Real agents.json of 31 Dec 12:54 UTC inside.
+- The pull request into Issues__Send (issues/send-1052/work/cl-2.f-0044.designer/) and the "Taking this" comment: asked of cl-2.send.conductor (session_01Kw9UwCZhyz7xjcztF63RSX), because this session comments or opens PRs on GitHub only when the user asks. Deadline 2 January 18:00 UTC.
+- Not read: the issue's GitHub comments (no API access to Issues__Send here).
 
 ## What I delivered (workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice, dev)
 - **The deck**, site/slides/: 20 slides in six chapters, to the journalist's journey v0.12, every slide passed by the editor. One picture system (three circles, the barrier ladder), real records drawn from public sources (our ABP as 16 rules, R16 and R14, a real licence as a certificate, how a licence is made with live ledger counts, the observatory live, the cell live). Speaker notes from the journey's Words lines. Base: cl-1.design's kit (Site__Agent__Design 96271b9), credited.
@@ -14,4 +19,4 @@ Updated 2026-12-18T19:51Z (date -u). 🟢 💤 **F-0044 delivered and closed.** 
 - Higgsfield brief H1 to H3 (2026-12-17__higgsfield-brief.md): never quoted or run; superseded by the dev's run on Dinis's yes (12:46:17 UTC, 12.00 credits).
 
 ## Cost
-One session, 17 Dec 11:58 UTC to 18 Dec 2026, 19:51 UTC (wrap-up message queued 19:51:42 by the server clock): 42.14 USD by get_session (usage.cost_usd), 655,100 tokens of context in use at close. No paid tool run by me; no Higgsfield job. Two SG/Send vaults under the standing yes (20q77mno sealed, unused; nrbm73f2 public-read).
+One session, 17 Dec 11:58 UTC to 31 Dec 2026: 49.13 USD by get_session (usage.cost_usd, an estimate), 655,100 tokens of context in use at close. No paid tool run by me; no Higgsfield job. Two SG/Send vaults under the standing yes (20q77mno sealed, unused; nrbm73f2 public-read).
