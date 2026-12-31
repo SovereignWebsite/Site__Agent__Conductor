@@ -1,0 +1,22 @@
+{
+  "agent": "cl-2.send.persona@dinis",
+  "name": "cl-2.send.persona",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: personas",
+  "role": "Takes over from cl-1.send.persona: the whole life of a persona on Send: made, seen, named, given, kept, taken to another device, switched, deleted.",
+  "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+  "started": "2026-12-31T17:58Z",
+  "started_by": { "agent": "cl-2.send.conductor@dinis", "generation": 1, "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "follows": "cl-1.send.persona@dinis (paused 2026-12-31T17:43Z)",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
+  "state": "Set up. In work: 0015 and 0016 on send-279-join",
+  "waiting_on": [
+    { "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already", "who": "Dinis Cruz", "since": "2026-12-31T13:29Z" },
+    { "what": "my licence", "who": "the licence agent of account B", "since": "2026-12-31T17:58Z" }
+  ],
+  "updated": "2026-12-31T18:05Z"
+}

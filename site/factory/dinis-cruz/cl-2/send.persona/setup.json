@@ -1,0 +1,37 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.persona@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "follows": { "agent": "cl-1.send.persona@dinis (gen 1)", "handover": "site/factory/dinis-cruz/cl-1/send.persona/handover-cl-2.md" },
+  "started_at": "2026-12-31T17:58Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.persona.md, with 2026-12-31__send-common.md (b60fba7e)",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names persona among those still to create"
+  },
+  "lane": "The life of a persona on Send, as patches with tests. Which files are whose: cl-1/send.persona/border.md. Not: the look (design), Google Drive (cl-2.send.drive), Messages (cl-2.send.feedback), the rest of the site (cl-2.send.dev), releases (cl-1.send.conductor).",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
+  "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.persona/", "access": "push", "key_commit": "c0a9d0b" },
+  "working_repositories": [
+    { "repo": "SovereignWebsite/Issues__Send", "access": "attached with push; own branch and pull request, and comments. dev only once this key stands in rules/roles.json" },
+    { "repo": "SGit-AI/SGit-AI__Website__Send", "access": "read (public clone); patches only" },
+    { "repo": "SGit-AI/SGit-AI__Website__Send__API", "access": "read (public clone), for the tests" }
+  ],
+  "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
+  "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
+  "budget": { "owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "a quote here and the yes of Dinis before anything paid", "cost_line": "now.md" },
+  "licence": { "state": "not issued. Draft: the licence of cl-1.send.persona" },
+  "recycle": { "mode": "compact, do not recycle", "handover_file": "restart.md" },
+  "role_file": "role.md",
+  "memory": "never Claude's memory tools",
+  "wake": "none of its own; cl-2.send.conductor wakes it",
+  "updated_at": "2026-12-31T18:04Z"
+}
