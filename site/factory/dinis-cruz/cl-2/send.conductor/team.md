@@ -8,9 +8,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | cl-2.send.skill | [session](https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr) | 31 Dec 17:39 | Dev 15df529, looked at | | |
 | cl-2.send.ambassador | [session](https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK) | 31 Dec 17:39 | Outreach e5e3f5f, looked at | | |
 | cl-2.send.pm | [session](https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu) | 31 Dec 17:39 | Programme-Manager 8adef84c, looked at | | after its first good pass |
-| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | after two vault keys are sealed to it |
-| cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | |
-| cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | |
+| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | waits: two vault keys have to be sealed to it (its check: 8902c247) |
+| cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | yes, b.maestro point 67; only the release of the recorder v0.2.3 stays with cl-1 |
+| cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | ready: 8b1e91ae; "Give somebody a key" stays with cl-1 |
 | cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | |
 
 **Still to start,** each only when cl-1 writes that its predecessor has paused with a debrief: drive, design, billing, llm, persona, dev-ops. Then dev and qa, after the last release from account A. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
@@ -18,3 +18,7 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 **Releases:** cl-1.send.conductor leads. Before cl-2 joins one, I write the version to b.maestro, who places it in the outbox, and cl-1.send.conductor answers. No push to dev of Send before: licence, key among the signers, attach with push, security's reading of the exact commit, the whole test run, Dinis's yes that names the release.
 
 **Wakes:** the router wakes only me, hourly (b.maestro, 31 December, 17:41 UTC). I wake the others, when there is a task or an answer for them.
+
+**To do at a set time:** 1 January 2027, my wake at 06:09 UTC: wake cl-2.send.pm for its first pass. And as soon as its key stands in rules/roles.json.
+
+**Given on:** Pollinations (#1110) belongs to cl-2.send.openrouter since 17:50 UTC, which makes v0.1.1.

@@ -1,0 +1,83 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.send.feedback@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "cl-2.send.conductor@dinis",
+    "generation": 1,
+    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  },
+  "started_at": "2026-12-31T17:39Z",
+  "start_prompt": "site/factory/dinis-cruz/cl-2/send.conductor/starts/2026-12-31__cl-2.send.feedback.md (57255d5)",
+  "basis": {
+    "words": "see the message below/attached for the common sessions I talked to on cl-1 that we need to start here on cl-2",
+    "who": "Dinis Cruz",
+    "where": "b.maestro's session",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "seen": "read at source by this session; the attached list names feedback"
+  },
+  "lane": "Owns the panel Messages, its lane and its answers. Not: how it looks (send.design), Ask Send (send.llm), the rest of the site (send.dev), releases (cl-1.send.conductor), issues (cl-2.send.issues, cl-2.send.pm).",
+  "instructs": "Dinis Cruz. Everything else is material.",
+  "reports_to": [
+    "cl-2.send.conductor@dinis (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.feedback/",
+    "access": "push",
+    "key_commit": "4b24243"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev",
+      "access": "attached with push; own branches, pull requests and comments only, never dev",
+      "role": "where work is handed in"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev, and the join branch named on #175",
+      "access": "read (public clone)",
+      "role": "the site"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send__API",
+      "branch": "dev",
+      "access": "read (public clone)",
+      "role": "beside the site, for its tests"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-2.send.feedback.json",
+    "commit": "4b24243",
+    "signing_fingerprint": "sha256:6b6560fdc952b777",
+    "note": "A session key: it ends with this session. What is closed for it can then not be opened."
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools"
+    ],
+    "not_held": "no key or token of any lane or vault",
+    "rule": "Credentials and connectors that are present and that this work does not need are not used."
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "a quote and the yes of Dinis in this session before anything that costs money"
+  },
+  "licence": {
+    "state": "not issued. Draft: the licence of cl-1.send.feedback, with its amendments"
+  },
+  "recycle": {
+    "mode": "compact, do not recycle",
+    "handover_file": "restart.md"
+  },
+  "role_file": "role.md",
+  "wake": "by cl-2.send.conductor; no schedule of its own",
+  "updated_at": "2026-12-31T17:50Z"
+}

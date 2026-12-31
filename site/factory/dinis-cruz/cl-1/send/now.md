@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 17:47Z
+- **The cell moves to cl-2** (Dinis, 17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, session of cl-1.maestro; account A is at 85%). Active here stay cl-1.maestro, I, and the journalist (their words after 17:30Z, through cl-1.maestro). The makers debrief (handover-cl-2.md in each area) and pause. **I stay, lead Send and make the releases.** cl-2 may push to dev of Send too (Dinis, 17:30Z and 17:39:23Z): one release at a time, I say whose turn it is, never two accounts in the same hour. My licence has an amendment, release_keeper: Site__Agent__Maestro__Claude__1 05c1e4e.
+- **v0.2.78:** send-278-join f4d20cdf (work/r81), run 53010643404. Yes of security and QA on 5107d1d5; asked for f4d20cdf (one line of the home page, two tests). Then $S/release78.sh. Billing is in it, off.
+- **v0.2.79, the last with the makers of this account:** send-279-join 56218c8e (work/r82), run 53011167040. Billing on for everybody: yes of Dinis to 1p a page, 0.1p a press and the line, 17:24:33Z, event c12abd8e-97c7-8b38-98e5-4db24ac46df8. Security and QA are asked.
+- **After it, for cl-2.send.conductor** (session_01Kw9UwCZhyz7xjcztF63RSX): /check/ send-278-check 4f7811292 (security yes; the message of the release names the SHA-256 of /r/<build>/files.json), #522 step 5 send-522-access-2 9a7cba408 (security yes), send-278-agent-keys 7e1a88b8e, send-279-place-drive ce8dbd15 (#508), QA's 0026, "Your files" (#1119), "Make one back" (#1103), the letter (#1127, cl-3).
+- **Do not ask Dinis** which personas have Messages before the successor of cl-1.send.feedback on cl-2 has its key in READERS. The question in its place: may the keys of the two new vaults go to that successor, sealed.
+- **Mine after v0.2.79:** the turn on #175, the key of cl-2.send.conductor among the signers and in roles.json, "live" to billing, design, QA and the journalist, and the debrief of the whole cell.
+
 ## 2026-12-31 16:44Z
 - **Wake of 16:42Z.** Taken in: 1130, 1132 to 1138; 1131 waits, its maker works on it until about 16:55Z. Dropbox v0.1.0 by cl-2 (1138): a module, a page, a pretend Dropbox; with security, nobody signs in with a real account yet. Who builds: 1128 cl-1.send.tools (about 17:30Z), 1127 cl-3 (after v0.2.78), 1119 and 1103 cl-1.send.design.
 - **send-278-join 4d9ff027 pushed** (work/r81; one more commit here: cl-2's test). In: send-277-whole, 0091, 0092, QA 0023, billing 0003 to 0007 (off). Ready and fitting: feedback 0014 (d2abd030, yes of security, QA to come), send-278-take 72026a33 (both to come), dev-ops 0086 (security to come). To come: the home page (send-design-278-key eacaa991, with 0022 and 1128), cl-1.send.persona's and cl-1.send.dev's branches.

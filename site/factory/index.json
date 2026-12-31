@@ -66,10 +66,22 @@
           "path": "/factory/dinis-cruz/cl-2/send.conductor/agent.json"
         },
         {
+          "agent": "cl-2.send.tools@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: the tools",
+          "path": "/factory/dinis-cruz/cl-2/send.tools/agent.json"
+        },
+        {
           "agent": "cl-2.send.issues@dinis",
           "account": "cl-2",
           "project": "SG/Send: GitHub issues, and Admin as a site of its own",
           "path": "/factory/dinis-cruz/cl-2/send.issues/agent.json"
+        },
+        {
+          "agent": "cl-2.send.feedback@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: the feedback lane",
+          "path": "/factory/dinis-cruz/cl-2/send.feedback/agent.json"
         },
         {
           "agent": "cl-2.send.crm@dinis",
@@ -435,6 +447,12 @@
           "account": "cl-2",
           "project": "The Factory of services (account B counterpart of cl-4.services.conductor)",
           "path": "/factory/dinis-cruz/cl-2/services/agent.json"
+        },
+        {
+          "agent": "cl-2.send.openrouter@dinis",
+          "account": "cl-2",
+          "project": "SGit Send: OpenRouter and the other platforms that make things",
+          "path": "/factory/dinis-cruz/cl-2/send.openrouter/agent.json"
         },
         {
           "agent": "cl-1.send.conductor@dinis",
