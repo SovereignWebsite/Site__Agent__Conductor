@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:f06979590591d394",
     "note": "A session key: it ends with this session."
   },
-  "state": "The page What is in your Google Drive is ready for v0.2.76: security, qa and design say yes. The hidden folder on it needs one tick by Dinis.",
+  "state": "Ready for v0.2.76: the page What is in your Google Drive, and two repairs for a persona in Google Drive. All have the yes of security and qa.",
   "waiting_on": [
     {
       "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
@@ -69,9 +69,19 @@
       "since": "2026-12-30T19:15Z"
     }
   ],
-  "updated": "2026-12-31T14:24Z",
+  "updated": "2026-12-31T15:03Z",
   "licence": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T14:27Z",
+      "text": "What you used, and what is left: your files, what ends this week, and the room in your Google Drive",
+      "url": "https://send.sgit.ai/sent/used/"
+    },
+    {
+      "when": "2026-12-31T14:27Z",
+      "text": "Each persona keeps its own language, on every device through Google Drive",
+      "url": "https://send.sgit.ai/login/"
+    },
     {
       "when": "2026-12-31T11:32Z",
       "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
@@ -86,16 +96,6 @@
       "when": "2026-12-30T14:16Z",
       "text": "The Video Recorder gives its film straight to Send with \"Send it\", and you choose there how it goes",
       "url": "https://video-recorder.tool.sovereignweb.site/"
-    },
-    {
-      "when": "2026-12-30T14:16Z",
-      "text": "\"Continue with Google\", from a new persona, makes a new one in the account that you choose",
-      "url": "https://send.sgit.ai/login/?new"
-    },
-    {
-      "when": "2026-12-30T00:24Z",
-      "text": "On an iPad, the window of Google opens at the first press",
-      "url": "https://send.sgit.ai/login/drive/"
     }
   ]
 }

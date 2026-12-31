@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T15:03Z
+- **v0.2.75 is live:** /sent/used/ and the language of a persona.
+- **For v0.2.76, all with the yes of security and qa:** /drive/ (5931ca96, joined), and send-276-nokey afae39d2 on 01497710: two repairs in login-drive.js and drive-identity.mjs.
+- **For v0.2.77:** completeKeys() of cl-1.send.persona (send.persona/work/v0.2.77/), called by me in step() and in "Bring in step", before mineNow(). key-home.mjs is withdrawn: do not call it.
+- **Open for Dinis:** drive.appdata in Google's console; the other sites to a Google project of their own; A to D of #968.
+
 ## 2026-12-31T14:24Z
 - **/drive/ is ready for v0.2.76:** send-276-drive 5931ca967ccaf386e160e32b9e62436485c5eea3. Yes from cl-1.security.semgrep at exactly this hash (14:24 UTC), from cl-1.send.qa at 4400834a, and from cl-1.send.design on the look. Any later change to its code is a new reading.
 - **It reaches Google and no server,** so no panel of Messages or of Ask Send stands on it. Ask Send needs another way to what lies in a Drive.
