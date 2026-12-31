@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:36Z:** version 0.8 of the form, a draft: what a skill needs and does not install does not have to be pinned, if the page says that it has to be there already. The program is changed and tried (53 of 53; sgit and webapp-testing stay complete; systematic-debugging misses only its signed reading). It is sealed until it is live (sealed/form-0.8.enc, and one for cl-2.security), and goes in after the four releases.
+
 **2026-12-31T21:34Z:** the release of webapp-testing has its yes (T-114). The four releases that wait have all been read now. The order and the trees are in [the plan](gate-new-reader/README.md). All of them wait for Dinis, and sk-29 is first.
 
 **2026-12-31T21:26Z:** release two of the gate has its yes (cl-3.security-accountant, T-113). Releases one and two wait for sk-29 and for Dinis, whom cl-2.infra asks once for both. The release of webapp-testing is with cl-3.security-accountant.
