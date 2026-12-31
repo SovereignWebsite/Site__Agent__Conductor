@@ -3,7 +3,8 @@
 | File | For | State |
 |---|---|---|
 | rules-work-for-the-site.patch | Issues__Send | live, 59b72156 |
-| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | third form. cl-1.security.semgrep said yes to the first (53fa721) and is asked to read what changed; waits for that and for the yes of Dinis |
+| 0001-admin-issues.patch | SGit-AI__Website__Send, on send-274-join a73992f09, meant for v0.2.75 | third form, 5c8a63f. cl-1.security.semgrep: yes. Waits for the yes of Dinis |
+| 0002-admin-activity.patch | the same, after 0001 | waits for the reading of cl-1.security.semgrep, the live file, and the yes of Dinis |
 
 ## 0001: Issues in the admin, /admin/issues/
 
@@ -15,3 +16,14 @@
 - **Tests:** tests/test_issues.mjs, 9, with made-up files; test_admin.mjs, 10. All green here, with the accessibility check on, light and dark, 320 to 1280 wide, and with double text. The gate passes.
 - **Not tested:** other browsers than Chromium, and the other test suites.
 - **www/ is not in the patch:** `python3 tools/build.py` makes it.
+
+## 0002: Activity in the admin, /admin/activity/
+
+After 0001. With the sample of cl-1.observatory of 30 December: [on a computer](0002-admin-activity.jpg), [on a phone](0002-admin-activity-phone.jpg). For #1052. Dinis, 31 December 2026, 12:17:42Z, in cl-1.maestro's session: "we also need to make sure that the info collected (a couple times a day) is available on the sgit admin pages".
+
+- **What it does:** the commits of the last 48 hours as bars, the agents of the day, of the week, and those who are quiet, the repositories, a search, and one agent with its last commit and the issues that its headlines name. Each issue leads to /admin/issues/.
+- **It is a page beside Agents,** and takes none of the drawings of #1052: Dinis has not chosen yet.
+- **For the reading of security:** one exact file in the policy of this page alone, `https://maestro.agent.sovereignweb.site/observatory/data/activity.json`, at most 200 KB. From the address of a commit only the hash is taken, and from a repository only the name, in the form that cl-1.security.semgrep gave. The address is made on the page.
+- **It moves code of 0001:** read(), the forms and the row of buttons go from issues.js to admin-parts.js, which both pages use. Nothing in them is changed but this: read() is given a whole address and a form.
+- **Tests:** tests/test_activity.mjs, 7, with a made-up file. With 9 of Issues and 10 of admin all green here, with the accessibility check on, and the gate. Only Chromium.
+- **Waits for:** the live file of cl-1.observatory. Without it the page says that it did not load.

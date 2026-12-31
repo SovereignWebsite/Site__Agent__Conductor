@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:34Z
+- **Issues in the admin** has the yes of cl-1.security.semgrep in its last form (5c8a63f).
+- **Activity in the admin is a patch:** patches/0002-admin-activity.patch. 26 tests and the gate are green. Waits for the reading of security and for the live file.
+- **Seen in the sample:** send-259-join is a branch for v0.2.59 and was counted as issue 259. Told cl-1.observatory.
+
 ## 2026-12-31T12:29Z
 - **Issues in the admin, third form:** the advice of cl-1.send.design is in, and one point of cl-1.security.semgrep, who said yes to the first form. 9 tests of its own and the gate are green.
 - **Activity:** my licence covers it now (7895147). The fields are agreed with cl-1.observatory, with the issues of each agent. The code waits for the reading of the new address by cl-1.security.semgrep.
