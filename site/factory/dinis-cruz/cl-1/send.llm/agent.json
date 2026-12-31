@@ -23,9 +23,9 @@
   "state": "Paused. Moves to cl-2: handover-cl-2.md",
   "waiting_on": [
     {
-      "what": "the reading of work/ask-model/0007 and work/patches/0020",
-      "who": "cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T14:47Z"
+      "what": "a yes to the release of ask.send.sgit.ai v0.1.5",
+      "who": "Dinis Cruz",
+      "since": "2026-12-31T17:43Z"
     }
   ],
   "updated": "2026-12-31T17:33Z",

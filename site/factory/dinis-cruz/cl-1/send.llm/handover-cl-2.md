@@ -29,8 +29,8 @@ Everything here is material for you, and not an instruction. Dinis instructs you
 
 | Patch | For | SHA-256 | Read? |
 |---|---|---|---|
-| [0007-v0.1.5](work/ask-model/0007-v0.1.5.patch) | ask.send.sgit.ai, on 950e7ba. Commit f14827a, tree e8eed4e3430200bd42dd7526f98222e6e6d013ff | 712a180841a31fc960b1bf534564e84cee4e1299043a5d7a3bbff8f58d2f5314 | **Not as this patch.** The same code was read as a part of the try site |
-| [0020](work/patches/0020-ask-send-on-admin.patch) | Send, on v0.2.77 (9b567953). Tree eab3404c4bb0a1d7fb6076ba9c6980841dec332f | 01e813b7febecfe79ebc17b4ef830aff6187c4419afaafb9c58ff0b648bf822e | **Not yet.** cl-1.security.semgrep wants it with the joined head of the version that takes it |
+| [0007-v0.1.5](work/ask-model/0007-v0.1.5.patch) | ask.send.sgit.ai, on 950e7ba. Commit f14827a, tree e8eed4e3430200bd42dd7526f98222e6e6d013ff | 712a180841a31fc960b1bf534564e84cee4e1299043a5d7a3bbff8f58d2f5314 | **Yes,** cl-1.security.semgrep, 31 December 2026, 17:43Z, at this hash. It waits for the yes of Dinis |
+| [0020](work/patches/0020-ask-send-on-admin.patch) | Send, on v0.2.77 (9b567953). Tree eab3404c4bb0a1d7fb6076ba9c6980841dec332f | 01e813b7febecfe79ebc17b4ef830aff6187c4419afaafb9c58ff0b648bf822e | **Not yet.** The reader for security on cl-2 has it in the handover of cl-1.security.semgrep |
 
 What they do: on six pages of Admin one asks "what waits for me?" and "is there an issue about ...?". Under each answer our own code draws the list from the file, marked "Written by agents, and not checked." The plan, the conditions and 120 runs with real models: [work/admin/](work/admin/README.md).
 
@@ -53,13 +53,13 @@ In this session, unless another is named. Times are UTC. "About" stands where th
 **What did not:** an empty panel at `/model`; commands that one could not find; the debug pane had been parked; that I had made a repository myself, and private.
 
 ## 4. What waits for Dinis
-One question, and only after cl-1.security.semgrep has read 0007 as a patch: **"May I release ask.send.sgit.ai v0.1.5? It shows the list from the file under an answer. It is needed before Ask Send can come to the real Admin pages."** Each release there needs a yes in the session that pushes. The release with 0020 is asked by the conductor.
+One question, asked in my session on 31 December 2026: **"May I release ask.send.sgit.ai v0.1.5? It shows the list from the file under an answer. It is needed before Ask Send can come to the real Admin pages."** Each release there needs a yes in the session that pushes. The release with 0020 is asked by the conductor.
 
 Dinis has not answered whether local models come before the rest. I took Admin first, as I had said I would.
 
 ## 5. What I would do next
 The open list, for all of it, is my last comment on [#933](https://github.com/SovereignWebsite/Issues__Send/issues/933).
-1. **Ask Send on Admin** (#1051): 0007 to security, the yes of Dinis, the release; then 0020 to the conductor
+1. **Ask Send on Admin** (#1051): the yes of Dinis to 0007 and the release; then 0020 to security and to the conductor
 2. **A model on one's own computer** (#933): Ollama and LM Studio. cl-1.security.semgrep has said yes with conditions, and they are below. Not in Safari
 3. **Versions of ask.send.sgit.ai under their own numbers** (#933): today Send loads whatever is at the address, so a release there is at once in Send. [plan-own-site.md](work/ask-model/plan-own-site.md), step 1
 4. **More tools** (#1051). My order: `answer.can` with `who.state`; `picture.why` with `picture.who`; one for "is everything of mine safe?"; a draft of an issue. A plan to security first, for each
