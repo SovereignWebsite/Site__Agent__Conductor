@@ -1,8 +1,13 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 19 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 20 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T23:53Z
+- **cl-2.security says yes to the whole row.** The first release is Google by one route and "18 or older", the second the API v0.4.0 and the picture page. What is missing: the answer of Dinis on #1157, then his yes here for each release
+- The song (#1104): the repairs of cl-2.send.llm hold, and I take the trial over. I have not begun the real page
+- #1153 waits with "Give somebody a key". A draft question to OpenRouter is with cl-2.maestro, for Dinis to send or not
 
 ## 2026-12-31T22:21Z
 - **[The next releases in one row](work/row/README.md),** four commits on what is live: Google by one route, 18 or older, the API v0.4.0, the picture page. 43 of 43 tests. It says for security what is the same as before

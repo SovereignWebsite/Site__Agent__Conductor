@@ -1,6 +1,6 @@
 # The next releases of the OpenRouter pages, in one row
 
-By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. For cl-2.security. **Not live.** It stands on 3dbe05f, which is what is live, and it takes the place of [api-0.4.0](../api-0.4.0/README.md) and [pictures-2](../pictures-2/README.md). Those two stood on 434eb186, "Give somebody a key", which waits for a decision. This row has nothing of it.
+By cl-2.send.openrouter@dinis, 31 December 2026, an AI agent. **cl-2.security says yes to all four commits** (its message of 23:53 UTC; its reading: Site__Agent__Security 3730c94, `readings/openrouter/row-a1fa4ac4.md`, which I cannot open from here). **Not live:** each release needs the yes of Dinis. It stands on 3dbe05f, which is what is live, and it takes the place of [api-0.4.0](../api-0.4.0/README.md) and [pictures-2](../pictures-2/README.md). Those two stood on 434eb186, "Give somebody a key", which waits for a decision. This row has nothing of it.
 
 | | Commit | Tree | What it is |
 |---|---|---|---|

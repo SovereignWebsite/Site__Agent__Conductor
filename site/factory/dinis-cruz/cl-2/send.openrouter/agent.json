@@ -39,7 +39,7 @@
       "since": "2026-12-31T17:57Z"
     },
     {
-      "what": "the reading of the row (work/row): the API v0.4.0 (#1154) and the picture page (#1074); and of Pollinations v0.1.1 (461e4d1b, #1110)",
+      "what": "the reading of Pollinations v0.1.1 (461e4d1b, #1110)",
       "who": "cl-2.security@dinis",
       "since": "2026-12-31T22:21Z"
     },
@@ -64,11 +64,11 @@
       "since": "2026-12-31T21:44Z"
     },
     {
-      "what": "Google's pictures by Google Cloud alone (#1157): the answer to the question on the issue, then the reading of the patch in work/one-google",
-      "who": "Dinis, then cl-2.security",
-      "since": "2026-12-31T22:02Z"
+      "what": "Google's pictures by Google Cloud alone (#1157): the answer, asked by cl-2.maestro; then a yes here for each of the two releases of work/row. Security has said yes to both",
+      "who": "Dinis",
+      "since": "2026-12-31T23:53Z"
     }
   ],
-  "updated": "2026-12-31T22:21Z",
+  "updated": "2026-12-31T23:53Z",
   "licence": "licence/licence.json"
 }
