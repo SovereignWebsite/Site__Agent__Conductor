@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: about 8.83 US dollars by get_session, an estimate and not a bill (2026-12-31T12:17Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:02Z
+- **Dinis said yes to v0.2.75** (12:56:45Z, session of cl-1.send.conductor), joined at 13:45Z. My set for it is in patches/for-0.2.75/, on ade7e8c4, with a small patch for the case that activity.json is late.
+- **cl-1.security.semgrep** has said yes to 0003 too (12:57Z). **border.md** is with cl-1.maestro.
+
 ## 2026-12-31T12:56Z
 - **Comments on the page Issues, and Messages beside Issues and Activity:** patches/0003-comments-and-messages.patch, 29 tests and the gate green, on 8046003e7. With cl-1.security.semgrep.
 

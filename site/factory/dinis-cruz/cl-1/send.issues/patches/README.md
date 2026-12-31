@@ -1,5 +1,7 @@
 # Patches of cl-1.send.issues
 
+**To join for v0.2.75: [for-0.2.75/](for-0.2.75/README.md),** the set on the newest base.
+
 | File | For | State |
 |---|---|---|
 | rules-work-for-the-site.patch | Issues__Send | live, 59b72156 |
