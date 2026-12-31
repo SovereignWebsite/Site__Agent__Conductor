@@ -41,8 +41,8 @@
   },
   "cell": {
     "repo": "SovereignWebsite/AgileCell__Service__Skills",
-    "access": "read (clone)",
-    "checked": "2026-12-30, dev e643d9b; status forming, no members"
+    "access": "push (attached 31 December 2026, after the licence)",
+    "checked": "2026-12-31, dev 60a8c48; status forming"
   },
   "working_repositories": [
     {
@@ -111,12 +111,14 @@
     "present_services": "Any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session come first."
   },
   "licence": {
-    "state": "final text under review, not issued. Dinis's yes to the job: event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source by this session",
-    "draft": "SovereignWebsite/Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
-    "waits_for": "the four reviews, then cl-2.licence-to-operate"
+    "state": "issued 2026-12-31T17:57Z by cl-2.licence-to-operate (gen 16)",
+    "file": "licence/licence.json",
+    "source": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/df6c288/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.skills.conductor/gen1/licence.json",
+    "sha256": "03579a62f1473e38ffb84d4f0379c35076adbaf5888ec2e6eedf521f3af731f9",
+    "checked": "The issuer's signature on df6c288 is good, the ledger says issued, halt null (this session, 17:58 UTC)"
   },
   "title": "⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): taking over Skills; one yes from Dinis needed for the sgit page",
-  "updated_at": "2026-12-31T17:55Z",
+  "updated_at": "2026-12-31T17:58Z",
   "secrets_incidents": [
     {
       "at": "2026-12-30",

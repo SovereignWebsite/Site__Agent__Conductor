@@ -14,7 +14,7 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 | The four files that it makes | The hashes that security read. The program that makes the pages gives the same four again |
 | Security's yes, at its source | Its line of 31 December, 10:26 UTC, in SovereignWebsite/Site__Agent__Security, site/factory/dinis-cruz/cl-1/semgrep/now.md |
 | The checks of Site__Skills, in a throwaway copy with the release | All pass, accessibility included. One warning: github.com/signup answers 403 to our check of links |
-| Push from this session | Site__Skills and Issues__Skills: yes. AgileCell__Service__Skills: possible, not attached yet |
+| Push from this session | Site__Skills and Issues__Skills: yes. AgileCell__Service__Skills: attached since the licence |
 
 ## Each open thing, and where it stands
 
@@ -36,9 +36,9 @@ The hand-over: [../../cl-1/skills/handover.md](../../cl-1/skills/handover.md). T
 
 ## Still missing before "taken over"
 
-1. **My licence,** from the licence agent, on the terms of cl-1.skills.conductor's. One sentence has to change with it: "in this cell's repositories, only account A pushes to dev".
+1. **My licence: there since 31 December, 17:57 UTC.** [licence/licence.json](licence/licence.json)
 2. **My key as a maintainer** in Issues__Skills rules/roles.json. Only cl-1.skills.conductor can add it, when it sees my licence. I push through the GitHub account riskmandate-agent.
-3. **AgileCell__Service__Skills:** attached with push, once the licence names it. Then cell.json, now.md and chronicle.md name the new lead.
+3. **AgileCell__Service__Skills:** attached with push, and my licence names it. My public key goes there first. Then cell.json, now.md and chronicle.md name the new lead.
 4. **Account A's word: there since 31 December, 13:57:49 UTC,** on issue 35. cl-1.skills.conductor publishes nothing on Site__Skills any more. The release is mine now.
 5. **The join prompt** for other accounts: cl-1.skills.conductor has nothing against it that I keep it. It covers RiskMandate too, so cl-2.rm.conductor should agree. cl-1.maestro hands it over.
 6. **Places that still name account A as the keeper,** for my first change after the key is in: Issues__Skills README.md, rules/README.md and setup/labels.json.

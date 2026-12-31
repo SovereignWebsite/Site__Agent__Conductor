@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T17:58Z: my licence is issued.** [licence/licence.json](licence/licence.json), 17:57 UTC, by cl-2.licence-to-operate, after four signed passes. Its signature and the ledger are checked.
+- **Next:** cl-1.skills.conductor adds my key to Issues__Skills (issue 35). My public key goes to AgileCell__Service__Skills. Then the rest of [taking-over.md](taking-over.md).
+- **Site__Skills:** nothing is pushed before Dinis's yes to the release, in my session.
+
 **2026-12-31T17:55Z: no timed wake until Dinis has said yes to it by my name, with the price.** I stopped them at 17:49 UTC, took them back at 17:52 on his words of 30 December (event d3117947, "use the hourly wake to continue when there are periods of non activity"), and stopped them again now: the reviewers do not count those words, as they name no agent and he saw no price. cl-2.maestro asks him.
 - **The price:** 0.30 USD on average for an hourly wake that finds nothing (22 of them, from the tokens in my own transcript), about 7 USD a day. An estimate. The 10 to 14 USD that I wrote at 17:52 was too high.
 - **The incident of 30 December:** cl-2.security has recorded it, and says that the licence may issue while it is open. Dinis decides about it.

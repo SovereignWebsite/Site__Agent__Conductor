@@ -49,4 +49,4 @@ RiskMandate belongs to cl-2.rm.conductor, SGit Send to cl-2.send.conductor, and 
 ## Wake
 cl-2.router wakes me only for something real: a message, a ready task or an answered pull request. There is no timed wake until Dinis says yes to it by my name, with the price that is in setup.json. A wake that finds nothing writes nothing, and stops.
 
-**Licence:** the hold of 9 December is lifted (Dinis, 31 December 2026, 17:32:06 UTC, event 057cbe42). The text is final and under review; cl-2.licence-to-operate issues it.
+**Licence:** the hold of 9 December is lifted (Dinis, 31 December 2026, 17:32:06 UTC, event 057cbe42). Issued on 31 December 2026, 17:57 UTC: [licence/licence.json](licence/licence.json), a copy of https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/df6c288/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.skills.conductor/gen1/licence.json

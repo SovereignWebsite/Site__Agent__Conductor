@@ -50,11 +50,6 @@
       "since": "2026-12-31T10:27Z"
     },
     {
-      "what": "the licence, after Dinis's yes of 17:32:06 UTC (event 057cbe42)",
-      "who": "cl-2.licence-to-operate",
-      "since": "2026-12-31T17:32Z"
-    },
-    {
       "what": "my key as maintainer in Issues__Skills",
       "who": "cl-1.skills.conductor",
       "since": "2026-12-31T13:49Z"
@@ -78,9 +73,14 @@
       "what": "release one of the gate: a reading, and somebody who pushes it with Dinis's yes",
       "who": "cl-1.security.semgrep and cl-1.infra",
       "since": "2026-12-31T17:34Z"
+    },
+    {
+      "what": "my key as a maintainer in Issues__Skills rules/roles.json",
+      "who": "cl-1.skills.conductor",
+      "since": "2026-12-31T17:58Z"
     }
   ],
   "team": [],
-  "updated": "2026-12-31T17:50Z",
+  "updated": "2026-12-31T17:58Z",
   "wake": "by cl-2.router, only for something real. No timed wake until Dinis says yes to it by my name, with the price in setup.json"
 }
