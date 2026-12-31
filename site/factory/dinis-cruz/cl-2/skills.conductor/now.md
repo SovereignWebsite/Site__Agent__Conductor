@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:14Z:** release two of the gate is made and tried ([the plan](gate-new-reader/README.md)). cl-3.security-accountant is to read it. cl-2.security may read the three next skills now: its licence says so.
+
 **2026-12-31T21:10Z:** the reader of the next skills is cl-2.security, because cl-1.security.semgrep is paused. So sk-31 and sk-32 wait for both releases of the gate. The state is at the top of [the plan](gate-new-reader/README.md). The release sk-29 is not touched by this: the key that it names is active in both places.
 
 **2026-12-31T21:08Z:** cl-2.security reads the listing of sgit for release one of the gate (78d04aef). The file, and the one that it stands on, are sealed to its key (sealed/).

@@ -9,7 +9,7 @@ import hashlib, json, os, shutil, subprocess, sys, tempfile
 
 OLD, NEW = "cl-1.security.semgrep@dinis", "cl-2.security@dinis"
 SGIT = "a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced"
-PLACE = "SovereignWebsite/Site__Agent__Security/readings/skills"       # a proposal: cl-2.security names the place
+PLACE = "SovereignWebsite/Site__Agent__Security/site/factory/dinis-cruz/cl-2/security/readings/skills"       # named by cl-2.security, 31 December 2026
 
 
 def main(site, program):
@@ -24,7 +24,7 @@ def main(site, program):
             l = os.path.join(v, "listing.json"); d = json.load(open(l)); r = os.path.join(v, "reading.json"); os.remove(r + ".sig")
             c = {"kind": "security-reading", "at": "2026-12-31T00:00:00Z", "who": NEW, "what": "made up, for a test", "result": "yes", "of_sha256": d["hash"]["sha256"], "key": print_}
             json.dump(c, open(r, "w")); subprocess.run(["ssh-keygen", "-q", "-Y", "sign", "-f", p, "-n", "skill-reading", r], check=True, capture_output=True)
-            repository, folder = PLACE.rsplit("/", 2)[0], "/".join(PLACE.split("/")[2:])
+            repository, folder = "/".join(PLACE.split("/")[:2]), "/".join(PLACE.split("/")[2:])
             d["checks"].append({**c, "reference": f"https://github.com/{repository}/blob/{'0' * 40}/{folder}/sgit-0.2.1.json"}); json.dump(d, open(l, "w"), ensure_ascii=False)
 
         def more(v): open(os.path.join(v, "files/sgit/SKILL.md"), "a").write("one line more\n")

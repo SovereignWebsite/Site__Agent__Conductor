@@ -1,0 +1,67 @@
+diff --git a/.github/ci/skills-gate.sh b/.github/ci/skills-gate.sh
+index 70e2264..16e8aac 100644
+--- a/.github/ci/skills-gate.sh
++++ b/.github/ci/skills-gate.sh
+@@ -11,7 +11,7 @@ stop() { echo "::error::skills: $1"; exit 1; }
+ # its hash, and the program checks that. A new version of either is a new hash here, read by security.
+ sha256sum --check --quiet --strict <<'HASHES' || stop "skill_check.py or readers.json is not the reviewed one"
+ 4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317  .github/ci/skill_check.py
+-55d5512f5b77cb93da1e4f9081b64d8cdc60c84d29ee5345b9b9f0f654220617  .github/ci/skills-keys/readers.json
++236e67b61068aab68568c8a7f884fb6d0bf40c2aa53db7fa01a06ab8fb65e73c  .github/ci/skills-keys/readers.json
+ HASHES
+ # A skill, or a package that could hold one, anywhere else on the site would not be checked, so it stops the run. A ZIP can
+ # hide behind a picture, so each file is opened, whatever its name.
+diff --git a/.github/ci/skills-keys/cl-2.security.json b/.github/ci/skills-keys/cl-2.security.json
+new file mode 100644
+index 0000000..eac28eb
+--- /dev/null
++++ b/.github/ci/skills-keys/cl-2.security.json
+@@ -0,0 +1,17 @@
++{
++  "agent": "cl-2.security@dinis",
++  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
++  "status": "active",
++  "fingerprint": "sha256:ff1d3888f16bb119",
++  "signing_fingerprint": "sha256:5798d1480b1c5de3",
++  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBE9h/oADudSPJv88FrTudngu/sls4oiEinPFZer7FMLrBDoNgjen+HmmeKKnHMLExIj/jWs5TrRsdNz7qxQPVso=",
++  "bundle": {
++    "v": 1,
++    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzqCVtSi6v86I1J1agHX6\nm499E0UZ4bJifrTQb5oU+43Cn0Q+c0xcj2EfJgbYBRiFfGTq3LyRMYb+VU6bIKa2\n2d+4of/1ZWD46oV/77Rsymm6IBD3T8mTEfDyDSpB/Lwx6CbrTI+9wvPtmtSvOHTq\nBhZRVEMf5bQlT+Y2Gf1XpythdJ3w3CCy+P6wLxE/veWfs/jjg+euZw+AxOakylZo\nG9BHDeFbOGAFFLrisp6BVoNaXeWUqQUM35JeXdy297O0FvnUSZ8NTFLX5X3ymaPR\nq4cTITTmSRWrIzB3/I5df9le1t4PPDoXUBXNlw6njvfPKRxeQnyX7PniuIrz0jcg\nzF6yn33kCqM05cyUbzx7jbLN/rHKaLgfNyIZsOdCA5ROVoGevO5Dn87eCuaxL2oe\nuVDMFG66H7qnMaht7QreuHquk8zVXEw6jwPQeg++NSX5imFVHv3g3zJT34fo/+Bc\n01HBBEOPT4c8bqtbam1i/FtnjkpcYcdNJd01Rm0/rAiClyoyFGrJUq8paE7aa7y9\nQyYUVeDRPbgUnrUni34bgYGvTKdHyt1pWbQrhEBM1L/XShKwvfrtdnALQTF7cVQh\nJcDYK+QJlXDOBRlfvjO7kMywVHm/hUrF++v8/XuHLUEF0C2IwbkvWplq9HgzE2rG\nZu54yLemOP3HOm1yU6dRxL0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
++    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAET2H+gAO51I8m/zwWtO52eC7+yWzi\niISKc8Vl6vsUwusEOg2CN6f4eaZ4oqccwsTEiP+NazlOtGx03PurFA9Wyg==\n-----END PUBLIC KEY-----\n",
++    "label": "cl-2-security-sovereignwebsite",
++    "fingerprint": "sha256:ff1d3888f16bb119",
++    "signing_fingerprint": "sha256:5798d1480b1c5de3"
++  },
++  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
++}
+diff --git a/.github/ci/skills-keys/readers.json b/.github/ci/skills-keys/readers.json
+index 00a1417..7a20c86 100644
+--- a/.github/ci/skills-keys/readers.json
++++ b/.github/ci/skills-keys/readers.json
+@@ -2,13 +2,24 @@
+   "v": 1,
+   "readers": [
+     {
+-      "agent": "cl-1.security.semgrep@dinis",
++      "agent": "cl-2.security@dinis",
+       "state": "current",
++      "key": "cl-2.security.json",
++      "key_sha256": "94ac2eef15829a62b153449fd15fa33966f8cc48ce2a89b7fd8d684d085da32a",
++      "label": "skill-reading",
++      "readings": "SovereignWebsite/Site__Agent__Security/site/factory/dinis-cruz/cl-2/security/readings/skills",
++      "only": null
++    },
++    {
++      "agent": "cl-1.security.semgrep@dinis",
++      "state": "past",
+       "key": "cl-1.security.semgrep.json",
+       "key_sha256": "b3823fb7d0e4c2fbb978668d8e1c9d93862d1036deca45f8b2fd2592a1ee28c4",
+       "label": "semgrep-attestation",
+       "readings": "SovereignWebsite/Site__Platform__Semgrep/case-studies/skills",
+-      "only": null
++      "only": [
++        "a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced"
++      ]
+     }
+   ]
+ }

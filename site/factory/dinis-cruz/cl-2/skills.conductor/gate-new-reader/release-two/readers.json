@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "readers": [
+    {
+      "agent": "cl-2.security@dinis",
+      "state": "current",
+      "key": "cl-2.security.json",
+      "key_sha256": "94ac2eef15829a62b153449fd15fa33966f8cc48ce2a89b7fd8d684d085da32a",
+      "label": "skill-reading",
+      "readings": "SovereignWebsite/Site__Agent__Security/site/factory/dinis-cruz/cl-2/security/readings/skills",
+      "only": null
+    },
+    {
+      "agent": "cl-1.security.semgrep@dinis",
+      "state": "past",
+      "key": "cl-1.security.semgrep.json",
+      "key_sha256": "b3823fb7d0e4c2fbb978668d8e1c9d93862d1036deca45f8b2fd2592a1ee28c4",
+      "label": "semgrep-attestation",
+      "readings": "SovereignWebsite/Site__Platform__Semgrep/case-studies/skills",
+      "only": [
+        "a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced"
+      ]
+    }
+  ]
+}
