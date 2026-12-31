@@ -4,6 +4,21 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:19Z
+- **Tried hard to lose something on send-274-panel-2 32fa17b46** (browsers/lose.mjs, twins from v0.2.73, a made-up server):
+
+| Tried | What came of it |
+|---|---|
+| Two new tabs and an old one send in the same moment, and one after another | All of it is there, each once |
+| "Forget it here" in the new one, and an old tab writes after it | It stays away |
+| "Forget it here" in the old tab | **It is there again in the new one.** The new version cannot tell this from an old tab that could not open the list |
+| A key ends while Messages is open | All is there |
+| The storage is full | What was there stays. **A new message is sent and shown, and gone after the next load, and nothing says so.** v0.2.73 does the same |
+| Back to v0.2.73 | **The history is not shown.** The page says "Tell Made-up Reader what you saw", as to somebody new |
+| And forward again | All is there, also what was written on v0.2.73 in between |
+
+- **Still open there:** the two faults of work/0007.
+
 ## 2026-12-31T12:16Z
 - **send-274-panel-2 32fa17b46,** the repair of cl-1.send.dev, on twins from v0.2.73. **The two faults of this morning are gone:** an old tab empties nothing, and a history opened with a key that ends is moved at once.
 - **Two new faults, both in the joining of the old list and the new:**

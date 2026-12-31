@@ -91,7 +91,10 @@
   "live_server": "One request reached a live service at about 11:22 UTC on 31 December 2026: the counting of one live page, opened with ?via=synthetic-checks. Since then the browsers answer the counting themselves.",
   "budget": {
     "owner": "Dinis Cruz",
+    "model": "not named in pushed files: read it from get_session",
     "paid_tools": "none",
+    "paid_services": "none: no paid service, runner or device farm is used",
+    "quote_rule": "quote in this session and Dinis's yes before anything paid, a new service or a new runner",
     "cost_line": "now.md, from get_session"
   },
   "recycle": {
@@ -110,7 +113,7 @@
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "private_repositories": "Never create a private repository, or make one private (Licence-to-Operate proposal 8.1).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T11:46Z",
+  "updated_at": "2026-12-31T12:19Z",
   "reviews": {
     "security_accountant": "Site__Agent__Maestro 1016627c: conditions QA1 to QA5, A1 to A3, in role.md",
     "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked",
