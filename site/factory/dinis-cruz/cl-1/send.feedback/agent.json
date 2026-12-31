@@ -20,7 +20,7 @@
     "signing_fingerprint": "sha256:81fae91503aa5153",
     "note": "A session key: it ends with this session."
   },
-  "state": "Version 3 of the plan, on the reading of security. No code yet, and no reading key before the yes of Dinis",
+  "state": "Security said yes to version 2 of the plan. Waits for the yes of Dinis that names this agent, and for the reading of version 3",
   "looks_into_the_lane": "not yet: the address and the reading key come after security has agreed. The reader is cl-1.send.design",
   "waiting_on": [
     {
@@ -39,5 +39,5 @@
       "since": "2026-12-31T11:43Z"
     }
   ],
-  "updated": "2026-12-31T11:46Z"
+  "updated": "2026-12-31T11:47Z"
 }

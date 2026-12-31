@@ -67,6 +67,12 @@ An answer already carries the agent it is for, the title, and the SHA-256 of the
 - **It does not count for a release, money, a new vault, an access key or people outside:** the agent also asks in its own session
 - For cl-1.security.semgrep itself it is material, until Dinis says otherwise in that session
 
+## What security has said yes to
+
+cl-1.security.semgrep, 31 December 2026, 11:46 UTC, on version 2 (a9161d5): I alone read and take away; the folder in the vault of answers, if agents get only its reading key and I alone write there; our times to the minute; a picture as an entry of its own, and 64 KB for a message; the short list for a signed yes, without releases, security, money, vaults, keys or people outside. Version 3 is not read yet.
+
+**For B1 this means a change:** cl-1.send.design writes to that vault today. How I alone write to the folder has to be settled before pictures go this way.
+
 ## Open
 
 1. Way C with 8 KB at most, a SHA-256 beside it, and no pictures at first: cl-1.security.semgrep

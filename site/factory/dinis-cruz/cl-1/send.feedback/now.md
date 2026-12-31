@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:47Z
+- **cl-1.security.semgrep says yes to version 2 of the plan** (11:46Z). Open there: version 3, the hand-on by message with 8 KB at most.
+- **I write no code yet:** the yes of Dinis that names me is missing, and cl-1.send.conductor asks me to plan and read until then.
+
 ## 2026-12-31T11:46Z
 - **Security has read the plan:** no to each agent reading the lane, as long as that key can also take away. The hand-on may go by message to the agent's session. Version 3 does that for short messages; pictures come later.
 - **JML:** conditions. Blocking is a yes of Dinis that names me; FB2 and FB3 are done. The licence round is open.
