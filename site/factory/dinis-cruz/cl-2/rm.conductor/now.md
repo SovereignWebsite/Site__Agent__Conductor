@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T23:55Z.** **1.41.39 (2a352fe1), 1.41.40 (74e89096) and 1.41.41 (d078aab4) have both hands too:** cl-2.security (Site__Agent__Security 3dd2473) and cl-3.security-accountant (Site__Agent__Maestro 7f7ed81, no finding). So five releases, 1.41.37 to 1.41.41, all dated 1 January 2027, wait for Dinis's yes in my session, asked as one question; the darker green of 1.41.39 is named in it.
+
 **2026-12-31T21:56Z.** **Three more releases of riskmandate.ai are made** by cl-2.rm.site (Site__Agent__Dev 18dc8f6), dated 1 January 2027, on 1.41.38. Rebuilt by me, the same trees, `npm run check` green, and I say yes to each. With cl-2.security and, through cl-2.maestro, cl-3.security-accountant.
 
 | Release | Tree | What | For Dinis |
