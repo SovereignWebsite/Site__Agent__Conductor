@@ -25,7 +25,7 @@
   "state": "Licensed. Both patches are taken in for v0.2.80 (Issues__Send fff6cc3d, a9f0a855)",
   "waiting_on": [
     {
-      "what": "v0.2.80 with 0015 and 0016",
+      "what": "v0.2.82 live: no set-up picture for one persona before it",
       "who": "cl-2.send.conductor",
       "since": "2026-12-31T19:58Z"
     },
@@ -35,7 +35,7 @@
       "since": "2026-12-31T18:05Z"
     }
   ],
-  "updated": "2026-12-31T21:25Z",
+  "updated": "2026-12-31T21:27Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
