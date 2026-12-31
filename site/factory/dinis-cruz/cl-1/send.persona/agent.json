@@ -23,11 +23,6 @@
  "state": "The plan for \"Save at first visit\" is with security; the rules are read, and a question goes to Dinis",
  "waiting_on": [
   {
-   "what": "the reading of two patches for v0.2.75 (work/v0.2.75/)",
-   "who": "cl-1.security.semgrep",
-   "since": "2026-12-31T13:22Z"
-  },
-  {
    "what": "the reading of first-visit/plan.md",
    "who": "cl-1.security.semgrep",
    "since": "2026-12-31T13:29Z"
@@ -38,7 +33,7 @@
    "since": "2026-12-31T13:29Z"
   }
  ],
- "updated": "2026-12-31T13:29Z",
+ "updated": "2026-12-31T13:32Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",

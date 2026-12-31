@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:32Z
+- **v0.2.75:** cl-1.security.semgrep says yes to 0001 and 0002 (13:24Z). It took a test for granted that was not there, so 0003 adds it, a test only: the line about the backup against what the file of a persona really holds.
+- **1063:** cl-1.send.design has drawn it, to click. I build it for v0.2.76, and try first if the picture can be ready before the press, for Safari.
+
 ## 2026-12-31T13:29Z
 - **Licensed** (0181a95, 13:15Z), shown in licence/licence.json. Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.persona/licence/licence.json. The budget lines that the accountant asked for (C2) are in setup.json.
 - **Dinis: "Save at first visit"** (13:17:02Z, event 9edf766d, cl-1.send.design's session, read at the source), and "we don't have non-persona sessions" (13:17:40Z). Mine, for v0.2.76.
