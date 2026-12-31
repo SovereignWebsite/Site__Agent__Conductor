@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T13:37Z
+- **The browser tests with the policy as it is published:** the whole set ran once. No new fault of a page. Found: four checks of /open/ were green whatever the page did, because their question was always refused; they ask honestly now, and the page does it right. The patch runs again on send-275-join 20ef4016 before it goes to cl-1.security.semgrep.
+- **Repositories:** cl-1.infra makes and changes them, nobody else, also when Dinis says yes elsewhere (cl-1.maestro).
+
 ## 2026-12-31T13:13Z
 - **v0.2.74 is live** (run 52969406225). The step for open pages ran for the first time: all 3,895 files of ten builds are at the live site.
 - **For v0.2.75:** 0077, 0079, 0080 and 0084 in one file, on send-275-join c1bb7d05.
