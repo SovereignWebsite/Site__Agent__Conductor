@@ -1,10 +1,12 @@
 # The trial round: one made-up message, a receipt, an answer
 
+**Done on 31 December 2026 with both agents.** Both messages opened, both receipts hold, and both answers opened in the made-up browser.
+
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T14:33Z. Step 1 of [the plan](../../plan/switch-on.md), for cl-1.send.conductor and cl-1.send.issues. **Everything in it is made up:** the browser, its keys and the words. No server is asked, and nothing of Dinis is in it.
 
 **cl-1.security.semgrep read lane-agent.mjs and said yes (14:34 UTC), on three conditions.** They matter because the program opens your private key in memory while it loads code:
 1. Run this file as it is, and no edited copy. SHA-256: `2cf59c2e74f532970099ba76ce063d782cafbea1b96e3900d0aafed8a65283bb`
-2. `SITE` is a clean checkout of the site at the tag v0.2.75 (8c6adc5a), and `SEND_API` a clean one of its API. The commands below check both
+2. `SITE` is a clean checkout of the site at the tag v0.2.75 (8c6adc5a; security read 92e59fc3, the branch it was made from, and outside www/ every file is the same), and `SEND_API` a clean one of its API. The commands below check the site. For the API, cl-1.send.issues compared its v0.1.3 with tools/api-manifest.json of the site: 48 files, all right
 3. `--pinned` is pinned.json of this folder, as it was committed at 6c4a8c75
 
 From the root of Site__Agent__Conductor, with your own name for NAME. **First:**

@@ -1,8 +1,8 @@
 diff --git a/tests/test_to.mjs b/tests/test_to.mjs
-index 7ee1f7a71..9b349e5d8 100644
+index 7ee1f7a71..b594b7881 100644
 --- a/tests/test_to.mjs
 +++ b/tests/test_to.mjs
-@@ -100,6 +100,42 @@ test('a step that is not ours, broken, or from more than an hour ago shows no ba
+@@ -100,6 +100,46 @@ test('a step that is not ours, broken, or from more than an hour ago shows no ba
      for (const bad of [{ step: 'file/9' }, { step: '__proto__' }, { step: '<b>x</b>' }, { step: 'file/1', at: Date.now() - 3_700_000 }, { step: 'file/1', at: Date.now() + 9e6 }, { step: 'file/1', at: 'x' }]) { await page.evaluate(([k, b]) => localStorage.setItem(k, JSON.stringify({ at: Date.now(), ...b })), [KEY, bad]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), JSON.stringify(bad)) }
      for (const raw of ['{broken', '[]', 'null', '7']) { await page.evaluate(([k, b]) => localStorage.setItem(k, b), [KEY, raw]); await go(page, '/feedback/'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-review'), raw) } assert.deepEqual(v.faults, [])
  })
@@ -36,6 +36,10 @@ index 7ee1f7a71..9b349e5d8 100644
 +test('without a mouse, as on a phone, the next step opens a tab in front, as before: one that moved behind Messages would go unseen', async () => {
 +    const { v, tab, w, next, pages } = await walked(), stood = tab.url(); await w.evaluate(() => { const m = window.matchMedia.bind(window); window.matchMedia = q => /pointer/.test(q) ? { matches: false } : m(q) }); const came = v.context.waitForEvent('page', { timeout: WAIT }); await next(); await (await came).waitForURL('**/secret/share/', { timeout: WAIT }); assert.equal(tab.url(), stood); assert.equal(pages(), 3); await v.context.close()
 +})
++test('the pages that ask before they are left only ask: step-tab.mjs sends itself a made-up beforeunload to learn it, so a listener that did more would do it then. A new one is read first, and then named here (cl-1.security.semgrep)', async () => {
++    const all = (await readdir(path.join(M.ROOT, 'website'), { recursive: true })).filter(f => /\.(js|mjs|html)$/.test(f)), who = []; for (const f of all) if ((await readFile(path.join(M.ROOT, 'website', f), 'utf8')).includes('beforeunload')) who.push(f.replaceAll(path.sep, '/'))
++    assert.deepEqual(who.sort(), ['assets/app/open-file.js', 'assets/app/ui.js', 'assets/feedback/step-tab.mjs', 'assets/secret/secret.mjs', 'assets/tools/key-pair.mjs'])
++})
 +test('what comes over the channel is an id from our own list and nothing else: an address, another step or another tab moves nothing', async () => {
 +    const { v, tab, w } = await walked(), stood = tab.url(); const got = await w.evaluate(async () => {
 +        const line = new BroadcastChannel('send.sgit.ai.review'), heard = []; line.onmessage = e => heard.push(e.data); const ask = async (go, more = {}) => { line.postMessage({ ask: go, step: 'password/2' }); await new Promise(ok => setTimeout(ok, 200)); const id = heard.at(-1)?.id; line.postMessage({ go, id, ...more }); await new Promise(ok => setTimeout(ok, 200)) }
@@ -57,21 +61,18 @@ index 3ababb7e2..1a9cecba8 100644
  })
  addEventListener('storage', draw); addEventListener('pageshow', draw); draw()
 diff --git a/website/assets/feedback/button.mjs b/website/assets/feedback/button.mjs
-index 814e2022f..c4b0b3ce9 100644
+index 814e2022f..ac48e2660 100644
 --- a/website/assets/feedback/button.mjs
 +++ b/website/assets/feedback/button.mjs
-@@ -16,8 +16,10 @@ const FRAME = '/feedback/', here = '?on=' + encodeURIComponent(location.pathname
+@@ -14,6 +14,8 @@ const STEP = /^[a-z][a-z0-9-]{0,30}\/([1-9]\d?)$/, HOUR = 3_600_000
+ const says = () => { try { const { step, at } = JSON.parse(localStorage.getItem('send.sgit.ai.review')) ?? {}, n = typeof step === 'string' && at <= Date.now() + 60_000 && at > Date.now() - HOUR && STEP.exec(step)?.[1]; return n ? `Review, step ${n}: open Messages` : 'Messages' } catch { return 'Messages' } }
+ const FRAME = '/feedback/', here = '?on=' + encodeURIComponent(location.pathname), root = document.documentElement
  if (location.pathname !== FRAME && window.top === window && !document.getElementById('fb-button')) {
++    /** While a review is on, this tab can be the one that it goes on in (step-tab.mjs). */
++    let on = false; const led = () => { if (on || says() === 'Messages') return; on = true; import('./step-tab.mjs').then(m => m.stay(), () => { on = false }) }; led(); addEventListener('storage', led)
      const rule = document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content, can = !rule || /frame-src[^;]*\/feedback\/(?=[\s;]|$)/.test(rule)
      const make = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside); return e }
-+    /** While a review is on, this tab can be the one that it goes on in (step-tab.mjs). */
-+    let on = false; const led = () => { if (on || says() === 'Messages') return; on = true; import('./step-tab.mjs').then(m => m.stay(), () => { on = false }) }; led()
      await new Promise(ok => document.head.append(make('link', { rel: 'stylesheet', href: '/assets/feedback/drawer.css', onload: ok, onerror: ok })))          // only here: nobody else waits for its styles
--    const open = make('a', { id: 'fb-button', className: 'fb-button', href: FRAME + here, rel: 'noreferrer', textContent: says() }); document.body.append(open); addEventListener('storage', () => { open.textContent = says() })
-+    const open = make('a', { id: 'fb-button', className: 'fb-button', href: FRAME + here, rel: 'noreferrer', textContent: says() }); document.body.append(open); addEventListener('storage', () => { open.textContent = says(); led() })
-     // on a phone the button goes while one reads on, and comes back with the way up: it lies over what the page shows (#1046)
-     let top = scrollY; addEventListener('scroll', () => { const y = Math.max(0, scrollY); if (Math.abs(y - top) < 8) return; open.classList.toggle('fb-away', y > top); top = y }, { passive: true })
-     if (can) {
 diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
 index ea1417dc9..c7507aa69 100644
 --- a/website/assets/feedback/page.mjs

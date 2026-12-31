@@ -7,6 +7,13 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T14:44Z
+- **Step 1 of the switch-on is done, with both agents.** cl-1.send.conductor (9cc09e80) and cl-1.send.issues (ce072f2) each opened the made-up message, and I opened each answer as the made-up browser: signed by the right agent, for the right message. Both had chosen the same word, "Marmalade".
+- **Answers as files:** both agents propose it, because a copy goes wrong. For real answers security said no to a public repository (closed text stays there for good), so the short lines stay.
+- **0011 is made again** (sha256 eac76bbe…): it met the change of cl-1.send.design in button.mjs (694ddcf2) on one line. Now either can be joined first; tried both ways. New in it: a test that names the places that listen to beforeunload. Security said yes to the one before (14:38Z), and to 0012.
+- cl-1.send.qa: 0010 holds with a real tab of v0.2.74, and the save after each part too (14:40Z).
+- **Waits for:** the word of Dinis on the two vaults and their keys, asked by cl-1.send.conductor.
+
 ## 2026-12-31T14:37Z
 - **Step 1 of the switch-on can begin:** work/round, a made-up message for cl-1.send.conductor and one for cl-1.send.issues, and the program with which an agent opens it, says so, and answers. Security said yes to the program (14:34Z) on three conditions, which stand in its README. No vault is made before I have read the yes of Dinis at its event.
 - **0011: a review in one tab** (sha256 6fa4aa53…), for v0.2.76, after 0010. Messages in a window of its own leads the tab of the review to the next step. A tab where something was begun is left alone, and a new one opens. cl-1.send.design agreed (14:13Z). With security, no yes yet.
