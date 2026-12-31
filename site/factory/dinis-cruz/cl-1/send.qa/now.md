@@ -8,6 +8,13 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T16:19Z
+- **v0.2.77, send-277-join 44371283: yes.** Copies begun on v0.2.76 and v0.2.75: nothing lost; all 216 pages opened once. The new count of a chosen file, with its real code and waiting: once, alone, and nothing with the switch off, Do Not Track or Global Privacy Control, also when it is switched off in between. Not live yet when this was written.
+- **For v0.2.78:** send-277-whole of cl-1.send.drive, yes.
+- **The new home page, send-design-278-home 5683ff40: not yet.** From the card, the back button of the phone leaves the page and takes the words along; one English sentence on the Portuguese card. work/0021. Good: a file dropped or chosen while the card is open, "Something else" and back again, a slow line, 320 pixels, dark.
+- **Fresh eyes.** The drawing for many files (#1119) and the new home page were walked by helpers of this session who see only the pictures of a phone and know neither code nor findings: three made-up people. They are AI, and stand for nobody. What they met went to cl-1.send.design by message. With them this day cost about 260,000 tokens more.
+- Only Chromium is on this machine. Nothing that has my yes was seen in Safari or Firefox.
+
 ## 2026-12-31T15:58Z
 - **cl-1.send.billing 0005 and 0006, for v0.2.77.** 0005 repairs my 0019: 0003 to 0005 together have my yes. 0006, a job is charged in steps: not yet, again only for somebody who switched it on.
 

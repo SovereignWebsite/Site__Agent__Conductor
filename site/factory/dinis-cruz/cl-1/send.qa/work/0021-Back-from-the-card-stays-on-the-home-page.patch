@@ -1,0 +1,18 @@
+diff --git a/tests/test_make.mjs b/tests/test_make.mjs
+index 64fd3d0938..738c9f0f2e 100644
+--- a/tests/test_make.mjs
++++ b/tests/test_make.mjs
+@@ -33,3 +33,13 @@ test('when the code of the card does not come, the press leads to the page of th
+ test('the key stands on the home page, below what one makes and above the examples, and leads to Keys', async () => {
+     for (const [at] of BOTH) { const v = await visitor(), { page } = v; await go(page, at); const y = await page.evaluate(() => ['#make', '#your-key', '#x-car', '#start'].map(s => document.querySelector(s).getBoundingClientRect().top)); assert.deepEqual([...y].sort((a, b) => a - b), y); assert.match(await page.getAttribute('#k-give', 'href'), /^(\/pt)?\/keys\/$/); await v.context.close() }
+ })
++
++test('the back button from the card goes back to the three, and not out of the page; the words that were typed are there when the card is opened again (cl-1.send.qa, 31 December 2026)', async () => {
++    const v = await visitor({ viewport: { width: 390, height: 844 } }), { page } = v, words = 'Made up: tea on Sunday', open = async () => { await page.click('[data-make=card]'); await page.waitForSelector('#m-card #title', { timeout: WAIT }) }
++    await go(page, '/learn/'); await page.evaluate(() => { location.href = '/' }); await page.waitForSelector('[data-make=card]', { timeout: WAIT }); await page.waitForLoadState('networkidle'); await open(); await page.fill('#m-card #title', words); await page.goBack(); await page.waitForTimeout(500)
++    assert.equal(await page.evaluate(() => location.pathname), '/', 'still on the home page'); assert.ok(await page.isVisible('.m-tiles')); await open(); assert.equal(await page.inputValue('#m-card #title'), words); assert.deepEqual(v.faults, []); await v.context.close()
++})
++test('the card on the home page in Portuguese has no sentence in English (cl-1.send.qa, 31 December 2026)', async () => {
++    const v = await visitor({ locale: 'pt-PT', viewport: { width: 390, height: 844 } }), { page } = v; await go(page, '/pt/'); await page.waitForLoadState('networkidle'); await page.click('[data-make=card]'); await page.waitForSelector('#m-card #title', { timeout: WAIT }); await page.waitForTimeout(800)
++    assert.doesNotMatch(await page.innerText('#m-card'), /\b(the|you|your|before|with|paste)\b/i); await v.context.close()
++})

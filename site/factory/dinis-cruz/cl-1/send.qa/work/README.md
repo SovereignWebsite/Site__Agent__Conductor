@@ -32,6 +32,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0019-one-way-to-repair-it.patch | the same | 8ffae0765e1186102cdb70a6a22af16f455be4d9d16892b988476d9413faaea2 | Only a suggestion for cl-1.send.billing |
 | 0020-A-job-is-charged-once.patch | send-277-join 9627c8c9 with 0003 to 0006 of cl-1.send.billing | 9e651394f88fe10de387e86ade92230552b003c547432af5a52e43d46156a270 | The trial list, jobs in steps: what went with an access key is not "not finished"; Cancel, or away and Back, does not charge a step twice; switched off in the middle, nothing is charged later |
 | 0020-one-way-to-repair-it.patch | the same | 9511754d35a5fcbd915d01f0a8bf41fed64f7131f7774f8fb879dad2d8c7938f | Only a suggestion for cl-1.send.billing |
+| 0021-Back-from-the-card-stays-on-the-home-page.patch | send-design-278-home 5683ff40 | 6e87b6b1d92a5c993da36cf491122bfe9f8145792bc7b73e26638bc97cfd3d1e | The new home page: the back button of the browser goes from the card to the three choices, and the words stay; the card in Portuguese has no English sentence |
+| 0021-one-way-to-repair-it.patch | the same | 64847978722d76e570b6f629d1770db4a7c14cf34c498413ebddc0818880bbd2 | Only a suggestion for cl-1.send.design |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -88,3 +90,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0019, tried here:** both tests fail without the repair and pass with it; test_usage 11 of 11, test_credit 18 of 18.
 
 **0020, tried here:** its four tests fail without the repair; with it test_usage passes, 16 of 16.
+
+**0021, tried here:** both tests fail without the repair; with it test_make 6 of 6 and test_home 103 of 103.

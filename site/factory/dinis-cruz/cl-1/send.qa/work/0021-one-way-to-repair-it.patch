@@ -1,0 +1,28 @@
+diff --git a/website/assets/app/home-examples.js b/website/assets/app/home-examples.js
+index 5f05fb79c3..04c84bcb5a 100644
+--- a/website/assets/app/home-examples.js
++++ b/website/assets/app/home-examples.js
+@@ -33,10 +33,11 @@ function swipe(at, go) {
+     const load = () => maker ??= Promise.all([look('/assets/tools/tools.css'), look('/assets/tools/cards.css')]).then(() => import('../tools/cards.mjs')).then(() => { $('title').parentElement.before($('events')); place.querySelector('[data-tool]').hidden = false })
+     function turn(on) { place.hidden = !on; tiles.hidden = on }
+     card.addEventListener('click', async e => {
+-        if (!plain(e)) return; e.preventDefault(); turn(true); $('m-card-h').focus({ preventScroll: true }); $('make').scrollIntoView({ block: 'start' }); if (!maker) $('m-says').textContent = 'One moment.'
++        if (!plain(e)) return; e.preventDefault(); if (history.state?.make !== 'card') history.pushState({ make: 'card' }, ''); turn(true); $('m-card-h').focus({ preventScroll: true }); $('make').scrollIntoView({ block: 'start' }); if (!maker) $('m-says').textContent = 'One moment.'
+         try { await load(); $('m-says').textContent = '' } catch { location.href = card.href }
+     })
+-    $('m-back').addEventListener('click', () => { turn(false); card.focus({ preventScroll: true }) })
++    $('m-back').addEventListener('click', () => { if (history.state?.make === 'card') history.back(); else { turn(false); card.focus({ preventScroll: true }) } })
++    addEventListener('popstate', e => { const on = e.state?.make === 'card'; if (on && !place.hidden || !on && place.hidden) return; if (on) return card.click(); turn(false); card.focus({ preventScroll: true }) })          // the back button of a phone is how people leave a card: it goes back to the three, and not out of the page
+ }
+ 
+ // 1. The examples
+diff --git a/website/lang/pt/tools-cards.json b/website/lang/pt/tools-cards.json
+index 91d4033d8c..e63751070e 100644
+--- a/website/lang/pt/tools-cards.json
++++ b/website/lang/pt/tools-cards.json
+@@ -1,4 +1,5 @@
+ {
++ "If you copied the picture, paste it into the chat before you copy this line.": "Se copiaste a imagem, cola-a no chat antes de copiares esta frase.",
+  ", or choose it there on a phone. It needs no account. Then they can make a card, and send one back.": ", ou escolhe-a lá, num telemóvel. Não é preciso conta. Depois pode fazer um cartão, e enviar-te um de volta.",
+  "A line to send with it": "Uma linha para enviar com ele",
+  "At most 12 letters in a line, please.": "No máximo 12 letras por linha, por favor.",
