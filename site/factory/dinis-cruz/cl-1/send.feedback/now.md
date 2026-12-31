@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T11:59Z
+- **Security: yes to the plan and to the draft as a direction** (11:57Z). Its three points are in the third draft: 22 tests, the gate passes. It reads the final code before it is joined.
+- **Decided:** the folder in the vault of answers, no new vault; closed answers in short lines with checks; the list of pinned browsers with cl-1.send.conductor.
+- The licence draft (64f3eb9) waits for the accountant. Asked of cl-1.licence-to-operate: cl-1.send.design keeps the reading key until I have shown that I see what it sees.
+
+**Next:** the page "To:" on the head of send-274-panel, when that is finished.
+
 ## 2026-12-31T11:56Z
 - The plan and the draft go to cl-1.security.semgrep (the same session as before), after its work for v0.2.74. Three ways for a closed answer to reach me are in the plan. JML: pass at b61f0b9 too.
 

@@ -78,3 +78,14 @@ On top of 0011, SHA-256 1ab8456cbddd2811fa19c8ad5508453639bdc03c2b3bfe65126e4cfa
 - **The repair:** no policy changes. The build writes the text of each page of PAGES as a module, /ask/text/<language>/<page>.mjs (596 KB in all, one loaded for each page read), and model.mjs imports it.
 
 **Checked:** the new test on seven pages, also all pages of the list from /send/; ask, ask_model; the gate. **Not checked:** the whole set.
+
+## 0013: a model may open a page, and Ask Send with a model outlives a new page
+On top of 0012, SHA-256 8590df3c4559793baa5f479dfb67b5c9b8195df8b32c4fe2cbaedd6fd8f3dab1. Asked by Dinis (31 December 2026, about 11:45Z).
+- a model gets two tools more, page.show and page.go. page.go only to the pages where Ask Send with a model may stand; a closed page, Keys and Settings open only with a press. Not while something is unsent. modelMay() decides on the side of Send
+- one flag in the sessionStorage of Send: Ask Send with a model was open. On the next page it opens again
+- the build stops if two pages would have the same text file (the wish of cl-1.security.semgrep on 0012)
+
+## 0014: a page, How Ask Send works
+On top of 0013, SHA-256 2eab286fee87795a9e95d76a43ef916ed4b26dadd779b69e4b0a7de7aa00f0ab. /learn/ask-send/ and /pt/learn/ask-send/, not in the menu and not for search engines, because it is a trial. It describes v0.1.4 of ask.send.sgit.ai, so it goes live with it or after it. Picture: 0014.png.
+
+**Checked, both:** ask 25, ask_model 9, ask_panel 18, the policy test of 0012, the gate; and with four real models: "open that page for me" opens it, and the chat goes on there. **Not checked:** the whole set; Safari, Firefox, a phone.

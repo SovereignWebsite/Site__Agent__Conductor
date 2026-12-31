@@ -105,3 +105,12 @@ Patch 0005-v0.1.3-the-model-of-the-browser.patch, on a451a1a, tree 36c1937aa9912
 ## The trial with real models, 31 December 2026
 With the word of Dinis in this session, about 11:22Z: "note that you have here access to an OpenRouter key, so you can test the LLM and tools from here". The real pages in Chromium, four models, five questions each. The key was only in one header of the test program, never in the page or a file. trial-2026-12-31.json has the answers with 0012 in place.
 
+## v0.1.3 is live
+Since 31 December 2026, about 11:52Z, commit 26592015 (site/ as in f15ea3b), with the yes of Dinis at 11:41Z.
+
+## v0.1.4: chats, settings, tokens, pages (0006)
+Patch 0006-v0.1.4-chats-settings-pages.patch, on 26592015, tree aae88d753617871594e5c9343dc48978a999df43, SHA-256 b206cf12361ba5462dfab74c61389b8ea711c17a01357d2f54b5fa93249f45f4. Picture: 0006.png.
+- **chats** are kept in the localStorage of that address (history.mjs): go back to one, delete one or all, or switch keeping off. A chat goes on after a new page of Send
+- **settings:** the connection, the key (used, left, end), the model, the tokens and the cost of this chat, what the model may do, what is kept
+- **a model may open a page or show a place,** when Send offers those tools (0013)
+- **repairs:** the button "Open ..." under an answer did not work in v0.1.3, because the frame did not say that a person had pressed; and the next question now carries the tools of the one before, so that a model does not deny what it did

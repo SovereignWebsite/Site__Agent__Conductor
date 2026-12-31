@@ -6,6 +6,10 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T11:59Z
+- **v0.1.3 is live.** Dinis signed in at OpenRouter and used it: it works.
+- **v0.1.4 is ready** (work/ask-model/0006), with 0013 and 0014 for Send: chats that are kept and outlive a new page, settings with the connection, the key and the tokens, a model that opens a page, and a page that explains it all. With security.
+
 ## 2026-12-31T11:28Z
 - **A fault on the live site, found with real models:** on /send/ and four other app pages a model could not read our pages. Patch 0012 repairs it, with a test under the policy as published.
 - **v0.1.3 of Ask Send is ready** (work/ask-model/0005): the model of the browser itself beside OpenRouter. Both are with security; the release needs the yes of Dinis.
