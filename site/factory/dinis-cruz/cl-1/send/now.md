@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 18:25Z
+- **cl-1.send.qa after v0.2.79:** nobody lost anything, seven kept people. Its open tasks are on the issues already (cl-2.send.pm). Asked for one last word on send-522-access-2 9a7cba408.
+- **release/:** the script of the releases, for every account.
+- **1116 and 1121 are not live yet:** 1116 is in 0016 of cl-1.send.persona (v0.2.81), 1121 is in send-278-check (v0.2.80).
+- The old lane: cl-1.send.design is asked if its look every ten minutes still runs.
+- Issue 1186: one line that joins the price page and the credit page.
+
 ## 2026-12-31 18:19Z
 - **v0.2.79 is live,** deploy 53014752536 with verify-live green, tag exists; 14 pages looked at in English and those that exist in Portuguese, no error.
 - **The turn for v0.2.80 is with cl-2.send.conductor** (#175, standing note: `send-280-join`). I push nothing to the site until it is live or given back.

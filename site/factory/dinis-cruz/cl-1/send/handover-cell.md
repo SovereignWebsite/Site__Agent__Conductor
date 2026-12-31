@@ -67,6 +67,8 @@ One release at a time over both accounts, and never two accounts in the same hou
 9. **The push:** one signed commit on top of `dev` with exactly the tree that was green: `C=$(git commit-tree -S "HEAD^{tree}" -p origin/dev -F message); git diff --quiet $C HEAD && git push origin $C:refs/heads/dev`. The message says what a person gets, the words of Dinis with time and event id, the run, who read it, who made it
 10. **After it:** the deploy (deploy-pages) has its own gate and ends with verify-live. Look at the live pages with `?via=synthetic-checks` and with requests to the server of Send answered in the browser. Say "live" only then. QA looks at the kept people, who must have lost nothing. Makers, issues and #175 hear of it
 
+Steps 8 to 10 as programs: [release/release.sh](release/release.sh), which stops when the run, the tree or dev is not what you named, and [release/after.sh](release/after.sh). They check no yes.
+
 `.github/` is changed only with an exact patch that security has read and words of Dinis for it. Nobody pushes to `main`.
 
 **What went wrong, so that it does not again**
