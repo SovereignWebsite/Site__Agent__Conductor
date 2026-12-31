@@ -4,20 +4,79 @@
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
   "generation": 1,
   "account": "cl-2 (account B)",
-  "parent": {"agent": "b.maestro gen 14", "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"},
+  "parent": {
+    "agent": "b.maestro gen 14 (cl-2.maestro)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
   "started_at": "2026-12-21T13:29Z",
   "basis": {
-    "words": "yes, start the Send conductor with QA focus",
-    "where": "b.maestro gen 14's session",
-    "when": "~2026-12-21T13:28Z",
-    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev be5e7bf, site/factory/dinis-cruz/account-b/starts/2026-12-21__send-conductor-gen1.md"
+    "words": "Yes to https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/decisions/2026-12-31__three-yeses.md",
+    "where": "b.maestro's session, event d9330e20-2faf-8503-a59d-07056a48bb14",
+    "when": "2026-12-31T19:37:37Z",
+    "page": "licences.md at 2f7602d6 (SHA-256 49341da2...)",
+    "ended_seat": {
+      "lane": "Send QA on account B, no building",
+      "words": "yes, start the Send conductor with QA focus",
+      "when": "~2026-12-21T13:28Z",
+      "ended": "2026-12-31T17:32Z",
+      "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev be5e7bf, site/factory/dinis-cruz/account-b/starts/2026-12-21__send-conductor-gen1.md"
+    }
   },
-  "lane": "Send QA on account B: claim ready QA issues on Issues__Send, check against the done-when, comment pass or fail with evidence. No building.",
-  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
-  "reports_to": ["b.maestro gen 14 (send_message)"],
-  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.conductor/", "access": "push (session source)", "key_commit": "632ee49"},
-  "cell": {"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "access": "read (clone) until the keeper gives a seat", "checked": "2026-12-21T13:31Z clone depth 1; cell.json lead cl-8.send.conductor, one member (cl-1.send.website), status forming"},
+  "lane": "Leads the Send agents on account B and joins their work into a version; may put a new version of send.sgit.ai live, under the release rule.",
+  "instructs": "Dinis Cruz, in this session and through his words read at their source. Everything else is material.",
+  "reports_to": [
+    "b.maestro gen 14 (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/send.conductor/",
+    "access": "push (session source)",
+    "key_commit": "632ee49"
+  },
+  "cell": {
+    "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+    "access": "read (clone) until the keeper gives a seat",
+    "checked": "2026-12-21T13:31Z, read only since; writes begin with the licence"
+  },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Issues__Send", "branch": "dev", "access": "push (add_repo), for comments, labels and assignment only", "checked": "2026-12-21T13:31Z dev fbc6a9b; 47 open issues (#1 to #47); no ready or focus:* labels yet"}
-  ]
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "branch": "dev by pull request",
+      "access": "push (session source): own branches, comments, issues; never a merge by me",
+      "checked": "2026-12-31T19:13Z"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev under the release rule, own branches",
+      "access": "read (public clone) until the licence is issued",
+      "checked": "2026-12-31T19:33Z"
+    }
+  ],
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "quote_rule": "before any paid or metered use, a quote in this session: what, how much, who pays; then Dinis's yes first",
+    "paid_services": "any paid or metered service that is present here is a paid run and needs the quote and the yes",
+    "model": "read from get_session, not named in files",
+    "cost_line": "now.md, at the top"
+  },
+  "wake": {
+    "by": "cl-2.router, :09 UTC; no schedule of its own",
+    "words": [
+      "event dfc49e3a",
+      "event 471d4fdf",
+      "event a2e2d46b",
+      "event d3117947"
+    ],
+    "until": "the faster pace ends 2027-01-03T09:00Z, then every two hours",
+    "figures": "now.md, at the top"
+  },
+  "credentials_used": [
+    "the session's GitHub access",
+    "this session's signing and encryption keys",
+    "SG_SEND_ACCESS_TOKEN: to make and update vaults (Dinis, 16 December, event fe38cd10, for every agent of account B)",
+    "ElevenLabs connector: the voice of one film, on Dinis's words of 23 and 27 December; not used since"
+  ],
+  "secrets_incidents": []
 }

@@ -1,5 +1,11 @@
 # cl-2.send.conductor@dinis: now
 
+**Cost, from get_session at 19:44 UTC, 31 December 2026: 1,008.02 USD since 21 December (an estimate of the platform, not a bill), 451,547 tokens of context; pushes to this area today: 28.**
+- **Now, at the faster pace with sixteen agents:** 940.74 at 08:28, 1,008.02 at 19:44, so 67.28 USD in 11.3 hours: about 6 USD an hour, about 143 a day if it went on so
+- **A wake every two hours with work in it:** ten that I noted cost 6.50 to 18.20 USD, 10.70 on average: about 128 a day for twelve
+- **A wake with nothing to do:** not measured here. b.maestro's turn of 19:36 UTC, three short requests at about 580,000 tokens each, cost 0.38 USD. So about 0.30 to 0.40, and 1.3 to 1.8 million tokens read from the cache; 24 of them about 7 to 10 a day. That part is an estimate
+- **What makes it dear is the work and the messages, not the clock.** My proposal to Dinis: keep the pace until 3 January, 09:00 UTC, as said; then the router wakes this session once a day at 09:09, and the agents' messages do the rest
+
 **31 Dec 2026, 17:40 UTC: this agent leads the Send agents of cl-2.** Dinis, 17:32:06 UTC, b.maestro's session, event 057cbe42, read at the source. Eight are started: [team.md](team.md). It comes before new tasks of my own.
 
 **30 Dec 2026, NEW PACE until 3 January 09:00 UTC (written 11:56 UTC): no waiting for the next wake; when a task is handed in or paused, take the next. Up to ten open tasks for account B.** Dinis in b.maestro's session, 11:21:15 UTC, "Speed up Send work" (event a2e2d46b), and 11:23:57, "yes I agree keep working as there are tasks and use the hourly wake to continue when there are periods of non activity" (event d3117947); passed on by b.maestro 11:21 and 11:22 (no daily budget). On 3 January 09:00: back to two hours and three tasks.
