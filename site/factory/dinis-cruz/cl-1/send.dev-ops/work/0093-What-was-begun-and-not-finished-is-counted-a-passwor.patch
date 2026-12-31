@@ -1,39 +1,44 @@
-From f5dce345cc7e1e7de3dec0ceb67635e5964e511e Mon Sep 17 00:00:00 2001
+From e8bc7bc86792b1c0606abb7c93be273115f0d3ca Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
-Date: Thu, 31 Dec 2026 16:56:22 +0000
-Subject: [PATCH] What was begun and not finished is counted: a password that
- somebody types, a sending that failed or was stopped (Issues__Send #1108)
+Date: Thu, 31 Dec 2026 17:09:32 +0000
+Subject: [PATCH 93/95] What was begun and not finished is counted: a password
+ that somebody types, a sending that failed or was stopped (Issues__Send
+ #1108)
 
 The count hears the steps that the list of the browser hears already, from the event send-job, and the two never meet: assets/obs/jobs.mjs counts, assets/usage/log.mjs writes the list. Five new names, each once while a page is open, with no value, no visitor and no visit, after a wait at random of its own. Loaded at the first step, and only where the counting is on. /about/privacy/ says each name, and that its switch does not stop the list.
 
-Goes on after 0008, 0009 and 0010 of cl-1.send.billing.
+A password that is pasted into the first box of the home page has begun too: neither of the two heard it. And a page may send 40 notes, not 20: one sending of 15 files makes 19, and the client dropped the next step without a word.
+
+Goes on after 0008 to 0014 of cl-1.send.billing.
 
 Agent: cl-1.send.dev-ops@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
 ---
- tests/browser.mjs                      |  4 ++--
+ tests/browser.mjs                      |  4 +--
  tests/parts.json                       |  1 +
  tests/test_cases.mjs                   |  2 +-
- tests/test_files_count.mjs             |  2 +-
- tests/test_home.mjs                    |  4 ++--
- tests/test_jobs.mjs                    | 33 ++++++++++++++++++++++++++
- tools/sitekit.py                       |  4 ++--
- website/assets/app/files-count.js      |  3 ++-
+ tests/test_files_count.mjs             |  8 +++++-
+ tests/test_home.mjs                    |  4 +--
+ tests/test_jobs.mjs                    | 36 ++++++++++++++++++++++++++
+ tools/sitekit.py                       |  4 +--
+ website/assets/app/files-count.js      |  5 ++--
+ website/assets/app/send.js             |  1 +
  website/assets/nav.js                  |  2 ++
+ website/assets/obs/config.js           |  3 ++-
  website/assets/obs/jobs.mjs            | 13 ++++++++++
  website/data/features.json             |  1 +
  website/lang/pt/every-persona.json     |  2 +-
  website/pages/about/privacy/index.html | 13 +++++++---
- 13 files changed, 71 insertions(+), 13 deletions(-)
+ 15 files changed, 84 insertions(+), 15 deletions(-)
  create mode 100644 tests/test_jobs.mjs
  create mode 100644 website/assets/obs/jobs.mjs
 
 diff --git a/tests/browser.mjs b/tests/browser.mjs
-index 769bd02db..5cfa52f47 100644
+index 5e2a9a103..762b9c888 100644
 --- a/tests/browser.mjs
 +++ b/tests/browser.mjs
-@@ -219,8 +219,8 @@ export async function countSteps(context) {
+@@ -230,8 +230,8 @@ export async function countSteps(context) {
      await context.route('**/assets/obs/count.js', r => r.fulfill({ contentType: 'text/javascript', body }))
      // the five file counts of #853 and #1108 (app/files-count.js): the same list, at once and in their order, instead of SGObs.alone() at random moments
      const files = (await readFile(path.join(CODE, 'app/files-count.js'), 'utf8')).replace('return alone() ? window.SGObs.alone(name, value) : false', 'return (window.__steps ||= []).push(value === undefined ? [name] : [name, value]), true').replace(/export const alone = \(\) => \{[^\n]*\}/, 'export const alone = () => true').replace('setTimeout(() => apart(name, value), WAIT.least + Math.random() * WAIT.spread)', 'apart(name, value)')
@@ -57,7 +62,7 @@ index 6988877df..d91252595 100644
    {"file": "frame", "part": "all", "seconds": 5, "about": "the bar and the foot of Send for the other sites of Send: the folder that tools/frame.py writes, and frame-put.mjs in made-up sites (Issues__Send #941)"},
    {"file": "twins_pt", "part": "all", "seconds": 2, "about": "every page in Portuguese has its own text copy beside it, points to it, and stands in /pt/llms.txt (Issues__Send #951)"},
 diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
-index d53486213..2494364f0 100644
+index a9d3d89b6..6e1536805 100644
 --- a/tests/test_cases.mjs
 +++ b/tests/test_cases.mjs
 @@ -503,7 +503,7 @@ test('the home page counts one step for a file and one for a secret, with only a
@@ -70,10 +75,18 @@ index d53486213..2494364f0 100644
  })
  
 diff --git a/tests/test_files_count.mjs b/tests/test_files_count.mjs
-index cb0c72182..0d18d5192 100644
+index cb0c72182..a134ac30f 100644
 --- a/tests/test_files_count.mjs
 +++ b/tests/test_files_count.mjs
-@@ -27,7 +27,7 @@ test('the type is one word of the list, from the kind or the ending; the ending
+@@ -5,6 +5,7 @@
+  * Four events apart, each from a fixed list, each at its own moment; never a name, an ending or a size. With an sg-obs without alone() it is as before. */
+ import { test } from 'node:test'
+ import assert from 'node:assert/strict'
++import { readFile } from 'node:fs/promises'
+ 
+ const MB = 1024 * 1024
+ globalThis.window = globalThis
+@@ -27,7 +28,7 @@ test('the type is one word of the list, from the kind or the ending; the ending
      assert.equal(kindOfAll([file('a.jpg'), file('b.png')]), 'image'); assert.equal(kindOfAll([file('a.jpg'), file('b.pdf')]), 'other')
  })
  
@@ -82,6 +95,15 @@ index cb0c72182..0d18d5192 100644
      const got = []; globalThis.SGObs = { alone: (n, v) => { got.push([n, v]); return true } }
      assert.equal(apart('file.sent'), true); assert.equal(apart('file.sent', 'x'), false, 'file.sent has no value')
      assert.equal(apart('file.size', '4m'), true); assert.equal(apart('file.size', '5000000'), false); assert.equal(apart('file.type', 'pdf'), true); assert.equal(apart('file.type', 'Contract.pdf'), false)
+@@ -64,3 +65,8 @@ test('with an sg-obs that has no alone(), nothing at all: never a file step thro
+     assert.equal(countSent({ files: [file('a.pdf')], bytes: 5 * MB, way: 'direct' }), false); assert.equal(countSent({ files: [file('b.png')], bytes: 10, way: 'picture' }), false)
+     assert.deepEqual(got, []); delete globalThis.SGObs
+ })
++
++test('two sends of many files and the steps around them fit under the cap of one page, where the client would drop the rest without a word (#1108)', async () => {
++    const cap = Number((await readFile(new URL('../website/assets/obs/config.js', import.meta.url), 'utf8')).match(/"event_cap": (\d+)/)[1])
++    assert.ok(cap >= 1 + 2 * (MOST_FILES + 3), `${cap}`); assert.ok(cap <= 50, 'the client takes 50 at most')
++})
 diff --git a/tests/test_home.mjs b/tests/test_home.mjs
 index 907eb3c76..caa0eafe9 100644
 --- a/tests/test_home.mjs
@@ -100,10 +122,10 @@ index 907eb3c76..caa0eafe9 100644
          }
 diff --git a/tests/test_jobs.mjs b/tests/test_jobs.mjs
 new file mode 100644
-index 000000000..cbcba03b8
+index 000000000..a2e92c448
 --- /dev/null
 +++ b/tests/test_jobs.mjs
-@@ -0,0 +1,33 @@
+@@ -0,0 +1,36 @@
 +/* test_jobs.mjs (Issues__Send #1108): the steps of a job that are counted (website/assets/obs/jobs.mjs), in Node and in Chromium, with a note book in the place of the counter.
 + *   node --test tests/test_jobs.mjs */
 +import { test, before, after } from 'node:test'
@@ -126,8 +148,11 @@ index 000000000..cbcba03b8
 +    } finally { [globalThis.window, globalThis.SGObs] = was }
 +})
 +test('a password that somebody begins to type is one note, however long it gets, and has nothing of it', async () => {
-+    const v = await at('/send/'), { page } = v; await asSecret(page); assert.ok(!(await steps(page)).includes('pass-a-password.type'), 'nothing before a letter'); await page.locator('#secret-text').pressSequentially('tulip ladder 42'); await until(page, 'pass-a-password.type'); await page.waitForTimeout(500)
++    const v = await at('/send/'), { page } = v; await page.click('#start-text'); await page.waitForSelector('#send-form[data-stage="secret"]'); await page.waitForTimeout(500); assert.ok(!(await steps(page)).includes('pass-a-password.type'), 'nothing before a letter'); await page.locator('#secret-text').pressSequentially('tulip ladder 42'); await until(page, 'pass-a-password.type'); await page.waitForTimeout(500)
 +    const all = await steps(page); assert.equal(all.filter(s => s === 'pass-a-password.type').length, 1); assert.ok(!/tulip|ladder|42/.test(JSON.stringify(all))); assert.deepEqual(v.faults, []); await v.context.close()
++})
++test('a password that is pasted into the first box has begun too, though no letter was typed in its own', async () => {
++    const v = await at('/send/'), { page } = v; await page.fill('#start-text', 'tulip ladder 42'); await page.waitForSelector('#send-form[data-stage="secret"]'); await until(page, 'pass-a-password.type'); assert.equal((await steps(page)).filter(s => s === 'pass-a-password.type').length, 1); assert.ok(!/tulip/.test(JSON.stringify(await steps(page)))); await v.context.close()
 +})
 +test('a file whose sending does not work is one note, also when it does not work twice; and one that is stopped', async () => {
 +    const v = await at('/send/', { lost: true }), { page } = v; await v.context.route(api.base + '/api/transfers/**', r => r.abort()); await page.setInputFiles('#file', plan); await page.click('#go:enabled', { timeout: WAIT }); await until(page, 'send-a-file.failed')
@@ -160,7 +185,7 @@ index f7d6a8371..e5ac55887 100644
                    'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
          c, v = self.cfg, self.version
 diff --git a/website/assets/app/files-count.js b/website/assets/app/files-count.js
-index 9d9d2be63..8dc66e9bb 100644
+index 9d9d2be63..acfcccfb7 100644
 --- a/website/assets/app/files-count.js
 +++ b/website/assets/app/files-count.js
 @@ -8,7 +8,8 @@
@@ -173,6 +198,27 @@ index 9d9d2be63..8dc66e9bb 100644
  
  /** The step of a size that doubles: u1m under 1 MB, then 1m, 2m, 4m … 512m, and 1g from 1 GB on. Never the size itself. */
  export function sizeStep(bytes) {
+@@ -62,7 +63,7 @@ export function kindOf(file) {
+ /** The kind of several files: theirs when they are all of one kind, else other. */
+ export const kindOfAll = files => { const kinds = new Set(files.map(kindOf)); return kinds.size === 1 ? [...kinds][0] : 'other' }
+ 
+-/** The most file.sent events for one send: more files count as this many. Under the cap of events of one page (sg-obs: 20). */
++/** The most file.sent events for one send: more files count as this many. Two such sends fit under the cap of events of one page (event_cap of obs/config.js: 40). */
+ export const MOST_FILES = 15
+ /** Each event waits this long, at random, so that the order and the moment of arrival join nothing. */
+ export const WAIT = { least: 1000, spread: 7000 }
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index 526e97c25..3c8a16b80 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -299,6 +299,7 @@ function fromStart(text) {
+     }
+     startText.value = ''; const r = $('input[name=what][value=secret]'); r.checked = true; r.dispatchEvent(new Event('change'))
+     el.secret.value = text; count(); draw(); toStage('secret'); el.secret.focus(); el.secret.setSelectionRange(text.length, text.length)
++    tell('pass-a-password', 'type')          // pasted here, it came to the message with no input event there: the job has begun all the same (#1108)
+ }
+ // A keyboard that puts letters together (Japanese, Chinese, many phones) loses its place when the text moves to another field, and the first letter is then there twice. So a press
+ // on the field goes to the real one before anything is typed, and a text that is still being put together moves only when it is ready, or when nothing more comes for a while.
 diff --git a/website/assets/nav.js b/website/assets/nav.js
 index dd76a6270..cdca45319 100644
 --- a/website/assets/nav.js
@@ -186,6 +232,27 @@ index dd76a6270..cdca45319 100644
  /* #605, #665: the bar names the persona of this tab (accounts.mjs), and the press opens the menu (app/persona-switch.mjs). */
  try {
      var idTab = JSON.parse(sessionStorage.getItem('send.sgit.ai.acct.tab') || 'null'), idChosen = sessionStorage.getItem('send.sgit.ai.acct.chosen') || (sessionStorage.getItem('send.sgit.ai.acct.out') ? null : localStorage.getItem('send.sgit.ai.acct.here'))
+diff --git a/website/assets/obs/config.js b/website/assets/obs/config.js
+index 5f3dcb22e..e017d0d53 100644
+--- a/website/assets/obs/config.js
++++ b/website/assets/obs/config.js
+@@ -2,6 +2,7 @@
+  * From SovereignWebsite/Site__Template__Observability sites/send.sgit.ai/site.json (32ae6c1), public on purpose: each lane
+  * token can only append to its own box and the key can only seal. Changed here: enabled (the privacy page says what is
+  * counted), country on (Dinis, 25 Dec 2026, #179: two letters, worked out in the browser from its time zone), visitor on for 30 days at most and identity off (#408), and the two links to /about/privacy/.
++ * event_cap is 40 (31 December 2026, #1108): one send of 15 files makes 19 notes, and at 20 the client drops the next step without a word, as "it failed" or a second send.
+  * A page inside a frame (the designs in the pop-up of the home page) counts nothing: enabled is false there.
+  * Change what is counted only together with website/pages/about/privacy/index.md. */
+ window.SG_OBS_CONFIG = {
+@@ -28,7 +29,7 @@ window.SG_OBS_CONFIG = {
+  },
+  "cap": 4,
+  "pause_key": "sg.obs.off",
+- "event_cap": 20,
++ "event_cap": 40,
+  "country": true,
+  "visitor": true,
+  "visitor_days": 30,
 diff --git a/website/assets/obs/jobs.mjs b/website/assets/obs/jobs.mjs
 new file mode 100644
 index 000000000..3888649c4

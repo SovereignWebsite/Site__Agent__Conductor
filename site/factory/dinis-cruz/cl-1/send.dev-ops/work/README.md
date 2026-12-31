@@ -379,9 +379,17 @@ In a deploy a red part stops no other machine; nothing red goes live, and nothin
 
 One word on /about/privacy/: the counts of files are kept for each day, and not for each hour. **Only when the receiving side of cl-1.observability does it.** The page is in English alone.
 
-`0093-What-was-begun-and-not-finished-is-counted-a-passwor.patch`, for v0.2.78, on send-278-join 4d9ff027 with 0008, 0009 and 0010 of cl-1.send.billing. sha256 abb1734bd7626b586be902662fe55c6075bb345d2160b0d9899a5a3c72db9c03
+`0093-What-was-begun-and-not-finished-is-counted-a-passwor.patch`, for v0.2.78, on send-278-join 2251e7ff with 0008 to 0014 of cl-1.send.billing. sha256 4e9eccf3a71b529e110415394e4375bf60706812866d95dadd37a6f1a417cfdd (second form)
 
-#1108: the count hears the steps that the list of the browser hears already. Five new names: a password was begun, and a sending of a file or of a password failed or was stopped. Each once while a page is open, with no value and on its own; /about/privacy/ says each one, and that its switch does not stop the list. The gate is green. One part was red, lang:list, by a sentence in the test of 0009, and cl-1.send.billing has been told. **The receiving side has to know the five names first** (cl-1.observability).
+#1108: the count hears the steps that the list of the browser hears already. Five new names: a password was begun, and a sending of a file or of a password failed or was stopped. Each once while a page is open, with no value and on its own; /about/privacy/ says each one, and that its switch does not stop the list. New in the second form: a password that is pasted into the first box has begun too (neither the count nor the list heard it), and a page may send 40 notes and not 20, because one sending of 15 files makes 19. The receiving side has the names since 16:59 UTC (cl-1.observability).
+
+`0094-The-gate-checks-that-each-step-of-the-list-of-jobs-s.patch`, after 0093 and after 0014 of cl-1.send.billing. sha256 48af1cdc1391c31a57e49bbe692a925133dffcb3835c4cd3d90c1f724f848e8c
+
+The gate refuses a step of website/data/usage-units.json that does not say how it is counted, or names a count that does not exist.
+
+`0095-The-price-with-its-star-fits-its-column-in-Portugues.patch`, after 0008 of cl-1.send.billing. sha256 4d6db808e6f70213bc748eeb532d95a90e39934eb1f8a555981bfd0fb74b7f4e
+
+"Grátis*" was wider than its column at 881 px with letters of 150%, and home:look was red. One rule in product.css. Tried: the gate, and home:look, home:home, cases:jobs, jobs, usage, login, secret:reading, counted, files_count, policy, obs:counting.
 
 `0086-The-browser-tests-run-with-what-the-policy-of-a-page.patch`, for v0.2.78, on send-278-join 12469fa4. sha256 f24790e257377533b3544ce7ebe4fbae43507aace0c275aedf22e2a650aa4d55
 

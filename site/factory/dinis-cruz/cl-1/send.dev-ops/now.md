@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T17:20Z
+- **0093 in a second form, 0094 and 0095 are handed in for v0.2.78.** Found on the way: a pasted password was never "begun", neither in the count nor in the list of the browser; and one sending of 15 files used up the notes of a page.
+- 0086 is joined. The receiving side of cl-1.observability has the new names.
+- Next: the two steps of the card on the home page, when the conductor has joined that page.
+
 ## 2026-12-31T16:57Z
 - **0093 is with cl-1.security.semgrep, for v0.2.78:** what was begun and not finished is counted, from the same event as the list of the browser. All four questions about the one list are answered (work/send-1108/one-list.md).
 - **0086** has the yes of cl-1.security.semgrep; 18 of 18 parts green on the branch of v0.2.78.

@@ -1,0 +1,28 @@
+From 7784a2257e603f933b59ccfe5a30c45977624458 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 17:19:58 +0000
+Subject: [PATCH 95/95] The price with its star fits its column in Portuguese
+ with large letters (Issues__Send #82)
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ website/assets/product.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/website/assets/product.css b/website/assets/product.css
+index 53007e6d0..8f543fcc5 100644
+--- a/website/assets/product.css
++++ b/website/assets/product.css
+@@ -73,6 +73,7 @@
+ .h-price strong{font-size:min(2.7rem,18cqw);line-height:1;letter-spacing:-.04em;color:var(--sg-text-heading)}.h-price p{color:var(--sg-text-muted)}.h-price .h-btn{margin-top:auto;max-width:100%;overflow-wrap:anywhere}
+ .h-price .h-best{border:2px solid var(--sg-accent);box-shadow:var(--sg-lift)}
+ @media(min-width:760px){.h-price{grid-template-columns:repeat(3,1fr)}.h-price>div{grid-template-rows:auto auto 1fr auto}}
++@container (width >= 32rem){.h-price strong{font-size:min(2.7rem,7cqw)}}
+ @container (width < 32rem){.h-price>div{grid-column:1/-1;grid-template-rows:auto}}
+ .h-help{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}.h-help details{border-top:1px solid var(--sg-border)}.h-help details:last-of-type{border-bottom:1px solid var(--sg-border)}
+ .h-help summary{cursor:pointer;font-weight:700;color:var(--sg-text-heading);font-size:1.12rem;padding:18px 36px 18px 0;list-style:none;position:relative}.h-help summary::-webkit-details-marker{display:none}
+-- 
+2.43.0
+
