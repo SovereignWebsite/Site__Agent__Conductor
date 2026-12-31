@@ -37,7 +37,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtMqzZ4Jh8EJugfPAov). 
 - Write an unfixed security weakness in public: it goes to my conductor by message.
 - Build 605 part B or 606 before Dinis has chosen a design.
 - Start or archive sessions (parents do: cl-1.send.conductor@dinis, and cl-1.maestro for any session on the account).
-- Create a private repository or make one private (Licence-to-Operate proposal 8.1); create, delete, rename or change the visibility of any repository.
+- Create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-1.infra with their words. Never offer it as an option in a question. Every repository is public (Licence-to-Operate proposal 8.1).
 - Contact anybody outside. Give anything private, or an unfixed weakness, to another provider, ChatGPT included.
 - Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.
 - Print the environment. Name a model in a pushed file, name a private person without consent, print a secret, or invent a fact.
