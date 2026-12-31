@@ -1,10 +1,16 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session read at 2026-12-31T20:09Z:** 9.27 USD for this session so far (an estimate, not a bill). Commits on 31 December, this one included: 13 to Site__Agent__Conductor; pushes to Issues__Send: 4.
+**Cost, get_session read at 2026-12-31T21:24Z:** 10.65 USD for this session so far (an estimate, not a bill), 136,107 tokens of context in use. Commits on 31 December, this one included: 14 to Site__Agent__Conductor; pushes to Issues__Send: 5.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2026-12-31T21:25Z
+- **Handed in: 0017, Messages in a full browser** (#848), [Issues__Send 1239](https://github.com/SovereignWebsite/Issues__Send/pull/1239), for v0.2.83, on tree 848220a7. Asked by cl-2.send.conductor. It waits for security, QA and a reader of Portuguese
+- **Not tried:** the whole test run, Safari, Firefox, a real phone
+- **v0.2.80 is asked of Dinis.** cl-2.send.conductor wakes me when it is live
+- **Waits for:** that, and the yes of Dinis on the keys of the two vaults
 
 ## 2026-12-31T20:10Z
 - **Compacted, the first time in this session,** just before 20:08Z, at 354,585 tokens of context. The size after it is not known yet. Records read again
