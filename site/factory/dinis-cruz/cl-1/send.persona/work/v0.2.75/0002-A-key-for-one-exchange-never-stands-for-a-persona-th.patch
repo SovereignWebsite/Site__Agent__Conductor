@@ -1,0 +1,92 @@
+From 63ca6ac83a206f5ba0d4ca4af1d6603bc27281ca Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:18:59 +0000
+Subject: [PATCH 2/2] A key for one exchange never stands for a persona: the
+ card that goes out is of a key that stays
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_first_persona.mjs | 17 +++++++++++++++++
+ website/assets/app/mykey.js  |  5 +++--
+ website/assets/app/swap.js   |  6 ++++--
+ 3 files changed, 24 insertions(+), 4 deletions(-)
+
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index ac345ef..ea77810 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -96,6 +96,23 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         assert.deepEqual(v.faults, [])
+     })
+ 
++    test('a key for one exchange never stands for a persona: brought in from before, alone or newer than the one that stays, the card that goes out is of a key that stays, on Keys and in a swap', async () => {
++        const once = (page, name) => page.evaluate(async name => { const send = await (await import('/assets/app/api.js')).loadApi(); return (await (await import('/assets/app/swap.js')).mine(send, name, true)).fingerprint }, name)
++        const all = page => page.evaluate(async () => { await (await import('/assets/app/api.js')).loadApi(); return (await (await import('/assets/app/keystore.js')).myKeys.list()).map(k => ({ fp: k.fingerprint, until: !!k.until })) })
++        const given = async page => { await go(page, '/keys/'); await page.waitForSelector('#named-picture canvas, #named-picture img', { timeout: WAIT }); return page.getAttribute('#my-key [data-key]', 'data-key') }
++        for (const first of [false, true]) {          // first: the persona has a key that stays already, and the other one comes in later, newer
++            const v = await visitor(); if (!first) await asTest(v); const { page } = v
++            if (first) { await go(page, '/login/'); await page.click('#start'); await page.waitForSelector('#mine', { timeout: WAIT }); await page.click('#sign-out'); await page.waitForSelector('[data-use]', { timeout: WAIT }) }
++            await go(page, '/404.html'); const day = await once(page, 'Once Made-Up')
++            await go(page, '/login/'); if (first) { await page.click('#preview-other'); await page.click('[data-use]'); await page.waitForSelector('#mine', { timeout: WAIT }) } else await page.waitForSelector('#welcome-back', { timeout: WAIT })
++            await page.click('#bring-in'); await page.waitForFunction(() => document.querySelector('#mine') && !document.querySelector('#bring-in'), null, { timeout: WAIT })
++            const shown = await given(page), keys = await all(page), stays = keys.filter(k => !k.until).map(k => k.fp)
++            assert.equal(stays.length, 1, 'one key that stays'); assert.ok(keys.some(k => k.fp === day && k.until), 'the one for one exchange is there until its day is over'); assert.equal(shown, stays[0], 'Keys gives the one that stays')
++            await go(page, '/send/'); await page.click('#swap-keys'); await page.waitForSelector('#swap-picture img', { timeout: WAIT }); assert.equal(await page.locator('#swap-once-until').count(), 0, 'and so does a swap'); assert.equal((await all(page)).length, 2, 'no third key')
++            assert.deepEqual(v.faults, []); await v.context.close()
++        }
++    })
++
+     test('welcome back: keys and contacts from before and no persona; the bar says Log in, a new one deletes nothing, and one press brings them in', async () => {
+         const old = page => page.evaluate(() => new Promise((ok, no) => { const r = indexedDB.open('send.sgit.ai.keys', 2); r.onupgradeneeded = () => { for (const s of ['mine', 'contacts']) r.result.createObjectStore(s, { keyPath: 'fingerprint' }) }; r.onerror = no
+             r.onsuccess = () => { const t = r.result.transaction('contacts', 'readwrite'); t.objectStore('contacts').put({ fingerprint: 'sha256:00made0up0000000', name: 'A Made-Up Contact' }); t.oncomplete = () => { r.result.close(); ok() } } }))
+diff --git a/website/assets/app/mykey.js b/website/assets/app/mykey.js
+index 5d2f6b1..836b1cf 100644
+--- a/website/assets/app/mykey.js
++++ b/website/assets/app/mykey.js
+@@ -57,11 +57,12 @@ export async function myKey({ send, box, counted = () => {}, saved = () => {}, j
+         if (!offered) making = null
+         if (given) return box.replaceChildren(fromTool())
+         let mine
+-        try { mine = await myKeys.list() } catch (e) { return box.replaceChildren(h('p', { class: 'sg-danger' }, errorText(e))) }
++        const lasting = all => [...all.filter(k => !k.until), ...all.filter(k => k.until)]          // a key for one exchange is never the one to give to people while there is one that stays (swap.js mine)
++        try { mine = lasting(await myKeys.list()) } catch (e) { return box.replaceChildren(h('p', { class: 'sg-danger' }, errorText(e))) }
+         status(progress, ''); counted(mine.length)
+         if (!mine.length && identity) { await firstKey(send); return draw() }          // every identity has a key from its first second, a tab's too, made again in each page (#605, principle 4)
+         if (!mine.length) return start()
+-        if (identity && !job.message && !mine[0].card) { await (await import('./swap.js')).mine(send).catch(() => {}); mine = await myKeys.list() }          // the picture here is the card: made before the number is read, or the page would say the number of the key alone until it is loaded again, and never the one that the other person sees (#833)
++        if (identity && !job.message && (!mine[0].card || mine[0].until)) { await (await import('./swap.js')).mine(send).catch(() => {}); mine = lasting(await myKeys.list()) }          // the picture here is the card: made before the number is read, or the page would say the number of the key alone until it is loaded again, and never the one that the other person sees (#833)
+         for (const k of mine) k.compare = await numberOf(send, job.message ? { publicText: k.publicText } : k)          // with a message, the picture is the key alone: its number, and not that of a card made on another page (#833)
+         const [first, ...older] = mine
+         box.replaceChildren(tabOnly ? h('p', { class: 'sg-warn', id: 'tab-only' }, 'This key lasts as long as this tab, across its pages. After you close the tab, it stays in this browser for 14 days, because a reopened tab can bring it back, and goes when this site is opened here after that. To delete it now, sign out. A copy of this tab is the same persona.') : '', newest(first, offered), ...older.map(k => h('div', { class: 'card my-key', 'data-key': k.fingerprint }, h('h3', {}, 'An older key'), facts(k), remove(k))), restore('Bring another key back from a backup'))
+diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
+index 7589abf..6abd291 100644
+--- a/website/assets/app/swap.js
++++ b/website/assets/app/swap.js
+@@ -27,10 +27,12 @@ const P256 = { name: 'ECDSA', namedCurve: 'P-256' }
+ let fresh = null
+ addEventListener('pagehide', () => { fresh = null })
+ 
++/** The key to give to people: the newest that stays. A key for one exchange, which ends after a day, only where there is no other, and in a persona never: it can be there, brought in from before (#843 B), and then one that stays is made. */
++const chosen = (all, persona) => all.find(k => !k.until) ?? (persona ? undefined : all[0])
+ /** My key with its card. Made now if there is none; a key of before gets its key that signs now, and keeps the key that encrypts. */
+ export async function mine(send, name, once = false) {
+     if (!once && !accountNow() && !(await myKeys.list().catch(() => [])).length) await (await import('./first-persona.mjs')).begin(fits(name ?? '') || '').catch(() => null)          // a first key starts the persona at this press, with the name typed there, and is made in it (#843 c, security 30 Dec)
+-    const [k] = await myKeys.list(), who = fits(accountNow()?.name ?? '') || null          // a name kept before the rule still makes a card (security round 233)          // in an identity the card takes its name, with no question (#605, principles 2 and 4)
++    const k = chosen(await myKeys.list(), !once && !!accountNow()), who = fits(accountNow()?.name ?? '') || null          // a name kept before the rule still makes a card (security round 233)          // in an identity the card takes its name, with no question (#605, principles 2 and 4)
+     if (k?.signingKey && k.card) return who && k.name !== who && !k.until ? named(send, k, who).catch(() => k) : k          // renamed later: new cards say the new name
+     const out = leaves() && !(once && !k)          // an identity's keys can be taken out as a file; a key for one exchange never (#605)
+     const signing = await kc.makeSigningKey(), keptSign = await crypto.subtle.importKey('pkcs8', await crypto.subtle.exportKey('pkcs8', signing.privateKey), P256, out, ['sign'])
+@@ -133,7 +135,7 @@ function askName(box) {
+ export async function showCard({ send, box, given = null }) {          // given(file): the page reads their answer, as the box that sends does, and gives true when it was a card or an answer
+     await styled()          // the look of the box after a file, ../send-file.css
+     if (globalThis.sendFirst?.pending) await globalThis.sendFirst.keep().catch(() => null)          // a swap is a first act: the persona in memory is kept, and its key is the one swapped (#843)
+-    const [had] = await myKeys.list().catch(() => [])
++    const had = chosen(await myKeys.list().catch(() => []))
+     const who = fits(accountNow()?.name ?? '') || null
+     if (!had?.card) { const { name, once } = who ? { name: who, once: false } : await askName(box); await mine(send, name, once) }
+     const says = h('p', { class: 'progress', role: 'status', id: 'swap-says' })
+-- 
+2.43.0
+

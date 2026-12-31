@@ -20,15 +20,20 @@
   "signing_fingerprint": "sha256:c874cb554444c072",
   "note": "A session key: it ends with this session."
  },
- "state": "\"A persona today\" and three proposals are ready for Dinis",
+ "state": "Two patches for v0.2.75 are with security",
  "waiting_on": [
   {
    "what": "a word of Dinis here that names this agent and its lane, for the licence; and a choice among the three proposals",
    "who": "Dinis Cruz",
    "since": "2026-12-31T13:03Z"
+  },
+  {
+   "what": "the reading of two patches for v0.2.75 (work/v0.2.75/)",
+   "who": "cl-1.security.semgrep",
+   "since": "2026-12-31T13:22Z"
   }
  ],
- "updated": "2026-12-31T13:04Z",
+ "updated": "2026-12-31T13:22Z",
  "done": [
   {
    "when": "2026-12-31T13:03Z",

@@ -8,6 +8,7 @@ The "## Key" and "## Recycle" sections are the fixed rules, so keep open items a
 - The licence (round open at Licence-to-Operate 3bd0fd9): it waits for a word of Dinis that names this agent. Until then: read, plan, and push only to this home.
 - The border with cl-1.send.dev is agreed: border.md. "A persona today" (today/index.html) has three proposals: Dinis chooses.
 - The clones, read only, made again after a restart: /home/user/sgit-ai/sgit-ai__website__send (the branch that the conductor names) and /home/user/sovereignwebsite/issues__send.
+- Two patches for v0.2.75 in work/v0.2.75/: with security, then the join by cl-1.send.conductor. Next is 1063, with cl-1.send.design, for v0.2.76.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

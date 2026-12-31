@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure (read 12:55Z, 31 December); paid tools: none; sessions started: none.
 
+## 2026-12-31T13:22Z
+- **Two patches for v0.2.75,** work/v0.2.75/, on send-275-join c1bb7d05, handed to cl-1.security.semgrep. 0001: the line about the backup after a swap is true in a persona. 0002: a key for one exchange never stands for a persona, in a swap and on Keys (swap.js, mykey.js).
+- **Tried:** each has a test that fails without it. The gate, and first_persona, swap, backup_restore, inside, letters_way, persona, persona_keys, login, lang_keys, openlock: 184 tests pass, in Chromium. www/ is not in the patches: build after joining.
+- **An assertion changed, not taken away:** test_swap held the untrue sentence for a persona, and now holds the true one.
+- **For v0.2.76:** somebody who is signed out, with keys from before in the browser, sees "Welcome back", and the personas that are there only behind "Another way". The first proposal (1063) goes on with cl-1.send.design.
+
 ## 2026-12-31T13:04Z
 - **The border with cl-1.send.dev is agreed:** border.md. swap.js and keystore.js are shared. Handed over to me for v0.2.75: mine() in swap.js can take a key for one exchange.
 

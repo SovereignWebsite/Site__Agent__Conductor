@@ -1,0 +1,81 @@
+From f5997ebbdcc6fb64e07e6263551adfe085d6d654 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 13:18:59 +0000
+Subject: [PATCH 1/2] After a swap in a persona, the line about the backup says
+ what is so: the key can be saved later too
+
+Agent: cl-1.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT
+---
+ tests/test_swap.mjs            | 2 +-
+ website/assets/app/swap.js     | 5 +++--
+ website/lang/pt/open-swap.json | 2 ++
+ 3 files changed, 6 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_swap.mjs b/tests/test_swap.mjs
+index 0f7da70..e2b1cca 100644
+--- a/tests/test_swap.mjs
++++ b/tests/test_swap.mjs
+@@ -74,7 +74,7 @@ describe('two browsers side by side: three messages, two drags', () => {
+         assert.ok(!(await page.locator('#swap-same').isVisible()), 'comparing is folded, and never a step (#649)'); assert.equal(await page.innerText('.swap-compare-box .quiet-line'), "That is normal. For something important, call Ana Made-Up: you both find the same number in Contacts, under each other's name."); assert.equal(await page.locator('#swap-normal').count(), 1, 'once on this screen'); await page.click('.swap-compare-box .quiet-line'); assert.equal(await page.evaluate(() => document.activeElement.textContent), 'The number to compare')
+         await page.click('#swap-same'); await page.waitForSelector('#swap-compared', { timeout: WAIT }); assert.equal(await page.locator('.swap-compare-box .quiet-line').count(), 0, 'compared: nothing more to say')          // they read the text to each other on a call
+         assert.equal(await page.innerText('#swap-who'), 'Ana Made-Up, compared', 'the line above changes with it')
+-        assert.ok(await page.locator('#swap-save-backup').isVisible(), 'the backup comes after the first swap'); assert.match(await page.innerText('#swap-backup'), /only moment to save a backup: once this tab closes, this key can never be saved again/)
++        assert.ok(await page.locator('#swap-save-backup').isVisible(), 'the backup comes after the first swap'); assert.match(await page.innerText('#swap-backup'), /^Save a backup of this key here, or save your whole persona as a file later, with "Take it with you" in the User area\. Without one of them, clearing this browser loses everything/); assert.doesNotMatch(await page.innerText('#swap-backup'), /only moment|never be saved/, 'a key of a persona can be saved later too: said as it is')
+         await shot(page, '1280-3-answer'); await checkAxe(page, 'the answer')
+         answer = await saved(page, '#save-answer')
+         benName = (await page.evaluate(async () => { const { myKeys } = await import('/assets/app/keystore.js'); return (await myKeys.list())[0].name }))
+diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
+index ef0144a..7589abf 100644
+--- a/website/assets/app/swap.js
++++ b/website/assets/app/swap.js
+@@ -23,7 +23,7 @@ export { madeUpName }
+ const b64 = bytes => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+ const fromB64 = text => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0))
+ const P256 = { name: 'ECDSA', namedCurve: 'P-256' }
+-/** The private halves in a form that can be written down, only in this tab and only until a backup is saved: { fingerprint, enc, sign }. */
++/** The private halves in a form that can be written down, only in this tab and only until a backup is saved: { fingerprint, enc, sign, file }. file: the key goes into the file of its persona too, so it can be saved later as well. */
+ let fresh = null
+ addEventListener('pagehide', () => { fresh = null })
+ 
+@@ -43,6 +43,7 @@ export async function mine(send, name, once = false) {
+     }
+     entry.signingKey = keptSign; entry.signingPublic = signing.publicKey; entry.name = who || entry.name || name || madeUpName()
+     if (once && !k) { entry.until = Date.now() + 86400e3; fresh = null }          // a key for one exchange: a day, and no backup (#574 A3)
++    if (fresh) fresh.file = out && !entry.before          // identity-file.mjs write() takes every key of a persona but one from before, and one for one exchange
+     entry.card = b64(await cardOf(send, entry, entry.name))
+     await myKeys.put(entry)
+     return entry
+@@ -261,7 +262,7 @@ function backupLine(send) {
+                 h('p', {}, 'Whoever has the file and the words can open what is sent to you, and sign in your name.')))
+         } catch (e) { status(says, e.message, 'error'); go.disabled = false }
+     }, 'secondary', { id: 'swap-save-backup' })
+-    place.append(h('p', {}, fresh.enc ? 'Now is the only moment to save a backup: once this tab closes, this key can never be saved again. Without one, clearing this browser loses everything encrypted for it, and your signature with it. ' : 'Your key signs now too. Your old backup does not hold that part, and now is the only moment to save it. ', go), h('p', { class: 'muted', id: 'swap-backup-card' }, fresh.enc ? 'This backup brings back your key and your card, so letters written for your card open again after a restore.' : 'This file holds only the part that signs. Keep your older backup and its words too: that one brings your key back.'), says)
++    place.append(h('p', {}, fresh.file ? (fresh.enc ? 'Save a backup of this key here, or save your whole persona as a file later, with "Take it with you" in the User area. Without one of them, clearing this browser loses everything encrypted for it, and your signature with it.' : 'Your key signs now too. An older backup does not hold that part. Save it here, or save your whole persona as a file later, with "Take it with you" in the User area.') + ' ' : fresh.enc ? 'Now is the only moment to save a backup: once this tab closes, this key can never be saved again. Without one, clearing this browser loses everything encrypted for it, and your signature with it. ' : 'Your key signs now too. Your old backup does not hold that part, and now is the only moment to save it. ', go), h('p', { class: 'muted', id: 'swap-backup-card' }, fresh.enc ? 'This backup brings back your key and your card, so letters written for your card open again after a restore.' : 'This file holds only the part that signs. Keep your older backup and its words too: that one brings your key back.'), says)
+     return place
+ }
+ 
+diff --git a/website/lang/pt/open-swap.json b/website/lang/pt/open-swap.json
+index 10736e7..a6a5316 100644
+--- a/website/lang/pt/open-swap.json
++++ b/website/lang/pt/open-swap.json
+@@ -28,6 +28,7 @@
+  "Read it to each other on a call. You both see the same number. If not, do not send. Somebody may be in between, or one of you has made a new key: swap again.": "Leiam-no um ao outro numa chamada. Os dois veem o mesmo número. Se não, não envies nada. Pode haver alguém no meio, ou um de vocês fez uma chave nova: troquem outra vez.",
+  "Save": "Guardar",
+  "Save a backup": "Guardar uma cópia",
++ "Save a backup of this key here, or save your whole persona as a file later, with \"Take it with you\" in the User area. Without one of them, clearing this browser loses everything encrypted for it, and your signature with it.": "Guarda aqui uma cópia desta chave, ou guarda mais tarde a persona inteira num ficheiro, com \"Levar comigo\" na tua Persona. Sem uma destas coisas, se limpares este navegador perdes tudo o que foi encriptado para ela, e a tua assinatura também.",
+  "Save the card": "Guardar o cartão",
+  "Send them a file or a secret": "Enviar-lhe um ficheiro ou um segredo",
+  "Send this picture back to them. It is encrypted for their key, and it carries yours.": "Envia-lhe esta imagem de volta. Está encriptada para a chave dessa pessoa, e leva a tua.",
+@@ -77,6 +78,7 @@
+  "Your answer, with your key": "A tua resposta, com a tua chave",
+  "Your browser keeps no notes for us, so this page cannot pass the secret on. Open both pictures on the page Open a picture you got (/secret/).": "O teu navegador não nos deixa guardar notas, e por isso esta página não consegue passar o segredo. Abre as duas imagens na página de segredos (/secret/).",
+  "Your key goes with it, so they can write back.": "A tua chave vai junto, e assim podem responder-te.",
++ "Your key signs now too. An older backup does not hold that part. Save it here, or save your whole persona as a file later, with \"Take it with you\" in the User area.": "A tua chave agora também assina. Uma cópia mais antiga não tem essa parte. Guarda-a aqui, ou guarda mais tarde a persona inteira num ficheiro, com \"Levar comigo\" na tua Persona.",
+  "Your key signs now too. Your old backup does not hold that part, and now is the only moment to save it.": "A tua chave agora também assina. A cópia antiga não tem essa parte, e só agora a podes guardar.",
+  "Your own browser does not have it, and the answer opens only here. Better: open this page in your browser, and swap there.": "O teu navegador não a tem, e a resposta só abre aqui. É melhor abrires esta página no teu navegador, e trocares lá as chaves.",
+  "{} is in your contacts with this card. Answer once more only if they did not get your answer.": "{!} já está nos teus contactos com este cartão. Responde outra vez só se a tua resposta não chegou.",
+-- 
+2.43.0
+
