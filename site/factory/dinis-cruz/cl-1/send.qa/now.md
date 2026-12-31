@@ -2,11 +2,16 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 54.93 US dollars since the start, an estimate of get_session at 16:31 UTC on 31 December 2026, not a bill. Paid tools: none; sessions started: none; three walks by subagents are part of this session.
+Cost: 60.06 US dollars since the start, an estimate of get_session at 18:21 UTC on 31 December 2026, not a bill. Paid tools: none; sessions started: none.
 
 GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are in a branch of the site, not in a release.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
+
+## 2026-12-31T18:21Z: paused
+- **v0.2.79 is live and looked at, 18:18 to 18:21Z.** All seven kept people have everything: messages, drafts, contacts, files, keys. A person from before is told of the list, their number goes on from where it was, and "Stop" gives it back.
+- This machine was started again at 18:18Z, so no tab of v0.2.78 stood open. In their place: copies begun on the files of v0.2.78, then the live site under them. Nothing lost; the old tabs send messages and files.
+- Paused at Dinis's word (17:25:54Z). What comes next: handover-cl-2.md. No scheduled task, no browser runs. The profiles stay on this machine until a successor has begun.
 
 ## 2026-12-31T18:02Z
 - **v0.2.78 is live and looked at, 17:59 to 18:02Z,** with all seven kept people, bruno and edda first, in tabs of v0.2.77. Nothing is lost; the home page shows each their own key, and a look changes none.
