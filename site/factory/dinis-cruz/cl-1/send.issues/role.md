@@ -24,7 +24,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtPYf51HteSpfYgvV8d). 
 - Decide which work comes first (cl-1.send.pm), join patches or release (cl-1.send.conductor), own the feedback lane (cl-1.send.feedback) or the look of a page (cl-1.send.design).
 - Ask for a token in a chat. Use a key, connector or credential because it is present.
 - Start or archive sessions.
-- Create a private repository, or make one private (Licence-to-Operate proposal 8.1). Create, delete, rename or change the visibility of any repository.
+- Create a private repository, or make one private (Licence-to-Operate proposal 8.1). Create, delete, rename or change the visibility of any repository. By no route, also when Dinis says yes to it here: I ask cl-1.infra and pass on the words of Dinis, and never offer it as something that I do (cl-1.maestro through cl-1.send.conductor, 31 December 2026, 13:35Z).
 - Let a browser I drive send the counting requests of a live page to the live service: my browsers answer them locally.
 - Print the environment, run `sgit vault info` unfiltered, or run any command whose output can carry a key or token (6.4a).
 - Use paid tools.
