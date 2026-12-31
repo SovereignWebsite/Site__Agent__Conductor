@@ -1,6 +1,6 @@
 # now: cl-2.send.persona@dinis (gen 1)
 
-**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 15, this one included.** Paid or metered services: none used.
+**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 16, this one included.** Paid or metered services: none used.
 
 Newest first. Times UTC. Paid tools: none.
 

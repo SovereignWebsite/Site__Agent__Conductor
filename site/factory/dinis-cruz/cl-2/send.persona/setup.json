@@ -1,5 +1,6 @@
 {
   "schema": "agent.setup/1",
+  "title": "<health> <activity> 👤 cl-2.send.persona@dinis (gen 1): <state>",
   "agent": "cl-2.send.persona@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
   "generation": 1,
@@ -16,7 +17,8 @@
     "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
     "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names persona among those still to create"
   },
-  "lane": "The life of a persona on Send, as patches with tests. Which files are whose: cl-1/send.persona/border.md. Not: the look (design), Google Drive (cl-2.send.drive), Messages (cl-2.send.feedback), the rest of the site (cl-2.send.dev), releases (cl-1.send.conductor).",
+  "lane": "A person's name and keys on Send, from first to last",
+  "lane_note": "The life of a persona on Send, as patches with tests. Which files are whose: cl-1/send.persona/border.md. Not: the look (design), Google Drive (cl-2.send.drive), Messages (cl-2.send.feedback), the rest of the site (cl-2.send.dev), releases (cl-1.send.conductor).",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.persona/", "access": "push", "key_commit": "c0a9d0b" },
@@ -26,7 +28,11 @@
     { "repo": "SGit-AI/SGit-AI__Website__Send__API", "access": "read (public clone), for the tests" }
   ],
   "key": { "file": "site/keys/cl-2.send.persona.json", "commit": "c0a9d0b", "signing_fingerprint": "sha256:7cb60e8210401f8e", "note": "A session key: it ends with this session." },
-  "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
+  "credentials_used": {
+    "used": ["GitHub, by the git and gh of this session", "the session tools (messages, reading sessions and events, public repositories to read)"],
+    "not_used": "anything else that is present, connectors too. Its use needs the yes of Dinis in this session"
+  },
+  "secrets_incidents": [],
   "budget": {
     "owner": "Dinis Cruz",
     "model": "read from get_session, not named in files",
@@ -34,10 +40,11 @@
     "quote_rule": "any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session first",
     "cost_line": "the top of now.md, from get_session, with the time, the tokens and the pushes"
   },
-  "licence": { "state": "not issued. Draft: the licence of cl-1.send.persona" },
+  "licence": { "state": "not issued. Draft: SovereignWebsite/Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json" },
   "recycle": { "mode": "compact, do not recycle", "handover_file": "restart.md" },
+  "compact_hook": ".claude/settings.json, SessionStart 'compact', with tools/after-compact.sh, in this repository",
   "role_file": "role.md",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
-  "updated_at": "2026-12-31T19:57Z"
+  "updated_at": "2026-12-31T19:58Z"
 }
