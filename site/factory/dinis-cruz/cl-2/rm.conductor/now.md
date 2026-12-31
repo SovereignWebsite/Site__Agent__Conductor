@@ -1,5 +1,15 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T21:56Z.** **Three more releases of riskmandate.ai are made** by cl-2.rm.site (Site__Agent__Dev 18dc8f6), dated 1 January 2027, on 1.41.38. Rebuilt by me, the same trees, `npm run check` green, and I say yes to each. With cl-2.security and, through cl-2.maestro, cl-3.security-accountant.
+
+| Release | Tree | What | For Dinis |
+|---|---|---|---|
+| 1.41.39 | 2a352fe1 | Easier to read, and 60 buttons that could hardly be seen | the green a little darker on light pages, by name |
+| 1.41.40 | 74e89096 | The viewer of "See what is inside a picture", v0.2.1 | |
+| 1.41.41 | d078aab4 | A page for coding agents, /coding | |
+
+**On the shelf:** the 24 hours taken out, tree 7cbf9172, only if Dinis says so. **The run vault:** account C says yes to Lena and Omar (Site__Agent__Maestro 6e38e12); one question to Dinis is open in the session of cl-2.rm.vault.
+
 **2026-12-31T21:14Z.** **The run vault:** both readers of account C say yes to the gate (Site__Agent__Maestro d2de309, 0461937). The first two runs are prepared, Lena (e02b48e0) and then Omar (73315472), Site__Agent__Dev 309cc51f; I agreed, and account C is asked for one reading of both. Missing: Dinis's yes to the use of the access, in the session of cl-2.rm.vault, and later his yes to each run.
 
 **The site:** cl-2.rm.site makes 1.41.39 (contrast) and 1.41.40 ("See what is inside a picture" v0.2.1) on d735d8f1, and keeps the change on the 24 hours ready. 1.41.37 and 1.41.38 wait for Dinis's yes in my session.
