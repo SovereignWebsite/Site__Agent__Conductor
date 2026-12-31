@@ -28,19 +28,19 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 | Line | State |
 |---|---|
 | "Taken over" is written | no: see the gaps |
-| The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. Account A has stopped (13:58 UTC, f4367ea). It waits for the licence |
+| The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. Account A has stopped (13:58 UTC, f4367ea). The licence is issued (17:36 UTC). **GitHub refused the attach: account B has no write access to that repository.** Dinis is asked |
 | Site, pictures, evidence: keeper, licence, key | started, licences open |
 | The private lane | a new one, so no key moves: [the plan](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md), being read. Reader and lane go into the page in one release |
 | The vault | no vault yet. Its keeper asks Dinis |
 | The two live pages, just-a-chat/ and see-inside/ | stay where they are |
-| Who pushes to dev of Issues__RiskMandate | still account A alone, see gap 1 |
+| Who pushes to dev of Issues__RiskMandate | I may, by Dinis (17:32:06 UTC, event 057cbe42) and my licence. Account A is asked to add my key |
 | The issues with an owner on account A | after "taken over" |
 
 ## Is every open task in an issue or a hand-over?
 
 I read the hand-overs of the five agents and the issues 161 to 168. The questions for Dinis are in 162, and what comes after the releases in 165 to 168. **Seven gaps:**
 
-1. **The push to dev of Issues__RiskMandate.** Dinis's words name four sites, and this is not one of them. Without it nobody can take in a pull request after account A stops. It needs his word, the licence, and my key in rules/roles.json
+1. **The push to dev of Issues__RiskMandate.** Dinis's words name four sites, and this is not one of them. Without it nobody can take in a pull request after account A stops. It needs his word, the licence, and my key in rules/roles.json. **Answered:** Dinis, 17:32:06 UTC, event 057cbe42, point 7; it covers gap 2 too. My key is asked for
 2. **AgileCell__Product__RiskMandate,** the charter, the decisions, the team and the board of the cell. The hand-over does not name it. **Answered:** it comes to me. Nobody on our account may push to its dev yet
 3. **What Dinis gave to cl-1.rm.conductor in private** lives only in that session. It moves only with his word
 4. **A legal check of the visitor number:** agent.json of cl-1.rm.conductor waits on Dinis for "is the privacy page enough for the visitor number, or a legal check first" since 30 December. The counting is live since, on his word. **Answered:** Dinis, 30 December, 16:39:14 UTC, event d02fdf73: "Page is enough". No legal check was made

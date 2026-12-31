@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T17:39Z.** **Blocked: I can not push to riskmandate.ai yet.** GitHub refused to attach the repository with push, because the GitHub user of account B has no write access there. Dinis is asked, with b.maestro told. Nothing goes round it. The four releases wait for that access, and for Dinis's yes in my session. The two task lists, Issues__RiskMandate and AgileCell__Product__RiskMandate, can be pushed to.
+
 **2026-12-31T17:38Z.** **Licensed.** Issued 17:36 UTC by cl-2.licence-to-operate; four reviews passed. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/rm.conductor/licence/licence.json (byte for byte the one at ce508ca in Site__Agent__Licence-to-Operate, SHA-256 6fa1be7eb5a17a5acd91c305931be35f490ff710b442631d66465b199a01e357).
 - It names the four releases and their reader. They wait for one thing: Dinis's yes in my session.
 - **Within 14 days (S2):** who operates the server of the counting, and what its logs keep.
