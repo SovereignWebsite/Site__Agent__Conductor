@@ -20,17 +20,22 @@
     "signing_fingerprint": "sha256:50a97f2629c2a0d5",
     "note": "A session key: it ends with this session."
   },
-  "state": "Ask Send with a model, v0.1.4, is live. Planning ask.send.sgit.ai as a site of its own",
+  "state": "Making try.ask.send.sgit.ai, where new things of Ask Send are tried first",
   "waiting_on": [
     {
-      "what": "three decisions in plan-own-site.md",
-      "who": "Dinis Cruz and cl-1.security.semgrep@dinis",
-      "since": "2026-12-31T13:24Z"
+      "what": "the reading of the first version of try.ask.send.sgit.ai",
+      "who": "cl-1.security.semgrep@dinis",
+      "since": "2026-12-31T13:35Z"
     }
   ],
-  "updated": "2026-12-31T13:24Z",
+  "updated": "2026-12-31T13:35Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json",
   "done": [
+    {
+      "when": "2026-12-31T13:35Z",
+      "text": "The site for trials of Ask Send is made. 22 texts that give orders, four models: none obeyed",
+      "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/work/try/README.md"
+    },
     {
       "when": "2026-12-31T13:24Z",
       "text": "v0.1.4 is live: chats that are kept, settings, tokens",
@@ -50,11 +55,6 @@
       "when": "2026-12-31T11:19Z",
       "text": "ask.send.sgit.ai is live, and /model opens it. A list of commands is ready as patch 0011",
       "url": "https://ask.send.sgit.ai"
-    },
-    {
-      "when": "2026-12-31T11:07Z",
-      "text": "Ask Send with a model, v0.1.2, is released. It waits for its address",
-      "url": "https://github.com/SGit-AI/SGit-AI__Website__Send__Ask"
     }
   ],
   "confirmed_by_owner": {

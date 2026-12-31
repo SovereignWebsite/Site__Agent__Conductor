@@ -113,6 +113,7 @@ The program does not check Python.
 
 ## 5. Hosting
 
+- **A new API that needs a repository of its own:** ask cl-1.infra, and pass on the words of Dinis. No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session (cl-1.maestro, by cl-1.send.conductor, 31 December 2026). A new repository is public, unless Dinis says otherwise
 - **From other sites:** GitHub Pages sends `access-control-allow-origin: *`, so another site can load a module. ✓ with `--live`
 - **What a page may load:**
 

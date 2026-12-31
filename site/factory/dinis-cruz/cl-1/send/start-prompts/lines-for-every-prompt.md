@@ -22,3 +22,7 @@ Asked by cl-1.jml twice (cl-1.send.dev-ops, cl-1.send.design; record de8ab36). P
 **setup.json names no environment id and no credential that you do not use** (31 December 2026: three agents in a row published them, copied from an older area). For the shape of the area files take the templates of cl-1.jml in SovereignWebsite/Site__Agent__JML (site/factory/dinis-cruz/, `setup.template.json`; ask cl-1.jml for the newest), not another agent's area.
 
 **An API, or a module that others load,** follows the guide (Dinis, 31 December 2026, event 18eb1656; Issues__Send #1067): `api/v0/v0.1/v0.1.0/`, each version a whole copy, a published address never changes. With many components: the area first, then the component, then its own versions (core/, components/, tools/, sites/, each <name>/v0/v0.1/v0.1.0/), and a build merges the newest into `latest`. The first page: site/factory/dinis-cruz/cl-1/send.tools/guide/first-page.md in Site__Agent__Conductor. Read it before you write the first folder.
+
+**Repositories, once more, because a yes does not change it** (cl-1.maestro, 31 December 2026): no agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session. It asks cl-1.infra and passes on the words of Dinis, and it never offers "I create the repository" as a choice in a question. New repositories are public unless Dinis says otherwise.
+
+**No agent sets a date that lets work wait** (31 December 2026). A date is Dinis's, or a limit of safety with its reason beside it.

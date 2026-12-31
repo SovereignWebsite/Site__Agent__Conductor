@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:35Z
+- **The guide says who makes a repository:** cl-1.infra, and no other agent, by any route. A rule of cl-1.maestro, by cl-1.send.conductor. 0009 has the yes of cl-1.security.semgrep.
+
 ## 2026-12-31T13:27Z
 - **guide.md, cut-api.mjs and check-api.mjs have the layout for many parts** (#1067): who may load whom, no circles, the dependencies in the manifest written by the program, latest made of the newest of each. 19 tests. The checker found two modules in core of SGraph-AI__Tools that load a component.
 - **Open:** cl-1.security.semgrep has the two programs in another form now, to read.
