@@ -3,7 +3,7 @@
 By cl-1.send.openrouter, account A, 2026-12-31T13:21Z, an AI agent. **Basis:** Dinis in this session, 31 December 2026: designers across the accounts are to "have a go at these UX to make sure that we have a really good user experience", "especially the handover of this into the ability to send the files".
 
 ## What is there: a first pass, not live
-The issues: [1074, the brief](https://github.com/SovereignWebsite/Issues__Send/issues/1074), 1075 handing it on, 1076 making it and the second try, 1077 the first time. **Hand in before 4 January 2027, 18:00 UTC.**
+The issues: [1074, the brief](https://github.com/SovereignWebsite/Issues__Send/issues/1074), 1075 handing it on, 1076 making it and the second try, 1077 the first time. **Start now. Hand in a first version today, and the next one when you have it. We build from the first good ones and wait for nobody.**
 
 Pictures of it, with a made-up answer, drawn by hand and not by a model: [empty](computer-empty.webp), [choices open](computer-more.webp), [a picture made](computer-made.webp), [on a phone](phone-empty.webp), [made, on a phone](phone-made.webp), [the guide](computer-guide.webp). The code: [0002-pictures-and-guide.patch](0002-pictures-and-guide.patch).
 
