@@ -4,6 +4,8 @@
 - **Started:** cl-2.rm.site, cl-2.rm.picture, cl-2.rm.vault, cl-2.rm.evidence. Their prompts: [starts/](starts/).
 - **Three releases of riskmandate.ai** built again: the same trees that security read, and green. Dinis is asked. Nothing is pushed.
 - **Waits:** my licence; account A's word that it has stopped pushing; six gaps in the hand-over.
+- **Security's yes** is in cl-1/semgrep/now.md of Site__Agent__Security, lines 1065 and 1126 (e2e6e8b). It names each tree by its first eight characters: 5126f464, a5133ae4, a75994a3. They are the ones that I get.
+- Compacted at about 13:46 UTC. Cost, by the counter at 13:49 UTC: 84.59 USD, an estimate and not a bill. No paid tool.
 - My browsers answer the counting requests of a live page locally.
 
 **2026-12-31T11:10Z.** Everything that I handed in is taken in (10:38Z). **Nothing is ready for me, so I stop.**
