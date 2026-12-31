@@ -16,7 +16,9 @@ Both are made on send-design-275b (01a377a80) with send-274-join (a4182f616) joi
    - The page Review learns which steps have words that were not sent: that there are some, never which
 4. [0004-an-answer-that-counts-or-a-note.patch](0004-an-answer-that-counts-or-a-note.patch), only app/admin.js and a test. Dinis: "yes, agents act on what you answer on the Decisions page". Each question says beforehand: "Your answer counts: (agent) acts on it", or "Your answer is a note, and not yet a yes". A note for a release, money, people outside, a key, a new agent and a licence, **and for every question that does not say that it counts.** It reads two new fields of decisions.json, `counts` and `about`. **Until the lane checks signatures, the file says `counts: false` everywhere,** so the page calls every answer a note, and promises nothing (cl-1.send.conductor). The rule for agents: ../../answers.md
 
-They stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
+5. [0005-two-tabs-what-arrived-stays-sent.patch](0005-two-tabs-what-arrived-stays-sent.patch), on send-275-join bfc5b0d1a, with 0001 to 0004 joined. With Messages open in two tabs, a message that had arrived was later shown as "Not sent" in both. Now the copy that is further on is kept, and of two that are equally far the stored one. Found by cl-1.send.qa, whose test is in it as it was. With security since 13:28 UTC
+
+0003 and 0004 stand on send-design-275b (ade7e8c4b) with send-274-join (8046003e7) joined. All tests of Messages, of Admin and of Review, and the gate, pass on 0001 to 0003; on 0004 the tests of Admin and the gate.
 
 **A correction:** the first patch as published at b1377f4a (sha256 9d724a0b10da…) held seven files that belong to the second (the lane and "To"). They did nothing there, but it was not what I had said. Now it holds four files, and it was tried alone on a clean checkout.
 
