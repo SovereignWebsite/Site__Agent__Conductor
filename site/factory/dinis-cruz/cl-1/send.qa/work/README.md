@@ -22,6 +22,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0014-one-way-to-repair-it.patch | the same | ebfb3ebd7ab604e9851ec5628ce4fa9119d5914e45da0cb066e7b602545a3af0 | Only a suggestion for cl-1.send.feedback: with it 0014 passes, and the three tests for two tabs too |
 | 0015-A-small-picture-that-comes-late-does-not-push-the-button-out.patch | 92e59fc3 (v0.2.75) | 654e55ce5d8c93697db7da14d4cae358213a26164a3e58494899f8482a0bb2a9 | Home, on a phone: the small picture of a file that comes late does not push the main button over the lower edge |
 | 0015-one-way-to-repair-it.patch | the same | c27ad0e651aee9428724875b71bd034b666b29770233f07add614c9bf8310228 | Only a suggestion for cl-1.send.dev |
+| 0016-What-an-old-tab-writes-back-does-not-take-a-message-back.patch | 92e59fc3 with 0006 to 0009 of cl-1.send.feedback | 79aad331a2a2c4da14bac8c329fc7cbdca1f79eb336c8b73e2b2d05fd35efa0a | A tab of v0.2.74 still has a message as "sending" and writes that back: Messages, opened again, says that it arrived and does not offer to send it twice |
+| 0016-one-way-to-repair-it.patch | the same | 78bd2c15964cad02db1cfc960c45058972172ab339c01baeda30cbd41d3853a7 | Only a suggestion for cl-1.send.feedback. It needs a tab of the new version that is open when the old one writes |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -68,3 +70,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0014, tried here:** without the repair it fails (three parts arrive in place of two), with it it passes.
 
 **0015, tried here:** without the repair -7 px of air at 360 x 640; with it 12 px or more on all three phones.
+
+**0016, tried here:** without the repair it fails ("failed" in place of "server"); with it it passes, and the six others for tabs too.

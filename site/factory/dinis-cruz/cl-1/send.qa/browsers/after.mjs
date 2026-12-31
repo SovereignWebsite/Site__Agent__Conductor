@@ -1,0 +1,18 @@
+/* after.mjs: the second release that bruno and edda live through: their tabs of the two versions before are open still, are used, and take nothing away. node after.mjs <the new version>, with the people themselves and `live`. */
+import { meet, go, WAIT } from './people.mjs'; import * as D from './does.mjs'
+const want = process.argv[2], stamp = new Date().toISOString().slice(11, 16), ver = p => p.locator('[data-version]').first().getAttribute('data-version').catch(() => '?')
+const step = async (who, what, f) => { try { const [ok, more] = await f(); console.log(ok ? 'ok  ' : 'FAIL', who + ':', what, '|', JSON.stringify(more)) } catch (e) { console.log('FAIL', who + ':', what, '|', e.message.split('\n')[0]) } }
+const tabs = async (c, at) => { const out = []; for (const p of c.pages()) if (new URL(p.url()).pathname === at) out.push([await ver(p), p]); return out }, has = (got, all) => all.every(w => got.some(g => g.includes(w)))
+const state = (p, words) => p.locator('.fb-message', { hasText: words }).first().getAttribute('data-state', { timeout: WAIT })
+{   const { c, leave } = await meet('bruno'), was = ['Plum one', 'Plum two'], p = await c.newPage(); let old = await tabs(c, '/feedback/')
+    await step('bruno', 'a new tab is of the new version, and the history is there', async () => { const m = await D.messages(p); return [await ver(p) === want && has(m.words, was), { version: await ver(p), ...m }] })
+    await step('bruno', 'a message from the new tab', async () => { await p.fill('#fb-text', `Plum three, ${want}`); await p.click('#fb-send'); await p.waitForTimeout(1500); return [await state(p, 'Plum three') === 'server', await state(p, 'Plum three')] })
+    for (const [v, o] of old) await step('bruno', `the old tab of ${v}: letters typed in it take nothing away`, async () => { await o.locator('#fb-text').pressSequentially('ab'); await o.waitForTimeout(900); const m = await D.messages(p); return [has(m.words, [...was, 'Plum three']) && await state(p, 'Plum three') === 'server', m.words] })
+    await p.close(); await leave() }
+{   const { c, leave } = await meet('edda'), was = ['Quince one', 'begun in tab one'], p = await c.newPage(), old = await tabs(c, '/feedback/'), send = await tabs(c, '/send/')
+    await step('edda', 'a new tab is of the new version, and all is there', async () => { const a = await D.all(p); return [await ver(p) === want && has(a.messages.words, was) && has(a.sent, ['scones', 'jam']), { version: await ver(p), ...a }] })
+    for (const [v, o] of old) await step('edda', `a message from the old window of Messages, ${v}`, async () => { await o.fill('#fb-text', `Quince from ${v}`); await o.click('#fb-send'); await o.waitForTimeout(1500); return [await state(o, `Quince from ${v}`) === 'server', await o.locator('.fb-why').allInnerTexts()] })
+    for (const [v, o] of send) await step('edda', `a file from the old /send/, ${v}`, async () => { if (await o.isVisible('#sent-note')) await go(o, '/send/'); await o.setInputFiles('#file', { name: `quince-${v}.txt`, mimeType: 'text/plain', buffer: Buffer.from('Made-up.') }); await o.waitForTimeout(700); await o.click('#go'); await o.waitForSelector('#sent-note', { timeout: WAIT }); return [true, `page of ${await ver(o)}`] })
+    await step('edda', 'a new tab afterwards: the old and the new, each once', async () => { const a = await D.all(p), n = w => a.messages.words.filter(x => x.includes(w)).length; return [has(a.messages.words, was) && old.every(([v]) => n(`Quince from ${v}`) === 1) && has(a.sent, ['scones', 'jam', ...send.map(([v]) => `quince-${v}`)]), a] })
+    await p.close(); await leave() }
+console.log('done', stamp, 'to', new Date().toISOString().slice(11, 16)); process.exit(0)

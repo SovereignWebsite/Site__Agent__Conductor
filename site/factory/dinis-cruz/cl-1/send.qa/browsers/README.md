@@ -15,6 +15,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **keep.mjs** holds the browsers open. The file `version` in their folder says what they get at that address: `live`, or the www/ of a branch.
 - **first.mjs** makes the first day of each again. **does.mjs** has the presses.
 - **renewed.mjs** is for after a release: first the pages that stood open, then what was kept.
+- **after.mjs** is for each release after that: bruno and edda use their tabs of the versions before, over the new one. `node after.mjs v0.2.75`
 - **old-tabs.mjs** asks if a tab from before a release writes over what a new one wrote. For twins.
 - **letter.mjs** lets anna and finn swap keys, and write to each other.
 - **menu.mjs** walks the menu and Ask Send, on twins.

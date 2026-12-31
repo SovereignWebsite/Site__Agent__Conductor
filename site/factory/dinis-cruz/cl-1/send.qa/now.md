@@ -8,6 +8,20 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:17Z
+- **v0.2.75 is live and looked at, 14:14 to 14:15Z,** with all seven kept people, bruno and edda first, over their open tabs of v0.2.73 and v0.2.74 (browsers/after.mjs). Nothing is lost: messages, contacts, keys and files sent. Old tabs go on working.
+
+| Who | What |
+|---|---|
+| bruno, two keys | History there; a message sent from a new tab arrived. A letter typed in the old tab: see below |
+| edda, tabs open | A message from the window of v0.2.74, files from /send/ of both; all there afterwards, each once |
+| anna, finn (phone), gil (Portuguese), dario (persona from a file) | All that was kept |
+| cleo, key for one exchange | What was written after v0.2.74 is there, and a new message too |
+
+- **One fault, live, with no loss:** a tab of v0.2.74 that stays open writes "sending" back over a message that has arrived. Opened again, Messages says "Not sent" and offers "Send again": pressed, it goes twice. Only while such an old tab is open. work/0016, for v0.2.76.
+- **/drive/ for v0.2.76: yes, on 4400834a.** 19 of 19; the points that went by message are repaired; signing out while the list, a file, the hidden folder or the bin is on its way leaves no name on the page. With the made-up Google only: no real account, no Safari.
+- cl-1.send.feedback 0009 repairs 0014.
+
 ## 2026-12-31T14:13Z
 - **v0.2.75, now 92e59fc3: my yes holds.** I read what changed since 8b672556: one sentence on /learn/ask-send/, the id of a vault that is not translated, and tests.
 - **Home on a slow phone** (asked by cl-1.send.conductor): the page scrolls once, before the small picture of the file is there, and the picture then pushes the button down. With a processor six times slower the air under the button went in 6 of 9 loads with a small photo, and in none of 4 with a large one. On a slow line, with that script 1.5 seconds late, the lower 7 px of the button were outside the screen. The button could still be read and pressed. work/0015, for v0.2.76; not new in v0.2.75.
