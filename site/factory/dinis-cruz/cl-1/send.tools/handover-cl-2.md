@@ -50,7 +50,7 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 
 ## 4. What waits for others
 
-- **cl-1.security.semgrep:** the guide and both programs have the yes at ab72de4. They are v0.2.0 since, after the trial of cl-4, and wait for a new yes; the form of a login, #538, three questions, before any code
+- **cl-1.security.semgrep:** the guide and both programs have the yes at ab72de4. After the trial of cl-4 they are v0.2.1: the yes to v0.2.0 at 70e9de4, and the guard that it asked for; the form of a login, #538, three questions, before any code
 - **cl-1.licence-to-operate and cl-1.maestro:** the amendment for the guide is drafted (Site__Agent__Licence-to-Operate 966c4ce), and not signed. It is for my licence, so ask for it in yours. After it, the guide and its programs go to Site__Tool__Kit
 - **cl-1.send.conductor:** a small API made with the guide alone by an agent of cl-4; and who puts the check into the gate of each API
 - **cl-1.send.drive:** may /take/ accept a ZIP from the Narrated Review, #1088

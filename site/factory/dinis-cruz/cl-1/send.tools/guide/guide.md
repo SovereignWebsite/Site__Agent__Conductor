@@ -168,9 +168,9 @@ node cut-api.mjs site/api v0.1.1 --tests-on v0.1.0       3. the new tests on the
 node cut-api.mjs site/api v0.1.1                         4. closed. Then as from step 6 above
 ```
 
-The third line works on a copy that is thrown away. It says so when the new tests are green on the old code: then no test shows what you repaired.
+The third line works on a copy that is thrown away. It says so when the new tests are green on the old code: then no test shows what you repaired. It runs the code of the repository, so it is for your own machine and not for a workflow: with `CI` set it refuses.
 
-**The two programs.** Copy both into `tools/` of your repository, side by side, because one loads the other. `--version` says which ones you have; this page goes with v0.2.0. A new one is said on [#1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067). They need Node 22 and nothing else.
+**The two programs.** Copy both into `tools/` of your repository, side by side, because one loads the other. `--version` says which ones you have; this page goes with v0.2.1. A new one is said on [#1067](https://github.com/SovereignWebsite/Issues__Send/issues/1067). They need Node 22 and nothing else.
 
 **What stands to surprise you**
 

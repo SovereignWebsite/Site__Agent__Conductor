@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T15:02Z
+- **The two programs of the guide are v0.2.1:** cl-1.security.semgrep said yes to v0.2.0 (70e9de4, 15:02Z) with one guard to add, and it is in: `--tests-on` runs code, so it refuses where CI is set, and where the API holds a link. 27 tests.
+
 ## 2026-12-31T15:01Z
 - **The guide for APIs after its first real trial** (#1067): cl-4.send.conductor made an API with it alone and wrote down twelve guesses. The two programs are v0.2.0: a version is closed by the published branch and not by any commit, "not closed" while it is made, `--begin`, and `--tests-on` for the new tests on the old code. The small points are in the text. 26 tests. cl-1.security.semgrep has to read both programs again.
 

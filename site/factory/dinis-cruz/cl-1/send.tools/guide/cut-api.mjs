@@ -4,7 +4,8 @@
  *   node cut-api.mjs site/api v0.1.0                  a whole version, api/v0/v0.1/v0.1.0/
  *   node cut-api.mjs site/api core/zip v0.1.0         one part, api/core/zip/v0/v0.1/v0.1.0/. What it loads of other parts is written under "dependencies"
  *   node cut-api.mjs site/api [core/zip] v0.1.1 --begin              begins v0.1.1: a whole copy of the version before it, without its manifest
- *   node cut-api.mjs site/api [core/zip] v0.1.1 --tests-on v0.1.0    runs the tests of v0.1.1 on the code of v0.1.0. They have to be red there, or no test shows what was repaired
+ *   node cut-api.mjs site/api [core/zip] v0.1.1 --tests-on v0.1.0    runs the tests of v0.1.1 on the code of v0.1.0. They have to be red there, or no test shows what was repaired.
+ *                                                                    It runs the code of the repository, so with CI set it refuses, unless one adds --i-run-this-code
  *   ... [--published origin/dev]                      the branch from which people load. Else origin/dev, origin/main, or with neither the commits that are here
  *   ... [--base /api/]                                where the folder is served: / on a host that is only an API
  *
@@ -64,6 +65,7 @@ export function begin(api, v, { part = '' } = {}) {
 /** Runs the tests of v on the code of an older version, in a copy that is thrown away. { own, old }: did they pass on v, and on the older one. */
 export function testsOn(api, v, old, { part = '', show = () => {} } = {}) {
     const now = folder(api, part, v), then = folder(api, part, old), isTest = f => /(^|\/)tests?\//.test(f) || /\.test\.m?js$/.test(f), run = f => /\.test\.m?js$/.test(f), list = files(now).filter(run); if (!list.length) throw new Error(`${v} has no test: a file with a name such as size.test.mjs`); files(then)
+    const link = readdirSync(api, { recursive: true, withFileTypes: true }).find(e => !e.isFile() && !e.isDirectory()); if (link) throw new Error(`${path.join(link.parentPath, link.name)} is a link. With one in the API nothing is copied and nothing is run`)
     const env = { ...process.env }; delete env.NODE_TEST_CONTEXT; const go = dir => { const r = spawnSync(process.execPath, ['--test', ...list], { cwd: dir, env, encoding: 'utf8' }); show(r.stdout + r.stderr); return r.status === 0 }
     const own = go(now), copy = mkdtempSync(path.join(tmpdir(), 'cut-api-')); try {
         cpSync(api, path.join(copy, 'api'), { recursive: true }); const dir = path.join(copy, 'api', part, at(old)); for (const f of files(dir).filter(isTest)) rmSync(path.join(dir, f)); for (const f of files(now).filter(isTest)) { mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); cpSync(path.join(now, f), path.join(dir, f)) } return { own, old: go(dir) }
@@ -73,9 +75,10 @@ export function testsOn(api, v, old, { part = '', show = () => {} } = {}) {
 if (process.argv[1] && path.resolve(process.argv[1]) === new URL(import.meta.url).pathname) {
     const args = process.argv.slice(2), take = n => { const i = args.indexOf(n); return i < 0 ? null : args.splice(i, 2)[1] ?? '' }, flag = n => { const i = args.indexOf(n); return i >= 0 && !!args.splice(i, 1) }
     if (flag('--version')) { console.log(`cut-api.mjs ${VERSION}`); process.exit(0) }
-    const base = take('--base') ?? '/api/', published = take('--published'), on = take('--tests-on'), start = flag('--begin'), [api, x, y] = args, part = y ? x : '', v = y ?? x
+    const base = take('--base') ?? '/api/', published = take('--published'), on = take('--tests-on'), start = flag('--begin'), sure = flag('--i-run-this-code'), [api, x, y] = args, part = y ? x : '', v = y ?? x
     if (!api || !v || !/^\/([\w.-]+\/)*$/.test(base ?? '')) { console.error('node cut-api.mjs site/api [core/zip] v0.1.0 [--begin | --tests-on v0.0.9] [--published origin/dev] [--base /api/]'); process.exitCode = 2 } else try {
         if (start) { const from = begin(api, v, { part }); console.log(`${v} is begun, as a copy of ${from}. Now: a test that is red, the change, the README. Then --tests-on ${from}, and cut-api.mjs without a flag`); process.exit(0) }
+        if (on !== null && process.env.CI && !sure) { console.error('--tests-on runs the code of this repository, and CI is set, so it does not start. If you know whose code it is: --i-run-this-code'); process.exit(2) }
         if (on !== null) { const r = testsOn(api, v, on, { part, show: t => console.log(t) }); console.log(`The tests of ${v}: ${r.own ? 'green' : 'RED'} on ${v}, ${r.old ? `GREEN on ${on} too, so no test shows what was repaired` : `red on ${on}, as they should be`}.`); process.exit(r.own && !r.old ? 0 : 1) }
         const r = cut(api, v, { part, base, published }); console.log(`${part ? part + ' ' : ''}${v}: ${r.files} files. Its modules weigh ${(r.weight / 1024).toFixed(1)} KB, for the README.${Object.entries(r.dependencies).map(([p, w]) => ` It loads ${p} ${w}.`).join('')} manifest.json ${r.manifest}. latest is ${r.newest}`) } catch (e) { console.error(e.message); process.exitCode = 1 }
 }

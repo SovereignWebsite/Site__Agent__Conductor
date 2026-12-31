@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process'
 import { readFileSync, readdirSync, existsSync, lstatSync } from 'node:fs'
 import path from 'node:path'
 
-export const VERSION = 'v0.2.0'          // of this program and of cut-api.mjs, which go together
+export const VERSION = 'v0.2.1'          // of this program and of cut-api.mjs, which go together
 export const SINCE = '2026-12-31T12:54:45Z'          // the word of Dinis on the layout
 /** The areas of an API with many parts, and their order: a part loads from its own area and from those before it (Dinis, 31 December 2026, 13:20 UTC; the pattern of SGraph-AI__Tools). */
 export const AREAS = ['core', 'components', 'tools', 'sites']
