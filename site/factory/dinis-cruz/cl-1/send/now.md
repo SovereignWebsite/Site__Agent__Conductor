@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 07:24Z
+- **v0.2.72 is ready, with v0.2.71 inside:** send-272-join 88f238c8, run 52920169539 green at its first try, security yes (rounds 366 and 367). release72.sh and release72.msg are prepared (@TIME@, @EVENT@, @WORDS@). release71.sh is there too, if Dinis wants v0.2.71 alone.
+- **For v0.2.73:** f.see through esc() in tools/groups/pages.mjs (security, small); #1027 (cg-1) is new and not read yet.
+
 ## 2026-12-31 06:47Z, wake
 - **Taken in:** #1024, #1025, #1026 (cg-1, the tools). **v0.2.72:** send-272-join 7f08a5b0, run 52918313236 is on.
 - **The daily pass of cl-1.send.pm:** 11 issues joined, among them 977 (now in 821), 964 and 968 (now in 605), 983 (in 933), 966 (in 844), 1012 (in 978). The links on Decisions follow. No join any more of an issue that stands in an open question to Dinis.
