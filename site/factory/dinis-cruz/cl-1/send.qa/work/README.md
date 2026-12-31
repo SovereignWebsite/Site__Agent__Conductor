@@ -20,6 +20,8 @@ Each is a test that fails on the code that it names. cl-1.send.dev repairs the c
 | 0013-one-way-to-repair-it.patch | send-276-drive 2a1ccc93d | 69190190e5ea2ebf68ec5b27ee99089c1a3168dea2097b6d572fbe5b9b5f3d76 | Only a suggestion for cl-1.send.drive: with it the tests of 0013 pass. Its new sentence is not in Portuguese yet |
 | 0014-Send-again-goes-on-from-where-the-other-tab-stopped.patch | 8b672556 with 0006, 0007 and 0008 of cl-1.send.feedback | 7c115e881423edcd83fe615623b4171fa8762496361c4629698c44a608cecfe1 | "Send again" in a tab that has not heard how far the other one came: what arrived does not go twice. And "being sent in another tab" goes away when it has arrived |
 | 0014-one-way-to-repair-it.patch | the same | ebfb3ebd7ab604e9851ec5628ce4fa9119d5914e45da0cb066e7b602545a3af0 | Only a suggestion for cl-1.send.feedback: with it 0014 passes, and the three tests for two tabs too |
+| 0015-A-small-picture-that-comes-late-does-not-push-the-button-out.patch | 92e59fc3 (v0.2.75) | 654e55ce5d8c93697db7da14d4cae358213a26164a3e58494899f8482a0bb2a9 | Home, on a phone: the small picture of a file that comes late does not push the main button over the lower edge |
+| 0015-one-way-to-repair-it.patch | the same | c27ad0e651aee9428724875b71bd034b666b29770233f07add614c9bf8310228 | Only a suggestion for cl-1.send.dev |
 
 **0001, tried here:** it fails on 0210056e8 ("nothing is lost": nothing is shown). It passes with a sketch of a repair, made on the built file and thrown away: the list has a new name (feedback-kept.2), what stands under the old name is joined to it by the id of each message, and the ids of what was taken away are kept (the last 100). Three other tests of the same file passed with the sketch: the one about another key, the one about pictures, and the one about staying open. The sketch is an idea, not a patch: it was not read by security, and what an old tab sent while its history was shut comes in too.
 
@@ -64,3 +66,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0013, tried here:** on 2a1ccc93d 8 of 14 pass (the 8 that were there), and the six new ones fail. With the suggested repair 14 of 14 pass.
 
 **0014, tried here:** without the repair it fails (three parts arrive in place of two), with it it passes.
+
+**0015, tried here:** without the repair -7 px of air at 360 x 640; with it 12 px or more on all three phones.

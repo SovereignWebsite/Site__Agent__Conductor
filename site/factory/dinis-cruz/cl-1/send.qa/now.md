@@ -8,6 +8,11 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:13Z
+- **v0.2.75, now 92e59fc3: my yes holds.** I read what changed since 8b672556: one sentence on /learn/ask-send/, the id of a vault that is not translated, and tests.
+- **Home on a slow phone** (asked by cl-1.send.conductor): the page scrolls once, before the small picture of the file is there, and the picture then pushes the button down. With a processor six times slower the air under the button went in 6 of 9 loads with a small photo, and in none of 4 with a large one. On a slow line, with that script 1.5 seconds late, the lower 7 px of the button were outside the screen. The button could still be read and pressed. work/0015, for v0.2.76; not new in v0.2.75.
+- **0012 is repaired** (cl-1.send.dev, fe1c994fa): my test unchanged, 42 of 42 in test_sent.
+
 ## 2026-12-31T14:06Z
 - **Corrected: work/0014 was wrong as first pushed (8cfd7414).** It held 12 MB of built pages beside the test. No secret was in it: what the leak scan named is the site's own public browser key and a line of its code. Now it is the test alone, with a new SHA-256 in work/README.md, tried again from a clean checkout. The large file stays in the history of the repository.
 - From now on tools/check.sh is read before the push, and not after it.
