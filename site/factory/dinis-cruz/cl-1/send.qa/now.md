@@ -8,6 +8,19 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:39Z
+- **A persona made with "Continue with Google" (0005 of cl-1.send.persona):** played as lives that began on v0.2.75 and went on with the repair, with the pretend Google. Seen on v0.2.75: the new persona has no key, and the one in use before gets one too many.
+
+| Life | What came of it with 0005 |
+|---|---|
+| The older persona, in Drive too | It asks which to keep; "Put this browser's persona in my Google Drive" is right, and then it is in step. It keeps the key too many, which harms nothing |
+| The new persona without a key | Opens Keys, has its key, comes in step, and a new browser takes it with that key |
+| A second browser that took it without a key | It asks. "Take the one in my Google Drive" is right: nothing is lost, but there are two personas of one name, and what was sent there stays in the first |
+| The same, and the other button | **It writes a persona without a key over the one in Drive:** the key and the list of files sent go out of Drive. work/0017 |
+
+- **0010 of cl-1.send.feedback, against the real v0.2.74:** bruno's old tab takes nothing back any more.
+- cl-1.send.feedback 0009, /drive/ and the check of the user area are in the branch now (90db4bda).
+
 ## 2026-12-31T14:27Z
 - **The first head of v0.2.76, send-276-join 9929aec9: good so far; it is not closed, so no yes yet.** Copies that began on v0.2.75 and lived through it: history, a message begun before, old tabs of v0.2.75, two tabs, files, a key that ends, back to v0.2.75 and forward again: nothing lost. test_first_persona 26 of 26; of test_feedback_page the parts on tabs and on personas, keys and history, 20 of 20.
 - **0009 of cl-1.send.feedback belongs in it.** Without it, a tab that is closed between two parts of a message makes the next "Send again" begin at the start (4 parts asked in place of 3); with it, 3. My 0014 and 0016 too.
