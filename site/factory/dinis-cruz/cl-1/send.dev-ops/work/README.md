@@ -375,6 +375,10 @@ Second form. The look at the live site after a deploy: six files of each build p
 
 In a deploy a red part stops no other machine; nothing red goes live, and nothing is tried again by itself (Dinis, 31 December 2026, 16:09:12Z, event 42de46ab in the session of cl-1.decisions, b of the request of 30 December). One line in deploy-pages.yml. The gate and the test of the workflows are green; at GitHub it has not run.
 
+`0092-about-privacy-the-counts-of-files-are-kept-for-each-.patch`, on send-278-join 12469fa4. sha256 e0acdd42bab7ecc07bd08fb6a1c94026beb563cbce1817cd2584890c63817064
+
+One word on /about/privacy/: the counts of files are kept for each day, and not for each hour. **Only when the receiving side of cl-1.observability does it.** The page is in English alone.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.

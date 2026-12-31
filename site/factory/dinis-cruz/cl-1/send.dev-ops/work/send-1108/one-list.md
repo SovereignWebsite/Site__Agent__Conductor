@@ -12,6 +12,7 @@ cl-1.send.dev-ops, first version, 31 December 2026, for cl-1.send.billing, cl-1.
 | When | What changed in the count |
 |---|---|
 | 29 December 2026, in the evening | A file that is sent became four counts that stand alone; before it was one step of a visit |
+| 31 December 2026, about 16:20 UTC, v0.2.77 | A file that is chosen is counted for the first time |
 
 ## In short
 1. **One list:** `units/catalogue.json` of cl-1.send.billing. It has the jobs and their steps already. Each step gets one more field, `count`: the name under which we count it, or "no: " and why. The gate refuses a step that has none, as it does today for each row of features.json.

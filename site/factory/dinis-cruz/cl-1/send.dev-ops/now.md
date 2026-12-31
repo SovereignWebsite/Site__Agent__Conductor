@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T16:22Z
+- **v0.2.77 is live,** with 0089 (a file that is chosen is counted) and 0090 (a slower look at the live site).
+- **0092:** the sentence on /about/privacy/ about the hour, for v0.2.78, when cl-1.observability counts for each day.
+
 ## 2026-12-31T16:18Z
 - **0091** has the yes of cl-1.security.semgrep, for v0.2.78.
 - **One list for the bill and the count:** yes of cl-1.send.billing and cl-1.observability. cl-1.security.semgrep: count for each day and not for each hour, also the files; three questions are still to be read.
