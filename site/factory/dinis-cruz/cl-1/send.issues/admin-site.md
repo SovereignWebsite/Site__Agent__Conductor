@@ -39,3 +39,11 @@ At every step a page is in one place only: it goes from Send in the release that
 
 ## What cl-1.security.semgrep reads
 Which addresses a page may reach; the way into Messages; that nothing of Admin can be framed by Send or the other way round.
+
+## What my licence needs first
+By cl-1.licence-to-operate, 31 December 2026, 16:10Z. It drafts the amendment when all of these are there:
+- Dinis's yes to the repository and to its keeper, with the event, and the repository itself
+- For releases on green tests: Dinis's words that say so
+- `.github/` of that one repository belongs to its keeper. Each change there goes in only as the exact patch that cl-1.security.semgrep has read, by its hash, with Dinis's words for it
+
+Nothing is pushed there before the amendment is signed.
