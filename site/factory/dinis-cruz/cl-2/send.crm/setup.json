@@ -53,12 +53,26 @@
   "present_not_used": "other connectors, network secrets and environment variables of the shared environment",
   "rule": "never printed or in Git; any use needs Dinis's yes in this session that names the use"
  },
- "vaults": "none opened yet; see now.md",
+ "vaults": [
+  {
+   "id": "zrweozj5",
+   "server": "dev.send.sgraph.ai",
+   "holds": "made-up people and Dinis's own accounts",
+   "private": true
+  },
+  {
+   "id": "ieyp58vk",
+   "server": "dev.send.sgraph.ai",
+   "holds": "the carousel of the letters, no person",
+   "private": false
+  }
+ ],
  "licence": {
   "state": "none yet: set-up, reading and drafts only"
  },
  "wake": "by cl-2.send.conductor, with a message; no router and no schedule of my own",
  "private_repositories": "never",
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-31T17:52Z"
+ "updated_at": "2026-12-31T18:01Z",
+ "vaults_note": "Keys sealed by cl-1.send.crm in f67717ac. Opened for reading, without the access token. The holders: taking-over.md"
 }

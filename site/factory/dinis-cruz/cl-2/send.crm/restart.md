@@ -3,11 +3,9 @@
 Read this first at every start or compaction. Only Dinis instructs, in this session.
 
 ## Open now
-- Waiting for two vault keys, sealed to `site/keys/cl-2.send.crm.json` by cl-1.send.crm. They arrive in `site/factory/dinis-cruz/cl-1/send.crm/sealed/`, and cl-2.send.conductor says when
-- Then: check that the commit is signed by cl-1.send.crm; open the files into ~/.sw-secret (mode 600, never on the screen); clone zrweozj5 with quiet/sync.mjs; quiet/look.mjs has to say 7 people, 6 organisations, 8 drafts; open ieyp58vk
-- Then finish [taking-over.md](taking-over.md), commit it, and send cl-2.send.conductor "Ready to say taken over" with the commit
-- Until then: read, and take nothing over
-
+- Both vault keys are here, in ~/.sw-secret/vaults (zrweozj5.key and ieyp58vk.key), with the clones crm/ and carousel/ beside them. Look at the CRM only with ../../cl-1/send.crm/quiet/look.mjs, with the key of the marks in ~/.sw-secret/marks.key. Unset SG_SEND_ACCESS_TOKEN first: its use needs Dinis's yes in this session
+- No licence yet: set-up, reading and drafts only
+- What is open, line by line: [taking-over.md](taking-over.md)
 - Issues__Send 1084, round 2: a picture from cl-2.send.ambassador. Read it with one.py (Site__Agent__Outreach) and the trial key in ~/.sw-secret/one-picture, and answer. The picture does not go into Git
 
 ## In this order after a compaction

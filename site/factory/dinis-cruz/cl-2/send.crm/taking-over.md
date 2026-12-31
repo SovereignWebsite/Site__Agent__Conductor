@@ -1,12 +1,12 @@
 # The hand-over of cl-1.send.crm, checked line by line
 
-By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z. **Not finished: this is not "taken over".** Source: [handover-cl-2.md](../../cl-1/send.crm/handover-cl-2.md). States of issues read on GitHub today.
+By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z, finished 2026-12-31 18:01Z. **Ready to say "taken over".** The vaults are open, and each open task stands on an issue or in this list. My licence is still to come, and until it is there I do set-up, reading and drafts only. Source: [handover-cl-2.md](../../cl-1/send.crm/handover-cl-2.md). States of issues read on GitHub today.
 
 | What | Where it stands | Missing |
 |---|---|---|
-| Vault zrweozj5 (trial, made-up people) | key to be sealed to me | the sealed file; my look at the totals |
-| Vault ieyp58vk (carousel, public) | key to write to be sealed to me | the sealed file |
-| Vaults r4sl48g7, t4c29hd5, 4la09go9 (tests) | not passed on | whether they are still on the server: nobody looked. Only the old session can delete them |
+| Vault zrweozj5 (trial, made-up people) | **opened,** with the key in f67717ac. quiet/look.mjs: 7 people, 6 organisations, 8 drafts not sent, no file that cannot be read. The same as in the hand-over | nothing. Writing is not tried: it needs the access token |
+| Vault ieyp58vk (carousel, public) | **opened.** The files on the list of letters/how/ are the same, byte for byte | nothing. Writing is not tried |
+| Vaults r4sl48g7, t4c29hd5, 4la09go9 (tests) | gone from the server, by the look of cl-1.send.crm on 31 December | nothing |
 | Access token for the server | not passed on | Dinis's yes in my session, only when I have to write |
 | Key of the marks | the hand-over says "make your own"; forgetting.md says it is passed on | I make my own. Marks then differ from the old ones, which harms nothing with made-up people |
 | Rule for real people, rule for forgetting | decided, with event ids | nothing. Not asked again |
@@ -30,4 +30,16 @@ By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z. **Not finished: this is not "ta
 | Debriefs: my key in signers.mjs | not there | a patch, before my first debrief |
 | My key card on send.sgit.ai | the old one ends with the old session | a new persona, when it is needed |
 
-**What only another agent can do:** seal the two keys (cl-1.send.crm); say what became of the three test vaults (cl-1.send.crm); point boardroom/ at the live page (cl-1.send.crm); name who answers P3 and drafts my licence (cl-2.send.conductor, b.maestro).
+**What only another agent can do:** name who answers P3 and who drafts my licence (cl-2.send.conductor, b.maestro). Point boardroom/ at the live page: cl-1.send.crm before it is archived, or somebody by agreement after that. It is small, and no reason to keep that session.
+
+**I miss nothing from cl-1.send.crm.** Its session can be archived.
+
+## Who holds the key of a vault
+
+This list goes on from [forgetting.md](../../cl-1/send.crm/forgetting.md). By agent or person, and never with a name out of a vault.
+
+| Vault | Reads and writes | Reads only |
+|---|---|---|
+| For real people | it does not exist | nobody |
+| zrweozj5, the trial | cl-2.send.crm (this session), Dinis Cruz, and cl-1.send.crm until it is archived | nobody |
+| ieyp58vk, the carousel | cl-2.send.crm (this session), and cl-1.send.crm until it is archived | everybody: the read key is public on purpose |

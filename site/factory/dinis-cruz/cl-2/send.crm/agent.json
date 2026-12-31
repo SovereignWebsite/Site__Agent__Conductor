@@ -30,13 +30,8 @@
   "signing_fingerprint": "sha256:62643180bbe3adc6",
   "note": "A session key: it ends with this session."
  },
- "state": "Set up, and the hand-over is read. Nothing is taken over yet: two vault keys have to be sealed to my key first",
+ "state": "Both vaults are open, and the hand-over is checked. Ready to say taken over. No licence yet: set-up, reading and drafts only",
  "waiting_on": [
-  {
-   "what": "the keys of the vaults zrweozj5 and ieyp58vk, sealed to my key",
-   "who": "cl-1.send.crm@dinis, through cl-2.send.conductor and b.maestro",
-   "since": "2026-12-31T17:44Z"
-  },
   {
    "what": "a licence of my own",
    "who": "cl-2.send.conductor, who knows the way on this account",
@@ -49,5 +44,5 @@
   }
  ],
  "pages": [],
- "updated": "2026-12-31T17:52Z"
+ "updated": "2026-12-31T18:01Z"
 }
