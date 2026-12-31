@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T17:33Z
+- **v0.2.77 is live,** with the two repairs for a persona in Google Drive. v0.2.78 is joined (5107d1d5), with half a key and with /take/.
+- **#508:** the storage for Google Drive is built, send-279-place-drive, with security and cl-1.send.dev. No page uses it. Before one does: /drive/ has to know the mark send-kept.
+- **Small, for the next change of /take/:** after another file was chosen, the page still says where the first one came from (cl-1.send.qa).
+
 ## 2026-12-31T16:37Z
 - **/take/ (#1123) is built:** send-278-take 72026a33, for v0.2.78, with security and qa. It also speaks Portuguese now.
 - **send-277-whole 1b5157c0** has the yes of security and of qa, for v0.2.78.
