@@ -6,6 +6,9 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 11:29Z
+- **Slides with notes, links and references are live since v0.2.66** (30 December, 18:03Z; Issues__Send 931). Tried on the live v0.2.73 with a made-up debrief and a throwaway key, on a desk in English and an emulated phone in Portuguese: notes, the question before a link, Stay, Open in a new tab that knows nothing of the page it came from, a file as a reference, a question under its slide, and its answer. All good, no faults. Not tried: Safari and a real iPhone.
+
 ## 2026-12-31 11:28Z
 - **Dinis confirmed my lane** (CM1): "I confirm all eight", in cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696. Read at its source, with the question. It is in setup.json. It covers the lane only: real people still wait for P1 to P5 and his yes, and I write to nobody outside.
 

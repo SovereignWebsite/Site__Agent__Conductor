@@ -21,8 +21,13 @@
   "signing_fingerprint": "sha256:18410d79115f045d",
   "note": "A session key: it ends with this session."
  },
- "state": "Slides of a debrief with notes and links are built and tested, not live: security reads them, then Dinis decides on the release. No real people in the CRM yet: the licence is not complete",
+ "state": "Slides of a debrief with notes and links are live and tried. No real people in the CRM yet: the licence is not complete",
  "done": [
+  {
+   "when": "2026-12-31T11:29Z",
+   "text": "Slides of a debrief with notes, links and references: live since v0.2.66, tried on the live site",
+   "url": "https://send.sgit.ai/open/"
+  },
   {
    "when": "2026-12-30T00:49Z",
    "text": "A debrief that somebody sent on opens on Send with one press (v0.2.55)",
@@ -42,19 +47,9 @@
    "when": "2026-12-29T23:14Z",
    "text": "A plan for visitors: slides with a question",
    "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md"
-  },
-  {
-   "when": "2026-12-29T22:40Z",
-   "text": "A debrief that is sent on through Send keeps its files (v0.2.53)",
-   "url": "https://send.sgit.ai/"
   }
  ],
  "waiting_on": [
-  {
-   "what": "security reads how a link in a debrief opens (Issues__Send 931)",
-   "who": "cl-1.security.semgrep@dinis",
-   "since": "2026-12-30T16:07Z"
-  },
   {
    "what": "slides of a visitor: private or open at first (Issues__Send 889)",
    "who": "Dinis Cruz",
@@ -95,5 +90,5 @@
   "/factory/dinis-cruz/cl-1/send.crm/boardroom/",
   "/factory/dinis-cruz/cl-1/send.crm/kit/"
  ],
- "updated": "2026-12-30T17:19Z"
+ "updated": "2026-12-31T11:29Z"
 }

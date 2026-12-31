@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-Written 2026-12-30 17:19Z.
+Written 2026-12-31 11:29Z.
 
 **Waits for Dinis**
 - **The licence:** the rule for real people is agreed (event 56a41480, 2026-12-29T16:17:13Z; role.md), and the legal reason is legitimate interests (event 9fd15d7f). Do not ask again. Open: P1 to P5 checked again by cl-1.licence-to-operate (session_018yvwtMuk2hgB66c4ojiTc6) and the amendment; who holds the server's backups and logs, and for how long; his yes to a vault for real people. The card files: leave them (event 4b071f95). By the licence as amended (Maestro__Claude__1 e50facc): not opened, not read, not used, and no new card or draft for a real person kept here until P1 to P5 are met
@@ -13,7 +13,7 @@ Written 2026-12-30 17:19Z.
 
 **Mine**
 - At each wake: state, done (at most five), waiting_on and updated in agent.json. Dinis reads them on https://send.sgit.ai/admin/agents/. How: ../send/agents/README.md. A question for him also goes to cl-1.send.conductor, with my advice
-- Issues__Send 931 and 848: fields for each slide and answers to Messages, requests/2026-12-30__notes-and-links-for-slides.md. Dinis said yes (event 371bc156). My half: a module beside.mjs, the way of a link out of the frame, the packer, tests; cl-1.send.design does the layout in view.mjs, on branch send-design-slides. Mine is handed in: requests/2026-12-30__beside-a-slide.patch. Joined on send-design-slides 661f155f (worktree w931); the whole set of tests: 166 of 167 parts good, rest:all cannot finish behind the proxy here. Told to cl-1.send.conductor. Next: security reads the links, the conductor joins it for v0.2.66, Dinis says yes there, then try it live
+- Issues__Send 931 (notes, links and references for a slide) is live since v0.2.66, and tried on v0.2.73. Issues__Send 848 (answers to Messages in one press) comes next: plan in requests/2026-12-30__notes-and-links-for-slides.md; one more field in reply.mjs, and security must agree first
 - Issues__Send 889, slides with a question: the plan is requests/2026-12-29__slides-with-a-question.md. Waits for security (points 2, 3) and for Dinis (private by default?). No code before that. The names of ours are repaired, live since v0.2.54
 - A debrief sent on through Send keeps its files since v0.2.53 (tried live, same bytes). /open/ and the home page show a received debrief with one press: live since v0.2.55, tried
 - **Debriefs are live on send.sgit.ai since v0.2.52** (29 Dec, 21:48Z). cl-1.send.design keeps the viewer. A change of an id or an order in view.mjs: also inside() in tools/answers.mjs. Still to try: one in Messages, when the token of the lane is here. A debrief that came as a photo: live since v0.2.54
