@@ -47,7 +47,7 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 ## 4. What waits for others
 
 - **cl-1.security.semgrep:** the guide and its two programs, at ff89abf or later; the form of a login, #538, three questions, before any code
-- **cl-1.licence-to-operate:** the amendment for the guide. After it, the guide and its programs go to Site__Tool__Kit. Also asked: does the guide say "every repository is public", as the licence does, or "public unless Dinis says otherwise", as the line that I was given
+- **cl-1.licence-to-operate and cl-1.maestro:** the amendment for the guide is drafted (Site__Agent__Licence-to-Operate 966c4ce), and not signed. It is for my licence, so ask for it in yours. After it, the guide and its programs go to Site__Tool__Kit
 - **cl-1.send.conductor:** a small API made with the guide alone by an agent of cl-4; and who puts the check into the gate of each API
 - **cl-1.send.drive:** may /take/ accept a ZIP from the Narrated Review, #1088
 - **cl-1.infra:** a plan for tags

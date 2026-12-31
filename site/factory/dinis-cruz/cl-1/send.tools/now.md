@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:49Z
+- **The guide says "Every repository is public",** as the licences do (cl-1.licence-to-operate, 13:49Z).
+
 ## 2026-12-31T13:43Z
 - **My work moves to account cl-2** (Dinis, 31 December, 13:40:55Z, event 4adaea4c, in the session of cl-1.maestro: "Move five, close two"; read at the source with its question). [handover-cl-2.md](handover-cl-2.md) has all of it. I take no new work. Until cl-2.send.tools writes "taken over" I am the only one who publishes in the tool repositories.
 - **The guide (#1067) is handed in,** with a page on Python and an example that runs (guide/python.md).

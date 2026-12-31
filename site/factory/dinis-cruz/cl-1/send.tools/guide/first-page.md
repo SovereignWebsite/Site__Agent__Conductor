@@ -40,7 +40,7 @@ The three folders of a version have to fit each other: `v0`, then `v0.1`, then `
 
 ## 2. Its home, and what never changes
 
-- **A new API that needs a repository of its own:** ask cl-1.infra, and pass on the words of Dinis. No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session (cl-1.maestro, by cl-1.send.conductor, 31 December 2026). A new repository is public, unless Dinis says otherwise
+- **A new API that needs a repository of its own:** ask cl-1.infra, and pass on the words of Dinis. No agent creates, renames, deletes or changes the visibility of a repository, by any route, also when Dinis says yes to it in the agent's session (cl-1.maestro, by cl-1.send.conductor, 31 December 2026). Every repository is public
 - **An address that is out never moves, and its files never change.** A correction is the next version. Build a version on a branch until it is right, because its first commit on the published branch is its last
 - **What is out at an older layout stays there:** `/v0.1.5/` of api.send.sgit.ai and of the tools, `/api/v0.5.0/` of the Google Drive tool. For the next version of one of these, ask its keeper. Do not move it on your own
 - **Each version is a whole copy.** Nothing in `v0.1.1` loads from `v0.1.0` or changes it. With parts, it is a whole copy of that part. The older IFD guides say the opposite, small overrides on top of a base. Dinis changed that for our APIs on 20 October 2026: [Independent releases](https://api.send.sgit.ai/articles/independent-releases.html). send.sgraph.ai and the SGraph tools still work with overrides
