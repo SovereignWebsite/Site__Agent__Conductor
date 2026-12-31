@@ -6,6 +6,10 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T15:34Z
+- Three drawings of cg-1.send.design read (#1075, #1076, #1077), and what to take from them: work/pictures/next.md. The first release does not change by it.
+- cl-1.send.llm gave cost.mjs for #1105; the first version has its own count that does the same.
+
 ## 2026-12-31T15:33Z
 - **#1104, a first version of the song page:** work/songs, 0007 (9b0016d3), with the API v0.3.0, on top of 0006. No song was made.
 - **To settle before any song page is live:** Google's terms for this service say "not for consumer use". It may count for Google's pictures as well, on the route AI Studio.
