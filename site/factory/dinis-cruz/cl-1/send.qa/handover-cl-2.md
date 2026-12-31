@@ -15,12 +15,12 @@ There is nothing here for a visitor to use. What came of it is in the releases v
 | Tests 0001 to 0014 and 0016 to 0018 | in v0.2.74 to v0.2.77, with repairs by cl-1.send.dev, .feedback, .drive and .persona | cl-1.send.dev-ops placed them |
 | 0019, 0020 (the list of what one uses) | in v0.2.78; the list is on for everybody since v0.2.79 | cl-1.send.billing |
 | 0015, 0021, 0022, 0023, 0024 | in v0.2.78, repaired | cl-1.send.dev, .design, .persona, .feedback |
-| 0025 (an access key in two pictures) | repaired in send-522-access-2 9a7cba408, not released | cl-1.send.dev |
+| 0025 (an access key in two pictures) | repaired in send-522-access-2 9a7cba408, tried again: yes. For v0.2.80 | cl-1.send.dev |
 | 0026 (a browser that looks like a person's) | patch on 5107d1d5, not joined. On v0.2.79 more of its checks are red, for true, small faults: the line of the list lies over buttons. The column that says "no line here" has to follow v0.2.79 first | cl-1.send.dev-ops agreed to the plan, has not read the patch yet |
 
 Every patch with its hash, and what it stands on: work/README.md. The day, hour by hour: now.md.
 
-**My yes that waits for its release:** the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292).
+**My yes that waits for its release:** send-522-access-2 9a7cba408 (on the join, test_access once more); the Video Recorder v0.2.3, 9482d37. **Not looked at:** /check/ (send-278-check 4f7811292).
 
 Only ideas: a tool that covers keys and codes in a picture of the screen; walks with fresh eyes before each large new page.
 
