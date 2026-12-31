@@ -1,0 +1,68 @@
+From 5736d502d5e081d6ed1e44bf07df1ec20450b00c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:27:14 +0000
+Subject: [PATCH 09/14] Usage: the line of the first visit says what is kept
+ (Issues__Send #82)
+
+The condition of cl-1.security.semgrep for "on for everybody", 31 December 2026: the line says that this browser keeps a list, and
+not only the prices.
+
+Agent: cl-1.send.billing@dinis
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ tests/test_usage.mjs            | 2 +-
+ website/assets/usage/first.mjs  | 2 +-
+ website/lang/pt/every-page.json | 2 +-
+ 3 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index fa0d635cd..ca2e4a5f6 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -22,7 +22,7 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+         assert.ok(!asked.some(a => /usage\//.test(a))); assert.deepEqual(await all(page), {}); assert.equal(await page.locator('.used-box').count(), 0); await v.context.close()
+     })
+     test('a person: one line at the first visit, in the page as it is, before the one of the persona; it goes with the cross and does not come back; each page counts from the first (Dinis Cruz, 31 December 2026)', async () => {
+-        for (const [at, words, scheme, width] of [['/learn/', /^A page costs 1p here, and a press 0\.1p\. You start with £5\.00, and nobody has to pay\. Only this browser knows\. See the list/, 'light', 1280], ['/pt/learn/', /^Aqui uma página custa 1p, e um toque 0\.1p\./, 'dark', 390], ['/open/', /^A page costs/, 'light', 320], ['/secret/', /^A page costs/, 'dark', 390]]) {
++        for (const [at, words, scheme, width] of [['/learn/', /^This browser keeps a list of what you do here, and what it costs: 1p a page, 0\.1p a press\. Only this browser has it\. You start with £5\.00, and nobody has to pay\. See the list/, 'light', 1280], ['/pt/learn/', /^Este navegador guarda uma lista do que fazes aqui, e quanto custa: 1p por página, 0\.1p por toque\./, 'dark', 390], ['/open/', /^This browser keeps a list/, 'light', 320], ['/secret/', /^This browser keeps a list/, 'dark', 390]]) {
+             const v = await person({ viewport: { width, height: 800 }, colorScheme: scheme }), { page } = v; await go(page, at); const line = page.locator('#used-first'); await line.waitFor({ timeout: WAIT }); await wait(page, 1); assert.match((await line.innerText()).replace(/\s+/g, ' '), words); assert.equal(await line.locator('a').getAttribute('href'), at.startsWith('/pt') ? '/pt/use/credit/' : '/use/credit/')
+             await page.waitForTimeout(1500); assert.equal(await page.locator('.first-line').count(), 1, 'one line at a time'); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); await look(page, `usage-first${at.replaceAll('/', '-')}${width}`)
+             await line.getByRole('button').click(); await line.waitFor({ state: 'detached' }); if (at.endsWith('learn/')) await page.locator('#first-line').waitFor({ timeout: WAIT }); assert.equal((await all(page))[ON], 'yes'); const n = (await lines(page)).filter(x => x.u === 'page').length; assert.equal(n, 1); await go(page, '/learn/'); await wait(page, 2); await page.waitForTimeout(300); assert.equal(await line.count(), 0); assert.deepEqual(v.faults, []); await v.context.close()
+diff --git a/website/assets/usage/first.mjs b/website/assets/usage/first.mjs
+index 001f254ab..0a776158f 100644
+--- a/website/assets/usage/first.mjs
++++ b/website/assets/usage/first.mjs
+@@ -10,7 +10,7 @@ export async function tell() {
+     if (line || !document.querySelector('nav.site')) return; const pt = document.documentElement.lang.startsWith('pt'), at = `${pt ? '/pt' : ''}/use/credit/`
+     if (location.pathname === at) return agree()          // that page says all of it
+     const x = make('button', { type: 'button', className: 'link', onclick: () => { agree(); hide() } }, '\u2715'); x.setAttribute('aria-label', 'Close')
+-    line = make('p', { id: 'used-first', className: 'first-line' }, make('span', {}, `A page costs ${pence(PRICE.page)} here, and a press ${pence(PRICE.press)}. You start with £5.00, and nobody has to pay. Only this browser knows.`), ' ', make('a', { href: at }, 'See the list'), ' ', x); line.setAttribute('role', 'status')
++    line = make('p', { id: 'used-first', className: 'first-line' }, make('span', {}, `This browser keeps a list of what you do here, and what it costs: ${pence(PRICE.page)} a page, ${pence(PRICE.press)} a press. Only this browser has it. You start with £5.00, and nobody has to pay.`), ' ', make('a', { href: at }, 'See the list'), ' ', x); line.setAttribute('role', 'status')
+     await new Promise(ok => document.head.append(make('link', { rel: 'stylesheet', href: '/assets/first-line.css', onload: ok, onerror: ok }))); if (line && said() === null) document.body.append(line); else hide()
+     addEventListener('storage', e => { if (e.key === ON && line) hide() })
+ }
+diff --git a/website/lang/pt/every-page.json b/website/lang/pt/every-page.json
+index b2d1fbd72..f71ec4566 100644
+--- a/website/lang/pt/every-page.json
++++ b/website/lang/pt/every-page.json
+@@ -10,7 +10,6 @@
+  "A card with a message inside": "Um cartão com uma mensagem dentro",
+  "A file, a folder or a password": "Um ficheiro, uma pasta ou uma palavra-passe",
+  "A letter for one person": "Uma carta para uma só pessoa",
+- "A page costs {} here, and a press {}. You start with £5.00, and nobody has to pay. Only this browser knows.": "Aqui uma página custa {}, e um toque {}. Começas com £5.00, e ninguém tem de pagar. Só este navegador o sabe.",
+  "A secret as a picture": "Um segredo numa imagem",
+  "A secret for you": "Um segredo para ti",
+  "About": "Sobre",
+@@ -92,6 +91,7 @@
+  "Theme": "Tema",
+  "These words are too long to go with the files.": "Estas palavras são longas demais para irem com os ficheiros.",
+  "They can open it too.": "Também conseguem abri-lo.",
++ "This browser keeps a list of what you do here, and what it costs: {} a page, {} a press. Only this browser has it. You start with £5.00, and nobody has to pay.": "Este navegador guarda uma lista do que fazes aqui, e quanto custa: {} por página, {} por toque. Só este navegador a tem. Começas com £5.00, e ninguém tem de pagar.",
+  "This page as markdown": "Esta página em markdown",
+  "This site": "Este site",
+  "This site counts page views and seven steps, without cookies, with a random number for this browser and without knowing who you are:": "Este site conta as páginas vistas e sete passos, sem cookies, com um número ao acaso para este navegador e sem saber quem és:",
+-- 
+2.43.0
+

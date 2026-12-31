@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 15:45 UTC on 31 December: context 672,459 tokens of 1,000,000; estimate 24.12 US dollars (an estimate, not a bill); output 185,886 tokens. Paid tools: none. Sessions started: none; five helpers to read public pages.
 
+## 2026-12-31T17:21Z
+- **0003 to 0007 are in the release branch of v0.2.78, off for everybody.** 0008 to 0014, the switch-on, stand ready in work/on-278/ on the new home page. Security and QA said yes.
+- **Waiting for Dinis, asked in this session and in that of cl-1.send.conductor:** 1p for a page, 0.1p for a press, and the line of the first visit.
+- Tests on that branch run now.
+
 ## 2026-12-31T16:19Z
 - **Dinis: yes to v0.2.78 with billing on for everybody,** 16:03:34Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, in the session of cl-1.send.conductor, relayed by it: "Yes, release .77 and .78, and have those vaults created." Paying with real money stays closed: PAY is empty.
 - **work/0007 and work/0008 are written.** 0007 repairs the four faults of cl-1.send.qa and one of cl-1.send.dev-ops; 0008 switches it on for everybody and changes the words. Security and QA read them; the whole set of tests runs.

@@ -1,0 +1,76 @@
+From 827697edb0a2261d074f6d22931d4a748b461855 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 16:53:46 +0000
+Subject: [PATCH 12/14] Usage: the switch of the list is not the switch of our
+ counting (Issues__Send #82, #1108)
+
+A sentence below the button on /use/credit/, as cl-1.security.semgrep asked for the one list of steps. The other half stands in
+the patch 0093 of cl-1.send.dev-ops. And the check for Portuguese pages knows a price with a decimal point, 0.1p, as it knows 5p:
+the table of prices of patch 0008 has one.
+
+Agent: cl-1.send.billing@dinis
+Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.billing/licence/licence.json
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW
+---
+ tests/lang.mjs                  | 2 +-
+ tests/test_usage.mjs            | 2 +-
+ website/assets/usage/page.mjs   | 3 ++-
+ website/lang/pt/use-credit.json | 1 +
+ 4 files changed, 5 insertions(+), 3 deletions(-)
+
+diff --git a/tests/lang.mjs b/tests/lang.mjs
+index d1d5968b8..f4df3e2e9 100644
+--- a/tests/lang.mjs
++++ b/tests/lang.mjs
+@@ -8,7 +8,7 @@ export const LANG = path.join(ROOT, 'website/lang/pt'), OTHER = ['settings.json'
+ /** What the list has for an English sentence, with these in its places. So no test holds a word of a translation. */
+ export const pt = (en, ...x) => { assert.ok(WORDS[en], en); return WORDS[en].replace(/\{[\d!]?\}/g, () => x.shift()) }
+ /** What may stand there in any language: names, addresses, code, numbers. */
+-const ANY = /^(send\.|sgit\.ai|\/open\/ ou send\.|https?:\/\/\S+|[\w.-]+\.(sgit|sgraph)\.ai|send\.sgit\.ai\/open\/|send\.sgit\.ai\/|open\/|sha256:[0-9a-f]{16}|[\w.-]+@dinis|Lamp|Crumb|Knot|Margaret|Tom|Amara|Rui|Owen|CC BY 4\.0|RiskMandate|llms\.txt|SGit|Send|beta|English|Português|EN|PT|Skills|Site|Menu|;|\/api\/\S+|E[A-Z]{3,}|sgit clone.*|sgit\.send\.ui\.theme|#\S+|v[\d.]+|[\d.,:%·\s()/=+-]*|\?|…|☰|▾|‹|›|[\d.]+ (B|KB|MB)|\d+p)$/
++const ANY = /^(send\.|sgit\.ai|\/open\/ ou send\.|https?:\/\/\S+|[\w.-]+\.(sgit|sgraph)\.ai|send\.sgit\.ai\/open\/|send\.sgit\.ai\/|open\/|sha256:[0-9a-f]{16}|[\w.-]+@dinis|Lamp|Crumb|Knot|Margaret|Tom|Amara|Rui|Owen|CC BY 4\.0|RiskMandate|llms\.txt|SGit|Send|beta|English|Português|EN|PT|Skills|Site|Menu|;|\/api\/\S+|E[A-Z]{3,}|sgit clone.*|sgit\.send\.ui\.theme|#\S+|v[\d.]+|[\d.,:%·\s()/=+-]*|\?|…|☰|▾|‹|›|[\d.]+ (B|KB|MB)|\d+(\.\d)?p)$/
+ const forms = Object.values(WORDS).filter(w => /\{[\d!]?\}/.test(w)).map(w => Object.assign(new RegExp('^' + w.split(/\{[\d!]?\}/).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('(.+?)') + '$'), { theirs: [...w.matchAll(/\{([\d!]?)\}/g)].map(m => m[1] === '!') })), known = new Set([...Object.values(WORDS), JSON.parse(await readFile(path.join(LANG, 'settings.json'), 'utf8')).english_only]), ENGLISH = /\b(the|this|you|your|is|are|it|and|with|not|we|that|of|to|choose|save|file|files|picture|your)\b/i
+ /** The texts that one can see now and that are not in the list of Portuguese. theirs: what the sender wrote. */
+ export async function english(page, ...theirs) {
+diff --git a/tests/test_usage.mjs b/tests/test_usage.mjs
+index ca2e4a5f6..bdbf3f7c9 100644
+--- a/tests/test_usage.mjs
++++ b/tests/test_usage.mjs
+@@ -29,7 +29,7 @@ describe('the log of usage (#82)', { concurrency: 3 }, () => {
+         }
+     })
+     test('a person on the page of the number: no line, for the page says it; "Stop" holds on the next pages, and nothing is asked again; a robot is left alone', async () => {
+-        const v = await person(), { page } = v; await go(page, '/use/credit/'); await page.waitForSelector('.used-box li'); assert.equal(await page.locator('#used-first').count(), 0); assert.equal((await lines(page)).length, 1); assert.equal(await top(page), '£4.99'); await page.getByRole('button', { name: 'Stop writing it down' }).click(); assert.equal(await top(page), '£5.00'); assert.match(await page.innerText('.used-box'), /Switched off: pages and presses are not written down, and cost nothing\./)
++        const v = await person(), { page } = v; await go(page, '/use/credit/'); await page.waitForSelector('.used-box li'); assert.equal(await page.locator('#used-first').count(), 0); assert.equal((await lines(page)).length, 1); assert.equal(await top(page), '£4.99'); assert.match(await page.innerText('.used-box'), /This stops your list, and not our count of steps\. That one has a switch of its own: What this site counts\./); await page.getByRole('button', { name: 'Stop writing it down' }).click(); assert.equal(await top(page), '£5.00'); assert.match(await page.innerText('.used-box'), /Switched off: pages and presses are not written down, and cost nothing\./); assert.doesNotMatch(await page.innerText('.used-box'), /false|This stops your list/)
+         const kept = await all(page); await go(page, '/learn/'); await page.waitForTimeout(500); assert.deepEqual(await all(page), kept); assert.equal(await page.locator('#used-first').count(), 0); await go(page, '/use/credit/'); await page.getByRole('button', { name: 'Write down what I do here' }).click(); await wait(page, 3); assert.equal((await all(page))[ON], 'yes'); assert.deepEqual(v.faults, []); await v.context.close()
+         const r = await person({ userAgent: 'Mozilla/5.0 (compatible; Googlebot/2.1)' }); await go(r.page, '/learn/'); await r.page.waitForTimeout(500); assert.deepEqual(await all(r.page), {}); assert.equal(await r.page.locator('#used-first').count(), 0); await r.context.close()
+     })
+diff --git a/website/assets/usage/page.mjs b/website/assets/usage/page.mjs
+index c259610a9..81dfb27ef 100644
+--- a/website/assets/usage/page.mjs
++++ b/website/assets/usage/page.mjs
+@@ -40,7 +40,8 @@ function draw() {
+     box.replaceChildren(h('h2', {}, 'What you used'), h('p', {}, on ? `Each page that you open costs ${pence(PRICE.page)}, also when you open it again, and each press ${pence(PRICE.press)}. Nothing stops below zero, and nobody has to pay.` : 'Switched off: pages and presses are not written down, and cost nothing.'),
+         ...on || some ? [h('div', { class: 'used-tabs' }, tab('did', 'What I did'), tab('bill', 'The bill')), h('div', { id: 'used-list' }, ...view === 'did' ? did(w) : bill(w))] : [],
+         h('p', { class: 'muted' }, 'This browser writes down the page, the hour and the price. Never what you type, a name or a key, and we never see it. Whoever uses this browser can see it. After 30 days only totals are left.'),
+-        h('p', { class: 'used-tabs' }, button(on ? 'Stop writing it down' : 'Write down what I do here', () => { turn(!on); draw() }, on ? 'secondary' : ''), ...some ? [button('Clear this list', () => { clear(); draw(); box.querySelector('h2').focus() }, 'secondary')] : []))
++        h('p', { class: 'used-tabs' }, button(on ? 'Stop writing it down' : 'Write down what I do here', () => { turn(!on); draw() }, on ? 'secondary' : ''), ...some ? [button('Clear this list', () => { clear(); draw(); box.querySelector('h2').focus() }, 'secondary')] : []),
++        ...on ? [h('p', { class: 'muted' }, 'This stops your list, and not our count of steps. That one has a switch of its own: ', h('a', { href: '/about/privacy/' }, 'What this site counts'), '.')] : [])
+     box.querySelector('h2').tabIndex = -1
+ }
+ /** Takes the place of the section that is there. */
+diff --git a/website/lang/pt/use-credit.json b/website/lang/pt/use-credit.json
+index 0801dd4a6..11afff3f0 100644
+--- a/website/lang/pt/use-credit.json
++++ b/website/lang/pt/use-credit.json
+@@ -65,6 +65,7 @@
+  "This is not an access key for our server. That is the Starter Pack.": "Isto não é uma chave de acesso ao nosso servidor. Isso é o Starter Pack.",
+  "This is where a payment comes back to": "É aqui que um pagamento volta",
+  "This page counts nothing:": "Esta página não conta nada:",
++ "This stops your list, and not our count of steps. That one has a switch of its own:": "Isto para a tua lista, e não a nossa contagem de passos. Essa tem um botão só dela:",
+  "This was a test payment": "Foi um pagamento de teste",
+  "Times": "Vezes",
+  "Together": "Tudo junto",
+-- 
+2.43.0
+
