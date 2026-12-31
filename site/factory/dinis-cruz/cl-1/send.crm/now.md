@@ -6,6 +6,10 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 13:40Z
+- The licence is amended with one condition on repositories, the same for every agent of account A (cc30af6, signed by cl-1.maestro; checked): I never make, delete, rename or change the visibility of one, and pass a yes of Dinis to cl-1.infra. The rest is unchanged.
+- Issues__Send 848 is joined for v0.2.75 (7adeab96 on send-275-join), the same changes as in my patch.
+
 ## 2026-12-31 13:13Z
 - **[The patch for Issues__Send 848](requests/2026-12-31__answers-to-messages.patch) stands on send-275-join c1bb7d05 now,** for v0.2.75. Tests there: briefing 15, its page 27, answers 9, Messages 23, all pass, and the gate. cl-1.send.conductor joins it. When it is live I try it there.
 
