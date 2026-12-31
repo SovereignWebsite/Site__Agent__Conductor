@@ -29,7 +29,15 @@ Should the page for pictures move into send.sgit.ai, or stay at its own address 
 
 **The other direction,** "Make a picture" in Send: a link opens the picture page, and the picture comes back through the same door.
 
+## The conditions of security
+cl-1.security.semgrep, 2026-12-31T13:44Z, on this design only, with the code still to be read: **its own address is the better way.** For the code:
+- **Send:** the new origin by an exact match, and only the window that opened the page; one message for each load; only bytes that begin as PNG, JPEG or WebP, under a limit of size, never SVG; no name or text from the other side shown as markup
+- **The picture page:** names https://send.sgit.ai as the target and never "*"; sends the picture alone, with no words, no key and no name of the model; and only after /take/ has said that it is ready
+
+cl-1.send.design has taken the advice back and drawn it with two windows (#1075).
+
 ## Not solved
+- **To try before any code:** does a phone keep the first window alive while the second is open? By the code of /take/, the picture goes over as soon as Send has loaded, so the first window has to live for that moment. After it, only a change of the persona asks for the picture again. Read from the code, not tried
 - Several tries in one parcel: /take/ takes one file for each load. First one picture; several is a change of the protocol
 - "Put my words in too": the same
 - On a phone: #858 says that two windows were tried in Chromium on a computer. Not tried by me anywhere

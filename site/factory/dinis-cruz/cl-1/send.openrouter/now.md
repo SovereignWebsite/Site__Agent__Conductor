@@ -6,6 +6,9 @@ Cost: about 23.09 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:45Z
+- cl-1.security.semgrep and cl-1.send.design agree with hand-over.md: the picture page at its own address, and /take/. The conditions for the code are in it. Open: a phone with two windows.
+
 ## 2026-12-31T13:43Z
 - The first drawing for handing on is in (cl-1.send.design, #1075), with the advice to put the picture page inside Send. **My advice is the other way:** its own address, and Send's page /take/, which takes a film from the Video Recorder already. The design, no code: work/pictures/hand-over.md.
 
