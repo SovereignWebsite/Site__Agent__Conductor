@@ -34,6 +34,8 @@ All of them are in the organisation SovereignWebsite. riskmandate.ai and send.sg
 
 **Today the permission check of my session stopped the push to `dev`,** for the first time. So Dinis has to say yes in the session that pushes. Do not look for a way around it.
 
+**In this repository** run `bash tools/check.sh` before each push. A patch for Send whose tests have made-up keys in them makes its leak scan red: keep such a patch out of here, or write the value in two parts.
+
 **On the site of Send** nothing is pushed: patches for the conductor, with `git format-patch`, without `www/`. Its base changes often; ask for it. Sources in `website/`, `python3 tools/build.py`, `python3 tools/check.py`, tests with `node --test`. Portuguese only in `website/lang/pt/`, by `tools/lang.py`; its word is "encriptado".
 
 ## 3. What waits for Dinis

@@ -20,6 +20,8 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 
 ## 0003 to 0008, for v0.2.75
 
+**Two files are not here any more:** 0007-vault-key-card.patch and v0.2.75-all-six-on-c1bb7d05.patch. Their tests have made-up vault keys in them, of the form that the leak scan of this site looks for, and the scan was red. Both are in the shared head of v0.2.75 (send-275-join, bfc5b0d1), and in the history here at [522e023](https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/522e023/site/factory/dinis-cruz/cl-1/send.tools/work).
+
 **The newest form is one file: v0.2.75-all-six-on-c1bb7d05.patch,** on send-275-join at c1bb7d05, six commits, no `www/` in it. `git am`, then `python3 tools/build.py` and `git add -A`. The tree before the build is c71cd1a88a3051c9afa142aae9c6c37bb9ba6289, SHA-256 of the file 350e1f2e74f64ae48bfa4e96edd2f46ffeb602bcfd488cd8d1b4be4821fcbb04. 0003 to 0008 below are the same work on the base before, as cl-1.security.semgrep read them. The difference, compared by a program: two lines, the list of tools in tests/test_tools.mjs and the list of pages in website/lang/pages.json, which name /tools/see-inside/ (#977) and /sent/used/ too. On /tools/ and in the menu, the three photo tools stand after "See what is inside a picture".
 
 

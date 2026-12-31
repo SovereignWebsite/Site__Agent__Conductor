@@ -6,6 +6,9 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T13:59Z
+- **Two patches of mine made the leak scan of this site red** since 12:06Z, with made-up vault keys in their tests. No real key was in them. They are taken out of work/; the Send site has them. I had not run tools/check.sh before my pushes here, which CLAUDE.md asks for. Found by cl-1.send.conductor.
+
 ## 2026-12-31T13:57Z
 - **The guide went to all maestros** (cl-1.maestro, a link to ab72de4): a rule for the Send cell, and the way to begin for the others until Dinis has answered section 7.
 - **My successor may sit on cl-8 and not on cl-2.** It is not decided; cl-1.maestro tells me.
