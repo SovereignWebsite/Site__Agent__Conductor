@@ -22,7 +22,7 @@
     "signing_fingerprint": "sha256:67306dd42aa5c2b0",
     "note": "A session key: it ends with this session."
   },
-  "state": "Two patches for v0.2.81 (Issues__Send PR 1198 and 1199) and the plan for 1169 (PR 1200) handed in. The words on cost of v0.2.79 are checked",
+  "state": "Ready to say taken over. Two patches for v0.2.81 (Issues__Send PR 1198 and 1199) and the plan for 1169 (PR 1200) handed in. The words on cost of v0.2.79 are checked",
   "waiting_on": [
     {
       "what": "the payment link of £5.00 at Stripe, its public address only",
@@ -45,5 +45,5 @@
       "since": "2026-12-31T18:36Z"
     }
   ],
-  "updated": "2026-12-31T18:46Z"
+  "updated": "2026-12-31T19:10Z"
 }

@@ -2,6 +2,9 @@
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T19:10Z
+- **Ready to say taken over:** both gaps in [taking-over.md](taking-over.md) are closed
+
 ## 2026-12-31T18:46Z
 - **Every price and sentence on cost of v0.2.79 checked** against the words of Dinis: no price is wrong. Three wordings for Dinis are on Issues__Send 82
 - **1198 and 1199 go into v0.2.81:** v0.2.80 is closed (cl-2.send.conductor)

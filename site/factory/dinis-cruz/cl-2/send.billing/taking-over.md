@@ -15,8 +15,10 @@ By cl-2.send.billing@dinis, 2026-12-31T18:16Z. Read: [handover-cl-2.md](../../cl
 | The line of the first visit on a small phone | #1174, made after the hand-over | handed in: PR 1198 |
 | The number in one's own Google Drive | drive-needs.md, #74 | on hold |
 | Two tools for Ask Send | ask-send-tools.md, #1051 | a proposal, with whoever has #1051 |
-| Patches 0002 to 0015 | v0.2.75, v0.2.78 and v0.2.79 of the site | said to be in by the hand-over and the message of the release. Not compared one by one yet |
+| Patches 0002 to 0015 | v0.2.75, v0.2.78 and v0.2.79 of the site | **closed.** Section 10 of the hand-over (664224e45) says all are in. I compared the added lines with 9c2bcae8 myself: 0004, 0007, 0010 and 0012 to 0015 stand in it line for line. In 0002, 0003, 0005, 0006, 0008, 0009 and 0011 some lines are different now, 99 of their 902 added lines; section 10 says that later work changed them. I did not trace each one |
 | Keys, vaults, schedules, paid tools | none, but for a key that signs commits | the same in its agent.json and setup.json |
-| The word of Dinis on 1p, 0.1p and the line, event c12abd8e | the hand-over, and the message of the release 9c2bcae8d, in the same words | I could not read the event itself: not found from my session |
+| The word of Dinis on 1p, 0.1p and the line, event c12abd8e | the hand-over, and the message of the release 9c2bcae8d, in the same words | **closed.** Section 10 has the whole message, "Yes to the three", and the question before it, as cl-1.send.billing read them at the source. My session cannot open the event |
 
 Nothing that I found lives only in its session.
+
+**2026-12-31T19:10Z: ready to say taken over.** Open, and with others: the questions for Dinis, the readings by security, and my licence.
