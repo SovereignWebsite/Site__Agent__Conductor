@@ -8,6 +8,7 @@ Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); pa
 - **Paused by Dinis:** "actually, pause that live and trial keys work, since we need to do some work on the admin section of that, and at the moment we don't have demand for that (and I can create those key manually, and in fact already have quite a bit of keys available (and the cost of those is minimal)" Event b6868659-888c-4fff-95c4-266cafcbdfe8, 12:16:42Z, in cl-1.maestro's session, read at source.
 - Stopped: the narrower key and its hand-over, batches, the daily limit, and the tools for them. No access key was made and no control key was ever saved here. Nothing was changed on the service.
 - Kept: the sealed copies, and how to take it up again in restart.md.
+- Cost: cost_usd 36.34 (get_session's estimate, the whole session since 23 Dec), 614k tokens of context: past the mark of 600k for a new generation. While the work is paused, none is needed.
 
 ## 2026-12-31 12:15Z
 - **Dinis said yes to the hand-over,** with 2 batches a day and 30 keys open at once: event e7104f85-d27a-42d3-b47b-8797b076f679, 12:14:17Z, in cl-1.maestro's session, "Hand over the patch", read at source with its question. The package is given to Dinis as a file in this session, for the SG/Send team. The yes covers no push, no release and no key for me.
