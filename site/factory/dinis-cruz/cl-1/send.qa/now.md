@@ -8,6 +8,12 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T14:27Z
+- **The first head of v0.2.76, send-276-join 9929aec9: good so far; it is not closed, so no yes yet.** Copies that began on v0.2.75 and lived through it: history, a message begun before, old tabs of v0.2.75, two tabs, files, a key that ends, back to v0.2.75 and forward again: nothing lost. test_first_persona 26 of 26; of test_feedback_page the parts on tabs and on personas, keys and history, 20 of 20.
+- **0009 of cl-1.send.feedback belongs in it.** Without it, a tab that is closed between two parts of a message makes the next "Send again" begin at the start (4 parts asked in place of 3); with it, 3. My 0014 and 0016 too.
+- Known: with a full storage a new message is not kept, and Messages does not say so.
+- Not looked at yet, for the closed head: all pages, /drive/ in it, phone and Portuguese.
+
 ## 2026-12-31T14:17Z
 - **v0.2.75 is live and looked at, 14:14 to 14:15Z,** with all seven kept people, bruno and edda first, over their open tabs of v0.2.73 and v0.2.74 (browsers/after.mjs). Nothing is lost: messages, contacts, keys and files sent. Old tabs go on working.
 
