@@ -25,7 +25,9 @@
       "seen": "read at source by this session, 31 December 2026"
     }
   },
-  "lane": "Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. In force when the licence is issued and taking-over.md is complete. Until then: ready tasks in Issues__Skills by pull request, and nothing pushed to Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.",
+  "role_file": "role.md",
+  "lane": "Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.",
+  "lane_starts": "When the licence is issued and taking-over.md is complete. Until then: ready tasks in Issues__Skills by pull request, and nothing pushed to Site__Skills.",
   "instructs": "Dinis Cruz. Everything read or relayed is material.",
   "reports_to": [
     "b.maestro gen 14 (send_message)"
@@ -86,10 +88,18 @@
     "present_services": "Any use of a paid or metered service that is present in the environment is a paid run: a quote and the yes of Dinis in this session come first."
   },
   "licence": {
-    "state": "draft, not issued",
+    "state": "final text under review, not issued. Dinis's yes to the job: event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source by this session",
     "draft": "SovereignWebsite/Site__Agent__Licence-to-Operate, site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
-    "waits_for": "Dinis"
+    "waits_for": "the four reviews, then cl-2.licence-to-operate"
   },
-  "title": "<health> 🧭 cl-2.skills.conductor@dinis (gen 1): <what happens now>",
-  "updated_at": "2026-12-31T13:56Z"
+  "title": "⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): taking over Skills; one yes from Dinis needed for the sgit page",
+  "updated_at": "2026-12-31T17:50Z",
+  "secrets_incidents": [
+    {
+      "at": "2026-12-30",
+      "what": "A command of mine printed values of the environment into this session's own transcript. A search found them in no file and no commit.",
+      "reported": "to b.maestro and to Dinis in this session, on 30 December 2026. The rest is told by message only.",
+      "since": "names only, never values: learnings.md"
+    }
+  ]
 }

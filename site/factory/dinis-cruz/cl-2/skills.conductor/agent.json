@@ -7,6 +7,10 @@
   "project": "Skills: the general home of skills for agents, https://skills.sovereignweb.site",
   "role": "Takes over the Skills cell from cl-1.skills.conductor (taking-over.md). Until that is done: account B's conductor for Skills, who works by pull request.",
   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+  "parent": {
+    "agent": "b.maestro gen 14 (cl-2.maestro@dinis)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
   "started": "2026-12-30T00:00Z",
   "started_by": {
     "agent": "b.maestro gen 14",
@@ -77,6 +81,6 @@
     }
   ],
   "team": [],
-  "updated": "2026-12-31T17:34Z",
+  "updated": "2026-12-31T17:50Z",
   "wake": "by cl-2.router, only for a message, a ready task or an answered pull request; no timed wakes since 2026-12-31. The next ready task at once until 2027-01-03T09:00Z (Dinis, event 3e9861e2)"
 }
