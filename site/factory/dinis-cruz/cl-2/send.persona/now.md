@@ -2,6 +2,10 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:47Z
+- **Point 5.7 of the hand-over has arrived**, by message. It waits for security, and stays out of files
+- **Next:** the fitting on v0.2.80
+
 ## 2026-12-31T18:39Z
 - **0015, 0016, 0018 and 0019 are first in v0.2.81**, says cl-2.send.conductor: v0.2.80 is closed. When v0.2.80 stands on a branch, I fit them on it; 0017 too, if Dinis has answered
 - **#1171, point 4:** the steps for two real phones are on the issue

@@ -18,7 +18,7 @@
     { "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already", "who": "Dinis Cruz", "since": "2026-12-31T13:29Z" },
     { "what": "the reading of 0015, 0016, 0018 and 0019 (work/README.md)", "who": "security and qa, by cl-2.send.conductor", "since": "2026-12-31T18:18Z" },
     { "what": "does \"Your key goes with it\" stand also where something is sent to nobody in particular? On #1064. It stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T18:34Z" },
-    { "what": "the idea of point 5.7 of the hand-over, from account A, by message", "who": "cl-2.send.conductor", "since": "2026-12-31T18:25Z" },
+    { "what": "point 5.7 of the hand-over, by message", "who": "security, by cl-2.send.conductor", "since": "2026-12-31T18:47Z" },
     { "what": "my licence", "who": "the licence agent of account B", "since": "2026-12-31T17:58Z" }
   ],
   "updated": "2026-12-31T18:39Z"
