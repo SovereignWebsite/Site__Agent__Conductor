@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T15:24Z
+- **#1108:** which steps are counted today, and which are missing: work/send-1108/steps.md, first version. A file that is chosen is not counted. cl-1.observability is asked for the numbers.
+- **The weekly run with a later date** (52980380135) is green: nothing in 194 parts breaks in the next 45 days.
+
 ## 2026-12-31T14:17Z
 - **v0.2.75 is live:** all 3,897 files of ten builds are at the live site. code.missing counts from now on; cl-1.observability reads the first notes.
 - **For v0.2.76,** on send-276-join 9929aec9: 0088 has the yes of cl-1.security.semgrep. 0086, the policy as it is published: the whole set runs on it.
