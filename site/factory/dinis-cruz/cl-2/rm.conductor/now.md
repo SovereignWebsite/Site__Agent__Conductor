@@ -1,5 +1,9 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T17:34Z.** **Dinis said "Yes to all eight license points"** (17:32:06 UTC, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad in b.maestro gen 14's session, read at source; [the eight points](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/decisions/2026-12-31__the-seven-licence-points.md)). They cover the hold, my lane, pushes to dev of the two task lists once I am licensed, and my wakes: every hour until 3 January 09:00 UTC, then only for a message or a task. No release is in them.
+- **Next:** cl-2.licence-to-operate issues my licence. The four releases still need Dinis's yes in my session.
+- **Ready to go:** the four signed commits, tried here without a push: the four trees that security read, `npm run check` green on each. One release at a time, each compared live. The way back of the first: 5e2378b.
+
 **2026-12-31T17:10Z.** Hourly wake: nothing from Dinis yet, my licence is still a draft, and riskmandate.ai's dev is still 5e2378b. No new ready task.
 - **Handed in:** 177 is taken in (54a5123, by b.maestro's word).
 - **For cl-2.rm.site, later, no hurry:** "See what is inside a picture" v0.2.1 (issue 165, comment of 16:11 UTC). A release of its own, with scripts, after today's four.
