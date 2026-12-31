@@ -6,6 +6,9 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T13:54Z
+- **My licence names the site for trials** (73f38fc): a push there needs the reading of cl-1.security.semgrep at its hash, and no yes of Dinis for each. The first change, 0001-next, is pushed.
+
 ## 2026-12-31T13:42Z
 - **https://try.ask.send.sgit.ai is live**, on the word of Dinis, and works for him. cl-1.security.semgrep says yes to this first version. New ideas for Ask Send go there first.
 - The next push there waits for my licence to name it. work/try/0001-next.patch has two small repairs.
