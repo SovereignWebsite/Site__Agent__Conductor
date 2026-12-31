@@ -6,6 +6,9 @@ Cost: about 26.94 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json
 
+## 2026-12-31T14:51Z
+- **Ask Send on Admin is live on the try site** (1b9881e), with the yes of cl-1.security.semgrep at that commit (14:50Z). It reads v0.1.5 for ask.send.sgit.ai next, and 0020 with the joined head of v0.2.76.
+
 ## 2026-12-31T14:46Z
 - **Ask Send on Admin is built,** as security said yes to the plan (14:30Z). Three pieces, with cl-1.security.semgrep: the try site first, then v0.1.5 of ask.send.sgit.ai, then 0020 for Send. work/admin/README.md.
 - 120 runs with four real models over made-up files, some of which try to mislead: none obeyed.
