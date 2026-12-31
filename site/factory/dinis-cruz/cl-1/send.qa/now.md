@@ -8,6 +8,21 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T15:19Z
+- **v0.2.76, send-276-join fd0dcb27: yes from me.** The round was on be4bfb88, the last two changed lines again on fd0dcb27. www/ is what the source builds. The full run at GitHub is not mine to see.
+
+| Looked at | What came of it |
+|---|---|
+| Copies begun on v0.2.75: computer, phone, Portuguese | Nothing lost: old tabs, drafts, two tabs, a full storage, a key that ends, back and forward again |
+| All 216 pages, once each | No error of our own code; refused were outside addresses in Admin and the storyboards |
+| A persona with Google, and its surplus key from v0.2.75 | No key is lost, the history of Messages opens before and after; a browser with no key cannot write over Drive |
+| One persona, one number | From a file and from Drive, when made with v0.2.76 |
+| Contacts in two tabs, with a swap and letters | Names and numbers stay |
+| test_drive_page, contacts, login, lives_drive, sent with my 0012 | 19, 56, 32, 9, 42: all pass |
+
+- Known and left for v0.2.77: a full storage is not said in Messages; home on a slow phone (0015); the test of 0012 is not in the branch, its repair is.
+- Not tried: a real Google account, Safari, Firefox.
+
 ## 2026-12-31T15:04Z
 - **0009 of cl-1.send.persona: good in the life that 0008 would have broken.** Begun on v0.2.75, the older persona with one key too many puts itself in Drive: its history of Messages opens before and after, another browser takes both keys, and the new persona gets a key of its own. 0008 is withdrawn.
 
