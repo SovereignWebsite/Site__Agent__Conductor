@@ -9,8 +9,8 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 | cleo | the newest key was for one exchange, and ended |
 | dario | a persona that came in from the file of anna |
 | edda | two tabs that stay open through a release, with a message begun in one |
-| finn | as anna, on a phone (not begun) |
-| gil | as anna, in Portuguese (not begun) |
+| finn | as anna, on a phone |
+| gil | as anna, in Portuguese |
 
 - **keep.mjs** holds the browsers open. The file `version` in their folder says what they get at that address: `live`, or the www/ of a branch.
 - **first.mjs** makes the first day of each again. **does.mjs** has the presses.

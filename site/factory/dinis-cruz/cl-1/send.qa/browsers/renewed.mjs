@@ -22,8 +22,10 @@ const WORK = {
     },
     async anna({ page }) { await step('anna', 'all that was kept', async () => { const a = await D.all(page); return [has(a.messages.words, ['one', 'two']) && a.contactsShown.length === 2 && a.sent.length >= 2 && a.keysShown === 1, a] }) },
     async cleo({ page }) { await step('cleo', 'after the key for one exchange has ended', async () => { const k = await D.keys(page).catch(() => []), m = await D.messages(page); await D.write(page, 'Fig three'); const n = await D.messages(page); return [m.words.length > 0 && has(n.words, ['Fig three']), { before: m, after: n.words, keys: k.length }] }) },
+    async finn({ page }) { await step('finn', 'all that was kept, on a phone', async () => { const a = await D.all(page); return [has(a.messages.words, ['Sloe one', 'Sloe two']) && a.contactsShown.length === 2 && a.sent.length >= 2, a] }) },
+    async gil({ page }) { await step('gil', 'all that was kept, and in Portuguese', async () => { const a = await D.all(page); await go(page, '/pt/keys/'); await page.waitForSelector('.my-key'); const pt = await page.locator('h1').innerText(); return [has(a.messages.words, ['Medlar one', 'Medlar two']) && a.contactsShown.length === 2 && a.sent.length >= 2, { ...a, pt }] }) },
     async dario({ page }) { await step('dario', 'the persona from its file', async () => { const a = await D.all(page); return [has(a.messages.words, ['Damson one']) && a.contactsShown.length === 2 && a.sent.length >= 2, a] }) },
 }
-const who = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(WORK)
+const who = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(JSON.parse(readFileSync(path.join(HOME, 'born.json'), 'utf8')))
 await Promise.all(who.map(async w => { const m = await meet(w); try { await WORK[w](m) } finally { await m.leave() } }))
 if (existsSync(path.join(HOME, 'log.jsonl'))) { const miss = readFileSync(path.join(HOME, 'log.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l)).filter(l => l.missing && !/settings/.test(l.page ?? '')); for (const x of new Set(miss.map(l => `${l.version}: ${l.who} asked for ${l.missing}`))) console.log('missing', x) }
