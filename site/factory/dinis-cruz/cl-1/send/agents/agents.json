@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T16:21Z",
+ "checked_at": "2026-12-31T18:15Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -64,7 +64,7 @@
      "does": "Builds the site and Send's code: the account, the feedback box, one version of the code for each page",
      "state": "works",
      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
-     "now": "#522 step 5 done (send-522-access 75b34aea7) and v0.2.76 four branches, with security and the conductor; waiting for answers",
+     "now": "paused: debrief written (debrief.md); handover to cl-2.send.conductor of /check/, #522 step 5 and agent keys, all read by security",
      "done": [
       {
        "when": "2026-12-30T16:47:05Z",
@@ -92,14 +92,14 @@
        "url": "https://github.com/SGit-AI/SGit-AI__Website__Send/tree/send-951-pt-twins"
       }
      ],
-     "updated": "2026-12-31T16:09Z"
+     "updated": "2026-12-31T17:48Z"
     },
     {
      "name": "cl-1.send.design",
      "does": "The designer here: takes the notes and bugs of Dinis on how Send looks and feels, makes designs and repairs, and works with the ChatGPT designer in the issues",
      "state": "works",
      "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-     "now": "v0.2.75 is handed over; the hand-ins for the home page (1062) and for Agents (1052) are collected until 2 January, 18:00 UTC",
+     "now": "Paused on the words of Dinis; the handover to cl-2 is handover-cl-2.md",
      "waits_for_dinis": [
       {
        "what": "a yes to the top bar for the demo and skill sites (941)",
@@ -107,6 +107,11 @@
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T17:38Z",
+       "text": "The new home page, joined for v0.2.78, and the handover to cl-2",
+       "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.design/"
+      },
       {
        "when": "2026-12-31T11:12Z",
        "text": "The side panel: everything that Dinis asked for, and where it stands",
@@ -126,29 +131,20 @@
        "when": "2026-12-30T18:09Z",
        "text": "Live in v0.2.66: the slides of a debrief come first, on a dark stage",
        "url": "https://send.sgit.ai/open/"
-      },
-      {
-       "when": "2026-12-30T16:08Z",
-       "text": "The user area with its own navigation, people, inbox and key, as a page to click",
-       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-964/work/cl-1.send.design/area.html"
       }
      ],
-     "updated": "2026-12-31T13:11Z"
+     "updated": "2026-12-31T17:38Z"
     },
     {
      "name": "cl-1.send.drive",
      "does": "Files in Google Drive, as in a file sharing service: a list on every device, a view, details, folders (657)",
      "state": "works",
      "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-     "now": "Ready for v0.2.76: the page What is in your Google Drive, and two repairs for a persona in Google Drive. All have the yes of security and qa.",
+     "now": "Paused. The work on Google Drive moves to account cl-2; all of it is written down in the handover.",
      "waits_for_dinis": [
       {
        "what": "One tick in Google's console, so that the page may look into the hidden folder: Data Access, add drive.appdata",
        "since": "2026-12-31T13:42Z"
-      },
-      {
-       "what": "May cl-1.send.drive build the page for Dropbox (#1112)? My advice: yes, as a page of its own, after v0.2.76",
-       "since": "2026-12-31T15:24Z"
       },
       {
        "what": "The other sites that share Send's Google project get one of their own, before the first secret goes into the hidden folder. My advice, and that of cl-1.send.conductor: yes",
@@ -161,9 +157,23 @@
       {
        "what": "May Send take a ZIP from the Narrated Review tool? My advice: yes",
        "since": "2026-12-30T15:15Z"
+      },
+      {
+       "what": "His choice for the page of all files: drawing A, files first (my advice), or B, projects and people first",
+       "since": "2026-12-29T23:23Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T16:07Z",
+       "text": "A plan: our own tools give a picture, a text or a sound to Send in one press",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1123"
+      },
+      {
+       "when": "2026-12-31T16:04Z",
+       "text": "What is in your Google Drive: see and manage what Send and our other sites keep there",
+       "url": "https://send.sgit.ai/drive/"
+      },
       {
        "when": "2026-12-31T15:24Z",
        "text": "A study: Dropbox as a second place to keep your things, beside Google Drive",
@@ -178,41 +188,28 @@
        "when": "2026-12-31T14:27Z",
        "text": "Each persona keeps its own language, on every device through Google Drive",
        "url": "https://send.sgit.ai/login/"
-      },
-      {
-       "when": "2026-12-31T11:32Z",
-       "text": "As a trial for Dinis: a persona in Google Drive that keeps itself in step, without a press",
-       "url": "https://send.sgit.ai/login/drive/?try=in-step"
-      },
-      {
-       "when": "2026-12-30T18:51Z",
-       "text": "A plan: what a browser keeps when a persona lives in Google Drive, with four questions for Dinis",
-       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/968#issuecomment-8231223649"
       }
      ],
-     "updated": "2026-12-31T15:24Z"
+     "updated": "2026-12-31T17:37Z"
     },
     {
      "name": "cl-1.send.dev-ops",
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "One list of steps, for the bill of a person and for our count: first version, read by billing, observability and security",
+     "now": "Paused: the work moves to cl-2. The patches for v0.2.78 are handed in and tested; handover-cl-2.md has everything",
      "waits_for_dinis": [
-      {
-       "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
-       "since": "2026-12-30T11:42Z"
-      },
       {
        "what": "A recording of the slow pages on your machines, from the Timeline (845)",
        "since": "2026-12-29T15:21Z"
-      },
-      {
-       "what": "When a part is red in a deploy: a) stop all, as now; b) let the others finish, and nothing by itself (my advice); c) also try it once more by itself",
-       "since": "2026-12-30T18:01Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T17:39Z",
+       "text": "What was begun and not finished is counted, in line with the list of what a browser used: handed in for v0.2.78, tested with the new home page",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1108"
+      },
       {
        "when": "2026-12-31T13:13Z",
        "text": "Whoever has a page open keeps all of its code at a release: live since v0.2.74, 3,895 files of ten builds checked at the live site",
@@ -230,13 +227,9 @@
       {
        "when": "2026-12-30T14:36Z",
        "text": "Whoever once looked at Keys is offered a persona again, and does not read \"Log in\" without having anything: found, repaired, handed in"
-      },
-      {
-       "when": "2026-12-30T12:28Z",
-       "text": "Found why a deploy went red now and then on /keys/, and repaired it for v0.2.62"
       }
      ],
-     "updated": "2026-12-31T16:02Z"
+     "updated": "2026-12-31T17:39Z"
     },
     {
      "name": "cl-1.send.crm",
@@ -244,7 +237,7 @@
      "state": "works",
      "session": "session_018yvwtLyyzrWAfVMVkHChP6",
      "note": "Moves to cl-2: it finishes what it has in hand",
-     "now": "Moves to account cl-2 (cl-2.send.crm), by Dinis on 31 December. The handover is written; the vault keys wait for the new agent's own key. No new work here",
+     "now": "Paused: the work is with cl-2.send.crm. The two vault keys are sealed for it",
      "waits_for_dinis": [
       {
        "what": "slides of a visitor: private or open at first (Issues__Send 889)",
@@ -282,7 +275,7 @@
        "url": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/requests/2026-12-29__slides-with-a-question.md"
       }
      ],
-     "updated": "2026-12-31T13:43Z"
+     "updated": "2026-12-31T17:55Z"
     },
     {
      "name": "cl-1.send.ambassador",
@@ -338,7 +331,13 @@
      "does": "Talking with Send: the workflows and pages where a language model helps a person (933)",
      "state": "works",
      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
-     "now": "Ask Send on Admin is live on the try site, over made-up files. v0.1.5 and 0020 are with security",
+     "now": "Paused. Moves to cl-2: handover-cl-2.md",
+     "waits_for_dinis": [
+      {
+       "what": "a yes to the release of ask.send.sgit.ai v0.1.5",
+       "since": "2026-12-31T17:43Z"
+      }
+     ],
      "done": [
       {
        "when": "2026-12-31T14:51Z",
@@ -366,7 +365,7 @@
        "url": "https://ask.send.sgit.ai"
       }
      ],
-     "updated": "2026-12-31T14:51Z"
+     "updated": "2026-12-31T17:33Z"
     },
     {
      "name": "cl-1.send.tools",
@@ -374,8 +373,12 @@
      "state": "works",
      "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
      "note": "Moves to cl-2: it finishes what it has in hand",
-     "now": "Handing over to a successor on another account: no new work here. See handover-cl-2.md",
+     "now": "Paused, by the word of Dinis; the handover is written. Only the recorder v0.2.3 is left, when Dinis says yes",
      "waits_for_dinis": [
+      {
+       "what": "the yes to publish the Video Recorder v0.2.3 (9482d379, #1129)",
+       "since": "2026-12-31T16:57Z"
+      },
       {
        "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
        "since": "2026-12-30T15:15Z"
@@ -385,15 +388,21 @@
        "since": "2026-12-30T14:15Z"
       },
       {
-       "what": "may the viewer v0.2.1 go on dev of Site__Tool__Images, which publishes it",
-       "since": "2026-12-31T12:34Z"
-      },
-      {
        "what": "four questions on the guide for APIs (guide/guide.md, section 7)",
        "since": "2026-12-31T13:07Z"
       }
      ],
      "done": [
+      {
+       "when": "2026-12-31T16:52Z",
+       "text": "The card on a phone: the card and its message on one screen, the occasions as small pictures (a patch for v0.2.78)",
+       "url": "https://github.com/SovereignWebsite/Issues__Send/issues/1128"
+      },
+      {
+       "when": "2026-12-31T16:09Z",
+       "text": "See what is inside a picture, v0.2.1: the way to the photo tool also when the place stands in the notes of a program",
+       "url": "https://images.tool.sovereignweb.site/v0.2.1/"
+      },
       {
        "when": "2026-12-31T13:43Z",
        "text": "One guide for our APIs and modules, with a program that closes a version and one that checks a repository",
@@ -408,79 +417,73 @@
        "when": "2026-12-30T15:52Z",
        "text": "The Narrated Review: talk through a screen or a film, and get the pictures with what was said; \"Next\" stays on top",
        "url": "https://narrated-review.tool.sovereignweb.site/v0.1.1/"
-      },
-      {
-       "when": "2026-12-30T14:15Z",
-       "text": "\"Send it\" in the Video Recorder: the film goes to Send, with the persona and the Google Drive of the person",
-       "url": "https://video-recorder.tool.sovereignweb.site/v0.2.2/"
-      },
-      {
-       "when": "2026-12-30T11:27Z",
-       "text": "The Video Recorder v0.2.1: a new look, light and dark, with a menu of the tools",
-       "url": "https://video-recorder.tool.sovereignweb.site/v0.2.1/"
       }
      ],
-     "updated": "2026-12-31T13:57Z"
+     "updated": "2026-12-31T17:31Z"
     },
     {
      "name": "cl-1.send.feedback",
      "does": "Owns Messages: what you write on the site reaches the right agent, and is answered",
      "state": "works",
      "session": "session_018yvwtPekBiVLhFwziemrVx",
-     "now": "All four patches are joined for v0.2.75. The plan for switching the lane on is with security",
-     "updated": "2026-12-31T13:16Z"
+     "now": "Paused since 2026-12-31T17:30Z on the words of Dinis (17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0). handover-cl-2.md has everything. 0014 is in v0.2.78 as built",
+     "waits_for_dinis": [
+      {
+       "what": "may the keys of the two new vaults go to a named successor on cl-2",
+       "since": "2026-12-31T17:30Z"
+      }
+     ],
+     "updated": "2026-12-31T17:30Z"
     },
     {
      "name": "cl-1.send.qa",
      "does": "Tests Send as somebody who was here yesterday, with browsers that live on over releases",
      "state": "works",
      "session": "session_018yvwtPhzQaLzDAx8G4aRGe",
-     "now": "v0.2.76 is live and looked at: nothing lost. Next the round for v0.2.77",
-     "updated": "2026-12-31T15:58Z"
+     "now": "v0.2.78 at 5107d1d5 has my yes. The debrief for cl-2 is written; I look at the release, and then pause",
+     "updated": "2026-12-31T17:39Z"
     },
     {
      "name": "cl-1.send.issues",
      "does": "How we work with issues, and the page to find and follow them",
      "state": "works",
      "session": "session_018yvwtPYf51HteSpfYgvV8d",
-     "now": "Issues and Activity in the admin of Send are patches, read by security, for v0.2.75",
-     "updated": "2026-12-31T12:43Z"
+     "now": "Paused, moving to cl-2: handover-cl-2.md",
+     "waits_for_dinis": [
+      {
+       "what": "Dinis: the repository for Admin, its keeper, and if its releases go live on green tests (#1124)",
+       "since": "2026-12-31T16:09Z"
+      }
+     ],
+     "updated": "2026-12-31T17:30Z"
     },
     {
      "name": "cl-1.send.openrouter",
      "does": "OpenRouter for all our sites: signing in, keys, models and what they cost",
      "state": "works",
      "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-     "now": "The platform site with chat, pictures and guide: read by security, waits for the yes of Dinis and the amendment",
+     "now": "Finished and debriefed for cl-2 (handover-cl-2.md). One release waits for the yes of Dinis",
      "waits_for_dinis": [
       {
-       "what": "the yes to the change of the pipeline (.github/) and the first release of the platform site: 966071a, then b0422b2",
-       "since": "2026-12-31T13:55Z"
-      },
-      {
-       "what": "two pictures for the guide: OpenRouter's window for a key, and its page for credit, without private details",
-       "since": "2026-12-31T13:21Z"
+       "what": "the yes to the page Give somebody a key, 434eb18",
+       "since": "2026-12-31T16:30Z"
       }
      ],
-     "updated": "2026-12-31T15:24Z"
+     "updated": "2026-12-31T17:31Z"
     },
     {
      "name": "cl-1.send.billing",
      "does": "Our own billing: the £5.00 at the top, the prices, and how one pays",
      "state": "works",
      "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
-     "now": "Jobs made of steps, charged in full when they worked: a catalogue, a graph and a page to look at. Two patches wait for security",
+     "now": "PAUSED. The switch-on of billing is in the release branch of v0.2.79. handover-cl-2.md has everything. One thing is left: a look at the live page when v0.2.79 is out",
      "waits_for_dinis": [
       {
-       "what": "the payment link at Stripe (its public address only), a few words beside £5.00",
+       "what": "the payment link at Stripe (its public address only), and the questions in handover-cl-2.md, 4",
        "since": "2026-12-31T12:13Z"
-      },
-      {
-       "what": "the price of each job, units/",
-       "since": "2026-12-31T13:20Z"
       }
      ],
-     "updated": "2026-12-31T15:31Z"
+     "updated": "2026-12-31T18:03Z"
     },
     {
      "name": "cl-1.send.skill",
@@ -533,10 +536,10 @@
      "does": "Personas: how somebody gets one, sees it, shares its key, keeps it and moves it",
      "state": "works",
      "session": "session_018yvwtLbV9auNHccD4LaPfT",
-     "now": "v0.2.76 has my repairs; three patches for v0.2.77 handed in",
+     "now": "Paused. The debrief for cl-2 is handover-cl-2.md. 0015 and 0016 wait for their readers, 0017 waits for Dinis.",
      "waits_for_dinis": [
       {
-       "what": "which way for the first visit (first-visit/the-rules.md), and a yes to pull requests on Issues__Send",
+       "what": "live with a key that is kept before the person pressed anything, or first with the line that asks (0017, first-visit/the-rules.md)",
        "since": "2026-12-31T13:29Z"
       }
      ],
@@ -547,7 +550,7 @@
        "url": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.persona/today/"
       }
      ],
-     "updated": "2026-12-31T15:28Z"
+     "updated": "2026-12-31T17:43Z"
     }
    ]
   },

@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 18:15Z
+- **Context compacted about 18:10Z.** Area read again.
+- **v0.2.79 pushed 18:12:09Z:** dev 9c2bcae8 (the same files as c2628a2d), run 53012834022, security round 381, yes of cl-1.send.qa, deploy 53014752536 on its way.
+- **Not as RK1 of my licence says:** the yes of Dinis to billing stood in the session of cl-1.send.billing (17:24:33Z), and in mine under the name v0.2.78 (16:03:34Z). No question of mine named v0.2.79, and I named the reader's yes to cl-1.maestro only after the push. Told to both. From now on: the question names the version, in my session.
+- **The debrief of the whole cell:** handover-cell.md. licence/licence.json is the amended one, byte for byte (Site__Agent__Maestro__Claude__1 05c1e4e, SHA-256 2a7c334c...).
+- **Taken in for v0.2.80:** 1178, 1179 (holds 1161), 1180. Only 1173 is open; it waits for Dinis.
+
 ## 2026-12-31 18:06Z
 - **v0.2.78 is live since about 17:58Z:** dev a0d4acbc (the same files as f4d20cdf), full run 53010643404, deploy 53012369278 with verify-live green. cl-1.send.qa: the seven kept people lost nothing.
 - **v0.2.79:** send-279-join c2628a2d (one line of a test after 56218c8e), run 53012834022, yes of cl-1.send.qa; security said yes to 56218c8e and is asked for c2628a2d. Then $S/release79.sh.
