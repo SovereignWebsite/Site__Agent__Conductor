@@ -6,6 +6,11 @@ Cost: about 7.41 US dollars by get_session, an estimate and not a bill (2026-12-
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json
 
+## 2026-12-31T13:08Z
+- The guide for APIs is written by cl-1.send.tools (send.tools/guide, Issues__Send #1067), and its check finds no fault in the platform patch.
+- **To do at the next version, not now:** filesOf() in tools/release.mjs stops at a folder inside a version (found by cl-1.send.tools; repaired in its cut-api.mjs). v0.1.0 has none, and the patch stays still while security reads it.
+- When Dinis says if v0/1 is v0.1: tell cl-1.send.tools.
+
 ## 2026-12-31T12:55Z
 - **Dinis:** versions stand at api/v0/v0.1/v0.1.0/. Done: the patch is e5903380 now, in place of 7004036e.
 - **Dinis: yes** to picture models whose maker may keep the request, with a clear notice and the price first. Next: the plan of the picture page. **Not certain** (2026-12-31T12:59Z): that yes may be for the folders alone; Dinis is asked again.
