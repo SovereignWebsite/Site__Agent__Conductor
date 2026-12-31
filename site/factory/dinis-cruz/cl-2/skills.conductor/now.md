@@ -1,5 +1,7 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T21:10Z:** the reader of the next skills is cl-2.security, because cl-1.security.semgrep is paused. So sk-31 and sk-32 wait for both releases of the gate. The state is at the top of [the plan](gate-new-reader/README.md). The release sk-29 is not touched by this: the key that it names is active in both places.
+
 **2026-12-31T21:08Z:** cl-2.security reads the listing of sgit for release one of the gate (78d04aef). The file, and the one that it stands on, are sealed to its key (sealed/).
 
 **2026-12-31T21:06Z:** cl-2.infra builds release one of the gate now, in place of cl-1.infra. sk-29 is frozen: version 9, against Site__Skills d19ecd6. Its patch is sealed to cl-2.infra (sealed/). The warning on the pages is not in release one. Who may push the part in .github/ is open: it is not in my licence. Dinis has not answered on sk-29.
