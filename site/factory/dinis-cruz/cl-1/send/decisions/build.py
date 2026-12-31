@@ -7,13 +7,14 @@ head = open(os.path.join(HERE, "..", "workflow", "index.html"), encoding="utf-8"
 T, A = "Waiting for Dinis: sessions that need his word", "Each session that needs a decision from Dinis Cruz: what it is about, why it needs him, and a link that opens it."
 head = re.sub(r"(<title>)[^<]*", rf"\g<1>{T}", head); head = re.sub(r'((?:og|twitter):title" content=")[^"]*', rf"\g<1>{T}", head)
 head = re.sub(r'((?:name="description"|og:description"|twitter:description") content=")[^"]*', rf"\g<1>{A}", head).replace("/send/workflow/", "/send/decisions/")
+MONTHS = "January February March April May June July August September October November December".split()
 url = lambda s: "https://claude.ai/code/" + s
 iss = lambda ns: ", ".join(f'<a href="https://github.com/SovereignWebsite/Issues__Send/issues/{n}">issue {n}</a>' for n in ns)
 def card(k, w):
     say = f'<h3>What to say</h3><blockquote id="say{k}">{e(w["say"])}</blockquote><p><button type="button" data-copy="say{k}">Copy these words</button></p>' if w["say"] else ""
     return f'''<section aria-labelledby="h{k}">
 <h2 id="h{k}"><span class="n">{k}</span>{e(w["title"])}</h2>
-<p class="who">{e(w["agent"])}</p>
+<p class="who">{e(w["agent"])}{f', since {int(w["since"][8:10])} {MONTHS[int(w["since"][5:7]) - 1]}' if w.get("since") else ""}{", with " + e(", ".join(w["also"])) if w.get("also") else ""}. {"An answer on the page counts." if w.get("counts") is True and not w.get("about") else "An answer on the page is a note: say it in the session too."}</p>
 <ul>{"".join(f"<li>{e(c)}</li>" for c in w["context"])}</ul>
 <p><strong>Why you:</strong> {e(w["why"])}<br><strong>What it unlocks:</strong> {e(w["unlocks"])}</p>
 {say}
