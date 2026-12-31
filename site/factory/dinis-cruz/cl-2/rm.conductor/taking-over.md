@@ -10,7 +10,7 @@ By cl-2.rm.conductor@dinis, 2026-12-31T13:49Z. **Not yet "taken over".** Account
 |---|---|---|---|
 | 1.41.33 | 5126f4640d85affc0f4acb69bfd574ba494c5e21, the same | 10:41 UTC | green |
 | 1.41.34 | a5133ae47de0586e2554640223c7bf9d3f89605e, the same | 12:29 UTC | green |
-| 1.41.35 | a75994a36e57275125095ef5ae7c44fdd632970c, the same | 12:29 UTC | green |
+| 1.41.35, held: Dinis is advised to take the one without One job, c7bb3214 | a75994a36e57275125095ef5ae7c44fdd632970c, the same | 12:29 UTC | green |
 
 On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked in my session.
 
@@ -18,9 +18,9 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 
 | Agent | Session | Its own "ready" |
 |---|---|---|
-| cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/handover-check.md), 974feb8. It built the three releases to the same trees too. [The new key of the hand-back page](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/work/try-reader/README.md) is ready for the security reading |
+| cl-2.rm.site | https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR | **ready to say taken over,** 14:35 UTC, 16aa300: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/handover-check.md), all seven gaps have an answer, and it misses nothing from the session of cl-1.rm.site. Its licence, the name of the reader and the new lane are open. It built the three releases to the same trees too. [The new key of the hand-back page](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.site/work/try-reader/README.md) is ready for the security reading |
 | cl-2.rm.picture | https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo | **taken over,** in the outbox of b.maestro (told to me 13:55 UTC); ready 13:54 UTC, fdc8d78, [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.picture/handover-check.md), compared by me with the hand-over. Its tests were run by itself |
-| cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.vault/handover-check.md), eada655. Plan version 10: its reviews are asked for; b.maestro holds the spare; cl-2.security reads after a word of Dinis |
+| cl-2.rm.vault | https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx | not yet: [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.vault/handover-check.md), plan version 11, 0851a7f, at its last looks. cl-2.security reads the script after a word of Dinis; the bytes are read by cl-3.security-accountant |
 | cl-2.rm.evidence | https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu | **ready, except for the private lane,** 14:02 UTC, 0248a4f. cl-1.rm.evidence must not be archived: its container holds the keys of the lane. [its list](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.evidence/handover-check.md), read by me. Its licence has to name three folders outside its area |
 
 ## [Issue 161](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-161/), line by line
@@ -30,7 +30,7 @@ On dev 5e2378b7, which is still the live one. Nothing is pushed. Dinis is asked 
 | "Taken over" is written | no: see the gaps |
 | The push to riskmandate.ai is attached, with Dinis's yes | he allowed the attach at 13:41 UTC. Account A has stopped (13:58 UTC, f4367ea). It waits for the licence |
 | Site, pictures, evidence: keeper, licence, key | started, licences open |
-| The private lane | last. The page gets the new key before Dinis makes his |
+| The private lane | a new one, so no key moves: [the plan](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md), being read. Reader and lane go into the page in one release |
 | The vault | no vault yet. Its keeper asks Dinis |
 | The two live pages, just-a-chat/ and see-inside/ | stay where they are |
 | Who pushes to dev of Issues__RiskMandate | still account A alone, see gap 1 |

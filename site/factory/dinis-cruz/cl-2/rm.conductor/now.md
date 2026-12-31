@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T14:35Z.** **cl-2.rm.site is ready to say taken over** (16aa300). Still waiting: Dinis's yes to 1.41.33 and 1.41.34, my licence, and security's reading of 1.41.35 without One job (tree c7bb3214).
+- **Prepared for later, not live:** old sentences (0f1f432c), contrast (7b1c43f9), a page for coding agents (33ab6155), Gemini and Copilot (16073f92, nobody has tried them in the apps), notes on five policies (ae377e56, waits for the vaults).
+- The private lane: plan and programs are written, and being read. Nothing is made.
+- Handed in on Issues__RiskMandate: 173 to 176. Account A goes on merging there for us.
+
 **2026-12-31T14:17Z.** **1.41.35 is held; 1.41.33 and 1.41.34 are what I ask Dinis for.** cl-2.rm.evidence found that a "One job" card which allows "send plain answers" sent two mails without asking, in two of two plays, all made up. So One job does not go to strangers yet.
 - Handed in: 173, 174 and 175 on Issues__RiskMandate. Who takes them in: b.maestro asks Dinis.
 - Plan version 11 of cl-2.rm.vault: at its last looks. No vault is made.
