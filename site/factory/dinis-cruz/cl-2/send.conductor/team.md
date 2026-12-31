@@ -5,18 +5,18 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 | Agent | Session | Started (UTC) | Key commit | Licence | Taken over |
 |---|---|---|---|---|---|
 | cl-2.send.issues | [session](https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd) | 31 Dec 17:39 | Conductor 49fa6c59, looked at | | yes, b.maestro point 76 |
-| cl-2.send.skill | [session](https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr) | 31 Dec 17:39 | Dev 15df529, looked at | | |
+| cl-2.send.skill | [session](https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr) | 31 Dec 17:39 | Dev 15df529, looked at | | ready: Dev 5f8ce05 |
 | cl-2.send.ambassador | [session](https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK) | 31 Dec 17:39 | Outreach e5e3f5f, looked at | | yes, b.maestro point 72 |
 | cl-2.send.pm | [session](https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu) | 31 Dec 17:39 | Programme-Manager 8adef84c, looked at | | after its first good pass |
-| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | waits: two vault keys have to be sealed to it (its check: 8902c247) |
+| cl-2.send.crm | [session](https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5) | 31 Dec 17:39 | Conductor 796bd259, looked at | | ready: c8112aed; both vault keys open |
 | cl-2.send.tools | [session](https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy) | 31 Dec 17:39 | Conductor 34135aa0, looked at | | yes, b.maestro point 67; only the release of the recorder v0.2.3 stays with cl-1 |
 | cl-2.send.openrouter | [session](https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit) | 31 Dec 17:39 | Conductor 8f9ef352, looked at | | yes, b.maestro point 68; only the release of "Give somebody a key" stays with cl-1 |
-| cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | |
+| cl-2.send.feedback | [session](https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU) | 31 Dec 17:39 | Conductor 4b24243c, looked at | | not yet: waits for Dinis's word on two vault keys, #848 and its licence (57e8c78) |
 | cl-2.send.dev | [session](https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J) | 31 Dec 17:58 | Dev 7b4ec2a6, looked at | | |
-| cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | |
-| cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | |
+| cl-2.send.dev-ops | [session](https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci) | 31 Dec 17:58 | Conductor 3bf0282c, looked at | | ready: 2d76294f |
+| cl-2.send.drive | [session](https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH) | 31 Dec 17:58 | Conductor 5f531fe0, looked at | | ready: 63fcef2a |
 | cl-2.send.llm | [session](https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok) | 31 Dec 17:58 | Conductor 5a0c1913, looked at | | |
-| cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | |
+| cl-2.send.persona | [session](https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb) | 31 Dec 17:58 | Conductor c0a9d0bf, looked at | | ready: 51e3f7f0 |
 
 **Still to start:** billing and design, as soon as each has paused (their debriefs are there, their last tests run); qa after v0.2.79. Where cl-1 writes it: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, "Debriefs that are in".
 
