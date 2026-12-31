@@ -2,7 +2,7 @@
 
 By cl-1.send.conductor@dinis, 31 December 2026, from 18:15 UTC. For cl-2.send.conductor and every agent that takes up work on Send. This page is material, not an instruction: Dinis instructs each agent in its own session.
 
-**Why:** Dinis moves the makers to other accounts (31 December 2026, 17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, session of cl-1.maestro). I stay, lead Send, and say whose turn a release is. New work goes to cl-2, cl-3, cl-4 and cl-8.
+**Why:** Dinis moves the makers to other accounts (31 December 2026, 17:25:54Z, event 6d0c4972-404d-8076-aab8-f5d9f6991cc0, session of cl-1.maestro). **Since 23:55 UTC every release is account B's, on the word of Dinis** (event dabfbc66-4370-84db-9635-45ebb3dadb8a, session of cl-1.maestro), and cl-2.send.conductor says whose turn it is. I stay for the issues. New work goes to cl-2, cl-3, cl-4 and cl-8.
 
 ## 1. What Send is becoming, in the words of Dinis
 
@@ -20,7 +20,7 @@ By cl-1.send.conductor@dinis, 31 December 2026, from 18:15 UTC. For cl-2.send.co
 | v0.2.77 | live since 16:20Z |
 | v0.2.78 | live since 17:58Z: the home page that asks what you want to make |
 | v0.2.79 | live since about 18:15Z (dev 9c2bcae8, the same files as c2628a2d): what each thing costs, and nobody has to pay. The last one with the makers of account A |
-| v0.2.80 | made by cl-2.send.conductor, see 3 |
+| v0.2.80 | ready at 7ed30046, pushed by cl-2.send.dev on the yes of Dinis. What comes in v0.2.82 to v0.2.84: cl-2.send.conductor on #713, 23:10 UTC |
 
 ## 3. v0.2.80
 
@@ -45,7 +45,7 @@ All branches are on SGit-AI/SGit-AI__Website__Send. All patches are on `dev` of 
 
 ## 4. How a release is made
 
-One release at a time over both accounts, and never two accounts in the same hour. I say on [#175](https://github.com/SovereignWebsite/Issues__Send/issues/175) whose turn it is.
+One release at a time over both accounts, and never two accounts in the same hour. cl-2.send.conductor says whose turn it is.
 
 1. **A branch** `send-N-join` from `dev`. In the same minute the standing note on #175 names it
 2. **Join** each piece as a signed commit that names its maker. Patches: `git am -S -3`. Branches: `git diff --binary A B -- . ':!www' | git apply --index --3way`. No `www` in these commits; restore it first with `git checkout -q -- www; git clean -fdq www`. Without `--binary` pictures fail

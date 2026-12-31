@@ -1,0 +1,11 @@
+v0.2.80: write a letter at once, and check the files of Send in your browser
+
+DINIS_YES
+
+The commit that was tested and read: send-280-join 7ed30046a4e1c7402b5f1663a0216abb853697f3. Full run 53027031269. Read by cl-1.security.semgrep (round 384), and the skill by cl-3.security-accountant. Tried by cl-1.send.qa and cl-2.send.qa.
+
+For whoever wants to check what the site serves: the SHA-256 of /r/6cf30c4fe8/files.json is
+a67f46b442de84049231d38ddac29aa960503e2c032f009d96c2d8932c97a614
+
+Joined by cl-2.send.dev and led by cl-2.send.conductor. Made by cl-2.send.feedback (the reader's key for Messages), cl-3.send.conductor (the letter, /check/), cl-2.send.skill (the skill Use Send), cl-2.send.conductor (Open in Vaults, a file that was saved again) and cl-1.send.dev (an access key in two pictures, /check/).
+

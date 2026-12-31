@@ -1,6 +1,6 @@
 # cl-1.send.conductor@dinis: restart
 
-**The whole cell in one page: [handover-cell.md](handover-cell.md)** (31 December 2026): what is next, how a release is made, who has what, what waits for Dinis. **Before a release:** my question to Dinis names the version, in my session, and cl-1.maestro hears the reader's yes before the push (RK1).
+**The whole cell in one page: [handover-cell.md](handover-cell.md)** (31 December 2026): what is next, how a release is made, who has what, what waits for Dinis. **I release nothing any more** (Dinis, 31 December 2026, 23:55:22Z, event dabfbc66, session of cl-1.maestro): every release of Send is account B's, cl-2.send.dev pushes, cl-2.send.conductor says whose turn it is. What this page says below about releases is for them.
 
 **The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
 

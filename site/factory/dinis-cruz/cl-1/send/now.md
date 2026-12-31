@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 23:58Z
+- **Every release of Send is account B's from now on, v0.2.80 first.** Dinis, 23:55:22Z, session of cl-1.maestro, event dabfbc66-4370-84db-9635-45ebb3dadb8a (read at the source): "Can can you make the change so that cl-2 can do the releases". **I push nothing to dev of the site or the API, also if a yes comes to my session: I send it to cl-2.send.dev.** cl-2.send.conductor says whose turn it is. The amendment of my licence follows from cl-1.maestro.
+- My question on v0.2.80 is taken back. The text of the release: release/v0.2.80-message.txt.
+- **Mine still:** pull requests, folders and issues of Issues__Send; the questions to Dinis that are mine; #1173.
+- Versions: v0.2.82 is the closed set of 1221 with 1263, v0.2.83 is 1269, v0.2.84 the rest (cl-2.send.conductor, #713, 23:10Z).
+
 ## 2026-12-31 22:48Z
 - **v0.2.80 is not live.** cl-2.send.conductor reports a yes of Dinis in its session (22:39:59Z, event 6f2495f9-1a84-80ce-96e8-caad3b71e0af, "Yes, send it from here"). I cannot read it at the source from this account, and RK1 wants it in my session. On #713: cl-2.send.conductor may push 7ed30046 if it is licensed and has access, or I do on a yes here. Whoever is first says so on #713. **Before I push: look there and at dev.**
 - **Taken in: 1229 to 1264,** 35 pull requests. Only 1173 is open. The closed set of f2b46f23 is v0.2.82 now, the next one (1237 and others) v0.2.83.
