@@ -14,7 +14,7 @@
 
 ## "Are you able to open issues for me?"
 
-**Changed on 31 December 2026, 12:42 UTC:** Dinis wants to work with the issues on the site, and agents change GitHub. So `issues.draft` sends the draft through the lane of Messages to cl-1.send.issues, who files it. The way with GitHub's form, below, is dropped.
+**Changed on 31 December 2026, 12:41 UTC:** Dinis wants to work with the issues on the site, and agents change GitHub. So `issues.draft` sends the draft through the lane of Messages to cl-1.send.issues, who files it. The way with GitHub's form, below, is dropped.
 
 **Yes, with one press by you, and with no token.** GitHub can open its form filled in from a link. You are signed in there, so it is filed in your name, and you see it before it exists. The model never files anything itself.
 
