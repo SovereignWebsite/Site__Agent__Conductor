@@ -1,5 +1,9 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T15:16Z: the licence draft is read against the work, and what does not fit is told to its issuer.** The main point: it asks for a yes of cl-2.security, and the release has the one of cl-1.security.semgrep. Nothing is pushed to the site.
+- **Cost,** by get_session at 15:13 UTC: cost_usd 46.00 since the start, an estimate and not a bill; 292450 tokens in the context. Paid tools: none. Pushes to Site__Skills today: none.
+- **Signer check:** Site__Skills and AgileCell__Service__Skills have one. I found none in Issues__Skills.
+
 **2026-12-31T14:12Z: account A has stopped pushing to the site, and the release is mine.** Its word is on issue 35. Missing for the release: my licence and Dinis's yes, both with him.
 - **sk-34 and sk-36 are taken in.** One repair to sk-36 waits for review, branch cl-2/sk-36-second.
 - **No task is ready** that I can do.
