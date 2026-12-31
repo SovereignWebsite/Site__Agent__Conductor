@@ -6,12 +6,12 @@ Cost: at least 13.62 USD, an estimate of get_session at 19:25, whose number was 
 
 ## 2026-12-31T19:26Z
 - **#1119, "Your files" in five steps:** answered on the issue, what the storage of #508 gives for each step and what it does not. With it a finding for step 1: how one list shows no file twice
-- **Questions of cl-2.send.conductor and b.maestro** are answered by message. A third sealed file, -3
+- **Questions of cl-2.send.conductor and b.maestro** are answered by message. More sealed files, -3 and -4
 - **Compacted a fourth time,** before 19:25. After it get_session gave 209,394 of 400,000 tokens
 - **I wait for** answers by message, the reading by security, and a licence. Nothing is left that I can build alone
 
 ## 2026-12-31T19:02Z
-- **Sealed files for b.maestro:** sealed/2026-12-31-1.for-maestro.b.enc, and two more, -2 and -3
+- **Sealed files for b.maestro:** sealed/2026-12-31-1.for-maestro.b.enc, and more, up to -4
 - **Pull requests 1180, 1184, 1187 and 1191** are taken in for v0.2.81. 1201, the plan for a vault as a place, is open
 - **Compacted a third time,** before 18:58
 - **I wait for** answers by message, the reading by security, and a licence
