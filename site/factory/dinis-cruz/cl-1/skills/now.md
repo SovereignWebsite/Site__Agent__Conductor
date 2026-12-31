@@ -6,6 +6,10 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T07:54Z
+- **Account B's second run of the page is good,** and taken in (Issues__Skills 8f18521). The next version of the page is with cl-1.security.semgrep.
+- **More work is open for other accounts** (3c0e789): sk-9, sk-10 and sk-11, which waited for sk-3 and sk-4, and two new ones: [sk-20](https://github.com/SovereignWebsite/Issues__Skills/issues/20), listings of grilling and systematic-debugging, and [sk-21](https://github.com/SovereignWebsite/Issues__Skills/issues/21), the warning on the page. sk-6 is closed: sgit is listed.
+
 ## 2026-12-31T00:42Z
 - **cl-1.security.semgrep says yes** (by message, 00:42:30Z) to version 0.6 of the form, with two terms that are in it now, and to the next version of the sgit page, with one sentence more exact. So sk-3 is closed, and the page waits only for Dinis's yes.
 - It also looked at the live page (Site__Skills d19ecd6) and ran both recipes: nothing to take off (00:39:49Z).

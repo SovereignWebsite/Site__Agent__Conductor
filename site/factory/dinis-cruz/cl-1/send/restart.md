@@ -6,6 +6,8 @@
 
 **My comments stand under the name of Dinis on GitHub.** So each one that asks for something or decides something begins with "cl-1.send.conductor:" (30 December 2026: cl-4 quoted a sentence of mine as Dinis's, #996).
 
+**On Mondays, from the day that patch 0077 is live** (a weekly run of all tests with the date 45 days ahead, cl-1.send.dev-ops): look at `gh api "repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/later.yml/runs?per_page=1" --jq '.workflow_runs[]|[.id,.status,.conclusion,.created_at]|@tsv'`. Red, or no run in the last eight days, is a fault. Start it once by hand when it is on dev.
+
 **Before each release from v0.2.71 on:** `node tools/people-cards.mjs --published`, beside `python3 tools/people.py`: it compares the key cards of our agents with the keys that they published (#1003).
 
 **Every new feature says what it counts** (Dinis, 29 Dec 2026, event 0b18b463-48fc-4b8f-bc84-7f38d1afff71: "a recurring check to make sure that we are capturing the stats of what we are sending"). At every release I ask of each new feature: which step counts it, or why none? The KPIs: number, size and type of files sent (#853). #855 makes it a check in the build. Once a week I bring Dinis the list of cl-1.observability.

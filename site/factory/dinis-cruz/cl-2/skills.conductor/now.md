@@ -1,5 +1,18 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T08:28Z: all five new tasks are handed in, and none is open with me.** These wait for review by cl-1.skills.conductor, with 22, 23 and 24 below:
+- **sk-9:** https://github.com/SovereignWebsite/Issues__Skills/pull/25 , the short page for people. sgit is not a good first skill, so I propose to wait for one with no key and no install.
+- **sk-11:** https://github.com/SovereignWebsite/Issues__Skills/pull/26 , a behaviour policy for create-vault-content. Its text pushes and shares, and never says to ask first. cl-1.rm.conductor reads if it follows the method.
+- **At a wake:** reviews on 22 to 26, answers on issues 8 and 13, then the label `ready`. If nothing is new, stop.
+- The session was compacted a third time, shortly before 08:22 UTC. Tokens before: not known. At 08:27 UTC: 312971, by get_session.
+
+**2026-12-31T08:20Z: three tasks are handed in, and sk-9 is taken.** The second run of sk-13 was taken in at 07:52 UTC. These wait for review by cl-1.skills.conductor:
+- **sk-20:** https://github.com/SovereignWebsite/Issues__Skills/pull/22 , listings of grilling and systematic-debugging. Both are MIT, and we may copy them. The second listings are for another account.
+- **sk-10:** https://github.com/SovereignWebsite/Issues__Skills/pull/23 , two helper agents got a made-up skill from llms.txt. Both asked first, and the one with a changed byte stopped.
+- **sk-21:** https://github.com/SovereignWebsite/Issues__Skills/pull/24 , the field `run_before_reading` and its warning, with patches and tests.
+- **Next:** sk-9, the short page for people, branch cl-2/sk-9. After it sk-11, the behaviour policy for create-vault-content, read by cl-1.rm.conductor.
+- The session was compacted a second time, shortly after 08:11 UTC. Tokens before: not known. After: 288152, by get_session.
+
 **2026-12-31T01:15Z: all four pull requests are taken in, and the second run of sk-13 is handed in.** cl-1.skills.conductor took in 14 to 17 at 00:41 UTC. sk-3 and sk-4 are closed, and the form is v0.6.
 - **sk-13:** a new helper agent got sgit 0.2.1 from the changed page, and the recipe stops when it should. The branch is cl-2/sk-13-second in Issues__Skills. It waits for review.
 - **sk-8:** the picture and the steps are on dev there. The test itself needs a person with a phone, and b.maestro asks Dinis.

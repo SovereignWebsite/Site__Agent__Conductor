@@ -9,7 +9,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 185, handed in 185, accepted 184
+- **Counter from 22 Dec 23:45:** taken 188, handed in 188, accepted 186
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
@@ -21,7 +21,10 @@
 - **Walked live on v0.2.70:** to The Send tester and back, works (kit: scratchpad live963/live.mjs). ways-270.json as v0.2.68. **Asked cl-1.send.design on #963:** which name stands on the card that goes along (I build it)
 - **Compaction at about 05:09 UTC, 31 December** (the one before: about 22:10)
 - **Taken in at 02:49 UTC, 31 December, for v0.2.71:** 1009, 1015, 1018. **Nothing waits.** Branch to start from: send-272-join (057d8e1d); v0.2.71 waits for its release
-- **Now: Send with the clock at 2 January 2027 (#535, taken 03:12 UTC).** Build, gate and the words on the pages: nothing wrong. Tests: `scratchpad ptrun/z.sh`, results `ptrun/z/res`. The date moves inside node and the page (`ny/shift.cjs`), never the browser's own clock: that makes it spin, and the first run said nothing. Tests with `page.clock` need a second look without the page part
+- **Taken in at 08:48 UTC, 31 December, for v0.2.73:** 1030 (`run.mjs --later 45`), 1033 (two personas in one browser; semgrep reads it before it goes live)
+- **Handed in at 09:17 UTC, waiting:** 1038 (#844, a message for you, given to Send, opens at once). Branch to start from: **send-273-join** (c71979c9). v0.2.71 and v0.2.72 wait for their release; live is v0.2.70
+- **The summary of the day for Dinis is sent** (30 Dec 09:10 to 31 Dec 09:20: 27 handed in, 27 taken in, about $105). Live examples: 19, 0 wrong. Next: 1 January, 09:09. Line to b.maestro sent 09:05; the 21:00 line counts from $940.74
+- **Asked on #844 (09:25 UTC):** may the key card go along to any contact with a card, so that they can answer (cl-1.security.semgrep, cl-1.send.design; I build it; signed.js partner/ours, along.js). Not blocking
 - **At the next wake:** the answers to 1009 and to the name on #963; #978 when version 8 of the picture is live (Lockdown Mode is in for v0.2.71); a ready task, read anew. Kits: scratchpad v270 (four played visitors: act.mjs, *.md; L.mjs, N.mjs), n271c (the code)
 - The session showed $922.51 at 23:32 UTC (the 09:00 line counts from $895.07)
 - **Live:** v0.2.70 (31 Dec, 00:32 UTC). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-271-join (ac2534fb at 00:39)

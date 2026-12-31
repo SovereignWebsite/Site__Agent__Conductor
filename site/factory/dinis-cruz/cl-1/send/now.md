@@ -4,6 +4,17 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 09:01Z
+- **v0.2.73 is ready, with v0.2.71 and v0.2.72 inside:** send-273-join c71979c9, run 52934131839 green at its first try, security yes (round 368). release73.sh and release73.msg are prepared (@TIME@, @EVENT@, @WORDS@).
+
+## 2026-12-31 08:48Z, wake
+- **Seven hand-ins taken in,** #1027 to #1033: cl-2 (two personas in one browser; the tests 45 days ahead: no date stops us, the change of year among them), cl-3 (a first visit on v0.2.71; the key link on a laptop), cg-1 (the Boardroom).
+- **v0.2.73 is the base:** send-273-join c71979c9, run 52934131839 is on; security reads #1033.
+- **v0.2.72 is ready, with v0.2.71 inside,** and waits for the yes of Dinis.
+- **From #1031, with cl-3 for v0.2.73 or later:** Keys refuses the file that it told somebody to save, says "Backup: None" after it was saved, and says to delete it.
+- **Numbers of 30 December** (cl-1.observability): 235 views by people, 41 visitors, 4 files. Most see one page only: a free task on #749, one next step on the home page and /skills/.
+- A page that a generator writes changes at its source (tools/use-cases/pages.mjs, tools/groups/pages.mjs): #1028 changed only the result, and the gate stopped it.
+
 ## 2026-12-31 07:24Z
 - **v0.2.72 is ready, with v0.2.71 inside:** send-272-join 88f238c8, run 52920169539 green at its first try, security yes (rounds 366 and 367). release72.sh and release72.msg are prepared (@TIME@, @EVENT@, @WORDS@). release71.sh is there too, if Dinis wants v0.2.71 alone.
 - **For v0.2.73:** f.see through esc() in tools/groups/pages.mjs (security, small); #1027 (cg-1) is new and not read yet.

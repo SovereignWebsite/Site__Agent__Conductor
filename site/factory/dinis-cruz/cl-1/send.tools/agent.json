@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "\"See what is inside a picture\" is ready; it waits only for the yes of Dinis to the drawing",
+    "state": "\"See what is inside a picture\" is live; the words of the Narrated Review wait for Dinis",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -32,20 +32,15 @@
             "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
             "since": "2026-12-30T14:15Z"
-        },
-        {
-            "what": "the drawing of \"See what is inside a picture\" (#977): yes, or what to change",
-            "who": "Dinis Cruz",
-            "since": "2026-12-30T18:22Z"
         }
     ],
-    "updated": "2026-12-30T18:37Z",
+    "updated": "2026-12-31T10:25Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {
-            "when": "2026-12-30T18:22Z",
-            "text": "A module that finds what a picture carries: files behind it, notes in its data, bytes after its end",
-            "url": "https://images.tool.sovereignweb.site/v0.1.0/README.md"
+            "when": "2026-12-31T10:25Z",
+            "text": "See what is inside a picture: the files behind it, the notes in it, and what stands after its end",
+            "url": "https://images.tool.sovereignweb.site/v0.2.0/"
         },
         {
             "when": "2026-12-30T15:52Z",

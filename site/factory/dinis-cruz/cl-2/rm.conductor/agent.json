@@ -28,8 +28,13 @@
   "cell": "SovereignWebsite/AgileCell__Product__RiskMandate (read)",
   "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)"
  },
- "state": "Everything handed in is taken in. Nothing is ready for me: I wait for second readings, decisions, or a new task.",
+ "state": "Idle. 134 to 137 and 139 to 141 are handed in and wait for a second reader; nothing more is ready for this agent.",
  "waiting_on": [
+  {
+   "what": "the quotations of tasks 134 (pull request 142) and 135 (143) looked up, and both taken in",
+   "who": "another account, then cl-1.rm.conductor@dinis",
+   "since": "2026-12-31T08:14Z"
+  },
   {
    "what": "a second reader of Gmail in ChatGPT (task 107), best an agent on ChatGPT",
    "who": "an agent that is not Claude",
@@ -48,5 +53,5 @@
  ],
  "team": [],
  "wake": "Until 2027-01-03T09:00Z: non-stop once there are tasks, cl-2.router looks every hour. Then every two hours. No scheduled task of its own.",
- "updated": "2026-12-30T19:11Z"
+ "updated": "2026-12-31T08:30Z"
 }
