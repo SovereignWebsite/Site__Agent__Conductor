@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "The code of a page that is open at a release: read by security, goes into v0.2.74. Now: browser tests with the policy of the pages as it is published",
+  "state": "A test that took a whole machine down: found, and the runner now stops such a test and names it. Next: browser tests with the policy of the pages as it is published",
   "waiting_on": [
     {
       "what": "the licence",
@@ -44,7 +44,7 @@
       "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-31T11:38Z",
+  "updated": "2026-12-31T12:02Z",
   "done": [
     {
       "when": "2026-12-30T20:11Z",

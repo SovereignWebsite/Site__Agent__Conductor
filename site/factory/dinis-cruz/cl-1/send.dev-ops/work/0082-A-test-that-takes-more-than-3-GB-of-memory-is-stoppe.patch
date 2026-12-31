@@ -1,0 +1,120 @@
+From 6aab0f274368b90751a3c986d3bbad0fc9958f35 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:00:45 +0000
+Subject: [PATCH] A test that takes more than 3 GB of memory is stopped and
+ named, before it takes the machine
+
+GitHub shut a machine down in the middle of run 52952305278, no test was named, and the tests
+behind it never ran. tests/run.mjs now looks at the node processes of each part every second.
+No test goes, and the time that each one has stays as it was.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/memory.mjs      | 18 ++++++++++++++++++
+ tests/parts.json      |  1 +
+ tests/run.mjs         | 10 ++++++----
+ tests/test_memory.mjs | 17 +++++++++++++++++
+ 4 files changed, 42 insertions(+), 4 deletions(-)
+ create mode 100644 tests/memory.mjs
+ create mode 100644 tests/test_memory.mjs
+
+diff --git a/tests/memory.mjs b/tests/memory.mjs
+new file mode 100644
+index 000000000..2896b7a1c
+--- /dev/null
++++ b/tests/memory.mjs
+@@ -0,0 +1,18 @@
++/* memory.mjs: a test that takes too much memory is stopped, and is red with a line that says so. Before, it took the whole machine with it: GitHub shut the machine down in the middle, no test
++ * was named, and the tests behind it on that machine never ran (run 52952305278, 31 December 2026). Only the processes of node count here, and not the browser. */
++import { execFile } from 'node:child_process'
++const GB = 1024 ** 3
++export const MOST = 3 * GB
++/** Looks every second at the process group of a test, and calls tell(how much) once when its node processes hold more than `most`. Gives a function that ends the looking. */
++export function watch(group, tell, most = MOST) {
++    let busy = false; const off = () => clearInterval(clock)
++    const clock = setInterval(() => {
++        if (busy) return; busy = true
++        execFile('ps', ['-e', '-o', 'pgid=,rss=,comm='], { maxBuffer: 1e8 }, (e, out) => {
++            busy = false; if (e || !clock) return
++            const held = out.split('\n').map(l => l.trim().split(/\s+/)).filter(([g, , name]) => Number(g) === group && /(^|\/)node/.test(name ?? '')).reduce((n, [, kb]) => n + kb * 1024, 0)
++            if (held > most) { off(); tell(`${(held / GB).toFixed(1)} GB`) }
++        })
++    }, 1000)
++    return off
++}
+diff --git a/tests/parts.json b/tests/parts.json
+index fe6d75d4e..8f995d22f 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -49,6 +49,7 @@
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
+   {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
+   {"file": "short", "part": "all", "seconds": 1, "about": "a failure about two long runs of bytes is a short line, and does not take the memory of the machine"},
++  {"file": "memory", "part": "all", "seconds": 5, "about": "a test that takes too much memory is stopped and named, before it takes the machine"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/run.mjs b/tests/run.mjs
+index c39d9b920..ad055ab2b 100644
+--- a/tests/run.mjs
++++ b/tests/run.mjs
+@@ -13,12 +13,13 @@
+  *   node tests/run.mjs --install <folder>    puts there what each part needs from Python, apart for each set; run again with TOOLS=<folder>. A part then finds
+  *                                            what its own line in parts.json names, and nothing that is there for another part. Without TOOLS it finds what this machine has
+  *
+- * SEND_API and AXE as in browser.mjs. A part that skips, that ran no test, or that takes five times as long as it does at GitHub (never under three minutes), is a failure. So is a list that is not complete: it is checked first, each time. */
++ * SEND_API and AXE as in browser.mjs. A part that skips, that ran no test, or that takes five times as long as it does at GitHub (never under three minutes), or that holds more than 3 GB of memory (memory.mjs), is a failure. So is a list that is not complete: it is checked first, each time. */
+ import { spawn, spawnSync } from 'node:child_process'
+ import { createHash } from 'node:crypto'
+ import { appendFileSync, chmodSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+ import { tmpdir } from 'node:os'
+ import path from 'node:path'
++import { watch } from './memory.mjs'
+ 
+ const HERE = import.meta.dirname, end = why => { console.error(`::error::${why}`); process.exit(1) }
+ const { parts: all, apart, chromium: AT_GITHUB } = JSON.parse(readFileSync(path.join(HERE, 'parts.json'), 'utf8'))
+@@ -112,12 +113,13 @@ function run(p) {
+     return new Promise(ok => {
+         const began = Date.now(), env = later(days, { ...process.env, ...alone(p), PART: p.part, WHERE: p.where ?? '', ...p.browser && p.browser !== 'usual' && { ONLY_CHROMIUM: p.browser } }); let out = ''
+         const child = spawn(process.execPath, ['--test', '--test-reporter=tap', path.join('tests', `test_${p.file}.mjs`)], { cwd: path.join(HERE, '..'), env, detached: true })
+-        const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, limit = Math.max(180, 5 * p.seconds), clock = setTimeout(() => { late = true; stop() }, limit * 1000); let late = false
++        const stop = () => { try { process.kill(-child.pid, 'SIGKILL') } catch { /* it has ended */ } }, limit = Math.max(180, 5 * p.seconds), clock = setTimeout(() => { late = true; stop() }, limit * 1000); let late = false, heavy = ''
++        const unwatch = watch(child.pid, held => { heavy = held; stop() })
+         running.add(stop); child.stdout.on('data', d => { out += d }); child.stderr.on('data', d => { out += d })
+         child.on('close', code => {
+-            clearTimeout(clock); running.delete(stop)
++            clearTimeout(clock); unwatch(); running.delete(stop)
+             const count = w => Number(out.match(new RegExp(`^# ${w} (\\d+)`, 'm'))?.[1] ?? 0), skip = out.match(/^(?:# )?SKIP.*/m)?.[0]
+-            const why = late ? `it was stopped after ${limit} seconds, and ${p.seconds} are usual: something hangs` : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
++            const why = heavy ? `it was stopped, because it held ${heavy} of memory, and a machine of GitHub ends when it has no more` : late ? `it was stopped after ${limit} seconds, and ${p.seconds} are usual: something hangs` : skip ? `it skipped: ${skip}` : code !== 0 ? (out.match(/^ *not ok \d+ - .*/m)?.[0].trim() ?? `it ended with ${code}`) : count('pass') < 1 ? 'no test ran' : ''
+             ok({ name: `${name(p)}${p.version ? `, Chromium ${p.version}` : ''}`, again: `${again(p)}${p.browser ? ` --in ${p.browser}` : ''}${days ? ` --later ${days}` : ''}`, why, out, pass: count('pass'), seconds: Math.round((Date.now() - began) / 1000) })
+         })
+     })
+diff --git a/tests/test_memory.mjs b/tests/test_memory.mjs
+new file mode 100644
+index 000000000..5d70646a8
+--- /dev/null
++++ b/tests/test_memory.mjs
+@@ -0,0 +1,17 @@
++/* test_memory.mjs: a test that takes too much memory is stopped before it takes the machine (memory.mjs).   node --test tests/test_memory.mjs */
++import { test } from 'node:test'
++import assert from 'node:assert/strict'
++import { spawn } from 'node:child_process'
++import { readFileSync } from 'node:fs'
++import path from 'node:path'
++import { MOST, watch } from './memory.mjs'
++
++const child = code => spawn(process.execPath, ['-e', code], { detached: true, stdio: 'ignore' }), kill = c => { try { process.kill(-c.pid, 'SIGKILL') } catch { /* it has ended */ } }
++test('a process that takes more and more is found, one that takes little is left alone, and the rest of the machine does not count', async () => {
++    const grows = child('const kept = []; setInterval(() => kept.push(Buffer.alloc(5e7, 1)), 100)'), small = child('setInterval(() => {}, 1000)'); let off
++    try {
++        let quiet = true; off = watch(small.pid, () => { quiet = false }, 300 * 1024 ** 2)
++        assert.match(await Promise.race([new Promise(ok => watch(grows.pid, ok, 300 * 1024 ** 2)), new Promise(ok => setTimeout(ok, 30000, 'not found').unref())]), /^\d+\.\d GB$/); assert.ok(quiet)
++    } finally { off?.(); kill(grows); kill(small) }
++})
++test('run.mjs watches each part, and says which one it stopped', () => { assert.equal(MOST, 3 * 1024 ** 3); const run = readFileSync(path.join(import.meta.dirname, 'run.mjs'), 'utf8'); assert.match(run, /watch\(child\.pid, held => \{ heavy = held; stop\(\) \}\)/); assert.match(run, /const why = heavy \? `it was stopped, because it held \$\{heavy\} of memory/) })
+-- 
+2.43.0
+
