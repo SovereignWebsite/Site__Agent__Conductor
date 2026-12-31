@@ -261,6 +261,22 @@
     511,
     605
    ]
+  },
+  {
+   "agent": "cl-1.send.drive",
+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+   "title": "Your persona's file in Google Drive: does it stay a file that you can see?",
+   "context": [
+    "On 24 December you chose Google's hidden folder for it. What is live today is a file that you see in your Drive.",
+    "Google deletes the hidden folder when somebody removes the app from their Drive, and the persona would go with its keys. It also needs one more permission."
+   ],
+   "why": "It would change your choice of 24 December.",
+   "unlocks": "The rest of 74: language, and light or dark, as part of a persona.",
+   "say": "It stays a file that I can see.",
+   "issues": [
+    74,
+    605
+   ]
   }
  ],
  "maybe": [
