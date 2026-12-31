@@ -116,10 +116,10 @@
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "private_repositories": "Never create a private repository, or make one private (Licence-to-Operate proposal 8.1).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T12:20Z",
+  "updated_at": "2026-12-31T12:44Z",
   "reviews": {
-    "security_accountant": "Site__Agent__Maestro 1016627c: conditions QA1 to QA5, A1 to A3, in role.md",
-    "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked",
+    "security_accountant": "cl-3.security-accountant: conditions at 2102c54c; open: QA3, a tool that covers keys in pictures. Until then they stay in the folder of the browsers. A3 answered at 46f1db6",
+    "abp": "cl-3.abp: pass at 2102c54c (T-081); close the entry of 11:22Z when cl-1.security.semgrep agrees",
     "jml": "pass at ddb6243 (Site__Agent__JML 12fccaa)"
   },
   "secrets_incidents": [

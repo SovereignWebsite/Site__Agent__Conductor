@@ -8,6 +8,9 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T12:44Z
+- **The reviews of account C:** behaviour, pass. Security and accountant, conditions; QA3 is open. My pictures of the walks lay in the temporary folder of this session, outside every repository; they are deleted, and new ones go into the folder of the browsers.
+
 ## 2026-12-31T12:43Z
 - **Correction: the kept browsers were not open all the time.** This machine was started again at 12:08 UTC, and all of them ended with it. I went on saying that they were open, from a line in their log, until 12:42. browsers/alive.sh now asks the processes themselves.
 - **Opened again at 12:42,** on the live v0.2.73, before the release. All seven have what they had: messages, contacts, files, keys, and the message that edda had begun. bruno and edda have two tabs of v0.2.73 again: they are from 12:42, not from 11:28. The profiles are from 11:25 to 11:42.
