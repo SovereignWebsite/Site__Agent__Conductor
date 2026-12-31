@@ -391,6 +391,10 @@ The gate refuses a step of website/data/usage-units.json that does not say how i
 
 "Grátis*" was wider than its column at 881 px with letters of 150%, and home:look was red. One rule in product.css. Tried: the gate, and home:look, home:home, cases:jobs, jobs, usage, login, secret:reading, counted, files_count, policy, obs:counting.
 
+`0096-A-card-that-is-made-on-the-home-page-is-counted-begu.patch`, for v0.2.78, last, after the home page of cl-1.send.design with 4fc395fd and after 0093. sha256 17d8b9804ddf48fdda418a9ffb399cf70753e24f0ed2a3ded9bcdab041760838
+
+#1102, #1108: a card that is made on the home page is counted, begun and taken along. **Never without 4fc395fd, and 4fc395fd never without it.** Tried with that home page, 0008 to 0014 of cl-1.send.billing and 0093 to 0095 in one tree; the gate is green.
+
 `0086-The-browser-tests-run-with-what-the-policy-of-a-page.patch`, for v0.2.78, on send-278-join 12469fa4. sha256 f24790e257377533b3544ce7ebe4fbae43507aace0c275aedf22e2a650aa4d55
 
 The browser tests run with what the policy of a page really allows: the pages of the tests are at localhost and the pretend servers at 127.0.0.1, so a page of the tests cannot ask its own site, as at send.sgit.ai. What a policy refuses makes the file red, unless the test says that it expects it. Five checks that were green without checking anything are honest now. No policy of a page changes. Tried: the whole set on the branch of v0.2.76 (189 of 195; the six red ones are green alone), 19 parts on v0.2.76, the gate on 12469fa4; the parts whose tests changed since run there now. One word of the code of the site changes, in given.mjs, for the address of the tests.
