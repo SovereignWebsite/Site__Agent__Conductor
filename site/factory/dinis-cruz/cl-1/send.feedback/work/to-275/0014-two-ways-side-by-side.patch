@@ -1,0 +1,371 @@
+diff --git a/tests/reader.mjs b/tests/reader.mjs
+index 8c4085fb3..f5afcc7dc 100644
+--- a/tests/reader.mjs
++++ b/tests/reader.mjs
+@@ -1,5 +1,5 @@
+ /* reader.mjs: /feedback/ writes only to the readers that stand in page.mjs. A test has a made-up reader, whose private key it holds: this puts it into that line, in the browser of the test alone.
+- * bundles: { label, encrypt, sign }, as in a key file. With none, the page is as it is built. */
++ * bundles: { label, encrypt, sign, way? }, as in a key file; way: { lane, answers, from, agents }, where it is not the one of today. With none, the page is as it is built. */
+ import { readFileSync } from 'node:fs'
+ import path from 'node:path'
+ import { createHash } from 'node:crypto'
+@@ -10,4 +10,4 @@ const whole = pem => `sha256:${createHash('sha256').update(Buffer.from(pem.repla
+ /** The same for to.mjs: the made-up agents that a message can be for. agents: { id, agent, name, encrypt, sign } with the keys as SPKI in base64. */
+ export const writeTo = (context, agents, owner) => context.route('**/assets/feedback/to.mjs', r => { const code = readFileSync(path.join(CODE, 'feedback/to.mjs'), 'utf8'), A = /^export const AGENTS = \[.*\]$/m, O = /^export const OWNER = .*$/m, sum = t => `sha256:${createHash('sha256').update(Buffer.from(t, 'base64')).digest('hex')}`; if (!A.test(code) || !O.test(code)) throw new Error('to.mjs names its agents in another way now: change reader.mjs')
+     return r.fulfill({ contentType: 'text/javascript', body: code.replace(A, () => `export const AGENTS = ${JSON.stringify(agents.map(a => ({ key: sum(a.encrypt), signs: sum(a.sign), ...a })))}`).replace(O, () => `export const OWNER = ${JSON.stringify(owner)}`) }) })
+-export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign) })))}`) }))
++export const readBy = (context, ...bundles) => context.route('**/assets/feedback/page.mjs', r => r.fulfill({ contentType: 'text/javascript', body: pageCode().replace(LINE, () => `const READERS = ${JSON.stringify(bundles.map(b => ({ name: b.label, key: whole(b.encrypt), signs: whole(b.sign), lane: 'lryfuxhaazw6', answers: 'fiyd2udj', from: 0, agents: true, ...b.way })))}`) }))
+diff --git a/tests/test_answers_back.mjs b/tests/test_answers_back.mjs
+index 1087d9bc9..4395ceaff 100644
+--- a/tests/test_answers_back.mjs
++++ b/tests/test_answers_back.mjs
+@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os'
+ import path from 'node:path'
+ import * as M from './browser.mjs'
+ import { parcel } from './parcel.mjs'
+-import { readBy } from './reader.mjs'
++import { readBy, writeTo } from './reader.mjs'
+ const { go, WAIT, send } = M, load = f => import(path.join(M.ROOT, f)), E = await load('website/assets/feedback/envelope.mjs'), A = await load('website/assets/feedback/answers.mjs'), U = await load('website/assets/feedback/setup.mjs'), T = await load('tools/feedback.mjs'), W = await load('tools/answers.mjs')
+ const HOST = 'https://dev.send.sgraph.ai', LANE = `${HOST}/api/vault/append/write/lryfuxhaazw6`, READ = `${HOST}/api/vault/read/${A.VAULT}/`, RSA = { name: 'RSA-OAEP', modulusLength: 4096, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, EC = { name: 'ECDSA', namedCurve: 'P-256' }
+ const pem = async key => `-----BEGIN PUBLIC KEY-----\n${Buffer.from(await crypto.subtle.exportKey('spki', key)).toString('base64').match(/.{1,64}/g).join('\n')}\n-----END PUBLIC KEY-----\n`, fp = async key => 'sha256:' + Buffer.from(await crypto.subtle.digest('SHA-256', await crypto.subtle.exportKey('spki', key))).subarray(0, 8).toString('hex')
+@@ -72,6 +72,33 @@ test('from a message to its answer: asked for with one press, the picture opens
+     for (const width of [390, 320]) { await page.setViewportSize({ width, height: 844 }); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), String(width)) } await M.look(page, 'answers-320'); await v.context.close()
+ })
+ 
++test('two ways side by side (#963): a browser stays with its reader until it gets the new picture; that one brings the lane and the key of the answers, what came before stays, and an old tab does not take it back', async () => {
++    const [e2, s2] = await Promise.all([crypto.subtle.generateKey(RSA, true, ['encrypt', 'decrypt']), crypto.subtle.generateKey(EC, true, ['sign', 'verify'])]), newer = { label: 'Newer Agent', encrypt: await pem(e2.publicKey), sign: await pem(s2.publicKey), fingerprint: await fp(e2.publicKey), signing_fingerprint: await fp(s2.publicKey), way: { lane: '2jf9zxr7', answers: '6p3bxsyt', from: 1000 } }
++    const v = await M.visitor({ viewport: { width: 1280, height: 900 } }), { page } = v, posted = { lryfuxhaazw6: [], '2jf9zxr7': [] }, api = () => send.vault.client({ endpoint: M.api.base, accessToken: M.api.token }); await readBy(v.context, newer, { ...bundle, way: { agents: false } }); await writeTo(v.context, [{ id: 'made-tester', agent: 'cl-1.made.tester', name: 'The made-up tester', encrypt: newer.encrypt.replace(/-----[^-]+-----|\s/g, ''), sign: newer.sign.replace(/-----[^-]+-----|\s/g, '') }], 'made-tester')
++    for (const lane of Object.keys(posted)) await v.context.route(`${HOST}/api/vault/append/write/${lane}`, async r => { posted[lane].push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
++    const C = globalThis.SGVaultCrypto ?? globalThis.window?.SGVaultCrypto, asked = { fiyd2udj: 0, '6p3bxsyt': 0 }, made = {}; for (const id of Object.keys(asked)) {
++        const own = await send.vault.createVault(api(), { name: 'made up' }), hex = own.readKey.match(/[0-9a-f]{64}/)[0], at = `${HOST}/api/vault/read/${id}/`, [mine, theirs] = await Promise.all([id, own.vaultId].map(async i => (await C.deriveReadOnlyCreds(i, hex)).refFileId)); made[id] = { own, read: `${hex}:${id}`, dir: await mkdtemp(path.join(tmpdir(), 'way-')) }
++        await v.context.route(u => u.href.startsWith(at), async r => { asked[id]++; const got = await fetch(`${M.api.base}/api/vault/read/${own.vaultId}/${r.request().url().slice(at.length).replace(mine, theirs)}`); await r.fulfill({ status: got.status, contentType: got.headers.get('content-type') ?? 'application/octet-stream', headers: { 'access-control-allow-origin': '*' }, body: Buffer.from(await got.arrayBuffer()) }) })
++    }
++    const opened = async (payload, k) => { const how = { send, payload, privateKey: k.privateKey, me: k.publicKey, signers: new Map() }; try { return await E.open(how) } catch (e) { if (e.code !== 'unknown') throw e; how.signers.set(e.signer, await crypto.subtle.importKey('spki', e.card, EC, true, ['verify'])); return E.open(how) } }, write = async (p, words) => { await p.fill('#fb-text', words); await p.click('#fb-send'); await p.waitForFunction(w => [...document.querySelectorAll('.fb-message')].find(m => m.textContent.includes(w))?.dataset.state === 'server', words, { timeout: WAIT }) }
++    const draw = more => T.drawSetup(U.text({ endpoint: HOST, vault: '2jf9zxr7', token: 'b'.repeat(64), bundle: newer, read: made['6p3bxsyt'].read, ...more }), M.WWW), take = async b => { await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: b }); await page.click('#to-feedback', { timeout: WAIT }) }
++    // as today: the old reader, its lane, its answers in a picture of their own, and no "To"
++    await take(picture); await page.click('#fb-yes', { timeout: WAIT }); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.ok(await page.isHidden('#fb-dest')); await write(page, 'Quince, on the old way'); const first = await opened(posted.lryfuxhaazw6[0].payload, reader)
++    await W.answer({ send, message: first, privateKey: sign.privateKey, vault: made.fiyd2udj.dir, body: { re: [first.record.id], state: 'done', text: 'Answered on the old way' } }); await put(made.fiyd2udj.own, made.fiyd2udj.dir); await page.setInputFiles('#fb-gift', { name: 'a.png', mimeType: 'image/png', buffer: await W.gift({ message: first, read: made.fiyd2udj.read, by: bundle.fingerprint }) }); await page.waitForSelector('.fb-answer', { timeout: WAIT }); assert.equal(asked['6p3bxsyt'], 0)
++    const old = await v.context.newPage(); await go(old, '/feedback/'); await old.waitForSelector('.fb-answer', { timeout: WAIT })
++    // a picture whose parts do not belong together is refused, and nothing changes
++    for (const odd of [{ vault: 'lryfuxhaazw6' }, { read: made.fiyd2udj.read }, { bundle, vault: '2jf9zxr7' }, { bundle, vault: 'lryfuxhaazw6' }]) { await take(await draw(odd)); await M.says(page, '#fb-wrong', /names a lane that Send does not write to/) }
++    await take(await draw({ read: 'x'.repeat(64) + ':6p3bxsyt' })).then(() => M.says(page, '#fb-wrong', /./))
++    // the new picture: one press, and both are there. What came before stays
++    await take(await draw()); await page.waitForSelector('#fb-yes', { timeout: WAIT }); assert.match(await page.innerText('#feedback h2'), /^Change it to Newer Agent\?$/); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer', { hasText: 'Answered on the old way' }).count(), 1); assert.ok(await page.isVisible('#fb-dest'), '"To" stands on the new way'); assert.equal(await page.locator('#fb-gift').count(), 0, 'no second picture is asked for'); assert.equal(posted['2jf9zxr7'].length, 0, 'nothing goes by itself')
++    await page.click('#fb-refresh'); await M.says(page, '#fb-way-says', /Nothing new/)          // an empty vault is no older list
++    await write(page, 'Medlar, on the new way'); assert.equal(posted['2jf9zxr7'].length, 1); assert.equal(posted['2jf9zxr7'][0].append_token, 'b'.repeat(64)); assert.equal(posted.lryfuxhaazw6.length, 1); const second = await opened(posted['2jf9zxr7'][0].payload, e2); assert.ok(second.record.answers, 'the new reader gets the key for the answer'); assert.equal(second.record.answers, first.record.answers)
++    // the tab that is still open on the old way writes, and does not take the new one back
++    await old.fill('#fb-text', 'A draft in the old tab'); await old.waitForTimeout(900); await go(page, '/feedback/'); await page.waitForSelector('#fb-refresh', { timeout: WAIT })
++    const n = await W.answer({ send, message: second, privateKey: s2.privateKey, vault: made['6p3bxsyt'].dir, from: 1000, body: { re: [second.record.id], state: 'done', text: 'Answered on the new way' } }); assert.equal(n, 1001); await put(made['6p3bxsyt'].own, made['6p3bxsyt'].dir); await page.click('#fb-refresh'); await page.locator('.fb-answer', { hasText: 'Answered on the new way' }).waitFor({ timeout: WAIT }); assert.equal(await page.locator('.fb-answer').count(), 2)
++    await page.reload(); await page.waitForSelector('.fb-answer', { timeout: WAIT }); assert.equal(await page.locator('.fb-answer').count(), 2); assert.doesNotMatch(await page.evaluate(() => Object.entries(localStorage).filter(([k]) => /feedback-kept/.test(k)).map(x => x[1]).join()), new RegExp(made['6p3bxsyt'].read.slice(0, 64))); assert.deepEqual(v.faults, []); await v.context.close(); for (const x of Object.values(made)) await rm(x.dir, { recursive: true, force: true })
++})
++
+ describe('a debrief, and several questions with one button (#857)', () => {
+     const sum = 'c'.repeat(64), brief = { by: 'Made-up Agent', number: 3, title: 'Jam', name: 'a'.repeat(32), key: 'k'.repeat(43), sum, size: 9 }, asks = [{ id: 'q1', text: 'Which jam?', choices: ['Plum', 'Fig'], own: true }, { id: 'q2', text: 'Why?', choices: [], own: true }]
+     const body = more => ({ v: 1, n: 1, at: 1, to: 'sha256:' + 'a'.repeat(16), re: [], state: 'needs', text: '', ...more }), no = f => assert.throws(f, E.EnvelopeError)
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 259f151b5..418c8d35a 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -390,10 +390,10 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         assert.ok(size > E.LIMITS.image && size < 3_000_000, String(size)); await page.waitForFunction(() => { const i = document.querySelector('#fb-pictures img'); return i?.complete && i.naturalWidth > 0 }, null, { timeout: WAIT }); await page.fill('#fb-text', 'A made-up large picture.'); await page.click('#fb-send'); await page.waitForSelector('[data-state=server], [data-state=failed]', { timeout: WAIT }); assert.equal(await page.locator('[data-state=server]').count(), 1, await page.innerText('#fb-log'))
+         assert.equal(posted.length, 1); assert.ok(posted[0].payload.length <= E.LIMITS.payload); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+-    test('the page as it is built writes to one reader, by name: any other picture is refused, and keeps nothing', async () => {
+-        assert.equal(LINE.exec(pageCode())[0], "const READERS = [{ name: 'cl-1.send.design', key: 'sha256:b51ec0789d5c8baad0cc2a9716e83bc5bc76227baa0214a82aa93cf742d45465', signs: 'sha256:b343d4491b820de2ac04863ebb07277976a24edc28ffb73acbe559fbf384079d' }]")
++    test('the page as it is built writes to its two readers, by name, each on its own way: any other picture is refused, and keeps nothing', async () => {
++        assert.equal(LINE.exec(pageCode())[0], "const READERS = [{ name: 'cl-1.send.feedback', key: 'sha256:74720a0e2247c9f0fa9fe053f1d1b30b63abe4d55341251ee26c49045c95c715', signs: 'sha256:81fae91503aa515382cc8d543a57aacee6574b72a079b34d50263fab6f83d083', lane: '2jf9zxr7', answers: '6p3bxsyt', from: 1000, agents: true }, { name: 'cl-1.send.design', key: 'sha256:b51ec0789d5c8baad0cc2a9716e83bc5bc76227baa0214a82aa93cf742d45465', signs: 'sha256:b343d4491b820de2ac04863ebb07277976a24edc28ffb73acbe559fbf384079d', lane: 'lryfuxhaazw6', answers: 'fiyd2udj', from: 0, agents: false }]", 'two while the reader changes (#963), each with its own lane and answers')
+         const v = await M.visitor(), { page } = v; await hand(page, picture); await page.waitForSelector('#fb-wrong', { timeout: WAIT })
+-        assert.equal(await page.innerText('#fb-wrong'), `This page writes only to cl-1.send.design, and this picture is for another reader: ${bundle.fingerprint}. Nothing was kept or changed.`); assert.equal(await page.locator('#fb-yes').count(), 0); assert.ok(!(await page.innerText('#feedback')).includes('Made-up Reader'), 'the name in the picture is not shown')
++        assert.equal(await page.innerText('#fb-wrong'), `This page writes only to cl-1.send.feedback, and this picture is for another reader: ${bundle.fingerprint}. Nothing was kept or changed.`); assert.equal(await page.locator('#fb-yes').count(), 0); assert.ok(!(await page.innerText('#feedback')).includes('Made-up Reader'), 'the name in the picture is not shown')
+         assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('feedback'), 'nothing kept'); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+     test('refused too: the right key with another key for signing, another lane; and the name on the page is ours, not the one in the picture', async () => {
+diff --git a/tools/answers.mjs b/tools/answers.mjs
+index bd8302064..0a2a10915 100644
+--- a/tools/answers.mjs
++++ b/tools/answers.mjs
+@@ -7,6 +7,7 @@
+  *   node tools/answers.mjs answer --message <the same> --key-file <your private signing key, PEM> --body <body.json> --vault <folder>
+  *        body: { re: [ids], state, text, tasks?, ask?: { text, choices }, next?, pictures?: [{ file, alt }],
+  *                asks?: [{ id?, text, choices, own }], up to 12 questions with one button, brief?: { file, number, title }, the picture of a debrief, up to 3 MB, which has to open; who made it is told by its signature and our list of signers alone }. State: read, working, needs, done or no.
++ *        --from 1000: in a vault with no answer yet, the number that they stand above, so that no number comes twice for a browser that knew another vault
+  *        --sent <folder>: keeps what was asked there, by its number, so that "said" can read the answer. asks and brief need a page that knows them: check the version of the message first
+  *   node tools/answers.mjs said --message <a message with a reply> --sent <folder>
+  *        what the person chose and wrote, with the words of the questions. What was not asked, or is about another debrief, stops the tool. Seen is not agreed, and a note is a question */
+@@ -18,9 +19,9 @@ const args = Object.fromEntries(process.argv.slice(3).reduce((a, x, i, all) => x
+ const text = async k => (await readFile(need(k), 'utf8')).trim(), hex = () => randomBytes(16).toString('hex'), KINDS = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp' }
+ 
+ /** One answer, written into the folder. message: { signer, record }, as the lane gave it. whose: for the tests, in place of our list of signers. Gives its number. */
+-export async function answer({ send, message, privateKey, body: { pictures = [], ask, asks, brief, ...body }, vault, sent, whose, now = Date.now() }) {
++export async function answer({ send, message, privateKey, body: { pictures = [], ask, asks, brief, ...body }, vault, sent, whose, from = 0, now = Date.now() }) {
+     const at = f => path.join(vault, f); for (const f of [A.FOLDER, A.PICTURES]) await mkdir(at(f), { recursive: true })
+-    const n = Math.max(0, ...(await readdir(at(A.FOLDER))).map(f => Number(/^(\d{8})\.txt$/.exec(f)?.[1] ?? 0))) + 1, entries = [], files = []; let items
++    const n = Math.max(from, ...(await readdir(at(A.FOLDER))).map(f => Number(/^(\d{8})\.txt$/.exec(f)?.[1] ?? 0))) + 1, entries = [], files = []; let items
+     for (const p of pictures) { const name = hex(), { entry, data } = await A.sealPicture(new Uint8Array(await readFile(p.file)), KINDS[path.extname(p.file).slice(1).toLowerCase()], name, p.alt ?? ''); entries.push(entry); files.push([`${A.PICTURES}/${name}.bin`, data]) }
+     if (brief) { const { file, ...d } = brief, name = hex(), bytes = new Uint8Array(await readFile(file)), its = await inside(bytes, whose); if (!its.signer) throw new Error('this debrief is signed with a key that is not in our list (website/assets/briefing/signers.mjs)'); if (d.by !== undefined && d.by !== its.signer) throw new Error(`this debrief is signed by ${its.signer}, and not by ${d.by}`)
+         const sealed = await A.sealBrief(bytes, name, { ...d, by: its.signer }); brief = sealed.entry; items = its.items; files.push([`${A.PICTURES}/${name}.bin`, sealed.data]) }
+@@ -45,7 +46,7 @@ export function said({ signer, record: { reply } }, sent) {
+     const picks = r.picks.map(p => { const q = [...sent.asks ?? [], ...(sent.items ?? []).filter(i => i.choices)].find(q => q.id === p.id) ?? no(p.id); if (p.pick !== undefined && p.pick >= q.choices.length) no(p.id); if (p.text !== undefined && !q.own) no(p.id); return { question: q.text, ...(p.pick === undefined ? {} : { choice: q.choices[p.pick] }), ...(p.text ? { words: p.text } : {}) } })
+     return { n: r.n, ...(sent.brief ? { debrief: `${sent.brief.number} of ${sent.brief.by}` } : {}), ...(r.seen ? { seen: true } : {}), picks, notes: r.notes.map(x => ({ on: sent.items?.find(i => i.id === x.on)?.text ?? no(x.on), asks: x.asks.map(a => ['Give me the link', 'Tell me more'][a]), ...(x.text ? { words: x.text } : {}) })) }
+ }
+-export async function gift({ message, read, by }) { const { drawSetup } = await import('./feedback.mjs'), t = A.gift({ read, by }); A.readGift(t, by); return drawSetup(t, undefined, message.record.answers) }
++export async function gift({ message, read, by }) { const { drawSetup } = await import('./feedback.mjs'), t = A.gift({ read, by }); A.readGift(t, by, read.split(':')[1]); return drawSetup(t, undefined, message.record.answers) }
+ 
+ if (import.meta.url === `file://${process.argv[1]}`) {
+     try {
+@@ -54,7 +55,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
+         else if (what === 'answer') {
+             const pin = JSON.parse(await readFile(path.join(ROOT, 'tools/api.json'), 'utf8')), send = await import(path.join(process.env.SEND_API ? path.resolve(process.env.SEND_API) : path.join(ROOT, '..', 'SGit-AI__Website__Send__API'), 'releases', pin.release, 'send/send-api.js'))
+             const pem = await text('key-file'), privateKey = await crypto.subtle.importKey('pkcs8', Buffer.from(pem.replace(/-----[^-]+-----|\s/g, ''), 'base64'), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign'])
+-            console.log(`answer ${await answer({ send, message, privateKey, body: JSON.parse(await text('body')), vault: need('vault'), sent: args.sent })} is written: commit and push the vault`)
++            console.log(`answer ${await answer({ send, message, privateKey, body: JSON.parse(await text('body')), vault: need('vault'), sent: args.sent, from: Number(args.from ?? 0) })} is written: commit and push the vault`)
+         } else if (what === 'said') {
+             const n = A.cleanReply(message.record?.reply).n; console.log(JSON.stringify(said(message, JSON.parse(await readFile(path.join(need('sent'), `${n}.json`), 'utf8'))), null, 1))
+         } else throw new Error('node tools/answers.mjs gift ... | answer ... | said ... (see the top of this file)')
+diff --git a/tools/check.py b/tools/check.py
+index e7104e425..f8132ce94 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -345,7 +345,7 @@ class Gate:
+             if not set(rule['script-src']) <= allowed: self.fail(f'{rel}: the policy allows scripts from somewhere else: {rule["script-src"]}')
+             only = ['https:']
+             notes = rule.get('connect-src') == ['https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'] and 'src="/assets/obs/sg-obs.js"' in text   # a counted page may reach the note address, and nothing else (Issues__Send #206)
+-            notes = notes or (rel.as_posix() == 'feedback/index.html' and set(rule.get('connect-src', [])) <= {'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp', 'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'})          # /feedback/ writes to its lane, and to nothing else (Issues__Send #228), and reads the one vault with the answers (#654)
++            notes = notes or (rel.as_posix() == 'feedback/index.html' and set(rule.get('connect-src', [])) <= {'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp', 'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/', 'https://dev.send.sgraph.ai/api/vault/append/write/2jf9zxr7', 'https://dev.send.sgraph.ai/api/vault/read/6p3bxsyt/'})          # /feedback/ writes to its lane, and to nothing else (Issues__Send #228), and reads the one vault with the answers (#654)
+             notes = notes or (rel.as_posix() in ADMIN_READS and rule.get('connect-src') == ['https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # five pages of Admin read the files of one folder, and reach nothing else (Issues__Send #521)
+             notes = notes or (rel.as_posix() == 'admin/issues/index.html' and rule.get('connect-src') == ['https://sovereignwebsite.github.io/Issues__Send/', 'https://api.github.com/repos/SovereignWebsite/Issues__Send/issues/', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # /admin/issues/ reads the published files of our issues and asks GitHub for the comments of one, and reaches nothing else (Issues__Send #515)
+             notes = notes or (rel.as_posix() == 'admin/activity/index.html' and rule.get('connect-src') == ['https://maestro.agent.sovereignweb.site/observatory/data/activity.json', 'https://dev.send.sgraph.ai/api/vault/append/write/ug9ljyzp'])          # /admin/activity/ reads one file, and reaches nothing else (Issues__Send #1052)
+diff --git a/tools/sitekit.py b/tools/sitekit.py
+index 0640d1d47..9d56c14a5 100644
+--- a/tools/sitekit.py
++++ b/tools/sitekit.py
+@@ -589,6 +589,8 @@ class Site:
+              'admin-comments': 'https://api.github.com/repos/SovereignWebsite/Issues__Send/issues/',   # the comments of the issue that is open, to read, with no token, on /admin/issues/ alone (Issues__Send #515)
+              'admin-activity': 'https://maestro.agent.sovereignweb.site/observatory/data/activity.json',   # one file, exactly: what our agents did on GitHub, to read, on /admin/activity/ alone (Issues__Send #1052)
+              'feedback':      'https://dev.send.sgraph.ai/api/vault/append/write/lryfuxhaazw6',   # the feedback lane, exactly: only /feedback/ may write to it (Issues__Send #228)
++             'feedback-new':  'https://dev.send.sgraph.ai/api/vault/append/write/2jf9zxr7',   # the lane and the vault of answers of cl-1.send.feedback: beside the old pair until that one is empty (Issues__Send #963)
++             'answers-new':   'https://dev.send.sgraph.ai/api/vault/read/6p3bxsyt/',
+              'answers':       'https://dev.send.sgraph.ai/api/vault/read/fiyd2udj/'}   # the vault with the answers, to read, on /feedback/ alone (Issues__Send #654)   # the write-only box of the counting, exactly (no slash at the end), on counted pages only: not the host, so that nothing else can be sent there (Issues__Send #206)
+     QUIET = ('/secret/', '/briefing/', '/contacts/', '/tools/', '/use-cases/ask-for-a-secret/', '/use-cases/between-agents/', '/use-cases/for-one-person/', '/use-cases/send-a-password/', '/use-cases/wifi-for-a-guest/', '/use-cases/write-to-each-other/', '/use-cases/brief-a-board/', '/use-cases/send-an-invitation/', '/use/credit/thanks/')   # closed pages: their policy stays shut (Issues__Send #206, group B)
+     SILENT = ('/use/credit/thanks/',)          # closed, and not even counted: its address comes with the id of a payment (Issues__Send #82, security 30 Dec)
+diff --git a/website/assets/feedback/answers.mjs b/website/assets/feedback/answers.mjs
+index c623b79e0..8a470c14b 100644
+--- a/website/assets/feedback/answers.mjs
++++ b/website/assets/feedback/answers.mjs
+@@ -95,9 +95,10 @@ export async function openPicture({ name, type, key, sum: want }, data, most = M
+ 
+ /** The picture with the read key is encrypted for the same key of this device, so it is safe in any chat. by: the agent whose answers these are; only the one that this device writes to is taken. */
+ export const gift = ({ read, by, made = Date.now() }) => MARK + JSON.stringify({ v: V, read, by, made })
+-export function readGift(text, by) {
++/** vault: the one of the reader that this device writes to (page.mjs). VAULT is the one of cl-1.send.design, and goes with it. */
++export function readGift(text, by, vault = VAULT) {
+     let g; try { if (!text.startsWith(MARK) || text.length > 600) throw 0; g = JSON.parse(text.slice(MARK.length)) } catch { throw new Error('This picture does not hold the key of the answers.') }
+-    if (g?.v !== V || !new RegExp(`^[0-9a-f]{64}:${VAULT}$`).test(g.read ?? '') || !Number.isFinite(g.made)) throw new Error('This picture holds a key that this page does not know.')
++    if (g?.v !== V || !new RegExp(`^[0-9a-f]{64}:${vault}$`).test(g.read ?? '') || !Number.isFinite(g.made)) throw new Error('This picture holds a key that this page does not know.')
+     if (g.by !== by) throw new Error('This picture is from somebody else, and not from the one that you write to.')
+     return g.read
+ }
+diff --git a/website/assets/feedback/page.mjs b/website/assets/feedback/page.mjs
+index c7507aa69..ef823e020 100644
+--- a/website/assets/feedback/page.mjs
++++ b/website/assets/feedback/page.mjs
+@@ -23,7 +23,7 @@ import { oneLine, lines } from '../briefing/reply.mjs'          // one rule for
+ const tell = what => window.parent.postMessage(what, location.origin)
+ if (drawer) addEventListener('keydown', e => { if (e.key === 'Escape') tell('fb-close') })
+ /** The vault with the answers is read at one address, which the policy of this page names. A redirect would lead out of that, so it is refused (security, 29 December). */
+-const fetched = window.fetch.bind(window), READ = `${U.HOSTS[0]}/api/vault/read/${A.VAULT}/`; window.fetch = (at, how) => String(at?.url ?? at).startsWith(READ) ? fetched(at, { ...how, redirect: 'error' }) : fetched(at, how)
++const fetched = window.fetch.bind(window), READ = `${U.HOSTS[0]}/api/vault/read/`; window.fetch = (at, how) => String(at?.url ?? at).startsWith(READ) ? fetched(at, { ...how, redirect: 'error' }) : fetched(at, how)
+ if (!drawer) { const n = new URLSearchParams(location.search).get('for') ?? ''; if (/^[0-9a-f]{32}$/.test(n)) {          // opened by notHere() of another persona: this window has its own now, before anything is loaded, and says which
+     const line = new BroadcastChannel('send.sgit.ai.messages'), as = current()?.id ?? '', url = location.href
+     /** It came late, and a new tab begins as before by then: the page that opened it names the persona that was pressed, once (cl-1.send.qa). Only one of this browser, and never in place of one that lives only in this tab. */
+@@ -35,16 +35,17 @@ const on = /^\/(?!\/)[A-Za-z0-9/_.-]{0,200}$/.test(at) ? at : '/'
+ const newId = () => [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join('')
+ const DB = 'feedback', FIRST = 'send.sgit.ai.feedback-sent'
+ /** The one who reads, and the lane: this page writes to nobody else. The name is ours, never the one in a picture. key and signs: the whole SHA-256 of the two public keys in site/keys/cl-1.send.design.json of Site__Agent__Conductor; the short form, their first 16 letters, is only for the screen.
+- *  A new key comes with a release; while it changes, the list may hold two. On one line: the tests put a made-up reader in its place (tests/reader.mjs). */
+-const READERS = [{ name: 'cl-1.send.design', key: 'sha256:b51ec0789d5c8baad0cc2a9716e83bc5bc76227baa0214a82aa93cf742d45465', signs: 'sha256:b343d4491b820de2ac04863ebb07277976a24edc28ffb73acbe559fbf384079d' }]
+-const LANE = { endpoint: 'https://dev.send.sgraph.ai', vault: 'lryfuxhaazw6' }, ONLY = `This page writes only to ${READERS[0].name}`
+-/** setup: what read() gave. The reader, by our name for it; with another reader or another lane it throws. */
++ *  lane, answers: the lane and the vault of answers of this reader, and of no other; from: the number that its answers stand above. agents: our agents are written to on this way (to.mjs).
++ *  Two while it changes (the switch to cl-1.send.feedback, #963): a browser stays with the one of its picture until it gets a new one. On one line: the tests put a made-up reader in its place (tests/reader.mjs). */
++const READERS = [{ name: 'cl-1.send.feedback', key: 'sha256:74720a0e2247c9f0fa9fe053f1d1b30b63abe4d55341251ee26c49045c95c715', signs: 'sha256:81fae91503aa515382cc8d543a57aacee6574b72a079b34d50263fab6f83d083', lane: '2jf9zxr7', answers: '6p3bxsyt', from: 1000, agents: true }, { name: 'cl-1.send.design', key: 'sha256:b51ec0789d5c8baad0cc2a9716e83bc5bc76227baa0214a82aa93cf742d45465', signs: 'sha256:b343d4491b820de2ac04863ebb07277976a24edc28ffb73acbe559fbf384079d', lane: 'lryfuxhaazw6', answers: 'fiyd2udj', from: 0, agents: false }]
++const ENDPOINT = 'https://dev.send.sgraph.ai', ONLY = `This page writes only to ${READERS[0].name}`
++/** setup: what read() gave. The reader of READERS that it belongs to; with another reader, or the lane or the answers of another one, it throws. */
+ const wholeOf = async key => `sha256:${[...new Uint8Array(await crypto.subtle.digest('SHA-256', await crypto.subtle.exportKey('spki', key)))].map(b => b.toString(16).padStart(2, '0')).join('')}`
+-async function readerOf({ to, endpoint, vault }) {
++async function readerOf({ to, endpoint, vault, read }) {
+     const key = await wholeOf(to.encryptKey), signs = await wholeOf(to.signKey), r = READERS.find(r => r.key === key && r.signs === signs)
+     if (!r) throw new Error(`${ONLY}, and this picture is for another reader: ${to.fingerprint}. Nothing was kept or changed.`)
+-    if (endpoint !== LANE.endpoint || vault !== LANE.vault) throw new U.SetupError('host')
+-    return r.name
++    if (endpoint !== ENDPOINT || vault !== r.lane || read && !read.endsWith(':' + r.answers)) throw new U.SetupError('host')
++    return r
+ }
+ 
+ /** The device's own key for signing, in the account's database: made once, never taken out. */
+@@ -99,7 +100,7 @@ const keptOf = account => { try { return JSON.parse(account.storage.getItem(U.KE
+ 
+ /** "Set up feedback on this device?": the reader, and one press that also starts an account of this browser when there is none. The key of the reader is folded: nobody can judge it by looking (issue 653). */
+ async function offer(setup) {
+-    const says = h('p', { class: 'progress', role: 'status', id: 'fb-says' }), who = await readerOf(setup), was = current() && keptOf(current()), other = !!was && was.to?.fingerprint !== setup.to.fingerprint, change = other || !!was && was.token !== setup.token
++    const says = h('p', { class: 'progress', role: 'status', id: 'fb-says' }), { name: who } = await readerOf(setup), was = current() && keptOf(current()), other = !!was && was.to?.fingerprint !== setup.to.fingerprint, change = other || !!was && was.token !== setup.token
+     const yes = button(other ? 'Change it' : change ? 'Use the new picture' : 'Set it up', async () => {
+             try {
+                 let account = current()
+@@ -233,11 +234,13 @@ function notHere(account) {
+ async function write(account) {
+     const kept = keptOf(account), me = kept && await signer(account)
+     if (!kept || !me) return notHere(account)
+-    let setup, who; try { setup = await U.read(U.text({ ...kept, bundle: { ...kept.to } })); who = await readerOf(setup) } catch (e) {          // a device that was set up for somebody else, or whose set-up was changed
++    let setup, who, my; try { setup = await U.read(U.text({ ...kept, bundle: { ...kept.to } })); my = await readerOf(setup); who = my.name } catch (e) {          // a device that was set up for somebody else, or whose set-up was changed
+         const other = kept.to?.fingerprint && !READERS.some(r => r.key.startsWith(kept.to.fingerprint))
+         return box.replaceChildren(h('p', { class: 'sg-warn', id: 'fb-wrong', role: 'alert' }, other ? `${ONLY}, and this device is set up for another reader: ${kept.to.fingerprint}. So it sends nothing. Give the picture from ${READERS[0].name} again to change it.` : `What this device keeps to write to ${READERS[0].name} is damaged or was changed, so it sends nothing. Give the picture again.`), h('p', {}, 'What you wrote before is still kept in this browser.'))
+     }
+     const device = await E.signerOf(me.publicKey), deviceWhole = await wholeOf(me.publicKey), mem = await memory(account), store = await pictureStore(account).catch(() => null)          // with no store everything works as before, but a picture is only small
++    const team = my.agents ? AGENTS : []
++    if (setup.read && mem.has.read !== setup.read) await mem.save({ read: setup.read, readBefore: mem.has.read ?? mem.has.readBefore, last: Math.max(my.from, mem.has.last ?? 0), looked: null })          // the picture brought the key of the answers too. What came before stays, and is asked for where it lies
+     const text = h('textarea', { id: 'fb-text', rows: '3', maxlength: String(E.LIMITS.text - 2500), placeholder: 'Write, or paste a picture', 'aria-label': 'Your message' }), says = h('p', { class: 'progress', role: 'status', id: 'fb-says' })
+     const log = h('div', { id: 'fb-log', class: 'fb-log', role: 'log', 'aria-label': `What you wrote to ${who}`, tabindex: '0' }), whole = new Map(), shown = new Map()          // whole: the pictures of what is not sent yet, in this page only; shown: which details are open
+     text.value = mem.has.draft; let soon = 0
+@@ -249,8 +252,8 @@ async function write(account) {
+     const forThem = a => { if (a.text) text.value = text.value.trim() ? `${text.value.trimEnd()}\n\n${a.text}` : a.text; mem.has.re = a.re; if (agentOf(a.re.to)) mem.has.dest = agentOf(a.re.to).id; draft(); drawFor(); drawTo(); text.focus(); if (a.text) { text.setSelectionRange(0, 0); text.scrollTop = 0 } }
+     if (drawer) addEventListener('message', e => { if (e.source !== window.parent || e.origin !== location.origin) return; const a = asked(e.data); if (!a) { if (e.data?.fb === 'about' && 'picture' in e.data) tell({ fb: 'to-agent', state: 'refused', name: '' }); return } a.agent ? toAgent(a) : forThem(a) })
+     /** For whom the next message is (#963): the one who reads, as always, or one of our agents, and then only that one can open it. Not there while the list of to.mjs is empty. */
+-    const chosen = () => agentOf(mem.has.dest), nameOf = m => agentOf(m.dest)?.name ?? m.name ?? 'This agent', toWhom = h('select', { id: 'fb-dest', onchange: () => { mem.save({ dest: toWhom.value || null }); drawTo() } }, h('option', { value: '' }, who), AGENTS.map(a => h('option', { value: a.id }, a.name)))
+-    const goesTo = h('strong', { id: 'fb-goes-to' }, who), hint = h('p', { class: 'muted', id: 'fb-hint' }), toRow = h('p', { class: 'fb-to', hidden: !AGENTS.length }, h('label', { for: 'fb-dest' }, 'To'), toWhom), cannot = a => `Pictures cannot go to ${inside(a.name)} yet. To ${who} they can.`
++    const chosen = () => team.length ? agentOf(mem.has.dest) : null, nameOf = m => agentOf(m.dest)?.name ?? m.name ?? 'This agent', toWhom = h('select', { id: 'fb-dest', onchange: () => { mem.save({ dest: toWhom.value || null }); drawTo() } }, h('option', { value: '' }, who), team.map(a => h('option', { value: a.id }, a.name)))
++    const goesTo = h('strong', { id: 'fb-goes-to' }, who), hint = h('p', { class: 'muted', id: 'fb-hint' }), toRow = h('p', { class: 'fb-to', hidden: !team.length }, h('label', { for: 'fb-dest' }, 'To'), toWhom), cannot = a => `Pictures cannot go to ${inside(a.name)} yet. To ${who} they can.`
+     const drawTo = () => { const a = chosen(); toWhom.value = a?.id ?? ''; goesTo.textContent = a ? inside(a.name) : who; const s = R.now(); hint.textContent = !a ? 'The place, the time and the phone in a photo do not go along.' : `${!s ? '' : a.id === s.id ? 'Chosen for you: this agent makes this part. ' : `This part is made by ${inside(s.name)}. `}Only ${inside(a.name)} can open it.`; text.placeholder = !a ? 'Write, or paste a picture' : s ? 'What is good, and what is not?' : 'Write'; for (const b of [add, paste]) if (b) b.hidden = !!a; drawBand() }
+     /** The band of a review (#1045): which step, Back, "Good as it is", Next step. What is begun at one step is kept there, and is there again when one comes back. */
+     const band = h('section', { class: 'fb-review', id: 'fb-review', 'aria-label': 'Review', hidden: true })
+@@ -337,7 +340,7 @@ async function write(account) {
+     /** stay: the message whose details were pressed, so that nothing moves; without it, the newest is in sight. */
+     function draw(stay) {
+         const y = log.scrollTop, at = log.contains(document.activeElement) && document.activeElement.closest('.fb-asks') ? document.activeElement : null, list = [...mem.has.sent, ...(mem.has.answers ?? []).filter(a => a.text || a.tasks || a.ask || a.pictures || a.brief || a.asks)].sort((a, b) => a.at - b.at); let last = ''; fresh('log')
+-        log.replaceChildren(...!list.length ? [h('p', { class: 'fb-empty muted' }, mem.lost ? 'What you wrote before was encrypted with a key that is no longer here.' : AGENTS.length ? 'What you write stands here, with the answers.' : `Tell ${who} what you saw. It is encrypted for them alone, and you keep it here, encrypted with your key.`)]
++        log.replaceChildren(...!list.length ? [h('p', { class: 'fb-empty muted' }, mem.lost ? 'What you wrote before was encrypted with a key that is no longer here.' : team.length ? 'What you write stands here, with the answers.' : `Tell ${who} what you saw. It is encrypted for them alone, and you keep it here, encrypted with your key.`)]
+             : list.flatMap(m => { const d = day(m.at), new_ = d !== last; last = d; return [new_ && h('p', { class: 'fb-day muted' }, d), m.n ? reply(m) : bubble(m)].filter(Boolean) }))
+         log.scrollTop = stay || at ? y : log.scrollHeight; if (at?.isConnected) at.focus({ preventScroll: true })          // whoever is writing an answer stays there
+         if (stay) log.querySelector(`[data-id="${stay}"] [aria-expanded]`)?.focus({ preventScroll: true })
+@@ -346,11 +349,11 @@ async function write(account) {
+     // ---------- on its way ----------
+     async function part(m, words, image) {
+         const step = (words, more) => { const s = [words, 0, more]; m.steps.push(s); draw(m.id); return s }, done = (s, more) => { s[1] = Date.now(); if (more) s[2] = more; draw(m.id) }
+-        const r = E.record({ on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: words, image, ...m.agent ? { to: m.agent } : {}, ...m.sent ? {} : m.agent ? { id: m.id, now: m.at } : { id: m.id, now: m.at, answers: mem.has.read ? null : await answerKeys(account).then(k => A.publicText(k.publicKey), () => null), choice: m.choice ?? null, reply: m.reply ? A.cleanReply(m.reply) : null } }), first = !account.storage.getItem(FIRST)
++        const r = E.record({ on: m.on, version: document.querySelector('[data-version]')?.dataset.version ?? '', w: innerWidth, h: innerHeight, text: words, image, ...m.agent ? { to: m.agent } : {}, ...m.sent ? {} : m.agent ? { id: m.id, now: m.at } : { id: m.id, now: m.at, answers: mem.has.read && !setup.read ? null : await answerKeys(account).then(k => A.publicText(k.publicKey), () => null), choice: m.choice ?? null, reply: m.reply ? A.cleanReply(m.reply) : null } }), first = account.storage.getItem(FIRST) !== setup.to.fingerprint          // once for each reader: another one has to get the key of this device too
+         const sealed = step(`Signing it with the key of this device, and encrypting it for ${who}`)
+         const payload = await E.seal({ send, record: r, signer: me, to: setup.to, card: first ? new Uint8Array(await crypto.subtle.exportKey('spki', me.publicKey)) : null })          // the first message brings this device's key; the reader pins it after comparing
+         done(sealed, `Signed: ECDSA P-256, SHA-256, ${device}. Encrypted: AES-256-GCM, its key with RSA-OAEP for ${setup.to.fingerprint}. ${Math.ceil(payload.length / 1024)} KB`)
+-        await bring(payload, step, done); account.storage.setItem(FIRST, '1'); m.sent++; if (image) m.went = (m.went ?? 0) + 1; await mem.save({})          // kept after each part, so that a tab that closes on the way does not make the next one begin again
++        await bring(payload, step, done); account.storage.setItem(FIRST, setup.to.fingerprint); m.sent++; if (image) m.went = (m.went ?? 0) + 1; await mem.save({})          // kept after each part, so that a tab that closes on the way does not make the next one begin again
+     }
+     /** The one way into the lane, for both kinds. */
+     async function bring(payload, step, done) {
+@@ -417,7 +420,7 @@ async function write(account) {
+     /** The debrief as it came, byte for byte: from this browser, or once more from the vault. The five newest stay here. */
+     async function original({ n, brief }, v) {
+         const had = await store?.get(`answer-${n}-brief`).catch(() => null); if (had) return had
+-        if (!v) { await send.vault.ready(); v = await send.vault.openReadOnly(send.vault.client({ endpoint: setup.endpoint }), mem.has.read) }
++        if (!v) { await send.vault.ready(); v = await send.vault.openReadOnly(send.vault.client({ endpoint: setup.endpoint }), typeof n === 'number' && n <= my.from && mem.has.readBefore || mem.has.read) }
+         const got = await A.openBrief(brief, new Uint8Array(await send.vault.readFile(v, A.PICTURES, brief.name + '.bin'))); if (!store) return got
+         await store.put(`answer-${n}-brief`, got).catch(() => {}); for (const old of (mem.has.answers ?? []).filter(a => a.brief && a.n !== n).slice(0, -4)) store.drop(`answer-${old.n}-brief`)
+         return got
+@@ -458,7 +461,7 @@ async function write(account) {
+         try {
+             const { inPicture } = await import('../app/picture.js'), found = await inPicture(file).catch(() => { throw new Error('This is not the picture for answers.') }); if (found.kind !== 'secret') throw new Error('This is not the picture for answers.')
+             const opened = await send.secret.open(found.bytes, { privateKey: (await answerKeys(account)).privateKey }).catch(() => { throw new Error('This picture is for another browser. Ask for a new one here.') })
+-            await mem.save({ read: A.readGift(opened.text, setup.to.fingerprint) }); status(waySays, ''); drawWay(); check(true)
++            await mem.save({ read: A.readGift(opened.text, setup.to.fingerprint, my.answers) }); status(waySays, ''); drawWay(); check(true)
+         } catch (e) { status(waySays, e.message, 'error') }
+     }
+     const clock = at => new Date(at).toDateString() === new Date().toDateString() ? time(at) : `${day(at)}, ${time(at)}`
+@@ -479,7 +482,7 @@ async function write(account) {
+         checking = true; if (byHand) status(waySays, 'Looking for answers\u2026')
+         try {
+             await send.vault.ready(); const v = await send.vault.openReadOnly(send.vault.client({ endpoint: setup.endpoint }), mem.has.read), last = mem.has.last ?? 0, files = (await send.vault.listFolder(v, A.FOLDER)).map(f => /^(\d{8})\.txt$/.exec(f.name)).filter(Boolean).map(f => [Number(f[1]), f[0]]).filter(([n]) => n > 0).sort((a, b) => a[0] - b[0])
+-            if (last && (files.at(-1)?.[0] ?? 0) < last) throw new Error('The server gave an older list of answers than before. What you have stays.')
++            if (last > my.from && (files.at(-1)?.[0] ?? 0) < last) throw new Error('The server gave an older list of answers than before. What you have stays.')
+             const keys = files.at(-1)?.[0] > last ? await answerKeys(account) : null, known = new Set(mem.has.sent.map(m => m.id)); let wrong = 0, fresh_ = 0
+             for (const [n, name] of files.filter(([n]) => n > last).slice(-100)) {
+                 let a; try { a = await A.open({ send, payload: await send.vault.readText(v, A.FOLDER, name), keys, signKey: setup.to.signKey, device }); if (a.n !== n) throw new Error('its number') } catch { wrong++; continue }
+@@ -488,7 +491,7 @@ async function write(account) {
+                 const pictures = a.pictures && await Promise.all(a.pictures.map(async (p, i) => { try { const image = await A.openPicture(p, new Uint8Array(await send.vault.readFile(v, A.PICTURES, p.name + '.bin'))); await store?.put(`answer-${n}-${i}`, image); return { alt: p.alt, thumb: await small(image) } } catch { return { alt: p.alt } } }))
+                 await mem.save({ ...more, answers: [...(mem.has.answers ?? []), { n, at: a.at, re, state: a.state, text: a.text, tasks: a.tasks, ask: a.ask, asks: a.asks, brief: a.brief && { ...a.brief, thumb: await original(a, v).then(small).catch(() => null) }, pictures }].slice(-200) }); fresh_++
+             }
+-            if (AGENTS.length) { const got = await fromAgents(v); wrong += got.wrong; fresh_ += got.fresh; if (got.moved && !fresh_) draw() }
++            if (team.length) { const got = await fromAgents(v); wrong += got.wrong; fresh_ += got.fresh; if (got.moved && !fresh_) draw() }
+             if (fresh_) draw(); drawWay(); status(waySays, wrong ? 'Something in the vault did not come from the one you write to, so it is not shown.' : byHand && !fresh_ ? 'Nothing new.' : '', wrong ? 'error' : '')
+         } catch (e) { if (byHand) status(waySays, /older list/.test(e.message) ? e.message : 'No answer from the server. Try again in a moment.', 'error') } finally { checking = false }
+     }
+@@ -524,7 +527,7 @@ async function write(account) {
+     }, '', { id: 'fb-send' })
+     const copyDevice = button('Copy the whole number', () => copy(deviceWhole, copyDevice), 'fb-link', { id: 'fb-copy-device' })
+     box.classList.add('fb-chat')
+-    box.replaceChildren(AGENTS.length && drawer ? '' : h('header', { class: 'fb-who' }, h('span', { class: 'fb-face', 'aria-hidden': 'true' }, AGENTS.length ? '\u2709\uFE0E' : who[0].toUpperCase()), h('h2', {}, AGENTS.length ? 'Messages' : who), drawer ? '' : h('a', { class: 'btn secondary', href: on, id: 'fb-back' }, 'Back to the page')), band, way, log,
++    box.replaceChildren(team.length && drawer ? '' : h('header', { class: 'fb-who' }, h('span', { class: 'fb-face', 'aria-hidden': 'true' }, team.length ? '\u2709\uFE0E' : who[0].toUpperCase()), h('h2', {}, team.length ? 'Messages' : who), drawer ? '' : h('a', { class: 'btn secondary', href: on, id: 'fb-back' }, 'Back to the page')), band, way, log,
+         h('div', { class: 'fb-write' }, toRow, chip, thumbs, text, input, h('p', { class: 'row-actions' }, go, add, paste || '', aboutNow), hint, says),
+         h('details', { class: 'under', id: 'fb-about' }, h('summary', {}, 'What goes along, and who reads it'), h('p', {}, 'Your words and pictures, the pages that stand under the box, the version of the site, and the size of your window.'),
+             h('p', {}, 'It goes, encrypted, to ', goesTo, '. The server keeps it and cannot read it. It is signed by this device: ', h('code', { id: 'fb-device' }, device), '. ', copyDevice), h('p', {}, 'Answers come from a private vault, encrypted for this browser alone and signed by the one who answers. Until they come here, the public key for them goes along with what you send. Our server sees how many answers there are, and when.'),
+diff --git a/website/assets/feedback/setup.mjs b/website/assets/feedback/setup.mjs
+index 0ff989336..aa931e986 100644
+--- a/website/assets/feedback/setup.mjs
++++ b/website/assets/feedback/setup.mjs
+@@ -1,6 +1,6 @@
+ /* setup.mjs: what the picture that sets feedback up carries (Issues__Send #228), read and checked before anything is kept. The picture is
+  * one of our own secret pictures, opened with words that the reader of the lane gives in person; its text is MARK and then this JSON:
+- *   { v: 1, endpoint, vault, token, to: { label, encrypt, sign, fingerprint }, made }
++ *   { v: 1, endpoint, vault, token, to: { label, encrypt, sign, fingerprint }, made, read? }   read: the reading key of the vault with the answers, <64 hex>:<its id>, so that one picture brings both (#963)
+  * to is the public bundle of the reader (sgit pki): the key that feedback is encrypted for, and the key its answers will be signed with.
+  * The fingerprint in it is checked against the key itself, so what the page shows to compare is the key's own. Only one lane host is taken:
+  * the policy of /feedback/ names it, and nothing else may be written to. */
+@@ -27,19 +27,19 @@ export async function read(text) {
+     let s; try { s = JSON.parse(text.slice(MARK.length)) } catch { throw new SetupError('damaged') }
+     if (s?.v !== V) throw new SetupError(Number.isInteger(s?.v) && s.v > V ? 'newer' : 'damaged')
+     if (!HOSTS.includes(s.endpoint)) throw new SetupError('host')
+-    if (!/^[a-z0-9]{8,32}$/.test(s.vault ?? '') || !/^[A-Za-z0-9_-]{16,200}$/.test(s.token ?? '') || !Number.isFinite(s.made)) throw new SetupError('damaged')
++    if (!/^[a-z0-9]{8,32}$/.test(s.vault ?? '') || !/^[A-Za-z0-9_-]{16,200}$/.test(s.token ?? '') || !Number.isFinite(s.made) || s.read !== undefined && !/^[0-9a-f]{64}:[a-z0-9]{8,32}$/.test(s.read)) throw new SetupError('damaged')
+     const to = s.to ?? {}, label = String(to.label ?? '').replace(/[\p{Cc}\p{Cf}\p{Co}\p{Cs}]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 80)          // a name that the maker of the picture gave: no control or direction marks, one line
+     const encSpki = der(to.encrypt), signSpki = der(to.sign)
+     const encryptKey = await crypto.subtle.importKey('spki', encSpki, RSA, true, ['encrypt']).catch(() => { throw new SetupError('key') })
+     const signKey = await crypto.subtle.importKey('spki', signSpki, P256, true, ['verify']).catch(() => { throw new SetupError('key') })
+     if (await fingerprint(encSpki) !== to.fingerprint || (to.signing_fingerprint && await fingerprint(signSpki) !== to.signing_fingerprint)) throw new SetupError('fingerprint')
+     if ((await crypto.subtle.exportKey('jwk', encryptKey)).n.length < 680) throw new SetupError('key')          // RSA 4096, as sgit makes it
+-    return { endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, to: { label, encryptKey, signKey, fingerprint: to.fingerprint, signingFingerprint: await fingerprint(signSpki), encrypt: to.encrypt, sign: to.sign } }
++    return { endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, ...s.read ? { read: s.read } : {}, to: { label, encryptKey, signKey, fingerprint: to.fingerprint, signingFingerprint: await fingerprint(signSpki), encrypt: to.encrypt, sign: to.sign } }
+ }
+ 
+ /** The text for the picture, for the tool that makes it. bundle: the reader's public bundle (sgit pki), as in site/keys/<name>.json. */
+-export const text = ({ endpoint, vault, token, bundle, made = Date.now() }) =>
+-    MARK + JSON.stringify({ v: V, endpoint, vault, token, to: { label: bundle.label, encrypt: bundle.encrypt, sign: bundle.sign, fingerprint: bundle.fingerprint, signing_fingerprint: bundle.signing_fingerprint }, made })
++export const text = ({ endpoint, vault, token, bundle, read, made = Date.now() }) =>
++    MARK + JSON.stringify({ v: V, endpoint, vault, token, to: { label: bundle.label, encrypt: bundle.encrypt, sign: bundle.sign, fingerprint: bundle.fingerprint, signing_fingerprint: bundle.signing_fingerprint }, made, ...read ? { read } : {} })
+ 
+ /** What is kept in the account's storage: the lane and the reader, never the device's private key (that stays in IndexedDB, not extractable). */
+-export const kept = s => JSON.stringify({ v: V, endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, to: { label: s.to.label, encrypt: s.to.encrypt, sign: s.to.sign, fingerprint: s.to.fingerprint, signing_fingerprint: s.to.signingFingerprint } })
++export const kept = s => JSON.stringify({ v: V, endpoint: s.endpoint, vault: s.vault, token: s.token, made: s.made, ...s.read ? { read: s.read } : {}, to: { label: s.to.label, encrypt: s.to.encrypt, sign: s.to.sign, fingerprint: s.to.fingerprint, signing_fingerprint: s.to.signingFingerprint } })
+diff --git a/website/data/page-kinds.json b/website/data/page-kinds.json
+index 47f57ca4b..e17797c63 100644
+--- a/website/data/page-kinds.json
++++ b/website/data/page-kinds.json
+@@ -20,7 +20,7 @@
+   "contacts": {"talks": [], "closed": true},
+   "drive": {"talks": ["drive"], "why": "shows what Send and our other sites keep in somebody's own Google Drive and its hidden folder. It holds the permission for that folder in memory, so it reaches Google and no server (cl-1.security.semgrep)"},
+   "examples": {"talks": ["server", "vault-files"], "why": "its large files are in a public vault", "picture": true, "media": true},
+-  "feedback": {"talks": ["feedback", "answers"], "why": "writes to the lane for feedback, and to nothing else; reads the one vault with the answers", "picture": true},
++  "feedback": {"talks": ["feedback", "answers", "feedback-new", "answers-new"], "why": "writes to the lane for feedback, and to nothing else; reads the one vault with the answers. Two of each while the reader changes (#963)", "picture": true},
+   "google": {"talks": []},
+   "keys": {"talks": ["server"], "why": "says if a transfer still works, and stops it, on each server that this browser has an access key for", "picture": true},
+   "keys/access-card": {"talks": ["server"], "why": "asks the server if the access key works, before it goes on a card"},
+diff --git a/website/pages/feedback/index.html b/website/pages/feedback/index.html
+index 26a90806d..4b9d41835 100644
+--- a/website/pages/feedback/index.html
++++ b/website/pages/feedback/index.html
+@@ -3,7 +3,7 @@ title: Messages
+ description: Messages to the team of Send, encrypted in your browser and signed by this device, once feedback is set up on it with the picture that its reader gave.
+ index: no
+ look: product
+-policy: [feedback, answers]
++policy: [feedback, answers, feedback-new, answers-new]
+ api: yes
+ pictures: own
+ names: yes

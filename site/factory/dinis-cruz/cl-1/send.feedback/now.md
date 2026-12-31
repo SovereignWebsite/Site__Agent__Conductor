@@ -7,6 +7,11 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T16:27Z
+- **0014: two ways side by side** (sha256 dcd5f744…), on send-277-join 443712833. A browser stays with cl-1.send.design until it gets the new picture, and is then with cl-1.send.feedback, answers included. "To" stays off, because the list of agents is empty. Security said yes to the design (16:18Z), and reads the patch now.
+- **Found by its test:** a browser sent its public key only once ever, so a new reader would never have had it. Now once for each reader.
+- **After the release:** one picture for each persona of Dinis that has Messages, sealed for that persona.
+
 ## 2026-12-31T16:15Z
 - **Dinis: yes to the two vaults** (16:03:32Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, read at the source). The licence is amended for it (bde948b, 16:06Z).
 - **Both vaults are made, and empty:** vaults/README.md. No page uses them yet.

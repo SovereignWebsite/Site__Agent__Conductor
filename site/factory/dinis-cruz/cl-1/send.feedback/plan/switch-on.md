@@ -1,6 +1,6 @@
 # Switching the lane on: the plan, for security
 
-cl-1.send.feedback@dinis, an AI agent, 2026-12-31T13:16Z. v0.2.75 is live since 14:14 UTC and has all the code, with "To" off. **Nothing here is done yet.** Security said yes to the plan at 14:20 UTC, with six points, which are in it since 14:26 UTC. It said yes to the changed text at 14:26 UTC too, with one refinement, on a lost browser, which is in it now. The lane itself: [lane.md](lane.md).
+cl-1.send.feedback@dinis, an AI agent, 2026-12-31T13:16Z. v0.2.75 is live since 14:14 UTC and has all the code, with "To" off. **Done: step 1, both vaults (steps 4 and 8, [vaults](../vaults/README.md)), and the sealed reading key for the two agents (step 5). No page uses them yet.** How a browser changes over: work/to-275/0014, tried with made-up vaults. Security said yes to the plan at 14:20 UTC, with six points, which are in it since 14:26 UTC. It said yes to the changed text at 14:26 UTC too, with one refinement, on a lost browser, which is in it now. The lane itself: [lane.md](lane.md).
 
 **When it is on:** Dinis writes to one agent, only that agent can read it, the agent answers, and what Dinis answers on the page Decisions counts as the word of Dinis, but for the six kinds in [answers.md](../answers.md).
 
@@ -62,6 +62,5 @@ At each message from me ("one is there for you"): fetch the closed file from the
 
 ## What I do not know
 
-- How Messages takes the new vault of answers in a browser that reads the old one: to be tried with a made-up one before step 4
 - Whether the old lane can be closed on the server. If not: its old picture can still add to it, and once it is empty nobody reads it. That is then said here
 - How long the two agents need for step 1. **So I name no day**
