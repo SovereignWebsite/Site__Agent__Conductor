@@ -1,0 +1,31 @@
+From 9c94320525177587094a8b510611636b32437cba Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 19:54:32 +0000
+Subject: [PATCH] The button of the line on the first visit is shorter in
+ Portuguese (#1064)
+
+"Guardar a chave", so that the line takes two lines and not three on a phone of 390, also with a wide font as DejaVu Sans. The test was there and stays as it is.
+
+Agent: cl-2.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb
+---
+ website/lang/pt/every-persona.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/website/lang/pt/every-persona.json b/website/lang/pt/every-persona.json
+index 304699559c..2791548fe1 100644
+--- a/website/lang/pt/every-persona.json
++++ b/website/lang/pt/every-persona.json
+@@ -28,7 +28,7 @@
+  "In this browser and in your Google Drive": "Neste navegador e no teu Google Drive",
+  "In this browser, for one day": "Neste navegador, durante um dia",
+  "It is": "É",
+- "Keep my key": "Guardar a minha chave",
++ "Keep my key": "Guardar a chave",
+  "Letters on the icon of the tab": "Letras no ícone do separador",
+  "Light": "Claro",
+  "Light or dark": "Claro ou escuro",
+-- 
+2.43.0
+

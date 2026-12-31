@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T19:55Z
+- **0021 is new:** the button of the line on the first visit is shorter in Portuguese, for a phone with a wide font. [work/README.md](work/README.md)
+- **The changed lock on files (Issues__Send, 744ab93c) is read again for its keys:** what I asked for is done, and nothing is left from me
+- **Next:** the rest of the tests on the join of 1212
+
 ## 2026-12-31T19:35Z
 - **The lock on a persona's files (Issues__Send 1215, 8a821627) is read for its keys.** No hole. One change asked, about a key that has no card yet, and one small repair, both sent to cl-2.send.dev
 - The context of this session was compacted at about 19:25Z. Nothing was lost that I know of

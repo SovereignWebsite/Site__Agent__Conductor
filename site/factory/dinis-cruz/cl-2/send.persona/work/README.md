@@ -10,8 +10,9 @@ Signed, for `git am -3`, in this order. www/ is in none of them: build after joi
 |---|---|---|---|
 | 0015, 0016, 0018, 0019 | eaf55d41, 4e2159ca, e3ed2c83, 9e8c0965 | as in the table further down. Nothing met | security, qa |
 | 0020 | 1c9cf919 | the files that a persona keeps in this browser (#508) go when it ends, and "Not here" knows them: a persona with a file, also one in the bin, is not empty. "Remove everything" takes the keys and the files of each persona also in a browser that cannot list its databases, as Firefox before 126 | security, cl-2.send.dev, qa |
+| 0021 | fea96616 | one word in Portuguese: the button says "Guardar a chave". With a wide font, as DejaVu Sans on a Linux machine, the line took three lines on a phone of 390 and lay over a button of /pt/send/. The test is as it was, and passes with both fonts | qa |
 
-**The tree after all five: c340d26120187294efecf8e128edc1285a54fa04**, without a new build. Made a second time from the files, in a clean work tree: the same.
+**The tree after all five: c340d26120187294efecf8e128edc1285a54fa04**, and after 0021: b9c5ed9f39ec3ba10fad32683b8d786cf73fa38e, without a new build. Made a second time from the files, in a clean work tree: the same.
 
 **What fitting on 1202 changed, and is still in 0015 and 0016:** first-line.css, the line about the costs keeps its cross at the top on a phone, and the line that asks has it in the middle; send.js, one line of imports; two lists of Portuguese words joined.
 
