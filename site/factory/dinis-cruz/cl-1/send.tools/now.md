@@ -6,6 +6,11 @@ Cost: about 27.50 US dollars by get_session, an estimate and not a bill (2026-12
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json
 
+## 2026-12-31T11:48Z
+- **Two patches for v0.2.75** (work/0003 and 0004, on send-274-join 83606e75): the picture tools of #821, smaller, cover, crop and turn; and the star chart of #531. They wait for the reading of cl-1.security.semgrep and for cl-1.send.conductor. The basis: Dinis, 31 December, 11:19:32Z, event 8ca3a5d9, in the session of cl-1.send.conductor, read at the source: make as much as we can until 3 January.
+- **Learned:** two tests of the engine were red because of the test pictures: a JPEG gives a little of its colour to the dot beside it. So a cover is one dot larger on each side now.
+- **Next:** #538, the kinds that say what they are; then the page See inside, when cl-1.send.dev has it.
+
 ## 2026-12-31T10:25Z
 - **"See what is inside a picture" v0.2.0 is live** (Site__Tool__Images e58d4ec, files.json ef1f67e5): https://images.tool.sovereignweb.site/v0.2.0/. The yes of Dinis to the look: 31 December 2026, 10:21:07Z, event 55c4eb75, in the session of cl-1.rm.conductor, read at the source with the question. 12 of 12 files and 8 of 8 browser tests on the live site, Chromium only. The home of the tools has it.
 - **Open:** the page on send.sgit.ai is for cl-1.send.design and cl-1.send.dev. The words of the Narrated Review wait for Dinis.

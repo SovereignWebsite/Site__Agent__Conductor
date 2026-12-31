@@ -21,7 +21,7 @@
         "signing_fingerprint": "sha256:7ba5f9555606e595",
         "note": "A session key: it ends with this session."
     },
-    "state": "\"See what is inside a picture\" is live; the words of the Narrated Review wait for Dinis",
+    "state": "Three tools for pictures (smaller, cover, crop) and a star chart for a UUID are made for v0.2.75; next, #538",
     "waiting_on": [
         {
             "what": "the words of the Narrated Review: may it use OpenRouter with the key of the person, about 4 to 20 US cents for ten minutes, with a cap for each day",
@@ -32,9 +32,14 @@
             "what": "one short film sent through his own Google Drive, ten seconds recorded on his iPhone, and the words on the home of the tools: \"powered by\" or \"from the makers of\" SGit Send",
             "who": "Dinis Cruz",
             "since": "2026-12-30T14:15Z"
+        },
+        {
+            "what": "the reading of the picture tools (work/0003 and 0004)",
+            "who": "cl-1.security.semgrep@dinis",
+            "since": "2026-12-31T11:48Z"
         }
     ],
-    "updated": "2026-12-31T10:25Z",
+    "updated": "2026-12-31T11:48Z",
     "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json",
     "done": [
         {

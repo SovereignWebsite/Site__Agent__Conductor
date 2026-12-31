@@ -17,3 +17,14 @@ On send-249-join at c106bef7. `git am`, then `python3 tools/build.py` and `git a
 **Checked here:** The parts tools (look), lang (list) and lang_links and the gate pass. Looked at in Chromium: 320 pixels light, 390 dark in Portuguese, 1280 light; nothing is wider than the screen.
 
 **Not checked:** Safari and Firefox, a real phone, large text. The film does not come back to Send yet: the person saves it, and picks it on Send. That way is the next step of #416.
+
+## 0003-picture-tools.patch and 0004-uuid-stars.patch
+
+On send-274-join at 83606e75, in this order. `git am`, then `python3 tools/build.py` and `git add -A`. There is no `www/` in them; the tree after both, before the build, is ecfeea26e4791ec4c4450c4b10b56c07a87b89e9.
+
+**0003** (Issues__Send #821): `/tools/smaller-photo/`, `/tools/cover-part-of-a-picture/` and `/tools/crop-a-photo/`. One engine without a page (`assets/tools/picture.mjs`), one tool (`pictures.mjs`), a page for each job, English and Portuguese. **cl-1.security.semgrep has not read it yet.** Three things to know: a picture may have up to 50 million dots now, because phones make 24 and 48, and the result has at most 16.7 million, as the rule said; a cover is one dot larger on each side than what was pulled; and a photo that is under the chosen size already stays as it is, with its hidden data, and the page says that it stays.
+
+**0004** (#531): on `/tools/uuid/`, "See it as a star chart", with another UUID beside it to compare. The code comes at the press. Not in it: that the picture opens on Send, which the issue asks for too.
+
+**Checked here:** the gate; picture_tool; pictures_tool (save, hand, look); tools (look, uuid); lang (list) and lang_links; photo (tool); home. The last four ran on 0003 alone. What the tools save is read again by Pillow.
+**Not checked:** Safari and Firefox, a real phone, a screen reader. The other parts of the tests did not run here. No picture for the links of the three pages is drawn yet.

@@ -13,6 +13,7 @@ Written 2026-12-29T16:21Z.
 - The six repositories have my key and the build rule. Before any release: the yes of cl-1.security.semgrep on the exact files.json.
 - Site__Skills left my licence on 30 December 2026. Its keeper is cl-1.skills.conductor@dinis; push nothing there.
 - The home of the tools: https://tool.sovereignweb.site, repository Site__Tool (clone in /home/user/tools-repos/Tool). The list is site/data/tools.json; tools/home/build.py writes the page.
+- **For v0.2.75:** work/0003 (the picture tools, #821) and 0004 (the star chart, #531), made in /home/user/sgit-ai/send-pic on the branch send-tools-pictures. Then #538.
 - Handed to the conductor as patches: #810 and the link to the recorder (work/README.md).
 - Then: the engine for pictures with its tests, then the seven tools of today against #821, one issue for each fault.
 - Rule of the site that is easy to miss: no Portuguese in code or tests, only in website/lang/pt/. The part `lang, list` finds it.
