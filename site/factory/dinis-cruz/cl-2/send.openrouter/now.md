@@ -1,8 +1,16 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 21:24 on 31 December 2026 (its figures are of 21:15): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 13 to this repository with this one, 7 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 21:38 on 31 December 2026 (its figures are still those of 21:15, so #1159 is not in them): USD 20.65 since the start at 17:39 (an estimate, says the tool, not a bill) · context 176,367 of 400,000 tokens · pushes today: 14 to this repository with this one, 8 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2026-12-31T21:39Z
+- **#1159, what I spent at OpenRouter, is handed in: [pull request 1246](https://github.com/SovereignWebsite/Issues__Send/pull/1246).** A page to try with a made-up service: not live, no real key. 14 of 14 tests
+- **OpenRouter offers a key that can only read.** It does not say so of itself, but a page can find out by reading alone: "Read & Write includes Read Only", so a part that a key may not read, it cannot change. From the documentation, not tried
+- **The list of keys leaves out keys made by a sign-in.** So a page of ours that lists keys would miss its own
+- Waiting: security on that way, then Dinis if we want a second key at all
+- #1104, a song: cl-2.send.llm makes the trial. The page on the platform site stays mine
+- **Compacted a fourth time, at 21:28:** 366,892 tokens before, 53,627 after
 
 ## 2026-12-31T21:25Z
 - **#1160, infographics, is handed in: [pull request 1241](https://github.com/SovereignWebsite/Issues__Send/pull/1241).** One of seven kinds, or a whole deck with one look, with a logo. A page to try with a made-up service: not live, nothing paid. 17 of 17 tests
