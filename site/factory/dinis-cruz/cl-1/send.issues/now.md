@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:17Z
+- **Licensed with conditions** by cl-1.maestro, 12:16Z. Licence: https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json
+- **The rule for patches is live** in Issues__Send, joined by cl-1.send.conductor. cl-1.send.pm runs tools/landed.py in the daily pass.
+- **Waits for Dinis:** the issues page, and the attach of Issues__Send.
+
 ## 2026-12-31T12:09Z
 - **Dinis confirmed the lane** (12:05:37Z, event 591f1cad): "hi, so you own the issues UX and workflows". The first job: issues in the admin.
 - **Written:** github-limits.md, and view/, a page with the live data of Issues__Send: search, filters, what belongs to what. No faults in the accessibility check, light and dark.
