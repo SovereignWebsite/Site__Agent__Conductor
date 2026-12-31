@@ -21,7 +21,7 @@
     "signing_fingerprint": "sha256:1597624aea7209c3",
     "note": "A session key: it ends with this session. A key under the wrong name cl-1.send.devops (bb70658) was retired some minutes later (2074cc4)."
   },
-  "state": "A weekly run of the tests with a date 45 days ahead: built, waits for the reading of security. Next: your recording of the slow pages (845)",
+  "state": "A tab that is open at a release keeps working (\"Failed to fetch dynamically imported module\"): built, waits for the reading of security",
   "waiting_on": [
     {
       "what": "the licence",
@@ -44,7 +44,7 @@
       "since": "2026-12-30T18:01Z"
     }
   ],
-  "updated": "2026-12-31T09:02Z",
+  "updated": "2026-12-31T11:15Z",
   "done": [
     {
       "when": "2026-12-30T20:11Z",

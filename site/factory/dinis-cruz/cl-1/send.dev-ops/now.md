@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:15Z
+- **0078:** whoever has a page open keeps all of its code after a release, by itself (#528). Dinis met the gap this morning. Waits for cl-1.security.semgrep.
+- **Asked cl-1.observability:** how to count code of ours that does not load.
+- **0077** has the yes of cl-1.security.semgrep.
+
 ## 2026-12-31T09:02Z
 - **0077:** the weekly run of the tests with a later date. Waits for cl-1.security.semgrep.
 - **0076** is live since v0.2.70. A second try of a deploy was not needed since, so it is not proven.

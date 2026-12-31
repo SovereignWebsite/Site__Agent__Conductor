@@ -1,0 +1,239 @@
+From c2eaf644d58c87f14e082b8211ba5d10ab673adb Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 11:12:58 +0000
+Subject: [PATCH] A page that is open keeps all of its code after a release, by
+ itself
+
+A page loads its code from the folder of its build, and some of it only at a press. The build
+before was kept only when somebody ran a command before each release, and from v0.2.64 on
+nobody did: the code of five builds was gone, and Dinis Cruz met it on 31 December 2026.
+
+Now the deploy puts the builds that were live in the last day beside the new one, at least
+five, from the tags of their versions. It asks the live site which build it shows, and
+publishes nothing when that one is missing. After it, each file of each of these builds is
+asked for at the live site. "drop" in tools/release.json takes out a build that has to go.
+
+Issues__Send #528.
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ .github/workflows/deploy-pages.yml |  14 ++++
+ tests/parts.json                   |   1 +
+ tests/test_open_tabs.mjs           |  42 ++++++++++++
+ tools/open_tabs.py                 | 105 +++++++++++++++++++++++++++++
+ 4 files changed, 162 insertions(+)
+ create mode 100644 tests/test_open_tabs.mjs
+ create mode 100644 tools/open_tabs.py
+
+diff --git a/.github/workflows/deploy-pages.yml b/.github/workflows/deploy-pages.yml
+index 431470c43..d8263621d 100644
+--- a/.github/workflows/deploy-pages.yml
++++ b/.github/workflows/deploy-pages.yml
+@@ -59,6 +59,12 @@ jobs:
+       url: ${{ steps.deployment.outputs.page_url }}
+     steps:
+       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++        with:
++          fetch-depth: 0          # the tags of the versions before, for the step below
++          fetch-tags: true
++      # Whoever has a page open keeps all of its code: the builds that were live in the last day go along, from their tags. Without the one that is live now nothing is published (Issues__Send #528, tools/open_tabs.py)
++      - name: The code of the pages that are open now
++        run: python3 tools/open_tabs.py --add --live https://send.sgit.ai
+       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b   # v5.0.0
+       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
+         with:
+@@ -73,6 +79,9 @@ jobs:
+     runs-on: ubuntu-latest
+     steps:
+       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4.4.0
++        with:
++          fetch-depth: 0          # the tags of the versions before, for the step below
++          fetch-tags: true
+       - name: The live site serves the version
+         run: |
+           set -euo pipefail
+@@ -83,3 +92,8 @@ jobs:
+             echo "live says $live, waiting for $v"; sleep 20
+           done
+           echo "::error::the live site never served $v"; exit 1
++      - name: A page that was open before still finds every part of its code
++        run: |
++          set -euo pipefail
++          python3 tools/open_tabs.py --add
++          python3 tools/open_tabs.py --look https://send.sgit.ai
+diff --git a/tests/parts.json b/tests/parts.json
+index 0b7d591b4..751d00dfe 100644
+--- a/tests/parts.json
++++ b/tests/parts.json
+@@ -47,6 +47,7 @@
+   {"file": "lang_links", "part": "all", "seconds": 1, "about": "on a Portuguese page, a link to an English-only page of ours says so: hreflang en and (em inglês), written by tools/lang.py (Issues__Send #617)"},
+   {"file": "who_reads", "part": "all", "seconds": 1, "about": "who can read a picture: the pages say that the chat can read one picture with its key, and \"cannot read it\" stands only where everything goes to a key (Issues__Send #522, #222)"},
+   {"file": "drive_merge", "part": "all", "seconds": 1, "about": "two copies of one identity file, from two devices, as one: removals travel, keys are never merged (Issues__Send #605 piece E)"},
++  {"file": "open_tabs", "part": "all", "seconds": 5, "about": "a page that is open keeps its code after a release: the builds of the last day go along by themselves, and without the live one nothing is published (Issues__Send #528)"},
+   {"file": "green", "part": "all", "seconds": 2, "about": "when a release may leave out the tests in the browser: a whole green run of exactly the same files, and with any one thing wrong all of them run (Issues__Send #534)"},
+   {"file": "keyscan_pieces", "part": "all", "seconds": 8, "about": "the leak tripwire reads a text in pieces, each one once: keys of every kind, at random places in real pages, are found as in the whole text"},
+   {"file": "keyscan_exception", "part": "all", "seconds": 1, "about": "the one named exception of the leak tripwire: identity-file.mjs may hold its PEM line, and a real key in it, or the line elsewhere, still fails"},
+diff --git a/tests/test_open_tabs.mjs b/tests/test_open_tabs.mjs
+new file mode 100644
+index 000000000..5416b600f
+--- /dev/null
++++ b/tests/test_open_tabs.mjs
+@@ -0,0 +1,42 @@
++/* test_open_tabs.mjs: a page that is open keeps its code after a release (tools/open_tabs.py, Issues__Send #528): in a made-up repository with made-up versions, and a server on this machine as the live site.
++ *   node --test tests/test_open_tabs.mjs */
++import { test, after } from 'node:test'
++import assert from 'node:assert/strict'
++import http from 'node:http'
++import { execFile, execFileSync } from 'node:child_process'
++import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
++import os from 'node:os'
++import path from 'node:path'
++
++const ROOT = path.join(import.meta.dirname, '..'), dir = mkdtempSync(path.join(os.tmpdir(), 'open-tabs-')), NOW = 1800000000, HOUR = 3600, id = n => n.toString(16).padStart(10, '0'), at = (...p) => path.join(dir, ...p)
++after(() => rmSync(dir, { recursive: true, force: true }))
++const git = (when, ...a) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t.example', '-c', 'commit.gpgsign=false', '-c', 'tag.gpgsign=false', ...a], { cwd: dir, encoding: 'utf8', env: { ...process.env, GIT_AUTHOR_DATE: `@${when} +0000`, GIT_COMMITTER_DATE: `@${when} +0000` } }).trim()
++const put = (f, text) => { mkdirSync(path.dirname(at(f)), { recursive: true }); writeFileSync(at(f), text) }
++/** A version, some hours ago: its page, and the folder of its own build alone, as when nobody keeps the one before. */
++function release(n, hours, tag = true) { rmSync(at('www'), { recursive: true, force: true }); put('tools/version.json', JSON.stringify({ version: `v0.0.${n}` })); put('www/send/index.html', `<script src="/r/${id(n)}/assets/a.js">`); put(`www/r/${id(n)}/assets/a.js`, `a ${n}`); put(`www/r/${id(n)}/assets/lang/late.mjs`, `late ${n}`); const when = NOW - hours * HOUR; git(when, 'add', '-A'); git(when, 'commit', '-qm', `v0.0.${n}`); if (tag) git(when, 'tag', '-a', `v0.0.${n}`, '-m', 'x') }
++const py = code => new Promise(ok => execFile('python3', ['-B', '-c', `import sys, json; sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'tools'))}); from pathlib import Path; import open_tabs as o; R = Path(${JSON.stringify(dir)}); N = ${NOW}\n${code}`], { encoding: 'utf8' }, (e, out, err) => ok({ out: out.trim(), err: err.trim(), ok: !e })))
++const add = async (more = '') => { const r = await py(`print(json.dumps(o.add(R, N${more})))`); return r.ok ? JSON.parse(r.out.split('\n').at(-1)) : r.err }, clean = () => { git(NOW, 'checkout', '-q', '--', '.'); git(NOW, 'clean', '-fdq') }
++git(NOW, 'init', '-q'); for (const [n, h] of [[1, 90], [2, 80], [3, 70], [4, 60], [5, 50], [6, 40], [7, 26], [8, 20], [9, 5]]) release(n, h); release(10, 0, false)
++
++test('the builds of the last day go along by themselves, at least five, each as it was; twice is as once', async () => {
++    const r = await add(); assert.deepEqual(r, [9, 8, 7, 6, 5].map(n => [`v0.0.${n}`, id(n), 'added'])); assert.deepEqual(readdirSync(at('www/r')).sort(), [5, 6, 7, 8, 9, 10].map(id).sort()); assert.equal(readFileSync(at('www/r', id(9), 'assets/lang/late.mjs'), 'utf8'), 'late 9'); assert.deepEqual(await add(), r); clean()
++    const many = JSON.parse((await py('print(json.dumps([o.wanted([(f"v0.0.{i}", N - i * 3600) for i in range(1, 40)], N), o.wanted([(f"v0.0.{i}", N - i * 7 * 3600) for i in range(1, 40)], N), o.wanted([], N)]))')).out); assert.equal(many[0].length, 14, 'eleven releases in one day, and more'); assert.deepEqual(many[1], [1, 2, 3, 4, 5].map(i => `v0.0.${i}`)); assert.deepEqual(many[2], [])
++})
++test('what the repository keeps itself has to be what was live, and a build with a weakness can be dropped', async () => {
++    put(`www/r/${id(9)}/assets/a.js`, 'a 9'); put(`www/r/${id(9)}/assets/lang/late.mjs`, 'late 9'); git(NOW, 'add', '-A'); git(NOW, 'commit', '-qm', 'kept'); assert.deepEqual((await add())[0], ['v0.0.9', id(9), 'there']); clean()
++    put(`www/r/${id(9)}/assets/a.js`, 'other'); git(NOW, 'commit', '-qam', 'changed'); assert.match(await add(), /is not what was live as v0\.0\.9/); git(NOW, 'reset', '-q', '--hard', 'HEAD~1'); clean()
++    put('tools/release.json', JSON.stringify({ keep: [], drop: [id(9), '../../x'] })); assert.deepEqual((await add()).map(r => r[1]), [8, 7, 6, 5, 4].filter(n => n > 4).map(id)); assert.ok(!existsSync(at('www/r', id(9)))); rmSync(at('tools/release.json')); git(NOW, 'reset', '-q', '--hard', 'HEAD~1'); clean()
++})
++test('without the build that the live site shows nothing is published; after it, each file of each build is asked for at the live site', async () => {
++    let shows = id(9), gone = '', down = false; const asked = []; const s = http.createServer((q, r) => { const f = q.url.split('?')[0]; asked.push(q.url); if (down) return r.destroy(); if (f === '/send/') return r.end(`<script src="/r/${shows}/assets/a.js">`); r.statusCode = f !== gone && existsSync(at('www', f)) ? 200 : 404; r.end() }).listen(0, '127.0.0.1'); await new Promise(ok => s.on('listening', ok)); const L = `http://127.0.0.1:${s.address().port}`, fast = 'o.time.sleep = lambda s: None\n'
++    try {
++        const live = () => py(`${fast}print(json.dumps(o.add(R, N, ${JSON.stringify(L)})))`); let r = await live(); assert.ok(r.ok, r.err); assert.match(r.out, new RegExp(`the live build r/${id(9)} is in`)); shows = id(3); clean(); r = await live(); assert.equal(r.ok, false); assert.match(r.err, new RegExp(`shows the build r/${id(3)}, and it is not in this release`))
++        down = true; clean(); r = await live(); assert.ok(r.ok); assert.match(r.out, /::warning::.*did not say/); down = false
++        const look = async () => JSON.parse((await py(`${fast}print(json.dumps(o.look(${JSON.stringify(L)}, R)))`)).out); asked.length = 0; assert.deepEqual(await look(), [[], 12]); assert.equal(asked.length, 12); assert.ok(asked.every(u => /\?open-tabs=\d+$/.test(u)))
++        gone = `/r/${id(6)}/assets/lang/late.mjs`; asked.length = 0; assert.deepEqual(await look(), [[[gone.slice(1), 404]], 12]); assert.equal(asked.length, 15, 'what is not there is asked for again, and nothing else')
++    } finally { s.closeAllConnections(); s.close(); clean() }
++})
++test('the deploy: it adds them before the upload and asks which build is live, and looks at the live site at the end', () => {
++    const w = readFileSync(path.join(ROOT, '.github/workflows/deploy-pages.yml'), 'utf8'), [, deploy] = w.split('\n  deploy:\n'), [before, end] = deploy.split('\n  verify-live:\n'), here = t => { const i = before.indexOf(t); assert.ok(i > 0, t); return i }
++    assert.ok(here('open_tabs.py --add --live https://send.sgit.ai') < here('uses: actions/upload-pages-artifact')); assert.ok(here('fetch-tags: true') < here('open_tabs.py')); assert.ok(end.indexOf('fetch-tags: true') > 0 && end.indexOf('open_tabs.py --add') < end.indexOf('open_tabs.py --look https://send.sgit.ai')); assert.doesNotMatch(w, /open_tabs[^\n]*\|\|/)
++})
+diff --git a/tools/open_tabs.py b/tools/open_tabs.py
+new file mode 100644
+index 000000000..ec127d63b
+--- /dev/null
++++ b/tools/open_tabs.py
+@@ -0,0 +1,105 @@
++#!/usr/bin/env python3
++"""open_tabs.py: a page that somebody has open keeps all of its code after a release, and nobody has to think of it (Issues__Send #528; on 31 December 2026 the code of five of the last six builds was gone).
++
++A page loads its code from /r/<id>/assets/, one folder for each build, and some of it only at a press. So the folder has to stay for as long as a tab can be open.
++
++  python3 tools/open_tabs.py --add [--live https://send.sgit.ai]     in the job that publishes, before the upload: puts the folders of the builds that were live in the last DAY into www/r/, at least LEAST and at most
++                                                                      MOST of them, from the tags of their versions. They are what was tested and live then: nothing is made here, and no file that is there is changed.
++                                                                      Then it asks the live site which build it shows now. When that one is not in www/, it stops, and nothing is published
++  python3 tools/open_tabs.py --look https://send.sgit.ai             after it, with the same www/: is every file of every build in www/r/ at the live site?
++
++The next build in the repository may keep folders too (tools/versions.py --keep-live). They have to be those of the tag, file for file.
++A build that has to go at once, for a weakness in it: write its id into "drop" of tools/release.json. Then the tabs that are open lose it, and that is meant.
++"""
++import concurrent.futures
++import io
++import json
++import re
++import shutil
++import subprocess
++import sys
++import tarfile
++import time
++import urllib.error
++import urllib.request
++from pathlib import Path
++
++ROOT, DAY, LEAST, MOST = Path(__file__).resolve().parent.parent, 86400, 5, 14
++BUILD, ID, TAG = re.compile(r'/r/([0-9a-f]{10})/assets/'), re.compile(r'[0-9a-f]{10}'), re.compile(r'v(\d+)\.(\d+)\.(\d+)')
++ASK = {'User-Agent': 'open-tabs-check', 'Cache-Control': 'no-cache'}
++
++
++def git(*a, root=ROOT, text=True):
++    return subprocess.run(['git', *a], cwd=root, check=True, capture_output=True, text=text).stdout
++
++
++def wanted(tags, now):
++    """Which versions: [(version, when its tag was made)] of all before this one. A build was live until the next one came, and the newest of them until now."""
++    out, until = [], now
++    for version, at in sorted(tags, key=lambda t: t[1], reverse=True):
++        if len(out) < MOST and (len(out) < LEAST or until > now - DAY): out.append(version)
++        until = at
++    return out
++
++
++def add(root=ROOT, now=None, live=None):
++    """Gives [(version, build, 'added' | 'there')]. SystemExit when something is not as it was."""
++    here = json.loads((root / 'tools/version.json').read_text(encoding='utf-8'))['version']
++    tags = [(n, int(t)) for n, t in (l.split() for l in git('for-each-ref', 'refs/tags', '--format=%(refname:strip=2) %(creatordate:unix)', root=root).splitlines()) if TAG.fullmatch(n) and n != here]
++    drop = json.loads((root / 'tools/release.json').read_text(encoding='utf-8')).get('drop', []) if (root / 'tools/release.json').exists() else []
++    out, seen = [], set(drop)
++    for build in drop: shutil.rmtree(root / 'www/r' / build, ignore_errors=True) if ID.fullmatch(build) else None
++    for version in wanted(tags, now or time.time()):
++        try: found = BUILD.search(git('show', f'refs/tags/{version}:www/send/index.html', root=root))
++        except subprocess.CalledProcessError: found = None
++        if not found or found[1] in seen: continue
++        build = found[1]; seen.add(build); at, theirs = root / 'www/r' / build, git('rev-parse', f'refs/tags/{version}:www/r/{build}', root=root).strip()
++        ours = subprocess.run(['git', 'rev-parse', '--verify', '--quiet', f'HEAD:www/r/{build}'], cwd=root, capture_output=True, text=True).stdout.strip()
++        if ours:
++            if ours != theirs: raise SystemExit(f'www/r/{build} is not what was live as {version}: a page that is open would get other code')
++            out.append((version, build, 'there')); continue
++        with tarfile.open(fileobj=io.BytesIO(git('archive', theirs, root=root, text=False))) as t: shutil.rmtree(at, ignore_errors=True); at.mkdir(parents=True); t.extractall(at, filter='data')
++        out.append((version, build, 'added'))
++    if live:
++        shown = now_live(live)
++        if shown is None: print(f'::warning::{live} did not say which build it shows. The builds of the last tags are in')
++        elif shown in drop: print(f'the live build r/{shown} is dropped on purpose')
++        elif not (root / 'www/r' / shown).is_dir(): raise SystemExit(f'the live site shows the build r/{shown}, and it is not in this release: every tab that is open would lose its code. It is in no tag of the last {MOST} versions')
++        else: print(f'the live build r/{shown} is in')
++    return out
++
++
++def get(url, how='GET'):
++    """(status, body), and 0 for no answer."""
++    try:
++        with urllib.request.urlopen(urllib.request.Request(url, headers=ASK, method=how), timeout=30) as r: return r.status, r.read()
++    except urllib.error.HTTPError as e: return e.code, b''
++    except OSError: return 0, b''
++
++
++def now_live(site):
++    for wait in (0, 3, 9):
++        time.sleep(wait); status, body = get(f'{site}/send/?open-tabs={int(time.time())}'); found = status == 200 and BUILD.search(body.decode('utf-8', 'replace'))
++        if found: return found[1]
++    return None
++
++
++def look(site, root=ROOT, waits=(0, 5, 15, 30)):
++    """The files of the builds in www/r/ that are not at the live site: [(address, status)], and how many were asked for. What is not there is asked for again after a while: a new file needs a moment until it is everywhere."""
++    files = [f.relative_to(root / 'www').as_posix() for b in sorted((root / 'www/r').iterdir()) if ID.fullmatch(b.name) for f in sorted(b.rglob('*')) if f.is_file()]; gone = [(f, None) for f in files]
++    for wait in waits:
++        time.sleep(wait if gone else 0); stamp = int(time.time())          # so that no old answer on the way counts
++        with concurrent.futures.ThreadPoolExecutor(24) as pool: gone = [(f, s) for (f, _), s in zip(gone, pool.map(lambda x: get(f'{site}/{x[0]}?open-tabs={stamp}', 'HEAD')[0], gone)) if s != 200]
++    return gone, len(files)
++
++
++if __name__ == '__main__':
++    args = sys.argv[1:]
++    if args[:1] == ['--add'] and args[1:2] in ([], ['--live']):
++        done = add(live=args[2] if len(args) > 2 else None); print('\n'.join(f'{v}: r/{b}, {what}' for v, b, what in done) or 'no version before this one')
++    elif args[:1] == ['--look'] and len(args) == 2:
++        gone, asked = look(args[1])
++        for f, s in gone[:20]: print(f'::error::{args[1]}/{f} says {s or "nothing"}: a page that is open cannot load it')
++        if gone or not asked: sys.exit(f'{len(gone)} of {asked} files of the builds before are not there')
++        print(f'all {asked} files of {len(list((ROOT / "www/r").iterdir()))} builds are at {args[1]}')
++    else: sys.exit(__doc__)
+-- 
+2.43.0
+

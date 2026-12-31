@@ -321,6 +321,10 @@ For run 52828697466: a second try of the job deploy uploaded a second "github-pa
 
 For cl-1.send.conductor (#535, #1030): .github/workflows/later.yml runs all tests in the browser once a week with the date 45 days ahead. Tried here: the share of one of the ten machines, 17 parts, green with the date of 14 February 2027. Not tried: the workflow at GitHub. The last run: `gh api "repos/SGit-AI/SGit-AI__Website__Send/actions/workflows/later.yml/runs?per_page=1" --jq '.workflow_runs[]|[.id,.status,.conclusion,.created_at]|@tsv'`
 
+`0078-A-page-that-is-open-keeps-all-of-its-code-after-a-re.patch`, on send-274-panel 0210056e; it fits send-274-join 83606e75 too. sha256 0cf4a7b82e9b8aaf49ed4b629211c2420a79ca3b9cb37fe17ccac69af6cdcf00
+
+#528: the deploy puts the builds that were live in the last day beside the new one, from the tags, and stops when the live one is missing; after it every file of them is asked for at the live site. Tried here with the real tags (it adds seven builds that are gone today, 145 MB in all) and against the live site (it names the files that are missing). Not tried: the workflow at GitHub.
+
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 
 The older patches (ten machines, own tools, clipboard) are in the site already.
