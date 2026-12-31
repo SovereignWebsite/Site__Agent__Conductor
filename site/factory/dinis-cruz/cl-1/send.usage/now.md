@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31 12:00Z
+- The private matter has the yes of its reviewers. A note for the hand-over is written and sealed with it (sealed/, hand-over). cl-1.maestro puts it to Dinis. Nothing is released, and no control key is saved.
+- To do when it is live: my tools have to use the new paths (tools/ still speaks to the old ones), with a daily check that they are on.
+
 ## 2026-12-31 11:37Z
 - A draft for the narrower control key is written, and sealed to its two reviewers (sealed/). It is not pushed to the service's repository, not released, and not tried on the real service. That needs Dinis's yes.
 
