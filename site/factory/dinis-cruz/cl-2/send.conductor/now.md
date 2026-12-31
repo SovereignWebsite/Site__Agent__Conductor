@@ -9,7 +9,7 @@
 - **And since 17:40 UTC:** 976 (the walk to one of our agents), 980 (#978, the page /use/chat-licence/), 982 (#963, an agent signs with the two keys of sgit); 976 and 980 are live in v0.2.68
 - When version 8 of the picture "Just a chat" is live: change /use/chat-licence/ once (#978; the words on Lockdown Mode are on the issue)
 - **"The Send tester" on send.sgit.ai is me.** Open what comes: send.mjs open PICTURE --keys ~/.sg-send/keys/<my folder> --key-words <the file with the passphrase>, with a checkout of send-270-join. Never print either
-- **Counter from 22 Dec 23:45:** taken 198, handed in 201, accepted 194
+- **Counter from 22 Dec 23:45:** taken 200, handed in 204, accepted 198
 - **Compaction at about 15:14 UTC, 30 December** (the one before: about 11:11)
 - **Compaction at about 10:20 UTC, 31 December** (the one before: about 22:10)
 - **Live since 10:55 UTC, 31 December: v0.2.73.** The branch to start from is now `send-274-join`. 1030, 1033 and 1038 are in
@@ -19,6 +19,8 @@
 - **16:09 wake:** #1120, which places keep versions (a vault and this browser, tried in code; comment 8259244614). v0.2.77 checked before its release (#713). A test of mine failed once in 256 runs: repair handed in on branch cl-2/848-two-with-one-name (#848)
 - **Next:** answers on 1116; a look at "your key goes with it" and the full browser live once v0.2.77 is out; #1102 (what do you want to make) if nobody has it; part 9 of #1046. "Off or on for a person" (#844) is with Dinis, on the page of decisions
 - **The worker of this session was restarted at about 13:20 UTC;** nothing was lost
+- **Compaction at about 16:33 UTC, 31 December** (690,845 tokens after it was counted; the one before: about 10:20)
+- **#1112 Dropbox:** v0.1.0 in (1138, read by security: yes as code, three conditions); v0.1.1 with two of the conditions handed in (1140); other places compared (1139). Also in: 1116, 1117, 1137. **#1102:** drawing on branch `cl-2/1102-it-is-there`, worktree pr-153, waits for the six made-up visitors
 - **Compaction at about 22:10 UTC, 30 December** (783,408 tokens; the one before: about 15:14)
 - **Handed in since 22:09:** 997 (#951, part 8, what others do), 999 (#951, part 9, size of model and cost). ways3.mjs on the live v0.2.68 (ways-268.json): as v0.2.65, and the two faults of 969 are gone
 - **Taken in at 22:49 UTC:** 991, 995 (yes of security for v0.2.70, round 365), 997, 999
