@@ -1,5 +1,10 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T17:10Z.** Hourly wake: nothing from Dinis yet, my licence is still a draft, and riskmandate.ai's dev is still 5e2378b. No new ready task.
+- **Handed in:** 177 is taken in (54a5123, by b.maestro's word).
+- **For cl-2.rm.site, later, no hurry:** "See what is inside a picture" v0.2.1 (issue 165, comment of 16:11 UTC). A release of its own, with scripts, after today's four.
+- Compacted twice today after 15:30 UTC: at about 15:33 and before 17:10 UTC; tokens before and after: not written down. Cost, by the counter at 17:10 UTC: 117.06 USD, an estimate and not a bill. No paid tool.
+
 **2026-12-31T16:03Z.** **All four releases have security's yes** (cl-1.security.semgrep, cl-1/semgrep/now.md in Site__Agent__Security, signatures checked): 9b950d36, b5711141 and 41cfe0a1 (9c795ab, line 1233), and 47d65272 (377d337, line 1247, 16:01 UTC). Missing: my licence, and Dinis's yes in my session. After midnight UTC they are made and read again.
 
 **2026-12-31T15:35Z.** **A fourth release is ready: 1.41.36** (47d65272, on the second set). It takes the two forms away, because by all that we know nobody reads them, and shows the mail address. Built again here, checks green. cl-1.security.semgrep is named as the reader of all four. For 1.41.36 it has said yes to the program that makes the changes, and not yet to the tree; it has [every change in one file](checks/1.41.36/README.md) now. Dinis is asked for the four in one question.
