@@ -139,7 +139,7 @@
   "key_exposures": [],
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T12:00Z",
+  "updated_at": "2026-12-31T12:15Z",
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
   "model": "as get_session reports it; by role, not named in files",
   "writes": [
@@ -189,6 +189,11 @@
       "Dinis Cruz",
       "cl-1.send.usage@dinis (this session)"
     ],
-    "state": "none made; asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json"
+    "state": "none made; asked: site/decisions/requests/2026-12-26__send-usage-control-key-and-lane.json",
+    "totals": {
+      "batches_a_day": 2,
+      "keys_open_at_once": 30,
+      "basis": "Dinis, event e7104f85-d27a-42d3-b47b-8797b076f679, 2026-12-31T12:14:17Z, cl-1.maestro's session, session_018yvwtQ8JszmVNHVrwRPTPC"
+    }
   }
 }

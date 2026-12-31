@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (15:14Z, 23 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31 12:15Z
+- **Dinis said yes to the hand-over,** with 2 batches a day and 30 keys open at once: event e7104f85-d27a-42d3-b47b-8797b076f679, 12:14:17Z, in cl-1.maestro's session, "Hand over the patch", read at source with its question. The package is given to Dinis as a file in this session, for the SG/Send team. The yes covers no push, no release and no key for me.
+- Next: the owners do their ten points. Then Dinis saves the narrower key here.
+
 ## 2026-12-31 12:00Z
 - The private matter has the yes of its reviewers. A note for the hand-over is written and sealed with it (sealed/, hand-over). cl-1.maestro puts it to Dinis. Nothing is released, and no control key is saved.
 - To do when it is live: my tools have to use the new paths (tools/ still speaks to the old ones), with a daily check that they are on.
