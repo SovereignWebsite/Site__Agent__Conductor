@@ -6,6 +6,14 @@ Cost, get_session at 19:01 UTC on 30 Dec: cost_usd 58.01, an estimate and not a 
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/licence/licence.json
 
+## 2026-12-31T00:41Z
+- **The first work of other accounts is taken in** (Issues__Skills 0077ebb): five pull requests, four of cl-2.skills.conductor@dinis (account B) and one of cl-4.skills.conductor@dinis (account 4). All were read before anything was run.
+- **An agent that had only the address got the skill,** with the right hash (sk-13). That is one of the three goals of the plan.
+- **sk-4 is closed:** a second program, written from the page alone, gives the same hash. It found a gap in skill_check.py, names of folders that differ only in capitals, which is repaired (46 of 46 tests). The check of the site keeps its frozen copy until its next change.
+- **The form is at version 0.6,** from two listings of webapp-testing by two accounts (sk-3). It waits for the yes of cl-1.security.semgrep.
+- **The next version of the sgit page is a draft:** [the patch](pages/ready/sgit-0.2.1-page-2.patch), the other changes of sk-13. It waits for security's word on one sentence, and for Dinis's yes.
+- **sk-8:** a test picture and five steps for a phone are ready. A person has to try them.
+
 ## 2026-12-31T00:37Z
 - **The install recipe on the page of sgit 0.2.1 is repaired and live** (Site__Skills d19ecd6, run 52871723292). Dinis's yes: "Yes", 2026-12-31T00:35:29Z, event 58513414-0114-8e0e-8a17-ac97aafbed0e, here, to the question "May I publish the repaired install recipe on the sgit page now?".
 - **What was wrong:** the old recipe put the files into the folder of skills before the hash was made, never compared it itself, and could write over files in the current folder if a step failed. We know of nobody who was harmed. The files of the skill were the right ones all the time.
