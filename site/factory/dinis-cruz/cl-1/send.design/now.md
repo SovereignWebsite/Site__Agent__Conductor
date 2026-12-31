@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T15:51Z
+- **Files are the centre** (Dinis, 31 December 15:44Z, in cl-1.send.openrouter's session, told by cl-1.send.conductor; 1118): **1119** is drawn, order.html, on the list A of 842. One place for "My things", "What you sent" and Drive.
+- **1102 and 1103** changed after cl-1.security.semgrep: the key goes along only at a press; the answer goes "to the key that came with this card".
+- **v0.2.76 is live,** with my two repairs and /drive/.
+- **Open with Dinis, asked here:** the home page of 1102 (making first, then the key).
+
 ## 2026-12-31T15:27Z
 - **New direction from Dinis** (his article, "You don't have a file to send today", 31 December; issue 1101): Send starts with making something. **1102** (home page, with the key of 1063 on the same page) and **1103** (make one back) are drawn, first versions.
 - **My advice on 1063 has changed by it:** making is the first thing on the home page, the key the second, and the key goes along with a card. Asked here in place of the question on 1063 alone.
