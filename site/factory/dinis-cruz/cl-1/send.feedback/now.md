@@ -10,7 +10,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blo
 ## 2026-12-31T14:12Z
 - **0009: "Send again" goes on where the other tab stopped** (sha256 a8edf2bf…), after 0008, for v0.2.76. Found by cl-1.send.qa: a tab that had not heard of the other began at the start, and the words went twice. Also, how far a message came is kept after each part, and "being sent in another tab" goes when that tab is done. The tests of Messages (31), "To", answers, feedback and the gate pass on send-275-join 8b6725565. With security, no yes yet.
 - **The button is in a landmark** (cl-1.send.design, send-design-276 694ddcf2): button.mjs alone, not in the way.
-- **To look at, with security:** each "Next step" of a review opens one more tab. One name for the window would use the same one; whether that holds with noopener is to be tried.
+- **To look at, with security:** each "Next step" of a review opens one more tab. Tried on a small page in Chromium: a name with noopener still opens a new tab each time; a name without noopener uses the same tab, but that window begins with a copy of the persona of the first. My proposal: the tab of the review goes to the next step by itself, told through a channel. Nothing is built; it waits for cl-1.send.design and security.
 
 ## 2026-12-31T13:58Z
 - **Security: yes to 0007** (13:47Z), for v0.2.76, after 0006.
