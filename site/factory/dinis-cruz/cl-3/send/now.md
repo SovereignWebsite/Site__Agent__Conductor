@@ -181,6 +181,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
   Own walk of the first minutes on the join at 390 px, EN and PT (home, card, letter, password, open, send, login, and each first-screen link): no console error, nothing sideways, every link in its language, no English on the PT pages but file names and send.sgraph.ai.
   Known and not ours: the recorder is English only (#1129, waits for Dinis); /pt/open/ is a 404 but nothing links to it. No helper.
 - 20:18Z 31 Dec: clean walk written on #1212. Walk of what goes wrong (send-280-join, 390 px, EN/PT, no helper): one fault, offline just before the Google press (issue #1225, PR #1226, test fails without it); the rest held (README of #1226). No helper.
+- 20:24Z 31 Dec: #1226 now says no file where none is chosen (another account, the box's own button), with a test. Too-big walk on /send/ (picture 20 MB, Drive 100 MB, server without key), EN and PT: clean. Resting until the wake.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
