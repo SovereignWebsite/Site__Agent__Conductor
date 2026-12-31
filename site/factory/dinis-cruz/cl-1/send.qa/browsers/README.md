@@ -16,6 +16,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **first.mjs** makes the first day of each again. **does.mjs** has the presses.
 - **renewed.mjs** is for after a release: first the pages that stood open, then what was kept.
 - **old-tabs.mjs** asks if a tab from before a release writes over what a new one wrote. For twins.
+- **letter.mjs** lets anna and finn swap keys, and write to each other.
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 

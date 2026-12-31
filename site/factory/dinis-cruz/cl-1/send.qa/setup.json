@@ -113,7 +113,8 @@
   "updated_at": "2026-12-31T11:46Z",
   "reviews": {
     "security_accountant": "Site__Agent__Maestro 1016627c: conditions QA1 to QA5, A1 to A3, in role.md",
-    "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked"
+    "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked",
+    "jml": "pass at ddb6243 (Site__Agent__JML 12fccaa)"
   },
   "secrets_incidents": [
     {
