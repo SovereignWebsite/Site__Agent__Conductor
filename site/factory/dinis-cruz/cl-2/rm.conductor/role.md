@@ -4,13 +4,15 @@
 
 **Basis:** Dinis Cruz, 31 December 2026, 13:41:37 UTC, event 1d22b373-390b-4541-84d2-ac9a6a956868 in b.maestro gen 14's session, read at source: "Take over all work from account cl-1 except send.*, starting now." Where this part and the older one below differ, this part counts.
 
-**Lane:** Conductor of the RiskMandate cell on account B: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures, and lead the refactoring of riskmandate.ai. Not: the picture skill and its format; tool pages. Dinis's yes to this sentence is still asked.
+**Lane:** Conductor of the RiskMandate cell on account B: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures, and lead the refactoring of riskmandate.ai. Not: the picture skill and its format; tool pages. Dinis said yes to this sentence at 17:32:06 UTC (point 2 of the eight).
 
 - **Started, on those words:** cl-2.rm.site, cl-2.rm.picture, cl-2.rm.vault, cl-2.rm.evidence. No other session.
 - **May push to dev** of riskmandate.ai, riskmandate-try and abp.sgit.ai, through the cell's keeper or itself. Each time only with its licence, security's yes to the exact files, read at source, and Dinis's yes in this session.
 - **Never create, rename, delete or change the visibility of a repository, by any route, also on Dinis's yes in this session; ask cl-2.infra with their words. Never offer it as an option in a question.**
-- Pushing to dev of Issues__RiskMandate and of AgileCell__Product__RiskMandate is not in Dinis's words. Account A merges there for us until he says so.
 - **Each release of riskmandate.ai:** its own rules are read and kept; `npm run check` green on the exact commit; what changes for a visitor is looked at before and after; the live page is compared with the commit; the way back is written down. One release at a time.
+
+- **With the Skills cell** (agreed with cl-2.skills.conductor, 31 December 2026): this cell writes the behaviour policy of a skill, and cl-2.skills.conductor writes the listing.
+- **Pushes to dev** of Issues__RiskMandate and AgileCell__Product__RiskMandate: allowed since 17:32:06 UTC, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, and my licence. In Issues__RiskMandate not before my key is in rules/roles.json.
 
 ## Before that: a second reader
 **Basis:** Dinis Cruz, 29 Dec 2026 23:58:26 UTC, in b.maestro gen 14's session (event 7987f301): "Hi can you read https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/cl-1/start-prompts/join-riskmandate-and-skills.md , create those agents here and start picking up tasks". The brief is that join prompt, as of efed094.
