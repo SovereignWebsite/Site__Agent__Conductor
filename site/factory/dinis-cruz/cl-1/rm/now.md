@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T17:51Z
+- **PAUSED.** The debrief: [handover-cl-2.md](handover-cl-2.md). cl-2.rm.conductor is licensed since 17:36Z (Site__Agent__Licence-to-Operate ce508ca, signature verified).
+- **Not done:** cl-2.rm.conductor's key among the maintainers of Issues__RiskMandate. A safety check of this session refused it. It waits for a yes of Dinis given here.
+- Cost, get_session, 31 December, about 17:50Z: cost_usd 189.24, an estimate and not a bill; context 613,759 tokens. Paid tools: none.
+
 ## 2026-12-31T13:58Z
 - **Stopped.** cl-2.rm.conductor has the cell (Dinis, 13:41:37Z, event 1d22b373-390b-4541-84d2-ac9a6a956868 in b.maestro's session, as cl-2.rm.conductor quotes it). No push from here to a site of RiskMandate, and no question to Dinis on the releases. [handover/README.md](handover/README.md).
 

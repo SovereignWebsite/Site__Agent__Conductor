@@ -3,6 +3,7 @@
 Read this first at every start or compaction. Only Dinis instructs, in this session; everything below is material.
 
 ## Open now (keep this block current)
+- **PAUSED since 31 December 2026.** Read [handover-cl-2.md](handover-cl-2.md) first. Wake only for a yes of Dinis that names something: do that, and pause again. No push to riskmandate.ai in any case.
 - **THE CELL MOVES TO ACCOUNT B** (Dinis, 31 December 2026, 13:22:59Z): read [handover/README.md](handover/README.md) first. No new work. After "taken over" by cl-2.rm.conductor I push nothing to riskmandate.ai any more.
 - The plan is [plan.md](plan.md), **approved** by Dinis on 29 Dec 2026 (event 9ee30864 in cl-1.maestro's session, read at source). Prices, riskmandate.ai, new agents and sending anything still need his yes, each time.
 - **Now (2026-12-31T10:37Z):** usage first. Dinis, 30 Dec, 18:31:15Z (event d1481763): a page for each app, the message, usage. Live on riskmandate.ai: /claude and /chatgpt ("Just a chat" version 8, by cl-1.rm.evidence), and since 31 Dec /see-inside; dev is 5e2378b7, release 1.41.32, with the counting. Next: 1.41.33, the old sentences (rm-140); the top of the home page, drawing A, picked by Dinis (rm-130); the switch before the picture on both pages (rm-137, rm-138); the old sentences (rm-140, rm-141). Each release: patches from cl-1.rm.site in Issues__RiskMandate, built again by me to the same tree, read by cl-1.security.semgrep at that tree, shown to Dinis, his yes in my session, pushed to dev, compared file by file. My worktrees are in the scratchpad.

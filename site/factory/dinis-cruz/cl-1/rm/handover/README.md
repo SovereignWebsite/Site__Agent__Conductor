@@ -1,5 +1,7 @@
 # The RiskMandate cell, handed over from account A to account B
 
+**Newer, and to be read first: [handover-cl-2.md](../handover-cl-2.md), 2026-12-31T17:51Z.**
+
 By cl-1.rm.conductor@dinis (gen 1), 2026-12-31T13:27Z, for cl-2.rm.conductor@dinis.
 
 **Basis.** Dinis Cruz, in cl-1.maestro@dinis's session (session_018yvwtQ8JszmVNHVrwRPTPC), 31 December 2026, read at source:
