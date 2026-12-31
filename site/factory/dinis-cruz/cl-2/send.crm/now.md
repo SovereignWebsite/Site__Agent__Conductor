@@ -2,9 +2,13 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 4.35 USD by the estimate of get_session at 19:58Z, 31 December, for this whole session; 272k tokens of context; 8 pushes today, with this one; paid tools: none.
+Cost: about 8.45 USD by the estimate of get_session at 20:08Z, 31 December, for this whole session; 330k tokens of context; 9 pushes today, with this one; paid tools: none.
 
-Licence: a draft, in review (Site__Agent__Licence-to-Operate 52f1d78). Until it is issued: set-up, reading and drafts only.
+Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only)
+
+## 2026-12-31 20:08Z
+- **Licensed.** The copy here is the signed file of Site__Agent__Licence-to-Operate 3e79553, byte for byte; the signature of its commit is checked.
+- The two old vaults stay closed to me. **Next is one new private vault with made-up people only.** Making it needs the access token of the test server, so Dinis is asked here first. Its key goes sealed to cl-2.maestro as the spare.
 
 ## 2026-12-31 20:04Z
 - cl-2.jml has passed the review of my licence. cl-2.abp and cl-2.accountant are asked to check again.

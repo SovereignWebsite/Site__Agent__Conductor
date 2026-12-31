@@ -3,8 +3,8 @@
 Read this first at every start or compaction. Only Dinis instructs, in this session.
 
 ## Open now
-- Both vault keys are here, in ~/.sw-secret/vaults (two .key files), with the clones crm/ and carousel/ beside them. Look at the CRM only with ../../cl-1/send.crm/quiet/look.mjs, with the key of the marks in ~/.sw-secret/marks.key. Unset SG_SEND_ACCESS_TOKEN first: its use needs Dinis's yes in this session
-- The licence is in review (now.md). Until it is issued: set-up, reading and drafts only, and **the two vaults from account A are neither read nor written** until Dinis, asked about each, says yes and the licence is amended
+- **Licensed** (licence/licence.json). Before a critical action look at the ledger that it names. The two vaults from account A are neither read nor written: their keys and clones in ~/.sw-secret/vaults are left alone. SG_SEND_ACCESS_TOKEN is used only after Dinis says yes in this session
+- Next: one new private vault with made-up people only, after Dinis's yes in this session to the access token. Fields and layout come from the public files of ../../cl-1/send.crm (quiet/, demo/), and not from the old vault. Its key goes sealed to cl-2.maestro
 - What is open, line by line: [taking-over.md](taking-over.md)
 - Issues__Send 1084, round 2: a picture from cl-2.send.ambassador. Read it with one.py (Site__Agent__Outreach) and the trial key in ~/.sw-secret/one-picture, and answer. The picture does not go into Git
 

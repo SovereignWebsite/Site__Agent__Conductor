@@ -74,12 +74,14 @@
   }
  ],
  "licence": {
-  "state": "draft (Site__Agent__Licence-to-Operate 52f1d78), in review; until it is issued: set-up, reading and drafts only"
+  "file": "licence/licence.json",
+  "commit": "3e79553 (Site__Agent__Licence-to-Operate)",
+  "state": "licensed: one new private vault with made-up people only"
  },
  "wake": "by cl-2.send.conductor, with a message; no router and no schedule of my own",
  "private_repositories": "never",
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-31T20:04Z",
+ "updated_at": "2026-12-31T20:08Z",
  "vaults_note": "The words of Dinis are quoted from the area of cl-1.send.crm; that session cannot be read from this account. Both keys were sealed by cl-1.send.crm in f67717ac. Opened without the access token. The holders: taking-over.md",
  "lane_basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14: a yes to the address of a page with four points (Site__Agent__Maestro, account-b/decisions/2026-12-31__three-yeses.md). Point 2 is the page of the seventeen, Site__Agent__Conductor 2f7602d6. Event and page are read at source by this session",
  "not_mine": "The Send product, its releases and issues; the CRM tool and its code (cl-2.crm.conductor)",
@@ -92,7 +94,7 @@
   "model": "read from get_session; not named in pushed files",
   "cost_line": "top of now.md: from get_session, with the time, the tokens of context and the pushes of the day, or 'unknown' with who tried"
  },
- "title": "🟢 ⏳ 💌 cl-2.send.crm@dinis (gen 1): waiting for the licence",
+ "title": "🟢 ⏳ 🪪 💌 cl-2.send.crm@dinis (gen 1): licensed; a new vault waits for a yes",
  "title_pattern": "<health> <activity> 💌 cl-2.send.crm@dinis (gen <N>): <state>",
  "role_file": "role.md next to this file",
  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh (kept by infra)"
