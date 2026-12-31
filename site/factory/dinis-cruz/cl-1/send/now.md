@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 16:44Z
+- **Wake of 16:42Z.** Taken in: 1130, 1132 to 1138; 1131 waits, its maker works on it until about 16:55Z. Dropbox v0.1.0 by cl-2 (1138): a module, a page, a pretend Dropbox; with security, nobody signs in with a real account yet. Who builds: 1128 cl-1.send.tools (about 17:30Z), 1127 cl-3 (after v0.2.78), 1119 and 1103 cl-1.send.design.
+- **send-278-join 4d9ff027 pushed** (work/r81; one more commit here: cl-2's test). In: send-277-whole, 0091, 0092, QA 0023, billing 0003 to 0007 (off). Ready and fitting: feedback 0014 (d2abd030, yes of security, QA to come), send-278-take 72026a33 (both to come), dev-ops 0086 (security to come). To come: the home page (send-design-278-key eacaa991, with 0022 and 1128), cl-1.send.persona's and cl-1.send.dev's branches.
+- **Open for Dinis:** billing on for everybody at 1p a page and 0.1p a press (0008 to 0010 wait for it; without an answer v0.2.78 goes with billing off); the key at the first visit (without an answer: after a press on "Keep it").
+- **To ask later, one at a time:** the repositories for Dropbox, Pollinations and Hugging Face (cl-1.infra wants each named in the question), the app at Dropbox.
+- They know: a second site of ours, openrouter.platform.sovereignweb.site, may hand files to /take/ from v0.2.78.
+
 ## 2026-12-31 16:21Z
 - **v0.2.77 is live since about 16:20Z:** dev 9b567953 (the same files as 44371283), full run 52995715604, deploy 52998044754, security round 376, yes of cl-1.send.qa. The yes of Dinis: 16:03:34Z, event 96777d7a-17c8-8d81-859f-1640d1fc0d99, for v0.2.77, v0.2.78 (the new home page, billing on for everybody, real payments closed) and the two vaults.
 - **send-278-join 12469fa4** (work/r81), with send-277-whole. The standing note names it. To come: the home page (send-design-278-key 8a2a73fe; stopped by the back button, the letter tile and the order on a phone), billing 0003 to 0007, cl-1.send.persona (cl-2's 1078, 1079, 1090; 0014 the line of the first visit), cl-1.send.dev (1068, 1069, 1061, /check/, #522 step 5), dev-ops 0091 and 0086, send-276-agent-keys.
