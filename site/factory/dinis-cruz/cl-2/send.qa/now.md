@@ -1,8 +1,13 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 9 to this home with this one, and my two branches of Issues__Send.
+Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 10 to this home with this one, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T23:38Z
+- **Yes to the closed set for v0.2.83,** tree `e21bea4a`: [on 1269](https://github.com/SovereignWebsite/Issues__Send/pull/1269#issuecomment-8268164991). Three small things for later; two older faults in a full browser can wait
+- **New walks:** kept, gone
+- **Next:** when I am woken: the look after v0.2.80 is live, then the last commit of v0.2.82, then that of v0.2.83. 1252 and 1256 again when they are repaired
 
 ## 2026-12-31T23:32Z
 - **Three hand-ins for v0.2.84, walked.** 1258: [yes to both](https://github.com/SovereignWebsite/Issues__Send/pull/1258#issuecomment-8267880493). 1252, Your files: [yes, one thing to repair first](https://github.com/SovereignWebsite/Issues__Send/pull/1252#issuecomment-8267910674) (with a persona, the open list does not see what another tab sent). 1256, a vault key for one person: [not yet, for one line](https://github.com/SovereignWebsite/Issues__Send/pull/1256#issuecomment-8268021276) (a Portuguese sentence that stays English)
