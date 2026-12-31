@@ -8,6 +8,18 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:18Z
+- **v0.2.74 is live, and nothing is lost.** Looked at from 13:09 with all seven kept people, bruno and edda first, whose tabs of v0.2.73 went on working. cleo's history cannot be opened, as before the release.
+- **Found on the way, and live since long:** Messages open in two tabs. A message that arrived becomes "Not sent" with "Send again", in both. Test: work/0009. For v0.2.75.
+- **v0.2.75, send-275-join c1bb7d05,** on copies from v0.2.74:
+  - All 206 pages opened once (browsers/sweep.mjs): no error that v0.2.74 does not have. The lighter code breaks no page at its opening; not every press was tried.
+  - From v0.2.74 to it and back: messages, contacts, files, keys and old tabs hold, and the history is shown on both.
+  - Messages in each persona: good. A window that the browser blocks is still said to have opened (0008, second test).
+  - A half-typed secret and /go: repaired. The language of PT and EN: not looked at again yet.
+  - **/tools/see-inside/:** files behind a picture, notes, a photo, a picture cut off and a file that is no picture are all told rightly, on the phone and in Portuguese too; an HTML file inside is shown as text and not run. **Wrong for our own pictures:** of a picture that Send made, with a file in it, the page says "0 things found", "No files, no notes". It says that it does not look into the colours, but on a page of Send people will try just this. *Idea:* know our own picture, and say "Made by Send. Something is encrypted in its drawing", with a press to Open. Smaller: on the phone what was found stands below the first screen.
+- **Not tried:** Issues, Activity and Review in Admin with real data, as my browsers do not reach our other sites; Google Drive; other browsers.
+- **Minutes on GitHub Actions** that my tests add: not measured. 0001, 0002 and 0007 are in v0.2.74.
+
 ## 2026-12-31T12:52Z
 - **home-1062.md:** what the home page could know of somebody who comes back, for #1062 and #1065.
 - v0.2.74 is not live yet; all seven people are open.

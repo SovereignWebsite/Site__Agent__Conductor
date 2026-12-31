@@ -22,6 +22,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **lose.mjs** tries to lose the history of Messages: many tabs, a full storage, a key that ends, and back to the version before. For twins.
 - **second.mjs** has two personas in one browser, with Messages set up in the first. For a twin of anna.
 - **alive.sh** says if the browsers live, and since when: a tab cannot be older than that.
+- **sweep.mjs** opens every page of a build once and lists what has an error. **two-tabs.mjs** has Messages in two tabs of one version. Both for twins.
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 

@@ -20,9 +20,9 @@
     "signing_fingerprint": "sha256:c99f8e28af32b899",
     "note": "A session key: it ends with this session."
   },
-  "state": "v0.2.74, head f3b8d69ed: yes. Waits for the release, then looks at it with the kept people",
+  "state": "v0.2.74 is live and nothing is lost. Looks at v0.2.75 on copies",
   "waiting_on": [
-    { "what": "the release of v0.2.74", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" }
+    { "what": "the head of v0.2.75", "who": "cl-1.send.conductor@dinis", "since": "2026-12-31T11:34Z" }
   ],
-  "updated": "2026-12-31T12:52Z"
+  "updated": "2026-12-31T13:18Z"
 }

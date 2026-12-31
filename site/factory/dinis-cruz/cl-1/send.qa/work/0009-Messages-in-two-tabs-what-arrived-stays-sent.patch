@@ -1,0 +1,18 @@
+diff --git a/tests/test_feedback_page.mjs b/tests/test_feedback_page.mjs
+index 6a45165cd2..a93cbf5bb8 100644
+--- a/tests/test_feedback_page.mjs
++++ b/tests/test_feedback_page.mjs
+@@ -194,6 +194,13 @@ describe('feedback on a device: the picture, the page, the button and the lane',
+         await setUp(page); await page.evaluate(async () => { const { start, current, rename } = await import('/assets/app/accounts.mjs'); rename(current().id, 'Quince'); start('tab', { name: 'Sorb' }) }); await go(page, '/feedback/'); const came = v.context.waitForEvent('page'); await page.locator('button:text("Open Messages as Quince")').click(); const w = await came; await w.waitForSelector('#fb-text', { timeout: WAIT })
+         assert.equal(await page.evaluate(async () => (await import('/assets/app/accounts.mjs')).current().ends), 'tab', 'it is still there'); assert.deepEqual(v.faults, [])
+     })
++    test('Messages open in two tabs: a message that arrived is shown as sent in both, also after the other tab has written something of its own and both are loaded again (cl-1.send.qa, 31 December 2026)', async () => {
++        const v = await visitor({ viewport: { width: 1100, height: 800 } }), { page } = v; let posted = 0; await v.context.route(LANE, async r => { posted++; await new Promise(ok => setTimeout(ok, 400)); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) }); await setUp(page)
++        const open = async p => { await go(p, '/feedback/'); await p.waitForSelector('#fb-text', { timeout: WAIT }) }, state = p => p.locator('.fb-message', { hasText: 'Damson, in two tabs' }).getAttribute('data-state'), two = await v.context.newPage(); await open(two)
++        await page.fill('#fb-text', 'Damson, in two tabs'); await page.click('#fb-send'); await two.locator('.fb-message', { hasText: 'Damson, in two tabs' }).waitFor({ timeout: WAIT }); await page.waitForSelector('[data-state=server]', { timeout: WAIT }); await two.waitForTimeout(800); assert.equal(await state(two), 'server', 'the tab that looks on says that it arrived')
++        await two.fill('#fb-text', 'A draft'); await two.waitForTimeout(700); assert.equal(await state(page), 'server', 'what the other tab writes does not take it back'); await page.waitForTimeout(300)
++        for (const p of [two, page]) { await open(p); assert.equal(await state(p), 'server', 'also after a load: nobody is asked to send it a second time') } assert.equal(posted, 1); assert.deepEqual(v.faults, []); await v.context.close()
++    })
+     test('Messages stays open from page to page and in a new tab, with its width, its words and its pictures; a small picture opens large (issue 848)', async () => {
+         const v = await visitor({ viewport: { width: 1400, height: 800 } }), { page } = v, posted = []; await v.context.route(LANE, async r => { posted.push(JSON.parse(r.request().postData())); await r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{"ok":true}' }) })
+         await go(page, '/secret/'); await page.locator('input[type=file]').first().setInputFiles({ name: 'setup.png', mimeType: 'image/png', buffer: picture }); await page.click('#to-feedback', { timeout: WAIT }); await page.waitForSelector('#fb-yes', { timeout: WAIT }); await page.click('#fb-yes'); await page.waitForSelector('#fb-text', { timeout: WAIT })
