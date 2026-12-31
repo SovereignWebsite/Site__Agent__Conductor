@@ -95,7 +95,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "draft at 64f3eb9; open: the review of the accountant and the signature of cl-1.maestro"
+    "state": "draft at 8afd878; open: the review of the accountant and the signature of cl-1.maestro"
   },
   "wake": "on messages and on the word of Dinis. Planned, and not made yet: one scheduled task each hour, and send_later each ten minutes while Dinis is active; both start when this agent may look into the lane",
   "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
