@@ -2,7 +2,7 @@
 import { stage, file, taken, faults, check } from './stage.mjs'
 const N=process.argv[2], one=s=>(s??'').replace(/\s+/g,' '), W=+process.argv[3], H=+process.argv[4]
 const s=await stage({www:N,phone:true,lang:'pt-PT'}),p=s.page; await p.setViewportSize({width:W,height:H})
-const over=()=>p.evaluate(()=>document.documentElement.scrollWidth-innerWidth), st=q=>p.locator(q).evaluate(b=>({off:b.disabled,quiet:b.classList.contains('secondary'),w:Math.round(b.getBoundingClientRect().width)}))
+const over=()=>p.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth), st=q=>p.locator(q).evaluate(b=>({off:b.disabled,quiet:b.classList.contains('secondary'),w:Math.round(b.getBoundingClientRect().width)}))
 await s.go('/pt/'); await p.waitForTimeout(3000); await s.shot(`home-${W}`); console.log(W,'wider than the screen',await over())
 await p.setInputFiles('#file',file('ferias.txt','inventado','text/plain')); await p.waitForTimeout(1500); await p.locator('label:has(input[name=via][value=picture])').tap(); await p.waitForSelector('#choose-pair:visible'); await p.waitForTimeout(400); await s.shot(`pair-1-${W}`); await p.locator('#choose-pair').tap(); await p.waitForTimeout(500); console.log(W,'chosen',await p.locator('input[name=who][value=pair]').isChecked(),'wider',await over(),'| goes',one(await p.innerText('#goes')).slice(0,160)); await s.shot(`pair-2-${W}`)
 await p.locator('#go').tap(); await p.waitForSelector('#save-pair-key',{state:'attached'}); await p.waitForTimeout(1500); await s.shot(`pair-3-${W}`,p,true); console.log(W,'at first: save',JSON.stringify(await st('#give-save')),'key',JSON.stringify(await st('#save-pair-key')),'sent',JSON.stringify(await st('#i-sent-it')),'wider',await over())

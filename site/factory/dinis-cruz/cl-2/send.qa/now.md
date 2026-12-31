@@ -1,8 +1,16 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 9.85 USD, 222915 tokens of context (get_session, 21:17 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 8 to this home with this one, and my two branches of Issues__Send.
+Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes today: 9 to this home with this one, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2026-12-31T23:32Z
+- **Three hand-ins for v0.2.84, walked.** 1258: [yes to both](https://github.com/SovereignWebsite/Issues__Send/pull/1258#issuecomment-8267880493). 1252, Your files: [yes, one thing to repair first](https://github.com/SovereignWebsite/Issues__Send/pull/1252#issuecomment-8267910674) (with a persona, the open list does not see what another tab sent). 1256, a vault key for one person: [not yet, for one line](https://github.com/SovereignWebsite/Issues__Send/pull/1256#issuecomment-8268021276) (a Portuguese sentence that stays English)
+- **Put right, in my own tools:** the check "nothing is wider than the phone" always said yes, because it compared with a number that grows with the page. sweep, home, pair, pictures and full-messages had it. With the right one I walked again: every page of 848220a7 and of 1252 at 320 wide (none too wide when it opens), pair, the message with a key, Messages in a full browser in Portuguese, 1258, 1252, 1256. One page is too wide, and older: /vaults/ with a vault open (on 1256)
+- **The machine started again at 23:10 UTC.** The seven people have their profiles, their tabs are new since 23:11
+- **A compaction** of my session, between 23:17 and 23:21 UTC; 240299 tokens before it
+- **New walks:** files, vault, wide
+- **Next:** v0.2.83, the closed set (Issues__Send 1269)
 
 ## 2026-12-31T21:37Z
 - **Yes to 1239** (Messages in a full browser, for v0.2.83): [on #848](https://github.com/SovereignWebsite/Issues__Send/issues/848#issuecomment-8265887075), with two older faults that can wait: a forgotten message can come back, and a persona cannot be deleted in a browser that is full to the last letter

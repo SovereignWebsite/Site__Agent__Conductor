@@ -1,0 +1,4 @@
+/* wide.mjs: every page of a build on a phone 320 wide: which are wider than the screen? node wide.mjs <www> */
+import { readdirSync } from 'node:fs'; import { stage } from './stage.mjs'
+const www=process.argv[2], all=readdirSync(www,{recursive:true}).filter(f=>/(^|\/)index\.html$/.test(f)&&!/^(r|api)\//.test(f)).map(f=>'/'+f.replace(/index\.html$/,'')).sort(); let n=0
+await Promise.all([0,1,2,3].map(async i=>{ const s=await stage({www,phone:true}),p=s.page; await p.setViewportSize({width:320,height:568}); for(const at of all.filter((_,k)=>k%4===i)){ await s.go(at).catch(()=>{}); await p.waitForTimeout(300); const w=await p.evaluate(()=>[document.documentElement.scrollWidth,document.documentElement.clientWidth]).catch(()=>[0,0]); n++; if(w[0]>w[1]+1) console.log(at,w.join(' of ')) } await s.end() })); console.log(n,'pages'); process.exit(0)

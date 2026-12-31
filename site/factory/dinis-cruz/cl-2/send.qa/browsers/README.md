@@ -40,7 +40,11 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
   - **first-line.mjs** `<www before> <www new> en|pt`: the line of the first visit, its two answers, and over a release
   - **no-room.mjs** `<www> [pt]`: a file is sent in a browser with no room left
   - **full-messages.mjs** `<www before> <www new> first|forget|delete|oldtab|back|short|pt`: Messages in a browser with no room left, beside other tabs
+  - **files.mjs** `<www before> <www new> en|pt 390x664`: Your files, by keyboard, beside another tab
+  - **vault.mjs** `<www> en|pt 390x664 [else | <www before>]`: a vault key for one person, from the first tick to the new window
+  - **wide.mjs** `<www>`: every page at 320 wide, as it is when it opens
   - **pair.mjs** `<www> 320 568`: a file in two pictures for two chats, on a phone in Portuguese
+- **Is a page wider than the phone?** Compare scrollWidth with `document.documentElement.clientWidth`, never with `innerWidth`: on a phone the browser widens that one with the page, and the check then always says yes. A name with an accent needs `LC_ALL=C.UTF-8`, or it is saved as "download".
 - **How old a profile is** stands in born.json in the folder of the browsers. If the container was taken away, they are new again, and I say so.
 
 **Made by hand:** the key of cleo gets its end by a line of code, because a persona asks for no such key any more.
