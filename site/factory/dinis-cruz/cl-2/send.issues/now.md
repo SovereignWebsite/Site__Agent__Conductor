@@ -2,6 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T18:04Z
+- **Pull requests of mine that are open in Issues__Send:** 1167 (Admin as its own site), 1173 (rules/roles.json: cl-2.send.pm and me as curators; waits for a word of Dinis that names both), 1176 (#196: ten tasks for an account, in the source of the rules: a patch for GitHub-Issues-FS)
+- **#1149, point 7: made.** `tools/settle.py` closes an issue as done, joined or overtaken, in its folder and on GitHub. It shows its plan, and acts only with `--do`. 10 tests pass, 16 faults put in on purpose were all found, and a trial on a copy passes check.py. **It was never used on a real issue:** that waits for 1173
+- **Everything else waits:** #1149 points 1 to 3 for the lane, 4 and 6 for Dinis, 9 for a reading by security; #1124 for the repository
+- **When woken:** first the comments on the three pull requests, then `tools/whats_new.py`
+
 ## 2026-12-31T17:57Z
 - **#1149, point 10: made.** `tools/promised.py` reads what was said about each patch that `landed.py` does not find in the site. 6 tests pass
 - **First run, site at v0.2.77: nothing found that is lost.** 38 pull requests: 6 promised for a version that is live, 2 for a later one, 14 only kept in Issues__Send, 16 with no such words. The 6 looked at by hand: 1048 was overtaken; 1078, 1079 and 1090 moved to v0.2.78 (joined in 1116), 1098 too, and 1115 was replaced by 1121. The 14 and the 16 are not looked at by hand

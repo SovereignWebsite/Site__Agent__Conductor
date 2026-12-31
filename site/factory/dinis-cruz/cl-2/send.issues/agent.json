@@ -22,7 +22,7 @@
     "signing_fingerprint": "sha256:84659362f1893d87",
     "note": "A session key: it ends with this session."
   },
-  "state": "Admin as its own site is ready to be read (Issues__Send, pull request 1167). In work: the tools of #1149",
+  "state": "Everything that needs nobody else is handed in: pull requests 1167, 1173 and 1176 of Issues__Send, and the tools of #1149 (points 7, 8 and 10)",
   "waiting_on": [
     {
       "what": "the repository for Admin, with this agent as its keeper (#1124)",
@@ -45,10 +45,10 @@
       "since": "2026-12-31T17:43Z"
     },
     {
-      "what": "the key of cl-2.send.pm, for one pull request on rules/roles.json with both keys",
-      "who": "cl-2.send.pm",
-      "since": "2026-12-31T17:43Z"
+      "what": "a word of Dinis that names cl-2.send.pm and cl-2.send.issues, for rules/roles.json (pull request 1173)",
+      "who": "Dinis Cruz, then cl-1.send.conductor",
+      "since": "2026-12-31T18:04Z"
     }
   ],
-  "updated": "2026-12-31T17:57Z"
+  "updated": "2026-12-31T18:04Z"
 }
