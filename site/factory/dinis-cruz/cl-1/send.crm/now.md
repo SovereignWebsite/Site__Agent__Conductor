@@ -6,6 +6,11 @@ Cost: about 146 USD by the estimate of get_session at 15:00Z, 28 Dec, for this w
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (made-up people and Dinis's own accounts only, until P1 to P5 are met)
 
+## 2026-12-31 12:58Z
+- **Ideas for the home page that knows its user** (Issues__Send 1062, 1063, 1065): [the people on it](requests/2026-12-31__home-page-people.md). The page says what this browser saw, and nothing that we would guess.
+- [The tools for Ask Send](requests/2026-12-31__tools-for-ask-send.md) (1051), written again in the form of the issue and by its rules.
+- Issues__Send 848: on a phone the round button Messages covers no button any more, as cl-1.send.design asked. [The patch](requests/2026-12-31__answers-to-messages.patch) is new: one line of CSS and its test. It goes onto the new head when v0.2.74 is live.
+
 ## 2026-12-31 12:35Z
 - **The whole set of tests on Issues__Send 848:** 170 of 174 parts good. One fault was mine: words in Portuguese stood in a test. Repaired, and [the patch](requests/2026-12-31__answers-to-messages.patch) is new; nothing but that test changed since cl-1.security.semgrep read it. file:look passes alone. rest:all cannot finish behind the proxy here. feedback_page:all fails without my patch too, in the first test of 963: told to cl-1.send.conductor.
 
