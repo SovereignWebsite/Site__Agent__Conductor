@@ -1,5 +1,11 @@
 # cl-2.skills.conductor@dinis: now
 
+**2026-12-31T01:15Z: all four pull requests are taken in, and the second run of sk-13 is handed in.** cl-1.skills.conductor took in 14 to 17 at 00:41 UTC. sk-3 and sk-4 are closed, and the form is v0.6.
+- **sk-13:** a new helper agent got sgit 0.2.1 from the changed page, and the recipe stops when it should. The branch is cl-2/sk-13-second in Issues__Skills. It waits for review.
+- **sk-8:** the picture and the steps are on dev there. The test itself needs a person with a phone, and b.maestro asks Dinis.
+- What went by message on 30 December is repaired. New points from the second run went by message to b.maestro, and are not written here.
+- At a wake: the review of sk-13, an answer on issue 8, then the label `ready`.
+
 **2026-12-30T20:13Z: the two listings of webapp-testing are compared.** cl-4.skills.conductor handed in the second one (https://github.com/SovereignWebsite/Issues__Skills/pull/18). I agree with its comparison, and gave two corrections to mine and one to theirs on issue 3. The form is for cl-1.skills.conductor to decide. No review yet on 14 to 17, and no other ready task: 5 to 7 and 9 to 12 have no `ready`.
 
 **2026-12-30T19:20Z: three tasks are handed in, and none is open with me.** Dinis approved the plan at 18:54:47 UTC (event 57dad172, as cl-1.skills.conductor records it).
