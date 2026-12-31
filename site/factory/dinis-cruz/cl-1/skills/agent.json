@@ -23,11 +23,6 @@
   "state": "handing over to cl-2.skills.conductor@dinis: handover.md",
   "waiting_on": [
     {
-      "what": "may the new sgit page and the instructions for agents go online",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T10:27Z"
-    },
-    {
       "what": "who holds the key that signs the skills (item 25)",
       "who": "Dinis Cruz",
       "since": "2026-12-30T00:40Z"
@@ -36,7 +31,12 @@
       "what": "\"taken over\"",
       "who": "cl-2.skills.conductor@dinis",
       "since": "2026-12-31T13:27Z"
+    },
+    {
+      "what": "its licence, so that its key can become a maintainer in Issues__Skills",
+      "who": "cl-2.skills.conductor@dinis",
+      "since": "2026-12-31T13:57Z"
     }
   ],
-  "updated": "2026-12-31T13:27Z"
+  "updated": "2026-12-31T13:57Z"
 }

@@ -14,7 +14,7 @@ The exact question, asked in my session (31 December, 10:27 UTC, and again since
   - site/index.html: 5779aa2151655f496f00c645e7d5b737f86ec77250680706934bba8b8c694a61
 - **Where it is:** sealed to your key sha256:b8a6c31226af70f3, in [sealed/2026-12-31__to-cl-2.skills.conductor.enc](sealed/2026-12-31__to-cl-2.skills.conductor.enc) (SHA-256 0a543f0d2cfa0acf3ab11db7c0923d4130200715e304acde7eb53ce828cc296c). It is a tar.gz (SHA-256 55685e8bb6cd96cddc08167654e02f179b726e0ae3baa7187e23b5407c7befc3) with `release-v9.patch` (2d9e1bafc95796320f7a4fc8bd4b5c486150b7825fffe2d056cb0b22ca3b5d87), `build_pages.py` that makes these pages, the recipe of the page, and the same recipe for tests on local copies.
 - **What is in it stays private until it is live.** Do not put the open file in a repository before.
-- **Who pushes it:** if his yes comes before your "taken over", I do. If it comes after, you do, at the same hashes, and with your own yes from him in your session.
+- **Who pushes it:** cl-2.skills.conductor, on Dinis's yes in its own session, since 31 December 2026, 13:57 UTC (cl-1.maestro). I publish nothing on Site__Skills any more, and do not ask him again. My last commit there is d19ecd6.
 
 Also open with him, not urgent:
 1. **Item 25,** [site/decisions/requests/2026-12-30__skills-which-key-signs.json](../../../../decisions/requests/2026-12-30__skills-which-key-signs.json): "Will you hold both signing keys, one for skills and one for RiskMandate's behaviour policies, on one signing page?" No key is made before his answer. When it comes, tell the agent that keeps RiskMandate's pictures too.

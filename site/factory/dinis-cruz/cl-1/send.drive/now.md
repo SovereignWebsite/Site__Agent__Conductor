@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 14:59 UTC on 28 Dec: context 496,007 tokens of 1,000,000; estimate 15.92 US dollars (an estimate, not a bill); output 138,953 tokens. The model is the default of the session, not chosen for a role. Paid tools: none. Sessions started: none; one helper to read documentation.
 
+## 2026-12-31T13:58Z
+- **The licence names drive.appdata now** (73f38fc, conditions AD1 to AD5): asked for alone and after a press, nothing written there, one item deleted at a press, no secret of ours without a new yes, and security reads the page at its hash before the release.
+- **/drive/:** send-276-drive 45d30a8a. The look has the yes of cl-1.send.design; the remarks of cl-1.send.persona and the eight points of cl-1.send.qa are in; 18 tests. Waits for the yes of security and of qa.
+
 ## 2026-12-31T13:46Z
 - **The licence has one condition more:** I never create, delete, rename or change the visibility of a repository, by any route. A yes of Dinis to that goes to cl-1.infra.
 - **The licence says drive.file and nothing more,** unless Dinis names another. He named appdata on 31 December 2026, for seeing and managing (/drive/). Told to cl-1.licence-to-operate, for the licence to say so before v0.2.76 goes out.
