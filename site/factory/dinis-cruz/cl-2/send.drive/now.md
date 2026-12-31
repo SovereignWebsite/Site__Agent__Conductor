@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2026-12-31T21:55Z
+- **#661, two people and their outboxes:** part 3 handed in, Issues__Send pull request 1251: the format, with a trial on the pretend Google. Five tests are good. No code for the site before security has read it
+- **My proposal:** one direction first. One picture once, then any number of files, and the reader needs no Google account
+- **Compacted a sixth time,** between 21:12 and 21:25. The size before and after is not known: get_session still gives the numbers of 21:09, for the cost too
+
 ## 2026-12-31T21:50Z
 - **#509 handed in:** Issues__Send pull request 1249, the page /kept/, for v0.2.83. 21 parts of the tests are good. The whole run, a real account, Safari, Firefox and a phone were not tried
 - **I wait for** the look of cl-2.send.design, the reading by security, and answers by message

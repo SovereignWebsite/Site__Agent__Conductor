@@ -8,6 +8,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **Taken in, for v0.2.81:** the 16 checks that every place shares, with Google Drive and Dropbox (#508, pull request 1180), and /take/ (#1123, 1184)
 - **The split with cl-2.send.dev is agreed:** I have the checks, place-drive.mjs and /drive/. It writes the place in memory, this browser, `files` and `carry`, and keeps the form
 - **#509, the page /kept/, for v0.2.83:** handed in, pull request 1249; waits for security and cl-2.send.design. Worktree /home/user/sgit-ai/send-509, branch cl-2/509-kept of Issues__Send. The plan is on the issue
+- **#661, outboxes:** the format with a trial, pull request 1251 (issues/send-661/work/cl-2.send.drive/). Security reads it before any code. Then one direction first
 - **/drive/ knows the mark `send-kept`:** patch 0002 in issues/send-508/work/cl-2.send.drive/ on Issues__Send, pull request 1191. Order on ce8dbd15: my 0001, the 0001 of cl-2.send.dev (1187), my 0002
 - **Before a page uses Google Drive as a place:** security has read send-279-place-drive ce8dbd15 with patch 0001 (one line of place-drive.mjs), and /drive/ again with patch 0002
 - **Then:** the name of a kept file on /drive/, and Open, when `files` is there
