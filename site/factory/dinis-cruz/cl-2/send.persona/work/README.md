@@ -29,4 +29,4 @@ Signed, for `git am -3`, in this order. www/ is in none of them: build after joi
 - **0015 and 0016, all passed:** first_persona, your_key, usage, two_tabs, browser_notes, lives_on, along, letter_page, device, swap, home, openlock, sent, letters, letters_page, letters_way, lang (all), lang_keys, lang_home, send_program, lives_drive, open_other, feedback_page, answers_back, backup_restore, identity_file, problems, obs, policy; and the gate
 - **0018:** its two tests
 - **With 0019, all passed:** first_persona (30 of 30, the whole of it), your_key, two_tabs, login, accounts, sealed_page, browser_notes; and the gate before the test was changed
-- **Still running:** places, persona, persona_keys, contacts, file, agents, google, speed
+- **Finished at 18:41Z, all passed with 0015 and 0016:** places, persona, persona_keys, contacts, file, agents, google, speed. Nothing is left running
