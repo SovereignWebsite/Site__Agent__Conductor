@@ -51,3 +51,5 @@ The rest of tests/test_feedback_page.mjs passed on 0210056e8 (13 tests), and the
 **0009** is repaired in 0005 of cl-1.send.feedback, with the test unchanged.
 
 **0011, tried here:** on that patch the first half passes and the second fails. The other tab still has "failed", writes it back with its draft, and "failed" ranks above "sending": the tab that sends loses its own message, which arrives and is shown as "Not sent". It passes with a sketch, thrown away: while a tab is sending a message itself, its own form of it stays, whatever the other tab writes. Six other tests of Messages passed with it.
+
+**0009** is in send-275-join 20ef4016, with 0005 of cl-1.send.feedback, and passes. 0003 to 0005, 0010 and 0011 are not in it.

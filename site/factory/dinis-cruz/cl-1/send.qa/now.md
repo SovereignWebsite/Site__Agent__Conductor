@@ -8,6 +8,24 @@ GitHub Actions minutes that my tests add: none measured yet. 0001 and 0002 are i
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json
 
+## 2026-12-31T13:40Z
+- **The head of v0.2.75, send-275-join 20ef4016: yes from me.** The whole round on copies that began on v0.2.74, with tools/open_tabs.py --add run first. www/ as it is in the branch.
+
+| Looked at | What came of it |
+|---|---|
+| Tabs of v0.2.74 open over the release, history, contacts, drafts, files, keys | All there, and old tabs go on working. Back to v0.2.74 and forward too |
+| Messages in two tabs | What arrived is shown as sent in both (0009) |
+| Messages in each persona | Names the one that has it, from the button, "Write to them" and "Answer" |
+| All 214 pages, with the lighter code | Each opened once: no error of our own code |
+| Cover, crop, smaller | In the saved files the covered or cropped part is gone, looked at dot by dot; no place, phone or other notes left; a turned photo too; phone and Portuguese |
+| See inside, with a picture of ours | Knows it: "This is a picture of Send. Something was encrypted into it", and leads to Open |
+| The language question, What you sent, Contacts, Vaults | As on 19cb4d9f3: good |
+| Issues with comments | Real list, made-up comments: HTML in a comment is shown as text |
+| Activity | Good with the real file |
+
+- **Known, and for later:** contacts in two tabs (0003 to 0005); Send again while the other tab writes (0011); a window that comes after 5 seconds (0010); Review that begins on a page without a panel; the user area says "Not checked" beside a list that says "Worked today", and names no vault; "Open in Vaults" on a vault that is not kept; a full storage says nothing.
+- **Not tried:** Google Drive, the model of Ask Send, browsers other than Chromium, real comments of GitHub.
+
 ## 2026-12-31T13:29Z
 - **0005 of cl-1.send.feedback** repairs Messages in two tabs. One path is left: Send again after a failure, while the other tab writes. Test: work/0011.
 - bruno and edda have tabs of v0.2.74 too since 13:27, beside those of v0.2.73.
