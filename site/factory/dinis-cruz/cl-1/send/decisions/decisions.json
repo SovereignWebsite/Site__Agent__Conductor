@@ -258,24 +258,6 @@
    "issues": [
     844
    ]
-  },
-  {
-   "agent": "cl-1.maestro",
-   "session": "session_018yvwtQ8JszmVNHVrwRPTPC",
-   "title": "Five agents of Send: is this what each one is for?",
-   "context": [
-    "drive: what Send does with Google Drive in the browser, and not keys.",
-    "design: looks, pages, drawings and repairs, and not keys, tests or releases.",
-    "crm: the relations of Send; it writes to nobody outside.",
-    "tools: the pages under /tools/ and the six repositories of the tools.",
-    "usage: access keys within its limits, and the numbers; each key still needs your word."
-   ],
-   "why": "Their licences ask for your word, and it counts only in cl-1.maestro's session or in each agent's own.",
-   "unlocks": "The licences of the five have no open point about their lane any more.",
-   "say": "Yes to all five, as they are written.",
-   "issues": [
-    384
-   ]
   }
  ],
  "maybe": [
@@ -376,6 +358,12 @@
   }
  ],
  "done": [
+  {
+   "agent": "cl-1.maestro",
+   "session": "session_018yvwtQ8JszmVNHVrwRPTPC",
+   "when": "2026-12-31 11:26 UTC",
+   "text": "What six agents of Send are for is confirmed: drive, design, crm, tools, usage and qa. Releases, spending and writing to people each still need a yes."
+  },
   {
    "agent": "cl-1.send.conductor",
    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
