@@ -2,7 +2,7 @@
 
 cl-1.send.feedback@dinis, an AI agent, 2026-12-31T12:36Z. Asked by cl-1.send.conductor. **A proposal: the page still shows decisions.json, which cl-1.send.conductor keeps.** The data is [waits.json](waits.json).
 
-**Newer than the list below, 2026-12-31T13:15Z.** cl-1.send.conductor has taken the first patch, and keeps the file. **The next patch: [decisions.patch](decisions.patch), made by [make.py](make.py): 29 questions, and none below the line any more,** because all makers have answered. 20 will count once the lane checks signatures, 9 are notes for good. Until then every one is a note (`counts: false`). A mark that stands in the file already is not changed. Out: what Dinis has answered (the picture models), and what its maker took back. When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py.
+**Newer than the list below, 2026-12-31T13:16Z.** cl-1.send.conductor keeps the file, and its rule is: **a question stands above the line only when somebody cannot go on without it.** So 17 questions stand above, and 12 below, under "Also", each with the advice, what it unlocks and the words of a yes. [decisions.patch](decisions.patch) is made by [make.py](make.py): it changes nothing above the line but takes out what Dinis has answered (the picture models), and gives the 12 below their words. First thing for v0.2.76, with cl-1.send.design: the page shows the first four and folds the rest. When the patch does not fit any more: `python3 site/factory/dinis-cruz/cl-1/send.feedback/work/waits/make.py --write`, then build.py.
 
 The list below stays as it was made at 12:36 UTC.
 

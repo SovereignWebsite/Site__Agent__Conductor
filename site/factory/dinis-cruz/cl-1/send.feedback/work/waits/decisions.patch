@@ -1,76 +1,8 @@
 diff --git a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-index b89d86e2..d0284ee3 100644
+index b89d86e2..c998be19 100644
 --- a/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
 +++ b/site/factory/dinis-cruz/cl-1/send/decisions/decisions.json
-@@ -74,6 +74,23 @@
-    "counts": false,
-    "will_count": true
-   },
-+  {
-+   "agent": "cl-1.send.drive",
-+   "title": "May the page be built that shows what is in your Google Drive?",
-+   "since": "2026-12-31",
-+   "context": [
-+    "Every file and persona that Send and our other sites keep there, with size, dates and what it is, and a look inside. No new permission. The hidden folder comes later.",
-+    "Our advice: yes."
-+   ],
-+   "why": "It shows what is in your own Drive.",
-+   "unlocks": "It is begun in the same hour.",
-+   "say": "Build the Drive viewer.",
-+   "issues": [],
-+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
-+  },
-   {
-    "agent": "cl-1.send.conductor",
-    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-@@ -95,6 +112,43 @@
-    "counts": false,
-    "will_count": true
-   },
-+  {
-+   "agent": "cl-1.send.tools",
-+   "title": "The viewer \"See what is inside a picture\", v0.2.1: may it go out?",
-+   "since": "2026-12-31",
-+   "context": [
-+    "A photo whose place stands only in its notes then gets the button to the photo tool. Security said yes.",
-+    "Our advice: yes."
-+   ],
-+   "why": "It publishes a new version of a tool.",
-+   "unlocks": "https://images.tool.sovereignweb.site/v0.2.1/",
-+   "say": "Publish viewer v0.2.1.",
-+   "issues": [],
-+   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
-+   "also": [],
-+   "counts": false,
-+   "about": "release"
-+  },
-+  {
-+   "agent": "cl-1.send.design",
-+   "title": "May the demo, skill and tool sites use the menu of Send?",
-+   "since": "2026-12-30",
-+   "context": [
-+    "With one thin line under it that says what the site is and leads to the others. A demo says above it that everything is made up.",
-+    "The drawing: https://sovereignwebsite.github.io/Issues__Send/issues/send-941/work/cl-1.send.design/bar.html",
-+    "Our advice: yes."
-+   ],
-+   "why": "It makes many sites look like one.",
-+   "unlocks": "The bar is ready since v0.2.64, and no site uses it yet.",
-+   "say": "Use the Send bar on the demo and skill sites.",
-+   "issues": [
-+    941
-+   ],
-+   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
-+  },
-   {
-    "agent": "cl-1.send.conductor",
-    "session": "session_018yvwtN5qVuGEcxh5KuyA1R",
-@@ -296,8 +350,10 @@
+@@ -296,8 +296,10 @@
    },
    {
     "agent": "cl-1.send.billing",
@@ -81,7 +13,7 @@ index b89d86e2..d0284ee3 100644
     "context": [
      "Our advice: free, and written down at £0.00, so that the list is whole and the promise holds."
     ],
-@@ -307,33 +363,15 @@
+@@ -307,33 +309,15 @@
     "issues": [
      82
     ],
@@ -117,7 +49,7 @@ index b89d86e2..d0284ee3 100644
     "context": [
      "The old addresses go on working. Our advice: yes."
     ],
-@@ -343,99 +381,183 @@
+@@ -343,15 +327,15 @@
     "issues": [
      82
     ],
@@ -127,240 +59,117 @@ index b89d86e2..d0284ee3 100644
     "will_count": true
    },
    {
--   "agent": "cl-1.send.ambassador",
--   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
+    "agent": "cl-1.send.ambassador",
++   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
+    "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
 -   "since": "2026-12-30",
-+   "agent": "cl-1.send.crm",
-+   "title": "The slides that a visitor makes: private or open at first?",
-+   "since": "2026-12-29",
++   "since": "2026-12-31",
++   "also": [],
     "context": [
--    "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
--    "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
--    "Begin with the domain, which can take up to 24 hours."
-+    "Our advice: private at first, and open with one press."
-+   ],
-+   "why": "It is what a visitor expects without reading anything.",
-+   "unlocks": "The page where a visitor makes slides with a question, after security has read the plan.",
-+   "say": "Slides are private at first.",
-+   "issues": [
-+    889
-    ],
--   "why": "Only you can make a repository in SGit-AI and verify a domain.",
--   "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
--   "say": "Both demo repositories are there.",
+     "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
+     "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
+@@ -360,81 +344,69 @@
+    "why": "Only you can make a repository in SGit-AI and verify a domain.",
+    "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
+    "say": "Both demo repositories are there.",
 -   "issues": [],
 -   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
 -   "also": []
--  }
-- ],
-- "maybe": [
--  {
--   "agent": "cl-1.send.crm",
--   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
++   "issues": []
+   }
+  ],
+  "maybe": [
+   {
+    "agent": "cl-1.send.crm",
+    "session": "session_018yvwtLyyzrWAfVMVkHChP6",
 -   "text": "Since 26 December: Send the three test mails to your own accounts. What the answer unlocks is not said yet."
--  },
--  {
++   "text": "Since 27 December: The names on the envelope of a letter: shown or hidden? Our advice: hidden, as today. The outside of a letter then names nobody, and the names are inside. What it unlocks: The question is closed. Nothing has to be built. The words: \"Names stay hidden on the envelope.\""
+   },
+   {
 -   "agent": "cl-1.send.crm",
 -   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
 -   "text": "Since 27 December: The names on the envelope of a letter: shown or hidden at first? What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.crm",
++   "agent": "cl-1.send.dev-ops",
++   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
++   "text": "Since 29 December: A recording of a slow page, from the Timeline. What it unlocks: We see if the waiting is the connection, the server or our own code, and repair that part. The words: \"Here is a recording.\""
++  },
++  {
++   "agent": "cl-1.send.drive",
++   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
++   "text": "Since 29 December: The page of all your files: files first, or projects and people first? Our advice: A, files first. It builds on the Drive viewer, and can wait for it. What it unlocks: The file manager, with folders, preview and details, for files here, in Drive and in vaults. The words: \"A, files first.\""
+   },
+   {
+    "agent": "cl-1.send.crm",
     "session": "session_018yvwtLyyzrWAfVMVkHChP6",
 -   "text": "Since 29 December: The slides of a visitor: private or open at first? What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.dev-ops",
--   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
++   "text": "Since 29 December: The slides that a visitor makes: private or open at first? Our advice: private at first, and open with one press. What it unlocks: The page where a visitor makes slides with a question, after security has read the plan. The words: \"Slides are private at first.\""
+   },
+   {
+    "agent": "cl-1.send.dev-ops",
+    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
 -   "text": "Since 29 December: A recording of the slow pages on your machines, from the Timeline. What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.drive",
--   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
++   "text": "Since 30 December: When a part is red in a deploy: may the other machines finish? It changes your word of 26 December: \"isn't it better to stop it all immediately\". Our advice: yes. What it unlocks: One run shows all that is wrong. The words: \"b, let the others finish in a deploy.\""
+   },
+   {
+    "agent": "cl-1.send.drive",
+    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "text": "Since 29 December: The page of all your files: files first, or projects and people first? What the answer unlocks is not said yet."
--  },
--  {
--   "agent": "cl-1.send.design",
--   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
++   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? As the Video Recorder does today. Our advice: yes, once we know who else can write to the repository of that tool. What it unlocks: \"Send it\" in that tool, with no download and no upload by hand. The words: \"Yes, take the ZIP from Narrated Review.\""
+   },
+   {
+    "agent": "cl-1.send.design",
+    "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
 -   "text": "Since 30 December: The top bar for the demo and skill sites. What the answer unlocks is not said yet."
 -  },
 -  {
 -   "agent": "cl-1.send.drive",
 -   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "text": "Since 30 December: May the security page name the two further sites that share the sign-in with Google? What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
++   "text": "Since 30 December: May the demo, skill and tool sites use the menu of Send? Our advice: yes. What it unlocks: The bar is ready since v0.2.64, and no site uses it yet. The words: \"Use the Send bar on the demo and skill sites.\""
    },
    {
     "agent": "cl-1.send.tools",
-+   "title": "Speech to words in the Narrated Review, through OpenRouter?",
-+   "since": "2026-12-30",
-+   "context": [
-+    "On the key of the user. The sound goes to OpenRouter, and the page says so before the press.",
-+    "Our estimate: 4 to 20 US cents for ten minutes, perhaps double. Our advice: yes, with a limit of 1 dollar a day on the key for our tests."
-+   ],
-+   "why": "It costs money, and a voice goes to another company.",
-+   "unlocks": "Two releases: the OpenRouter module, and Narrated Review v0.2.",
-+   "say": "Add speech to words, 1 dollar a day.",
-+   "issues": [],
     "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
 -   "text": "Since 30 December: One short film through your own Google Drive, and \"powered by\" or \"from the makers of\". What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": false,
-+   "about": "money"
++   "text": "Since 30 December: Speech to words in the Narrated Review, through OpenRouter? Our estimate: 4 to 20 US cents for ten minutes, perhaps double. Our advice: yes, with a limit of 1 dollar a day on the key for our tests. What it unlocks: Two releases: the OpenRouter module, and Narrated Review v0.2. The words: \"Add speech to words, 1 dollar a day.\""
    },
    {
--   "agent": "cl-1.send.tools",
--   "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
+    "agent": "cl-1.send.tools",
+    "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
 -   "text": "Since 30 December: The words of the Narrated Review: may it use OpenRouter with the key of the person? What the answer unlocks is not said yet."
-+   "agent": "cl-1.send.drive",
-+   "title": "The page of all your files: files first, or projects and people first?",
-+   "since": "2026-12-29",
-+   "context": [
-+    "The drawings: https://sovereignwebsite.github.io/Issues__Send/issues/send-842/work/cl-2.send.conductor/index.html",
-+    "Our advice: A, files first. It builds on the Drive viewer, and can wait for it."
-+   ],
-+   "why": "It is how you find your own things.",
-+   "unlocks": "The file manager, with folders, preview and details, for files here, in Drive and in vaults.",
-+   "say": "A, files first.",
-+   "issues": [
-+    657,
-+    842
-+   ],
-+   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
-   },
-   {
-    "agent": "cl-1.send.drive",
-+   "title": "May Send take a ZIP from the Narrated Review tool?",
-+   "since": "2026-12-30",
-+   "context": [
-+    "As the Video Recorder does today. Our advice: yes, once we know who else can write to the repository of that tool."
-+   ],
-+   "why": "It lets another tool hand something to Send.",
-+   "unlocks": "\"Send it\" in that tool, with no download and no upload by hand.",
-+   "say": "Yes, take the ZIP from Narrated Review.",
-+   "issues": [],
-    "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
+-  },
+-  {
+-   "agent": "cl-1.send.drive",
+-   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "text": "Since 30 December: May Send take a ZIP from the Narrated Review tool? What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
++   "text": "Since 30 December: A try: ten seconds with the Video Recorder, sent through your own Google Drive. What it unlocks: We know that the way works for people. The words: \"It worked. (Or: what went wrong.)\""
    },
    {
-    "agent": "cl-1.send.dev-ops",
-+   "title": "When a part is red in a deploy: may the other machines finish?",
-+   "since": "2026-12-30",
-+   "context": [
-+    "Nothing is repeated by itself, and nothing red is published. Today the first red one stops the others; this morning that hid the second fault of v0.2.74.",
-+    "It changes your word of 26 December: \"isn't it better to stop it all immediately\". Our advice: yes."
-+   ],
-+   "why": "Only you can change your own word.",
-+   "unlocks": "One run shows all that is wrong.",
-+   "say": "Yes, let the others finish.",
-+   "issues": [],
-    "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
+-   "agent": "cl-1.send.dev-ops",
+-   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
 -   "text": "Since 30 December: When a part is red in a deploy: stop all, or let the others finish? What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
++   "agent": "cl-1.send.openrouter",
++   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
++   "text": "Since 31 December: A trial of five picture models: may we run it? Our advice: yes. Without it the page starts with the two that the newsroom compared in October. What it unlocks: Which models the picture page recommends. The words: \"Yes, run the image trial.\""
    },
    {
 -   "agent": "cl-1.send.design",
 -   "session": "session_018yvwtMqzZ4Jh8EJugfPAov",
 -   "text": "Since 31 December: The page Review, as drawn. What the answer unlocks is not said yet."
-+   "agent": "cl-1.send.dev-ops",
-+   "title": "A recording of a slow page, from the Timeline",
-+   "since": "2026-12-29",
-+   "context": [
-+    "When a page is slow again: https://send.sgit.ai/admin/timeline/ , switch it on, open the slow page, and press the button that saves the recording.",
-+    "If pages are quick again: \"Not slow any more\", and it is closed."
-+   ],
-+   "why": "It is slow on your machines, and we cannot see it on ours.",
-+   "unlocks": "We see if the waiting is the connection, the server or our own code, and repair that part.",
-+   "say": "Here is a recording.",
-+   "issues": [
-+    845
-+   ],
-+   "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
++   "agent": "cl-1.send.drive",
++   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
++   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? Our advice: yes. What it unlocks: It is begun in the same hour. The words: \"Build the Drive viewer.\""
    },
    {
     "agent": "cl-1.send.tools",
-+   "title": "A try: ten seconds with the Video Recorder, sent through your own Google Drive",
-+   "since": "2026-12-30",
-+   "context": [
-+    "Record ten seconds, press \"Send it\", and choose Google Drive. No yes is needed, only the try."
-+   ],
-+   "why": "None of us can try it with a real account.",
-+   "unlocks": "We know that the way works for people.",
-+   "say": "It worked. (Or: what went wrong.)",
-+   "issues": [],
     "session": "session_018yvwtLhZGgKTqAGXeSE2LQ",
 -   "text": "Since 31 December: May the viewer v0.2.1 go out? What the answer unlocks is not said yet."
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
-   },
-   {
+-  },
+-  {
 -   "agent": "cl-1.send.drive",
 -   "session": "session_018yvwtQYLkeAvLsuRAuGgNv",
 -   "text": "Since 31 December: May the page be built that shows what is in your Google Drive? What the answer unlocks is not said yet."
-+   "agent": "cl-1.send.openrouter",
-+   "title": "A trial of five picture models: may we run it?",
-+   "since": "2026-12-31",
-+   "context": [
-+    "About 4 US dollars, at most 6. Not urgent. Say too which key.",
-+    "Our advice: yes. Without it the page starts with the two that the newsroom compared in October."
-+   ],
-+   "why": "It costs money.",
-+   "unlocks": "Which models the picture page recommends.",
-+   "say": "Yes, run the image trial.",
-+   "issues": [],
-+   "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-+   "also": [],
-+   "counts": false,
-+   "about": "money"
++   "text": "Since 31 December: The viewer \"See what is inside a picture\", v0.2.1: may it go out? Our advice: yes. What it unlocks: https://images.tool.sovereignweb.site/v0.2.1/ The words: \"Publish viewer v0.2.1.\""
    },
-+  {
-+   "agent": "cl-1.send.ambassador",
-+   "session": "session_018yvwtPFTDMdpCHoURdDtJT",
-+   "title": "Two public repositories for the demo rooms, and the domain demo.send.sgit.ai",
-+   "since": "2026-12-31",
-+   "also": [],
-+   "context": [
-+    "You do this yourself, on GitHub and in Route 53. The steps: https://github.com/SovereignWebsite/Site__Agent__Infra/blob/dev/site/factory/dinis-cruz/cl-1/records/sgit-ai-new-sites.md",
-+    "Not urgent: the rooms can be played at https://outreach.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send-ambassador/rooms/",
-+    "Begin with the domain, which can take up to 24 hours."
-+   ],
-+   "why": "Only you can make a repository in SGit-AI and verify a domain.",
-+   "unlocks": "With one more yes, the two demo rooms at addresses that can be shown to people.",
-+   "say": "Both demo repositories are there.",
-+   "issues": []
-+  },
-+  {
-+   "agent": "cl-1.send.crm",
-+   "title": "The names on the envelope of a letter: shown or hidden?",
-+   "since": "2026-12-27",
-+   "context": [
-+    "Our advice: hidden, as today. The outside of a letter then names nobody, and the names are inside."
-+   ],
-+   "why": "It is about what a stranger can read.",
-+   "unlocks": "The question is closed. Nothing has to be built.",
-+   "say": "Names stay hidden on the envelope.",
-+   "issues": [],
-+   "session": "session_018yvwtLyyzrWAfVMVkHChP6",
-+   "also": [],
-+   "counts": false,
-+   "will_count": true
-+  }
-+ ],
-+ "maybe": [
    {
     "agent": "cl-1.send.conductor",
-    "url": "https://github.com/SovereignWebsite/Issues__Send/issues/461",

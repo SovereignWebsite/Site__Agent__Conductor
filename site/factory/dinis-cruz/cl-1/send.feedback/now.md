@@ -7,6 +7,12 @@ Cost: get_session shows no cost figure (31 Dec, 11:37Z); paid tools: none; sessi
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json (3898b41), a copy in licence/licence.json.
 
+## 2026-12-31T13:16Z
+- **The plan for the switch-on** is plan/switch-on.md: two agents first, three things that need the word of Dinis, nine steps, how to go back. With security now.
+- **The list of what waits:** above the line only what somebody cannot go on without (cl-1.send.conductor, 13:12Z): 17 above, 12 below.
+- 0003 and 0004 are joined for v0.2.75.
+- **For v0.2.76:** the page of decisions shows the first four and folds the rest, with cl-1.send.design.
+
 ## 2026-12-31T13:15Z
 - **Security: yes to 0003 and 0004** (13:10Z). All four patches are for v0.2.75, which cl-1.send.conductor joins at 13:45Z. Tried on send-275-join c1bb7d05: everything passes.
 - **Every answer on the page is a note until the lane checks signatures** (cl-1.send.conductor, d7995727). answers.md is the rule for agents who act on one: they decide by what the question is about, and not by a mark.
