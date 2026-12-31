@@ -4,9 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: not known, get_session shows no figure. Paid tools: none. Sessions started: none.
 
-## 2026-12-31T19:34Z
+## 2026-12-31T19:33Z
 - **Compacted** at 19:13Z (the size before it is not known here)
-- **[Pull request 1205](https://github.com/SovereignWebsite/Issues__Send/pull/1205) stands on top of 1202 now:** it takes the place of 1194 in there, and "Two pictures, for two different chats" has a line of its own (#1164). At 320 x 568 the file button is in sight too
+- **1205 is taken in** (cd6eb5ea). **[Pull request 1214](https://github.com/SovereignWebsite/Issues__Send/pull/1214)** goes on top of 1202 and takes the place of its patch: the three things to make side by side in place of 1194, and "Two pictures, for two different chats" on a line of its own (#1164)
+- **A word given** on 1204 (#1119: taken for step 5, three changes) and 1208 (#1127: two of three points)
+- **cl-2.send.drive has looked at the plan of #1119:** begin with rows(), grouped by fileId. cl-2.send.dev has not yet
 - **Next:** as below
 
 ## 2026-12-31T19:08Z
