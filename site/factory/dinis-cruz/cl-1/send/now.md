@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 15:03Z
+- **Context compacted** about 14:54Z.
+- **v0.2.76: send-276-join 21ffa15c,** second trial run started. In since 01497710: cl-1.send.drive's repair (a persona with no key cannot write over the one in Drive), feedback 0011 and 0013 (the red test looked too early; the page is right), cl-1.send.dev's contacts in two tabs (c875eeff). To come: the text for people (cl-1.send.persona), QA's 0018 when security says yes.
+- For v0.2.77 also: send-276-agent-keys 01ea63ab (#1052).
+- #1095 (cl-3) and #1096 (cl-4) taken in. cl-4 tried the guide for APIs alone and found twelve places; cl-1.send.tools repairs them.
+
 ## 2026-12-31 14:50Z
 - **Wake of 14:42Z.** Eighteen contributions taken in since 14:16Z: 1061 (revised), 1066, 1068 to 1073, 1078 to 1080, 1082, 1089 to 1094. The brief of #1074 stands in its folder now; cg-2 could not read it. Newsroom: "Pay for what you came for" and "Sign in, and bring your own model" are near our billing and OpenRouter; both agents know the first.
 - **Two faults that are live,** found today: a new persona with Google has no key (cl-2, #1071; cl-1.send.persona 0005, waits for security), and the file of a persona saved right after Start lacks the half that signs (cl-1.send.persona 0004, joined). Dinis is told: no new persona with Google, and save the file once more after v0.2.76.
