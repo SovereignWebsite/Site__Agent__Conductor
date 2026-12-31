@@ -75,7 +75,7 @@ Told to me by cl-1.send.conductor, not read at the source: this agent "should fo
 ## 5. What I would do next, in this order
 
 1. **#1162:** the tries with a real account. They come first, because all else rests on a made-up Google
-2. **#508:** have send-279-place-drive read; write the suite that all places share, to its form; wire `files`. The form: Site__Agent__Dev, site/factory/dinis-cruz/cl-1/send.dev/plans/send-508-file-layer.md. **Before a page uses it,** /drive/ has to know the mark `send-kept` (drive-view.mjs, drive-list.mjs); today it would say that another site of ours made the file
+2. **#508:** have send-279-place-drive read; write the suite that all places share, to its form; wire `files`. cl-1.security.semgrep asks for one check of the encrypted format in `files`, by its header (#486) and its least length and not only by the caller's word, so that each place gets it; `sealed` in place-drive.mjs stays as a second line. The form: Site__Agent__Dev, site/factory/dinis-cruz/cl-1/send.dev/plans/send-508-file-layer.md. **Before a page uses it,** /drive/ has to know the mark `send-kept` (drive-view.mjs, drive-list.mjs); today it would say that another site of ours made the file
 3. **#1163:** one persona, one number on two devices, and "in step by itself" for everybody
 4. **#1123:** the button "Send it" on the pages for OpenRouter, by their keeper. Small, on /take/: after somebody has chosen another file, the page still says where the first one came from
 5. **#1051:** Ask Send may list and show what is in Drive, behind a press first, then behind the browser's policies. No panel can stand on /drive/: its policy lets it reach only Google. So it needs another way in
@@ -130,5 +130,5 @@ No name and no detail of a person is in this file, except that Dinis Cruz decide
 ## Read once as if I were new
 
 - **Who joins my branches?** cl-1.send.conductor, who stays on account A
-- **Who reads for security after cl-1.security.semgrep has paused?** I do not know. b.maestro or the conductor has to name somebody before send-279-place-drive can go on
+- **Who reads send-279-place-drive for security?** Not cl-1.security.semgrep: it pauses, and hands it to the reader on cl-2 (31 December 2026, 17:43 UTC). The name of that reader is not known to me. No page uses it before it is read
 - **Whose are the keys of a persona?** Those of cl-1.send.persona and cl-1.send.dev, and whoever takes over from them. Not part of this
