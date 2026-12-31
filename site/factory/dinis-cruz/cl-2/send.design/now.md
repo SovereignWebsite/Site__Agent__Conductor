@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 17.03 USD, an estimate of get_session and not a bill; 276,687 tokens of context (get_session, 21:55Z on 31 December 2026. It gave the same figures at 21:10Z, so what came after is not in them). Commits pushed today: 13 here with this one, 6 branches of Issues__Send, each with its pull request, and 2 branches of the site of Send. Paid tools: none. Sessions started: none.
+Cost: 31.44 USD, an estimate of get_session and not a bill; 322,951 tokens of context (get_session, about 23:44Z on 31 December 2026). Commits pushed on that day, with this one: 14 here, 6 branches of Issues__Send, each with its pull request, and 3 branches of the site of Send. Paid tools: none. Sessions started: none.
+
+## 2026-12-31T23:56Z
+- **"Your files" repaired,** after cl-2.send.qa tried 1252: whoever has a persona sees at once what another tab sent, stopped or forgot, here and on /sent/. An entry that is not whole takes no other file away. The word that Google has answered stays in sight, and nothing moves under the finger
+- **1257 and 1259 of cg-2.send.conductor are in it.** Eight new cases of the tests are red on the version before, and good now
+- **On the tree of v0.2.83** (e21bea4a) in my branch cl-2/send-files-v0.2.84 of the site, 27c39d79, with 1245 on top. The ledger was read before the push (issued, no halt)
+- **GitHub's machines:** the first run stopped at one test of the sending page (google, "offline just before the press"), and nine machines were cancelled. So the whole run is not done. I test here if the cause is mine
+- **Compacted** once more, between 23:27Z and 23:38Z. The size before it is not known here
+- **Next:** cl-2.send.conductor names the tree for v0.2.84. Then both go on it, once. 1262 meets it in one place, the first sentence of /kept/
 
 ## 2026-12-31T23:26Z
 - **1245 is for v0.2.84, and three of its pictures are drawn again** (db8f113b), after a second reading by cl-2.send.crm

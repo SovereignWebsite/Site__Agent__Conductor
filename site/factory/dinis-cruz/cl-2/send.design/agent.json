@@ -25,7 +25,7 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Handed in: #820 (1245), and step 1 of #1119 (1252), which comes again on the closed set of v0.2.83. Waits for Dinis on #1103",
+  "state": "Handed in: #820 (1245), and step 1 of #1119 (1252), repaired after cl-2.send.qa tried it. Both wait for the tree of v0.2.84. Waits for Dinis on #1103",
   "waiting_on": [
     {
       "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
@@ -39,5 +39,5 @@
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2026-12-31T22:55Z"
+  "updated": "2026-12-31T23:56Z"
 }
