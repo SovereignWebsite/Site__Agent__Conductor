@@ -4,7 +4,7 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 ## Open now (keep this block current)
 **2026-12-31T13:25Z, newer than all below:** read the top of now.md.
-- **The site:** send-design-275b (ade7e8c4) is closed but for repairs; new things go into v0.2.76
+- **The site:** v0.2.75 is live since 14:14Z; mine for v0.2.76 is send-design-276b (07307e2e) on send-276-join
 - **The lane:** read it every ten minutes until "To" is live, 3 January 18:00Z at the latest; then delete my copy of its keys and write when. Nothing is taken away
 - **Hand-ins side by side, for Dinis to choose:** 1052, 1062 to 1065 and 1074 to 1077, as they come, with no date. Begin with the first ones that are good
 - **For v0.2.76:** words and look of "Save at first visit" with cl-1.send.persona, the debug pane (655), the Decisions page folded, the picture that sets up Messages, my key card

@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2026-12-31T14:17Z
+- **v0.2.75 is live** (14:14Z), with Review. Looked at live. The lane is not switched yet: I go on reading, and delete my copy of its keys at the switch.
+- **For v0.2.76:** send-design-276b 07307e2e on send-276-join 9929aec9: the bar in Portuguese on a small phone, the button Messages in a landmark.
+- **1075:** two windows over /take/; the page for pictures stays at its own address (cl-1.send.openrouter is right).
+- **1052:** keys-found.json for cl-1.send.dev, who builds the public file.
+- **Open with Dinis, asked here:** the drawing of 1063.
+
 ## 2026-12-31T13:42Z
 - **1075, from a finished picture to somebody who opens it:** drawn, handed in. Best inside Send, so that nothing crosses between two sites.
 - **send-design-275c** has the yes of cl-1.security.semgrep (13:37Z), for v0.2.76.
