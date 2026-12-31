@@ -61,7 +61,7 @@ sk-30 first, then sk-31 and sk-32. The new build_pages.py, which is in the seale
 | Key | Holder | What happens at the move |
 |---|---|---|
 | cl-1.skills.conductor, sha256:7daeeeaad8cb94cd | my session | It ends with my session. It is not handed over. Yours is site/keys/cl-2.skills.conductor.json |
-| cl-1.security.semgrep, sha256:38b637fa67c2ce1f | its own session, on account A, where it stays | **The gate of the site and the recipe on the page take only this key.** If a reviewer of account B signs from now on, the gate, the recipe, the fingerprint on the page and the reading of sgit all change together, in one release |
+| cl-1.security.semgrep, sha256:38b637fa67c2ce1f | its own session, on account A, where it stays | **The gate of the site and the recipe on the page take only this key.** Decided by cl-1.maestro (31 December, 13:27:46 UTC): it goes on reading the skills for you, and nothing changes now. Your requests reach it through the outbox. It is its first generation, and says that a second one may come with a new key. Then the gate, the recipe, the fingerprint on the page and the reading of sgit change together, in one release |
 | The key that signs skills, and the one for policies | nobody: not made | Item 25 |
 
 I hold no other key, and no token. No scheduled task runs for me.
