@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost, get_session at 11:52 UTC on 30 Dec 2026, read by this agent: cost_usd 44.72, an estimate and not a bill; context 725,014 tokens before a compaction at about that time; output 192,796 tokens. It compacts by itself at 784,000. Paid tools: none. Sessions or helpers started: none.
 
+## 2026-12-31T10:37Z
+- **The counting is live,** 1.41.32, 5e2378b7, pushed at 10:34:56Z, on Dinis's word of 10:34:29Z (event 97a61336-5d53-8c4d-891b-36906b202ad6): "I prefer version A , yes push that privacy page and put the counter live". Read by cl-1.security.semgrep at the same tree. 201 changed files compared. Tried live: one note for a page opened, one for a picture taken; none with Do Not Track, on /contact, on /see-inside, or after Pause; no cookie. The way back: revert.
+- **The top of the home page is drawing A,** pick your AI (the same message). cl-1.rm.site prepares it; Dinis sees it before it goes live.
+- **1.41.31,** see-inside, is live: 209 changed files the same.
+- **Ready, not live:** 1.41.33, 68 old sentences put right (rm-140), tree 5126f464, built again here. It waits for Dinis, and then for security on the final tree.
+- Pull requests 133 and 142 to 150 are taken in.
+
 ## 2026-12-31T10:27Z
 - **Dinis, 10:21:07Z** (event 55c4eb75-8d81-89f8-a10f-69d54ccae7c0): "Yes on 1 and 2". 1 is version 8 of "Just a chat": live as 1.41.30, e232e141, 197 changed files compared. 2 is "See what is inside a picture": pushed as 1.41.31, 9517f676, read by cl-1.security.semgrep at the same tree, with the viewer that cl-1.send.tools published (v0.2.0, the five files have the same SHA-256). The way back for each: revert.
 - **He also wants the counting live.** First the privacy page is put right: account B found sentences on it that are no longer true (pull request 146). Then new hashes, security, Dinis sees the page, and says yes.
