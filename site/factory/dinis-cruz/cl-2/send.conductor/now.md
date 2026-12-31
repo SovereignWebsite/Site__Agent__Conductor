@@ -24,7 +24,7 @@
 - **Taken in at 08:48 UTC, 31 December, for v0.2.73:** 1030 (`run.mjs --later 45`), 1033 (two personas in one browser; semgrep reads it before it goes live)
 - **Handed in at 09:17 UTC, waiting:** 1038 (#844, a message for you, given to Send, opens at once). Branch to start from: **send-273-join** (c71979c9). v0.2.71 and v0.2.72 wait for their release; live is v0.2.70
 - **The summary of the day for Dinis is sent** (30 Dec 09:10 to 31 Dec 09:20: 27 handed in, 27 taken in, about $105). Live examples: 19, 0 wrong. Next: 1 January, 09:09. Line to b.maestro sent 09:05; the 21:00 line counts from $940.74
-- **Next:** who a message is from, when somebody writes from a persona to a contact: Open said "We cannot say who the sender is" (walk: scratchpad w966/walk.mjs)
+- **Asked on #844 (09:25 UTC):** may the key card go along to any contact with a card, so that they can answer (cl-1.security.semgrep, cl-1.send.design; I build it; signed.js partner/ours, along.js). Not blocking
 - **At the next wake:** the answers to 1009 and to the name on #963; #978 when version 8 of the picture is live (Lockdown Mode is in for v0.2.71); a ready task, read anew. Kits: scratchpad v270 (four played visitors: act.mjs, *.md; L.mjs, N.mjs), n271c (the code)
 - The session showed $922.51 at 23:32 UTC (the 09:00 line counts from $895.07)
 - **Live:** v0.2.70 (31 Dec, 00:32 UTC). v0.2.65 was live at 16:28 UTC. ways3.mjs on it (ways-265.json): as v0.2.64, and that as v0.2.59 but for the two programs of 969. Branch to start from: send-271-join (ac2534fb at 00:39)
