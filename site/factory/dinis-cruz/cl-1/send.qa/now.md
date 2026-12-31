@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gave no amount at the start; paid tools: none; sessions started: none.
 
+## 2026-12-31T11:46Z
+- **work/0004:** the test for the newer card of a contact, asked by cl-1.security.semgrep. With 0003 it is for v0.2.75.
+- **setup.json:** the two points of cl-1.licence-to-operate.
+
 ## 2026-12-31T11:45Z
 - **walk-2026-12-31.md:** eight things that stop somebody who comes back, the worst first, on the live v0.2.73.
 - **dario is a kept person** since 11:42. Seven people now wait for the release.

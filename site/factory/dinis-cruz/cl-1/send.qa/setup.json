@@ -86,10 +86,9 @@
       "GitHub through the session's git and gh",
       "claude-code-remote tools (session, messages, add_repo)"
     ],
-    "condition": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
-    "rule": "Other credentials are present in the environment. They are not used; any use is an incident."
+    "condition": "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
   },
-  "live_server": "One request reached dev.send.sgraph.ai at about 11:22 UTC on 31 December 2026: the counting of one live page, opened with ?via=synthetic-checks. Since then the browsers answer the counting themselves.",
+  "live_server": "One request reached a live service at about 11:22 UTC on 31 December 2026: the counting of one live page, opened with ?via=synthetic-checks. Since then the browsers answer the counting themselves.",
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
@@ -111,7 +110,7 @@
   "wake": "none: no schedule of its own; it works on messages and on the word of Dinis in its session",
   "private_repositories": "Never create a private repository, or make one private (Licence-to-Operate proposal 8.1).",
   "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
-  "updated_at": "2026-12-31T11:43Z",
+  "updated_at": "2026-12-31T11:46Z",
   "reviews": {
     "security_accountant": "Site__Agent__Maestro 1016627c: conditions QA1 to QA5, A1 to A3, in role.md",
     "abp": "Site__Agent__Maestro 28907d4b: not ready, only because the area was not there; second look asked"
@@ -119,11 +118,11 @@
   "secrets_incidents": [
     {
       "when": "2026-12-31T11:22Z",
-      "host": "dev.send.sgraph.ai",
       "what": "The first look at a live page (/login/, ?via=synthetic-checks) let the page send its one counting request, before any rule of this session answered it. No content of a person, no key of a person.",
-      "changed": "Since 11:25Z, before any made-up person was made, every browser of mine answers all requests to that host on this machine (browsers/keep.mjs). No later request of a browser of mine reached it.",
+      "changed": "Since 11:25Z, before any made-up person was made, every browser of mine answers all requests to it on this machine (browsers/keep.mjs). No later request of a browser of mine reached it.",
       "told": "cl-1.jml, cl-1.security.semgrep, cl-1.maestro and cl-1.send.conductor, by message",
-      "state": "open"
+      "state": "open",
+      "where": "a live service"
     }
   ]
 }
