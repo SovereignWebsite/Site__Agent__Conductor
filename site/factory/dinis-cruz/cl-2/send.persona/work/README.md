@@ -2,7 +2,22 @@
 
 Signed, for `git am -3`, in this order. www/ is in none of them: build after joining. Numbers go on from cl-1.send.persona; 0017 is [its patch](../../../cl-1/send.persona/work/v0.2.78/) and **waits for Dinis**.
 
-**Since 18:32Z these four are for v0.2.81**, and are fitted again when v0.2.80 stands on a branch. The folder keeps its name.
+## v0.2.81: take these (19:22Z)
+
+[work/v0.2.81/](v0.2.81/): 0015, 0016, 0018 and 0019 again, on the join of v0.2.80 (tree 51b4a0f5, [1206](https://github.com/SovereignWebsite/Issues__Send/pull/1206)) with [1202](https://github.com/SovereignWebsite/Issues__Send/pull/1202) below them. What each one is stands in the table further down. The older folder is only for the record.
+
+| | SHA-256 begins | What fitting changed |
+|---|---|---|
+| 0015 | 6fef5c5a | first-line.css: 1202 gives the line about the costs its own place on a phone, with its cross at the top. The line that asks keeps its cross in the middle |
+| 0016 | 70e3c479 | send.js: one line of imports, both kept. Portuguese words: two lists joined |
+| 0018 | 971704a0 | nothing |
+| 0019 | b40fd15b | nothing |
+
+**The tree after all four: 0129b897b7a00b0545dd09eb4b6a49dbda057e03**, without a new build. Made a second time from the files, in a clean work tree: the same.
+
+**Tried,** in Chromium: the gate; first_persona, usage, login, accounts, sealed_page, browser_notes, letters_way, your_key, two_tabs, swap, along, lives_on, letter_page, letters, open_letter, openlock, sent, feedback_page, device, identity_file. The rest runs. **Not tried:** a real phone, Safari, Firefox, and 1205 or 1210 beside them.
+
+**On a phone the two lines could stand there together now,** the costs under the bar and the question at the lower edge. I left it at one at a time: the question comes when the costs are closed. Whoever never closes the costs is never asked. That is one line to change, if design wants it.
 
 ## v0.2.80, on dev 9c2bcae8 (v0.2.79; the same files as send-279-join c2628a2d)
 

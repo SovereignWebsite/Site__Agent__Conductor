@@ -1,0 +1,53 @@
+From b9730132b7bd0d575a1b838ae681f1ecdf3b95e7 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:09:07 +0000
+Subject: [PATCH 17/18] Two tests: the line that asks comes after the line
+ about the costs, and another key is told by its card
+
+A driven browser gets no line about the costs, so no test saw both lines as a person does. And two made-up names can be the same by chance (cl-1.send.qa, #1063), so "Make my key" is told by the card (#1064).
+
+Agent: cl-2.send.persona@dinis
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb
+---
+ tests/test_first_persona.mjs | 8 ++++++++
+ tests/test_your_key.mjs      | 4 ++--
+ 2 files changed, 10 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_first_persona.mjs b/tests/test_first_persona.mjs
+index dd2bc599e5..8e179c65e9 100644
+--- a/tests/test_first_persona.mjs
++++ b/tests/test_first_persona.mjs
+@@ -58,6 +58,14 @@ describe('a persona from the first visit (#843)', { concurrency: 2 }, () => {
+         const w = await visitor({ viewport: { width: 320, height: 568 } }); await asTest(w); await go(w.page, '/pt/use-cases/'); await offered(w.page); assert.equal(await w.page.innerText('#first-line span'), pt('You have a key of your own. Keep it in this browser?')); await w.page.click('#first-keep'); await w.page.waitForSelector('#first-line[data-says=kept]'); await w.page.waitForFunction(([a, b]) => { const t = document.querySelector('#first-line span').innerText; return t.startsWith(a) && t.endsWith(b) }, pt('You are {} here. Your key is kept in this browser.', '|').split('|'), { timeout: WAIT }); await look(w.page, 'first-line-kept-320-pt'); assert.ok((await w.page.locator('#first-line').boundingBox()).height <= 88); await w.context.close()
+     })
+ 
++    test('a person, and not a driven browser: first the line about the costs, then the one that asks, never two; "Keep my key" and "Not here" do the same beside the list of what one did, and that list stays', async () => {
++        for (const [at, viewport] of [['/learn/', { width: 1280, height: 800 }], ['/pt/learn/', { width: 390, height: 664 }]]) {
++            const v = await visitor({ userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', viewport }); await v.context.addInitScript(() => Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false })); await asTest(v); const { page } = v, says = what => page.waitForSelector(`#first-line[data-says=${what}]`, { timeout: WAIT })
++            await go(page, at); await page.waitForSelector('#used-first', { timeout: WAIT }); await page.waitForFunction(() => globalThis.sendFirst?.pending, null, { timeout: WAIT }); assert.equal(await page.locator('.first-line').count(), 1, 'one line at a time'); await page.click('#used-first button'); await says('asks'); assert.equal(await page.locator('.first-line').count(), 1); let s = await stored(page); assert.deepEqual([s.accounts, s.dbs], [[], []], 'nothing of a persona before the answer')
++            await page.click('#first-keep'); await says('kept'); assert.equal((await stored(page)).accounts.length, 1); await page.click('#first-no'); await says('gone'); assert.equal(v.asked, '', 'the list of the costs is nothing of the persona: one press'); s = await stored(page); assert.deepEqual([s.accounts, s.dbs], [[], []]); assert.ok(await page.evaluate(() => Object.keys(localStorage).some(k => /^send\.sgit\.ai\.used\.\d{4}-/.test(k)))); assert.deepEqual(v.faults, []); await v.context.close()
++        }
++    })
++
+     test('sending is the first act: the persona that was shown is kept, with its key and card, and the bar names it', async () => {
+         const v = await visitor(); await asTest(v); const { page } = v
+         await go(page, '/send/'); await offered(page); const name = await page.evaluate(() => globalThis.sendFirst.name())
+diff --git a/tests/test_your_key.mjs b/tests/test_your_key.mjs
+index 70f02856da..fde174e706 100644
+--- a/tests/test_your_key.mjs
++++ b/tests/test_your_key.mjs
+@@ -53,8 +53,8 @@ describe('the key on the home page (#1063)', { concurrency: 2 }, () => {
+         }
+     })
+     test('"I do not want it": in memory it is dropped and stays away; "Make my key" brings another; a kept one goes after a question, and one with something in it is left to the user area', async () => {
+-        const v = await visitor(phone); await asTest(v); await menu(v); const { page } = v; await go(page, '/'); await ready(page); const one = await name(page); await page.click('#k-no'); await says(page, '#k-says', /^Deleted\. No key is kept here\.$/); assert.equal((await kept(page)).no, '1'); assert.deepEqual((await kept(page)).personas, [])
+-        await go(page, '/'); await page.waitForSelector('#your-key[data-state=none]', { timeout: WAIT }); await page.waitForTimeout(1500); assert.equal(await page.getAttribute('#your-key', 'data-state'), 'none', 'it stays away'); assert.equal(await page.isVisible('#k-no'), false); assert.equal(await page.innerText('#your-key h2'), 'Your key: make it, and give it away'); assert.equal(await page.innerText('#k-give'), 'Make my key'); await page.click('#k-give'); await ready(page); assert.equal(await page.innerText('#your-key h2'), 'This is your key. Give it away.'); assert.notEqual(await name(page), one)
++        const v = await visitor(phone); await asTest(v); await menu(v); const { page } = v; await go(page, '/'); await ready(page); const card = () => page.evaluate(() => sendFirst.card().join()), one = await card(); assert.ok(one.length > 100); await page.click('#k-no'); await says(page, '#k-says', /^Deleted\. No key is kept here\.$/); assert.equal((await kept(page)).no, '1'); assert.deepEqual((await kept(page)).personas, [])
++        await go(page, '/'); await page.waitForSelector('#your-key[data-state=none]', { timeout: WAIT }); await page.waitForTimeout(1500); assert.equal(await page.getAttribute('#your-key', 'data-state'), 'none', 'it stays away'); assert.equal(await page.isVisible('#k-no'), false); assert.equal(await page.innerText('#your-key h2'), 'Your key: make it, and give it away'); assert.equal(await page.innerText('#k-give'), 'Make my key'); await page.click('#k-give'); await ready(page); assert.equal(await page.innerText('#your-key h2'), 'This is your key. Give it away.'); assert.notEqual(await card(), one, 'another key: two made-up names can be the same by chance (cl-1.send.qa)')
+         await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); v.accept = false; await page.click('#k-no'); await page.waitForTimeout(500); assert.match(v.asked, /^Delete this key from this browser\?/); assert.equal((await kept(page)).personas.length, 1, 'no, after all'); v.accept = true; await page.click('#k-no'); await says(page, '#k-says', /^Deleted\./); assert.deepEqual((await kept(page)).personas, [])
+         await page.click('#k-give'); await ready(page); await page.click('#k-give'); await says(page, '#k-says', /^Shared\./); await page.evaluate(() => import('/assets/app/accounts.mjs').then(A => A.current().storage.setItem('made-up', '1'))); await page.click('#k-no'); await page.waitForURL('**/login/', { timeout: WAIT }); assert.equal((await kept(page)).personas.length, 1); assert.deepEqual(v.faults, []); await v.context.close()
+     })
+-- 
+2.43.0
+

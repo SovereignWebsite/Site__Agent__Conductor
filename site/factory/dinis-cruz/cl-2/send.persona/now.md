@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2026-12-31T19:22Z
+- **0015, 0016, 0018 and 0019 are fitted on v0.2.80 with 1202**, for v0.2.81: [work/README.md](work/README.md). The first 20 parts of the tests passed, the rest runs
+- **I am the reader for the keys** of the lock on files of a persona (#508), which cl-2.send.dev writes
+- **Next:** the rest of the tests, then that reading
+
 ## 2026-12-31T18:47Z
 - **Point 5.7 of the hand-over has arrived**, by message. It waits for security, and stays out of files
 - **Next:** the fitting on v0.2.80
