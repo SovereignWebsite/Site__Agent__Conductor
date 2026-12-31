@@ -1,7 +1,7 @@
-From e8bc7bc86792b1c0606abb7c93be273115f0d3ca Mon Sep 17 00:00:00 2001
+From 4b10d8f008f589e08c0990d682e7b91ca684254e Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 17:09:32 +0000
-Subject: [PATCH 93/95] What was begun and not finished is counted: a password
+Subject: [PATCH 93/97] What was begun and not finished is counted: a password
  that somebody types, a sending that failed or was stopped (Issues__Send
  #1108)
 
@@ -50,10 +50,10 @@ index 5e2a9a103..762b9c888 100644
  }
  /** The steps once there are n of them: the file counts come after the send, with their code. */
 diff --git a/tests/parts.json b/tests/parts.json
-index 6988877df..d91252595 100644
+index 04d82c0b0..3443a6b47 100644
 --- a/tests/parts.json
 +++ b/tests/parts.json
-@@ -193,6 +193,7 @@
+@@ -195,6 +195,7 @@
    {"file": "stored", "part": "all", "seconds": 26, "about": "no stored picture and no stored text has an end that is still to come, so that no test runs out in the middle of a release (Issues__Send #534)"},
    {"file": "files_count", "part": "all", "seconds": 1, "about": "what is counted when files are sent: four events apart, each from a fixed list, each at its own moment; never a name, an ending or a size (Issues__Send #853)"},
    {"file": "chosen", "part": "all", "seconds": 15, "about": "a file that somebody chooses is counted once while the page is open, also when it is not sent; an example of ours and a picture that somebody sent are not (Issues__Send #1108)"},
@@ -62,10 +62,10 @@ index 6988877df..d91252595 100644
    {"file": "frame", "part": "all", "seconds": 5, "about": "the bar and the foot of Send for the other sites of Send: the folder that tools/frame.py writes, and frame-put.mjs in made-up sites (Issues__Send #941)"},
    {"file": "twins_pt", "part": "all", "seconds": 2, "about": "every page in Portuguese has its own text copy beside it, points to it, and stands in /pt/llms.txt (Issues__Send #951)"},
 diff --git a/tests/test_cases.mjs b/tests/test_cases.mjs
-index a9d3d89b6..6e1536805 100644
+index 90f5644d4..2f4a70b23 100644
 --- a/tests/test_cases.mjs
 +++ b/tests/test_cases.mjs
-@@ -503,7 +503,7 @@ test('the home page counts one step for a file and one for a secret, with only a
+@@ -505,7 +505,7 @@ test('the home page counts one step for a file and one for a secret, with only a
      await page.waitForFunction(() => document.querySelector('#send-form').dataset.stage === 'file', null, { timeout: WAIT }); await page.click('#go'); await oldLink(page)
      assert.deepEqual(await stepsNow(page, 5), [['file.chosen'], ['file.sent'], ['file.size', 'u1m'], ['file.type', 'text'], ['file.way', 'direct']], 'five counts apart (#853, #1108): it was chosen, one file, its size step, its type and its way')
      await page.click('#again'); await page.fill('#start-text', 'made-up-password-42'); await page.waitForFunction(() => document.querySelector('#send-form').dataset.stage === 'secret'); await page.click('#go'); await page.waitForSelector('#result:not(.hidden) #secret-picture', { timeout: WAIT })
@@ -105,7 +105,7 @@ index cb0c72182..a134ac30f 100644
 +    assert.ok(cap >= 1 + 2 * (MOST_FILES + 3), `${cap}`); assert.ok(cap <= 50, 'the client takes 50 at most')
 +})
 diff --git a/tests/test_home.mjs b/tests/test_home.mjs
-index 907eb3c76..caa0eafe9 100644
+index 72da5e54e..638b9f9ad 100644
 --- a/tests/test_home.mjs
 +++ b/tests/test_home.mjs
 @@ -100,9 +100,9 @@ describe('home: what you give to the home page, and where it sends you', { concu
@@ -163,10 +163,10 @@ index 000000000..a2e92c448
 +    const v = await at('/send/', {}, () => { try { localStorage.setItem('sg.obs.off', '1') } catch { /* a frame with no storage */ } }), { page } = v; await asSecret(page); await page.fill('#secret-text', 'made up'); await page.waitForTimeout(1500); assert.ok(!v.sent.some(s => /obs\/jobs\.mjs/.test(s))); assert.ok(!(await steps(page)).includes('pass-a-password.type')); await v.context.close()
 +})
 diff --git a/tools/sitekit.py b/tools/sitekit.py
-index f7d6a8371..e5ac55887 100644
+index 9b46d638f..7abf8c846 100644
 --- a/tools/sitekit.py
 +++ b/tools/sitekit.py
-@@ -734,7 +734,7 @@ class Site:
+@@ -736,7 +736,7 @@ class Site:
          styles = '/assets/themes.css', f'/assets/designs/{design}.css' if design else '/assets/site.css'
          counting = ('<script src="/assets/obs/config.js" defer></script>\n<script src="/assets/obs/sg-obs.js" defer></script>\n' if self.counted(page) else
                      f'<script src="/assets/obs/frame.js" data-count="/count/{self.closed(page)}.htm" data-host="{self.cfg["host"].split("//")[1]}" defer></script>\n' if self.closed(page) else '')
@@ -175,7 +175,7 @@ index f7d6a8371..e5ac55887 100644
                    'This page counts nothing: <a href="/about/privacy/">what this site counts, and the switch</a>.' if page['url'] in self.SILENT else
                    'This page counts that it was opened, and nothing that you type, choose or make on it: <a href="/about/privacy/">what this site counts, and the switch</a>.')
          wide = '\n<script src="/assets/wide.js" defer></script>' if re.search(r'<(table|pre)[ >]', body_html) and not page['url'].startswith(('/open/', '/secret/')) else ''          # a table or some code that is wider than the screen, with the keyboard. On those two what they have fits, and tests/test_pages.mjs says when it does not
-@@ -779,7 +779,7 @@ class Site:
+@@ -781,7 +781,7 @@ class Site:
  
      def frame(self, page, main, twin):
          """The top, the main part and the foot of every page that is not a design of its own."""
@@ -208,10 +208,10 @@ index 9d9d2be63..acfcccfb7 100644
  /** Each event waits this long, at random, so that the order and the moment of arrival join nothing. */
  export const WAIT = { least: 1000, spread: 7000 }
 diff --git a/website/assets/app/send.js b/website/assets/app/send.js
-index 526e97c25..3c8a16b80 100644
+index 238169e08..42598645b 100644
 --- a/website/assets/app/send.js
 +++ b/website/assets/app/send.js
-@@ -299,6 +299,7 @@ function fromStart(text) {
+@@ -300,6 +300,7 @@ function fromStart(text) {
      }
      startText.value = ''; const r = $('input[name=what][value=secret]'); r.checked = true; r.dispatchEvent(new Event('change'))
      el.secret.value = text; count(); draw(); toStage('secret'); el.secret.focus(); el.secret.setSelectionRange(text.length, text.length)
@@ -273,13 +273,13 @@ index 000000000..3888649c4
 +    said.add(name); setTimeout(() => apart(name), WAIT.least + Math.random() * WAIT.spread); return true
 +}
 diff --git a/website/data/features.json b/website/data/features.json
-index 18d7f3a15..b137652a7 100644
+index 9bb5fbdc9..9a20bb072 100644
 --- a/website/data/features.json
 +++ b/website/data/features.json
-@@ -1390,6 +1390,7 @@
-         {"feature": "Admin, since v0.2.61: a question that waits is answered in Messages beside the page, for the agent who asked, and one can write to an agent by name", "status": "trial", "since": "v0.2.61", "counted": "no: it shows only in a browser that is set up for Messages, and there are few of them", "evidence": "`website/assets/app/admin.js`, `website/assets/feedback/page.mjs`, `tests/test_feedback_page.mjs` (Issues__Send #228)"},
+@@ -1391,6 +1391,7 @@
          {"feature": "Your own Send, since v0.2.62: one command builds these pages for an address and a server of your own, and a page says how to run both", "status": "trial", "since": "v0.2.62", "counted": "no: a copy of one's own counts nothing, and we do not hear of it", "evidence": "`tools/own.mjs`, `/use/your-own/`, `tests/test_own.mjs` (Issues__Send #882)"},
          {"feature": "Review in Admin, since v0.2.75: three workflows step by step on the real pages, with Messages beside each page, and each page in its narrow look while Messages stands beside it", "status": "trial", "since": "v0.2.75", "counted": "no: only the maintainer has it; what is said goes through Messages, and the browser alone keeps which step was answered", "evidence": "`website/data/review.json`, `assets/app/review.mjs`, `assets/feedback/narrow.mjs`, `tests/test_review.mjs` (Issues__Send #1045, #848)"},
+         {"feature": "The home page asks what you want to make: a card, made on the page itself, or a recording, on another page of ours. What you have already, a file or a password, is one press away, and the key of this browser stands below, to look at and to give; it is kept once somebody uses it", "status": "trial", "since": "v0.2.78", "counted": "no: the steps of making wait for the list that billing and counting share", "evidence": "`website/pages/index.html`, `website/assets/app/home-examples.js`, `website/assets/app/your-key.mjs`, `tests/test_make.mjs`, `tests/test_your_key.mjs`; Chromium only (Issues__Send #1102, #1063, #1128)"},
 +        {"feature": "What was begun and not finished is counted, since v0.2.78: a password that somebody began to type, and a sending that failed or was stopped; once while a page is open, and never why or what", "status": "trial", "since": "v0.2.78", "counted": "pass-a-password.type, send-a-file.failed, send-a-file.stopped, pass-a-password.failed, pass-a-password.stopped", "evidence": "`website/assets/obs/jobs.mjs`, `/about/privacy/`, `tests/test_jobs.mjs` (Issues__Send #1108)"},
          {"feature": "A file that is chosen is counted, since v0.2.77, also when it is not sent: once while a page is open, and nothing about the file", "status": "trial", "since": "v0.2.77", "counted": "file.chosen", "evidence": "`website/assets/app/files-count.js`, `/about/privacy/`, `tests/test_files_count.mjs`, `tests/test_file.mjs` (Issues__Send #1108)"},
          {"feature": "When a part of our own code does not load, since v0.2.75: one note says so, and if the page was of the live version or an older one", "status": "trial", "since": "v0.2.75", "counted": "code.missing", "evidence": "`website/assets/obs/missing.js`, `/about/privacy/`, `tests/test_missing.mjs` (Issues__Send #528)"},

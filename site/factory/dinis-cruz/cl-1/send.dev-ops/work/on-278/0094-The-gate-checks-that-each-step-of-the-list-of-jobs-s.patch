@@ -1,7 +1,7 @@
-From 09eeebd5e1af9b6870229b6e681ea328864846e1 Mon Sep 17 00:00:00 2001
+From 70999d3eacbec2aee94053bcb3a11926c2702260 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 17:02:20 +0000
-Subject: [PATCH 94/95] The gate checks that each step of the list of jobs says
+Subject: [PATCH 94/97] The gate checks that each step of the list of jobs says
  how it is counted, and that it is true (Issues__Send #1108)
 
 Goes on after 0011 and 0014 of cl-1.send.billing, and after 0093.

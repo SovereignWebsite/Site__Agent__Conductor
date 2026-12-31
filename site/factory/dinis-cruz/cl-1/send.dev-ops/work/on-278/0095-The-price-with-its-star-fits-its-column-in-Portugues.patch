@@ -1,7 +1,7 @@
-From 7784a2257e603f933b59ccfe5a30c45977624458 Mon Sep 17 00:00:00 2001
+From 39147fa4a8e4d369d77d2cce40685fdaa791de7b Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Thu, 31 Dec 2026 17:19:58 +0000
-Subject: [PATCH 95/95] The price with its star fits its column in Portuguese
+Subject: [PATCH 95/97] The price with its star fits its column in Portuguese
  with large letters (Issues__Send #82)
 
 Agent: cl-1.send.dev-ops@dinis

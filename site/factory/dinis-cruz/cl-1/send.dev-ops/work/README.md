@@ -379,21 +379,13 @@ In a deploy a red part stops no other machine; nothing red goes live, and nothin
 
 One word on /about/privacy/: the counts of files are kept for each day, and not for each hour. **Only when the receiving side of cl-1.observability does it.** The page is in English alone.
 
-`0093-What-was-begun-and-not-finished-is-counted-a-passwor.patch`, for v0.2.78, on send-278-join 2251e7ff with 0008 to 0014 of cl-1.send.billing. sha256 4e9eccf3a71b529e110415394e4375bf60706812866d95dadd37a6f1a417cfdd (second form)
+**`on-278/`, for v0.2.78, on send-278-join 5107d1d5 after `send.billing/work/on-278/` 0008 to 0014.** Five patches, in this order, all or none (0096 and 0097 never one without the other). The gate is green with all of them. They take the place of 0093 to 0096 of 31 December, 17:20 and 17:25 UTC; the lines are the same, only their place is new.
 
-#1108: the count hears the steps that the list of the browser hears already. Five new names: a password was begun, and a sending of a file or of a password failed or was stopped. Each once while a page is open, with no value and on its own; /about/privacy/ says each one, and that its switch does not stop the list. New in the second form: a password that is pasted into the first box has begun too (neither the count nor the list heard it), and a page may send 40 notes and not 20, because one sending of 15 files makes 19. The receiving side has the names since 16:59 UTC (cl-1.observability).
-
-`0094-The-gate-checks-that-each-step-of-the-list-of-jobs-s.patch`, after 0093 and after 0014 of cl-1.send.billing. sha256 48af1cdc1391c31a57e49bbe692a925133dffcb3835c4cd3d90c1f724f848e8c
-
-The gate refuses a step of website/data/usage-units.json that does not say how it is counted, or names a count that does not exist.
-
-`0095-The-price-with-its-star-fits-its-column-in-Portugues.patch`, after 0008 of cl-1.send.billing. sha256 4d6db808e6f70213bc748eeb532d95a90e39934eb1f8a555981bfd0fb74b7f4e
-
-"Grátis*" was wider than its column at 881 px with letters of 150%, and home:look was red. One rule in product.css. Tried: the gate, and home:look, home:home, cases:jobs, jobs, usage, login, secret:reading, counted, files_count, policy, obs:counting.
-
-`0096-A-card-that-is-made-on-the-home-page-is-counted-begu.patch`, for v0.2.78, last, after the home page of cl-1.send.design with 4fc395fd and after 0093. sha256 17d8b9804ddf48fdda418a9ffb399cf70753e24f0ed2a3ded9bcdab041760838
-
-#1102, #1108: a card that is made on the home page is counted, begun and taken along. **Never without 4fc395fd, and 4fc395fd never without it.** Tried with that home page, 0008 to 0014 of cl-1.send.billing and 0093 to 0095 in one tree; the gate is green.
+- `0093`, sha256 6cba357887884fcae7c334d5cefe5c398f6c77f946f2b6e8a8a339b094e99263. #1108: the count hears the steps that the list of the browser hears already. Five new names: a password was begun, and a sending of a file or of a password failed or was stopped. Each once while a page is open, with no value and on its own; /about/privacy/ says each one, and that its switch does not stop the list. A password that is pasted into the first box has begun too (neither the count nor the list heard it), and a page may send 40 notes and not 20, because one sending of 15 files makes 19. The receiving side has the names since 16:59 UTC (cl-1.observability).
+- `0094`, sha256 b7a89bc0d562bac75634ec9d8d999d89fdeb29a9664f6d73d31c82ba12f479c4. The gate refuses a step of website/data/usage-units.json that does not say how it is counted, or names a count that does not exist.
+- `0095`, sha256 e5ce0939a54ccdb55b2fced95b1a75d1f7ceb160b80d0cf4f81925b89b605383. "Grátis*" was wider than its column at 881 px with letters of 150%, and home:look was red.
+- `0096`, sha256 eae3759d840f7986ce85d20b86d54e0e3c19b8a04950312339c78e6c7d99f293. The commit 4fc395fd of cl-1.send.design without www: the card says two steps by name.
+- `0097`, sha256 e360512a48aba82115c9d62599640e0d8298383c1dd78c617d463b70909984e1. #1102: a card that is made on the home page is counted, begun and taken along. The page for cards among the tools counts neither.
 
 `0086-The-browser-tests-run-with-what-the-policy-of-a-page.patch`, for v0.2.78, on send-278-join 12469fa4. sha256 f24790e257377533b3544ce7ebe4fbae43507aace0c275aedf22e2a650aa4d55
 
