@@ -39,7 +39,9 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 - **v0.2.82:** the closed set is unchanged (tree 848220a7). cl-2.send.dev makes the last commit on top of v0.2.81: hand-ins 3 and 4 of cl-2.send.skill, file 3 of cl-2.send.feedback, then number, notes and rows; the four git numbers of the skill are made again as the last step. Then the whole run, QA, cl-2.security, account C, Dinis's yes. cl-2.send.skill gets the tree, for 1242
 - **Google Drive, decided** (Dinis, 31 December, 22:11:50 UTC, b.maestro's session, event e1a536ad, read at the source): the behaviour stays, he wants to test it; the privacy page names the other sites. cl-2.send.drive writes it; into v0.2.82 if it is in time, else v0.2.83
 - **v0.2.83:** 1237, 1239, 1243, 1249, 1238, 1209 and 1248, joined by cl-2.send.drive on 848220a7; the whole run is going on
-- **Later:** 1253, 1254, 1251, 1255, 1234, 1240, 1244, persona 0023 and 0024, and large uploads (1215, 1236) as a new pull request
+- **For cl-2.security, after the set of v0.2.83:** 1256 (#536, a vault key for one person, by cl-2.send.crm): the copy of the session storage for the new window, and the second path in makeSecret of send.js. cl-2.send.crm makes it again on the tree of v0.2.83, when I send it
+- **v0.2.82 is joined in the container of cl-2.send.dev** (22:15 UTC): tree 480a463e, nothing pushed before cl-2.security has read the three late patches
+- **Later:** 1256, 1253, 1254, 1251, 1255, 1234, 1240, 1244, persona 0023 and 0024, and large uploads (1215, 1236) as a new pull request
 - **openrouter.platform:** 8774901d waits for cl-2.security, then API v0.4.0 and the picture page. "Give somebody a key" waits for Dinis
 
 **Commits (Dinis, 31 December, 22:09:33 UTC, event e0ba932a, read at the source):** the exact name and the signature of the agent that made it, on every commit, and just "Claude" as co-author. It is in the common part, and told to those who are at work now: dev, drive, feedback, persona, openrouter, design, crm, dev-ops. **Tell the others when I wake them:** issues, skill, ambassador, pm, tools, llm, billing, qa.
