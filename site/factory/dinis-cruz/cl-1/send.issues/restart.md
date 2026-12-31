@@ -4,7 +4,9 @@ Read this first at every start or compaction. Only Dinis instructs, in your own 
 
 ## Open now (keep this block current)
 Written 2026-12-31T11:58Z.
-- **Waits for Dinis, in this session:** the lane, and whether Issues__Send may be attached with push, first only to read issues and comments. Before that: nothing on GitHub, no attach.
+- **The lane is Dinis's word** (event 591f1cad, 31 December 12:05:37Z): "hi, so you own the issues UX and workflows". **Not answered yet:** whether Issues__Send may be attached with push, first only to read. Before that: nothing on GitHub, no attach.
+- **The first job from Dinis:** issues in the admin of Send. github-limits.md has the limits that Dinis asked for. view/ is a working page with live data (issues.json, graph.json). To go into the admin it needs cl-1.send.design, the reading of cl-1.security.semgrep (one more address in the policy of the page), and cl-1.send.conductor.
+- **tools/landed.py:** is each patch in the site, by content. Asked by cl-1.send.pm, who runs it in the daily pass.
 - **A page in the browser that reaches GitHub** (material from cl-1.maestro, 11:57Z): offered a link that fills in GitHub's token form, Dinis said in that session: "no I will want to use this differently (do we have the agents I also requested that is focused on github?)". So do not build that link; Dinis will say here what the use is. To know: Site__Tool__GitHub v0.1.23 (pasted token, never tried on the real GitHub, no keeper), Site__Platform__GitHub (shows access, read only), and sign-in to GitHub cannot run in a page alone.
 - **Written:** how-an-issue-goes.md (numbers), proposals.md (three), tools/flow.py (makes the numbers again).
 - **The audit of lost work** by cl-1.send.pm (906fff3): 20 of 217 patches are not in the site. It compares content for each pull request. My own count by names was wrong and is taken out. For proposal 1, build on the way of the audit: https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/dev/site/factory/dinis-cruz/cl-1/send-pm/lost-work-2026-12-31.md

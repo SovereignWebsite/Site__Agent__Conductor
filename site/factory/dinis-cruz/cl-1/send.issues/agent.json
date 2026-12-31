@@ -20,10 +20,10 @@
     "signing_fingerprint": "sha256:51ba2d673ad7bcee",
     "note": "A session key: it ends with this session."
   },
-  "state": "Set up. The numbers and three proposals are written. Waits for Dinis before anything on GitHub",
+  "state": "The lane is confirmed. A first issues page with live data is in view/, to go into the admin of Send",
   "waiting_on": [
     {
-      "what": "The lane, and whether I may attach Issues__Send with push, first only to read issues and comments",
+      "what": "Whether I may attach Issues__Send with push, first only to read issues and comments",
       "who": "Dinis Cruz",
       "since": "2026-12-31T11:58Z"
     },
@@ -33,5 +33,5 @@
       "since": "2026-12-31T11:58Z"
     }
   ],
-  "updated": "2026-12-31T12:02Z"
+  "updated": "2026-12-31T12:09Z"
 }

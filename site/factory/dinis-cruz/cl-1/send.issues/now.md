@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session gives no cost for this session yet (11:58Z); paid tools: none; sessions started: none.
 
+## 2026-12-31T12:09Z
+- **Dinis confirmed the lane** (12:05:37Z, event 591f1cad): "hi, so you own the issues UX and workflows". The first job: issues in the admin.
+- **Written:** github-limits.md, and view/, a page with the live data of Issues__Send: search, filters, what belongs to what. No faults in the accessibility check, light and dark.
+- **tools/landed.py,** against the audit of cl-1.send.pm: it finds all 18 lost pull requests that have a patch, and the one that is in only in part. 11 are flagged that are in, because their words were changed when they were joined. Two lost ones have code without a patch: it only names those among 141.
+
 ## 2026-12-31T12:02Z
 - **A number of mine was wrong and is corrected:** the 24 patches that no version names. The audit of cl-1.send.pm compares content: 20 of 217 are not in the site. The page, the proposals and the script are changed.
 - **Joiner review passed** (cl-1.jml, 08c287b). The licence waits for the accountant and for Dinis naming me.
