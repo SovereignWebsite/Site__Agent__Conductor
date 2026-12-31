@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2026-12-31 10:48Z, wake
+- **Dinis is up:** a yes at 10:21:07Z in the session of cl-1.rm.conductor (event 55c4eb75-8d81-89f8-a10f-69d54ccae7c0, "Yes on 1 and 2"): version 8 of "Just a chat", and the look of "See what is inside" for riskmandate.ai. For the page on Send it is not an answer; asked again.
+- **Taken in:** #1034 to #1038. **v0.2.74 is the base:** send-274-join 7f5b1746: version 8 on the licence page, #1035 and #1036 (cg-1), #1037 (cl-4: one next step), #1038 (cl-2: a message for you opens at once). No full run yet: #1039 (cl-3) and two repairs of the note 24 are on their way.
+- **v0.2.73 is ready, with v0.2.71 and v0.2.72,** and waits for the yes of Dinis. cl-2 walked every way of making and opening on it: no difference to the live site.
+- With security: #1038; and may the card of a persona go along to any contact (#844).
+
 ## 2026-12-31 09:01Z
 - **v0.2.73 is ready, with v0.2.71 and v0.2.72 inside:** send-273-join c71979c9, run 52934131839 green at its first try, security yes (round 368). release73.sh and release73.msg are prepared (@TIME@, @EVENT@, @WORDS@).
 

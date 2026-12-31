@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T08:48Z",
+ "checked_at": "2026-12-31T10:48Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -126,6 +126,11 @@
      ],
      "done": [
       {
+       "when": "2026-12-31T10:26Z",
+       "text": "Live, from my drawing: see what is inside a picture",
+       "url": "https://images.tool.sovereignweb.site/v0.2.0/"
+      },
+      {
        "when": "2026-12-30T18:09Z",
        "text": "See what is inside a picture, as a page to click",
        "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-977/work/cl-1.send.design/inside.html"
@@ -144,14 +149,9 @@
        "when": "2026-12-30T14:41Z",
        "text": "Live in v0.2.62: the user area shows which Google account a persona is kept in",
        "url": "https://send.sgit.ai/login/"
-      },
-      {
-       "when": "2026-12-30T13:56Z",
-       "text": "Ask Send on a phone, as a page to press, with a review",
-       "url": "https://sovereignwebsite.github.io/Issues__Send/issues/send-951/work/cl-1.send.design/phone.html"
       }
      ],
-     "updated": "2026-12-31T00:44Z"
+     "updated": "2026-12-31T10:26Z"
     },
     {
      "name": "cl-1.send.drive",
@@ -215,7 +215,7 @@
      "does": "How Send is tested, built and put live: faster, and it stops at the first thing that is broken (534)",
      "state": "works",
      "session": "session_018yvwtMvuUeH4ARiXGvHTmF",
-     "now": "A second try of a failed publishing works again: handed in. Next: your recording of the slow pages (845)",
+     "now": "A weekly run of the tests with a date 45 days ahead: built, waits for the reading of security. Next: your recording of the slow pages (845)",
      "waits_for_dinis": [
       {
        "what": "Does an answer from Admin, Decisions count as your instruction, but for going live, money, writing to people and keys?",
@@ -254,7 +254,7 @@
        "url": "https://send.sgit.ai/admin/timeline/"
       }
      ],
-     "updated": "2026-12-30T20:11Z"
+     "updated": "2026-12-31T09:02Z"
     },
     {
      "name": "cl-1.send.website",
