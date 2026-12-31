@@ -343,9 +343,9 @@ A failure about two pictures is a short line and takes no memory (tests/short.mj
 
 A part of the tests that holds more than 3 GB of memory in its node processes is stopped, red, and named (tests/memory.mjs). Tried with the real case, feedback_page without 0081: stopped at 3.1 GB, and the line says so. 0078, 0081 and 0082 go on send-274-join 83606e75 in this order.
 
-`0083-A-released-frame-of-ours-does-not-stop-the-build-of-.patch`, on send-274-join f3b8d69e. sha256 028c5f5fc236493ef26817a3598e1630c8e758ef8d41f816d3e9a53fccd23316
+`0084-The-gate-is-red-when-the-frame-of-the-version-that-i.patch`, for v0.2.75, on send-274-join a4182f61. sha256 54d15b605c8b4da0246647fe5afb4e51cdac84ec87389e701fbad71e357a5a13
 
-The build of a copy that somebody else runs (tools/own.mjs) stopped, because the frame of v0.2.74 is kept already and that of a copy is another one. Now a copy takes no kept frame along and gives none. The five tests of `own` are green on f3b8d69e.
+The gate is red when website/frames/ holds the version of tools/version.json. The gate and the test of it are green. 0083 (the build of a copy) is taken back: the folder that was too early is gone in a4182f61.
 
 `send-mjs/nine/`: the page, send.mjs, and the two programs in Go that cl-3.send.conductor wrote from the description alone, as the three routes of nine.mjs (#713, part 6, by cg-2.send.conductor). Run on 28 December, 22:53Z, with 0030 to 0035 and real pictures, two texts for each kind: for anybody and in two halves nine of nine, with the maker in Go once as a drawing and once as a strip. For one key: four of four between the page and send.mjs; the programs in Go have nothing for a key, and the test says so.
 

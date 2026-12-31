@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: in the newest entry that has it, from get_session; paid tools: none; sessions started: none.
 
+## 2026-12-31T12:55Z
+- **0084:** the gate says when a frame is frozen too early. **0083** is taken back, not needed.
+
 ## 2026-12-31T12:46Z
 - **0083:** the repair for the red part "own" in the full run of v0.2.74 (52965830034).
 - **0078** had its rehearsal at GitHub (52961303583): green, and nothing was published. **0081 and 0082** are joined.

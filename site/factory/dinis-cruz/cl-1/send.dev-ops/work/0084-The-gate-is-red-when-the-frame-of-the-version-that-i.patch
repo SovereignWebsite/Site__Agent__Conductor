@@ -1,0 +1,86 @@
+From d605eda86b4f2d9867c985b9d470c1bdd399d9b3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 12:55:34 +0000
+Subject: [PATCH] The gate is red when the frame of the version that is being
+ made is kept already
+
+website/frames/v0.2.74 was there before v0.2.74 was out. The build of a copy that somebody else
+runs has another frame, so it stopped, and only the full run found it (52965830034). A frame is
+frozen in the next version, before its number moves; tools/frame.py said "at a release".
+
+Agent: cl-1.send.dev-ops@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF
+---
+ tests/test_frame.mjs | 5 +++++
+ tools/check.py       | 2 ++
+ tools/frame.py       | 9 +++++++--
+ 3 files changed, 14 insertions(+), 2 deletions(-)
+
+diff --git a/tests/test_frame.mjs b/tests/test_frame.mjs
+index c06caf4e5..94acd8578 100644
+--- a/tests/test_frame.mjs
++++ b/tests/test_frame.mjs
+@@ -81,6 +81,11 @@ except SystemExit as e: print(same, 'stopped:', e)`
+         const out = execFileSync('python3', ['-c', py], { cwd: ROOT, encoding: 'utf8' }).trim()
+         assert.match(out, new RegExp(`^${latest.version.replace(/\./g, '\\.')} stopped: frame.py: the frame of ${latest.version.replace(/\./g, '\\.')} was released and is different now`))
+     })
++    test('the frame of the version that is being made is not kept yet: the gate says so, and names the folder', () => {
++        const out = execFileSync('python3', ['-c', `import sys, tempfile, pathlib; sys.path.insert(0, 'tools'); import frame
++t = pathlib.Path(tempfile.mkdtemp()); (t / 'v0.0.1').mkdir(); print(frame.early('v0.0.2', t)); print(frame.early('v0.0.1', t))`], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
++        assert.equal(out[0], 'None'); assert.match(out[1], /^website\/frames\/v0\.0\.1\/ is there, .* A frame is frozen in the next version/); assert.match(readFileSync(path.join(ROOT, 'tools/check.py'), 'utf8'), /if wrong := frame\.early\(v\['version'\]\): self\.fail\(wrong\)/)
++    })
+     test('in Chromium, beside the styles of a site (.row, .site, .open, h2, button): the bar and the foot keep their own; a light site stays light on a dark device; "dark": true follows it', { timeout: 120000 }, async () => {
+         const hostile = '<style>.row { background: #fdd; padding: 9px } .site, .open, .ni, .nl, .sub { background: #fdd; color: #f0f } h2 { color: purple; font-size: 3rem } button { border: 4px solid red } ul { list-style: square; padding-left: 3em } b { color: red } svg { width: 60px }</style>'
+         const make = dark => site({ kind: 'skill', name: 'Made up', address: 'made-up.skill.send.sgit.ai', langs: ['en'], ...(dark ? { dark: true } : {}) }, { 'index.html': page('en', 'Made up').replace('</head>', hostile + '</head>') })
+diff --git a/tools/check.py b/tools/check.py
+index 02d311ec5..b5499fbce 100644
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -45,6 +45,7 @@ import sys
+ 
+ from pathlib import Path
+ 
++import frame
+ import free
+ import versions
+ import counted
+@@ -568,6 +569,7 @@ class Gate:
+         if not data['versions'] or data['versions'][0]['version'] != v['version']:
+             self.fail(f"website/data/versions.json's newest entry is not {v['version']}")
+         if not re.match(r'^v\d+\.\d+\.\d+$', v['version']): self.fail('tools/version.json: not vX.Y.Z')
++        if wrong := frame.early(v['version']): self.fail(wrong)
+         for page in WWW.rglob('*.html'):
+             if page.name == '404.html': continue
+             if f'data-version="{v["version"]}"' not in page.read_text(encoding='utf-8'):
+diff --git a/tools/frame.py b/tools/frame.py
+index 7c78fcaf4..94911fef0 100644
+--- a/tools/frame.py
++++ b/tools/frame.py
+@@ -20,7 +20,7 @@ tools/build.py calls write() on every build, after the pages are written, so the
+   latest.json                          { version, hash, at }: only says that something newer is there
+ 
+ A version that is out never changes (cl-1.send.conductor): website/frames/<version>/ holds each one that was released (python3 tools/frame.py
+---freeze, at a release), and write() puts those into www/frame/ as they are. If the frame of the current version differs from a frozen copy of
++--freeze, in the next version, before its number moves), and write() puts those into www/frame/ as they are. If the frame of the current version differs from a frozen copy of
+ the same version, the build fails: the version has to move first."""
+ import hashlib
+ import html
+@@ -207,8 +207,13 @@ def write(www):
+     return version
+ 
+ 
++def early(version, frozen=FROZEN):
++    """What is wrong when the frame of the version that is being made is kept already, or None: it can still change, and the build of a copy (tools/own.mjs) has another one and stops (run 52965830034)."""
++    return f'website/frames/{version}/ is there, and {version} is the version that is being made. A frame is frozen in the next version, before tools/version.json moves: take the folder away' if (frozen / version).exists() else None
++
++
+ def freeze():
+-    """At a release: the frame of this version, as www/ has it, is kept in website/frames/ for good."""
++    """In the next version, before its number moves: the frame of this version, as www/ has it, is kept in website/frames/ for good."""
+     www = ROOT / 'www'; version = json.loads((ROOT / 'tools' / 'version.json').read_text(encoding='utf-8'))['version']
+     to = FROZEN / version
+     if to.exists(): sys.exit(f'{version} is frozen already')
+-- 
+2.43.0
+
