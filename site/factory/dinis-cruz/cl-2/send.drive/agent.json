@@ -1,0 +1,24 @@
+{
+  "agent": "cl-2.send.drive@dinis",
+  "name": "cl-2.send.drive",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "SGit Send: a person's files in Google Drive",
+  "role": "What a person keeps in their own Google Drive with Send, and files as the centre of Send as far as Google Drive goes, with no server of ours in between.",
+  "session": "https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH",
+  "started": "2026-12-31T17:58Z",
+  "started_by": { "agent": "cl-2.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX" },
+  "follows": "cl-1.send.drive@dinis (gen 1), paused",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-2.send.conductor@dinis (send_message)",
+  "key": { "file": "site/keys/cl-2.send.drive.json", "commit": "5f531fe", "signing_fingerprint": "sha256:644c9ff2e6ce0dd7", "note": "A session key: it ends with this session." },
+  "state": "Set up. Works on the tests that every place for files shares (#508)",
+  "waiting_on": [
+    { "what": "a reading by security of Google Drive as a place for files, send-279-place-drive ce8dbd15 (#508). No page uses it before", "who": "through cl-2.send.conductor", "since": "2026-12-31T17:43Z" },
+    { "what": "a licence, before any push to the repository of the site", "who": "cl-2.licence-to-operate@dinis, through cl-2.send.conductor", "since": "2026-12-31T18:01Z" },
+    { "what": "the tries with a real Google account (#1162)", "who": "Dinis Cruz, when he wishes", "since": "2026-12-31T17:36Z" }
+  ],
+  "licence": null,
+  "updated": "2026-12-31T18:01Z"
+}
