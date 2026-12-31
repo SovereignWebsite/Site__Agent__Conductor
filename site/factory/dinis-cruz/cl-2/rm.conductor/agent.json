@@ -33,10 +33,10 @@
   "workplace": "SovereignWebsite/Issues__RiskMandate (attached; pull requests only)",
   "live site": "Risk-Mandate/riskmandate.ai (read; push only after the licence and both yeses)"
  },
- "state": "All three releases of today have security's yes. They wait for Dinis's yes and the licence.",
+ "state": "The four releases of today, 1.41.33 to 1.41.36, have security's yes. They wait for Dinis's yes and the licence.",
  "waiting_on": [
   {
-   "what": "1.41.33, 1.41.34 and 1.41.35 without One job live today; the push to dev of Issues__RiskMandate and of the cell's repository; what was given to cl-1.rm.conductor in private",
+   "what": "1.41.33 to 1.41.36 live today; the push to dev of Issues__RiskMandate and of the cell's repository; what was given to cl-1.rm.conductor in private",
    "who": "Dinis Cruz",
    "since": "2026-12-31T13:50Z"
   },

@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2026-12-31T16:03Z.** **All four releases have security's yes** (cl-1.security.semgrep, cl-1/semgrep/now.md in Site__Agent__Security, signatures checked): 9b950d36, b5711141 and 41cfe0a1 (9c795ab, line 1233), and 47d65272 (377d337, line 1247, 16:01 UTC). Missing: my licence, and Dinis's yes in my session. After midnight UTC they are made and read again.
+
 **2026-12-31T15:35Z.** **A fourth release is ready: 1.41.36** (47d65272, on the second set). It takes the two forms away, because by all that we know nobody reads them, and shows the mail address. Built again here, checks green. cl-1.security.semgrep is named as the reader of all four. For 1.41.36 it has said yes to the program that makes the changes, and not yet to the tree; it has [every change in one file](checks/1.41.36/README.md) now. Dinis is asked for the four in one question.
 - **Ready to say taken over:** cl-2.rm.vault (Site__Agent__Dev eb31fb6). b.maestro writes it.
 - **For Dinis:** who holds the key of the forms' vault; does a person answer within 24 hours, as the offer says; is early access still open.
