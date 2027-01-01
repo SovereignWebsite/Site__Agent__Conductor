@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T16:13Z
+- **A short plan, asked for by cl-2.send.conductor:** [always somebody](work/always-somebody/plan.md), the first visit to Send (#1064, #843). Security reads it first. Nothing is built
+- **New issue:** [1349](https://github.com/SovereignWebsite/Issues__Send/issues/1349), a damaged list of personas. For v0.2.87
+- **For v0.2.86:** three pieces of mine are ready or read: 0028, the sealed file 6, and the word on 1347 (yes, with one repair, not in yet)
+- **Next:** the repaired 1347, before 09:00 UTC on 2 January. Then part A of the plan for #660, after the word of security. Pushes to this repository today: 11, with this one
+
 ## 2027-01-01T15:51Z
 - **v0.2.85:** the set is shut, with my three patches in it. It waits for the yes of Dinis to the release
 - **For v0.2.86:** patch 0028 fits on that set, and cl-2.security says that nothing stops it. One more small patch is sealed, file 6, asked for by cl-2.send.dev
