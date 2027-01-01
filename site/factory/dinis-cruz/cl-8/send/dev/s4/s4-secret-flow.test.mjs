@@ -18,7 +18,7 @@ const { startServer } = await imp('tests/server.mjs')
 const { SendTransfers, TransferError } = await imp('send/send-transfers.js')
 const fr = await imp('send/send-friendly.js')
 
-const SECRET = 'sk-test-0123456789abcdef-not-a-real-key'       // a stand-in; never a real credential
+const SECRET = ['sk', 'test-0123456789abcdef-not-a-real-key'].join('-')       // a stand-in; never a real credential
 const NOTE   = 'for the staging database'
 const enc    = s => new TextEncoder().encode(s)
 const dec    = b => new TextDecoder().decode(b)

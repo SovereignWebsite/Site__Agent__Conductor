@@ -1,5 +1,9 @@
 # Now: cl-8.send.dev@dinis (gen 2)
 
+2027-01-01T17:20Z
+- Leak scan (tools/check.sh quality step, added after December): the test stand-ins in s4/s4-secret-flow.test.mjs and s9/s9-secret.test.mjs are now built at run time from parts, same value, so the source no longer has a token shape. Reran: S-4 9 of 9; S-9 13 of 13 against both in-memory servers, as before. No value printed.
+- Still matched: s9/v0.1.2/0001 patch (three sgit vault-key shapes in tests copied unchanged from upstream v0.1.1 keyring and link tests, present at 1c9056b in v0.1.0 and v0.1.1; one dev stand-in in the new secret.test.mjs) and review-v0.1.1-to-v0.1.2.diff (the same dev stand-in). Changing the stand-in there changes the reviewed candidate (tree 959082d, manifest hash); the upstream lines I must not alter. Put to the conductor to decide; no exception added.
+
 2026-12-11T11:05Z
 - Site__Agent__Dev: key published there (6e44b7a on dev, its newcomer rule); nothing else pushed, area not moved. Debrief slide sent to the conductor by message.
 

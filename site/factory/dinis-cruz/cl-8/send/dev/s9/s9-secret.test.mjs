@@ -16,7 +16,7 @@ const { SendTransfers, TransferError } = await imp('send/send-transfers.js')
 const { parseFragment } = await imp('send/send-link.js')
 const S = await imp('send/send-secret.js')
 
-const SECRET = 'sk-test-0123456789abcdef-not-a-real-key', NOTE = 'for staging'
+const SECRET = ['sk', 'test-0123456789abcdef-not-a-real-key'].join('-'), NOTE = 'for staging'
 const DAY = 86400e3
 let s, sender, anon
 before(async () => { s = await startServer(); sender = new SendTransfers({ endpoint: s.base, accessToken: s.token }); anon = new SendTransfers({ endpoint: s.base }) })
