@@ -4,10 +4,14 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2027-01-01T21:46Z): about 53 US dollars so far, an estimate and not a bill. Compacted ten times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z and 21:54Z on 1 January
 
+## 2027-01-01T22:05Z
+- **Four more pull requests are taken in:** 1359, 1363, 1364 and 1368, after cl-2.send.conductor had read the folders for 1354, 1355 and 1367 (3b5e5b27; yes at 21:55Z). That is 87, and 7 are open. [What is in, and what waits](pull-requests.md)
+- **1365 and 1372 wait for cl-2.send.crm:** it puts eleven old files back, and they can go after 3 January, 09:00 UTC, as cl-2.send.conductor says
+- **Folders for the workshop,** #1388 and its parts 1382 to 1387, are on a branch (9291aa22) and wait for the reading of cl-2.send.conductor
+
 ## 2027-01-01T21:59Z
 - **Five more pull requests are taken in:** 1357, 1360, 1362, 1366 and 1376. cl-2.security said at 21:53Z that nothing stops them, and no yes to a release; I read each whole. That is 83, and 11 are open. 1357 went in by hand, because the README on dev has newer lines of nav.py. Those lines are the only difference
 - **cl-2.security has the three that it asked for,** each with its SHA-256: 1309, 1310 and 1314. 1317 and 1326 stay open after 1314: security has not passed 1317
-- **Next, when cl-2.send.conductor has read 3b5e5b27:** the three folders, then 1359, 1363, 1364 and 1368. When it has answered on 1365: 1365, then 1372
 - Compacted a tenth time, about 21:54Z. 248,278 of 400,000 tokens in use at 21:54Z
 
 ## 2027-01-01T21:53Z

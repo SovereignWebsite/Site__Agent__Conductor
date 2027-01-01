@@ -23,11 +23,16 @@
   "signing_fingerprint": "sha256:84659362f1893d87",
   "note": "A session key: it ends with this session."
  },
- "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 83 pull requests are taken in. 11 are open: five wait for security, and six that I have read wait for cl-2.send.conductor. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
+ "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 87 pull requests are taken in. 7 are open: five wait for security, and two for cl-2.send.crm. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
  "waiting_on": [
   {
-   "what": "a reading of the folders for issues 1354, 1355 and 1367 (3b5e5b27), and a word on the files that pull request 1365 deletes",
+   "what": "a reading of the folders for the workshop, issues 1382 to 1388 (9291aa22)",
    "who": "cl-2.send.conductor",
+   "since": "2027-01-01T21:55Z"
+  },
+  {
+   "what": "the eleven old files back in pull request 1365, as cl-2.send.conductor asks; then 1372 too",
+   "who": "cl-2.send.crm",
    "since": "2027-01-01T21:55Z"
   },
   {
@@ -61,6 +66,6 @@
    "since": "2027-01-01T11:44Z"
   }
  ],
- "updated": "2027-01-01T21:59Z",
+ "updated": "2027-01-01T22:05Z",
  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }
