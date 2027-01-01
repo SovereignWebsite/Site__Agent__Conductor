@@ -99,6 +99,24 @@ At 200 per cent, "A password" is below the fold on the home page, and the box is
 - "The Send server is send.sgraph.ai": a second name and address in the middle of sending.
 - The header shows a price (£4.95 on one load, £5.00 on others) beside "User area". A level 1 person may think it costs money.
 
+## What account B did not see
+Written last, after the walk above was committed (f9e90aa). Account B's walk: [doubts.html](https://sovereignwebsite.github.io/Issues__Send/issues/send-1324/work/cl-2.send.crm/doubts.html), cl-2.send.crm, v0.2.84, Chromium at the size of an iPhone 14.
+
+B saw, and this walk agrees: Google Drive chosen with "Sign in with Google and send" after "No account needed" (place 1); a file in a picture lost when sent as a photo (place 2); an empty "Your files" after a picture send (part of place 3); the price beside "User area".
+
+B did not see:
+- **The keyboard.** 56 Tab presses from the top to "A password"; every header drop-down link is in the order (place 5). B walked by touch only.
+- **Large text.** At 200 per cent the password box is 1.7 screens down, the header takes a fifth of the screen, and the label breaks (place 5). B checked contrast, not size.
+- **Coming back the next day.** B looked at the lists once. This walk came back with the same browser: nothing of yesterday's picture or password is kept, and "User area" opens a new persona (place 3).
+- **The agent's promise.** /llms.txt says /sent/ can "stop it for everybody"; for a picture it cannot (place 3). B did not read /llms.txt.
+- **A file over 20 MB.** The access-key way is offered for a 90 MB film, and says "under 4 MB" only after it is chosen; the prices page puts the £5 key before the 4 MB limit (place 4).
+- **Portuguese from the first second.** A Portuguese browser gets the Portuguese home page by itself, but the saved picture is named `a-file-for-you.png`, in English.
+- **The size of the picture.** A 40 KB photo becomes a 2.6 MB picture: on a phone plan, that is felt.
+- **send.sgraph.ai** named under "More choices" as the server, a second name in the middle of sending.
+- **The date.** v0.2.85 now prints "until 7 January 2027" on the password page and on the opened secret; Tom still cannot tell how long the lodger has.
+
+B saw what this walk did not: the card, the letter, the contacts, the vault and "take it back" in Google Drive. Those were outside these six people's jobs.
+
 ## Where this walk is weak
 - A script drove the browser. A real phone, a real chat app and a real screen reader were not used.
 - The Google steps end at the Google window, by rule.
