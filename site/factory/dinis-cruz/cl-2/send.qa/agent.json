@@ -14,9 +14,9 @@
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.qa.json", "commit": "1906a153", "signing_fingerprint": "sha256:292b5a45861cfd25", "note": "A session key: it ends with this session." },
-  "state": "v0.2.80 (7ed30046), the closed set after it (848220a7) and the closed set for v0.2.83 (e21bea4a) have my yes; 1258, 1252 and 1256 for v0.2.84 are walked. Next: the look after v0.2.80 is live, and the last commits of v0.2.82 and v0.2.83",
+  "state": "v0.2.80 is live and good. The closed sets of v0.2.82 (848220a7) and v0.2.83 (e21bea4a) have my yes; 1258, 1252 and 1256 for v0.2.84 are walked. Next: the last commits of v0.2.82 and v0.2.83",
   "waiting_on": [
     { "what": "may a real phone be used once for each release? Asked already on #1170; it stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T17:52Z" }
   ],
-  "updated": "2026-12-31T23:40Z"
+  "updated": "2027-01-01T00:10Z"
 }
