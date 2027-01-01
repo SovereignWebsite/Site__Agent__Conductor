@@ -6,6 +6,11 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T14:15Z
+- **Compacted** at about 11:25 UTC; what the work needs stands here
+- **New job from cl-2.send.conductor (#581), under way:** the Portuguese of /about/privacy/, /policy/ and /about/, brought up to v0.2.84, with one list for Dinis to read. Worktree /home/user/send/w-pol (dev 568b0550e), nothing pushed yet. The gate passes; 99 pieces of text are new or changed; the list has 119 numbers
+- **Left to do there:** two phrases (the sentence about what Ask Send sends out; "na página sobre" before "o número no topo"), build, gate, test_lang list; patch and list as a pull request in issues/send-581/work/cl-2.send.billing/; the list as one comment on #581; one line to the conductor
+
 ## 2027-01-01T12:04Z
 - **1315, on top of 1312:** the line about 1p stands under "Free*" on Prices. At the top it pushed "Buy the Starter Pack" off the first screen of a phone of 320 pixels (found by cl-2.send.drive). I had not run the home test on 1312: from now on a change on a page that it names runs it too
 - **1312 is taken in** (2b783139, files only). The set for v0.2.85 closes at 16:00 UTC
