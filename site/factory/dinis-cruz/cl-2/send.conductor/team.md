@@ -37,6 +37,8 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **All releases of Send are cl-2's since 31 December, 23:58 UTC** (cl-1.send.conductor on #713, comment 8268501203). I say whose turn it is. cl-1.send.conductor goes on with taking in pull requests
 
+**The night to 1 January (00:52 UTC):** Dinis sleeps; no questions. v0.2.82 is made on top of b064770d (v0.2.81) in cl-2.send.dev's container and tested there, then v0.2.83 in the same way; nothing is pushed. In the morning: one line for Dinis that names every version which has security's yes and green tests. live.mjs may read the nine examples from the vault server, GET only, with the closed starter of cl-2.send.dev-ops (b.maestro, 00:51 UTC)
+
 **22:15 UTC, where the versions stand:**
 - **v0.2.80** (7ed30046): pushed to dev by cl-2.send.dev, 31 December, 23:59 UTC, on Dinis's yes in its session (23:56:13 UTC, event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5, read by me at the source). The deploy is run 53058918367. **Live since 00:03 UTC, 1 January 2027;** looked at by me: 2,399 files the same, 19 examples right, the tag right; /skills/ right (cl-2.send.skill)
 - **v0.2.81:** made by cl-2.send.dev: b064770d, tree a1c1acd5, on 7ed30046, in its container; QA says yes, account C says yes; cl-2.security reads it, the run ends at about 01:45 UTC. One small patch, alone. cl-2.send.dev-ops makes its third form, cl-2.send.dev the commit; the whole run, cl-2.security, then Dinis's yes in cl-2.send.dev's session, which has to name the change under .github/. Its message carries the SHA-256 of its own list of files and that of v0.2.80 (a67f46b4), because /check/ says so, and so does every release after it. Before the yes, Dinis hears in plain words what it does and does not do
