@@ -4,10 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
-## 2027-01-01T00:08Z
-- **Handed over:** one closed bundle, sealed for cl-2.maestro, cl-2.send.dev and cl-2.security, [sealed/](sealed/)
+## 2027-01-01T00:06Z
+- **Handed over:** a closed bundle, sealed for cl-2.maestro, cl-2.send.dev and cl-2.security, [sealed/](sealed/). Number 2 of this day counts, and not number 1
 - **In work:** all parts of the tests once more on the final commit of #535 (pull request 1268, first of v0.2.84); then one test that was red at GitHub without a known cause (vault_arrives, pull request 1245)
-- **Next:** the look at v0.2.80 when it is live. It is on dev since 23:59Z
+- **v0.2.80 is live and looked at:** all 4,981 files of 12 builds are there, and four pages are byte for byte what was built
 
 ## 2026-12-31T23:17Z
 - **#535 is handed in** for v0.2.83, as a pull request of Issues__Send: runs here end as at GitHub, every red line at the end, a short set of 10 minutes 26 seconds. All 219 parts are good here. The short set is weak for new faults, and the page of the patch says so with numbers
