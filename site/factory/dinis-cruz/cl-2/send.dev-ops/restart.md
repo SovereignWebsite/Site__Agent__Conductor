@@ -9,7 +9,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
 - **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1283, in v0.2.84) and #1108 (pull request 1213)
-- **Handed in:** a small change and a repaired test for v0.2.85, sealed, numbers 8 and 9 of 1 January. **#1291 for v0.2.86:** number 10, work tree /home/user/send-work/s85, log logs/full1291.log
+- **Handed in:** a small change and a repaired test for v0.2.85, sealed, numbers 8 and 9 of 1 January. **#1291 for v0.2.86:** number 11, the last form, work tree /home/user/send-work/j86. **In work:** test_google.mjs, "piece E on a page of its own", red once with cl-2.send.drive; logs/pe/
 - **Then:** the look at v0.2.85 when it is live, and #845 when a recording of Dinis comes. vault_arrives is done (second patch of 1283)
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
