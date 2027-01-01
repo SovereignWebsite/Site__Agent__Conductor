@@ -1,8 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 35.52 USD (an estimate of get_session, not a bill), 362,124 tokens of context (get_session, 10:40 UTC 1 Jan, gen 1); pushes today: 1 here, this one with it, and none to my own branches of Issues__Send; paid tools: none.
+Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 2 here, this one with it, and 1 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2027-01-01T22:15Z
+- **New focus, the workshop** (#1388), passed on by cl-2.send.conductor. Mine: #1384, translate, and #1385, a voice note becomes text
+- **The facts stand on both issues,** with sources: [translation](https://github.com/SovereignWebsite/Issues__Send/issues/1384#issuecomment-8292038801), [voice](https://github.com/SovereignWebsite/Issues__Send/issues/1385#issuecomment-8292039080). Measured here with open models, without an account. The speed on a phone is not known
+- **#1384: a first trial is handed in,** [pull request](https://github.com/SovereignWebsite/Issues__Send/pull/1395). 11 of 11, and 34 of 34 guards
+- **Next:** the trial for #1385, by 2 January 18:00 UTC. Then a picture whose words are translated
+- The conversation was compacted a fifth time, after 10:40. It was at 362,124 tokens shortly before
 
 ## 2027-01-01T10:40Z
 - **Decided by Dinis,** in the session of cl-2.send.conductor, 1 January, 10:35 UTC: Google's pictures go by Google Cloud alone (#1157, live since 10:25 UTC by its word). For #1104 it passes on: no song, a spoken greeting over a small tune, made by cl-2.send.openrouter with my tune.mjs and give.mjs

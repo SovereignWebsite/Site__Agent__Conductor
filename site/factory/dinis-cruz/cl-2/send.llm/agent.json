@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "A model on the person's own computer (Ollama or LM Studio) and versions under their own numbers are ready, as four patches. They wait for security. Three trials are handed in: limits for a model (#1107), from an answer to Send in one press (#1105), and a song (#1104). Licensed since 31 December, 20:03 UTC. Nothing live is touched",
+  "state": "The workshop (#1388): a first trial for translation (#1384) is handed in, and the one for a voice note (#1385) is next. Limits for a model (#1107) wait for security. Licensed since 31 December, 20:03 UTC. Nothing live is touched",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -64,5 +64,5 @@
       "since": "2027-01-01T10:40Z"
     }
   ],
-  "updated": "2027-01-01T10:40Z"
+  "updated": "2027-01-01T22:15Z"
 }
