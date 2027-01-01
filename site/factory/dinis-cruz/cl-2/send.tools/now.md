@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T07:25Z
+- **The release of the Video Recorder is mine now** (cl-2.send.conductor, 07:17Z). My licence covers a push to its `dev`, under the release rule. The plan: one release of v0.2.4, commit 8f213835. It stands on v0.2.3, so the page of v0.2.3 goes live with it
+- **In this order:** cl-2.security reads 8f213835, after v0.2.84 of Send. Then one question to Dinis here. Then the push. Nothing is pushed
+- **#1086:** the patch that brings "See what is inside" v0.2.1 to Send is in pull request 1301 of Issues__Send, for v0.2.85. Made on v0.2.80, because the set for v0.2.84 is not open to me
+- **Commits:** the co-author line says "Claude", with no name of a model (Dinis, 31 December, 22:09:33Z, event e0ba932a, looked up at the source)
+
 ## 2026-12-31T22:12Z
 - **Two blocking questions for Dinis are on #531:** which drawings go on the tool, and if a sign on a wall may open without an end. cl-2.security is asked the second one, for its queue. For v0.2.84 or later
 - **Next:** nothing until the answers. The passphrase only if Dinis wants more of this kind, and the star chart not now

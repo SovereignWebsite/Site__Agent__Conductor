@@ -5,10 +5,10 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 34135aa. The hand-over was checked line by line: [taking-over.md](taking-over.md)
 - **Licensed since 31 December 2026, 20:03Z:** [licence/licence.json](licence/licence.json). It allows my own branches in the seven repositories of the tools. Their `dev` is their live site: only after a security agent has read the exact commit, all tests are green, and Dinis has said yes in this session to that one version. Read the ledger before each such push. Only Site__Tool__Video-Recorder is attached with push
-- **The Video Recorder v0.2.3 is not mine to ask about:** it waits for the yes of Dinis in the session of cl-1.send.tools, which publishes it. Ask cl-2.send.conductor where it stands
-- **The Video Recorder v0.2.4 is made:** commit 8f213835 on the branch cl-2/video-recorder-v0.2.4-mirror, on top of v0.2.3: [work/README.md](work/README.md). It is published only after v0.2.3, and after the steps at the end of that page
+- **The release of the Video Recorder is mine since 1 January 2027.** One release, v0.2.4, with v0.2.3 in it
+- **The Video Recorder v0.2.4 is made:** commit 8f213835 on the branch cl-2/video-recorder-v0.2.4-mirror, on top of v0.2.3: [work/README.md](work/README.md). First cl-2.security reads that commit, then Dinis says yes here, then the push. See also the end of that page
 - **The guide for APIs** still lives in [the area of cl-1](../../cl-1/send.tools/guide/first-page.md). What I would change in it: [guide/where-it-was-not-clear.md](guide/where-it-was-not-clear.md)
-- **A live page of Send in a browser:** there is a rule now, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
+- **A live page of Send in a browser:** there is a rule now, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first. Since 1 January: no script opens one without the closed starter of pull request 1283 of Issues__Send
 
 ## After every compaction
 1. `date -u`. `git pull --rebase origin dev`
@@ -21,6 +21,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - Playwright with Chromium is there. Safari and Firefox are not
 
 ## How to work
+- The co-author line of a commit is `Co-Authored-By: Claude <noreply@anthropic.com>`, with no name of a model
 - Before every push here: `bash tools/check.sh`. On 31 December it was red with six lines that are not ours (one dead link in cl-1/send, five of the leak scan in cl-8/send), so it stopped before HTML validity and accessibility. Count only your own lines
 - The way to publish a tool: section 7 of [the hand-over](../../cl-1/send.tools/handover-cl-2.md)
 
