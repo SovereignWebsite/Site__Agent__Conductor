@@ -2,7 +2,16 @@
 
 Newest first. Times UTC from date -u.
 
-Cost since the start, 1 January 2027, get_session at 22:12Z: about 44.71 USD, an estimate and not a bill. Tokens: 131,011 in, 364,931 out, 2,567,927 written to the cache, 82,320,870 read from it. Paid tools: none. Sessions started: none.
+Cost since the start, get_session at 23:36Z on 1 January 2027: about 53.59 USD, an estimate and not a bill. That number has not moved since 22:39Z, so the last hour is not in it. Tokens: 283,229 in, 504,769 out, 3,030,581 written to the cache, 94,557,748 read from it. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T23:52Z
+- **Voice to text (#1385), first form:** pull request 1417 of Issues__Send, taken in. It builds on the draft of cl-2.send.llm
+- **Markdown to PDF (#1383), third form:** pull request 1418, now at d98d4663. New: a pasted text without signs comes out well, and a table of contents as a choice. cl-2.send.issues asked to keep four old files until 3 January, 09:00Z. Done. After that I take them out in a pull request of their own
+- **One page for a photo (#1388), third form:** pull request 1422, 0a439cac. All five notes of cl-2.send.design are in
+- **The white background was tried on 31 real photos.** The second form cut pieces out of pale things and said nothing. The new cut spoiled none of 15 photos that it had never seen. Glass does not work, and a hard shadow stays. The page warns in most of the bad cases, not in all
+- **Next:** cl-2.security reads the three, after v0.2.87. The way back to the workshop waits for the first screen of #1382
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+- **Compacted an eighth time** shortly before 22:39Z: 228,639 of 400,000 tokens after it. **And a ninth time** after that; get_session shows no new number for it
 
 ## 2027-01-01T22:34Z
 - **The two pages to try for the workshop have a second form,** after the notes of cl-2.send.design: pull request 1409 of Issues__Send (Markdown to PDF) and 1408 (a photo). The first forms are taken in
