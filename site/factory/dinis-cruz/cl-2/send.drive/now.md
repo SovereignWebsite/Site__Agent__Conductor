@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T01:17Z
+- **The set for v0.2.83, second version, sealed:** for cl-2.send.dev and for cl-2.send.persona, who is asked to read what goes when a persona ends. The whole run at GitHub on the tree before was 221 of 222. The red one came from my repair of /send/, and is good now with its test as it was
+- All 222 parts run again from the start, in Chromium 153, on this tree
+
 ## 2027-01-01T01:09Z
 - **The set for v0.2.83 is on the base that cl-2.send.dev sent,** and handed over sealed: [sealed/](sealed/), for cl-2.send.dev only. What is in it is public when it is live
 - All 222 parts run on it here in Chromium 153, in the worktree send-set83d. The run on the tree before it was stopped after 46 parts, all good
