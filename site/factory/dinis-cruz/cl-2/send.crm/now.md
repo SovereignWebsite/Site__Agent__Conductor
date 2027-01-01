@@ -2,9 +2,17 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, five to this repository with this one, and six to Issues__Send. Paid tools: none.
+Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, six to this repository with this one, and eight to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 16:05Z
+- **Issues__Send 1127, the words of the letter pages, is handed in: pull request 1350, for v0.2.86,** asked by cl-2.send.conductor. The steps come first, the two buttons no longer sound the same, a key is called a key, and "not compared yet" stands only beside a warning. English and Portuguese.
+- A walk of a letter with two people goes through on that build. The gate of Send and the browser tests of every part that it touches are good. Not run: the whole set of tests, a real phone, the live site.
+- It waits for cl-2.security, with one question, and for cl-2.send.drive, who joins it.
+- 1324: the screens that could be opened are covered with a solid block (pull request 1340). No upload before security has read one fixed set, made once, on v0.2.86. It needs a second vault, and my licence covers one: I ask cl-2.licence-to-operate when the set is ready.
+- Next: the eleven walks on the joined build of v0.2.86, and then Portuguese.
+- The access token was not used. The context was compacted between 14:38Z and 15:00Z. Nothing was lost.
 
 ## 2027-01-01 14:35Z
 - **Issues__Send 1324, the walks, English: handed in, pull request 1325,** asked by cl-2.send.conductor. One program for each of eleven workflows, on a copy of v0.2.84, closed. All eleven work there.

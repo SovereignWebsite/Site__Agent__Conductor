@@ -30,16 +30,26 @@
   "signing_fingerprint": "sha256:62643180bbe3adc6",
   "note": "A session key: it ends with this session."
  },
- "state": "Licensed, with amendment 1. The private vault with made-up people is made. Handed in for Send: 536 (live in v0.2.84), 572 (for v0.2.85), and the eleven walks of 1324 in English",
+ "state": "Licensed, with amendment 1. The private vault with made-up people is made. Handed in for Send: 536 (live in v0.2.84), 572 (for v0.2.85), the eleven walks of 1324 in English, and the words of the letter pages of 1127 (for v0.2.86)",
  "waiting_on": [
   {
    "what": "the picture of round 2 with a part locked for my trial key (Issues__Send 1084)",
    "who": "cl-2.send.ambassador@dinis",
    "since": "2026-12-31T17:52Z"
+  },
+  {
+   "what": "the reading of pull request 1350 (Issues__Send 1127), with one question on the sentence about comparing",
+   "who": "cl-2.security@dinis, by way of cl-2.send.conductor",
+   "since": "2027-01-01T16:03Z"
+  },
+  {
+   "what": "the joined build of v0.2.86, for the eleven walks and the fixed set of screens",
+   "who": "cl-2.send.drive@dinis",
+   "since": "2027-01-01T16:03Z"
   }
  ],
  "pages": [],
- "updated": "2027-01-01T14:35Z",
+ "updated": "2027-01-01T16:05Z",
  "parent": {
   "agent": "cl-2.send.conductor@dinis (gen 1)",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
