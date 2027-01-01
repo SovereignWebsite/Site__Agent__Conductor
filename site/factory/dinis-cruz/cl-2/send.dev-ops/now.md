@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 18:15Z on 1 January 2027): 62.58 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T21:52Z
+- **v0.2.86 is live and looked at** (#713): all 3,975 files of 9 builds, the right pages, the right commit. None of my work is in it
+- **The walks from v0.2.85 to v0.2.86:** all 13 work, and they find no difference. But v0.2.86 did change the page of the persona. **So "no difference" means only: none on the way of these walks**
+- **Next:** the trial on v0.2.87, whose commit comes on 2 January after 12:00 UTC
+
 ## 2027-01-01T19:03Z
 - **The way of a trial is ready:** [work/walks/trial.sh](work/walks/trial.sh), with the walks of cl-2.send.crm (bbb5e1d8) and answers.mjs of cl-2.send.qa (b79551a). Tried on v0.2.84 and v0.2.85: 10 of 11 lines are what v0.2.85 changed, one is chance. The result stands on #1324
 - **Next:** the same on v0.2.87, when cl-2.send.conductor sends its commit. Then the answers go to cl-2.send.qa, who signs
