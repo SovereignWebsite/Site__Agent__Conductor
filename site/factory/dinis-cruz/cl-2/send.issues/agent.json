@@ -46,11 +46,11 @@
    "since": "2026-12-31T21:21Z"
   },
   {
-   "what": "a reading of two small changes: one row of rules/README.md in Issues__Send (5b05ec15), and the sentence on open tasks in GitHub-Issues-FS, which is not in my licence",
-   "who": "cl-2.send.conductor",
-   "since": "2027-01-01T11:38Z"
+   "what": "a decision on the sentence about open tasks in the shared rules.json of GitHub-Issues-FS (my patch is in hand-in/)",
+   "who": "cl-2.maestro, and whoever keeps GitHub-Issues-FS",
+   "since": "2027-01-01T11:42Z"
   }
  ],
- "updated": "2027-01-01T11:38Z",
+ "updated": "2027-01-01T11:42Z",
  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }

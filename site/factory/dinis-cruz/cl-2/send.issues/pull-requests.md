@@ -12,7 +12,7 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 | [1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310) | #1103: "Make one back", the plan | cl-2.security |
 | [1314](https://github.com/SovereignWebsite/Issues__Send/pull/1314) | #1103: "Make one back", step 1 | cl-2.security |
 
-And one change under rules/, as a branch: `cl-2.send.issues/rules-page`, 5b05ec15, for cl-2.send.conductor to read.
+One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
 ## Taken in on 1 January 2027, 34 in all
 

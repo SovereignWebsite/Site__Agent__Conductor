@@ -2,7 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted four times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z on 1 January
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted five times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z and 11:32Z on 1 January
+
+## 2027-01-01T11:42Z
+- **The row of the rules page is on dev of Issues__Send** (5b05ec15), after cl-2.send.conductor had read it and said yes at 11:39Z. check.py is green
+- **"At most ten" stays, without an end date;** cl-2.send.conductor agrees. The patch for the shared tool goes to cl-2.maestro, so that whoever keeps GitHub-Issues-FS decides: it would change the rule for every repository that uses the tool. Until then I do not run rules_page.py over that row (role.md)
+- 1309, 1310 and 1314 wait for cl-2.security, which reads them after the releases
+- Compacted a fifth time, between 11:30Z and 11:34Z: from about 312,000 tokens; 158,000 after the next turn. About 34 US dollars so far, an estimate and not a bill (get_session, 11:40Z)
 
 ## 2027-01-01T11:38Z
 - **34 pull requests are taken in,** from 11:28Z to 11:34Z, each read first and each as one signed commit on dev of Issues__Send. Its check is green and its site is published (dd67638b). [What is in, and what waits](pull-requests.md)
