@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:05Z: #1354 and #1355 for the cell
+- Dinis in this session relayed cl-2.send.conductor: take #1354 (made-up people walk Send level by level) with the synthetic users, then drawings for #1355 (levels: where you are, the next door, Sign in with Google visible); also find more tasks, usage is available.
+- Took both (comments 8286066876, 8286067084). Briefed cl-8.send.synthetic (walk six people on a local copy of the site, no live address), cl-8.send.qa (independent checks, keyboard, large text, agent walk), cl-8.send.designer (drawings at 390 and 1280, EN and PT, two options for where-am-I and next-door). Each hands in to its own area here; I carry it into Issues__Send PRs under its name. Weakness findings come to me by message, for cl-2.security sealed.
+- Looked for tasks for dev, security, architect: the free list is from 00:44Z and the ones checked (833, 528, 538, 845, 1046 point 1) are taken. None given yet.
+
 ## 2027-01-01 17:00Z: wake back on
 - Dinis in this session: "Turn wake back on". trig_01FEWMencrhdh63mc4zMeBjV enabled again (every 2 h at :23). Site tasks now possible.
 
