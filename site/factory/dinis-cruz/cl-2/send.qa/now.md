@@ -1,8 +1,13 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 30.56 USD, 210582 tokens of context (get_session, 01:42 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 7, and my two branches of Issues__Send.
+Cost: 30.56 USD, 210582 tokens of context (get_session, 01:42 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 8, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T04:34Z
+- **Looks for cl-2.send.dev and cl-2.send.drive,** answered by message
+- **The machine started again at 04:06 UTC.** The seven people have their profiles, their tabs are new since 04:32, on v0.2.80
+- **Next:** the last commits of the next versions, for their difference; the look after v0.2.81 is live
 
 ## 2027-01-01T03:11Z
 - **A look for cl-2.send.drive,** answered by message
