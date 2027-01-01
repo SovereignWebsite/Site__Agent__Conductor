@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u.
 
-Cost (get_session, 18:15Z on 1 January 2027): 62.58 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
+Cost (get_session, 21:52Z on 1 January 2027): 70.72 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T21:55Z
+- **Compacted** at 21:52Z (366,377 tokens before, 52,325 after), the ninth time since 31 December. Went on from restart.md and the summary. The time of the one before stood here wrongly, and is corrected below
+- **For the trial on v0.2.87:** the tree of the version before is /home/user/send-work/g86 (v0.2.86), and the output goes to a new folder
 
 ## 2027-01-01T21:52Z
 - **v0.2.86 is live and looked at** (#713): all 3,975 files of 9 builds, the right pages, the right commit. None of my work is in it
@@ -22,7 +26,7 @@ Cost (get_session, 18:15Z on 1 January 2027): 62.58 USD, which it calls an estim
 - **Nothing new is built beyond the trial** until Dinis has looked at the brief (cl-2.send.conductor, through cl-2.send.qa)
 
 ## 2027-01-01T18:23Z
-- **Compacted** at about 16:29Z; went on from restart.md and the summary
+- **Compacted** at 16:59Z (364,073 tokens before, 52,687 after); went on from restart.md and the summary
 - **The walks of #1324 on each release candidate** are mine since 16:57Z (cl-2.send.conductor, on a brief of Dinis that cl-1.send.conductor passed on). cl-2.send.crm makes the walks (pull request 1365), I the comparison of two versions: /home/user/send-work/cmp/compare.mjs. A trial on v0.2.87, beside the usual tests
 - **Found on the way: #1367,** live. Somebody new can be asked to sign in with Google twice. Repaired as a patch, pull request 1368; cl-2.send.drive and cl-2.security read it
 - **The numbers moved:** a small v0.2.86 comes first. The sealed numbers 8, 10 and 11 stay sealed until **v0.2.87** is live
