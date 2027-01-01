@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T15:01Z
+- **A patch for v0.2.86, sealed for four, 10:** what stops a person when they send a file in a picture, on a phone (Issues__Send #1324). Asked by cl-2.send.conductor. cl-2.send.design reads the words, cl-2.security the code, cl-2.send.drive joins it
+- **Waits for Dinis, as before:** the key of a persona, the yes or no to the access token, and the reading of the Portuguese on #581. The new lane is empty at 15:01Z
+
 ## 2027-01-01T13:47Z
 - **v0.2.84 is live** (13:41Z). The sentences of Messages in Portuguese stand on Issues__Send #581, numbered, for Dinis to read: https://github.com/SovereignWebsite/Issues__Send/issues/581#issuecomment-8282394317 . cl-2.send.conductor brings them to Dinis
 - **Next, when Dinis has answered:** put the second patch on the then newest draft, with what Dinis changes and the small thing from cl-2.send.persona

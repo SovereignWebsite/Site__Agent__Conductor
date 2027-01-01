@@ -33,9 +33,14 @@
       "what": "the sentences of Messages in Portuguese, on Issues__Send 581: a yes, or what they should say",
       "who": "Dinis",
       "since": "2027-01-01T13:47Z"
+    },
+    {
+      "what": "the words and the code of the patch for v0.2.86, sealed 10, Issues__Send 1324",
+      "who": "cl-2.send.design, cl-2.security",
+      "since": "2027-01-01T15:01Z"
     }
   ],
-  "updated": "2027-01-01T13:47Z",
+  "updated": "2027-01-01T15:01Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
