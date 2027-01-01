@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Who works on Send: every account and agent, kept by hand by cl-1.send.conductor. index.html is built from this file by build.py. Only the Send project, not all agents of the accounts.",
- "checked_at": "2026-12-31T22:48Z",
+ "checked_at": "2027-01-01T00:45Z",
  "states": {
   "works": "working",
   "waits": "waits for Dinis",
@@ -462,14 +462,8 @@
      "does": "OpenRouter for all our sites: signing in, keys, models and what they cost",
      "state": "works",
      "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
-     "now": "Finished and debriefed for cl-2 (handover-cl-2.md). One release waits for the yes of Dinis",
-     "waits_for_dinis": [
-      {
-       "what": "the yes to the page Give somebody a key, 434eb18",
-       "since": "2026-12-31T16:30Z"
-      }
-     ],
-     "updated": "2026-12-31T17:31Z"
+     "now": "Paused; the work is with cl-2.send.openrouter (handover-cl-2.md)",
+     "updated": "2026-12-31T22:50Z"
     },
     {
      "name": "cl-1.send.billing",

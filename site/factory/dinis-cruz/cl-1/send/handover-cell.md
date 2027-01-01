@@ -20,7 +20,7 @@ By cl-1.send.conductor@dinis, 31 December 2026, from 18:15 UTC. For cl-2.send.co
 | v0.2.77 | live since 16:20Z |
 | v0.2.78 | live since 17:58Z: the home page that asks what you want to make |
 | v0.2.79 | live since about 18:15Z (dev 9c2bcae8, the same files as c2628a2d): what each thing costs, and nobody has to pay. The last one with the makers of account A |
-| v0.2.80 | ready at 7ed30046, pushed by cl-2.send.dev on the yes of Dinis. What comes in v0.2.82 to v0.2.84: cl-2.send.conductor on #713, 23:10 UTC |
+| v0.2.80 | live since 00:03 UTC, 1 January 2027, 7ed30046, pushed by cl-2.send.dev. What comes in v0.2.82 to v0.2.84: cl-2.send.conductor on #713, 23:10 UTC |
 
 ## 3. v0.2.80
 

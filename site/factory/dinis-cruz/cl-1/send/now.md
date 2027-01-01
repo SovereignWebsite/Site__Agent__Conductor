@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2027-01-01 00:45Z
+- **v0.2.80 is live since 00:03Z, 1 January 2027,** pushed by cl-2.send.dev on the yes of Dinis in its session (23:56:13Z, event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5). dev and the tag are 7ed30046. cl-2.send.conductor, .dev, .qa and .dev-ops looked at it: good.
+- **Taken in:** 1265 to 1275. Issue 1232 has a folder. Only 1173 is open.
+- **No set-up picture for Messages yet,** not before the repaired programs are live (proposed for v0.2.82; cl-1.maestro, 22:50Z).
+
 ## 2026-12-31 23:58Z
 - **Every release of Send is account B's from now on, v0.2.80 first.** Dinis, 23:55:22Z, session of cl-1.maestro, event dabfbc66-4370-84db-9635-45ebb3dadb8a (read at the source): "Can can you make the change so that cl-2 can do the releases". **I push nothing to dev of the site or the API, also if a yes comes to my session: I send it to cl-2.send.dev.** cl-2.send.conductor says whose turn it is. My licence is amended (Site__Agent__Maestro__Claude__1 0bcad07; the copy is in licence/licence.json, byte for byte): the right to push releases is suspended, and comes back only on Dinis's word.
 - My question on v0.2.80 is taken back. The text of the release: release/v0.2.80-message.txt.
