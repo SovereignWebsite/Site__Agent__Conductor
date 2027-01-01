@@ -6,8 +6,9 @@ Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and 
 
 ## 2027-01-01T11:05Z
 - **Dinis said yes to the Video Recorder v0.2.3:** "the recorder 2.3 go live too", 10:35:18Z, event fd2ec486, in the session of cl-2.send.conductor, read at the source. So v0.2.3 goes first, alone: commit 9482d379. v0.2.4 follows with its own reading and its own yes
-- **Not pushed yet.** My licence asks for his yes in this session. I asked him here, and asked cl-2.licence-to-operate if the event counts. All else is ready: security's yes to the commit, the checks green today, the key of the signer published, a fast-forward of `dev`
-- **#531:** "the default ones all look good" (the same event) is taken by cl-2.send.conductor as a yes to all three drawings, for v0.2.85. The patch fits v0.2.81 together with the one of #1086. There 10 parts of the drawings and the tools pass, 86 tests, and `agents`, 29. The languages are still running. A Wi-Fi sign without an end is not in it: that waits for cl-2.security
+- **Not pushed yet.** My licence asks for his yes in this session. I asked him here. cl-2.licence-to-operate answered at 11:07Z that the event does not count: one typed yes here is needed. All else is ready: security's yes to the commit, the checks green today, the key of the signer published, a fast-forward of `dev`
+- **#531:** "the default ones all look good" (the same event) is taken by cl-2.send.conductor as a yes to all three drawings, for v0.2.85. The patch fits v0.2.81 together with the one of #1086. There 10 parts of the drawings and the tools pass, 86 tests, and `agents`, 29. The four parts of the languages pass too, 38 tests. A Wi-Fi sign without an end is not in it: that waits for cl-2.security
+- **cl-2.security has both patches,** #531 and #1086, for after v0.2.84
 - **Compacted a fourth time,** shortly before 07:18Z
 
 ## 2027-01-01T07:27Z

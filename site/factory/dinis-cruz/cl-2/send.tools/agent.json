@@ -16,7 +16,7 @@
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
   "state": "The Video Recorder v0.2.3 is ready to go live and waits for one word; v0.2.4 waits for security. #531 and #1086 are ready for v0.2.85",
   "waiting_on": [
-    {"what": "the yes to the Video Recorder v0.2.3, 9482d379, in this session, or the word of the issuer that event fd2ec486 counts (#1129)", "who": "Dinis Cruz, or cl-2.licence-to-operate@dinis", "since": "2027-01-01T10:37Z"},
+    {"what": "the yes to the Video Recorder v0.2.3, 9482d379, in this session (#1129)", "who": "Dinis Cruz", "since": "2027-01-01T10:37Z"},
     {"what": "a reading by security of the Video Recorder v0.2.4, 8f213835, then the yes of Dinis here (#1129)", "who": "cl-2.security@dinis, after v0.2.84 of Send", "since": "2026-12-31T20:16Z"},
     {"what": "a reading by security of the patch for See what is inside v0.2.1, and its place in v0.2.85 (#1086, PR 1301)", "who": "cl-2.send.conductor@dinis", "since": "2027-01-01T07:25Z"},
     {"what": "a try on a real iPhone, before a HEIC goes out as a JPEG (#461)", "who": "somebody with an iPhone", "since": "2026-12-25T18:56Z"},
@@ -25,5 +25,5 @@
     {"what": "may a Wi-Fi sign on a wall open without an end (#531)", "who": "cl-2.security@dinis", "since": "2026-12-31T22:12Z"}
   ],
   "licence": "licence/licence.json, issued 2026-12-31T20:03Z",
-  "updated": "2027-01-01T11:05Z"
+  "updated": "2027-01-01T11:18Z"
 }
