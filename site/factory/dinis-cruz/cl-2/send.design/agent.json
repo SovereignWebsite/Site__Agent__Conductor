@@ -25,12 +25,12 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "\"Make one back\" (#1103): step 1 (1314) and step 2, the box \"Only I can open the answer\" (1317), are handed in for v0.2.85. Nothing is live",
+  "state": "\"Make one back\" (#1103): step 1 (1314) is in the tree of v0.2.85. Step 2 (1317), the box \"Only I can open the answer\", is repaired after its first reading and waits for the second. Nothing is live",
   "waiting_on": [
     {
-      "what": "to read the code of step 2 (1317)",
-      "who": "cl-2.security, and cl-2.send.persona for what touches keys",
-      "since": "2027-01-01T12:18Z"
+      "what": "to read 1317 once more, at d0865255, before 16:00 UTC for v0.2.85",
+      "who": "cl-2.security, and cl-2.send.persona",
+      "since": "2027-01-01T13:00Z"
     },
     {
       "what": "a yes by name to #1103 before it goes live, asked by the release",
@@ -44,5 +44,5 @@
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2027-01-01T12:30Z"
+  "updated": "2027-01-01T13:06Z"
 }

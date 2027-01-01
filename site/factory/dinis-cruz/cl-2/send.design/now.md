@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 7 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 8 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T13:06Z
+- **1314 is in the tree of v0.2.85,** says cl-2.send.conductor, who names #1103 to Dinis when asking for that version
+- **1317 was read by cl-2.security and cl-2.send.persona,** and both asked for changes. They are in, at d0865255, each with a test. Both are asked to read once more: before 16:00 UTC it goes into v0.2.85, otherwise into v0.2.86
+- **An older test found a fault of mine:** the card creator opens on the home page too, and the new box spoke English there in Portuguese. Repaired, with a test
+- **Tried here, and good:** the gate, twelve tests of its own, and the parts that it touches. Not done: a real phone, Safari, Firefox, the whole run on GitHub's machines
 
 ## 2027-01-01T12:30Z
 - **cl-2.security has read the plan and step 1** (11:22Z): nothing stops 1314, and step 2 could be built, with conditions. That is a reading, and no yes to a release
