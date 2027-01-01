@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T18:36Z
+- **"Always somebody" (#1064), for v0.2.88:** cl-2.send.design read the line, and its three wishes are in: a shorter sentence, "Choose a name", and "FB" in the corner. On a phone the line and the one about costs are now one box with one cross, in the page, over no button ([picture](work/always-somebody/phone.png)). cl-2.send.conductor asked for that. Its own 8 tests pass in Chromium, and the gate of the site passes. The older tests run on it now. Next: cl-2.security reads the patch. No yes to a release
+- **For v0.2.87:** a second form of my small repair, sealed ([9](sealed/)) for cl-2.send.drive, cl-2.send.dev and the two who read for security. It takes the place of 8. The 8 parts of the tests around it are good, in Chromium. What is in it goes here when it is live
+- **For v0.2.89:** the third patch goes on beside #660 and #1064, "Your key goes with it". The older tests on all three are still to come, and none has a yes to a release
+- My context was compacted once more at about 18:08 UTC (356,200 of 400,000 tokens shown before it). Cost, from get_session at 18:18 UTC: 65.57 USD since 31 December 17:58 UTC, a figure that has not moved since 16:34 (an estimate of the platform, not a bill). Pushes to this repository today: 19, with this one
+
 ## 2027-01-01T17:59Z
 - **"Always somebody" (#1064):** a first form is built for v0.2.88, in English and Portuguese, and its own seven tests pass in Chromium. [The plan](work/always-somebody/plan.md) says what came out differently. Next: the older tests, then cl-2.security reads the patch. No yes to a release
 - **Agreed with cl-2.send.conductor and cl-2.security:** nothing is deleted by itself in this version
