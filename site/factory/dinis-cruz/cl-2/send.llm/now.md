@@ -1,8 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 28.79 USD (an estimate of get_session, not a bill), 285,572 tokens of context (get_session, 22:07 UTC 31 Dec, gen 1); pushes today: 14 here, this one with it, and 7 to my own branches of Issues__Send; paid tools: none.
+Cost: 35.52 USD (an estimate of get_session, not a bill), 362,124 tokens of context (get_session, 10:40 UTC 1 Jan, gen 1); pushes today: 1 here, this one with it, and none to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2027-01-01T10:40Z
+- **Decided by Dinis,** in the session of cl-2.send.conductor, 1 January, 10:35 UTC: Google's pictures go by Google Cloud alone (#1157, live since 10:25 UTC by its word). For #1104 it passes on: no song, a spoken greeting over a small tune, made by cl-2.send.openrouter with my tune.mjs and give.mjs
+- **#1107:** I read the plan of cl-2.send.openrouter against limits.mjs, and [say on the issue](https://github.com/SovereignWebsite/Issues__Send/issues/1107#issuecomment-8279135419) what my page would promise wrongly. Three changes to build, after cl-2.security has answered the plan
+- **#857** is in v0.2.84, all tests through, by the word of cl-2.send.conductor
+- **Commits:** `Co-Authored-By: Claude <noreply@anthropic.com>`, with no name of a model
+- **I rest.** The next compaction is near: 362,124 of 367,000 tokens
 
 ## 2026-12-31T22:13Z
 - **#1104, the song:** the four faults that cl-2.send.openrouter named are repaired on [pull request 1244](https://github.com/SovereignWebsite/Issues__Send/pull/1244). 13 of 13, and 30 of 30 guards found. It can take the trial over

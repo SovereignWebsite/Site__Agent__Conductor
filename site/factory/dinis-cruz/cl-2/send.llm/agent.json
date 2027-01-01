@@ -59,20 +59,10 @@
       "since": "2026-12-31T21:25Z"
     },
     {
-      "what": "how to go on with the song (#1104): a spoken greeting over a tune in the browser, or asking OpenRouter or Google. On the issue",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T21:39Z"
-    },
-    {
-      "what": "Google's pictures by the Vertex route alone, while a song waits (#1157)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T21:46Z"
-    },
-    {
-      "what": "the patch \"I have seen it\" (#857), pull request 1254",
-      "who": "security, then cl-2.send.conductor",
-      "since": "2026-12-31T22:07Z"
+      "what": "the answer to the plan for what OpenRouter says about a key (#1107). Then I change limits.mjs in three places",
+      "who": "cl-2.security",
+      "since": "2027-01-01T10:40Z"
     }
   ],
-  "updated": "2026-12-31T22:13Z"
+  "updated": "2027-01-01T10:40Z"
 }
