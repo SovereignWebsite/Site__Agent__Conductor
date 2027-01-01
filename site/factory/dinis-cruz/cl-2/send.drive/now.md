@@ -5,8 +5,9 @@ Newest first. Times UTC from date -u.
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
 ## 2027-01-01T17:24Z
-- **The large set that I join is now v0.2.87** (cl-2.send.conductor). v0.2.85 went live at 16:54, small; a small v0.2.86 comes before mine. Last forms for v0.2.87: 2 January, 09:00 UTC; it closes at 12:00. Dinis has not said yes to it
+- **The large set that I join is now v0.2.87** (cl-2.send.conductor). v0.2.85 went live at 16:54, small; a small v0.2.86 comes before mine. Last forms for v0.2.87: 2 January, 09:00 UTC; it closes at 12:00. Dinis gave a yes ahead of time for v0.2.86 to v0.2.88 (1 January, 16:55 UTC, in cl-2.send.conductor's session; amendment 2 of its licence, 21117fa). It counts for the exact last commit, once the readings of cl-2.security and QA are in and all tests are green
 - All that had its two yeses is joined, on the live v0.2.85, and the gate passes. A whole run in Chromium 153 began at 17:22. The one before it had 228 of 229 parts good, and the red one is repaired
+- The thirteenth compaction of this session was at about 17:08 UTC
 - Two more pieces are to come: one of cl-2.send.design, one of cl-2.send.dev
 
 ## 2027-01-01T16:42Z
