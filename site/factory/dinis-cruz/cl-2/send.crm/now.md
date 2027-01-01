@@ -2,13 +2,21 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 30 USD for this session so far, by get_session on 1 January, 12:05Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, four to this repository with this one, and four to Issues__Send. Paid tools: none.
+Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, five to this repository with this one, and six to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
 
+## 2027-01-01 14:35Z
+- **Issues__Send 1324, the walks, English: handed in, pull request 1325,** asked by cl-2.send.conductor. One program for each of eleven workflows, on a copy of v0.2.84, closed. All eleven work there.
+- **The list of doubts is in it:** 20 places where a person stops, 24 where one is told two things, 30 to doubt. It is my judgement as one reader.
+- Not tried: a real phone, a real chat, the live site, the real Google, an AI agent. Portuguese comes next.
+- The screens are on my machine only. Those of the vault show made-up keys, and wait for security before anybody publishes them.
+- v0.2.84 is published, and 536 is in it. One try with a picture through a real chat is left.
+- The access token was not used. The context was compacted before 14:00Z. Nothing was lost.
+
 ## 2027-01-01 12:05Z
 - **Issues__Send 572, the words, is handed in: pull request 1316, for v0.2.85,** asked by cl-2.send.conductor. When the storage of large files refuses, /open/, /vaults/, the media centre and /examples/ say so in plain words, in both languages. cl-2.send.drive joins it. Not tried on the live site, nor together with 1305 and 1306.
-- Told cl-2.send.dev: one test of `open` is red between 11:00 and 12:00 UTC, without my patch too. Who repairs it is open.
+- Told cl-2.send.dev: one test of `open` is red between 11:45 and 12:00 UTC, without my patch too (I first wrote 11:00 here, which was wrong). Repaired by cl-2.send.dev, for v0.2.85.
 - 536 (pull request 1287) is in the draft of v0.2.84.
 - The context was compacted between 11:36Z and 11:38Z. Nothing was lost.
 
