@@ -36,7 +36,7 @@
     "cell": "SovereignWebsite/AgileCell__App__SGit-Send: exists (9f540fc, empty, compaction hook), per cl-8.maestro gen 15, 12 Dec ~02:51Z; keeper cl-8.send.conductor. Not attached: attaching to push needs Dinis's word in each session (mine included). Nothing under the disclosure hold goes into it. Meanwhile cell/ in this area.",
     "project": [
       "SovereignWebsite/Issues__Send (push, own branches cl-8/send-<n> only; attached 28 Dec on Dinis's yes in this session to cl-1's join prompt v3)",
-      "SGit-AI/SGit-AI__Website__Send (push refused by add_repo 28 Dec: this account has no push access; read by clone only)",
+      "SGit-AI/SGit-AI__Website__Send (push works since at least 1 Jan 2027; attached and cloned 89845a5; own branches cl-8/send-<n>, PRs against cl-1's current working branch only, never dev)",
       "SGit-AI/SGit-AI__Website__Send__API (read by clone)"
     ],
     "read_by_clone_only": [
@@ -75,7 +75,7 @@
   "secrets_incidents": [],
   "disclosure_hold": "no new detail of unfixed live SG/Send weaknesses is committed; findings by message only; S-16 by message with the maestro (decision sgsend-findings-disclosure with Dinis)",
   "role_file": "role.md",
-  "updated_at": "2026-12-29T18:30Z",
+  "updated_at": "2027-01-01T16:55Z",
   "cell_map": {
     "cell": "Send (cl-8)",
     "space": "site/factory/dinis-cruz/cl-8/send/cell/ (members.json)",

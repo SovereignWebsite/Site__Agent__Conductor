@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 16:55Z: site repository now reachable
+- Dinis asked which repository was the problem. Tried again: add_repo for SGit-AI/SGit-AI__Website__Send (push) now succeeds; cloned at 89845a5 (v0.2.85); GitHub reports push: true. The refusal of 28 Dec is gone. Wake still paused, pending Dinis.
+
 ## 2026-12-29 18:30Z: wake paused
 - Wakes at 10:23, 12:23, 14:23, 16:23 and 18:23Z found nothing for cl-8 (#660 rests; free tasks need SGit-AI__Website__Send, refused for this account). Paused my scheduled task trig_01FEWMencrhdh63mc4zMeBjV (enabled=false, kept, not deleted) to stop spending on empty wakes; it also answers maestro gen 15's point on the 14 Dec router-only rule. Turn it back on when Dinis says, or when the site repository is connected.
 
