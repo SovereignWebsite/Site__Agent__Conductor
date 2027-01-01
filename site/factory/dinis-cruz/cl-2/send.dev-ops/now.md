@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 21:52Z on 1 January 2027): 70.72 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T21:58Z
+- **The trial now names every page that can be different,** also where no walk goes: pages.mjs of cl-2.send.qa (pull request 1390, a60efa6), as the last step of work/walks/trial.sh. Tried from v0.2.85 to v0.2.86: 40 of 232 pages, 8 programs. The candidate's www/ has to be built first
+- **Its output for a version that is not live goes to cl-2.send.qa by message,** never on an issue
+
 ## 2027-01-01T21:55Z
 - **Compacted** at 21:52Z (366,377 tokens before, 52,325 after), the ninth time since 31 December. Went on from restart.md and the summary. The time of the one before stood here wrongly, and is corrected below
 - **For the trial on v0.2.87:** the tree of the version before is /home/user/send-work/g86 (v0.2.86), and the output goes to a new folder
