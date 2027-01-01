@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 22:32Z
+- #1388 jobs 1 to 4 (for #1382), conductor gen 5 22:25Z: my own journeys on Site__Platform__Openrouter b042823 with its tests' made-up OpenRouter, in send-1382/README.md: jobs 1 and 4 complete in all five ways at 390 and 1280; jobs 2 (logo) and 3 (deck, PDF) stop; none can be done by somebody with no OpenRouter account and credit. axe 0 on both pages. Synthetic's stops next.
+
 ## 2027-01-01 17:27Z
 - #1354 handed in by the conductor as Issues__Send PR 1364 with my folder and synthetic's. Synthetic folded in my notes (3dded8e). Standing by for reviews, relayed by the conductor.
 
