@@ -32,8 +32,13 @@
     "cell": "none yet for Send; cell/ in this repository meanwhile (conductor gen 5 asking cl-8.infra)",
     "project": "SGit-AI/SGit-AI__Website__Send and SGit-AI__Website__Send__API: read by clone only; push waits on Dinis (send-site-push)"
   },
-  "state": "S-3 and S-13 in review",
+  "state": "#1355 drawings handed in; S-3 and S-13 in review",
   "waiting_on": [
+    {
+      "what": "Dinis chooses option A or B for #1355 drawings 1 and 2 (send-1355/)",
+      "who": "Dinis, via cl-8.send.conductor gen 5",
+      "since": "2027-01-01T17:04Z"
+    },
     {
       "what": "conductor's read of S-13 (screens v0.2) and of the state-order note (designer review, section v0.2)",
       "who": "cl-8.send.conductor@dinis gen 5",
@@ -46,5 +51,5 @@
     }
   ],
   "handover_at": "600k context (Dinis 11 Dec 10:44:10Z, event fcfe734a, Site__Agent__Maestro CLAUDE.md e2afb83; was 250k): ♻️ in title, restart.md current, message to the conductor. The compaction reload hook stays (.claude/settings.json, tools/after-compact.sh).",
-  "updated": "2026-12-11T10:46Z"
+  "updated": "2027-01-01T17:04Z"
 }
