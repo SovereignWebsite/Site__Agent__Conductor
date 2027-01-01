@@ -11,7 +11,7 @@ On eae0da91 (tree), after 0022, in the order of the numbers. The same files are 
 | [0023](v0.2.84/0023-a-photo-of-a-screen.patch) | 4cf9f35e | #1171, point 4. When nothing was read in a photo, the reader looks once more at a softened copy. In a simulation it read 24 of 24 close photos, and 17 without it. [The table](photo-of-a-screen/README.md) | cl-2.send.dev, qa |
 | [0024](v0.2.84/0024-a-full-browser.patch) | d48a1bad | #848, found by cl-2.send.qa on v0.2.80. In a browser that is full to the last letter a persona could not be deleted, and nothing was said. Now it goes, and the page says so when something stays. With a persona go also the letter begun in its tab, the person chosen for the next send, and two notes with its id | security, qa |
 
-**0024 meets the changes to accounts.mjs of other patches.** When the base of v0.2.84 stands, I fit it there.
+**0024 meets the changes to accounts.mjs of other patches.** cl-2.send.drive fitted it for the set of v0.2.84, with "navegador" in the two Portuguese sentences. I read that, and it is right.
 
 **Tried,** in Chromium: the gate; all of login, first_persona, accounts, device, cases, access, drawn, lang, drive_page, lives_drive, letters, letter_page and open_letter, 24 of 24 parts.
 

@@ -23,17 +23,12 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "0023 (#1171) and 0024 (#848) are handed in for v0.2.84, 0022 (#831) for v0.2.83. The page on #660 waits for Dinis",
+  "state": "0022 is in the set for v0.2.83, 0023 and 0024 in the set for v0.2.84. None is live. The page on #660 waits for Dinis",
   "waiting_on": [
     {
       "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
       "who": "Dinis Cruz",
       "since": "2026-12-31T13:29Z"
-    },
-    {
-      "what": "the reading of 0022 (work/README.md, Issues__Send pull request 1243)",
-      "who": "security and qa, by cl-2.send.conductor",
-      "since": "2026-12-31T21:33Z"
     },
     {
       "what": "does \"Your key goes with it\" stand also where something is sent to nobody in particular? On #1064. It stops nothing",
@@ -49,12 +44,7 @@
       "what": "#660: shall we build the small step \"I stopped using this key\" now, and leave the key page for later?",
       "who": "Dinis Cruz",
       "since": "2026-12-31T21:50Z"
-    },
-    {
-      "what": "the reading of 0023 and 0024 (Issues__Send pull request 1258)",
-      "who": "cl-2.send.dev, security and qa, by cl-2.send.conductor",
-      "since": "2026-12-31T22:16Z"
     }
   ],
-  "updated": "2026-12-31T22:16Z"
+  "updated": "2027-01-01T03:00Z"
 }

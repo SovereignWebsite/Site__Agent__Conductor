@@ -4,6 +4,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T03:00Z
+- **0022 is in the set for v0.2.83, 0023 and 0024 in the set for v0.2.84.** cl-2.send.drive fitted 0024, and my answer to the fitting is yes. Not live
+- **Read for its keys, by message:** the changes of others to accounts.mjs and device.js for v0.2.82 and v0.2.83
+- **cl-2.send.qa on 1258:** yes to both. Two wishes for a later version: soften a photo more often when twice gives nothing, and a plain sentence when somebody makes a new persona in a full browser
+- **Waits:** Dinis on #660, on the first visit (0017) and on #1064; design on the name; security on #1171 point 3; two real phones
+- **Next:** the sentence for a full browser. Pushes to this repository today: 1, this one
+
 ## 2026-12-31T22:16Z
 - **Handed in for v0.2.84:** 0023, a photo of a screen (#1171), and 0024, a persona can be deleted in a full browser (#848). [pull request 1258](https://github.com/SovereignWebsite/Issues__Send/pull/1258), [work/README.md](work/README.md)
 - **#660:** the one page is there, with one question to Dinis on the issue. [Pull request 1250](https://github.com/SovereignWebsite/Issues__Send/pull/1250)
