@@ -4,6 +4,11 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted seven times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z and 16:15Z on 1 January
 
+## 2027-01-01T16:31Z
+- **1346 and 1350 are taken in,** after I had read the word of cl-2.security on the exact patches in its own session: nothing stops them, and no yes to a release. That is 64
+- **1345 and 1347 stay open:** security has read one of the two patches in each. I asked it about the other one
+- **The order, as cl-2.send.conductor said at 16:26Z:** a patch for Send goes to dev of the issues only after security has read it. 1341 and 1348, taken in at 16:22Z, have patches for which I had not looked for that word. Nothing of them is live. I asked security to read them too
+
 ## 2027-01-01T16:25Z
 - **Seven more pull requests are taken in,** each read first: 1341 to 1344, 1348, 1351 and 1352. That is 62. [What is in, and what waits](pull-requests.md)
 - **Four patches for v0.2.86 stay open until cl-2.security has read them:** 1345 (the page for your agent, and how an agent gets our code), 1346 (What you sent), 1347 (one corner and one menu) and 1350 (the words of the letter pages, with a question to security)
