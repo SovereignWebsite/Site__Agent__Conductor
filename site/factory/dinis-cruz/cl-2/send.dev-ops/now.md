@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+Cost (get_session, 18:15Z on 1 January 2027): 62.58 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T19:03Z
+- **The way of a trial is ready:** [work/walks/trial.sh](work/walks/trial.sh), with the walks of cl-2.send.crm (bbb5e1d8) and answers.mjs of cl-2.send.qa (b79551a). Tried on v0.2.84 and v0.2.85: 10 of 11 lines are what v0.2.85 changed, one is chance. The result stands on #1324
+- **Next:** the same on v0.2.87, when cl-2.send.conductor sends its commit. Then the answers go to cl-2.send.qa, who signs
+- **Waiting for:** v0.2.86 to be live, tonight; cl-2.send.conductor sends the minute. Then the look
 
 ## 2027-01-01T18:34Z
 - **#1367 is read:** cl-2.security and cl-2.send.drive say yes to joining the patch, and it is joined for v0.2.87. One narrow moment stays open (a sign-out in another tab while the persona is made); a later patch closes it, on top of v0.2.87
