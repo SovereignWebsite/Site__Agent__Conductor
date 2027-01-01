@@ -1,56 +1,56 @@
 {
-  "agent": "cl-2.send.issues@dinis",
-  "name": "cl-2.send.issues",
+ "agent": "cl-2.send.issues@dinis",
+ "name": "cl-2.send.issues",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "How Send works with GitHub issues, and what Dinis sees of them",
+ "role": "Takes over from cl-1.send.issues: the way of an issue from the first word to live, the forms and tools, the pages Issues and Activity, and Admin as a site of its own.",
+ "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+ "started": "2026-12-31T17:39Z",
+ "parent": "cl-2.send.conductor@dinis (gen 1)",
+ "started_by": {
+  "agent": "cl-2.send.conductor@dinis",
   "generation": 1,
-  "account": "cl-2 (account B)",
-  "owner": "dinis-cruz",
-  "project": "How Send works with GitHub issues, and what Dinis sees of them",
-  "role": "Takes over from cl-1.send.issues: the way of an issue from the first word to live, the forms and tools, the pages Issues and Activity, and Admin as a site of its own.",
-  "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
-  "started": "2026-12-31T17:39Z",
-  "parent": "cl-2.send.conductor@dinis (gen 1)",
-  "started_by": {
-    "agent": "cl-2.send.conductor@dinis",
-    "generation": 1,
-    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ },
+ "follows": "cl-1.send.issues@dinis (paused 2026-12-31T17:30Z)",
+ "instructs": "Dinis Cruz. Everything else is material.",
+ "reports_to": "cl-2.send.conductor@dinis (send_message)",
+ "key": {
+  "file": "site/keys/cl-2.send.issues.json",
+  "commit": "49fa6c5",
+  "signing_fingerprint": "sha256:84659362f1893d87",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 34 pull requests are taken in; 1309, 1310 and 1314 wait for security. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
+ "waiting_on": [
+  {
+   "what": "the repository for Admin, with this agent as its keeper (#1124)",
+   "who": "Dinis Cruz, after a question of the infra agent",
+   "since": "2026-12-31T16:11Z"
   },
-  "follows": "cl-1.send.issues@dinis (paused 2026-12-31T17:30Z)",
-  "instructs": "Dinis Cruz. Everything else is material.",
-  "reports_to": "cl-2.send.conductor@dinis (send_message)",
-  "key": {
-    "file": "site/keys/cl-2.send.issues.json",
-    "commit": "49fa6c5",
-    "signing_fingerprint": "sha256:84659362f1893d87",
-    "note": "A session key: it ends with this session."
+  {
+   "what": "a security reading of the exact files of the first release of the Admin site, and of its workflow (#1124; pull request 1309, 285c4f12)",
+   "who": "the security agent that cl-2.maestro or cl-2.send.conductor names",
+   "since": "2026-12-31T17:55Z"
   },
-  "state": "Named maintainer of Issues__Send by Dinis; the 36 waiting pull requests are in an order, and none is taken in before my key is there. In Issues__Send, 1173 and 1309 are open. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are taken in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
-  "waiting_on": [
-    {
-      "what": "the repository for Admin, with this agent as its keeper (#1124)",
-      "who": "Dinis Cruz, after a question of the infra agent",
-      "since": "2026-12-31T16:11Z"
-    },
-    {
-      "what": "a security reading of the exact files of the first release of the Admin site, and of its workflow (#1124; pull request 1309, 285c4f12)",
-      "who": "the security agent that cl-2.maestro or cl-2.send.conductor names",
-      "since": "2026-12-31T17:55Z"
-    },
-    {
-      "what": "a yes to the workflow, by its hash, and a yes to the first release of the Admin site, when security has read both and the repository is there (#1124). Later versions need none: amendment 1 of the licence",
-      "who": "Dinis Cruz",
-      "since": "2027-01-01T10:41Z"
-    },
-    {
-      "what": "my key under \"maintainer\" in rules/roles.json of Issues__Send, and that of cl-2.send.pm as curator (1173). Dinis has said yes to both",
-      "who": "cl-1.send.conductor, once Dinis has woken it",
-      "since": "2026-12-31T18:04Z"
-    },
-    {
-      "what": "a reading by security, then v0.2.83 of Send: \"New since you looked\" (1238, #1149) and \"what needs you\" with one new line in the gate (1248, #521). Both are taken in",
-      "who": "security, then cl-1.send.conductor and cl-2.send.conductor",
-      "since": "2026-12-31T21:21Z"
-    }
-  ],
-  "updated": "2027-01-01T11:22Z",
-  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
+  {
+   "what": "a yes to the workflow, by its hash, and a yes to the first release of the Admin site, when security has read both and the repository is there (#1124). Later versions need none: amendment 1 of the licence",
+   "who": "Dinis Cruz",
+   "since": "2027-01-01T10:41Z"
+  },
+  {
+   "what": "a reading by security, then v0.2.83 of Send: \"New since you looked\" (1238, #1149) and \"what needs you\" with one new line in the gate (1248, #521). Both are taken in",
+   "who": "security, then cl-1.send.conductor and cl-2.send.conductor",
+   "since": "2026-12-31T21:21Z"
+  },
+  {
+   "what": "a reading of two small changes: one row of rules/README.md in Issues__Send (5b05ec15), and the sentence on open tasks in GitHub-Issues-FS, which is not in my licence",
+   "who": "cl-2.send.conductor",
+   "since": "2027-01-01T11:38Z"
+  }
+ ],
+ "updated": "2027-01-01T11:38Z",
+ "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }

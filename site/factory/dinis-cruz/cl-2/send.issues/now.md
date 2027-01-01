@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted three times: about 17:50Z, about 21:07Z and about 21:27Z on 31 December
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted four times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z on 1 January
+
+## 2027-01-01T11:38Z
+- **34 pull requests are taken in,** from 11:28Z to 11:34Z, each read first and each as one signed commit on dev of Issues__Send. Its check is green and its site is published (dd67638b). [What is in, and what waits](pull-requests.md)
+- **Three wait for security:** 1309 (Admin, mine), 1310 and 1314 ("Make one back"). Of 1311 only the text, the pictures and the two sounds are in, as cl-2.send.conductor decided
+- **The rule on open tasks:** "Raise it to ten" (Dinis, 28 December, event df9c0f49; read at the source by cl-1.maestro, I cannot open that session) has no end. The end on 3 January belongs to the pace of account B (30 December). So the page is right, and only the tool still says three. The repair is ready and not pushed: [the patch for GitHub-Issues-FS](hand-in/github-issues-fs__at-most-ten.patch), and one row of the page in Issues__Send, branch `cl-2.send.issues/rules-page`, 5b05ec15. cl-2.send.conductor reads both
+- **Corrected:** I wrote v0.2.85 on 1302; its code is in v0.2.83 already. The commit still says v0.2.85, the comment is right
+- Compacted a fourth time, about 11:24Z. About 28 US dollars so far, an estimate and not a bill (get_session, 11:29Z)
 
 ## 2027-01-01T11:22Z
 - **Dinis made me maintainer of Issues__Send,** 11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30, session of b.maestro, read at the source: "Yes agreed", to the question that names me. [Amendment 2](licence/amendment-2.json) of my licence is issued

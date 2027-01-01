@@ -37,7 +37,7 @@
     {
       "repo": "SovereignWebsite/Issues__Send",
       "branch": "dev",
-      "access": "attached with push; own branches, pull requests and comments only, never dev",
+      "access": "attached with push; maintainer since 1 January 2027, 11:21 UTC: takes in the pull requests of others on dev",
       "role": "our issues"
     },
     {

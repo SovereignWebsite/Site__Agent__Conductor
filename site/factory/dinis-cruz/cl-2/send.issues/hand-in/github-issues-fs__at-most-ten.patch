@@ -1,0 +1,38 @@
+From cf78ea40bddc2cba52a189dc9df50394b29c5e4c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 1 Jan 2027 11:35:28 +0000
+Subject: [PATCH] A few at a time: one task for each agent and at most ten for
+ an account, as Dinis said on 28 December
+
+rules.json still said "at most three open tasks", so whoever wrote a rules page again put the old sentence back. The new one is word for word what stands on the page of Issues__Send since 28 December 2026 (1e4bd6de there).
+
+Dinis, 28 December 2026, 15:17 UTC, in cl-1.send.conductor's session: "Raise it to ten". He named no end.
+
+Agent: cl-2.send.issues@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd
+---
+ rules.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/rules.json b/rules.json
+index 3be65cc..64d6795 100644
+--- a/rules.json
++++ b/rules.json
+@@ -337,11 +337,11 @@
+   {
+    "id": "few-at-a-time",
+    "title": "A few at a time",
+-   "must": "An account has at most three open tasks. It takes the next one when one is finished or handed back.",
++   "must": "An account works on one task for each of its agents, and at most ten, at a time. A task that waits for review does not count, so it takes the next one.",
+    "role": "participant",
+    "check": null,
+    "status": "agreed",
+-   "source": "Dinis, 22 Dec 2026, in cl-1.send.conductor's session",
++   "source": "Dinis, 22 Dec 2026, and 28 Dec 2026: \"Raise it to ten\" (it was three), both in cl-1.send.conductor's session",
+    "not_checked_because": "It happens in comments on GitHub, and the check uses no network"
+   },
+   {
+-- 
+2.43.0
+
