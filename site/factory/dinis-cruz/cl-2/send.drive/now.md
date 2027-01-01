@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T19:28Z
+- **The set for v0.2.87 holds eight more pieces,** each with the word of its readers, but for one that cl-2.security still has to read. The gate passes
+- **The whole run on the earlier form:** 224 of 231 parts good. I looked at all seven others: two tests had old words, one place on the page was wrong for a moment, three times one press was lost, and one part was only slow. All are repaired, and good when run again
+- The small v0.2.86 is not live yet. When its last commit is named, the set moves onto it
+
 ## 2027-01-01T17:24Z
 - **The large set that I join is now v0.2.87** (cl-2.send.conductor). v0.2.85 went live at 16:54, small; a small v0.2.86 comes before mine. Last forms for v0.2.87: 2 January, 09:00 UTC; it closes at 12:00. Dinis gave a yes ahead of time for v0.2.86 to v0.2.88 (1 January, 16:55 UTC, in cl-2.send.conductor's session; amendment 2 of its licence, 21117fa). It counts for the exact last commit, once the readings of cl-2.security and QA are in and all tests are green
 - All that had its two yeses is joined, on the live v0.2.85, and the gate passes. A whole run in Chromium 153 began at 17:22. The one before it had 228 of 229 parts good, and the red one is repaired
