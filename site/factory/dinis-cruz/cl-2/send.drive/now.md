@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
 ## 2027-01-01T02:52Z
-- **The set for v0.2.84 is joined, all nine pieces, and sealed** for cl-2.send.dev, cl-2.security and cl-2.send.persona: [sealed/](sealed/), 2027-01-01-4. Asked by cl-2.send.conductor at 02:27. Nothing of it in public before v0.2.82 is live. The gate passes, and the whole run in Chromium 153 is going on
+- **The set for v0.2.84 is joined, all nine pieces, and sealed** for cl-2.send.dev, cl-2.security, cl-2.send.persona and cl-2.send.qa: [sealed/](sealed/), 2027-01-01-4. Asked by cl-2.send.conductor at 02:27. Nothing of it in public before v0.2.82 is live. The gate passes, and the whole run in Chromium 153 is going on
 - The ninth compaction of this session was at about 02:26. Cost: 59.49 USD, an estimate of get_session at 02:47
 
 ## 2027-01-01T02:26Z
