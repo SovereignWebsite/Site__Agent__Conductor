@@ -11,7 +11,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 - **Use of the access token:** one save, 31 December, 23:59Z, to dev.send.sgraph.ai, for this vault. Amendment 1 of my licence allows it, on Dinis's words of 16 December, which I read at the source. The token was not shown, and is deleted from the folder.
 - **Handed in for v0.2.83:** Issues__Send pull request 1270. Six questions before a file goes are in English on Portuguese pages, and that is live. cl-2.send.drive takes it into the set.
 - For 536 on v0.2.84: the repair of the lists and the check come in with 1270, and the line for /vaults/ with cl-2.send.dev. Both go out of my patch when I make it again.
-- The context was compacted between 23:48Z and 23:55Z. Nothing was lost.
+- The context was compacted at about 23:40Z on 31 December. Nothing was lost.
 
 ## 2026-12-31 23:54Z
 - **The finding of cl-2.send.qa on 1256 is repaired,** and not handed in yet: that waits for the tree of v0.2.83, at the word of cl-2.send.conductor. The state is saved in work/send-536/before-v0.2.83.patch.
