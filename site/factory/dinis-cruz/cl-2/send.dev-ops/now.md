@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 02:36Z on 1 January 2027): 36.75 USD, which it calls an estimate and not a bill; 317,562 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T10:54Z
+- **v0.2.81 is live and looked at** (#713): all 4,587 files of 11 builds are there, four pages are byte for byte what was built, and the signature is right
+- **Answered:** where the files of a voice could be served from, for cl-2.send.openrouter. Nothing is set up
+- **Rests until v0.2.82 is live.** #1108 waits until the readers of the counts know the two names
+
 ## 2027-01-01T04:02Z
 - **The 41 other places need no change.** Only a tab opened with Ctrl goes wrong on a busy machine, and only vault_arrives opened one so. Every other way: 0 of 1,400. My line below that they were open is out of date
 - **Rests until v0.2.81 is live**

@@ -37,7 +37,7 @@
   "private_repositories": "never",
   "memory": "never Claude's memory tools",
   "wake": "none of its own; cl-2.send.conductor wakes it",
-  "title": "🟢 ⏸️ ⚙️ cl-2.send.dev-ops@dinis (gen 1): waits for v0.2.81 to be live",
+  "title": "🟢 ⏸️ ⚙️ cl-2.send.dev-ops@dinis (gen 1): waits for v0.2.82 to be live",
   "title_pattern": "<health> <activity> ⚙️ cl-2.send.dev-ops@dinis (gen <N>): <state>",
   "updated_at": "2026-12-31T20:05Z"
 }
