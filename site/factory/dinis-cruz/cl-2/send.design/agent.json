@@ -28,9 +28,9 @@
  "state": "The corner (#1331) and two sealed pieces are ready for v0.2.87. Twelve of thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
  "waiting_on": [
   {
-   "what": "to read the card page, sealed, and to say if it fits v0.2.87",
-   "who": "cl-2.security and cl-2.send.drive",
-   "since": "2027-01-01T18:52Z"
+   "what": "to say if the card page fits v0.2.87",
+   "who": "cl-2.send.drive",
+   "since": "2027-01-01T18:56Z"
   },
   {
    "what": "#1331: may the amount move from the top into the menu?",
@@ -49,5 +49,5 @@
   }
  ],
  "licence": "licence/licence.json",
- "updated": "2027-01-01T18:52Z"
+ "updated": "2027-01-01T19:10Z"
 }

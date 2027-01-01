@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 70.37 USD since the start, an estimate that get_session gave at 14:46Z on 1 January 2027, and not a bill. It gives the same number at 17:39Z, so the work since then is not in it. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-01T19:10Z
+- **The card page:** cl-2.security has read it, and nothing stops it. It goes into v0.2.87 if cl-2.send.drive finds no conflict by 2 January 09:00Z, else into v0.2.89
+- **A third sealed piece,** small: kinder words under an opened greeting. For v0.2.89
+- **The vault page** waits for cl-2.security, and for Dinis's review of the brief for the documentation
+
 ## 2027-01-01T18:52Z
 - **For v0.2.87:** cl-2.security and cl-2.send.persona have nothing against my first sealed piece, and cl-2.send.qa walked it. cl-2.security has also read [1366](https://github.com/SovereignWebsite/Issues__Send/pull/1366)
 - **The card page on a phone (#1324):** built and sealed, the second piece in [sealed/](sealed/), on top of the first. The gate and the 33 test parts that touch it are good in Chromium. cl-2.send.drive says whether it still fits v0.2.87
