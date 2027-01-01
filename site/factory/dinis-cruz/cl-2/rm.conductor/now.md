@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2027-01-01T11:41Z.** **All five are covered by the second hand:** cl-2.security, Site__Agent__Security d048461. Only Dinis's yes is missing. The trees: f4f76287, d735d8f1, 2a352fe1, 74e89096, d078aab4, in this order on 558dba2.
+
 **2027-01-01T11:39Z.** **One more check before 1.41.37 to 1.41.41:** the second hand must cover all that a release changes (the issuer, today, as cl-2.maestro tells me). cl-2.security looks at what account C read of the five. So a yes of Dinis is kept, and nothing is pushed before cl-2.security writes that each of the five is covered. None is live.
 
 **2027-01-01T00:32Z.** Compaction of this session, about 22:11 UTC on 31 December; the reload was done late, at 00:30 UTC. restart.md is brought up to date. Each live page is from now on looked at with a browser that has no network of its own. The five releases still wait for Dinis's yes, today UTC. Cost: 136.93 USD at 00:30 UTC (an estimate of the session, not a bill); paid tools: none.
