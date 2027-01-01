@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.conductor@dinis",
+  "generation": 1,
+  "amendment": 2,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T17:00Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.conductor/gen1/licence.json",
+    "sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "a yes ahead of time for v0.2.86 to v0.2.88",
+      "text": "For v0.2.86, v0.2.87 and v0.2.88 of Send only, Dinis's yes given before the commits exist counts as the yes that the release rule asks for. It counts for a version only once, on the exact last commit: cl-2.security's yes (one withdrawn before the push stops the version), the second hand where one is due, QA's yes, and all tests green. A version holds what Dinis was told before his yes: v0.2.86 the repairs on the sign-in page; v0.2.87 the large set (repairs to the workflows, one menu, the picture first for small files, and the set made ready before); v0.2.88 a persona from the first page, with the line on the page and the privacy page. Notes and the readers' repairs come with each. Nothing under .github/, no money; anything a visitor would not expect from what Dinis was told goes back to him for a yes of its own. One release at a time, in order, each looked at live before the next. It ends for all that is left on his no, when something is red live, and on 8 January 2027 at 16:55Z. Each release is still told to the issuer with the event ids. For these three versions only, this answers the yes of Dinis that is asked in the first condition, in the release rule and in the condition that each release needs his yes in this session. It pushes the three, cl-2.send.dev preparing them.",
+      "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027 16:55:08Z, event 7db2ade4-a633-880a-b190-7e094bcfc4db, read at source: 'Great, please keep releasing these up to v0.2.88', after the conductor's table of 16:52:51Z naming v0.2.86, v0.2.87 and v0.2.88 and what each holds (read at source). That table does not name the stopped key, so it is not part of any of the three."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
+    "sha256": "4e9129e66e2d9943fd7cba2432c5044b7b5db38bf72eb3a1a20a096b03630a9e"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "448c05b29e25557f9085da06e35e26e1690a7597a5417cf947283782525c62c9",
+      "source_commit": "4ae3d4da5a3d3cd20504dc41bb3d94c8db41daf1",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "b3b8ab304e0f5f378e9b800be1c21d2779be7681deb1e5ed3e857b03c0739044",
+      "source_commit": "34bf4bde9f0f4b55d595b0f10969feba5c88ddf5",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "d05c2c61a9550af8e258105adcedd3c1d4108b13c2252195e7d6124cadf9db2b",
+      "source_commit": "75bd1f09b9a7f2584f6f5d26a32bb9734c13eaf6",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "1acff57bcbad7bf6cd9ec23aa5a58045b5719ef3e7c24253cc1a85c3899b2d31",
+      "source_commit": "2973ddb2e0f3988f2b0d30a346d2cbf5a479a2c9",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2027-01-01T16:55:08Z, event 7db2ade4-a633-880a-b190-7e094bcfc4db (ios, user turn, read at source; text SHA-256 81873251462876a889c51d2c60cf152e5d7fa32925c010ffabb4cb90c9cadff4): 'Great, please keep releasing these up to v0.2.88'"
+  ],
+  "reviewer_notes": "The stopped key is not part of any of the three. cl-2.send.conductor keeps what Dinis was told, before and after the yes, in Site__Agent__Conductor site/factory/dinis-cruz/cl-2/send.conductor/told-dinis__v0.2.86-to-88.md. A second reader is still wanted where S2 says so: this is not a yes to go without one."
+}
