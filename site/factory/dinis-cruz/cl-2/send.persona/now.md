@@ -4,6 +4,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T13:04Z
+- **1317 of cl-2.send.design:** yes at d0865255, read and not run
+- **The second patch for v0.2.86** is sealed again, file 3 in place of file 2: one line of an older test is as it was. The code of the site is the same
+- **Next:** part A of the plan after the word of security. Pushes to this repository today: 7, with this one
+
 ## 2027-01-01T12:57Z
 - **cl-2.security read the patch for a full browser:** nothing stops it. One small thing was left, and it is repaired in a second patch for v0.2.86, [sealed](sealed/) until the release is live
 - **Next:** the repaired 1317, then part A of the plan after the word of security. Pushes to this repository today: 6, with one that corrects the time above
