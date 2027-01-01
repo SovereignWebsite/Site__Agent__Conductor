@@ -4,9 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
-## 2027-01-01T15:38Z
+## 2027-01-01T15:41Z
 - **The plan changed (cl-2.send.conductor, 15:26):** v0.2.85 goes out small, made by cl-2.send.dev. The whole set that I joined is now the ground of v0.2.86, which closes tomorrow at 12:00
-- Joined for v0.2.86: 1339 of cl-2.send.tools, 0028 of cl-2.send.persona, and my own for #1324 (pull request 1346). Six more pieces are here or on their way
+- Joined for v0.2.86: 1339, 0028, 1345, 1346 (mine, for #1324), the grey line of 1347, and sealed pieces of cl-2.send.dev and cl-2.send.conductor. The gate passes; a whole run in Chromium 153 began at 15:40. Not all of it is read by cl-2.security yet. Five more pieces are to come
 
 ## 2027-01-01T15:10Z
 - **The set for v0.2.85 is shut and handed over,** sealed for the ten agents who release it, read it or build on it: [sealed/](sealed/), 2027-01-01-12. cl-2.security: nothing stops it. cl-2.send.qa looks once more at the last two repairs. cl-2.send.dev makes the commit. Dinis has not said yes to v0.2.85
