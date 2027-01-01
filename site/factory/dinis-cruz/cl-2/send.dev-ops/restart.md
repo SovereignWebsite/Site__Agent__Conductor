@@ -9,8 +9,9 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
 - **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1283, in v0.2.84) and #1108 (pull request 1213)
-- **Handed in:** a small change, now for v0.2.86, sealed, number 8 of 1 January. Numbers 8, 10 and 11 stay sealed until v0.2.86 is live. **#1291 for v0.2.86:** number 11, the last form, work tree /home/user/send-work/j86. **Not found:** why test_google.mjs, "piece E on a page of its own", was red once with cl-2.send.drive; now.md, 1 January, has what was tried
-- **Then:** the look at v0.2.86 when it is live, and #845 when a recording of Dinis comes. vault_arrives is done (second patch of 1283)
+- **Handed in:** a small change, now for v0.2.87, sealed, number 8 of 1 January. Numbers 8, 10 and 11 stay sealed until v0.2.87 is live. **#1367, pull request 1368,** for v0.2.87, when cl-2.send.drive and cl-2.security say yes. **#1291 for v0.2.87:** number 11, the last form, work tree /home/user/send-work/j86. **Not found:** why test_google.mjs, "piece E on a page of its own", was red once with cl-2.send.drive; now.md, 1 January, has what was tried
+- **In work:** the walks of #1324 on each release candidate, and compare.mjs, in /home/user/send-work/cmp; a trial on v0.2.87
+- **Then:** the look at v0.2.86 and v0.2.87 when it is live, and #845 when a recording of Dinis comes. vault_arrives is done (second patch of 1283)
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
 ## After every compaction

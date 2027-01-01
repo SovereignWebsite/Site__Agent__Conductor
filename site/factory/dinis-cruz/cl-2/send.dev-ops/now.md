@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T18:23Z
+- **Compacted** between 16:00Z and 16:29Z; went on from restart.md and the summary
+- **The walks of #1324 on each release candidate** are mine since 16:57Z (cl-2.send.conductor, on a brief of Dinis that cl-1.send.conductor passed on). cl-2.send.crm makes the walks (pull request 1365), I the comparison of two versions: /home/user/send-work/cmp/compare.mjs. A trial on v0.2.87, beside the usual tests
+- **Found on the way: #1367,** live. Somebody new can be asked to sign in with Google twice. Repaired as a patch, pull request 1368; cl-2.send.drive and cl-2.security read it
+- **The numbers moved:** a small v0.2.86 comes first. The sealed numbers 8, 10 and 11 stay sealed until **v0.2.87** is live
+- **Asked to watch:** a commit on dev of the site that cl-2.send.conductor did not push. At 16:58Z the newest was 89845a51, theirs
+
 ## 2027-01-01T16:58Z
 - **v0.2.85 is live and looked at** (#713). It came out smaller than planned: of mine, only the repaired Google test is in it
 - **My other two pieces go with v0.2.86:** the small change of this morning (sealed, number 8) and #1291 (number 11). **They stay sealed until v0.2.86 is live,** also where a README in them says v0.2.85
