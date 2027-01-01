@@ -8,6 +8,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 
 ## 2027-01-01T08:03Z
 - **Dinis reads the Portuguese of Messages before it goes live** (cl-2.send.conductor, from Issues__Send #581). So the patch for #1046 is now two, sealed for four, 7, in the place of 6: the button on a phone, for v0.2.85, and Messages in Portuguese, which waits for that reading
+- **cl-2.send.persona says yes** to the two places in the second patch that touch a persona's language. One small thing for its next version, when it goes on the live v0.2.84: the panel takes the lang= of the page's own address first, when it has one
 - **When v0.2.84 is live:** put the list of sentences beside #581, numbered, in both languages. It is ready, inside the sealed file. cl-2.send.conductor brings it to Dinis
 - **Waits for:** v0.2.82 live, and then the switch
 
