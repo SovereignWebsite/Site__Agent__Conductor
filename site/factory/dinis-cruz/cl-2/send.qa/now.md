@@ -1,8 +1,13 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 2, and my two branches of Issues__Send.
+Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 3, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T00:33Z
+- **Context compacted** once more, at about 00:08 UTC
+- **A look for cl-2.send.dev,** answered by message
+- **Next:** the last commits of v0.2.82 and v0.2.83
 
 ## 2027-01-01T00:28Z
 - **My tools are stricter:** no browser of stage, keep or live has a network of its own any more. Tried on the live site and on my machine
