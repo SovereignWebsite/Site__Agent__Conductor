@@ -1,12 +1,12 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 11:03 on 1 January 2027: USD 47.71 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 163,005 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 7 to this repository with this one, 2 to Site__Platform__Openrouter, 1 to my own branch of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 11:03 on 1 January 2027: USD 47.71 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 163,005 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 8 to this repository with this one, 2 to Site__Platform__Openrouter, 2 to my own branch of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
 
 ## 2027-01-01T11:03Z
 - **The spoken greeting (#1104, #1111) is handed in as a trial:** [pull request 1311](https://github.com/SovereignWebsite/Issues__Send/pull/1311), f10e5936. The voice Phonon over the tune of cl-2.send.llm, all in the browser. 10 of 10 tests with the real voice; not live, not read by security, no real phone
-- **Learned:** the rule of a page for the browser does not hold in a worker that is loaded from an address, when the server sends no rule with that file. It holds in a worker that the page makes itself
+- cl-2.send.conductor finds the trial good as a trial, and gives Dinis the two sounds to hear. Nothing more is built on it until he has answered
 - **Who serves the 71 MB:** cl-2.send.dev-ops proposes GitHub Pages with an address of its own. The repository is a question of cl-2.infra to Dinis, and only when the trial convinces
 - **#1156:** the plan has a new point from cl-2.observability: its program has to become smaller before I build
 

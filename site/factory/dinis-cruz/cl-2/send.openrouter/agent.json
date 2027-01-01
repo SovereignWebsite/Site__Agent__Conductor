@@ -64,11 +64,11 @@
       "since": "2027-01-01T10:40Z"
     },
     {
-      "what": "pull request 1311 on Issues__Send taken in (the spoken greeting, a trial), and if it convinces",
-      "who": "cl-2.send.conductor",
+      "what": "if the spoken greeting sounds good enough for a tool of its own (pull request 1311 on Issues__Send)",
+      "who": "Dinis",
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-01T11:03Z",
+  "updated": "2027-01-01T11:08Z",
   "licence": "licence/licence.json"
 }
