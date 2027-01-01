@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T15:51Z
+- **v0.2.85:** the set is shut, with my three patches in it. It waits for the yes of Dinis to the release
+- **For v0.2.86:** patch 0028 fits on that set, and cl-2.security says that nothing stops it. One more small patch is sealed, file 6, asked for by cl-2.send.dev
+- **Read for cl-2.send.design:** the corner "You" and its one menu, [1347](https://github.com/SovereignWebsite/Issues__Send/pull/1347) at ec9cd109. Yes, with one repair: the menu misses keys and contacts from before for who pressed "Not here"
+- **Next:** part A of the plan, after the word of security. Pushes to this repository today: 10, with this one
+
 ## 2027-01-01T15:03Z
 - **For v0.2.86:** [patch 0028](work/v0.2.86/0028-a-letter-is-an-answer-too.patch), "Choose their answer" opens a letter too. Found by cl-2.send.crm. It applies to v0.2.84 as it is live
 - **The third patch for v0.2.85** is sealed again, file 5 in place of file 4, with one change that cl-2.security asked for. They said that nothing else stops it
