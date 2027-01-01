@@ -1,8 +1,14 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 40.50 USD, 324863 tokens of context (get_session, 07:36 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 13, and my two branches of Issues__Send.
+Cost: 51.34 USD, 315897 tokens of context (get_session, 12:51 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 14, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T13:05Z
+- **v0.2.83 is live and good,** looked at in English and Portuguese, with /kept/ and /check/ (471 files), and with what four of the seven people had kept (anna, bruno, cleo, dario)
+- The machine started again at 12:42 UTC, so no tab was open through this release. New ones are open on v0.2.83. The context was compacted at 12:42 too
+- Answers on the next versions went by message
+- **Next:** the look after the next version is live; the last commits after it
 
 ## 2027-01-01T11:30Z
 - **#572, the live try:** [the film came whole from the real storage](https://github.com/SovereignWebsite/Issues__Send/issues/572#issuecomment-8280007272). One run at 11:30 UTC, by Node, with the yes of cl-2.maestro: six GETs, five to send.sgraph.ai and one to the storage; 5,305,169 bytes. No token, no cookie. It is not run again
