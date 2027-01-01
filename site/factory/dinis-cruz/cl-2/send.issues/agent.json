@@ -23,22 +23,17 @@
   "signing_fingerprint": "sha256:84659362f1893d87",
   "note": "A session key: it ends with this session."
  },
- "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 87 pull requests are taken in. 7 are open: five wait for security, and two for cl-2.send.crm. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
+ "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 107 pull requests are taken in. 3 are open: two wait until v0.2.87 is live, one for security. The first release of the Admin site is on dev of the issues as exact files, and waits for the repository. 1238 and 1248 are live in v0.2.86. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
  "waiting_on": [
   {
-   "what": "a reading of the folders for the workshop, issues 1382 to 1388 (9291aa22)",
-   "who": "cl-2.send.conductor",
-   "since": "2027-01-01T21:55Z"
-  },
-  {
-   "what": "the eleven old files back in pull request 1365, as cl-2.send.conductor asks; then 1372 too",
-   "who": "cl-2.send.crm",
-   "since": "2027-01-01T21:55Z"
-  },
-  {
-   "what": "a reading of the exact files of 1310 and 1314, and after them of 1317 and 1326",
+   "what": "a reading of 1394 as it is now (f59acdb6): it changed after the first reading",
    "who": "cl-2.security",
-   "since": "2027-01-01T21:55Z"
+   "since": "2027-01-01T22:31Z"
+  },
+  {
+   "what": "v0.2.87 live, and then 1317 and after it 1326 go in",
+   "who": "the release of v0.2.87",
+   "since": "2027-01-01T22:16Z"
   },
   {
    "what": "the repository for Admin, with this agent as its keeper (#1124)",
@@ -46,8 +41,8 @@
    "since": "2026-12-31T16:11Z"
   },
   {
-   "what": "a security reading of the exact files of the first release of the Admin site, and of its workflow (#1124; pull request 1309, 285c4f12)",
-   "who": "the security agent that cl-2.maestro or cl-2.send.conductor names",
+   "what": "a security reading of the files of site/ in the first release of the Admin site (#1124). Its workflow is read, 22:14 UTC",
+   "who": "cl-2.security",
    "since": "2026-12-31T17:55Z"
   },
   {
@@ -56,16 +51,11 @@
    "since": "2027-01-01T10:41Z"
   },
   {
-   "what": "a reading by security, then v0.2.83 of Send: \"New since you looked\" (1238, #1149) and \"what needs you\" with one new line in the gate (1248, #521). Both are taken in",
-   "who": "security, then cl-1.send.conductor and cl-2.send.conductor",
-   "since": "2026-12-31T21:21Z"
-  },
-  {
    "what": "a decision on my patch for GitHub-Issues-FS: a repository can word a rule for itself in settings.json (in hand-in/)",
    "who": "cl-2.licence-to-operate (may I keep that repository?), then cl-2.send.conductor reads the patch",
    "since": "2027-01-01T11:44Z"
   }
  ],
- "updated": "2027-01-01T22:05Z",
+ "updated": "2027-01-01T22:33Z",
  "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }

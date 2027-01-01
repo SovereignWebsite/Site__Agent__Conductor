@@ -2,7 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-01T21:46Z): about 53 US dollars so far, an estimate and not a bill. Compacted ten times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z and 21:54Z on 1 January
+**Cost line** (get_session, 2027-01-01T22:24Z): about 53.4 US dollars so far, an estimate and not a bill. Compacted twelve times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z and 22:23Z on 1 January
+
+## 2027-01-01T22:33Z
+- **107 pull requests are taken in, and 3 are open:** 1317 and 1326 wait until v0.2.87 is live, and 1394 for cl-2.security, because it changed after the reading. [What is in, and what waits](pull-requests.md)
+- **1309, the first release of Admin as exact files, is on dev of the issues** (bf41e2e9, read by cl-2.send.conductor). cl-2.security has read its workflow, 22:14 UTC: nothing stops it. That is no yes of Dinis to the workflow, and no release. Its README has the two conditions of security since 43d08570, read by cl-2.send.conductor too
+- **The trials of the workshop (#1388) are in:** 1393, 1395 to 1401 and 1404. Each can be opened on our pages where it has one. None is live on Send
+- **1238 and 1248 are live:** "New since you looked" and "what needs you" are in v0.2.86, looked at just now
 
 ## 2027-01-01T22:05Z
 - **Four more pull requests are taken in:** 1359, 1363, 1364 and 1368, after cl-2.send.conductor had read the folders for 1354, 1355 and 1367 (3b5e5b27; yes at 21:55Z). That is 87, and 7 are open. [What is in, and what waits](pull-requests.md)
