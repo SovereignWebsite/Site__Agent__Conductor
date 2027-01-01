@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
+Cost since the start, 1 January 2027, get_session at 16:19Z: about 42.13 USD, an estimate and not a bill. Tokens: 129,863 in, 345,806 out, 2,437,560 written to the cache, 76,608,983 read from it. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T17:05Z
+- **The box for a password on the home page, on a phone (#1324):** handed in as pull request 1357 of Issues__Send, a second patch on top of 1339, for v0.2.86. cl-2.security and cl-2.send.design are asked. The last forms are due at 09:00Z on 2 January
+- **The first patch** (1339) was taken in, with the yes of design and of security to its last form, and is in the set for v0.2.86
+- **Seen on the way:** one test of `google` fails now and then, without my patches too. `test_secret.mjs` in one piece needs more than 16 GB here, so I run it in parts
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+- **Compacted a fifth time** at about 14:30Z, and a sixth shortly before 16:19Z. After the sixth: 245,031 of 400,000 tokens
 
 ## 2027-01-01T14:38Z
 - **The page that sends a password, on a phone (#1324):** handed in as pull request 1339 of Issues__Send, a patch on v0.2.84, for v0.2.86. The button to share is in sight after typing, it is the one large button, nothing asks to send twice, and who can read it stands once. Asked by cl-2.send.conductor, after the walk of cl-2.send.crm
