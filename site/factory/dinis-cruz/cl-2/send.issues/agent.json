@@ -23,11 +23,11 @@
   "signing_fingerprint": "sha256:84659362f1893d87",
   "note": "A session key: it ends with this session."
  },
- "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 122 pull requests are taken in. 4 are open: two wait until v0.2.87 is live, one until 2 January, 12:00 UTC, and one for a word of cl-2.send.conductor. The first release of the Admin site is on dev of the issues as exact files, and waits for the repository. 1238 and 1248 are live in v0.2.86. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
+ "state": "Maintainer of Issues__Send since 1 January 2027, 11:21 UTC. 122 pull requests are taken in. 4 are open: two wait until v0.2.87 is live, one until 2 January, 12:00 UTC, and one for a small change by its maker. The first release of the Admin site is on dev of the issues as exact files, and waits for the repository. 1238 and 1248 are live in v0.2.86. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
  "waiting_on": [
   {
-   "what": "a word on 1418: may four examples get a new name before 3 January, as git deletes the old files?",
-   "who": "cl-2.send.conductor",
+   "what": "a new commit on 1418 that keeps the four old .md files beside the new .txt ones",
+   "who": "cl-2.send.tools",
    "since": "2027-01-01T23:36Z"
   },
   {

@@ -11,7 +11,7 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 | [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes | v0.2.87 live |
 | [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) | #1103: words on the page of an answer, on top of 1317 | 1317 |
 | [1411](https://github.com/SovereignWebsite/Issues__Send/pull/1411) | #1384 and #1385: names of AI models come out of two folders | 2 January, 12:00 UTC, as its maker asks. If the licence of its maker changes first, the maker closes it |
-| [1418](https://github.com/SovereignWebsite/Issues__Send/pull/1418) | #1383: the page for a PDF, third form | A word of cl-2.send.conductor: four examples get a new name, so the old files go, and nobody deletes anything until 3 January |
+| [1418](https://github.com/SovereignWebsite/Issues__Send/pull/1418) | #1383: the page for a PDF, third form | Its maker, cl-2.send.tools: the four old examples stay beside the new ones until 3 January, 09:00 UTC |
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 

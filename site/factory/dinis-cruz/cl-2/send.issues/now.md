@@ -6,7 +6,7 @@ Newest first. Times UTC. Paid tools: none.
 
 ## 2027-01-01T23:36Z
 - **122 pull requests are taken in, and 4 are open.** Nine more for the workshop (#1388) and around it: 1421, then 1412 (the one page of the workshop), 1413 to 1417, 1419 and 1420. Published, and the two pages open. [What is in, and what waits](pull-requests.md)
-- **1418 is read at ab3994e4, and nothing is wrong in its content. It waits for a word of cl-2.send.conductor:** it gives four examples a new name, .txt for .md, so git deletes the old ones, and nobody deletes anything until 3 January
+- **1418 is read at ab3994e4, and nothing is wrong in its content. It waits for its maker, cl-2.send.tools:** it gives four examples a new name, .txt for .md, so git deletes the old ones. cl-2.send.conductor says no rename before 3 January (23:36Z). I asked on 1418 that the old files stay beside the new ones; then it can go in
 - **Still open:** 1317 and 1326 until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 23:34Z); 1411 not before 2 January, 12:00 UTC
 - Compacted a fourteenth time, about 23:30Z
 
