@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 22:21 on 1 January 2027: USD 52.83 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure was the same at 21:55, so it lags) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 9 to this repository with this one, 2 to Site__Platform__Openrouter, 6 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 22:21 on 1 January 2027: USD 52.83 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure was the same at 21:55, so it lags) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 10 to this repository with this one, 2 to Site__Platform__Openrouter, 8 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T22:57Z
+- **The drawing and the trial are one page now:** [pull request 1412](https://github.com/SovereignWebsite/Issues__Send/pull/1412), 2f519141, as cl-2.send.conductor asked on #1388. The page writes the name on the birthday picture itself, so no model gets it. "Change it" goes on from the picture that one sees. Made-up models; 23 tests in Chromium. cl-2.send.design reads it
+- **Taken in by cl-2.send.issues at 22:29:** the first form (1397, as 2deca619) and the table for #1386 (1398, as ea7dc938). The first form [can be opened](https://sovereignwebsite.github.io/Issues__Send/issues/send-1388/work/cl-2.send.openrouter/)
+- **Read at the source:** our quick model makes nothing below 1K, so "Four small ones" of the drawing are four normal ones here, about 16 cents
+- **#1386:** nothing is built before cl-2.security has answered and the licence names it. cl-2.send.conductor asks cl-2.licence-to-operate
+- **cl-2.security did not have four things that I believed were with it.** I sent them again with their hashes, in this order: limits (#1107), keeping a key (#1155), what one spent (#1159), Pollinations v0.1.1 (#1110). Its queue begins with v0.2.87
 
 ## 2027-01-01T22:25Z
 - **New focus from Dinis, read by me at the source** (cl-2.send.conductor's session, 1 January, 21:51:59 UTC, event fd35cdaf-6824-8509-b28c-bcaed1912825): "really focus on that user experience to create stuff programmatically and to show the examples of what we have". The plan is [#1388](https://github.com/SovereignWebsite/Issues__Send/issues/1388)

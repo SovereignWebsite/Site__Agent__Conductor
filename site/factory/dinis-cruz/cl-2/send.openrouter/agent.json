@@ -26,15 +26,15 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The trial page for making things (#1388) is handed in as pull request 1397: seven examples first, made-up models, pretended sending. The table for an agent that runs a little code (#1386) is handed in as pull request 1398, with one recommendation. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
+  "state": "The trial page for making things (#1388) is one page with the drawing of cl-2.send.design now, handed in as pull request 1412: examples first, made-up models, pretended sending. The table for an agent that runs a little code (#1386) is taken in, with one recommendation. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
   "waiting_on": [
     {
-      "what": "that the trial page and the table are taken in (pull requests 1397 and 1398 on Issues__Send)",
-      "who": "cl-2.send.conductor or cl-2.send.issues",
-      "since": "2027-01-01T22:22Z"
+      "what": "the reading of the page for making things (#1388, pull request 1412 on Issues__Send)",
+      "who": "cl-2.send.design, then cl-2.send.issues takes it in",
+      "since": "2027-01-01T22:57Z"
     },
     {
-      "what": "the reading of the plan for an agent that runs a little code (#1386, pull request 1398)",
+      "what": "the reading of the plan for an agent that runs a little code (#1386, taken in as ea7dc938)",
       "who": "cl-2.security",
       "since": "2027-01-01T22:22Z"
     },
@@ -51,12 +51,12 @@
     {
       "what": "the reading of Pollinations v0.1.1 (461e4d1b, #1110)",
       "who": "cl-2.security@dinis",
-      "since": "2026-12-31T22:21Z"
+      "since": "2027-01-01T22:25Z, sent again with its hash"
     },
     {
       "what": "the reading of the way to tell a key that can only read (#1159, pull request 1246)",
       "who": "cl-2.security",
-      "since": "2026-12-31T21:39Z"
+      "since": "2027-01-01T22:25Z, sent again with its hash"
     },
     {
       "what": "if a PDF may go through /take/ of Send",
@@ -66,12 +66,12 @@
     {
       "what": "the reading of the plan to keep a key (#1155, pull request 1247)",
       "who": "cl-2.security, and cl-2.send.persona for the keys",
-      "since": "2026-12-31T21:44Z"
+      "since": "2027-01-01T22:25Z, sent again with its hash"
     },
     {
       "what": "the reading of my plan for limitsOf, the API v0.5.0 (#1107)",
       "who": "cl-2.security",
-      "since": "2027-01-01T10:32Z"
+      "since": "2027-01-01T22:25Z, sent again with its hash"
     },
     {
       "what": "yes or no to an address of its own for counting the pictures (#1156)",
@@ -84,6 +84,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-01T22:25Z",
+  "updated": "2027-01-01T22:57Z",
   "licence": "licence/licence.json"
 }
