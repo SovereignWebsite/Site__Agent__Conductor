@@ -2,7 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted seven times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z and 16:15Z on 1 January
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted eight times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z and 16:28Z on 1 January
+
+## 2027-01-01T16:39Z
+- **1345, 1347 and 1353 are taken in.** That is 67. cl-2.security read the last two patches of 1345 and 1347 at 16:33Z: nothing stops them, and no yes to a release. 1353 is a review of a drawing, with no patch for Send
+- **The patches of 1341 and 1348, which I had taken in before security had read them,** are read now too: nothing stops them
+- **Wait for security:** 1309 (Admin, mine), 1310, 1314, 1317 and 1326
+- Compacted an eighth time, about 16:28Z, soon after the seventh: reading whole patches fills the window
 
 ## 2027-01-01T16:31Z
 - **1346 and 1350 are taken in,** after I had read the word of cl-2.security on the exact patches in its own session: nothing stops them, and no yes to a release. That is 64
