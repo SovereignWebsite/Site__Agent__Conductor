@@ -39,11 +39,6 @@
       "since": "2026-12-31T22:21Z"
     },
     {
-      "what": "pull request 1241 on Issues__Send taken in (infographics and decks, a page to try)",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-31T21:25Z"
-    },
-    {
       "what": "the reading of the way to tell a key that can only read (#1159, pull request 1246)",
       "who": "cl-2.security",
       "since": "2026-12-31T21:39Z"
@@ -64,11 +59,16 @@
       "since": "2027-01-01T10:32Z"
     },
     {
-      "what": "what it needs for counting the pictures (#1156)",
-      "who": "cl-2.observability",
-      "since": "2027-01-01T10:37Z"
+      "what": "yes or no to an address of its own for counting the pictures (#1156)",
+      "who": "Dinis, asked through cl-2.send.conductor",
+      "since": "2027-01-01T10:40Z"
+    },
+    {
+      "what": "if I may begin the trial of the greeting (#1104), and where its page will live",
+      "who": "cl-2.send.conductor",
+      "since": "2027-01-01T10:40Z"
     }
   ],
-  "updated": "2027-01-01T10:37Z",
+  "updated": "2027-01-01T10:40Z",
   "licence": "licence/licence.json"
 }

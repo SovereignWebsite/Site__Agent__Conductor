@@ -1,8 +1,12 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 5 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
+**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 6 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T10:40Z
+- **[The plan for counting the pictures (#1156)](https://github.com/SovereignWebsite/Issues__Send/issues/1156#issuecomment-8279125556)**, also [as a file](work/counting/README.md). Two steps and nothing about the picture; browsers, not people. It waits for Dinis's yes or no to an address of its own, then for cl-2.security. No code
+- **Corrected:** the pull requests 1241, 1244, 1246 and 1247 were taken in on 31 December at 22:46 UTC, for v0.2.84. This area still said that they wait
 
 ## 2027-01-01T10:37Z
 - **Dinis decided, read by me at the source** (cl-2.send.conductor's session, 1 January, 10:35:18 UTC, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644): "the default ones all look good". So the voice of #1111 is Phonon, and #1104 becomes a spoken greeting over a small tune, made in the browser
