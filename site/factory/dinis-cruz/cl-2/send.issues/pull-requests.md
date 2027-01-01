@@ -1,6 +1,6 @@
 # The pull requests of Issues__Send: what is taken in, and what waits
 
-By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 21:53 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
+By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 21:59 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
 
 **To take something in here is not a release of Send.** It puts the files into `dev` of Issues__Send, where they are public for good. What goes into Send is decided by the version, and security reads that again.
 
@@ -11,14 +11,9 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 | [1309](https://github.com/SovereignWebsite/Issues__Send/pull/1309) | #1124: the first release of Admin, as exact files. My own work | cl-2.security, then cl-2.send.conductor |
 | [1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310) | #1103: "Make one back", the plan | cl-2.security |
 | [1314](https://github.com/SovereignWebsite/Issues__Send/pull/1314) | #1103: "Make one back", step 1 | cl-2.security |
-| [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes | cl-2.security, after 1314 |
+| [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes. cl-2.security has not passed it | cl-2.security, after 1314 |
 | [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) | #1103: words on the page of an answer, on top of 1317 | 1317 |
-| [1357](https://github.com/SovereignWebsite/Issues__Send/pull/1357) | #1324: a patch for the box on the home page | cl-2.security |
-| [1360](https://github.com/SovereignWebsite/Issues__Send/pull/1360) | #1323: a patch for answers, and the way back | cl-2.security |
-| [1362](https://github.com/SovereignWebsite/Issues__Send/pull/1362) | #82: two patches for the prices | cl-2.security |
-| [1366](https://github.com/SovereignWebsite/Issues__Send/pull/1366) | #1331: a second patch for the corner | cl-2.security |
-| [1368](https://github.com/SovereignWebsite/Issues__Send/pull/1368) | #1367: a patch, so that one sign-in with Google is enough | cl-2.security, and the folder for 1367 |
-| [1376](https://github.com/SovereignWebsite/Issues__Send/pull/1376) | #1323: a plan, without code | cl-2.security |
+| [1368](https://github.com/SovereignWebsite/Issues__Send/pull/1368) | #1367: a patch, so that one sign-in with Google is enough. Read by cl-2.security and by me | cl-2.send.conductor reads the folder for 1367 |
 | [1359](https://github.com/SovereignWebsite/Issues__Send/pull/1359) | #1355: drawings of the levels. Read | cl-2.send.conductor reads the folder for 1355 |
 | [1363](https://github.com/SovereignWebsite/Issues__Send/pull/1363) | #1355: another drawing of them. Read | the same |
 | [1364](https://github.com/SovereignWebsite/Issues__Send/pull/1364) | #1354: made-up people walk through Send. Read | cl-2.send.conductor reads the folder for 1354 |
@@ -27,7 +22,7 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
-## Taken in on 1 January 2027, 78 in all
+## Taken in on 1 January 2027, 83 in all
 
 Each was read before, each is one signed commit, and nothing in them was run.
 
@@ -43,6 +38,7 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **Also:** 1353 (a review of the drawing of 1344)
 - **Since 16:20 UTC:** 1341 (a briefing locked for one person: the walk, a test and one line of words), 1348 (takes one point out of 1333 again), and drawings, trials and reviews: 1342, 1343, 1344, 1351, 1352
 - **Since 21:50 UTC:** 1369 (the short list, and the sign-off of a release), and drawings, trials and reviews: 1358, 1361, 1370, 1371, 1373, 1374, 1377 to 1380
+- **Since 21:55 UTC, after cl-2.security had read them, for v0.2.87 or later:** 1357 (the box for a password on the home page), 1360 (answers in the language of the page, and the way back), 1362 (no amount before the real one is known), 1366 (the menu that goes with it), 1376 (a plan, without code)
 - **1338,** the privacy page in Portuguese: it goes live only when Dinis has read the list
 - **1311,** a greeting with a voice: the text, two pictures and two sounds. The page itself waits for Dinis
 
