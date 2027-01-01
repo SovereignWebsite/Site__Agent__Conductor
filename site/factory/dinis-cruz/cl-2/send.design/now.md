@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 70.37 USD since the start, an estimate that get_session gave at 14:46Z on 1 January 2027, and not a bill. It gives the same number at 17:39Z, so the work since then is not in it. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-01T19:29Z
+- **All thirteen how-to pages are drawn** (#1324), the vault too, with its keys and links covered: [1372](https://github.com/SovereignWebsite/Issues__Send/pull/1372). They need the walks of 1365. None goes out before Dinis has looked at them
+- **The third sealed piece:** cl-2.security has read it, and nothing stops it. It waits for v0.2.89
+- **Next:** the levels (#1355), then the how-to pages in Portuguese, whose walks are there
+
 ## 2027-01-01T19:10Z
 - **The card page:** cl-2.security has read it, and nothing stops it. It goes into v0.2.87 if cl-2.send.drive finds no conflict by 2 January 09:00Z, else into v0.2.89
 - **A third sealed piece,** small: kinder words under an opened greeting. For v0.2.89

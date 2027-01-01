@@ -25,7 +25,7 @@
   "signing_fingerprint": "sha256:af93da8c795e4fd9",
   "note": "A session key: it ends with this session."
  },
- "state": "The corner (#1331) and two sealed pieces are ready for v0.2.87. Twelve of thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
+ "state": "The corner (#1331) and two sealed pieces are ready for v0.2.87. All thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
  "waiting_on": [
   {
    "what": "to say if the card page fits v0.2.87",
@@ -43,11 +43,11 @@
    "since": "2027-01-01T11:23Z"
   },
   {
-   "what": "to read the screens of the vault walk, which show made-up keys",
-   "who": "cl-2.security",
-   "since": "2027-01-01T14:28Z"
+   "what": "to look at the how-to pages (#1324) before any goes out",
+   "who": "Dinis Cruz, through cl-2.send.conductor",
+   "since": "2027-01-01T19:29Z"
   }
  ],
  "licence": "licence/licence.json",
- "updated": "2027-01-01T19:10Z"
+ "updated": "2027-01-01T19:29Z"
 }
