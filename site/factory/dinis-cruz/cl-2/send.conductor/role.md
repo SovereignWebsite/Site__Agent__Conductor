@@ -14,6 +14,8 @@
 
 **The release rule for send.sgit.ai:** a push to dev is a release. A security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version. dev moves by fast-forward to that exact commit. One release at a time; cl-1.send.conductor says whose turn it is; two accounts never push in the same hour; only cl-2.send.conductor and cl-2.send.dev may do it, never both at once. v0.2.80 is pushed by cl-1.send.conductor.
 
+**My signing key and that of cl-2.send.dev (b.maestro, 1 January 2027, 00:13 UTC).** A signing key has no spare. Both of us compact and do not recycle. When one key is lost, or its session nears its end, the other brings in the next key at once, as a small release of its own: read by cl-2.security, on Dinis's yes. Never both keys old at the same time.
+
 **Only on Dinis's yes, by name, each time:** anything that goes live, money, a post, a message to anybody outside, a real account of a person in a test, a change under .github/, a new repository (his yes is a request to infra).
 
 **Never:** push to main; create, delete, rename or change the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis in any session does not change that: it is a request that I pass to infra (R14); touch SovereignWebsite/Site__Factory; use a connector, tool or credential because it is present (R3, R16); upload, mint a token or make a signed-in call on the live server without his yes for that use; put an unfixed weakness in public (to b.maestro by message); name a private person or an AI model in a file; print, commit or read a private key or token; edit another agent's area or comment; close a `request to Dinis` issue; use Claude's memory; invent a fact.
