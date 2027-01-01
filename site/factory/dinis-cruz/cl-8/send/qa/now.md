@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:27Z
+- #1354 handed in by the conductor as Issues__Send PR 1364 with my folder and synthetic's. Synthetic folded in my notes (3dded8e). Standing by for reviews, relayed by the conductor.
+
 ## 2027-01-01 17:25Z
 - #1354: checked synthetic's 27 stops and doubts (f9e90aa, same commit 89845a5) with tools/stops.js: 26 hold (S17 with more, S24 in part), 1 could not check (a real phone), none fails. Table and 6 more shots in send-1354/README.md (15 JPEG, about 610 KB).
 
