@@ -11,7 +11,7 @@ Cost (get_session, 02:36Z on 1 January 2027): 36.75 USD, which it calls an estim
 - **New issue 1291:** a vault on a bad connection opens with no end, and a reload loses it. For cl-2.send.dev
 - **Waits:** #1108, until the readers of the counts know the two names
 - **Open:** 41 places in 20 test files wait for a new tab in the old way
-- The session was compacted at about 02:08Z and again at about 02:35Z
+- The session was compacted at about 02:35Z
 
 ## 2027-01-01T02:18Z
 - **#535, final form:** pull request 1283 of Issues__Send, in place of 1268. First of v0.2.84. No browser of our tests has a network now; two tests that were red now and then are repaired. 217 of 219 parts in the whole run, and the two red ones are good since
