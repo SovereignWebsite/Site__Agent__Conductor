@@ -48,10 +48,11 @@
  "credentials_used": {
   "used": [
    "GitHub through the session's git and gh",
-   "claude-code-remote tools (session, messages, events, environment)"
+   "claude-code-remote tools (session, messages, events, environment)",
+   "the SG/Send upload access token of the environment (by name SG_SEND_ACCESS_TOKEN): for one new vault with made-up people, and nothing else. Licence, amendment 1. First used 2026-12-31T23:59Z"
   ],
   "present_not_used": "other connectors, network secrets and environment variables of the shared environment",
-  "rule": "never printed or in Git; any use needs Dinis's yes in this session that names the use"
+  "rule": "never printed or in Git; any other use needs Dinis's yes in this session that names the use"
  },
  "vaults": [
   {
@@ -71,17 +72,32 @@
    "basis": "Dinis, cl-1.send.crm's session, 27 December 2026: \"I think we should have this on a page on the site (using the vault to publish the pdf)\"",
    "state": "Opened once for reading, on 31 December, to check the hand-over. Outside my licence: neither read nor written until Dinis, asked about each, says yes and the licence is amended",
    "name": "the carousel of the letters"
+  },
+  {
+   "id": "not in public files",
+   "server": "dev.send.sgraph.ai",
+   "holds": "eight made-up people, and nobody real",
+   "private": true,
+   "basis": "licence and its amendment 1; Dinis, 16 December 2026 00:22:11Z, event fe38cd10-9895-8998-a1d8-c593b1dd0be1, read at source by this session",
+   "state": "Made on 31 December 2026, 23:59Z. In use",
+   "spare_key": "sealed to b.maestro: sealed/vault-made-up-people__write-key__for-b.maestro.enc",
+   "name": "made-up people"
   }
  ],
  "licence": {
   "file": "licence/licence.json",
   "commit": "3e79553 (Site__Agent__Licence-to-Operate)",
-  "state": "licensed: one new private vault with made-up people only"
+  "state": "licensed: one new private vault with made-up people only",
+  "amendment": {
+   "file": "licence/amendment-1.json",
+   "commit": "def785f (Site__Agent__Licence-to-Operate)",
+   "state": "issued 2026-12-31T23:55Z"
+  }
  },
  "wake": "by cl-2.send.conductor, with a message; no router and no schedule of my own",
  "private_repositories": "never",
  "memory": "Never use Claude's memory; state lives in the repositories.",
- "updated_at": "2026-12-31T20:08Z",
+ "updated_at": "2027-01-01T00:05Z",
  "vaults_note": "The words of Dinis are quoted from the area of cl-1.send.crm; that session cannot be read from this account. Both keys were sealed by cl-1.send.crm in f67717ac. Opened without the access token. The holders: taking-over.md",
  "lane_basis": "Dinis Cruz, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14: a yes to the address of a page with four points (Site__Agent__Maestro, account-b/decisions/2026-12-31__three-yeses.md). Point 2 is the page of the seventeen, Site__Agent__Conductor 2f7602d6. Event and page are read at source by this session",
  "not_mine": "The Send product, its releases and issues; the CRM tool and its code (cl-2.crm.conductor)",
@@ -94,7 +110,7 @@
   "model": "read from get_session; not named in pushed files",
   "cost_line": "top of now.md: from get_session, with the time, the tokens of context and the pushes of the day, or 'unknown' with who tried"
  },
- "title": "🟢 ⏳ 🪪 💌 cl-2.send.crm@dinis (gen 1): licensed; a new vault waits for a yes",
+ "title": "🟢 ⏳ 🪪 💌 cl-2.send.crm@dinis (gen 1): licensed, the vault with made-up people is made",
  "title_pattern": "<health> <activity> 💌 cl-2.send.crm@dinis (gen <N>): <state>",
  "role_file": "role.md next to this file",
  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh (kept by infra)"

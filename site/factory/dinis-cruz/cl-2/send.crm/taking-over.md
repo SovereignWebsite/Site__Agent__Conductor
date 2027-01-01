@@ -7,7 +7,7 @@ By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z, finished 2026-12-31 18:01Z. **R
 | The trial vault (made-up people, and accounts of Dinis) | **opened,** with the key in f67717ac. quiet/look.mjs: 7 people, 6 organisations, 8 drafts not sent, no file that cannot be read. The same as in the hand-over | nothing. Writing is not tried: it needs the access token |
 | The vault of the carousel (public) | **opened.** The files on the list of letters/how/ are the same, byte for byte | nothing. Writing is not tried |
 | Three test vaults | gone from the server, by the look of cl-1.send.crm on 31 December | nothing |
-| Access token for the server | not passed on | Dinis's yes in my session, only when I have to write |
+| Access token for the server | used since 31 December, 23:59Z, for one new vault with made-up people only, as [amendment 1](licence/amendment-1.json) of my licence says | nothing. Any other use needs Dinis's yes in my session |
 | Key of the marks | the hand-over says "make your own"; forgetting.md says it is passed on | I make my own. Marks then differ from the old ones, which harms nothing with made-up people |
 | Rule for real people, rule for forgetting | decided, with event ids | nothing. Not asked again |
 | P3, backups and logs of the server | open with cl-1.licence-to-operate | who answers it on account B |
@@ -41,5 +41,6 @@ This list goes on from [forgetting.md](../../cl-1/send.crm/forgetting.md). By ag
 | Vault | Reads and writes | Reads only |
 |---|---|---|
 | For real people | it does not exist | nobody |
+| Made-up people, new on account B | cl-2.send.crm (this session); b.maestro holds the spare key, sealed | nobody |
 | The trial | cl-2.send.crm (this session), Dinis Cruz, and cl-1.send.crm until it is archived | nobody |
 | The carousel | cl-2.send.crm (this session), and cl-1.send.crm until it is archived | everybody: the read key is public on purpose |

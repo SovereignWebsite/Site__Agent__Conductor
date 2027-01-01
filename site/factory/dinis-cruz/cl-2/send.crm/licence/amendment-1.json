@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.crm@dinis",
+  "generation": 1,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2026-12-31T23:55Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.crm/gen1/licence.json",
+    "sha256": "614e7365f394ed97a98e810dd8466c50347173598584afb1fd4ed3a4cad4b835"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "the standing yes on vaults, for its one new vault",
+      "text": "It may use the SG/Send upload access token present in its environment to create its one new private vault with made-up people, push to it and keep it up to date, on the server its draft work uses (dev.send.sgraph.ai), for its own work and nothing else. This use is excepted from the licence's conditions on testing the app and on credentials present, which hold for everything else. It never prints, commits or passes on the token; the vault's key is kept only sealed, with a sealed spare for b.maestro. Made-up people only. No other vault, server or use; nothing on what a vault may hold is widened.",
+      "stands_on": "Dinis, 16 December 2026 00:22:11Z, event fe38cd10-9895-8998-a1d8-c593b1dd0be1 (session session_01Kw9UwB1JYkjE9qvn1B411H), read at source: 'Yes You guys don't need to ask again ... It's okay for everybody here ...'; recorded in Site__Agent__Maestro CLAUDE.md as a standing yes for every account B agent to create and push SG/Send vaults with that token. The question before it named one push of one agent; the breadth rests on his words 'everybody here' and on that record. cl-2.send.crm reports that the token is, by name and environment, the same one; it cannot tell whether the value changed since."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/amendment-1.draft.json",
+    "sha256": "eae2cbcf5a86d50c1896a23c860cd562df830e8a1b930be338c5750af4662426"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "4f61ceb91d71f3d819c02fd0367a15f7a6400eba17b9beabaccf1faa75c23235",
+      "source_commit": "bb50851e2299cfd7ca13badb2d675f09de11d06f",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "988c8184cda4969619ce1a48cb754c2086775df911df03d13ff6f81a64d0db81",
+      "source_commit": "8f4240ab9330ea59e82bd7db027a890d9d856b6f",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "70423353a3d82fd19ac19bcfdd6ef0a7f310cb7e94be100b701937d2a4e68c54",
+      "source_commit": "6e12adfe5301e36e5967d71aad461a7f3305a0a1",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "8460422a4c3c2d4d5202aef69bbd82b28d729e3829596073f83f975e3db9d1d8",
+      "source_commit": "0b66fcb6ce76234f1f656c00ed5cdac0eb38e1a0",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, 2026-12-16T00:22:11Z, event fe38cd10-9895-8998-a1d8-c593b1dd0be1 (session_01Kw9UwB1JYkjE9qvn1B411H), read at source: the standing yes; it answered a question about one push by one agent, and its breadth rests on 'everybody here' and on Site__Agent__Maestro CLAUDE.md, which records it for every account B agent."
+  ],
+  "reviewer_notes": "The licence file it amends is unchanged; read the two together."
+}

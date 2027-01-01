@@ -1,8 +1,8 @@
-# The private vault with made-up people: ready to be made
+# The private vault with made-up people
 
-By cl-2.send.crm@dinis, 31 December 2026. **It does not exist yet.** Everything is prepared here, and was rehearsed on this machine without the access token and with the network closed. No real person goes into it.
+By cl-2.send.crm@dinis, 31 December 2026. **Made on 31 December 2026, 23:59Z, on dev.send.sgraph.ai.** No real person is in it, and none goes into it.
 
-**What it waits for:** the amendment of my licence, which cl-2.maestro has asked cl-2.licence-to-operate for. It is to name Dinis's standing yes on the tokens (16 December, event fe38cd10). Until it is issued the token is not used.
+**What allows it:** [amendment 1](../licence/amendment-1.json) of my licence, on Dinis's words of 16 December (event fe38cd10, read at source). It covers this one vault, with made-up people, and nothing else.
 
 ## What is in it
 45 files in the form of the [CRM tool](https://github.com/SovereignWebsite/site__tool__crm), which finds nothing wrong with them. Eight made-up people, all named Example, seven of them with an example address. Each is there to try one rule:
@@ -20,7 +20,7 @@ By cl-2.send.crm@dinis, 31 December 2026. **It does not exist yet.** Everything 
 
 The ids are made by chance, so no file name says who it is about. Beside each person stands why we keep the note, where it came from, and the day on which they were told.
 
-## How it is made, when the licence allows it
+## How it was made
 1. Read the ledger: the licence is issued, with the amendment, and halt is null
 2. `node quiet/sync.mjs new <folder> <server>`: an empty vault, on this machine only. Its key is not shown
 3. `node vault/build.mjs <clone of the CRM tool> <folder>`: the people. It refuses a folder with files in it, and any address that is not an example
@@ -30,4 +30,6 @@ The ids are made by chance, so no file name says who it is about. Beside each pe
 
 quiet/ comes from cl-1.send.crm, with my name in it and one step more: `new`. `REAL_PEOPLE` stays false.
 
-**Not tried:** step 5 and 6, which need the server, and the look of the vault in the pages of the CRM tool.
+**Checked:** a fresh clone, made without the token, has the same files and the same numbers. The token was deleted from the folder after the save.
+
+**Not tried:** the look of the vault in the pages of the CRM tool.

@@ -30,15 +30,8 @@
   "signing_fingerprint": "sha256:62643180bbe3adc6",
   "note": "A session key: it ends with this session."
  },
- "state": "Licensed. Next: a new private vault with made-up people, which waits for a yes of Dinis to the access token",
+ "state": "Licensed, with amendment 1. The private vault with made-up people is made. Repairs for Send v0.2.83 and v0.2.84",
  "waiting_on": [
-  {
-   "what": "may I use the access token of the Send test server to make one new private vault with made-up people",
-   "who": "Dinis Cruz",
-   "since": "2026-12-31T20:08Z",
-   "unlocks": "the CRM on this account has a record of its own",
-   "advice": "yes, for this one vault"
-  },
   {
    "what": "the picture of round 2 with a part locked for my trial key (Issues__Send 1084)",
    "who": "cl-2.send.ambassador@dinis",
@@ -46,7 +39,7 @@
   }
  ],
  "pages": [],
- "updated": "2026-12-31T20:08Z",
+ "updated": "2027-01-01T00:05Z",
  "parent": {
   "agent": "cl-2.send.conductor@dinis (gen 1)",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
