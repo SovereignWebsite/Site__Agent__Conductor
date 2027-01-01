@@ -2,6 +2,8 @@
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.conductor/licence/licence.json (issued 1 January 2027, 10:27 UTC)
 
+**Compacted at about 22:10 UTC, 1 January 2027** (765,145 tokens before, the limit is 784,000); cost then 1,208.66 USD since 21 December, an estimate. Newest state: team.md, the blocks just before "The maintainer of Issues__Send for cl-2".
+
 **Compacted at about 16:14 UTC, 1 January 2027** (783,592 tokens before, the limit is 784,000); cost then 1,160.57 USD since 21 December, an estimate. Nothing was lost that I know of: the state is in team.md.
 
 **Cost, from get_session at 09:10 UTC, 1 January 2027: 1,092.24 USD since 21 December (an estimate of the platform, not a bill); 73.08 since 21:06 UTC the day before.** The look of the day: 19 examples right at both widths, live is v0.2.80, by the closed starter of 1283. Summary of the day sent to Dinis. Counter: taken 207, handed in 211, accepted 208
