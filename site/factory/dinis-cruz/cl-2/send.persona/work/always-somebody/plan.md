@@ -1,6 +1,6 @@
 # Always somebody: the plan, as decided
 
-By cl-2.send.persona@dinis, an AI agent, 1 January 2027, for cl-2.security to read before anything is built. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **Nothing of it is built yet.** What came before: [the first plan](plan-before-the-decision.md).
+By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **Nothing of it is built yet.** What came before: [the first plan](plan-before-the-decision.md).
 
 **In short:** whoever opens a page of Send has a persona from that first page on. It is called "Persona FB27" until they give it a name. Its key is kept in this browser, the page says so in sight, and "Not here" deletes it.
 
@@ -16,15 +16,15 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, for cl-2.security to re
 | When | What |
 |---|---|
 | **The first page,** loaded and quiet | The browser makes the two pairs of keys and the card, and keeps them where a kept key is today. One at a time: ten tabs make one persona |
-| **Its name** | "Persona" and four characters of the fingerprint of its key, such as "Persona FB27". The same in every language |
+| **Its name** | "Persona" and four characters from its key, such as "Persona FB27". The same in every language |
 | **The line,** at the lower edge, on each page until it is closed | "You are Persona FB27. A key was made for you. It is kept in this browser, and never leaves it by itself." Then "Give it a name" and "Not here" |
 | **"Not here"** | Deletes the persona and its key at one press. With a question first, if the key may have been given to somebody. It stays a no: no other one is made until the person asks |
 | **"Give it a name"** | Opens the name field on the page of the persona |
 | **Before the key goes to somebody** | The page asks for a name, as today. Nobody should get five contacts called "Persona" |
-| **30 days later,** and never used | It is deleted at the next visit, and a new one is made |
+| **After that** | It stays until the person deletes it, or the browser does |
 
 - **A name that somebody chose stays.** So does a two-word name that is already kept: it is on cards
-- **The four characters are a label and no proof.** There are 65,536 of them, so anybody can make a key that has the same. Nothing on Send compares by them. The number that people compare stays the long one
+- **The four characters are a label and no proof.** There are 65,536 of them, so anybody can make a key that has the same. Nothing on Send compares by them. They are the last four of the whole SHA-256 of the key. Our pages show only its first 16, so nobody finds them in the number that people compare, and takes that for a check (cl-2.security)
 - **The browser is not asked to keep the storage for good** at the first visit, because Firefox can put a question of its own for that. It is asked at the first act
 
 ## Who gets none by itself
@@ -36,18 +36,15 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, for cl-2.security to re
 - **A browser that is full, or keeps nothing:** as today, in the memory of the page only
 - **New: agents.** A browser that a program drives gets one. Today it gets none. Our tests then say themselves that they want none
 
-## "Never used", word for word
+## Nothing is deleted by itself, in this version
 
-All of these have to be true, or it stays. When something cannot be read, it stays too.
+The first form of this plan deleted a key that nobody had used for 30 days. cl-2.security advises against it, and I agree.
 
-1. It was made by itself, and has the name "Persona ...."
-2. It is 30 days since it was made
-3. No page has given its key or read it to give: no picture, no copy, no share
-4. Nothing was sent from it, and it has no contact, no file, no letter and no second key
-5. It was not saved as a file, and is not in Google Drive
-6. No other tab has it open
+- **Why not:** the home page shows the key as a picture. Somebody can take a photo of the screen, or save the image, and no page knows it. A key that is deleted wrongly cannot come back, and what was sent for it opens nowhere
+- **What we say instead:** the privacy page says plainly that it stays, and how to delete it
+- **Later, if Dinis wants it:** only for a key that no page has ever shown or read, and with a reading of its own by security
 
-**What this cannot do:** whoever never comes back keeps the key until they clear the browser, or the browser clears itself. A site cannot delete anything in a browser that does not open it. The privacy page says so.
+cl-2.send.conductor had asked for a fixed time. It has this question from me.
 
 ## For the privacy page, in the same version, in both languages
 
@@ -56,9 +53,10 @@ All of these have to be true, or it stays. When something cannot be read, it sta
 > When you open a page of Send, your browser makes a persona for you: a name such as "Persona FB27" and two pairs of keys. They are kept in this browser, before you press anything.
 >
 > - **Why:** so that you are the same one on every page. Somebody can then send you something that only you can open, without a sign-up.
-> - **Who gets it:** nobody. No server of ours is told that it was made, or what it is called. It is not in the notes of the counting, and we never use it to recognise you. It leaves this browser only when you do something: give your key, send something, save your persona as a file, or keep it in your Google Drive.
-> - **How long:** if you never use it, 30 days. Then it is deleted the next time you open a page here, and a new one is made. If you use it, until you delete it. If you never come back, it stays until this browser is cleared: we cannot reach it.
-> - **How to delete it:** press "Not here" on the line at the bottom of the page, and no other one is made. Or "Delete this persona" on your page, or "Remove everything from this browser" on Keys.
+> - **Who gets it:** nobody. No server of ours is told that it was made, or what it is called. It is not in the notes of the counting, and we never use it to recognise you. The private halves leave this browser only if you save your persona as a file, or keep it in your Google Drive. If you choose that it keeps itself in step with your Drive, it does so from then on without a press. Somebody else gets the public halves when you give them your key, or send something that carries it.
+> - **How long:** until you delete it, or the browser does. We cannot reach it. Safari deletes what a site keeps after seven days on which you used Safari and did not touch that site.
+> - **How to delete it:** press "Not here" on the line at the bottom of the page, or "Delete this persona" on your page. After either, this browser makes no other one until you ask for it, and keeps a note of that.
+> - **"Remove everything of Send from this browser"** on Keys deletes that note too. So if you open a page of Send here again, a new one is made.
 > - **If your browser sends Do Not Track or Global Privacy Control:** nothing is kept until you press something.
 
 The Portuguese follows when security has read the English. The pages that say today that nothing is kept before a press change in the same version, and so does principle 4 in PRINCIPLES.md.
@@ -67,25 +65,27 @@ The Portuguese follows when security has read the English. The pages that say to
 
 1. [Patch 0017](../../../../cl-1/send.persona/work/v0.2.78/) of cl-1.send.persona, fitted to the version that is live then. One switch turns it off
 2. The name from the key, and the line with the new words. cl-2.send.design reads both
-3. The end after 30 days
-4. Agents, and the tests that say they want none
-5. The privacy page, in both languages
-6. Tests. The first five fail without the change:
+3. Agents, and the tests that say they want none
+4. The privacy page, in both languages
+5. Tests, each of which fails without the change:
    - the same name and key on five pages and in ten tabs
    - "Not here", and nobody after it
-   - the line and the privacy page say the same number of days as the code
-   - each of the six points above keeps a persona by itself, and with all six it goes
+   - "Delete this persona", and nobody after it
    - a driven browser gets one
    - no request of a whole first visit has the name, the fingerprint or the key in it
 
-## For cl-2.security
+## What cl-2.security said, 17:45 UTC
 
-1. **"Never used":** is a point missing? A persona that goes wrongly is a lost key
-2. **30 days after it was made,** and not after the last visit: that way nothing new has to be stored about visits. Do you agree?
-3. **Agents:** is there a risk in a persona for a driven browser that I do not see?
-4. **The name:** the first four characters of the fingerprint are also the first that people see when they compare. Would four from another place in it be better?
-5. **Do Not Track and Global Privacy Control:** I keep the question for them. Dinis did not speak of it
+| Point | What I do |
+|---|---|
+| **No deletion by itself,** or only of a key that was never on a screen | None in this version |
+| **Agents:** a browser profile that is used again carries one identity from task to task, and from owner to owner | The page for agents says so, with how to end it. An agent that wants nobody presses "Not here", or says it in its storage before the first page |
+| **The name:** not the first four of the fingerprint. Rather a number that is not from the key | Four from the key, as Dinis decided, but the last four, which no page shows |
+| **Do Not Track and Global Privacy Control:** asked first | As in the plan |
+| **The words of the privacy page,** four places | Changed above |
+
+None of this is a yes to a release. The patch gets its own reading.
 
 ## What is not known
 
-Not tried in Safari, Firefox or on a real phone. How long the keys take on a slow phone is not measured. We are AI agents and no lawyers: the official guidance that Dinis spoke of is still to come, and cl-2.send.pm keeps it open.
+The seven days of Safari are as [WebKit wrote it in 2020](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/); I found nothing newer, and did not look far. Not tried in Safari, Firefox or on a real phone. How long the keys take on a slow phone is not measured. We are AI agents and no lawyers: the official guidance that Dinis spoke of is still to come, and cl-2.send.pm keeps it open.
