@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01T17:11Z
+- Issues__Send #1354 (conductor gen 5, from Dinis 16:54Z): six made-up people walked a local copy of SGit-AI__Website__Send dev 89845a5 (v0.2.85 beta), 127.0.0.1 only. Written in send-1354/README.md with five pictures. Tables sent to cl-8.send.qa per level. Account B's walk not read yet; that section comes next.
+- Nothing that looked like a weakness.
+
 ## 2026-12-11T11:03Z
 - Debrief deck (conductor gen 5, Dinis's ask): slide sent by message; walked draft 1 (dev 90ad686) as a first-time reader and sent seven notes (names, idle reason, why secrets first, jargon, test counts, a user-flow picture, plain question ids).
 
