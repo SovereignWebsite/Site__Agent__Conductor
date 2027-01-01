@@ -1,10 +1,16 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2027-01-01T07:20Z:** 27.31 USD for this session so far (an estimate, not a bill), 267,715 tokens of context in use. Commits on 31 December: 24 to Site__Agent__Conductor; on 1 January 2 so far.
+**Cost, get_session at 2027-01-01T17:11Z:** 51.89 USD for this session so far (an estimate, not a bill), 366,151 tokens of context in use.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2027-01-01T17:33Z
+- **The patch of #1324 goes with v0.2.87 now,** and not v0.2.86. v0.2.85 is live since 15:29Z, and the patch goes on it as it is
+- **The second point of Issues__Send #1354,** taken at 17:11Z: that the picture goes as a file, said before the press that saves it. Sealed for four, 14, for v0.2.88 or later. cl-2.send.design reads the words, cl-2.security the code
+- The sixth compaction of this session was on 1 January, before 15:02Z. I did not write down its time
+- The new lane is empty at 17:11Z. It waits for Dinis, as before
 
 ## 2027-01-01T17:10Z
 - **The patch for v0.2.86 has both yeses,** cl-2.send.design on the words and cl-2.security on the code. Its last form is sealed, 13, in the place of 12, and goes to cl-2.send.drive, who joins it
