@@ -4,6 +4,13 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T20:13Z
+- **The last piece of cl-2.send.dev is in the set for v0.2.87.** It met two places of mine, joined by hand. The gate passes, and the four parts of the tests that it touches are good
+- The longest test is now two parts, and the expected times of four parts are those that cl-2.send.dev measured at GitHub, or mine until I time them alone
+- cl-2.security gave its word on 1368. It still has to read one small repair of mine and the places joined by hand
+- A whole run in Chromium 153 goes on since 19:27, on the form of that time. The last whole run has to be on the closed set
+- The fourteenth compaction of this session was at about 19:30 UTC. Cost: 104.68 USD, an estimate of get_session at 20:02
+
 ## 2027-01-01T19:28Z
 - **The set for v0.2.87 holds eight more pieces,** each with the word of its readers, but for one that cl-2.security still has to read. The gate passes
 - **The whole run on the earlier form:** 224 of 231 parts good. I looked at all seven others: two tests had old words, one place on the page was wrong for a moment, three times one press was lost, and one part was only slow. All are repaired, and good when run again
