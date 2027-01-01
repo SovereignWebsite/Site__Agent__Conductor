@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:50Z: #1354 handed in; #1355 revised
+- #1354: PR 1364 (b031f2b): synthetic's walk (six made-up people, five places, what B did not see) and qa's checks (26 of 27 stops hold, none fails, three more found). Linked on the issue. No weakness seen.
+- #1355: PR 1359 now also has synthetic's walk of the drawings (05bd4a4) and the designer's revision after it (4fc92f5: "Level" in the label, Monday with a 90 MB film, "Use your own AI", what level 2 keeps). Still for Dinis: A or B, and the level-1 door.
+
 ## 2027-01-01 17:15Z: drawings handed in; leak scan
 - #1355: designer's drawings carried as Issues__Send PR 1359 (cb4085a, dark-colours note bd7a8e3), linked on the issue with the A/B choice and the level-1 door question for Dinis.
 - #1354: synthetic walked all three levels (v0.2.85, 89845a5, offline copy); five biggest costs posted as the hourly update (comment 8286356957); qa checking.
