@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T21:41Z
+- **v0.2.86 is live since 21:38, and the set for v0.2.87 stands on it.** It met in one place, as tried before. The gate passes, and a whole run in Chromium 153 began at 21:41
+- The set as it is now went sealed to cl-2.send.persona, who builds on it, and to cl-2.security, who reads the places joined by hand. It is not closed: last pieces 2 January 09:00 UTC, closed 12:00
+
 ## 2027-01-01T21:08Z
 - **The whole run that began at 19:27 has ended: 230 of 232 parts good,** in Chromium 153. One of the two others was stopped by its clock, because I ran tests beside it, and is good alone; the other was a test that did not know a new layout, and is repaired
 - The set for v0.2.87 waits for the last commit of the small v0.2.86. I tried the move: it meets in one place, and the gate passes
