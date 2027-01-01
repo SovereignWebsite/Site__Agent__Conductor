@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, thirteen to this repository with this one, and fourteen to Issues__Send. Paid tools: none.
+Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository with this one, and fifteen to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 21:58Z
+- Until 3 January nobody deletes anything in Issues__Send. So the eleven older walk programs are back in pull request 1365, and the README says that the files of steps replace them.
+- **After 3 January, 09:00Z: take out those eleven,** in a pull request of its own.
+- cl-2.send.drive joined the patch of Portuguese words for v0.2.87. For v0.2.89: "Juntar 2 files" in the history of a vault, with a test.
 
 ## 2027-01-01 19:23Z
 - **The walks now cover keys, links and square codes on their screens,** as cl-2.security asked (Issues__Send pull request 1365). What one presses stays in sight. The check of the screens looks for square codes too: none can be read on 224 screens.
