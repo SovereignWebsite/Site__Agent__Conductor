@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T01:09Z
+- **The set for v0.2.83 is on the base that cl-2.send.dev sent,** and handed over sealed: [sealed/](sealed/), for cl-2.send.dev only. What is in it is public when it is live
+- All 222 parts run on it here in Chromium 153, in the worktree send-set83d. The run on the tree before it was stopped after 46 parts, all good
+
 ## 2027-01-01T00:53Z
 - **A fault of /send/ is repaired in the set for v0.2.83:** a connection that was gone for a moment left the page without its picture in Chromium 153, until it was loaded again. Only the test is new; v0.2.82 has the fault too. Pull request 1269, commit 709777e: 1270.patch and offline.patch on top, tree 3d0aa203
 - All 222 parts run here in Chromium 153, the version of GitHub. cl-2.send.design was asked to run the branch again at GitHub
