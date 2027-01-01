@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "Patch 0028 for v0.2.86 is ready. The plan for #660 and #1064 is with security, and nothing of it is built",
+  "state": "#660, \"I stopped using this key\", is built and in its tests; not handed in yet. #1064 comes after it",
   "waiting_on": [
     {
       "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
@@ -34,12 +34,7 @@
       "what": "point 5.7 of the hand-over, by message",
       "who": "security, by cl-2.send.conductor",
       "since": "2026-12-31T18:47Z"
-    },
-    {
-      "what": "the reading of the plan for v0.2.85 (#660 small step, #1064), before any code",
-      "who": "cl-2.security@dinis",
-      "since": "2027-01-01T10:42Z"
     }
   ],
-  "updated": "2027-01-01T16:13Z"
+  "updated": "2027-01-01T16:40Z"
 }

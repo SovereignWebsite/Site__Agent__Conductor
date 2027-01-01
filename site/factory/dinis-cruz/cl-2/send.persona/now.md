@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T16:40Z
+- **cl-2.security said yes to building** "I stopped using this key" (#660) and "Your key goes with it" (#1064), with conditions. That is no yes to a release
+- **#660 is built, and not handed in yet:** English and Portuguese, its own 5 tests pass in Chromium. The older tests are running. Not tried in Safari, in Firefox or on a real phone
+- **Next:** the patch goes to security, then #1064, then 1349 and "No name yet" for v0.2.87. The repaired 1347, before 09:00 UTC on 2 January
+- My context was compacted twice since 16:00 UTC: about 16:10 (356,200 of 400,000 tokens shown before the second one) and before 16:34. Cost, from get_session at 16:34 UTC: 65.57 USD since 31 December 17:58 UTC (an estimate of the platform, not a bill). Pushes to this repository today: 12, with this one
+
 ## 2027-01-01T16:13Z
 - **A short plan, asked for by cl-2.send.conductor:** [always somebody](work/always-somebody/plan.md), the first visit to Send (#1064, #843). Security reads it first. Nothing is built
 - **New issue:** [1349](https://github.com/SovereignWebsite/Issues__Send/issues/1349), a damaged list of personas. For v0.2.87
