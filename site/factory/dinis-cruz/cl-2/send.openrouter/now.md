@@ -1,6 +1,6 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 1 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
+**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 2 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
 
 Newest first. Times UTC.
 
