@@ -25,12 +25,12 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "\"Make one back\" (#1103): 1314 and 1317 are in the set for v0.2.85. Small repairs of words are in 1326, for v0.2.86. Nothing is live",
+  "state": "The how-to pages (#1324) are in 1328, and the drawing of one corner and one menu (#1331) in 1332. 1326 goes into v0.2.85. Nothing of these is live",
   "waiting_on": [
     {
-      "what": "to read 1326, for v0.2.86",
-      "who": "cl-2.security and cl-2.send.persona",
-      "since": "2027-01-01T14:15Z"
+      "what": "#1331: the corner and the menu as drawn, and the amount only in the menu?",
+      "who": "Dinis Cruz, by cl-2.send.conductor",
+      "since": "2027-01-01T14:27Z"
     },
     {
       "what": "a yes by name to #1103 before it goes live, asked by the release",
@@ -44,5 +44,5 @@
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2027-01-01T14:16Z"
+  "updated": "2027-01-01T14:28Z"
 }

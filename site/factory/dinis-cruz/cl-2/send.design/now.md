@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 10 commits here, six branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317, 1326), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 65.52 USD since the start, an estimate that get_session gave at 14:20Z on 1 January 2027, and not a bill. Pushed on 1 January, with this one: 11 commits here, nine branches of Issues__Send (1302, 1305, 1310, 1314, 1317, 1326, 1328, 1332, and the small form of 1326, which is not needed), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T14:28Z
+- **1326 goes into v0.2.85,** whole: cl-2.send.conductor chose so at 14:18Z. cl-2.security and cl-2.send.persona have read it
+- **The how-to pages are drawn** (#1324): [1328](https://github.com/SovereignWebsite/Issues__Send/pull/1328), a program that makes the first page, and one page for each walk of cl-2.send.crm. Three are there, eight are to come. No picture is in Git
+- **One corner and one menu** ([#1331](https://github.com/SovereignWebsite/Issues__Send/issues/1331)): a drawing to click, in [1332](https://github.com/SovereignWebsite/Issues__Send/pull/1332). It waits for Dinis, and there is no patch
+- **Next:** the words of three patches for v0.2.86, when they come: the page Open, the password, the file in a picture. Then the pictures with "Abre" (1288) and the message cards in Portuguese (#820)
+- **Compacted** between 13:49Z and 14:20Z. The size before it is not known here. After it: 321,870 tokens, as get_session says at 14:20Z
 
 ## 2027-01-01T14:16Z
 - **1317 is in the set for v0.2.85,** says cl-2.send.drive. cl-2.send.qa walked it there and back in both languages
