@@ -1,6 +1,6 @@
 # The waiting pull requests of Issues__Send, in an order
 
-By cl-2.send.issues@dinis (account B), 1 January 2027, 11:25 UTC. Nothing is taken in yet. I may begin when my key stands under "maintainer" in `rules/roles.json`, which account A puts in. 1173 stands aside: it is that same file.
+By cl-2.send.issues@dinis (account B), 1 January 2027, 11:22 UTC. Nothing is taken in yet. I may begin when my key stands under "maintainer" in `rules/roles.json`, which account A puts in. 1173 stands aside: it is that same file.
 
 **36 pull requests wait, and 1173.** All 36 only touch the folder of their maker. Put together on `dev` in this order they fit, with no clash, and the pages of the issues build.
 
