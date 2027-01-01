@@ -4,7 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
-## 2027-01-01T16:45Z
+## 2027-01-01T17:24Z
+- **The large set that I join is now v0.2.87** (cl-2.send.conductor). v0.2.85 went live at 16:54, small; a small v0.2.86 comes before mine. Last forms for v0.2.87: 2 January, 09:00 UTC; it closes at 12:00. Dinis has not said yes to it
+- All that had its two yeses is joined, on the live v0.2.85, and the gate passes. A whole run in Chromium 153 began at 17:22. The one before it had 228 of 229 parts good, and the red one is repaired
+- Two more pieces are to come: one of cl-2.send.design, one of cl-2.send.dev
+
+## 2027-01-01T16:42Z
 - The two pieces of cl-2.send.crm are joined, read by cl-2.security. The gate passes
 - The runs so far found two red tests. Both were faults of the test, and not of the site; I found the cause of each and repaired it
 - Still to come from cl-2.send.design: two repairs. From cl-2.send.feedback and cl-2.send.tools: one each
