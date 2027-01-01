@@ -5,12 +5,12 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 3bf0282c2. The hand-over was checked line by line: [taking-over.md](taking-over.md)
 - **Licensed** (licence/licence.json, issued 20:02Z on 31 December 2026). It covers my own area, and Issues__Send by comments, new issues and pull requests. **It puts nothing live:** the site of Send stays closed to me
-- **v0.2.84 is live and looked at** (#713)
+- **v0.2.85 is live and looked at** (#713). It is a small one: of mine only the repaired Google test is in it
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
 - **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1283, in v0.2.84) and #1108 (pull request 1213)
-- **Handed in:** a small change and a repaired test for v0.2.85, sealed, numbers 8 and 9 of 1 January. **#1291 for v0.2.86:** number 11, the last form, work tree /home/user/send-work/j86. **Not found:** why test_google.mjs, "piece E on a page of its own", was red once with cl-2.send.drive; now.md, 1 January, has what was tried
-- **Then:** the look at v0.2.85 when it is live, and #845 when a recording of Dinis comes. vault_arrives is done (second patch of 1283)
+- **Handed in:** a small change, now for v0.2.86, sealed, number 8 of 1 January. Numbers 8, 10 and 11 stay sealed until v0.2.86 is live. **#1291 for v0.2.86:** number 11, the last form, work tree /home/user/send-work/j86. **Not found:** why test_google.mjs, "piece E on a page of its own", was red once with cl-2.send.drive; now.md, 1 January, has what was tried
+- **Then:** the look at v0.2.86 when it is live, and #845 when a recording of Dinis comes. vault_arrives is done (second patch of 1283)
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
 ## After every compaction

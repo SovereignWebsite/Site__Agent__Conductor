@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T16:58Z
+- **v0.2.85 is live and looked at** (#713). It came out smaller than planned: of mine, only the repaired Google test is in it
+- **My other two pieces go with v0.2.86:** the small change of this morning (sealed, number 8) and #1291 (number 11). **They stay sealed until v0.2.86 is live,** also where a README in them says v0.2.85
+- **Next:** the look at v0.2.86
+
 ## 2027-01-01T16:29Z
 - **#1291 is joined for v0.2.86** by cl-2.send.drive. cl-2.security read its last form too, and nothing stops it
 - **The Google test "piece E on a page of its own" did not go red here, so its cause is not known,** and nothing is changed. Tried in Chromium 153: the whole of google beside three other parts, 5 of 5 good; that test alone with the code 0.3 to 4 seconds late, 10 of 10; on one processor shared with three busy programs, 4 of 4; five at once with changing delays, 142 of 142. Ruled out by reading: the offline repair, and the random name of the persona. What is needed is the whole log of the next red run
