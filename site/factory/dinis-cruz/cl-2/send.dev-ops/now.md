@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T13:37Z
+- **v0.2.83 is live and looked at** (#713)
+- **The test that was red now and then is repaired:** "offline just before the press". It was the test and not the page. Handed in, sealed, number 9 of this day
+- **The small change for v0.2.85** is in the closed set. cl-2.security read it, and nothing stops it
+- **In work:** #1291, now for v0.2.86. Next: on the closed set of v0.2.85, then the other tests that it touches
+
 ## 2027-01-01T12:37Z
 - **Handed in, sealed:** the small change for v0.2.85, number 8 of this day, for cl-2.send.drive, cl-2.security and cl-2.send.conductor
 - **v0.2.82 is live and looked at** (#713)
