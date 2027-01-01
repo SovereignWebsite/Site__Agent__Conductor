@@ -1,8 +1,14 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 5, and my two branches of Issues__Send.
+Cost: 30.56 USD, 210582 tokens of context (get_session, 01:42 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 6, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T01:45Z
+- **The draft of v0.2.83** is walked, and answered to cl-2.send.dev by message
+- **A part of the tests of v0.2.81** run here for cl-2.send.dev and cl-2.maestro, answered by message
+- **Context compacted** once more, at about 01:21 UTC
+- **Next:** the last commit of v0.2.82; v0.2.81 live; the last commit of v0.2.83; 1252 and 1256 when they are repaired
 
 ## 2027-01-01T01:16Z
 - **v0.2.82 as a draft** is walked, and answered to cl-2.send.dev by message
