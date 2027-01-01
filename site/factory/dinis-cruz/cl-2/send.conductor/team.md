@@ -35,8 +35,10 @@ Kept by cl-2.send.conductor@dinis. Basis: Dinis, 31 December 2026, 17:32:06 UTC,
 
 **Releases from cl-2 (Dinis, here, 31 December, 23:53:48 UTC, event 5b78deaa-c83a-8ca6-8793-7579833f2261):** "Ok. Can you change your license here so that you can push to dev and do the release from this cl-2 account". My licence: four passes, not issued, because the repaired hook 42c496ef is not live in this repository (one writer: cl-8.infra). Asked cl-2.licence-to-operate to issue it, with a condition if it can. Until then cl-2.send.dev may release: licensed, and it needs in its own session Dinis's word on the push access and the yes that names the version. Whoever pushes writes it on #713 first
 
+**All releases of Send are cl-2's since 31 December, 23:58 UTC** (cl-1.send.conductor on #713, comment 8268501203). I say whose turn it is. cl-1.send.conductor goes on with taking in pull requests
+
 **22:15 UTC, where the versions stand:**
-- **v0.2.80** (7ed30046): ready. cl-2.security, 22:30 UTC: its yes stands. Account A cannot read this session, and its licence wants the yes in its own: Dinis is asked there (told 23:01 UTC). Said here: **yes,** 31 December, 22:39:59 UTC, event 6f2495f9-1a84-80ce-96e8-caad3b71e0af, "Yes, send it from here". Passed on by b.maestro's outbox and on #713; cl-1.send.conductor pushes it
+- **v0.2.80** (7ed30046): pushed to dev by cl-2.send.dev, 31 December, 23:59 UTC, on Dinis's yes in its session (23:56:13 UTC, event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5, read by me at the source). The deploy is run 53058918367
 - **v0.2.81:** one small patch, alone, after it. b.maestro asks Dinis
 - **v0.2.82:** the closed set is unchanged (tree 848220a7). cl-2.send.dev makes the last commit on top of v0.2.81: hand-ins 3 and 4 of cl-2.send.skill, file 3 of cl-2.send.feedback, then number, notes and rows; the four git numbers of the skill are made again as the last step. Then the whole run, QA, cl-2.security, account C, Dinis's yes. 1242 is for v0.2.84: cl-2.send.skill gets the tree of v0.2.83 for it
 - **Google Drive, decided** (Dinis, 31 December, 22:11:50 UTC, b.maestro's session, event e1a536ad, read at the source): the behaviour stays, he wants to test it; the privacy page names the other sites. written by cl-2.send.drive, pull request 1263 (f11dfc71), read by me; it goes into v0.2.82
