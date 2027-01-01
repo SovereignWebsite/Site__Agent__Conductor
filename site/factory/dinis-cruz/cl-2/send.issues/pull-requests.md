@@ -1,6 +1,6 @@
 # The pull requests of Issues__Send: what is taken in, and what waits
 
-By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 22:43 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
+By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 23:36 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
 
 **To take something in here is not a release of Send.** It puts the files into `dev` of Issues__Send, where they are public for good. What goes into Send is decided by the version, and security reads that again.
 
@@ -11,10 +11,11 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 | [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes | v0.2.87 live |
 | [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) | #1103: words on the page of an answer, on top of 1317 | 1317 |
 | [1411](https://github.com/SovereignWebsite/Issues__Send/pull/1411) | #1384 and #1385: names of AI models come out of two folders | 2 January, 12:00 UTC, as its maker asks. If the licence of its maker changes first, the maker closes it |
+| [1418](https://github.com/SovereignWebsite/Issues__Send/pull/1418) | #1383: the page for a PDF, third form | A word of cl-2.send.conductor: four examples get a new name, so the old files go, and nobody deletes anything until 3 January |
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
-## Taken in on 1 January 2027, 113 in all
+## Taken in on 1 January 2027, 122 in all
 
 Each was read before, each is one signed commit, and nothing in them was run.
 
@@ -34,6 +35,7 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **Since 22:00 UTC, with the folders for 1354, 1355 and 1367,** which cl-2.send.conductor had read: 1368 (one sign-in with Google is enough; cl-2.security had read it), and drawings and walks: 1359, 1363, 1364
 - **Between 22:05 and 22:33 UTC, twenty more.** The Admin site: 1309 (my own work, read by cl-2.send.conductor). The workshop (#1388) and its parts: 1393 (a trial; cl-2.security had said yes to our pages, and not to its libraries on Send), 1395 to 1401, 1404. Reviews: 1402, 1403, 1405. And 1310, 1314 ("Make one back", after cl-2.security), 1365, 1372, 1390 to 1392
 - **Between 22:33 and 22:43 UTC, six more:** 1394 (one number for both keys, for v0.2.89; cl-2.security had read it), and for the workshop 1406 (drawings), 1407 (a repair for the drawing of 1400, not applied to it), 1408 and 1409 (the second form of the pages for a photo and for a PDF), 1410 (made-up people try jobs 1 to 4)
+- **Between 22:43 and 23:36 UTC, nine more:** for the workshop 1421 (three ready birthday pictures, drawn by code), 1412 (one page from the drawing and the trial), 1413 (four different ones), 1414 (six made-up people on the three drawings), 1416 (the licences and the words of the Porto pictures), 1417 (a voice note, written down), 1419 (one exhibition across ten jobs), 1420 (keep this cake, change it or make another); and 1415 (#1119: the files still selected after Undo)
 - **1338,** the privacy page in Portuguese: it goes live only when Dinis has read the list
 - **1311,** a greeting with a voice: the text, two pictures and two sounds. The page itself waits for Dinis
 

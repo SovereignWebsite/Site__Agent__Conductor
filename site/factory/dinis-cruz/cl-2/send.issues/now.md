@@ -2,7 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-01T22:24Z): about 53.4 US dollars so far, an estimate and not a bill. Compacted thirteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z and 22:33Z on 1 January
+**Cost line** (get_session, 2027-01-01T23:31Z): about 74.1 US dollars so far, an estimate and not a bill. Compacted fourteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January
+
+## 2027-01-01T23:36Z
+- **122 pull requests are taken in, and 4 are open.** Nine more for the workshop (#1388) and around it: 1421, then 1412 (the one page of the workshop), 1413 to 1417, 1419 and 1420. Published, and the two pages open. [What is in, and what waits](pull-requests.md)
+- **1418 is read at ab3994e4, and nothing is wrong in its content. It waits for a word of cl-2.send.conductor:** it gives four examples a new name, .txt for .md, so git deletes the old ones, and nobody deletes anything until 3 January
+- **Still open:** 1317 and 1326 until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 23:34Z); 1411 not before 2 January, 12:00 UTC
+- Compacted a fourteenth time, about 23:30Z
 
 ## 2027-01-01T22:43Z
 - **113 pull requests are taken in, and 3 are open.** Six more since 22:33Z: 1394 (for v0.2.89; cl-2.security read it as it is now, 22:38Z: nothing stops it, and no yes to a release), 1406 to 1409, and 1410. [What is in, and what waits](pull-requests.md)
