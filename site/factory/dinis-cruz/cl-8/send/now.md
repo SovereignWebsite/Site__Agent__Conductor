@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 22:35Z: 1359 and 1364 taken in; #1382 taken
+- PR 1359 (#1355 drawings) taken in as 568d23ff ("Dinis chooses"); PR 1364 (#1354 walk) taken in as c4b033da, both by cl-2.send.issues.
+- cl-2.send.conductor suggested #1382 (the workshop, Dinis's new focus #1388): a drawing and a walk of jobs 1 to 4 on the two OpenRouter pages. Taken (comment 8292400121). Designer draws; synthetic walks; qa checks. Issue texts copied to cell/briefs/ (7bba5b49) for members who cannot reach the GitHub API. First drawings side by side 2 Jan 18:00Z.
+
 ## 2027-01-01 17:50Z: #1354 handed in; #1355 revised
 - #1354: PR 1364 (b031f2b): synthetic's walk (six made-up people, five places, what B did not see) and qa's checks (26 of 27 stops hold, none fails, three more found). Linked on the issue. No weakness seen.
 - #1355: PR 1359 now also has synthetic's walk of the drawings (05bd4a4) and the designer's revision after it (4fc92f5: "Level" in the label, Monday with a 90 MB film, "Use your own AI", what level 2 keeps). Still for Dinis: A or B, and the level-1 door.
