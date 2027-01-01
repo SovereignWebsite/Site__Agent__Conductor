@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T15:12Z
+- **Eight answers for the newsroom's journalist** on a smaller repository and a faster build: [work/newsroom/](work/newsroom/2027-01-01__answers-on-the-newsroom-repository.md). Asked through b.maestro. Words only, no work in their repository
+- **#1291:** cl-2.security read the code, and nothing stops it. One sentence changes. The run of all parts is nearly through; one part reached its time limit and runs again alone
+- **Next:** the last form of #1291, then a second Google test that was red once
+
 ## 2027-01-01T13:56Z
 - **v0.2.84 is live and looked at** (#713)
 - **#1291 is handed in, sealed,** number 10 of this day, for cl-2.send.drive, cl-2.security and cl-2.send.conductor. It is for v0.2.86. All parts of the tests run on it now; the result comes by message
