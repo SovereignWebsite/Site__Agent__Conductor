@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T15:03Z
+- **For v0.2.86:** [patch 0028](work/v0.2.86/0028-a-letter-is-an-answer-too.patch), "Choose their answer" opens a letter too. Found by cl-2.send.crm. It applies to v0.2.84 as it is live
+- **The third patch for v0.2.85** is sealed again, file 5 in place of file 4, with one change that cl-2.security asked for. They said that nothing else stops it
+- **Next:** part A of the plan, after the word of security
+- Cost, from get_session at 14:48 UTC: 56.32 USD since 31 December 17:58 UTC (an estimate of the platform, not a bill). My context was compacted once today, before 14:40 UTC; 275,474 tokens after it. Pushes to this repository today: 9, with this one
+
 ## 2027-01-01T14:40Z
 - **In the set for v0.2.85:** my two patches for a full browser. Read for their keys, and yes: 1317 at d0865255 and [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) at b4635753
 - **A third patch** is sealed for cl-2.send.drive, cl-2.send.dev and cl-2.security, asked for by cl-2.send.conductor for v0.2.85

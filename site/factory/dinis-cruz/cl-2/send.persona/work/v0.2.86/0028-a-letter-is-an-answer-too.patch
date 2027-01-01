@@ -1,0 +1,174 @@
+From 5f89903c5fc12dcc3bd83ea2670bbc201fb416c9 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 1 Jan 2027 15:03:29 +0000
+Subject: [PATCH] A letter is an answer too: "Choose their answer" opens it
+
+Whoever gets a key is offered first to write a letter, and their key is in
+it. The page that waits for the answer refused that letter; /open/ read it.
+Now the letter opens in the place of the panel, on the letters page and on
+the home page, with "Write back". One that is not for this key is said under
+the button, and my key stays on the page. Found by cl-2.send.crm.
+
+www/ is not in this patch: build after joining.
+
+Agent: cl-2.send.persona@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb
+---
+ tests/test_letters_way.mjs        | 15 ++++++++++++++-
+ tests/test_swap.mjs               |  2 +-
+ website/assets/app/letter-case.js |  4 ++--
+ website/assets/app/send.js        |  2 +-
+ website/assets/app/swap.js        | 18 ++++++++++++------
+ website/lang/pt/open-swap.json    |  2 +-
+ 6 files changed, 31 insertions(+), 12 deletions(-)
+
+diff --git a/tests/test_letters_way.mjs b/tests/test_letters_way.mjs
+index 5d7c04abb3..96ebb13c44 100644
+--- a/tests/test_letters_way.mjs
++++ b/tests/test_letters_way.mjs
+@@ -142,11 +142,24 @@ describe('letters, the whole way, as try.cjs went it', () => {
+         await at(); const card = (await M.saved(P, () => P.click('#save-card'))).body; await M.toOpen(them.page); await them.page.setInputFiles('#open-picture', M.picture(card)); await them.page.fill('#swap-my-name', 'Rui', { timeout: WAIT }); await them.page.click('#swap-answer'); await them.page.waitForSelector('#save-answer', { timeout: WAIT }); const answer = (await M.saved(them.page, () => them.page.click('#save-answer'))).body
+         const give = how => P.evaluate(([how, data]) => { const d = new DataTransfer(); d.items.add(new File([Uint8Array.from(atob(data), c => c.charCodeAt(0))], 'my-answer.png', { type: 'image/png' })); const to = document.querySelector('#swap-title'); return !to.dispatchEvent(how === 'paste' ? new ClipboardEvent('paste', { bubbles: true, cancelable: true, clipboardData: d }) : new DragEvent('drop', { bubbles: true, cancelable: true, dataTransfer: d })) }, [how, answer.toString('base64')])
+         assert.ok(await P.isVisible('#swap-choose-answer'), 'on a phone there is something to press'); const [chooser] = await Promise.all([P.waitForEvent('filechooser', { timeout: WAIT }), P.click('#swap-step-answer')]); assert.equal(await chooser.element().getAttribute('id'), 'swap-answer-file')
+-        await P.setInputFiles('#swap-answer-file', M.picture(await P.locator('h1').screenshot())); await P.waitForFunction(() => /This is not the answer to your key/.test(document.querySelector('#swap-answer-says')?.textContent ?? ''), null, { timeout: WAIT }); assert.ok(await P.isVisible('#swap-choose-answer'), 'and it still asks for the right one')
++        await P.setInputFiles('#swap-answer-file', M.picture(await P.locator('h1').screenshot())); await P.waitForFunction(() => /There is no key and no letter in this picture/.test(document.querySelector('#swap-answer-says')?.textContent ?? ''), null, { timeout: WAIT }); assert.ok(await P.isVisible('#swap-choose-answer'), 'and it still asks for the right one')
+         for (const [pt, how] of [[false, 'drop'], [true, 'paste']]) { if (pt) await at(pt); assert.ok(await give(how), `${how}: the page takes it`); await P.waitForSelector('#swap-keep', { timeout: WAIT }); assert.match(await P.innerText('#swap-title'), /Rui/) }
+         await at(true); await P.setInputFiles('#swap-answer-file', M.picture(answer)); await P.click('#swap-keep', { timeout: WAIT }); await P.waitForURL('**/pt/send/', { timeout: WAIT }); await P.waitForFunction(() => /Rui/.test(document.querySelector('#to-notice')?.textContent ?? ''), null, { timeout: WAIT })
+         assert.deepEqual([...you.faults, ...them.faults], []); assert.deepEqual(you.sent.filter(r => !/^(GET|HEAD) /.test(r)), [], 'nothing is sent'); await you.context.close(); await them.context.close()
+     })
++    test('28d. a letter is an answer too: whoever gets a key is offered first to write one, and "Choose their answer" opens it, here and on the home page; one for somebody else is said, and the key stays (cl-2.send.crm, 1 January 2027)', async () => {
++        const you = await M.visitor({ viewport: { width: 390, height: 844 } }), other = await M.visitor(), P = you.page, TEXT = 'The boat leaves at noon on Sunday.'
++        const start = async (page, at) => { await M.go(page, at); if (at.endsWith('/use-cases/write-to-each-other/')) await page.click('#letter-start'); else await page.evaluate(() => document.querySelector('#swap-keys').click()); await page.waitForSelector('#swap-first-name, #swap-picture img', { timeout: WAIT }) }
++        const cardOf = async (page, name) => { await start(page, '/use-cases/write-to-each-other/'); await page.fill('#swap-first-name', name); await page.click('#swap-make'); await page.waitForSelector('#swap-picture img', { timeout: WAIT }); return (await M.saved(page, () => page.click('#save-card'))).body }
++        const letterTo = async (card, from) => { const v = await M.visitor(), { page } = v; await M.toOpen(page); await page.setInputFiles('#open-picture', M.picture(card)); await page.click('#swap-letter', { timeout: WAIT }); await page.fill('#letter-first-name', from, { timeout: WAIT }); await page.fill('#letter-write', TEXT); await page.getByRole('button', { name: 'Make the letter' }).click(); const save = page.getByRole('button', { name: 'Save the picture' }); await save.waitFor({ timeout: WAIT }); const { body } = await M.saved(page, () => save.click()); await v.context.close(); return body }
++        const mine = await letterTo(await cardOf(P, 'Ana'), 'Rui'), theirs = await letterTo(await cardOf(other.page, 'Carla'), 'Rui')
++        for (const at of ['/use-cases/write-to-each-other/', '/pt/use-cases/write-to-each-other/', '/', '/pt/']) {
++            await start(P, at); await P.setInputFiles('#swap-answer-file', M.picture(theirs)); await P.waitForSelector('#letter-wrong', { timeout: WAIT }); assert.ok(await P.isVisible('#swap-choose-answer') && await P.isVisible('#save-card'), `${at}: my key and the button stay`); assert.ok(!(await P.innerText('main')).includes(TEXT))
++            await P.setInputFiles('#swap-answer-file', M.picture(mine)); await P.waitForSelector('#letter-text', { timeout: WAIT }); assert.equal(await P.innerText('#letter-text'), TEXT, at); assert.match(await P.innerText('#letter-title'), /Rui/); assert.ok(await P.isVisible('#letter-back'), 'and one press writes back'); assert.equal(await P.evaluate(() => document.activeElement.id), 'letter-title')
++            assert.equal(await P.locator('#swap-answer-file, #letter-wrong').count(), 0); assert.ok(await P.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${at}: no sideways scroll`)
++        }
++        assert.deepEqual([...you.faults, ...other.faults], []); await you.context.close(); await other.context.close()
++    })
+     test('28c. under a message from somebody in the contacts there is a way to answer, and the answer opens for them (#844)', async () => {
+         const you = await M.visitor(), them = await M.visitor({ viewport: { width: 390, height: 844 } }), P = you.page, Q = them.page
+         await M.go(P, '/use-cases/write-to-each-other/'); await P.click('#letter-start'); await P.fill('#swap-first-name', 'Ana', { timeout: WAIT }); await P.click('#swap-make'); await P.waitForSelector('#swap-picture img', { timeout: WAIT }); const card = (await M.saved(P, () => P.click('#save-card'))).body
+diff --git a/tests/test_swap.mjs b/tests/test_swap.mjs
+index e2b1ccae42..ff20931fa6 100644
+--- a/tests/test_swap.mjs
++++ b/tests/test_swap.mjs
+@@ -413,7 +413,7 @@ describe('Alex on a computer, Bea on a phone: the answer dropped where step 1 sa
+     })
+     test('their answer chosen with the button is read the same way; a picture that is not theirs is said', async () => {
+         const { page } = alex; await askedForAnswer(page)
+-        await page.setInputFiles('#swap-answer-file', { name: 'white.png', mimeType: 'image/png', buffer: await white(page) }); await page.waitForFunction(() => /This is not the answer to your key/.test(document.querySelector('#swap-answer-says')?.textContent ?? ''), null, { timeout: WAIT })
++        await page.setInputFiles('#swap-answer-file', { name: 'white.png', mimeType: 'image/png', buffer: await white(page) }); await page.waitForFunction(() => /There is no key and no letter in this picture/.test(document.querySelector('#swap-answer-says')?.textContent ?? ''), null, { timeout: WAIT })
+         assert.ok(await page.isVisible('#swap-choose-answer'), 'and the panel stays, for the right one')
+         await page.setInputFiles('#swap-answer-file', { name: 'my-answer.png', mimeType: 'image/png', buffer: answer }); await page.waitForSelector('#swap-keep', { timeout: WAIT })
+         assert.equal(await page.innerText('#swap-title'), 'Calls themselves Bea, not compared yet')
+diff --git a/website/assets/app/letter-case.js b/website/assets/app/letter-case.js
+index 289d2e0e18..950a29e92a 100644
+--- a/website/assets/app/letter-case.js
++++ b/website/assets/app/letter-case.js
+@@ -13,10 +13,10 @@ loadApi().catch(() => {})          // it comes at once, and a press before it is
+ start.addEventListener('click', async () => {
+     start.disabled = true; start.classList.add('going')
+     const send = await loadApi().catch(() => null); if (!send) { start.disabled = false; start.classList.remove('going'); return }          // api.js said why
+-    /** Their answer, or their card: read in this browser, as /open/ does. false: it is neither, and the panel says so and stays. */
++    /** Their answer, their card or a letter: read in this browser, as /open/ does. false: it is none of them, and the panel says so and stays. */
+     const sendTo = text => { if (leaveNote(text, 'to')) location.href = `${/^\/[a-z]{2}(?=\/)/.exec(location.pathname)?.[0] ?? ''}/send/` }          // in the language of this page, as in contacts.js
+     const given = async file => {
+-        const found = await (await import('./picture.js')).look(file); if (found.kind !== 'card' && found.kind !== 'answer') return false
++        const found = await (await import('./picture.js')).look(file); if (found.kind === 'letter') return { letter: found.letter }; if (found.kind !== 'card' && found.kind !== 'answer') return false
+         await (await import('./swap.js'))[found.kind === 'card' ? 'cardGiven' : 'answerGiven']({ send, bytes: found.card, place: box, sendTo }); return true
+     }
+     document.addEventListener('paste', e => {          // only while the panel asks for it, and never a text
+diff --git a/website/assets/app/send.js b/website/assets/app/send.js
+index 6cc8672884..51a4230d12 100644
+--- a/website/assets/app/send.js
++++ b/website/assets/app/send.js
+@@ -398,7 +398,7 @@ const swapOpen = f => { toStage('open'); openCard.replaceChildren(); openCard.cl
+ const sendTo = async (text, how = 'choose') => { begin(); startText.focus(); shut = true; more.open = false; const to = await who[how](text); if (to?.known && to.label) { writeTo({ name: to.label, print: to.fingerprint }); $('#stage-title').textContent = titleOf(stageNow()) } return to }
+ /** Their answer, dropped on the panel of the swap or chosen there: read in this browser as the box reads a picture, and only a key card or an answer goes on. Gives false for anything else. */
+ async function swapGiven(file) {
+-    const found = isPicture(file) ? await glance(file) : null; if (found?.kind !== 'card' && found?.kind !== 'answer') return false
++    const found = isPicture(file) ? await glance(file) : null; if (found?.kind === 'letter') { tally('secret.read'); return { letter: found.letter } } if (found?.kind !== 'card' && found?.kind !== 'answer') return false
+     tally('secret.read'); swapOpen(m => m[found.kind === 'card' ? 'cardGiven' : 'answerGiven']({ send, bytes: found.card, place: openCard, sendTo })); return true
+ }
+ /** A contact that /open/ chose after a swap, or "Send to them" on /contacts/: the line above the box says for whom, as on this page, until another person or another way is chosen.
+diff --git a/website/assets/app/swap.js b/website/assets/app/swap.js
+index b0dd672517..322ed8e1c2 100644
+--- a/website/assets/app/swap.js
++++ b/website/assets/app/swap.js
+@@ -143,7 +143,7 @@ function askName(box) {
+ }
+ 
+ /** 1. Your key as a picture. box: where it goes. The first time, the name comes first. */
+-export async function showCard({ send, box, given = null }) {          // given(file): the page reads their answer, as the box that sends does, and gives true when it was a card or an answer
++export async function showCard({ send, box, given = null }) {          // given(file): the page reads their answer, as the box that sends does, and gives true when it was a card or an answer, and { letter } for a letter
+     await styled()          // the look of the box after a file, ../send-file.css
+     if (globalThis.sendFirst?.pending) await globalThis.sendFirst.keep().catch(() => null)          // a swap is a first act: the persona in memory is kept, and its key is the one swapped (#843)
+     const had = chosen(await myKeys.list().catch(() => []))
+@@ -166,7 +166,7 @@ export async function showCard({ send, box, given = null }) {          // given(
+     }, 400) })
+     const google = document.querySelector('#google-name')?.textContent?.trim(), offer = google && google !== k.name && button(`Use ${google}`, () => { name.value = google; name.dispatchEvent(new Event('input')) }, 'secondary', { id: 'swap-google-name' })
+     const message = 'Here is my key. Open the picture at send.sgit.ai, and send me yours.'
+-    const nameBox = who ? idLine() : nameBoxOf(name, offer ? row(offer) : ''), answerBox = given ? theirAnswer(box, given) : ''
++    const nameBox = who ? idLine() : nameBoxOf(name, offer ? row(offer) : ''), answerBox = given ? theirAnswer(send, box, given) : ''
+     const messageBox = h('div', { class: 'swap-message' }, h('p', {}, forFriend(message)), row(copyButton(forFriend(message), 'Copy the message', 'secondary', { id: 'copy-swap-message' })))
+     status(says, '')
+     screen(box, { step: 1, role: 'asker', title: 'Your key, as a picture', intro: 'Send it to them. When their answer comes, drop it here.' }, side)
+@@ -177,12 +177,18 @@ export async function showCard({ send, box, given = null }) {          // given(
+ /** Step 2 where step 1 says "drop it here": their answer, dropped on this panel or chosen with its button. A visitor dropped it here, and nothing happened.
+  *  The drop is taken here, before the page's own handlers, only while this panel asks for the answer. */
+ const takers = new WeakMap()
+-function theirAnswer(box, given) {
+-    const says = h('p', { class: 'progress', role: 'status', id: 'swap-answer-says' })
++function theirAnswer(send, box, given) {
++    const says = h('p', { class: 'progress', role: 'status', id: 'swap-answer-says' }), under = h('div')
+     const take = async files => {
+         if (files.length !== 1) return status(says, 'That was more than one file. Choose the one picture that they sent back.', 'error')
+         status(says, 'Reading the picture, in this browser…')
+-        if (!await given(files[0]).catch(() => false)) status(says, 'This is not the answer to your key. Choose the picture that they sent back to you.', 'error')
++        under.replaceChildren(); const got = await given(files[0]).catch(() => false)
++        if (!got) return status(says, 'There is no key and no letter in this picture. Choose the picture that they sent you.', 'error')
++        if (!got.letter) return
++        /** Who gets a key is offered first to write a letter, and their key is in it: so a letter is an answer too. One that does not open is said under the button, and my key stays on the page. */
++        const place = h('div', { class: 'swap-letter-place' }); under.replaceChildren(place); status(says, '')
++        try { await (await import('./letter-read.js')).letterGiven({ send, bytes: got.letter, place }) } catch (e) { under.replaceChildren(); return status(says, e.message, 'error') }
++        if (place.querySelector('#letter-title')) { box.replaceChildren(place); place.querySelector('#letter-title').focus() }
+     }
+     const input = h('input', { type: 'file', id: 'swap-answer-file', accept: 'image/png,image/jpeg,image/webp,image/gif', 'aria-label': 'Choose their answer', tabindex: '-1', hidden: '', onchange: () => { const files = [...input.files]; input.value = ''; if (files.length) take(files) } })
+     if (!takers.has(box)) {
+@@ -191,7 +197,7 @@ function theirAnswer(box, given) {
+         box.addEventListener('drop', e => { if (!asks() || !withFiles(e)) return; e.preventDefault(); e.stopPropagation(); const files = [...e.dataTransfer.files]; if (files.length) takers.get(box)(files) })
+     }
+     takers.set(box, take)
+-    return h('div', { class: 'swap-answer', id: 'swap-answer-box' }, row(button('Choose their answer', () => input.click(), 'secondary', { id: 'swap-choose-answer' })), input, says)
++    return h('div', { class: 'swap-answer', id: 'swap-answer-box' }, row(button('Choose their answer', () => input.click(), 'secondary', { id: 'swap-choose-answer' })), input, says, under)
+ }
+ 
+ const hexOf = id => [...id].map(x => x.toString(16).padStart(2, '0')).join('')
+diff --git a/website/lang/pt/open-swap.json b/website/lang/pt/open-swap.json
+index a6a5316728..0f2ae33269 100644
+--- a/website/lang/pt/open-swap.json
++++ b/website/lang/pt/open-swap.json
+@@ -45,6 +45,7 @@
+  "The number to compare": "O número para comparar",
+  "The text of their card alone": "Só o texto do cartão dessa pessoa",
+  "Their answer, with their key. What you send them now is encrypted for them. A secret is signed by you too.": "A resposta dessa pessoa, com a sua chave. O que lhe envias agora fica encriptado só para ela. Um segredo vai também assinado por ti.",
++ "There is no key and no letter in this picture. Choose the picture that they sent you.": "Não há nenhuma chave nem nenhuma carta nesta imagem. Escolhe a imagem que te enviaram.",
+  "They call themselves {}. You call them {}.": "Diz chamar-se {!}. Tu chamas-lhe {!}.",
+  "They sent you their key. Answer with yours, and you can send each other anything, encrypted.": "Esta pessoa enviou-te a sua chave. Responde com a tua, e podem enviar tudo um ao outro, encriptado.",
+  "They sent you their key. What you write now, only they can open.": "Esta pessoa enviou-te a sua chave. O que escreveres agora, só ela consegue abrir.",
+@@ -59,7 +60,6 @@
+  "This card was changed after it was made: its signature does not fit. Do not use it.": "Este cartão foi alterado depois de feito: a assinatura não bate certo. Não o uses.",
+  "This card was made by a newer page than this one. Load the page again.": "Este cartão foi feito por uma página mais nova do que esta. Carrega a página outra vez.",
+  "This file holds only the part that signs. Keep your older backup and its words too: that one brings your key back.": "Este ficheiro só tem a parte que assina. Guarda também a tua cópia de segurança mais antiga e as palavras dela: é essa que traz a tua chave de volta.",
+- "This is not the answer to your key. Choose the picture that they sent back to you.": "Isto não é a resposta à tua chave. Escolhe a imagem que te enviaram de volta.",
+  "This is your own key.": "Esta é a tua própria chave.",
+  "This key stays inside this app.": "Esta chave fica dentro desta aplicação.",
+  "To compare:": "Para comparar:",
+-- 
+2.43.0
+

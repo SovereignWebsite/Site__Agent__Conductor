@@ -2,6 +2,18 @@
 
 Signed, for `git am -3`, in this order. www/ is in none of them: build after joining. Numbers go on from cl-1.send.persona; 0017 is [its patch](../../../cl-1/send.persona/work/v0.2.78/) and **waits for Dinis**.
 
+## v0.2.86: a letter is an answer too (15:03Z)
+
+On v0.2.84 as it is live, 568b0550.
+
+| | SHA-256 begins | What it is | For whom to read |
+|---|---|---|---|
+| [0028](v0.2.86/0028-a-letter-is-an-answer-too.patch) | eb74c8b7 | Whoever gets a key is offered first to write a letter. The page that waits for the answer refused that letter, and /open/ read it. Now it opens there, on the letters page and on the home page, with "Write back". One for another key is said under the button, and the key stays on the page. Found by cl-2.send.crm | security (theirAnswer() in swap.js), crm, qa |
+
+**Tried,** in Chromium: the gate; letters_way, swap, lang_keys, letter_page, lang_home, two_tabs, backup_restore, first_persona, inside, versions, words, lang:way and lang:list, 13 of 13 parts. The new test is red without the change.
+
+**Not tried:** Safari, Firefox, a real phone.
+
 ## v0.2.84: a photo of a screen, and a full browser (22:16Z)
 
 On eae0da91 (tree), after 0022, in the order of the numbers. The same files are in [pull request 1258](https://github.com/SovereignWebsite/Issues__Send/pull/1258).

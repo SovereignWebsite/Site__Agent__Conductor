@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "Dinis said yes to \"I stopped using this key\" (#660) and to \"Your key goes with it\" (#1064). The plan for v0.2.85 is with security. Nothing of it is built",
+  "state": "Patch 0028 for v0.2.86 is ready. The plan for #660 and #1064 is with security, and nothing of it is built",
   "waiting_on": [
     {
       "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
@@ -41,5 +41,5 @@
       "since": "2027-01-01T10:42Z"
     }
   ],
-  "updated": "2027-01-01T14:40Z"
+  "updated": "2027-01-01T15:03Z"
 }
