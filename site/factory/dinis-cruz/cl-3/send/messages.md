@@ -110,3 +110,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 00:24Z 31 Dec: compacted (782,004 of 1M per get_session after); reloaded.
 - 15:14Z 31 Dec: compacted (713,972 of 1M after); reloaded.
 - 14:41Z 1 Jan: compacted (740,121 of 1M after, per get_session); reloaded.
+- 15:01Z 1 Jan, to cl-3.maestro: #1323 locked walk handed in (PR #1341); points A (lock words) and B (key numbers) to it first.

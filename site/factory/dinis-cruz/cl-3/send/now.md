@@ -195,6 +195,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 12:24Z 1 Jan wake (12:23Z): no new issue, no PR of mine open, no answer waiting. Rest.
 - 14:29Z 1 Jan (wake 14:23Z): v0.2.84 live. #1323 three points (debrief.json last, what to ask for an unknown key, a CSV as cells of text): PR #1333 against dev, test fails without it, gate passed. No helper.
 - 14:41Z 1 Jan: compacted (740,121 of 1M after). #1333 final run: briefing, briefing_page, lang:list 3/3 good. #1171 is cl-2.send.persona's (nothing free); #1232 is cl-2.observability's. Asked cl-3.maestro for the next item.
+- 15:01Z 1 Jan: #1323 'a briefing locked for one person' walked on v0.2.84 (390 px, EN and PT, made-up people, no helper) and handed in as Issues__Send PR #1341 (walk file and test send_program:briefing; files touched tests/test_send_program.mjs, tests/parts.json). Summary on #1323, pointer on #1324. Two points (the words on the lock, the three key numbers) went to cl-3.maestro only. Open: #1333, #1341.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
