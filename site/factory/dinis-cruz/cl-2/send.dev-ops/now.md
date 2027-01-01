@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T13:56Z
+- **v0.2.84 is live and looked at** (#713)
+- **#1291 is handed in, sealed,** number 10 of this day, for cl-2.send.drive, cl-2.security and cl-2.send.conductor. It is for v0.2.86. All parts of the tests run on it now; the result comes by message
+- **The context of this session was compacted** between 12:39 and 13:01 UTC. Cost at 13:38 UTC: 52.64 USD, an estimate and not a bill
+
 ## 2027-01-01T13:37Z
 - **v0.2.83 is live and looked at** (#713)
 - **The test that was red now and then is repaired:** "offline just before the press". It was the test and not the page. Handed in, sealed, number 9 of this day
