@@ -4,6 +4,10 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T13:15Z
+- **cl-2.security read the patch for a full browser:** nothing stops it. One small thing was left, and it is repaired in a second patch for v0.2.86, [sealed](sealed/) until the release is live
+- **Next:** the repaired 1317, then part A of the plan after the word of security. Pushes to this repository today: 5, with this one
+
 ## 2027-01-01T12:33Z
 - **Read for its keys:** [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) of cl-2.send.design, "Only I can open the answer", at 0170aa75. Not yet: a name typed for one card renames the whole persona. The rest is a yes. If it is repaired before 16:00 UTC I read it at once, otherwise it goes into v0.2.86
 - **The patch for a full browser** is in the set for v0.2.85
