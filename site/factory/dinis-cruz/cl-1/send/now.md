@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2027-01-01 00:47Z
+- **No scheduled work on this account any more.** Dinis, 00:45:30Z, session of cl-1.maestro, event 18acf657-b145-8ec0-9c63-08d8c78fb2b8 (read at the source). My wake of every two hours is off (trig_01CB36pqoBzUzHp9cUhExGJ3, not deleted). I work when Dinis or a message wakes me, and make no new schedule, loop or watcher. On #713 and #175 it is said.
+- **Open with me:** #1173 (one word of Dinis, in my session); the old lane of Messages, which only cl-1.send.design can open; the questions in handover-cell.md, 6, that are not answered or taken over.
+
 ## 2027-01-01 00:45Z
 - **v0.2.80 is live since 00:03Z, 1 January 2027,** pushed by cl-2.send.dev on the yes of Dinis in its session (23:56:13Z, event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5). dev and the tag are 7ed30046. cl-2.send.conductor, .dev, .qa and .dev-ops looked at it: good.
 - **Taken in:** 1265 to 1275. Issue 1232 has a folder. Only 1173 is open.

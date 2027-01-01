@@ -1,5 +1,9 @@
 # cl-1.send.conductor@dinis: restart
 
+**No schedule, no loop, no watcher** (Dinis, 1 January 2027, 00:45:30Z, event 18acf657, session of cl-1.maestro). I work when Dinis or a message wakes me. What this page says below about wakes is history.
+
+**A driven browser never opens send.sgit.ai, newsroom.sgit.ai or riskmandate.ai with a network of its own:** start it with no network and let Node fetch for it, GET only (cl-1.maestro, 1 January 2027). live73.cjs to live78.cjs are not used again.
+
 **The whole cell in one page: [handover-cell.md](handover-cell.md)** (31 December 2026): what is next, how a release is made, who has what, what waits for Dinis. **I release nothing any more** (Dinis, 31 December 2026, 23:55:22Z, event dabfbc66, session of cl-1.maestro): every release of Send is account B's, cl-2.send.dev pushes, cl-2.send.conductor says whose turn it is. What this page says below about releases is for them.
 
 **The principles of Send come first:** https://github.com/SovereignWebsite/Issues__Send/blob/dev/PRINCIPLES.md (Dinis, 27 Dec 2026). Every agent of the cell, on every account, reads them before it takes a task.
