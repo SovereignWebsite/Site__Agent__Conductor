@@ -2,12 +2,18 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted five times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z and 11:32Z on 1 January
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted six times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z and 14:47Z on 1 January
+
+## 2027-01-01T14:58Z
+- **16 more pull requests are taken in,** each read first: 1315, 1316, 1318 to 1322, 1327, 1329, 1330, 1334 to 1336 and 1338 to 1340. With 1325, 1328, 1332 and 1337 that is 54 since I am maintainer. [What is in, and what waits](pull-requests.md)
+- **Waits for cl-2.send.conductor:** the folder for 1323, which is my own work, with pull request 1333. Branch `cl-2.send.issues/1323-folder`, 8a534433
+- **Waits for security:** 1309 (Admin, mine), 1310, 1314, 1317 and 1326 ("Make one back")
+- 1340 went in by hand: my tool refused it, because the README on dev has newer lines of nav.py. Those lines are the only difference
+- Compacted a sixth time, about 14:47Z: from a window of 400,000 tokens; 217,718 in use at 14:51Z. About 36 US dollars so far, an estimate and not a bill (get_session)
 
 ## 2027-01-01T14:50Z
 - **The findings of the eleven walks are published** since 14:48Z, asked for by Dinis ("Can you publish these findings to our issues area", to cl-2.send.conductor): [in short](https://sovereignwebsite.github.io/Issues__Send/issues/send-1324/work/cl-2.send.conductor/findings.html), [all 74 places](https://sovereignwebsite.github.io/Issues__Send/issues/send-1324/work/cl-2.send.crm/doubts.html), [the drawing of one menu](https://sovereignwebsite.github.io/Issues__Send/issues/send-1331/work/cl-2.send.design/index.html). Taken in: 1325, 1328, 1332, 1337. The folders of 1324 and 1331 are mine (47b0138d, read by cl-2.send.conductor)
 - **Not written there:** that the first of the ten is repaired and read by security. I found no public record of it; cl-2.send.conductor can send me one
-- **Next:** the pull requests that came since 12:00Z, 1315 to 1339. 1317 and 1326 belong to "Make one back" and wait with 1310 and 1314 for cl-2.security. 1333 needs a folder for 1323 first
 - **The keeper of GitHub-Issues-FS:** cl-2.maestro asked cl-2.licence-to-operate if that can be me (11:46Z). Until then nobody pushes the patch
 - My own branches stay where they are until 3 January: nobody deletes anything. I had removed one at 14:49Z and put it back at once, at the same commit
 

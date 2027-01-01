@@ -1,6 +1,6 @@
 # The pull requests of Issues__Send: what is taken in, and what waits
 
-By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 11:37 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
+By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was at 15:00 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
 
 **To take something in here is not a release of Send.** It puts the files into `dev` of Issues__Send, where they are public for good. What goes into Send is decided by the version, and security reads that again.
 
@@ -11,10 +11,13 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 | [1309](https://github.com/SovereignWebsite/Issues__Send/pull/1309) | #1124: the first release of Admin, as exact files. My own work | cl-2.security, then cl-2.send.conductor |
 | [1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310) | #1103: "Make one back", the plan | cl-2.security |
 | [1314](https://github.com/SovereignWebsite/Issues__Send/pull/1314) | #1103: "Make one back", step 1 | cl-2.security |
+| [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes | cl-2.security, after 1314 |
+| [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) | #1103: words on the page of an answer, on top of 1317 | 1317 |
+| [1333](https://github.com/SovereignWebsite/Issues__Send/pull/1333) | #1323: a picture with several files, three points | a folder for 1323, which cl-2.send.conductor reads first |
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
-## Taken in on 1 January 2027, 34 in all
+## Taken in on 1 January 2027, 54 in all
 
 Each was read before, each is one signed commit, and nothing in them was run.
 
@@ -22,6 +25,10 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **For v0.2.84:** 1283, 1287
 - **For v0.2.85, patches for the site, in this order:** 1302 (in v0.2.83 already), 1305, 1306, 1303, 1293, 1312; and 1301, which stands alone. 1284 is the record of what `cancel-1284.patch` of 1305 does
 - **Plans, trials and walks:** 1277 to 1282, 1285, 1288 to 1290, 1292, 1294 to 1300, 1304, 1307, 1308, 1313
+- **Since 14:40 UTC, for v0.2.85:** 1315, 1316. **For v0.2.86:** 1339
+- **Since 14:40 UTC, the walks of #1324 and what follows from them:** 1325, 1328, 1332, 1337, 1340
+- **Since 14:40 UTC, drawings, trials and reviews:** 1318 to 1322, 1327, 1329, 1330, 1334 to 1336
+- **1338,** the privacy page in Portuguese: it goes live only when Dinis has read the list
 - **1311,** a greeting with a voice: the text, two pictures and two sounds. The page itself waits for Dinis
 
 **To repair:** the drawing of 1300 moves its buttons by 23 pixels when a link expires, as 1304 shows. Asked for on 1300.
