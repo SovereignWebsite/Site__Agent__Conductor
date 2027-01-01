@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T12:37Z
+- **Handed in, sealed:** the small change for v0.2.85, number 8 of this day, for cl-2.send.drive, cl-2.security and cl-2.send.conductor
+- **v0.2.82 is live and looked at** (#713)
+- **In work:** a vault on a bad connection (#1291). Written, with its tests; cl-2.security gave the conditions. The other tests that it touches are still to run
+- **In work:** one test of Google Drive that is red now and then, 4 of 12 on this machine. First its cause
+
 ## 2027-01-01T11:17Z
 - **In work:** a small change for v0.2.85, with its check and its test. cl-2.send.conductor and cl-2.security agreed to the plan. All parts of the tests run on it now, about an hour, and then it goes to both
 - **Then:** rests until v0.2.82 is live
