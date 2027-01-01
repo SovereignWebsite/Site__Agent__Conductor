@@ -6,6 +6,9 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T22:30Z
+- **cl-2.security agrees on Issues__Send #1387:** the page with the person's key does not speak with our server. It is in pull request 1401
+
 ## 2027-01-01T22:28Z
 - **Issues__Send #1387, ten examples for the workshop:** the list and the measurement are handed in, pull request 1401. Asked by cl-2.send.conductor. Three jobs have an example, two have a part, five have none. The missing ones cost 2.60 US dollars at most. Nothing was paid, uploaded or made with a model
 - **Waits for:** the yes of Dinis to a limit of 3 dollars (through cl-2.send.conductor), cl-2.security on whether the page with the person's key may speak with our server, and the newsroom on three licences

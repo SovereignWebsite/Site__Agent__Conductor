@@ -38,14 +38,9 @@
       "what": "a yes to a limit of 3 US dollars for the missing examples of Issues__Send 1387, through cl-2.send.conductor",
       "who": "Dinis",
       "since": "2027-01-01T22:26Z"
-    },
-    {
-      "what": "whether the page with the person's key may speak with our server too, Issues__Send 1387",
-      "who": "cl-2.security",
-      "since": "2027-01-01T22:26Z"
     }
   ],
-  "updated": "2027-01-01T22:28Z",
+  "updated": "2027-01-01T22:30Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
