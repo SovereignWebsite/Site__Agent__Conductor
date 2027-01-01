@@ -8,6 +8,8 @@ import { createHash } from 'node:crypto'
 const { chromium, devices } = createRequire(import.meta.url)('playwright'), SITE = process.env.SITE
 const { page: published } = await import(path.join(SITE, 'tools/serve.mjs')), { release } = JSON.parse(readFileSync(path.join(SITE, 'tools/api.json')))
 const { startServer } = await import(path.join(process.env.SEND_API, 'releases', release, 'tests/server.mjs'))
+/** The browser has no network of its own: every answer comes from context.route below. */
+export const NOWHERE = ['--proxy-server=http://127.0.0.1:9', '--proxy-bypass-list=<-loopback>']
 export const TOKEN = 'made-up-access-key-of-the-qa-people', AT = 'https://send.sgit.ai', WAIT = 15000, SHOTS = path.join(process.env.HOME_OF, 'shots'); mkdirSync(SHOTS, { recursive: true, mode: 0o700 })
 const LINE = /^const READERS = \[.*\]$/m, cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*', 'access-control-expose-headers': '*' }
 export const whole = pem => `sha256:${createHash('sha256').update(Buffer.from(pem.replace(/-----[^-]+-----|\s/g, ''), 'base64')).digest('hex')}`
@@ -16,7 +18,7 @@ export async function stage({ www, phone = false, human = true, readers, lang = 
     server ??= await startServer({ token: TOKEN }); let from = www, down = false
     const pixel = { ...devices['Pixel 7'], defaultBrowserType: undefined }, look = phone ? pixel : { viewport: { width: 1280, height: 900 } }
     if (human && !phone) look.userAgent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
-    const how = { ...look, locale: lang, timezoneId: 'Europe/London', acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], args: human ? ['--disable-blink-features=AutomationControlled'] : [] }
+    const how = { ...look, locale: lang, timezoneId: 'Europe/London', acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], args: [...human ? ['--disable-blink-features=AutomationControlled'] : [], ...NOWHERE] }
     const browser = profile ? null : await chromium.launch({ args: how.args }), context = profile ? await chromium.launchPersistentContext(profile, how) : await browser.newContext(how), noted = [], lane = []
     context.setDefaultTimeout(WAIT)
     await context.route('**/*', async r => { const q = r.request(), u = new URL(q.url()); try {

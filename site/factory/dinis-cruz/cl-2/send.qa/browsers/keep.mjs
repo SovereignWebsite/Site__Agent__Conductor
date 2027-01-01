@@ -3,6 +3,7 @@
  * Every browser is at https://send.sgit.ai, so what it keeps stays where a person's would. What it gets there is in HOME_OF/version:
  *   live            the live site, by the network
  *   <folder>        that www/, as it is published, in the place of the live site
+ * The browsers themselves have no network (a dead proxy). The live site is fetched by Node, in route().
  * Nothing else leaves this machine: our server is the made-up one of the API's tests, the lane of Messages is a list on this disk, with a made-up reader, and every other
  * address is refused. HOME_OF/log.jsonl says what each page asked for and did not get. Another program works with a browser by its port: people.mjs. */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } from 'node:fs'
@@ -58,7 +59,7 @@ async function route(r, who) {
 for (const who of process.argv.slice(2)) {
     const p = PEOPLE[who], folder = at('profiles/' + who), born = !existsSync(folder); mkdirSync(folder, { recursive: true })
     if (born) { const all = json('born.json', {}); all[who] = new Date().toISOString(); writeFileSync(at('born.json'), JSON.stringify(all, null, 1)) }
-    const c = await chromium.launchPersistentContext(folder, { args: [`--remote-debugging-port=${p.port}`], locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...p.browser })
+    const c = await chromium.launchPersistentContext(folder, { args: [`--remote-debugging-port=${p.port}`, '--proxy-server=http://127.0.0.1:9'], locale: 'en-GB', timezoneId: 'Europe/London', viewport: { width: 1280, height: 900 }, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'], ...p.browser })
     await c.route('**/*', r => route(r, who))
     c.on('dialog', d => d.accept().catch(() => {}))          // one of the two that hold a page answers, and it is this one
     const watch = page => { page.on('pageerror', e => note({ who, page: page.url().slice(0, 100), error: String(e).slice(0, 300) })); page.on('console', m => { if (m.type() === 'error') note({ who, page: page.url().slice(0, 100), console: m.text().slice(0, 300) }) }) }
