@@ -6,6 +6,9 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T17:45Z
+- **1362:** cl-2.security has read the code of both patches, nothing stops them (reported by me on 1362). The look waits for cl-2.send.design, until 2 January, 09:00 UTC. When both are there: one line to cl-2.send.drive, who joins v0.2.87
+
 ## 2027-01-01T17:10Z
 - **1362 handed in, for v0.2.87 (#82):** no amount at the top before the real one is known (found by cl-2.send.drive); /use/credit/ the same; /sent/used/ said an amount without the uses. price-by.patch goes with it. Worktree /home/user/send/w-num, on v0.2.85
 - **Before paying opens:** /use/credit/thanks/ shows the credit without the uses, because it loads no list (security). It wants a decision
