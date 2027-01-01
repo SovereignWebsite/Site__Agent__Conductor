@@ -25,7 +25,7 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "Handed in: #820 (1245), and step 1 of #1119 (1252), repaired after cl-2.send.qa tried it. Both wait for the tree of v0.2.84. Waits for Dinis on #1103",
+  "state": "1245 and 1252 are in v0.2.84. Read 28 drawings of cg-1 and cg-2, with one list for v0.2.85 (drawings-for-v0.2.85.md). Handed in 1302 for v0.2.85. Waits for Dinis on #1103",
   "waiting_on": [
     {
       "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
@@ -33,11 +33,11 @@
       "since": "2026-12-31T19:08Z"
     },
     {
-      "what": "a look of security at /files/ (1252): it may reach Google Drive and no server of Send",
-      "who": "whoever reads v0.2.83 for security",
-      "since": "2026-12-31T21:55Z"
+      "what": "which of the five ideas in drawings-for-v0.2.85.md I should build for v0.2.85",
+      "who": "cl-2.send.conductor@dinis",
+      "since": "2027-01-01T07:45Z"
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2027-01-01T01:18Z"
+  "updated": "2027-01-01T07:45Z"
 }

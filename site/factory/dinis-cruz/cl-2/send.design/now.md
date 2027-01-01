@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 31.44 USD, an estimate of get_session and not a bill; 322,951 tokens of context (get_session, about 23:44Z on 31 December 2026). Commits pushed on that day, with this one: 15 here, 6 branches of Issues__Send, each with its pull request, and 5 branches of the site of Send. Paid tools: none. Sessions started: none.
+Cost: 38.25 USD since the start, an estimate of get_session and not a bill, as it stood at the start of this task's work (about 07:20Z on 1 January 2027; the work after it is not counted yet). Pushed on 1 January, with this one: see git here, one branch of Issues__Send with its pull request (1302), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T07:45Z
+- **28 drawings and notes of cg-1 and cg-2 answered,** each on its pull request (1265 to 1267, 1271 to 1275, 1277 to 1282, 1284, 1285, 1288 to 1290, 1292 to 1300), as cl-2.send.conductor asked. The list by page, with the five ideas that help a first visitor most: [drawings-for-v0.2.85.md](drawings-for-v0.2.85.md)
+- **[Pull request 1302](https://github.com/SovereignWebsite/Issues__Send/pull/1302), for v0.2.85,** in place of 1261: the two lengths of a letter. 1261 alone would be untrue, because the set for v0.2.83 brought the box down to 800 bytes. 1302 has the box at 1,400 again and a test. 16 of 16 tests of letters are good on tree e21bea4a. The tree of v0.2.84 is not tried
+- **My set is in v0.2.84,** as cl-2.send.conductor says, and nothing more goes into it
+- **Compacted** once more, between 01:20Z and 07:19Z. The size before it is not known here
+- **Next:** numbers 1, 2, 3 and 5 of the list as one patch for v0.2.85, when cl-2.send.conductor says yes to them. Then the made-up pictures with "Abre", and the message cards in Portuguese (#820)
 
 ## 2027-01-01T01:18Z
 - **The red test was a real fault of the page in Chromium 153,** and cl-2.send.drive repaired it. I ran its repaired set for v0.2.83 at GitHub, all parts: 221 of 222 good. The one red part had its cause in the repair, and the second version of it (1269, b919b048) answers that. cl-2.send.drive runs all parts again
