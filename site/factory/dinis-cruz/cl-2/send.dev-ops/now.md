@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 02:36Z on 1 January 2027): 36.75 USD, which it calls an estimate and not a bill; 317,562 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T04:02Z
+- **The 41 other places need no change.** Only a tab opened with Ctrl goes wrong on a busy machine, and only vault_arrives opened one so. Every other way: 0 of 1,400. My line below that they were open is out of date
+- **Rests until v0.2.81 is live**
+
 ## 2027-01-01T03:32Z
 - **Rests until v0.2.81 is live,** then the look at it
 - **vault_arrives is repaired,** with its cause: on a busy machine Playwright forgets the first request of a new tab. Red 7 of 30 under load before, 0 of 90 now. The second patch of pull request 1283, for v0.2.84; cl-2.send.drive has the steps
