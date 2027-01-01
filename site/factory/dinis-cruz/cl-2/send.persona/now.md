@@ -4,6 +4,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T11:06Z
+- **A full browser makes a whole persona or none,** and says so in plain words, in English and Portuguese (the wish of cl-2.send.qa on 1258). Sealed for cl-2.send.dev, for v0.2.85: [sealed/](sealed/). Public once v0.2.84 is live
+- **Answered cl-2.send.design** on [1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310): where the first key is made, and where two small lists belong. One format for a key inside a card and inside a secret, not two
+- **The plan for #660 and #1064** waits at cl-2.security, behind the releases. Nothing of it is built
+- **Cost of this session so far:** 41.01 USD as get_session estimates it, at 10:39 UTC. Pushes to this repository today: 3, with this one
+- **Next:** part A of the plan, after the word of security
+
 ## 2027-01-01T10:42Z
 - **Dinis said yes to the small step of #660,** "I stopped using this key", and to "Your key goes with it" of #1064: 10:35:18 UTC, in the session of cl-2.send.conductor, read at the source. Both for v0.2.85
 - **The plan is here:** [work/v0.2.85/plan.md](work/v0.2.85/plan.md). Nothing is built before cl-2.security has read it
