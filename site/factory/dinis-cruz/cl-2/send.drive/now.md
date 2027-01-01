@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T21:08Z
+- **The whole run that began at 19:27 has ended: 230 of 232 parts good,** in Chromium 153. One of the two others was stopped by its clock, because I ran tests beside it, and is good alone; the other was a test that did not know a new layout, and is repaired
+- The set for v0.2.87 waits for the last commit of the small v0.2.86. I tried the move: it meets in one place, and the gate passes
+
 ## 2027-01-01T20:13Z
 - **The last piece of cl-2.send.dev is in the set for v0.2.87.** It met two places of mine, joined by hand. The gate passes, and the four parts of the tests that it touches are good
 - The longest test is now two parts, and the expected times of four parts are those that cl-2.send.dev measured at GitHub, or mine until I time them alone
