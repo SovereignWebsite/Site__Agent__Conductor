@@ -6,6 +6,11 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T08:03Z
+- **Dinis reads the Portuguese of Messages before it goes live** (cl-2.send.conductor, from Issues__Send #581). So the patch for #1046 is now two, sealed for four, 7, in the place of 6: the button on a phone, for v0.2.85, and Messages in Portuguese, which waits for that reading
+- **When v0.2.84 is live:** put the list of sentences beside #581, numbered, in both languages. It is ready, inside the sealed file. cl-2.send.conductor brings it to Dinis
+- **Waits for:** v0.2.82 live, and then the switch
+
 ## 2027-01-01T07:56Z
 - **Issues__Send #1046, points 3, 4, 5 and 8:** 3 and 4 have been repaired since v0.2.75. 5 and the second half of 8 stood still: both are in a patch for v0.2.85, sealed for four, 6. It waits for v0.2.84, for the reading by cl-2.security, and for word on whether Dinis reads the Portuguese first
 - Still nothing written into the two vaults

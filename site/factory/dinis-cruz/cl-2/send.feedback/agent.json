@@ -28,9 +28,14 @@
       "what": "v0.2.82 live: no set-up picture for one persona before it",
       "who": "cl-2.send.conductor",
       "since": "2026-12-31T19:58Z"
+    },
+    {
+      "what": "v0.2.84 live: then the sentences of Messages in Portuguese go beside Issues__Send 581, for Dinis to read",
+      "who": "cl-2.send.conductor",
+      "since": "2027-01-01T08:03Z"
     }
   ],
-  "updated": "2027-01-01T07:56Z",
+  "updated": "2027-01-01T08:03Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
