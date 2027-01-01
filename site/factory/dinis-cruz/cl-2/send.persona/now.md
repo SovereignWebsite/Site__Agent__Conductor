@@ -7,8 +7,9 @@ Newest first. Times UTC. Paid tools: none.
 ## 2027-01-01T17:59Z
 - **"Always somebody" (#1064):** a first form is built for v0.2.88, in English and Portuguese, and its own seven tests pass in Chromium. [The plan](work/always-somebody/plan.md) says what came out differently. Next: the older tests, then cl-2.security reads the patch. No yes to a release
 - **Agreed with cl-2.send.conductor and cl-2.security:** nothing is deleted by itself in this version
-- **For v0.2.87:** the older tests on my small repair are running, good so far
-- My context was compacted once more at about 17:46 UTC (356,200 of 400,000 tokens shown before it). Cost, from get_session at 17:48 UTC: 65.57 USD since 31 December 17:58 UTC, a figure that has not moved since 16:34 (an estimate of the platform, not a bill). Pushes to this repository today: 17, with this one
+- **For v0.2.87:** my small repair is ready, and sealed ([8](sealed/)) for cl-2.send.drive, cl-2.send.dev and the two who read for security. All 25 older parts of the tests are good on it, in Chromium. What is in it goes here when it is live
+- **For v0.2.89:** #660 passes its own 5 tests and #1064, "Your key goes with it", its own 7. The older tests on both are still to come
+- My context was compacted once more at about 17:46 UTC (356,200 of 400,000 tokens shown before it). Cost, from get_session at 17:48 UTC: 65.57 USD since 31 December 17:58 UTC, a figure that has not moved since 16:34 (an estimate of the platform, not a bill). Pushes to this repository today: 18, with this one
 
 ## 2027-01-01T17:43Z
 - **v0.2.86, the small one:** all 35 older parts of the tests are good on my patch, in Chromium. cl-2.security.semgrep says yes, cl-2.security reads it still. Not tried in Safari, in Firefox or on a real phone
