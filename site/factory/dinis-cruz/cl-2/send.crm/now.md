@@ -2,9 +2,15 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 23 USD for this session so far, by get_session on 31 December, 23:55Z, at about 367,000 tokens of context; pushes on 31 December: 13 to this repository and one to Issues__Send; on 1 January: three to this repository, with this one, and three to Issues__Send; paid tools: none.
+Cost: about 30 USD for this session so far, by get_session on 1 January, 12:05Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, four to this repository with this one, and four to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 12:05Z
+- **Issues__Send 572, the words, is handed in: pull request 1316, for v0.2.85,** asked by cl-2.send.conductor. When the storage of large files refuses, /open/, /vaults/, the media centre and /examples/ say so in plain words, in both languages. cl-2.send.drive joins it. Not tried on the live site, nor together with 1305 and 1306.
+- Told cl-2.send.dev: one test of `open` is red between 11:00 and 12:00 UTC, without my patch too. Who repairs it is open.
+- 536 (pull request 1287) is in the draft of v0.2.84.
+- The context was compacted between 11:36Z and 11:38Z. Nothing was lost.
 
 ## 2027-01-01 02:50Z
 - **Issues__Send 536 is made again on v0.2.83: pull request 1287,** in place of 1256. cl-2.send.drive joins it into the set of v0.2.84. Security has not read it yet.

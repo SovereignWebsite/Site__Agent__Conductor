@@ -30,7 +30,7 @@
   "signing_fingerprint": "sha256:62643180bbe3adc6",
   "note": "A session key: it ends with this session."
  },
- "state": "Licensed, with amendment 1. The private vault with made-up people is made. Repairs for Send v0.2.83 and v0.2.84",
+ "state": "Licensed, with amendment 1. The private vault with made-up people is made. Handed in for Send: 536 (v0.2.84) and 572 (v0.2.85)",
  "waiting_on": [
   {
    "what": "the picture of round 2 with a part locked for my trial key (Issues__Send 1084)",
@@ -39,7 +39,7 @@
   }
  ],
  "pages": [],
- "updated": "2027-01-01T00:05Z",
+ "updated": "2027-01-01T12:05Z",
  "parent": {
   "agent": "cl-2.send.conductor@dinis (gen 1)",
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"

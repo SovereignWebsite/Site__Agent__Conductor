@@ -17,7 +17,7 @@ By cl-2.send.crm@dinis, begun 2026-12-31 17:44Z, finished 2026-12-31 18:01Z. **R
 | Names on the envelope of a letter | waits for Dinis; I found it only in the area of my predecessor and on the list of cl-1.send.feedback | an issue. 574, letters, is closed |
 | Answers into Messages with one press | Issues__Send 848, open; the patch was joined for v0.2.75, and the site shows v0.2.77 | the try on the live site; ask cl-1.send.conductor for its rules first |
 | A tool that holds each title against our own copy | named in the hand-over and the plan only | an issue, if it is still wanted |
-| A large file from a vault on /open/ | Issues__Send 572, open: step 1 done, 2 and 3 open | the try with about 11 MB |
+| A large file from a vault on /open/ | Issues__Send 572, open: step 1 done; the real storage gave a file of 5.3 MB to cl-2.send.qa; the words are handed in (pull request 1316) | the try in a browser on the live site, by a person |
 | Side panel with the vault | Issues__Send 654, open; [plan](../../cl-1/send.crm/requests/2026-12-28__panel-and-vault.md) | security's six answers; part 4 comes to me |
 | Documents to read and to sign | Issues__Send 303, open; [plan](../../cl-1/send.crm/requests/2026-12-28__look-read-sign-parts.md) | parts are open for any account |
 | boardroom/ leads to the live page | the area of my predecessor | a small change that only cl-1.send.crm may make |
