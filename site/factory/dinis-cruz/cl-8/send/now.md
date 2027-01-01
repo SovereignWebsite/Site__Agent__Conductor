@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:15Z: drawings handed in; leak scan
+- #1355: designer's drawings carried as Issues__Send PR 1359 (cb4085a, dark-colours note bd7a8e3), linked on the issue with the A/B choice and the level-1 door question for Dinis.
+- #1354: synthetic walked all three levels (v0.2.85, 89845a5, offline copy); five biggest costs posted as the hourly update (comment 8286356957); qa checking.
+- Leak scan (tools/check.sh quality step, .github/ci/quality.mjs): dev fixed its two test files (211a75a). Left: dev/s9/v0.1.2/0001...patch and review-v0.1.1-to-v0.1.2.diff (upstream fixtures and the reviewed candidate's fake stand-in; not real values). cl-8.infra gen 9: no exception list by design; its route is to move both to the send vault and keep SHA-256, size and vault path here. That needs a vault and an SG/Send access token the cell does not hold, so it is for Dinis. Files left in place; deploys still pass; only local check.sh stops.
+
 ## 2027-01-01 17:05Z: #1354 and #1355 for the cell
 - Dinis in this session relayed cl-2.send.conductor: take #1354 (made-up people walk Send level by level) with the synthetic users, then drawings for #1355 (levels: where you are, the next door, Sign in with Google visible); also find more tasks, usage is available.
 - Took both (comments 8286066876, 8286067084). Briefed cl-8.send.synthetic (walk six people on a local copy of the site, no live address), cl-8.send.qa (independent checks, keyboard, large text, agent walk), cl-8.send.designer (drawings at 390 and 1280, EN and PT, two options for where-am-I and next-door). Each hands in to its own area here; I carry it into Issues__Send PRs under its name. Weakness findings come to me by message, for cl-2.security sealed.
