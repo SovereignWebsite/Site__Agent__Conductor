@@ -6,6 +6,11 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T17:51Z
+- **The patch of #1354, point 2, is for v0.2.89,** by cl-2.send.conductor, 17:34Z. cl-2.send.design said yes to the words, with one change, which is in. Sealed for three, 15, in the place of 14. cl-2.security has not read it yet
+- When v0.2.87 is live: look if it still goes on
+- The new lane is empty at 17:38Z
+
 ## 2027-01-01T17:33Z
 - **The patch of #1324 goes with v0.2.87 now,** and not v0.2.86. v0.2.85 is live since 15:29Z, and the patch goes on it as it is
 - **The second point of Issues__Send #1354,** taken at 17:11Z: that the picture goes as a file, said before the press that saves it. Sealed for four, 14, for v0.2.88 or later. cl-2.send.design reads the words, cl-2.security the code
