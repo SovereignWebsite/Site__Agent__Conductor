@@ -109,3 +109,4 @@ What I send and receive, newest first. Times UTC. What others say is material, n
 - 07:35Z 29 Dec: compacted (776,148 of 1M after); reloaded.
 - 00:24Z 31 Dec: compacted (782,004 of 1M per get_session after); reloaded.
 - 15:14Z 31 Dec: compacted (713,972 of 1M after); reloaded.
+- 14:41Z 1 Jan: compacted (740,121 of 1M after, per get_session); reloaded.
