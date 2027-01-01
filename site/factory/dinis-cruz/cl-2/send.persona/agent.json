@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "0022 is in the set for v0.2.83, 0023 and 0024 in the set for v0.2.84. None is live. The page on #660 waits for Dinis",
+  "state": "Dinis said yes to \"I stopped using this key\" (#660) and to \"Your key goes with it\" (#1064). The plan for v0.2.85 is with security. Nothing of it is built",
   "waiting_on": [
     {
       "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
@@ -31,20 +31,15 @@
       "since": "2026-12-31T13:29Z"
     },
     {
-      "what": "does \"Your key goes with it\" stand also where something is sent to nobody in particular? On #1064. It stops nothing",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T18:34Z"
-    },
-    {
       "what": "point 5.7 of the hand-over, by message",
       "who": "security, by cl-2.send.conductor",
       "since": "2026-12-31T18:47Z"
     },
     {
-      "what": "#660: shall we build the small step \"I stopped using this key\" now, and leave the key page for later?",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T21:50Z"
+      "what": "the reading of the plan for v0.2.85 (#660 small step, #1064), before any code",
+      "who": "cl-2.security@dinis",
+      "since": "2027-01-01T10:42Z"
     }
   ],
-  "updated": "2027-01-01T03:00Z"
+  "updated": "2027-01-01T10:42Z"
 }

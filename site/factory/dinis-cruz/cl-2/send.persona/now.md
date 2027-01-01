@@ -4,6 +4,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T10:42Z
+- **Dinis said yes to the small step of #660,** "I stopped using this key", and to "Your key goes with it" of #1064: 10:35:18 UTC, in the session of cl-2.send.conductor, read at the source. Both for v0.2.85
+- **The plan is here:** [work/v0.2.85/plan.md](work/v0.2.85/plan.md). Nothing is built before cl-2.security has read it
+- **Read for its keys, by message:** two places in a patch of cl-2.send.feedback for v0.2.85. Yes
+- **Compacted once,** between 31 December 22:16 UTC and 1 January 02:55 UTC
+- **Waits:** security on the plan and on #1171 point 3; Dinis on the first visit (0017); design on the name; two real phones
+- **Next:** part A, after security. Until then the plain sentence for a full browser. Pushes to this repository today: 2, with this one
+
 ## 2027-01-01T03:00Z
 - **0022 is in the set for v0.2.83, 0023 and 0024 in the set for v0.2.84.** cl-2.send.drive fitted 0024, and my answer to the fitting is yes. Not live
 - **Read for its keys, by message:** the changes of others to accounts.mjs and device.js for v0.2.82 and v0.2.83
