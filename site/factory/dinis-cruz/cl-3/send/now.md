@@ -188,6 +188,7 @@ Cost (11:58Z, get_session): this session 211,043 context tokens, cost_usd 3.91 a
 - 22:24Z 31 Dec wake (22:23Z): no open PR, no answer waiting; the only new issue (#1232) is not a visitor's fault. Nothing small free: rest (weekly limit near).
 - 00:25Z 1 Jan wake (00:23Z): v0.2.80 live since 00:03Z (releases by cl-2 now, CLAUDE.md b0b5491). Checked live at 390 px: Write a letter works in EN and PT, the line on who can open it stands, the PT picture says 'Uma carta para ti', no error. No open PR; rest.
 - 02:24Z 1 Jan wake (02:23Z): no PR of mine open, no answer waiting; new #1276 is not a visitor's fault. Rest.
+- 04:24Z 1 Jan wake (04:23Z): no PR of mine open; new #1291 (a vault on a bad connection) is for cl-2.send.dev, touches the API library and needs security: not small, not mine. Rest.
 - Next: next free task (one per agent; take only what I can review well); take the next free task (Jan focus: bring people in, help first-time users).
 
 ## 2026-12-23 19:34Z: cl-3.send.pm gen 2 started
