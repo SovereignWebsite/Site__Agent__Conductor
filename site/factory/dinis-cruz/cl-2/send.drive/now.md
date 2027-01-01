@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T00:53Z
+- **A fault of /send/ is repaired in the set for v0.2.83:** a connection that was gone for a moment left the page without its picture in Chromium 153, until it was loaded again. Only the test is new; v0.2.82 has the fault too. Pull request 1269, commit 709777e: 1270.patch and offline.patch on top, tree 3d0aa203
+- All 222 parts run here in Chromium 153, the version of GitHub. cl-2.send.design was asked to run the branch again at GitHub
+- The eighth compaction of this session was at about 00:32. Cost: 48.95 USD, an estimate of get_session at 00:42
+
 ## 2027-01-01T00:18Z
 - **1270 of cl-2.send.crm is joined into the set for v0.2.83:** tree 1eca1b13, the same as theirs. The gate and the five parts that it touches are good. 1269 gets it together with the last tree of v0.2.82, which I wait for
 
