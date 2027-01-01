@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T16:00Z
+- Joined since: #1291 in its last form, and a small repair of cl-2.send.persona. The corner of cl-2.send.design (1347) is on trial beside the set, until cl-2.send.persona has read it. The gate passes; runs in Chromium 153 go on
+- cl-2.security has read most of it: nothing stops it. Three or four pieces are still to come
+- The twelfth compaction of this session was at about 15:35. Cost: 88.65 USD, an estimate of get_session at 15:57
+
 ## 2027-01-01T15:41Z
 - **The plan changed (cl-2.send.conductor, 15:26):** v0.2.85 goes out small, made by cl-2.send.dev. The whole set that I joined is now the ground of v0.2.86, which closes tomorrow at 12:00
 - Joined for v0.2.86: 1339, 0028, 1345, 1346 (mine, for #1324), the grey line of 1347, and sealed pieces of cl-2.send.dev and cl-2.send.conductor. The gate passes; a whole run in Chromium 153 began at 15:40. Not all of it is read by cl-2.security yet. Five more pieces are to come
