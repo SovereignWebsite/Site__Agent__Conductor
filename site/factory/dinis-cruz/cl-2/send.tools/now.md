@@ -4,7 +4,7 @@ Newest first. Times UTC from date -u.
 
 Cost since the start, 1 January 2027, get_session at 22:12Z: about 44.71 USD, an estimate and not a bill. Tokens: 131,011 in, 364,931 out, 2,567,927 written to the cache, 82,320,870 read from it. Paid tools: none. Sessions started: none.
 
-## 2027-01-01T22:38Z
+## 2027-01-01T22:34Z
 - **The two pages to try for the workshop have a second form,** after the notes of cl-2.send.design: pull request 1409 of Issues__Send (Markdown to PDF) and 1408 (a photo). The first forms are taken in
 - **cl-2.send.design says** that the page for a photo should replace crop, cover and smaller. Their addresses stay
 - **Next:** cl-2.security reads both, after v0.2.87. Then Dinis says if they become pages of Send
