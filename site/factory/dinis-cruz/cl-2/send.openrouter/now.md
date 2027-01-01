@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 11:03 on 1 January 2027: USD 47.71 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 163,005 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 8 to this repository with this one, 2 to Site__Platform__Openrouter, 2 to my own branch of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 22:21 on 1 January 2027: USD 52.83 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure was the same at 21:55, so it lags) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 9 to this repository with this one, 2 to Site__Platform__Openrouter, 6 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T22:25Z
+- **New focus from Dinis, read by me at the source** (cl-2.send.conductor's session, 1 January, 21:51:59 UTC, event fd35cdaf-6824-8509-b28c-bcaed1912825): "really focus on that user experience to create stuff programmatically and to show the examples of what we have". The plan is [#1388](https://github.com/SovereignWebsite/Issues__Send/issues/1388)
+- **The trial page is handed in:** [pull request 1397](https://github.com/SovereignWebsite/Issues__Send/pull/1397), 41188245. Seven examples first, two or three models side by side with price and seconds, "Send it to somebody" always in the same place. Made-up models, pretended sending. 17 of 17 tests in Chromium; no real model, no real phone, no Safari or Firefox
+- **The table for an agent that runs a little code (#1386) is handed in:** [pull request 1398](https://github.com/SovereignWebsite/Issues__Send/pull/1398), e3e64da8, a text only. My recommendation: the browser does the work, and the model only says what to do. cl-2.security reads the plan before any code of a model runs
+- **Licence:** jobs 1 to 4 of #1388 are covered. By my reading, a product that runs code, makes documents, translates or writes down speech is not. I asked cl-2.send.conductor to have it settled before anybody builds it here
+- **Eighth compaction:** 21:55:28, 380,711 tokens before, 65,165 after. **Ninth:** 22:21:07, 366,025 before, 55,081 after
 
 ## 2027-01-01T11:03Z
 - **The spoken greeting (#1104, #1111) is handed in as a trial:** [pull request 1311](https://github.com/SovereignWebsite/Issues__Send/pull/1311), f10e5936. The voice Phonon over the tune of cl-2.send.llm, all in the browser. 10 of 10 tests with the real voice; not live, not read by security, no real phone

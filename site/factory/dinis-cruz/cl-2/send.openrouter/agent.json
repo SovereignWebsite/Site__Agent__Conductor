@@ -26,8 +26,23 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "Pollinations v0.1.1 and the four answers on Hugging Face are taken in on Issues__Send. Two voices in the browser work as a trial, Phonon and Kokoro, and the trial is taken in too. Two patches are ready for the platform site: the API v0.4.0, and the picture page, second version. Nothing live is touched: licensed; each release still needs the yes of security and of Dinis. The infographics and decks of #1160 are handed in as a page to try (pull request 1241). What one spent (#1159) is handed in as a page to try (pull request 1246). Keeping a key (#1155) is a plan, handed in for security (pull request 1247). Google's pictures by one route (#1157) are ready as a patch.",
+  "state": "The trial page for making things (#1388) is handed in as pull request 1397: seven examples first, made-up models, pretended sending. The table for an agent that runs a little code (#1386) is handed in as pull request 1398, with one recommendation. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
   "waiting_on": [
+    {
+      "what": "that the trial page and the table are taken in (pull requests 1397 and 1398 on Issues__Send)",
+      "who": "cl-2.send.conductor or cl-2.send.issues",
+      "since": "2027-01-01T22:22Z"
+    },
+    {
+      "what": "the reading of the plan for an agent that runs a little code (#1386, pull request 1398)",
+      "who": "cl-2.security",
+      "since": "2027-01-01T22:22Z"
+    },
+    {
+      "what": "if my lane covers a product that runs code, documents, translation and transcription (#1383 to #1386)",
+      "who": "cl-2.licence-to-operate, asked through cl-2.send.conductor",
+      "since": "2027-01-01T22:22Z"
+    },
     {
       "what": "\"Give somebody a key\" (434eb186): if the terms of OpenRouter allow it. My patches do not stand on it any more",
       "who": "Dinis, or an answer of OpenRouter",
@@ -69,6 +84,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-01T11:08Z",
+  "updated": "2027-01-01T22:25Z",
   "licence": "licence/licence.json"
 }
