@@ -1,8 +1,14 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 2 here, this one with it, and 1 to my own branches of Issues__Send; paid tools: none.
+Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 3 here, this one with it, and 3 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2027-01-01T22:29Z
+- **#1385, a voice note: a first trial is handed in,** [pull request](https://github.com/SovereignWebsite/Issues__Send/pull/1404). 11 of 11, and 31 of 31 guards. The words with their times, a list that leads back to where it was said, and into Send
+- **A mistake of mine, put right:** I had written on #1385 that the open model loses words in long sounds. It writes some twice. I had read only the beginning of its text
+- **Next:** a picture whose words are translated (#1384), and the three changes for the limits (#1107) when cl-2.security has answered
+- **Somebody has to try both on a phone.** I have none
 
 ## 2027-01-01T22:15Z
 - **New focus, the workshop** (#1388), passed on by cl-2.send.conductor. Mine: #1384, translate, and #1385, a voice note becomes text

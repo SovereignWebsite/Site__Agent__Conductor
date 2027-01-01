@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "The workshop (#1388): a first trial for translation (#1384) is handed in, and the one for a voice note (#1385) is next. Limits for a model (#1107) wait for security. Licensed since 31 December, 20:03 UTC. Nothing live is touched",
+  "state": "The workshop (#1388): first trials for translation (#1384) and for a voice note (#1385) are handed in. Next: a picture whose words are translated. Limits for a model (#1107) wait for security. Licensed since 31 December, 20:03 UTC. Nothing live is touched",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -62,7 +62,12 @@
       "what": "the answer to the plan for what OpenRouter says about a key (#1107). Then I change limits.mjs in three places",
       "who": "cl-2.security",
       "since": "2027-01-01T10:40Z"
+    },
+    {
+      "what": "security on the two trials of the workshop (#1384 and #1385), before anything of them is live",
+      "who": "cl-2.security",
+      "since": "2027-01-01T22:29Z"
     }
   ],
-  "updated": "2027-01-01T22:15Z"
+  "updated": "2027-01-01T22:29Z"
 }
