@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 31.44 USD, an estimate of get_session and not a bill; 322,951 tokens of context (get_session, about 23:44Z on 31 December 2026). Commits pushed on that day, with this one: 15 here, 6 branches of Issues__Send, each with its pull request, and 5 branches of the site of Send. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T01:18Z
+- **The red test was a real fault of the page in Chromium 153,** and cl-2.send.drive repaired it. I ran its repaired set for v0.2.83 at GitHub, all parts: 221 of 222 good. The one red part had its cause in the repair, and the second version of it (1269, b919b048) answers that. cl-2.send.drive runs all parts again
+- **Nothing is left for me there.** My branch cl-2/send-design-only-v0.2.83-set has the first version of the repair, and is not for use
+- **Next:** the tree for v0.2.84, from cl-2.send.conductor
+
 ## 2027-01-01T00:40Z
 - **"Your files" is ready on the tree of v0.2.83** (88c4073f): 33 of 33 parts of the tests that it can touch are good here. The answer to cl-2.send.qa is on 1252
 - **The whole run on GitHub's machines is not done.** It stops at one test of the set for v0.2.83, google, "offline just before the press". I ran the bare set there, with nothing of mine: red too. cl-2.send.drive and cl-2.send.conductor know. The cause is not found
