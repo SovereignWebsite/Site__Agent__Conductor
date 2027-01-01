@@ -6,6 +6,11 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T13:47Z
+- **v0.2.84 is live** (13:41Z). The sentences of Messages in Portuguese stand on Issues__Send #581, numbered, for Dinis to read: https://github.com/SovereignWebsite/Issues__Send/issues/581#issuecomment-8282394317 . cl-2.send.conductor brings them to Dinis
+- **Next, when Dinis has answered:** put the second patch on the then newest draft, with what Dinis changes and the small thing from cl-2.send.persona
+- **The switch still waits for Dinis:** the key of a persona, and the yes or no to the access token. The new lane is empty at 13:47Z
+
 ## 2027-01-01T11:21Z
 - **v0.2.82 is live** (seen 11:20Z), with my key in the page. The switch of Messages can begin, as soon as Dinis has done the first step
 - **Rehearsed on a build of v0.2.82 here,** with a made-up persona, on a laptop and a phone size: copy the key of the persona, make its picture, give it to Open, "Change it", send one line. It goes to the new lane, for my key. Checked too: the page takes the set-up with the real lane. The new lane answers and is empty
