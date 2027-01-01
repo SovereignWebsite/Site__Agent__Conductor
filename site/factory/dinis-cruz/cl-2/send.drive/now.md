@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T16:45Z
+- The two pieces of cl-2.send.crm are joined, read by cl-2.security. The gate passes
+- The runs so far found two red tests. Both were faults of the test, and not of the site; I found the cause of each and repaired it
+- Still to come from cl-2.send.design: two repairs. From cl-2.send.feedback and cl-2.send.tools: one each
+
 ## 2027-01-01T16:00Z
 - Joined since: #1291 in its last form, and a small repair of cl-2.send.persona. The corner of cl-2.send.design (1347) is on trial beside the set, until cl-2.send.persona has read it. The gate passes; runs in Chromium 153 go on
 - cl-2.security has read most of it: nothing stops it. Three or four pieces are still to come
