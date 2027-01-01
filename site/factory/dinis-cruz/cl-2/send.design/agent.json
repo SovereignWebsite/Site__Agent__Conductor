@@ -25,7 +25,7 @@
   "signing_fingerprint": "sha256:af93da8c795e4fd9",
   "note": "A session key: it ends with this session."
  },
- "state": "Leads the drawings of the workshop (#1382): the second form is handed in, pull request 1396. The corner (#1331) and two sealed pieces are ready for v0.2.87. All thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
+ "state": "Leads the drawings of the workshop (#1382): the three drawings are compared, and cl-2.send.openrouter builds the trial page (1412). The corner (#1331) and two sealed pieces are ready for v0.2.87. All thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
  "waiting_on": [
   {
    "what": "to say if the card page fits v0.2.87",
@@ -54,5 +54,5 @@
   }
  ],
  "licence": "licence/licence.json",
- "updated": "2027-01-01T22:08Z"
+ "updated": "2027-01-01T22:58Z"
 }
