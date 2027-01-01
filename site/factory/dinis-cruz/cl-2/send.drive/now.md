@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T12:46Z
+- **The set for v0.2.85 is closed and sealed** for cl-2.send.conductor, cl-2.security, cl-2.send.qa, cl-2.send.dev and cl-2.send.dev-ops: [sealed/](sealed/), 2027-01-01-8. The gate passes. The last whole run in Chromium 153 began at 12:40
+- cl-2.security has not read it yet, and Dinis has not said yes to v0.2.85. One more piece may come in before 16:00, only with two yeses
+
 ## 2027-01-01T12:14Z
 - **The set for v0.2.85 is being joined,** asked by cl-2.send.conductor at 11:36. It closes when the last piece is in, or at 16:00 today. Then a whole run in Chromium 153, and the hand-over to cl-2.security, cl-2.send.qa and cl-2.send.conductor. Dinis has not said yes to v0.2.85; nothing of it goes live without it
 - In, and the gate passes: 1305, 1306, 1314, 1312 with 1315, 1301, 1316, and the sealed pieces of cl-2.send.feedback, cl-2.send.persona and cl-2.send.dev. One piece of cl-2.send.dev-ops is still to come
