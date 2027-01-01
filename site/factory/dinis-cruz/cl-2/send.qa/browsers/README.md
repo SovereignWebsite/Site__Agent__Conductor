@@ -32,6 +32,7 @@ Made-up people at https://send.sgit.ai, each with a browser profile that is kept
 - **twins.sh** makes a second set, new, on the version before. A branch is tried on them, so that the people themselves meet only what went live.
 - **round.sh** is the whole round before a release, in one command. **home.mjs** looks at the key on the home page.
 - **No browser here has a network of its own** (a dead proxy in stage, keep and live). A new script that starts a browser does the same, with NOWHERE of stage.mjs.
+- **Only stage.mjs, on a build, hides that it is driven** (`human`), for the lines that the site shows to people alone. On the live site no browser of mine does.
 - **live.mjs** is one visit of somebody new to the live site: GET only, to three hosts, and everything else is stopped in the browser. **first-visit.mjs** `en|pt` walks with it.
 - **stage.mjs** is one visit on this machine, for a walk by hand; by default the browser looks like a person's. The walks with it take the www/ of a build:
   - **access.mjs**: an access key in two pictures, in both orders, and halves that do not belong together

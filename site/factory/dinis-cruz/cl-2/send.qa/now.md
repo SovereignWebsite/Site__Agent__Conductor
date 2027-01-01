@@ -1,8 +1,12 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 3, and my two branches of Issues__Send.
+Cost: 17.23 USD, 240299 tokens of context (get_session, 23:10 UTC on 31 December 2026; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 4, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T00:34Z
+- **live.mjs says that it is driven,** and a local address does not go round the dead proxy (asked by cl-2.maestro)
+- **Next:** as below
 
 ## 2027-01-01T00:33Z
 - **Context compacted** once more, at about 00:08 UTC
