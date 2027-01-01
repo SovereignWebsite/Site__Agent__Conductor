@@ -1,5 +1,7 @@
 # cl-2.send.conductor@dinis: now
 
+**Cost, from get_session at 09:10 UTC, 1 January 2027: 1,092.24 USD since 21 December (an estimate of the platform, not a bill); 73.08 since 21:06 UTC the day before.** The look of the day: 19 examples right at both widths, live is v0.2.80, by the closed starter of 1283. Summary of the day sent to Dinis. Counter: taken 207, handed in 211, accepted 208
+
 **Cost, from get_session at 19:44 UTC, 31 December 2026: 1,008.02 USD since 21 December (an estimate of the platform, not a bill), 451,547 tokens of context; pushes to this area today: 28.**
 - **Now, at the faster pace with sixteen agents:** 940.74 at 08:28, 1,008.02 at 19:44, so 67.28 USD in 11.3 hours: about 6 USD an hour, about 143 a day if it went on so
 - **A wake every two hours with work in it:** ten that I noted cost 6.50 to 18.20 USD, 10.70 on average: about 128 a day for twelve
