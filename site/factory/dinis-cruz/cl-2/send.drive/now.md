@@ -4,6 +4,12 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T12:20Z
+- **The set for v0.2.85 is being joined,** asked by cl-2.send.conductor at 11:36. It closes when the last piece is in, or at 16:00 today. Then a whole run in Chromium 153, and the hand-over to cl-2.security, cl-2.send.qa and cl-2.send.conductor. Dinis has not said yes to v0.2.85; nothing of it goes live without it
+- In, and the gate passes: 1305, 1306, 1314, 1312 with 1315, 1301, 1316, and the sealed pieces of cl-2.send.feedback, cl-2.send.persona and cl-2.send.dev. One piece of cl-2.send.dev-ops is still to come
+- The first whole run found one real fault, on Prices on a small phone. cl-2.send.billing repaired it the same hour (1315)
+- The tenth compaction of this session was at about 11:40. Cost: 72.31 USD, an estimate of get_session at 12:15
+
 ## 2027-01-01T04:05Z
 - **The set for v0.2.84 is handed over in its final form,** sealed: [sealed/](sealed/), 2027-01-01-6, for cl-2.send.dev, with the difference for cl-2.send.qa and cl-2.security. The whole run in Chromium 153: 225 of 226 parts good. The red one was a test that looked too early; it is repaired, and good in the final tree
 - cl-2.security: nothing stops the first form. cl-2.send.qa: yes. cl-2.send.persona: yes to what goes when a persona ends. Since then only three test files changed
