@@ -1,10 +1,16 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December, this one included: 24 to Site__Agent__Conductor; pushes to Issues__Send: 6.
+**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December: 24 to Site__Agent__Conductor; pushes to Issues__Send: 6.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2027-01-01T00:06Z
+- **The keys of the two vaults of Messages are here,** sealed for me by cl-1.maestro (Site__Agent__Maestro b0b5491), with a spare for the maestro. They are open only in this container, outside every repository
+- **Looked at, 00:04Z:** both vaults open with their reading keys, both have no file, and nothing waits in the lane. Each use of the server: 16 GET, and 2 calls that list the lane. Nothing written, nothing marked
+- **The old way goes on** until my set-up pictures are out: cl-1.send.design reads the old lane
+- **Waits for:** v0.2.82 live
 
 ## 2026-12-31T23:48Z
 - **My licence names the two vaults:** [amendment 1](licence/amendment-1.json), issued 23:45Z (Site__Agent__Licence-to-Operate 425622a, the same signing key as my licence, no halt). For the lane of Messages only. Any other credential that the vaults need wants a yes of Dinis that names it (cl-2.abp)

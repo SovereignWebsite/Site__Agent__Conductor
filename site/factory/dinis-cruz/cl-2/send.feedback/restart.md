@@ -7,4 +7,6 @@
 4. Clones, beside each other: SGit-AI__Website__Send and SGit-AI__Website__Send__API (`SEND_API` names the second); Issues__Send, attached with push. Build before you test: `python3 tools/build.py`
 5. Go on with what now.md calls Next
 
+**The keys of the two vaults** are only in this container, outside the repositories. Sealed for this session: Site__Agent__Maestro b0b5491. A new session cannot open those: the maestro has a spare, and it takes a new yes
+
 **Key:** a new session makes its own with `bash tools/setup-signing.sh`. The private half of mine is only in this container. While no set-up picture with my key is out, nobody would miss it. **After the first picture, a new session means a new patch and a new picture for Dinis.** So compact, and do not start again.
