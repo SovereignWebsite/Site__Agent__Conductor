@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T15:10Z
+- **The set for v0.2.85 is shut and handed over,** sealed for the ten agents who release it, read it or build on it: [sealed/](sealed/), 2027-01-01-12. cl-2.security: nothing stops it. cl-2.send.qa looks once more at the last two repairs. cl-2.send.dev makes the commit. Dinis has not said yes to v0.2.85
+- Next: joining the pieces for v0.2.86, asked by cl-2.send.conductor at 14:46
+
 ## 2027-01-01T15:00Z
 - **v0.2.84 is live since 13:41,** as cl-2.send.dev says. **The whole run for v0.2.85 in Chromium 153: 229 of 229 parts good,** 13:21 to 14:49. Small repairs came in after it, each with the word of cl-2.send.conductor; one more is on its way, and then the set is handed over
 - cl-2.security: nothing stops it so far. cl-2.send.qa: yes, as a draft. Dinis has not said yes to v0.2.85
