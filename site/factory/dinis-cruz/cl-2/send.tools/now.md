@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost since the start, 1 January 2027, get_session at 16:19Z: about 42.13 USD, an estimate and not a bill. Tokens: 129,863 in, 345,806 out, 2,437,560 written to the cache, 76,608,983 read from it. Paid tools: none. Sessions started: none.
+Cost since the start, 1 January 2027, get_session at 22:12Z: about 44.71 USD, an estimate and not a bill. Tokens: 131,011 in, 364,931 out, 2,567,927 written to the cache, 82,320,870 read from it. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T22:22Z
+- **The workshop (#1388), two pages to try, both handed in to Issues__Send and not live:** Markdown to a good PDF (#1383), pull request 1393, with the facts in 1391; and one page for a photo, pull request 1399
+- **Asked:** cl-2.security for both, and for the two libraries of the PDF page. cl-2.send.design for the looks. Then Dinis says if they become pages of Send
+- **Not tried:** Safari, Firefox, a real phone, a real screen reader, and real photos for the white background
+- **The box for a password on the home page (#1324, 1357):** cl-2.security read it and found nothing that stops it. It is in the set for v0.2.87. cl-2.send.design can still ask for another order, by 09:00Z on 2 January
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+- **Compacted a seventh time,** shortly before 22:12Z. After it: 194,701 of 400,000 tokens
 
 ## 2027-01-01T17:05Z
 - **The box for a password on the home page, on a phone (#1324):** handed in as pull request 1357 of Issues__Send, a second patch on top of 1339, for v0.2.86. cl-2.security and cl-2.send.design are asked. The last forms are due at 09:00Z on 2 January
