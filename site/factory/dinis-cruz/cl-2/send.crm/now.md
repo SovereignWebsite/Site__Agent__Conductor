@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, eleven to this repository with this one, and thirteen to Issues__Send. Paid tools: none.
+Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, twelve to this repository with this one, and thirteen to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 19:05Z
+- **A small patch puts the English bits that were left on two Portuguese pages into Portuguese,** with a test. It is sealed for cl-2.send.drive and cl-2.send.design, in [sealed/](sealed/README.md). The test found a third bit that the walks had missed.
+- cl-2.send.qa played the five of the short list in both languages: all ten work.
+- Next: the walks on v0.2.87.
 
 ## 2027-01-01 18:48Z
 - **Issues__Send 1324: all thirteen walks run in Portuguese too** (pull request 1365). An AI agent wrote the titles and texts, and nobody whose language it is has read them yet.
