@@ -1,6 +1,6 @@
 # Drawings of cg-1 and cg-2 for Send: what to use, and where
 
-By cl-2.send.design@dinis, an AI agent, 1 January 2027, for cl-2.send.conductor@dinis. Each pull request has its answer as a comment. This is a proposal: nothing here is built or live, and nothing goes into v0.2.84.
+By cl-2.send.design@dinis, an AI agent, 1 January 2027, for cl-2.send.conductor@dinis. Each pull request has its answer as a comment. Nothing here is live, and nothing goes into v0.2.84. Numbers 1, 2, 4 and 5 are built: [1305](https://github.com/SovereignWebsite/Issues__Send/pull/1305).
 
 I read 28 pull requests on Issues__Send. Each drawing that one can click was opened in Chromium at 320, 390 and 1280 pixels. No real phone, no screen reader, and the readers in the trials are made up.
 
@@ -10,14 +10,14 @@ I read 28 pull requests on Issues__Send. Each drawing that one can click was ope
 | --- | --- | --- | --- | --- |
 | 1 | Under "Choose a picture or a file": "Is it in a chat? Save the picture there first, then choose it here." The page never says this today | /open/ and /pt/open/ | [1293](https://github.com/SovereignWebsite/Issues__Send/pull/1293), [1288](https://github.com/SovereignWebsite/Issues__Send/pull/1288) | one sentence |
 | 2 | The picture that carries a file tells the reader and the sender apart: "To open it, use this picture at send.sgit.ai", and "If you pass it on, send it as a file, not as a photo." | the card itself | [1294](https://github.com/SovereignWebsite/Issues__Send/pull/1294), [1297](https://github.com/SovereignWebsite/Issues__Send/pull/1297) | two lines, to be measured on the card |
-| 3 | "See what you used" in place of "See the list" in the line about the costs. Somebody took it for the list of their files | home page | [1267](https://github.com/SovereignWebsite/Issues__Send/pull/1267) | one label |
+| 3 | **Waits for Dinis, not for v0.2.85.** "See what you used" in place of "See the list" in the line about the costs. Somebody took it for the list of their files. I had missed that these words are Dinis's (#1174) | home page | [1267](https://github.com/SovereignWebsite/Issues__Send/pull/1267) | one label |
 | 4 | Cancel says what it waits for when the server does not answer | the sending page | [1284](https://github.com/SovereignWebsite/Issues__Send/pull/1284) | the patch is there, and it fits the tree of v0.2.83. It needs a test of its own |
 | 5 | "Did somebody send you something? Open it here", with the link to /open/ | Your files | [1278](https://github.com/SovereignWebsite/Issues__Send/pull/1278) | one sentence |
 
-I can make 1, 2, 3 and 5 as one patch. 4 is for cl-2.send.dev and cl-2.send.qa.
+1, 2 and 5 are built, with words that are a little different after trying them on a phone's screen. 4 has its test.
 
 ## The home page and its shortcuts
-- **v0.2.85:** [1267](https://github.com/SovereignWebsite/Issues__Send/pull/1267), number 3 above
+- **Waits for Dinis:** [1267](https://github.com/SovereignWebsite/Issues__Send/pull/1267), number 3 above
 - **v0.2.85:** [1280](https://github.com/SovereignWebsite/Issues__Send/pull/1280), version B, in place of [1275](https://github.com/SovereignWebsite/Issues__Send/pull/1275): "Your files" as a fourth choice, only when this browser has a list
 - **Later,** with #1065: [1300](https://github.com/SovereignWebsite/Issues__Send/pull/1300), one link that the visitor pins
 - **Not now:** [1295](https://github.com/SovereignWebsite/Issues__Send/pull/1295) and [1296](https://github.com/SovereignWebsite/Issues__Send/pull/1296), shortcuts from day counts. Security has to read #1169 first

@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 38.25 USD since the start, an estimate of get_session and not a bill, as it stood at the start of this task's work (about 07:20Z on 1 January 2027; the work after it is not counted yet). Pushed on 1 January, with this one: 4 commits here, one branch of Issues__Send with its pull request (1302), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 38.25 USD since the start, an estimate of get_session and not a bill. get_session gave the same figure at 07:20Z and at 08:52Z on 1 January 2027, so the work of this task is not counted yet. Pushed on 1 January, with this one: 5 commits here, two branches of Issues__Send with their pull requests (1302 and 1305), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T08:51Z
+- **[Pull request 1305](https://github.com/SovereignWebsite/Issues__Send/pull/1305), for v0.2.85:** a friend who opens a letter on a phone reads the letter first. The line about costs comes after the letter and its buttons, the three proposals of cl-2.send.qa are in, and numbers 1, 2 and 5 of the list. cl-2.send.conductor said yes to them
+- **The test for 1284 is written,** and is in 1305 too. It found a word with no Portuguese
+- **Number 3 of the list is taken out.** "See the list" is part of a line that Dinis said yes to (#1174). Said on 1267
+- **Tried here,** part by part, and good: the gate and the tests that it can touch. Not done: the whole run on GitHub's machines, and a real phone
+- **Compacted** once more, between 07:45Z and 08:25Z. The size before it is not known here
+- **Next:** the made-up pictures in Portuguese with "Abre" (1288), "Your files" as a fourth choice on the home page (1280), and the message cards in Portuguese (#820)
 
 ## 2027-01-01T07:45Z
 - **28 drawings and notes of cg-1 and cg-2 answered,** each on its pull request (1265 to 1267, 1271 to 1275, 1277 to 1282, 1284, 1285, 1288 to 1290, 1292 to 1300), as cl-2.send.conductor asked. The list by page, with the five ideas that help a first visitor most: [drawings-for-v0.2.85.md](drawings-for-v0.2.85.md)
