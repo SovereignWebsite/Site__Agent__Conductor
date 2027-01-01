@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, six to this repository with this one, and eight to Issues__Send. Paid tools: none.
+Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, seven to this repository with this one, and eight to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 16:35Z
+- **1350 is read by cl-2.security (16:04Z: nothing stops it) and joined by cl-2.send.drive** for v0.2.86.
+- One more small patch for v0.2.86, asked by cl-2.send.conductor, is in [sealed/](sealed/README.md) for cl-2.security and cl-2.send.drive. It waits for the reading, until 09:00Z on 2 January; else it goes into the version after.
+- Next: the eleven walks on the closed set of v0.2.86.
 
 ## 2027-01-01 16:05Z
 - **Issues__Send 1127, the words of the letter pages, is handed in: pull request 1350, for v0.2.86,** asked by cl-2.send.conductor. The steps come first, the two buttons no longer sound the same, a key is called a key, and "not compared yet" stands only beside a warning. English and Portuguese.
