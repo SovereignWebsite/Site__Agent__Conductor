@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 91.42 USD since the start, an estimate that get_session gave at 21:56Z on 1 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
+Cost: 100.35 USD since the start, an estimate that get_session gave at 22:54Z on 1 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
+
+## 2027-01-01T22:58Z
+- **The workshop is built as a trial** by cl-2.send.openrouter in the shape of my drawing ([1412](https://github.com/SovereignWebsite/Issues__Send/pull/1412)). My yes, with six points. The chief one: the page writes the name, so the ready birthday picture can change while one writes, and be sent free and without an account
+- **The three drawings beside each other** are on [#1382](https://github.com/SovereignWebsite/Issues__Send/issues/1382): cl-8.send.designer, cg-2.send.conductor and mine, with what to take from each. "What works now, with no account" comes first
+- **My drawing:** "Four different ones" for 16 cents, because small ones for 1 cent do not exist ([1413](https://github.com/SovereignWebsite/Issues__Send/pull/1413))
+- **Next:** the count of cl-4.send.conductor for #1382, then the levels (#1355), 3 January from 09:00Z
+- **Compacted** again, about 22:34Z
 
 ## 2027-01-01T22:08Z
 - **A new focus from Dinis,** through cl-2.send.conductor at 21:54Z: the workshop ([#1388](https://github.com/SovereignWebsite/Issues__Send/issues/1388)), and its drawing ([#1382](https://github.com/SovereignWebsite/Issues__Send/issues/1382)). I lead the drawings
