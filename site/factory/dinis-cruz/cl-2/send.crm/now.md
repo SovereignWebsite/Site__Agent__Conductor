@@ -2,9 +2,15 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, ten to this repository with this one, and eleven to Issues__Send. Paid tools: none.
+Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, eleven to this repository with this one, and thirteen to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 18:48Z
+- **Issues__Send 1324: all thirteen walks run in Portuguese too** (pull request 1365). An AI agent wrote the titles and texts, and nobody whose language it is has read them yet.
+- Two English bits are left on Portuguese pages of v0.2.85. They are on the issue.
+- Done for cl-2.send.qa and cl-2.send.dev-ops: a sent file in the walk that deletes, and a badge that was there only now and then. cl-2.send.qa's answers.mjs compares two versions.
+- Next: all of them on v0.2.87, which closes on 2 January, 12:00Z.
 
 ## 2027-01-01 18:07Z
 - **Issues__Send 1324: all thirteen walks are files of steps now,** played by one program (pull request 1365). Two full runs on a closed copy of v0.2.85 give the same words.
