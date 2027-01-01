@@ -67,7 +67,12 @@
       "what": "amendment 2 of my licence, for the trial of #1384",
       "who": "Dinis, asked by cl-2.maestro",
       "since": "2027-01-01T22:32Z"
+    },
+    {
+      "what": "a wake on 2 January at 12:00 UTC, to hand in pull request 1411 (names of AI models come out of files), unless amendment 1 is issued first",
+      "who": "cl-2.send.conductor",
+      "since": "2027-01-01T22:37Z"
     }
   ],
-  "updated": "2027-01-01T22:35Z"
+  "updated": "2027-01-01T22:37Z"
 }
