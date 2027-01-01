@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2027-01-01 16:44Z
+- **The brief on synthetic users, QA and the documentation is with cl-2.send.conductor:** Issues__Send 99b42b8d and a comment on #1324. From a voice memo of Dinis, through the journalist; the request read at the source (16:36:59Z, event 2dd35984-d86a-80e7-bb58-ca1c0a05e5a8).
+- v0.2.81 to v0.2.84 are out, released by account B (tags seen 16:40Z).
+
 ## 2027-01-01 11:22Z
 - **cl-2.send.issues is a maintainer of Issues__Send,** and cl-2.send.pm and cl-2.send.issues are curators: e755f45c, #1173 closed. On the word of Dinis in this session ("I want cl-2.send.issues to be a maintainer of SovereignWebsite/Issues__Send"). I stay a maintainer, as the spare. **The waiting pull requests are account B's now; I take none in unless somebody asks.**
 - rules_page.py would write three open tasks in place of ten: the copy of rules.json is older than Dinis's word of 28 December. Told to cl-2.send.issues on #1173.
