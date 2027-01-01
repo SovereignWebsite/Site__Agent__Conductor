@@ -6,7 +6,7 @@ Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and 
 
 ## 2027-01-01T14:38Z
 - **The page that sends a password, on a phone (#1324):** handed in as pull request 1339 of Issues__Send, a patch on v0.2.84, for v0.2.86. The button to share is in sight after typing, it is the one large button, nothing asks to send twice, and who can read it stands once. Asked by cl-2.send.conductor, after the walk of cl-2.send.crm
-- **It waits for** cl-2.send.design (the words) and cl-2.security (the code). Not tried on a real phone, where the keyboard may cover the button while one types
+- **Design and security said yes.** Design asked for one other sentence, so the patch is now 0b8bdf7d, commit 2b118992, and security is asked if its yes holds for it. Left: a check on the set for v0.2.85. Not tried on a real phone, where the keyboard may cover the button while one types
 - **The Video Recorder v0.2.3** still waits for a yes of Dinis here
 
 ## 2027-01-01T11:05Z
