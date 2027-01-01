@@ -27,6 +27,7 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **Since 14:40 UTC, for v0.2.85:** 1315, 1316. **For v0.2.86:** 1339. **For a later version:** 1333
 - **Since 14:40 UTC, the walks of #1324 and what follows from them:** 1325, 1328, 1332, 1337, 1340
 - **Since 14:40 UTC, drawings, trials and reviews:** 1318 to 1322, 1327, 1329, 1330, 1334 to 1336
+- **Numbers, since 16:56 UTC:** the large set that these lines call v0.2.86 is v0.2.87 now
 - **For v0.2.86, after cl-2.security had read them:** 1345 ("Do it with your agent"), 1346 (What you sent), 1347 (one corner and one menu), 1350 (the letter pages)
 - **Also:** 1353 (a review of the drawing of 1344)
 - **Since 16:20 UTC:** 1341 (a briefing locked for one person: the walk, a test and one line of words), 1348 (takes one point out of 1333 again), and drawings, trials and reviews: 1342, 1343, 1344, 1351, 1352

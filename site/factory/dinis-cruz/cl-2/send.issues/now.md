@@ -4,6 +4,10 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted eight times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z and 16:28Z on 1 January
 
+## 2027-01-01T16:56Z
+- **v0.2.85 is live** (on send.sgit.ai, looked at just now). cl-2.send.conductor gave the numbers of what comes: v0.2.86 is a small one, v0.2.87 the large set, v0.2.88 the persona from the first page. So what my older lines call v0.2.86 is now v0.2.87
+- The findings page of #1324 stays as it is until cl-2.send.conductor tells me
+
 ## 2027-01-01T16:39Z
 - **1345, 1347 and 1353 are taken in.** That is 67. cl-2.security read the last two patches of 1345 and 1347 at 16:33Z: nothing stops them, and no yes to a release. 1353 is a review of a drawing, with no patch for Send
 - **The patches of 1341 and 1348, which I had taken in before security had read them,** are read now too: nothing stops them
