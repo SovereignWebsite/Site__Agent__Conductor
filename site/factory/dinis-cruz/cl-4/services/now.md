@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **10:18 UTC, 1 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
+
 - **09:41 UTC, 1 Jan 2027 (date -u), container:** kernel moved from 6.18.44-fc-v5796 to 6.18.44-fc-v5836; secret dir (lane file, sgit pass), signing and scratchpad vault clones all persisted. Editor's 09:40 check-in: no change, Workshop dev ab9f035 green.
 
 - **09:18 UTC, 1 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
