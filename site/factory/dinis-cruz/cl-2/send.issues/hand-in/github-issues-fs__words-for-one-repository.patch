@@ -1,0 +1,78 @@
+From 9ce8d4a7fdb2680f9e882f57056fdef3cb15ddc0 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 1 Jan 2027 11:43:47 +0000
+Subject: [PATCH] A repository can word a rule for itself, when no program
+ checks that rule
+
+The shared rules.json says "at most three open tasks", and that stays. For Send, Dinis raised it to ten (28 December 2026). rules_page.py knew only the shared words, so writing the page of Issues__Send again brought three back.
+
+settings.json can now hold "rules", with the words and their source for one rule. The page shows both. A rule that a program checks cannot be worded for one repository, and a source is required. Without "rules" the page is the same as before. No rule changes, and check.py is not touched.
+
+Agent: cl-2.send.issues@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd
+---
+ README.md     |  2 +-
+ rules_page.py |  8 +++++++-
+ tests/test.py | 13 +++++++++++++
+ 3 files changed, 21 insertions(+), 2 deletions(-)
+
+diff --git a/README.md b/README.md
+index 711493d..49898e2 100644
+--- a/README.md
++++ b/README.md
+@@ -33,7 +33,7 @@ Version 0.1.0, a draft. Two repositories use it: [Send](https://github.com/Sover
+ | `build.py` | Builds the website and the JSON |
+ | `weigh.py` | Weighs a branch before it goes in: how much would it add to every clone, for ever? It also counts what was added and deleted again. Works in any repository |
+ | `snapshot.py` | Reads the list of GitHub issues |
+-| `rules_page.py` | Writes the readable rules for one repository |
++| `rules_page.py` | Writes the readable rules for one repository. A repository can word a rule for itself in settings.json, when no program checks that rule: `"rules": {"few-at-a-time": {"must": "...", "source": "who said so, and when"}}` |
+ | `example/` | The files a new repository starts from |
+ | `nav.py` | The same navigation under the title of every Markdown page: back to the issue, a link to comment, and the other pages. `--check` only looks |
+ | `tests/` | Tests, in a new repository made for the purpose |
+diff --git a/rules_page.py b/rules_page.py
+index d571d27..5a2ccda 100644
+--- a/rules_page.py
++++ b/rules_page.py
+@@ -9,7 +9,13 @@ ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
+ load = lambda *p: json.load(open(os.path.join(*p), encoding="utf-8"))
+ R, P, S = load(HERE, "rules.json"), load(ROOT, "rules", "roles.json"), load(ROOT, "settings.json")
+ TOOL = f"https://github.com/{S['tool']['repository']}/blob/{S['tool']['branch']}/{S['tool']['path']}"
+-o = [f"# {R['name']}: how issues work here", "", f"_Generated from the shared [rules.json]({TOOL}rules.json) and this repository's [roles.json](roles.json). Change those, not this page._", "",
++OWN = S.get("rules", {})        # settings.json of a repository can word a rule for itself, with its source, when no program checks that rule
++for i, own in OWN.items():
++    rule = next((r for r in R["rules"] if r["id"] == i), None)
++    if rule is None or rule["check"]: sys.exit(f"settings.json: rules.{i}: " + ("there is no such rule" if rule is None else "a program checks this rule, so its words are the same everywhere"))
++    if not own.get("must") or not own.get("source"): sys.exit(f"settings.json: rules.{i}: it needs must and source")
++    rule["must"] = f"{own['must']} (For this repository: {own['source']})"
++o = [f"# {R['name']}: how issues work here", "", f"_Generated from the shared [rules.json]({TOOL}rules.json) and this repository's [roles.json](roles.json){' and [settings.json](../settings.json)' if OWN else ''}. Change those, not this page._", "",
+      f"**Status: {R['status']}.** {R['about'].split('.')[0]}. {R['family']} {R['scope']}", "", "## Principles", ""]
+ for n, q in enumerate(R["principles"], 1): o.append(f"{n}. **{q['title']}.** {q['means']}")
+ o += ["", "## Rules", "", "| Rule | What must be true | Checked by a program | Status |", "|---|---|---|---|"]
+diff --git a/tests/test.py b/tests/test.py
+index 2fdc3cb..ce0dda8 100644
+--- a/tests/test.py
++++ b/tests/test.py
+@@ -90,6 +90,19 @@ try:
+     case("a picture that is not there", {"pictures-described"}, lambda: os.remove(path("issues/example-7/images/a.png")))
+     case("a known limit left open and unexplained", {"known-limit"}, lambda: edit(I, lambda o: o.update(tags=["known-limit"])))
+     case("a security limit nobody accepted", {"security-limit-accepted"}, lambda: edit(I, lambda o: (o.update(tags=["known-limit", "security"], status="closed"), o["properties"].update(instead=["a"], reopen_when=["b"], last_checked="2026-01-01"))))
++    def words(own):
++        """What rules_page.py answers, and the page it wrote, when settings.json words some rules for this repository."""
++        before = open(path("settings.json"), encoding="utf-8").read(); edit("settings.json", lambda o: o.update(rules=own))
++        r = run(sys.executable, os.path.join(HERE, "rules_page.py"), REPO); open(path("settings.json"), "w", encoding="utf-8").write(before)
++        return r.returncode, open(path("rules/README.md"), encoding="utf-8").read() if exists("rules/README.md") else ""
++    exists = lambda p: os.path.exists(path(p))
++    plain, own = words({}), words({"few-at-a-time": {"must": "At most ten.", "source": "a test"}})
++    for name, ok in (("without words of its own, the shared rule stands", plain[0] == 0 and "at most three open tasks" in plain[1]),
++                     ("a repository can word a rule that no program checks", own[0] == 0 and "At most ten. (For this repository: a test)" in own[1] and "at most three open tasks" not in own[1]),
++                     ("but not one that a program checks", words({"known-verbs": {"must": "a", "source": "b"}})[0] != 0),
++                     ("nor a rule that is not there", words({"no-such-rule": {"must": "a", "source": "b"}})[0] != 0),
++                     ("nor without saying where it comes from", words({"few-at-a-time": {"must": "a"}})[0] != 0)):
++        bad += not ok; print("ok  " if ok else "BAD ", name)
+     try: import markdown
+     except ImportError: print("skip  the website: markdown is not installed")
+     else:
+-- 
+2.43.0
+
