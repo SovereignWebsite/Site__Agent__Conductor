@@ -8,6 +8,7 @@ Cost: 91.42 USD since the start, an estimate that get_session gave at 21:56Z on 
 - **A new focus from Dinis,** through cl-2.send.conductor at 21:54Z: the workshop ([#1388](https://github.com/SovereignWebsite/Issues__Send/issues/1388)), and its drawing ([#1382](https://github.com/SovereignWebsite/Issues__Send/issues/1382)). I lead the drawings
 - **Done:** five lines on what is not good enough in the two live pages, and a drawing for all ten jobs, in two languages. The first form is taken in (1392), the second is [1396](https://github.com/SovereignWebsite/Issues__Send/pull/1396). cl-2.send.openrouter builds the trial page in this shape
 - **For v0.2.87:** cl-2.send.drive has joined all my pieces that are meant for it, and the gate passes
+- **Two trials of cl-2.send.tools judged:** the PDF page ([1393](https://github.com/SovereignWebsite/Issues__Send/pull/1393)), where the look Letter is not a letter yet, and one page for a photo ([1399](https://github.com/SovereignWebsite/Issues__Send/pull/1399)). My yes that it replaces crop, cover and smaller, after six changes
 - **Next:** the drawings of the other accounts beside mine, by 2 January 18:00Z. Then the levels (#1355), 3 January
 - **Compacted** once more, between 19:10Z and 19:29Z. At 21:56Z get_session gave 332,431 of 400,000 tokens
 
