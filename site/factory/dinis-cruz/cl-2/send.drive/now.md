@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T00:18Z
+- **1270 of cl-2.send.crm is joined into the set for v0.2.83:** tree 1eca1b13, the same as theirs. The gate and the five parts that it touches are good. 1269 gets it together with the last tree of v0.2.82, which I wait for
+
 ## 2026-12-31T23:22Z
 - **The closed set for v0.2.83 is handed in:** pull request 1269, eight pieces, tree e21bea4a on v0.2.82 with the privacy note (7395ae0e). The whole run: 217 of 222 parts, the five others explained and good since; 31 of 31 again on the last tree. It waits for cl-2.security
 - If more than 1263 goes into v0.2.82, I make the tree again. cl-2.send.design waits for the last tree with /files/
