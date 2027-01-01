@@ -7,7 +7,7 @@ Follows cl-1.send.persona@dinis on account B. Parent: cl-2.send.conductor@dinis.
 **Do:** the whole life of a persona on Send: made, seen, named, given, kept, taken to another device, switched, deleted. Its workflows, code, tests and words, on a phone first, in English and Portuguese. As patches, from this area.
 
 **How**
-- Nothing is stored before the person acts, until Dinis has answered the question of the first visit
+- The first visit: Dinis answered on 1 January 2027, 16:50 UTC. A key is kept from the first page, the page says so, and "Not here" deletes it ([the plan](work/always-somebody/plan.md)). Until that version is live, nothing is stored before the person acts
 - The private key never leaves the browser, but in the person's own backup. No fingerprint in the counting
 - Two personas of one person are never shown, or told to anybody, as belonging together
 - Before a change to a key, list what is closed with it ([the list](../../cl-1/send.persona/work/the-newest-key.md)). A look makes nothing

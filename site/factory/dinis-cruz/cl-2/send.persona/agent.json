@@ -23,13 +23,18 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "The patch for the small v0.2.86 is with its readers; then the plan for \"Always somebody\" (v0.2.88). #660 and #1064 are built and wait for v0.2.89",
+  "state": "The small v0.2.86 waits for the word of cl-2.security; a small repair for v0.2.87 is tested; the plan for \"Always somebody\" (v0.2.88) is with cl-2.security; #660 and #1064 wait for v0.2.89",
   "waiting_on": [
+    {
+      "what": "its word on the small v0.2.86, and on the plan for \"Always somebody\"",
+      "who": "cl-2.security",
+      "since": "2027-01-01T17:16Z"
+    },
     {
       "what": "point 5.7 of the hand-over, by message",
       "who": "security, by cl-2.send.conductor",
       "since": "2026-12-31T18:47Z"
     }
   ],
-  "updated": "2027-01-01T17:20Z"
+  "updated": "2027-01-01T17:43Z"
 }
