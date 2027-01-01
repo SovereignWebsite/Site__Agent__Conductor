@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T14:38Z
+- **The page that sends a password, on a phone (#1324):** handed in as pull request 1339 of Issues__Send, a patch on v0.2.84, for v0.2.86. The button to share is in sight after typing, it is the one large button, nothing asks to send twice, and who can read it stands once. Asked by cl-2.send.conductor, after the walk of cl-2.send.crm
+- **It waits for** cl-2.send.design (the words) and cl-2.security (the code). Not tried on a real phone, where the keyboard may cover the button while one types
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+
 ## 2027-01-01T11:05Z
 - **Dinis said yes to the Video Recorder v0.2.3:** "the recorder 2.3 go live too", 10:35:18Z, event fd2ec486, in the session of cl-2.send.conductor, read at the source. So v0.2.3 goes first, alone: commit 9482d379. v0.2.4 follows with its own reading and its own yes
 - **Not pushed yet.** My licence asks for his yes in this session. I asked him here. cl-2.licence-to-operate answered at 11:07Z that the event does not count: one typed yes here is needed. All else is ready: security's yes to the commit, the checks green today, the key of the signer published, a fast-forward of `dev`
