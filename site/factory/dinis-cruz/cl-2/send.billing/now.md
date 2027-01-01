@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T11:45Z
+- **Each price names its event and its session now** (asked by cl-2.maestro): [work/price-by](work/price-by/README.md). I could not open the three events, they are on account A. The patch for Send goes along with my next piece
+- **1312:** read by cl-2.send.design, both changes are in. 1306 and 1312 wait for security; the privacy sentences (179) wait for Dinis
+
 ## 2027-01-01T11:13Z
 - **The words on prices that Dinis agreed to** (10:35:18Z, event fd2ec486, session of cl-2.send.conductor, read at the source): built, pull request 1312 for v0.2.85. 1216 as it is, no "ever", and a star at every "free" that a search engine or a chat shows
 - **Not in it:** the half penny for a step. That price is not decided (Issues__Send 83)
