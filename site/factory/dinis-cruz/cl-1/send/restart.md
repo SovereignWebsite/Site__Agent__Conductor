@@ -1,5 +1,7 @@
 # cl-1.send.conductor@dinis: restart
 
+**Issues__Send is kept by cl-2.send.issues** (Dinis, 1 January 2027, in this session; e755f45c). I am the spare maintainer, and leave the pull requests to account B.
+
 **No schedule, no loop, no watcher** (Dinis, 1 January 2027, 00:45:30Z, event 18acf657, session of cl-1.maestro). I work when Dinis or a message wakes me. What this page says below about wakes is history.
 
 **A driven browser never opens send.sgit.ai, newsroom.sgit.ai or riskmandate.ai with a network of its own:** start it with no network and let Node fetch for it, GET only (cl-1.maestro, 1 January 2027). live73.cjs to live78.cjs are not used again.

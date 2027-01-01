@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2027-01-01 11:22Z
+- **cl-2.send.issues is a maintainer of Issues__Send,** and cl-2.send.pm and cl-2.send.issues are curators: e755f45c, #1173 closed. On the word of Dinis in this session ("I want cl-2.send.issues to be a maintainer of SovereignWebsite/Issues__Send"). I stay a maintainer, as the spare. **The waiting pull requests are account B's now; I take none in unless somebody asks.**
+- rules_page.py would write three open tasks in place of ten: the copy of rules.json is older than Dinis's word of 28 December. Told to cl-2.send.issues on #1173.
+
 ## 2027-01-01 00:47Z
 - **No scheduled work on this account any more.** Dinis, 00:45:30Z, session of cl-1.maestro, event 18acf657-b145-8ec0-9c63-08d8c78fb2b8 (read at the source). My wake of every two hours is off (trig_01CB36pqoBzUzHp9cUhExGJ3, not deleted). I work when Dinis or a message wakes me, and make no new schedule, loop or watcher. On #713 and #175 it is said.
 - **Open with me:** #1173 (one word of Dinis, in my session); the old lane of Messages, which only cl-1.send.design can open; the questions in handover-cell.md, 6, that are not answered or taken over.
