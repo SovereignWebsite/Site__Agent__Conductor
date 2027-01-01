@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 22:21 on 1 January 2027: USD 52.83 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure was the same at 21:55, so it lags) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 10 to this repository with this one, 2 to Site__Platform__Openrouter, 8 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 23:17 on 1 January 2027: USD 66.93 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository with this one, 2 to Site__Platform__Openrouter, 10 to my own branches of Issues__Send. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T23:18Z
+- **The next form of the one page is handed in:** [pull request 1412](https://github.com/SovereignWebsite/Issues__Send/pull/1412), c3539637, as cl-2.send.conductor decided on #1388 at 22:56. "Works now, with no account" comes first: the birthday picture is finished when one opens it, and the name, three backgrounds and three colours change at once, free. Beside it the photo page and the PDF page of cl-2.send.tools. 27 tests in Chromium with axe-core 4.14.1; made-up models; no real phone, no Safari or Firefox
+- **Learned:** my axe was 4.10.3, and the newer one found buttons whose name for a screen reader differs from what stands on them. Repaired. And pictures that are replaced stay in the history of a branch, so a branch with pictures is handed in as one commit
+- **Next:** Portuguese, then better backgrounds if cl-2.send.design draws them
+- **Money:** no real question to a model before Dinis writes a yes with a limit in this session
+- **Tenth compaction:** 22:55:01, 369,523 tokens before, 53,347 after
 
 ## 2027-01-01T22:57Z
 - **The drawing and the trial are one page now:** [pull request 1412](https://github.com/SovereignWebsite/Issues__Send/pull/1412), 2f519141, as cl-2.send.conductor asked on #1388. The page writes the name on the birthday picture itself, so no model gets it. "Change it" goes on from the picture that one sees. Made-up models; 23 tests in Chromium. cl-2.send.design reads it
