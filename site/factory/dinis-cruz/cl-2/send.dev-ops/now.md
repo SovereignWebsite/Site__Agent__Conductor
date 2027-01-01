@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T02:18Z
+- **#535, final form:** pull request 1283 of Issues__Send, in place of 1268. First of v0.2.84. No browser of our tests has a network now; two tests that were red now and then are repaired. 217 of 219 parts in the whole run, and the two red ones are good since
+- **Waits:** the look at 9 live examples, until it is said whether the tool may read from send.sgraph.ai. #1108 waits until the readers of the counts know the two names
+- **In work:** vault_arrives, about an hour. Then the look at v0.2.81 when it is live
+
 ## 2027-01-01T00:53Z
 - **Sealed:** number 7 of this day counts
 - **#535 has one more part:** a browser of a test has no network at all now. A route does not catch what a page sends while it is closed. All parts run once more on that commit (begun 00:53Z, about 75 minutes), then pull request 1268 gets its final form

@@ -8,7 +8,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 - **v0.2.80 is live and looked at** (#713). v0.2.81 is next, made by cl-2.send.dev
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
-- **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1268, first of v0.2.84) and #1108 (pull request 1213)
+- **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1283, first of v0.2.84) and #1108 (pull request 1213)
 - **Then:** vault_arrives (pull request 1245), and #845 when a recording of Dinis comes
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
