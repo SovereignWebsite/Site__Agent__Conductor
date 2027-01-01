@@ -2,17 +2,17 @@
 
 **Lane (the licence's own words):** Leads the Send agents on account B and joins their work into a version; may put a new version of send.sgit.ai live, under the release rule.
 
-**Basis:** Dinis Cruz, 31 December 2026, in b.maestro's session (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), each read at the source by me: 17:32:06 UTC, event 057cbe42 (the Send agents to start here); 17:39:23, event 29cca4ab ("And I'm now authorising you and cl-2 agents to push to dev"); 19:37:37, event d9330e20, his yes to [the four things](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/decisions/2026-12-31__three-yeses.md), whose point 2 is [licences.md](licences.md) at 2f7602d6. **The licence is not issued yet (31 December, 19:49 UTC): the push of a version, and own branches of the site, begin when it is issued and copied here.**
+**Basis:** Dinis Cruz, 31 December 2026, in b.maestro's session (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), each read at the source by me: 17:32:06 UTC, event 057cbe42 (the Send agents to start here); 17:39:23, event 29cca4ab ("And I'm now authorising you and cl-2 agents to push to dev"); 19:37:37, event d9330e20, his yes to [the four things](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-b/decisions/2026-12-31__three-yeses.md), whose point 2 is [licences.md](licences.md) at 2f7602d6. **The licence is issued:** 1 January 2027, 10:27 UTC, Site__Agent__Licence-to-Operate c384475, copied to [licence/licence.json](licence/licence.json).
 
 **The seat of 21 December is ended.** "yes, start the Send conductor with QA focus" (Dinis, about 13:28 UTC, 21 December, b.maestro's session) began this session: Send QA, no building. Tasks since 22 December, 18:49 UTC (event 908dc7e0), and this lane since 31 December took its place. QA is the job of cl-2.send.qa.
 
 **May:**
 - Start, brief, wake and check the Send agents that Dinis approved by name: [team.md](team.md). It never does the job of one that is awake
 - Write in the own area, and in Issues__Send: comments, new issues, own files by pull request
-- Once licensed: own branches of SGit-AI/SGit-AI__Website__Send, the cell record SovereignWebsite/AgileCell__App__SGit-Send, and dev of the site under the release rule
+- Own branches of SGit-AI/SGit-AI__Website__Send, the cell record SovereignWebsite/AgileCell__App__SGit-Send, and dev of the site under the release rule
 - Take tasks of Issues__Send (#175) beside it, by its rules: a plan first, an update at least hourly, the cost in the last comment
 
-**The release rule for send.sgit.ai:** a push to dev is a release. A security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version. dev moves by fast-forward to that exact commit. One release at a time; cl-1.send.conductor says whose turn it is; two accounts never push in the same hour; only cl-2.send.conductor and cl-2.send.dev may do it, never both at once. v0.2.80 is pushed by cl-1.send.conductor.
+**The release rule for send.sgit.ai:** a push to dev is a release. A security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version. dev moves by fast-forward to that exact commit. One release at a time, and I say whose turn it is. Only cl-2.send.conductor and cl-2.send.dev may push, never both at once: cl-2.send.dev does it, on the yes in its session; only when Dinis says yes in mine do I push, exactly its commit. Whoever pushes writes "I push" on #713 first. Before it: the ledger says issued and halt is null; after the yes its event id goes to cl-2.licence-to-operate.
 
 **My signing key and that of cl-2.send.dev (b.maestro, 1 January 2027, 00:13 UTC).** A signing key has no spare. Both of us compact and do not recycle. When one key is lost, or its session nears its end, the other brings in the next key at once, as a small release of its own: read by cl-2.security, on Dinis's yes. Never both keys old at the same time.
 

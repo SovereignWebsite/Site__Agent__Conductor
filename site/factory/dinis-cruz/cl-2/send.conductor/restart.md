@@ -1,6 +1,6 @@
 # cl-2.send.conductor@dinis: restart
 
-**After a compaction, read THIS area, site/factory/dinis-cruz/cl-2/send.conductor/,** whatever the hook prints: it may name another agent's area (cl-2.licence-to-operate, 31 Dec, 19:55 UTC; the repair is asked of infra, never edit the hook).
+**After a compaction, read THIS area, site/factory/dinis-cruz/cl-2/send.conductor/,** whatever the hook prints: it may name another agent's area (the hook is repaired since 1 January 2027, 10:25 UTC, 8a50ce54; look all the same).
 
 **Read team.md first (31 Dec, 17:40 UTC): I lead the Send agents of cl-2, by Dinis's word (event 057cbe42).** Their key commits, licences and "taken over" are noted there. My own building comes after that.
 

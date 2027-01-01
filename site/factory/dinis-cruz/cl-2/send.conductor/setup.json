@@ -37,7 +37,7 @@
   "cell": {
     "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
     "access": "read (clone) until the keeper gives a seat",
-    "checked": "2026-12-21T13:31Z, read only since; writes begin with the licence"
+    "checked": "2026-12-21T13:31Z, read only since; the licence is issued 2027-01-01T10:27Z"
   },
   "working_repositories": [
     {
@@ -49,7 +49,7 @@
     {
       "repo": "SGit-AI/SGit-AI__Website__Send",
       "branch": "dev under the release rule, own branches",
-      "access": "read (public clone) until the licence is issued",
+      "access": "push: own branches, and dev under the release rule (licence of 2027-01-01)",
       "checked": "2026-12-31T19:33Z"
     }
   ],
@@ -104,10 +104,11 @@
     "note": "A session key: it ends with this session."
   },
   "licence": {
-    "state": "asked, not issued",
-    "issuer": "cl-2.licence-to-operate@dinis",
-    "draft": "Site__Agent__Licence-to-Operate 009d91a (sha256 e6419580...)",
-    "will_stand_in": "site/factory/dinis-cruz/cl-2/send.conductor/licence/licence.json"
+    "file": "licence/licence.json",
+    "state": "issued",
+    "issued_at": "2027-01-01T10:27Z",
+    "source": "SovereignWebsite/Site__Agent__Licence-to-Operate c384475",
+    "before_a_critical_action": "read ledger.json there: issued, and halt is null"
   },
   "recycle": {
     "mode": "compact, do not recycle",
