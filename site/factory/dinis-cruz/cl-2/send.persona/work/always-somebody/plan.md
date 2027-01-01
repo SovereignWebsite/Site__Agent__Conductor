@@ -1,6 +1,6 @@
 # Always somebody: the plan, as decided
 
-By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **A first form is built, and its own eight tests pass in Chromium. The older tests run on it.** How the line looks [on a wide window](line.png) (with the words of before), and [on a phone](phone.png). What came before: [the first plan](plan-before-the-decision.md).
+By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **It is built, and its own ten tests pass in Chromium. The older tests around it pass too.** It waits for v0.2.87, which it stands on, and for the reading by security. How it looks [on a phone, in English and Portuguese](phone.png): the home page, another page, and where "Keep a copy" leads. The picture [of a wide window](line.png) still has the words of before. What came before: [the first plan](plan-before-the-decision.md).
 
 **In short:** whoever opens a page of Send has a persona from that first page on. It is called "Persona FB27" until they give it a name. Its key is kept in this browser, the page says so in sight, and "Not here" deletes it.
 
@@ -8,6 +8,8 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security t
 
 1. About 16:42 UTC, as cl-2.send.conductor wrote it on #1064: "Always somebody: as in the article." The article is [You always have a persona](https://newsroom.sgit.ai/articles/you-always-have-a-persona.html)
 2. 16:50 UTC, on the first page view, read in the record of the conductor's session: "So let's go live with this, and then we'll get more official guidance later on, right? So, and then we'll just make it clear to the user, right, that this is what we did [...] Yeah, the site keeps a key that never leaves the browser. Yes, I agree, we should do that."
+
+3. 19:58 UTC, in b.maestro's session, as cl-2.send.conductor passed it on: a key that is kept only in a browser can be lost, and the way not to have that risk is a place such as one's own Google Drive or a vault. So the line says it, and "Keep a copy" stands in it
 
 **One place where the two differ:** the article lets the persona begin in the tab, and keeps it in the browser at the first thing that one does. The second decision keeps it from the first page. This plan follows the second, as the conductor wrote it on #1064. So there is one persona for the whole browser, and a new tab is still you.
 
@@ -17,7 +19,8 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security t
 |---|---|
 | **The first page,** loaded and quiet | The browser makes the two pairs of keys and the card, and keeps them where a kept key is today. One at a time: ten tabs make one persona |
 | **Its name** | "Persona" and four characters from its key, such as "Persona FB27". The same in every language |
-| **The line,** at the lower edge, on each page until it is closed | "You are Persona FB27. A key was made for you, and is kept in this browser." Then "Choose a name" and "Not here" |
+| **The line,** at the lower edge, on each page until it is closed | "You are Persona FB27. A key was made for you. It stays only in this browser, and can be lost. Keep a copy". Then "Choose a name" and "Not here" |
+| **"Keep a copy"** | Leads to "Where this is kept" on the page of the persona. Both ways stand there: as a file, with its warning, and in one's own Google Drive. A persona cannot be kept in a vault yet, so none is named. Once there is a copy, the line goes |
 | **On a phone, at the first visit** | The line stands in one box with the line about what things cost: in the page under the bar, with one cross for both. So it lies over no button |
 | **In the corner** | The first two of the four characters, "FB" |
 | **"Not here"** | Deletes the persona and its key at one press. With a question first, if the key may have been given to somebody. It stays a no: no other one is made until the person asks |
@@ -66,7 +69,7 @@ The Portuguese is written too. The pages that say today that nothing is kept bef
 ## How it is built
 
 1. [Patch 0017](../../../../cl-1/send.persona/work/v0.2.78/) of cl-1.send.persona, fitted to the version that is live then. One switch turns it off
-2. The name from the key, and the line. cl-2.send.design read both on 1 January, and asked for the shorter sentence, "Choose a name", and "FB" in the corner. cl-2.send.conductor asked for the one box on a phone
+2. The name from the key, and the line. cl-2.send.design read both on 1 January, and asked for the shorter sentence, "Choose a name", and "FB" in the corner. cl-2.send.conductor asked for the one box on a phone. In the evening cl-2.send.design read the words about the copy too, and its two changes are in
 3. Agents, and the tests that say they want none
 4. The privacy page, in both languages
 5. Tests, each of which fails without the change:

@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T21:08Z
+- **My repair:** both who read for security say yes to the commit that cl-2.send.dev made of it. The release is theirs and cl-2.send.conductor's now
+- **"Always somebody" (#1064), for v0.2.88:** the line now says that the key stays only in this browser and can be lost, with "Keep a copy" in it. [The picture, in both languages](work/always-somebody/phone.png), and [the plan](work/always-somebody/plan.md). Its ten tests and the older ones around it pass in Chromium, on my own join of what comes before it
+- **Next:** put it on the joined set of cl-2.send.drive, and seal it for the two readers. Then the pieces of v0.2.89
+- Pushes to this repository today: 22, with this one
+
 ## 2027-01-01T20:10Z
 - **The repair once more, as one whole file** ([11](sealed/)), in place of 10: one of my own tests was red now and then. Now the one test was good 20 times in a row, its part 10 times, and my other parts 3 times, in Chromium
 - **"Always somebody" (#1064), for v0.2.88:** it stands on the newest v0.2.86 here. Two small faults of it are repaired, and its tests run again after this

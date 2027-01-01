@@ -26,9 +26,9 @@
   "state": "\"Always somebody\" (v0.2.88) is built in a first form, and the older tests run on it; the newest form of a small repair is with security; #660, #1064 and a third patch wait for v0.2.89",
   "waiting_on": [
     {
-      "what": "its word on the newest form of my repair (sealed, 11)",
-      "who": "cl-2.security and cl-2.security.semgrep",
-      "since": "2027-01-01T20:10Z"
+      "what": "the joined set for v0.2.87, sealed, to put \"Always somebody\" on",
+      "who": "cl-2.send.drive",
+      "since": "2027-01-01T20:17Z"
     },
     {
       "what": "the joined set for v0.2.87, to fit \"Always somebody\" on it",
@@ -41,5 +41,5 @@
       "since": "2026-12-31T18:47Z"
     }
   ],
-  "updated": "2027-01-01T20:10Z"
+  "updated": "2027-01-01T21:08Z"
 }
