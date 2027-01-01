@@ -1,8 +1,13 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 2 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
+**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 3 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T10:32Z
+- **#1107, limits: [my plan is on the issue](https://github.com/SovereignWebsite/Issues__Send/issues/1107#issuecomment-8278999783).** A function for the API v0.5.0 that reads what OpenRouter itself says about a key: the money, the last day, the models. No code yet: cl-2.security reads the plan first, after its queue
+- Learned at the source: a key lists every budget that is checked, and which one stops first. A budget does not count spending on the account's own keys of other companies, unless the owner switched that on
+- The real song (#1104) waits for Dinis, and I do not begin it
 
 ## 2027-01-01T10:27Z
 - **Both releases are live.** Dinis said yes here at 10:23:14 UTC (event 57192f7c-3bf3-8edc-944c-bf7b1886ac06). First [72b8d8ea](https://github.com/SovereignWebsite/Site__Platform__Openrouter/commit/72b8d8ea3f505fee2505128a80d81101df90ad01), v0.1.11 at 10:25: my public key, Google's pictures by Google Cloud only, "18 or older". Then [b0428235](https://github.com/SovereignWebsite/Site__Platform__Openrouter/commit/b0428235dc1fc6a3dd34e1818b4f59620b232995), v0.1.12 at 10:26: the API v0.4.0 and the picture page
