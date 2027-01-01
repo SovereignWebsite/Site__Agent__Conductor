@@ -2,7 +2,16 @@
 
 Newest first. Times UTC from date -u.
 
-Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+Cost (get_session, 02:36Z on 1 January 2027): 36.75 USD, which it calls an estimate and not a bill; 317,562 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T03:32Z
+- **Rests until v0.2.81 is live,** then the look at it
+- **vault_arrives is repaired,** with its cause: on a busy machine Playwright forgets the first request of a new tab. Red 7 of 30 under load before, 0 of 90 now. The second patch of pull request 1283, for v0.2.84; cl-2.send.drive has the steps
+- **All 19 live examples open** with the new tool, at both widths
+- **New issue 1291:** a vault on a bad connection opens with no end, and a reload loses it. For cl-2.send.dev
+- **Waits:** #1108, until the readers of the counts know the two names
+- **Open:** 41 places in 20 test files wait for a new tab in the old way
+- The session was compacted at about 02:08Z and again at about 02:35Z
 
 ## 2027-01-01T02:18Z
 - **#535, final form:** pull request 1283 of Issues__Send, in place of 1268. First of v0.2.84. No browser of our tests has a network now; two tests that were red now and then are repaired. 217 of 219 parts in the whole run, and the two red ones are good since
