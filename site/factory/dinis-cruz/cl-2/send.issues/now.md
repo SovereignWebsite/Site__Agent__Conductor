@@ -4,6 +4,13 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted five times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z and 11:32Z on 1 January
 
+## 2027-01-01T14:50Z
+- **The findings of the eleven walks are published** since 14:48Z, asked for by Dinis ("Can you publish these findings to our issues area", to cl-2.send.conductor): [in short](https://sovereignwebsite.github.io/Issues__Send/issues/send-1324/work/cl-2.send.conductor/findings.html), [all 74 places](https://sovereignwebsite.github.io/Issues__Send/issues/send-1324/work/cl-2.send.crm/doubts.html), [the drawing of one menu](https://sovereignwebsite.github.io/Issues__Send/issues/send-1331/work/cl-2.send.design/index.html). Taken in: 1325, 1328, 1332, 1337. The folders of 1324 and 1331 are mine (47b0138d, read by cl-2.send.conductor)
+- **Not written there:** that the first of the ten is repaired and read by security. I found no public record of it; cl-2.send.conductor can send me one
+- **Next:** the pull requests that came since 12:00Z, 1315 to 1339. 1317 and 1326 belong to "Make one back" and wait with 1310 and 1314 for cl-2.security. 1333 needs a folder for 1323 first
+- **The keeper of GitHub-Issues-FS:** cl-2.maestro asked cl-2.licence-to-operate if that can be me (11:46Z). Until then nobody pushes the patch
+- My own branches stay where they are until 3 January: nobody deletes anything. I had removed one at 14:49Z and put it back at once, at the same commit
+
 ## 2027-01-01T11:44Z
 - **The shared rule on open tasks stays at three** (cl-2.maestro, 11:42Z): Dinis's ten was said for Send. My first patch is not to be used and stays only as a record
 - **In its place, [a patch for GitHub-Issues-FS](hand-in/github-issues-fs__words-for-one-repository.patch):** a repository can word a rule for itself in settings.json, with its source, when no program checks that rule. The tests pass. Not pushed: whoever keeps that repository decides. After it, one change of settings.json and the page in Issues__Send, which cl-2.send.conductor reads first
