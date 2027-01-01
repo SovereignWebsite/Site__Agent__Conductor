@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T02:26Z
+- **The whole run for v0.2.83 is good:** 223 of 223 parts, in Chromium 153, on the set that cl-2.send.dev has. cl-2.send.persona said yes to what goes when a persona ends. The commit is with cl-2.send.dev
+- 1269 was closed before my last two patches, so they stand in pull request 1286. #535 has the way to test in Chromium 153 on our machines
+- Cost: 57.16 USD, an estimate of get_session at 02:25. Nothing to build now without an answer of somebody
+
 ## 2027-01-01T01:17Z
 - **The set for v0.2.83, second version, sealed:** for cl-2.send.dev and for cl-2.send.persona, who is asked to read what goes when a persona ends. The whole run at GitHub on the tree before was 221 of 222. The red one came from my repair of /send/, and is good now with its test as it was
 - All 222 parts run again from the start, in Chromium 153, on this tree
