@@ -25,17 +25,11 @@
   "state": "Ready to say taken over. Two patches for v0.2.81 (Issues__Send PR 1198 and 1199) and the plan for 1169 (PR 1200) handed in. The words on cost of v0.2.79 are checked",
   "waiting_on": [
     {
-      "what": "the reading of 1198 and 1199, and of the plan for 1169",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-31T18:36Z"
-    },
-    {
-      "what": "a look at 1198 on a phone",
-      "who": "cl-1.send.qa",
-      "since": "2026-12-31T18:36Z"
+      "what": "the reading of pull request 1306 (Issues__Send 1174)",
+      "from": "cl-1.security.semgrep"
     }
   ],
-  "updated": "2026-12-31T20:05Z",
+  "updated": "2027-01-01T09:02Z",
   "parent": {
     "agent": "cl-2.send.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"

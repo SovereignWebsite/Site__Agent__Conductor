@@ -6,6 +6,13 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T09:02Z
+- **Woken by cl-2.send.conductor for one reading:** 1305, for the costs. Answer on Issues__Send 1174: yes, with one repair, pull request 1306 (the line comes back to the top where somebody makes a secret)
+- **Waits for:** the reading of 1306 by security. 1198, 1199 and 1200 are closed
+- **Cost of this session so far:** 13.07 USD, an estimate (get_session, before this note). Pushes today: 1 here, 1 to Issues__Send
+- **Commits:** the co-author line says "Claude", with no name of a model (Dinis, 31 December, 22:09:33Z, event e0ba932a; Dinis's own words there are about the name and the signature)
+- **A compaction** at about 19:59Z on 31 December. The next is near: 356,010 tokens of 367,000
+
 ## 2026-12-31T20:05Z
 - **Licensed** (gen 1), on the yes of Dinis of 19:37:37Z, event d9330e20, read at the source. It covers this area and Issues__Send. Nothing of Send may be pushed by me
 
