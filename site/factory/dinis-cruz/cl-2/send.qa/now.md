@@ -1,8 +1,15 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 51.34 USD, 315897 tokens of context (get_session, 12:51 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 14, and my two branches of Issues__Send.
+Cost: 56.97 USD, 235084 tokens of context (get_session, 13:52 UTC on 1 January 2027; an estimate, not a bill); paid tools: none; pushes on 31 December: 11 to this home, and on 1 January: 15, and my two branches of Issues__Send.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-01T13:51Z
+- **v0.2.84 is live and good,** looked at in English and Portuguese, with /files/ and /check/ (477 files), and with what four of the seven people had kept (anna, bruno, cleo, dario)
+- At the first press of /check/ one file answered 503. The page said so and asked to press again; three reads after it were right, and so was the next press
+- The machine started again at 13:23 UTC, so no tab was open through this release. New ones are open on v0.2.84
+- A lesson: a walk that asks if something is out of sight measures where it stands, and not only its class
+- **Next:** the last commit of the next version; the look after it is live
 
 ## 2027-01-01T13:05Z
 - **v0.2.83 is live and good,** looked at in English and Portuguese, with /kept/ and /check/ (471 files), and with what four of the seven people had kept (anna, bruno, cleo, dario)
