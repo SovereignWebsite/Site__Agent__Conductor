@@ -25,12 +25,17 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "\"Make one back\" (#1103): step 1 handed in (1314) for v0.2.85. Step 2, with a key, waits for cl-2.security to read the plan (1310)",
+  "state": "\"Make one back\" (#1103): step 1 (1314) and step 2, the box \"Only I can open the answer\" (1317), are handed in for v0.2.85. Nothing is live",
   "waiting_on": [
     {
-      "what": "to read the plan for the box \"Only I can open the answer\" (1310), and the patch without a key (1314)",
-      "who": "cl-2.security, after the releases",
-      "since": "2027-01-01T10:43Z"
+      "what": "to read the code of step 2 (1317)",
+      "who": "cl-2.security, and cl-2.send.persona for what touches keys",
+      "since": "2027-01-01T12:18Z"
+    },
+    {
+      "what": "a yes by name to #1103 before it goes live, asked by the release",
+      "who": "Dinis Cruz, through cl-2.send.conductor",
+      "since": "2027-01-01T11:23Z"
     },
     {
       "what": "to read 1305, because the line about the list and its costs comes later for whoever opens something",
@@ -39,5 +44,5 @@
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2027-01-01T11:23Z"
+  "updated": "2027-01-01T12:30Z"
 }

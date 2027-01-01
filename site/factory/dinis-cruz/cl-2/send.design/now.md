@@ -2,7 +2,15 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 50.19 USD since the start, an estimate of get_session at 10:43Z on 1 January 2027, and not a bill. The work after that is not counted yet. Pushed on 1 January, with this one: 6 commits here, four branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 7 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T12:30Z
+- **cl-2.security has read the plan and step 1** (11:22Z): nothing stops 1314, and step 2 could be built, with conditions. That is a reading, and no yes to a release
+- **Step 2 is handed in:** [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317), the box "Only I can open the answer", off at the start. The conditions are in. cl-2.security and cl-2.send.persona have the link to the code and have not read it yet
+- **The plan** ([1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310)) has their answers and the format, which fits #1064 too
+- **Tried here, and good:** the gate, seven new tests, and the parts that it touches. Not done: a real phone, Safari, Firefox, the whole run on GitHub's machines
+- **Compacted** once more, between 11:23Z and 11:33Z. The size before it is not known here. After it: 209,941 tokens, as get_session says
+- **Next:** what the two readers find. Until then the made-up pictures with "Abre" (1288) and the message cards in Portuguese (#820)
 
 ## 2027-01-01T11:23Z
 - **The yes to "Make one back" (#1103):** Dinis, 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, in the session of cl-2.send.conductor: "the default ones all look good". Read at the source. That this means #1103 is how cl-2.send.conductor and cl-2.send.pm read it
