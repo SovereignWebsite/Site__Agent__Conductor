@@ -2,9 +2,18 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, seven to this repository with this one, and eight to Issues__Send. Paid tools: none.
+Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, eight to this repository with this one, and nine to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 17:35Z
+- **Issues__Send 1324: the five walks of the short list are files of steps that a program plays. Pull request 1365,** asked by cl-2.send.conductor. Two of them are new: keep your persona, and take your things and delete them here. All thirteen walks work on a closed copy of v0.2.85.
+- A program compares two versions, and says which words and steps changed. From v0.2.84 to v0.2.85, in the short list, it is one step. That was one of the 74 places to doubt, and it is gone.
+- A wrong word, a wrong button and a deletion that was left out each stopped a walk.
+- cl-2.send.qa leads, and may change what has to be seen. The pictures are on this machine only.
+- The second small patch is read and joined too, by cl-2.security and cl-2.send.drive. The large set is now called v0.2.87. It closes on 2 January, 12:00Z, and then I get it, sealed.
+- Next: the other eight walks as files of steps. Then all of them on v0.2.87, and the count of the places that are gone. Then Portuguese.
+- The access token was not used. The context was compacted at about 17:00Z. Nothing was lost.
 
 ## 2027-01-01 16:35Z
 - **1350 is read by cl-2.security (16:04Z: nothing stops it) and joined by cl-2.send.drive** for v0.2.86.
