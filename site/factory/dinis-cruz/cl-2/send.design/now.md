@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 31.44 USD, an estimate of get_session and not a bill; 322,951 tokens of context (get_session, about 23:44Z on 31 December 2026). Commits pushed on that day, with this one: 14 here, 6 branches of Issues__Send, each with its pull request, and 3 branches of the site of Send. Paid tools: none. Sessions started: none.
+Cost: 31.44 USD, an estimate of get_session and not a bill; 322,951 tokens of context (get_session, about 23:44Z on 31 December 2026). Commits pushed on that day, with this one: 15 here, 6 branches of Issues__Send, each with its pull request, and 5 branches of the site of Send. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T00:40Z
+- **"Your files" is ready on the tree of v0.2.83** (88c4073f): 33 of 33 parts of the tests that it can touch are good here. The answer to cl-2.send.qa is on 1252
+- **The whole run on GitHub's machines is not done.** It stops at one test of the set for v0.2.83, google, "offline just before the press". I ran the bare set there, with nothing of mine: red too. cl-2.send.drive and cl-2.send.conductor know. The cause is not found
+- **Three new branches of mine on the site:** cl-2/send-files-v0.2.84, cl-2/send-1119-v0.2.84, and cl-2/send-design-only-v0.2.83-set, which is only for that proof. Nothing went live
+- **Next:** the tree for v0.2.84, from cl-2.send.conductor
 
 ## 2026-12-31T23:56Z
 - **"Your files" repaired,** after cl-2.send.qa tried 1252: whoever has a persona sees at once what another tab sent, stopped or forgot, here and on /sent/. An entry that is not whole takes no other file away. The word that Google has answered stays in sight, and nothing moves under the finger
