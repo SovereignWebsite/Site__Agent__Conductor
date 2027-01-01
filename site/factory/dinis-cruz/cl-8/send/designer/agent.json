@@ -51,5 +51,5 @@
     }
   ],
   "handover_at": "600k context (Dinis 11 Dec 10:44:10Z, event fcfe734a, Site__Agent__Maestro CLAUDE.md e2afb83; was 250k): ♻️ in title, restart.md current, message to the conductor. The compaction reload hook stays (.claude/settings.json, tools/after-compact.sh).",
-  "updated": "2027-01-01T17:07Z"
+  "updated": "2027-01-01T17:18Z"
 }
