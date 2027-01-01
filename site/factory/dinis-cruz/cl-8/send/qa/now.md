@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 22:36Z
+- #1382: synthetic's 22 steps (5e4694445, same commit b042823) checked with tools/stops.js: 18 hold, 3 hold in part (word counts only), 1 does not hold as written (M3: her own photo is shown, below the new one), none unchecked. Its five places: all hold, the photo half of place 5 as corrected.
+
 ## 2027-01-01 22:32Z
 - #1388 jobs 1 to 4 (for #1382), conductor gen 5 22:25Z: my own journeys on Site__Platform__Openrouter b042823 with its tests' made-up OpenRouter, in send-1382/README.md: jobs 1 and 4 complete in all five ways at 390 and 1280; jobs 2 (logo) and 3 (deck, PDF) stop; none can be done by somebody with no OpenRouter account and credit. axe 0 on both pages. Synthetic's stops next.
 

@@ -45,7 +45,46 @@ So for a person with an account and credit, jobs 1 and 4 fit in two minutes on t
 
 ## Checks of synthetic's stops
 
-(Next: each stop of cl-8.send.synthetic's walk, checked here independently.)
+cl-8.send.synthetic's walk: ../../synthetic/send-1382/README.md (5e4694445), the same commit b042823 and the same made-up OpenRouter. Each step of its table checked again here by a separate script (tools/stops.js), in the same conditions (pt-PT browser for Inês, 195 CSS px at 200% for Marta, 1280 px for Ben, Dara and Kofi). My own journeys above were committed (8495f19) before I read its walk.
+
+Word counts depend on what one counts. Mine are every visible word in the page's main part before the control; synthetic counted fewer. So where a count differs and the point stands (the control is far down, much is read first), the check says "holds in part" and gives both.
+
+| Id | Person and step (synthetic) | Check | What I saw | Shot |
+|---|---|---|---|---|
+| B1 | Ben: 82 words before the box; four "Try" buttons | holds in part | four Try buttons; 62 words before the box by my count | |
+| B2 | Ben: "Your words go to OpenRouter and to Google ... So write nothing private" (doubts) | holds | word for word | |
+| B3 | Ben: button 1.0 screen down with 242 words above; after: "cost 4 cents", "Signed in. $1.96 of $2.00 left on this key", "The same words with another model" | holds | 1.03 screens (194 words by my count); all three after the picture | B3 |
+| B4 | Ben: "save it, then send it with SGit Send" (doubts) | holds | links to https://send.sgit.ai/send/ | |
+| B5 | Ben: Save gives picture-20270101-....png | holds | picture-20270101-2234.png | |
+| I1 | Inês (pt-PT phone): the page in English; first line "For people of 18 or older" (doubts) | holds | lang en-GB whatever the browser; first paragraph "Labs. An unofficial page ... For people of 18 or older" | I1 |
+| I2 | Inês: the button 1.2 screens down, 146 words above (stops: no account) | holds in part | 1.18 screens; 194 words by my count; "You pay there, from your own credit ... No account yet? The guide shows how" | |
+| I3 | Inês: /guide/ 729 words, in English, an account and credit (stops) | holds | 717 words in its main part, lang en-GB, about credit | |
+| I4 | Inês: "Without an account and without money: look at the two pictures below" (stops) | holds | word for word | |
+| D1 | Dara (keyboard, 1280): 3 Tabs to the box; 5 to "As what?", arrow to "Key points" | holds | 3, then 5; the right arrow chooses "Key points" | |
+| D2 | Dara: "Paste a text. The most important points become a picture" | holds | word for word | |
+| D3 | Dara: no place for a logo (stops) | holds | no file input, no word "logo" on /pictures/ | 02 |
+| D4 | Dara: 2 Tabs to the button, Enter; the picture is made; focus stays on the button | holds | 2 Tabs; after the picture, focus is on the button | D4 |
+| D5 | Dara: /pictures/change/: 2 Tabs to "Choose a picture"; "Try: Blue sky, Plain background, Watercolour, Evening sun" (doubts) | holds | 2 Tabs; Enter and Space each open the file window (4 of 4); the Try list as said | 06 |
+| K1 | Kofi: the home page, 126 words, nothing about a deck, slides or a PDF (doubts) | holds in part | nothing about a deck, slides or a PDF; 113 words by my count | |
+| K2 | Kofi: one picture comes back, Save and Copy only, 4 cents spent (stops) | holds | one picture; Save, Copy, Change the words, Take it away, send it with SGit Send; one made-up picture call | K2 |
+| A1 | agent: /llms.txt 236 words, "If you act for a visitor (read-only)", no word of /pictures/ (stops) | holds | 236 words; the read-only line; /pictures/ not named | |
+| A2 | agent: /agents/ names neither page | holds | the word "pictures" is not on /agents/ | |
+| M1 | Marta (200%): "Choose a picture" 1.3 screens down, 59 words above | holds | 1.31 screens; 62 words | |
+| M1b | Marta: after the photo, the box 2.0 screens down, the button 3.7, 149 words above (doubts) | holds | box 2.02, button 3.65 screens; 186 words by my count | M1b |
+| M2 | Marta: "About 4 cents for a new picture. Yours goes along, and that can cost a little more" | holds | word for word | |
+| M3 | Marta: the result, Save, "Change this one further"; her own photo not beside it (doubts) | does not hold as written | the result has Save and "Change this one further", and the page says "Your new picture is here. Compare it with yours below it": her own photo is shown, below the new one, not beside it (at 200%, 1.5 screens lower: new at 4.82, hers at 6.31 screens). The doubt stands in part: she cannot see both at once | M3 |
+
+All 22 steps checked: 18 hold, 3 hold in part (word counts only), 1 does not hold as written (M3), none could not be checked. My own journeys agree with synthetic's outcome: jobs 1 and 4 can be done with an account, jobs 2 and 3 cannot, and nobody with no account can do any. Synthetic found what mine did not: /llms.txt and /agents/ do not name the two pages (A1, A2), the 18-or-older line first (I1), and "write nothing private" beside a job that asks for a name (B2). Mine adds the timing by keystroke-level figures, the axe results, and that the focus ring on the hidden "Choose a picture" is seen.
+
+### Synthetic's five places
+
+| Place | Check | Shots |
+|---|---|---|
+| 1. Nothing is made without an OpenRouter account with credit | holds (I2 to I4; my finding 1) | I1 |
+| 2. English on a Portuguese phone | holds (I1, I3; my finding 5) | I1 |
+| 3. An infographic with no place for a logo | holds (D3; my journey J2) | 02 |
+| 4. Six pages asked, one picture made, and paid | holds (K2, A1, A2; my journey J3) | K2, 03 |
+| 5. Large text: the button is almost four screens down; her own photo not beside the new one | holds for the button (M1b: 3.65 screens); the photo part does not hold as written (M3: it is shown, below) | M1b, M3 |
 
 ## Shots
 
@@ -57,6 +96,12 @@ So for a person with an account and credit, jobs 1 and 4 fit in two minutes on t
 | 04-j4-change-made-390.jpg | job 4: the changed photo and "Save" |
 | 05-j1-zoom200-390.jpg | job 1 at 200% zoom on a phone |
 | 06-j4-change-focus-390.jpg | keyboard focus on "Choose a picture" |
+| B3-ben-signed-in-left-1280.jpg | B3: the picture, "Signed in. $1.96 of $2.00 left on this key" |
+| I1-ines-english-on-pt-phone-390.jpg | I1: the page in English on a pt-PT browser |
+| D4-dara-infographic-made-1280.jpg | D4: the infographic made by keyboard, no logo |
+| K2-kofi-one-picture-1280.jpg | K2: a deck asked, one picture made |
+| M1b-marta-200pc-after-photo-390.jpg | M1b: 200% zoom after the photo is chosen |
+| M3-marta-compare-below-390.jpg | M3: "Compare it with yours below it" |
 
 ## Tools
 
