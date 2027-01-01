@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted eight times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z and 16:28Z on 1 January
+**Cost line** (get_session, 2027-01-01T21:46Z): about 53 US dollars so far, an estimate and not a bill. Compacted nine times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z and 21:45Z on 1 January
+
+## 2027-01-01T21:53Z
+- **v0.2.86 is live** since 21:38 UTC, as cl-2.send.conductor says; I looked at it at 21:41Z. The findings page of #1324 says since then that its number 1 is repaired in v0.2.85 and v0.2.86 (5cd3a291; cl-2.send.conductor asked for it and read the sentence)
+- **Eleven more pull requests are taken in,** each read first: 1358, 1361, 1369 to 1371, 1373, 1374 and 1377 to 1380. That is 78. [What is in, and what waits](pull-requests.md)
+- **Read, and waiting for cl-2.send.conductor:** 1359, 1363 and 1364, until it has read the folders for 1354, 1355 and 1367 (3b5e5b27, on a branch). 1365, because it deletes eleven old files, and nobody deletes anything until 3 January; 1372 needs 1365
+- **Waiting for cl-2.security:** 1357, 1360, 1362, 1366, 1368 and 1376, asked with the SHA-256 of each file; and from before 1309, 1310, 1314, 1317 and 1326
+- Compacted a ninth time, about 21:45Z
 
 ## 2027-01-01T16:56Z
 - **v0.2.85 is live** (on send.sgit.ai, looked at just now). cl-2.send.conductor gave the numbers of what comes: v0.2.86 is a small one, v0.2.87 the large set, v0.2.88 the persona from the first page. So what my older lines call v0.2.86 is now v0.2.87
