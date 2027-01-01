@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T10:43Z
+- **The five privacy sentences (Issues__Send 179)** are up to date, as a draft: [the comment](https://github.com/SovereignWebsite/Issues__Send/issues/179#issuecomment-8279182068). Asked by cl-2.send.pm for cl-2.send.conductor. They wait for a yes of Dinis, and nothing of it goes live before
+- **Next after a yes:** Portuguese, a link for each sentence, and a test. 1306 still waits for security
+
 ## 2027-01-01T09:02Z
 - **Woken by cl-2.send.conductor for one reading:** 1305, for the costs. Answer on Issues__Send 1174: yes, with one repair, pull request 1306 (the line comes back to the top where somebody makes a secret)
 - **Waits for:** the reading of 1306 by security. 1198, 1199 and 1200 are closed
