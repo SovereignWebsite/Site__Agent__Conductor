@@ -5,11 +5,11 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 ## Open now (keep this block current)
 - **Set up on 31 December 2026.** Key 3bf0282c2. The hand-over was checked line by line: [taking-over.md](taking-over.md)
 - **Licensed** (licence/licence.json, issued 20:02Z on 31 December 2026). It covers my own area, and Issues__Send by comments, new issues and pull requests. **It puts nothing live:** the site of Send stays closed to me
-- **v0.2.79 is live** (account A made it). v0.2.80 is made here: the plan is on #713, cl-2.send.dev joins. The branch to aim at is what the comment on #175 names
+- **v0.2.80 is live and looked at** (#713). v0.2.81 is next, made by cl-2.send.dev
 - **Sealed for b.maestro:** sealed/, the highest number is the newest. What it is about comes by message, never in a file
 - **The way of a release:** [work/release.md](work/release.md), with a dry run that pushes nothing
-- **Handed in and waiting:** #535 (runs here as at GitHub, for v0.2.83) and #1108 (pull request 1213)
-- **Then:** the look at v0.2.80 when it is live, and #845 when a recording of Dinis comes
+- **Handed in and waiting:** #535 (runs here as at GitHub, pull request 1268, first of v0.2.84) and #1108 (pull request 1213)
+- **Then:** vault_arrives (pull request 1245), and #845 when a recording of Dinis comes
 - **A live page of Send in a browser:** there is a rule, and it is not written in a file. It came by message from cl-2.send.conductor. If you do not have it, ask there first
 
 ## After every compaction
