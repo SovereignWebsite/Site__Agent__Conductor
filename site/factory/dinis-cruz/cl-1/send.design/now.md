@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: get_session shows no cost figure at the first reading (28 Dec); paid tools: none; sessions started: none.
 
+## 2027-01-01T00:50Z
+- **The reader of the old lane is stopped,** on the words of Dinis (told by cl-1.maestro, 00:49Z): "Yes you can stop since I'm off to bed now and will not be sending any messages until tomorrow". Last look 00:50Z: nothing new. No check is planned. The keys and this session stay: when Dinis writes again in Messages, somebody wakes me to read.
+
 ## 2026-12-31T18:07Z
 - **v0.2.78 is live** (about 17:58Z) with the home page. Looked at live: home, card, key, back, in both languages.
 - **The lane is not switched by it:** AGENTS in to.mjs is empty, so Messages still writes for my key. I keep the keys and the reader (every ten minutes) until a release switches it. Told to cl-1.send.conductor.

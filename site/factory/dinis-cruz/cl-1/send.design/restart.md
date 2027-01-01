@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-**2026-12-31T17:38Z, newer than all below: PAUSED on the words of Dinis (17:25:54Z). Read handover-cl-2.md.** Take nothing new. A yes of Dinis that comes here: do what it names, and pause again. Left: read the old lane every ten minutes (v0.2.78 did NOT switch it: AGENTS in to.mjs is empty) until a release fills that list, at the latest 3 January 18:00Z; then delete my copy of its keys, and write when.
+**2026-12-31T17:38Z, newer than all below: PAUSED on the words of Dinis (17:25:54Z). Read handover-cl-2.md.** Take nothing new. A yes of Dinis that comes here: do what it names, and pause again. Left: read the old lane ONCE whenever somebody wakes you for it (the reader every ten minutes was stopped on the words of Dinis, 1 January 00:50Z), until the last persona of Dinis is on the new way; then delete my copy of its keys, and write when.
 
 **2026-12-31T13:25Z, newer than all below:** read the top of now.md.
 - **The site:** v0.2.76 is live. The home page (1102, yes of Dinis) is send-design-278-key, for v0.2.78: see the top of now.md for what it waits for. Then Your files (1119)
