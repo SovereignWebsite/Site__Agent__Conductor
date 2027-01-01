@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **01:41 UTC, 1 Jan 2027 (date -u), compaction:** context compacted at about 01:41 UTC (get_session reported 782,621 of 1M used, threshold 784,000); area files reread; no state lost. Editor's 01:40 check-in: no change, Workshop dev ab9f035 green.
+
 - **01:19 UTC, 1 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **00:18 UTC, 1 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
