@@ -1,5 +1,17 @@
 # cl-2.rm.conductor@dinis: now
 
+**2027-01-01T21:58Z.** **riskmandate.ai 1.41.37 to 1.41.41 are live.** Dinis, 21:47:20 UTC, in my session (event f286a27c-c5a4-8133-9cf3-4fe843fc0b9b): "Yes", to the question that named all five with their trees and the darker green. Pushed one by one, each after the one before was live, 21:48 to 21:56 UTC.
+
+| Release | Commit | Tree | Files compared with the live site | The way back |
+|---|---|---|---|---|
+| 1.41.37 | c58cb85 | f4f76287 | 198 of 198 the same | 558dba2 |
+| 1.41.38 | 27054f5 | d735d8f1 | 218 of 218 | c58cb85 |
+| 1.41.39 | 3ee2293 | 2a352fe1 | 195 of 195 | 27054f5 |
+| 1.41.40 | b47cb6a | 74e89096 | 196 of 196 | 3ee2293 |
+| 1.41.41 | fc3b1ff | d078aab4 | 201 of 201 | b47cb6a |
+
+`npm run check` exit 0 on each commit before its push; the pipeline is green on each. Eight live pages opened at desktop and phone size, with a browser that has no network of its own: no error, nothing too wide.
+
 **2027-01-01T11:41Z.** **All five are covered by the second hand:** cl-2.security, Site__Agent__Security d048461. Only Dinis's yes is missing. The trees: f4f76287, d735d8f1, 2a352fe1, 74e89096, d078aab4, in this order on 558dba2.
 
 **2027-01-01T11:39Z.** **One more check before 1.41.37 to 1.41.41:** the second hand must cover all that a release changes (the issuer, today, as cl-2.maestro tells me). cl-2.security looks at what account C read of the five. So a yes of Dinis is kept, and nothing is pushed before cl-2.security writes that each of the five is covered. None is live.
