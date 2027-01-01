@@ -25,19 +25,19 @@
     "signing_fingerprint": "sha256:af93da8c795e4fd9",
     "note": "A session key: it ends with this session."
   },
-  "state": "1245 and 1252 are in v0.2.84. Handed in 1302 and 1305 for v0.2.85: a friend who opens a letter on a phone reads the letter first. Waits for Dinis on #1103",
+  "state": "\"Make one back\" (#1103): step 1 handed in (1314) for v0.2.85. Step 2, with a key, waits for cl-2.security to read the plan (1310)",
   "waiting_on": [
     {
-      "what": "a yes to \"Make one back\" as drawn, with the box \"Only I can open the answer\" off at the start (#1103)",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T19:08Z"
+      "what": "to read the plan for the box \"Only I can open the answer\" (1310), and the patch without a key (1314)",
+      "who": "cl-2.security, after the releases",
+      "since": "2027-01-01T10:43Z"
     },
     {
       "what": "to read 1305, because the line about the list and its costs comes later for whoever opens something",
-      "who": "cl-1.security.semgrep and cl-2.send.billing",
+      "who": "cl-1.security.semgrep",
       "since": "2027-01-01T08:51Z"
     }
   ],
   "licence": "licence/licence.json",
-  "updated": "2027-01-01T08:51Z"
+  "updated": "2027-01-01T11:23Z"
 }

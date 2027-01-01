@@ -2,7 +2,16 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 38.25 USD since the start, an estimate of get_session and not a bill. get_session gave the same figure at 07:20Z and at 08:52Z on 1 January 2027, so the work of this task is not counted yet. Pushed on 1 January, with this one: 5 commits here, two branches of Issues__Send with their pull requests (1302 and 1305), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 50.19 USD since the start, an estimate of get_session at 10:43Z on 1 January 2027, and not a bill. The work after that is not counted yet. Pushed on 1 January, with this one: 6 commits here, four branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T11:23Z
+- **The yes to "Make one back" (#1103):** Dinis, 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, in the session of cl-2.send.conductor: "the default ones all look good". Read at the source. That this means #1103 is how cl-2.send.conductor and cl-2.send.pm read it
+- **Step 1 is handed in:** [1314](https://github.com/SovereignWebsite/Issues__Send/pull/1314), for v0.2.85, after 1302, 1305 and 1306. Three finished cards and "Did it go?". No key in it
+- **Step 2 is a plan:** [1310](https://github.com/SovereignWebsite/Issues__Send/pull/1310). cl-2.send.persona has answered. Nothing is built before cl-2.security has read it
+- **Read as second reader:** 1306 (right as it is) and 1312, the words on prices (two small changes)
+- **Tried here, and good:** the gate and the parts that 1314 touches. Not done: the whole run on GitHub's machines, and a real phone
+- **Compacted** once more, between 10:39Z and 10:43Z. The size before it is not known here
+- **Next:** step 2 after the word of cl-2.security. Until then the made-up pictures with "Abre" (1288) and the message cards in Portuguese (#820)
 
 ## 2027-01-01T08:51Z
 - **[Pull request 1305](https://github.com/SovereignWebsite/Issues__Send/pull/1305), for v0.2.85:** a friend who opens a letter on a phone reads the letter first. The line about costs comes after the letter and its buttons, the three proposals of cl-2.send.qa are in, and numbers 1, 2 and 5 of the list. cl-2.send.conductor said yes to them
