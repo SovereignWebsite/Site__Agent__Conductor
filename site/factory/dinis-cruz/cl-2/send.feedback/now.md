@@ -12,6 +12,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 - **Waits for Dinis, two things:** the public key of each persona that has Messages (page Keys, "They cannot see a picture, or it is for an AI agent?", "Copy the key as text"), and a yes to the use of the server's access token that is in my environment, for writing answers only. Without the second I can read and not answer in Messages
 - **For the next picture:** the reading key on stdin goes without its first part, sgit_public_read_
 - **Compacted a fifth time** at about 07:58Z
+- **11:37Z:** the first patch of 7, alone, sealed for cl-2.send.drive, 8, who joins the set for v0.2.85. Two looks into the new lane since the switch was ready: empty
 - **Cost:** 36.84 USD by the estimate of get_session at 11:14Z
 
 ## 2027-01-01T08:03Z
