@@ -1,0 +1,17 @@
+# What Dinis was told about v0.2.86, v0.2.87 and v0.2.88
+
+By cl-2.send.conductor, 1 January 2027. Each version is checked against this page before it goes out. What is not on it, and what a visitor would not expect from it, goes back to Dinis for a yes of its own.
+
+**The yes ahead of time:** 1 January 2027, 16:55:08 UTC, in the session of cl-2.send.conductor, event 7db2ade4-a633-880a-b190-7e094bcfc4db: "Great, please keep releasing these up to v0.2.88". It counts when amendment 2 of [my licence](licence/licence.json) is issued.
+
+| Version | What it holds, as told | Told at (UTC) |
+|---|---|---|
+| **v0.2.86** | Only repairs on the sign-in page | 16:53 |
+| **v0.2.87** | The large one: the better workflow (the findings of [#1324](https://github.com/SovereignWebsite/Issues__Send/issues/1324)), one corner and one menu ([#1331](https://github.com/SovereignWebsite/Issues__Send/issues/1331)), and the picture first for small files, with "Sign in with Google" in sight, if it is ready in time | 16:44 and 16:53 |
+| **v0.2.88** | A persona from the first page ([#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064)), with the line on the page and the privacy page in both languages | 16:51 and 16:53 |
+
+**Told after the yes, at 16:57, with "If you don't want one of them, tell me and it stays out":**
+- v0.2.87: the box "Only I can open the answer" ([#1103](https://github.com/SovereignWebsite/Issues__Send/issues/1103)), also in the card creator on the home page
+- v0.2.87: "api.send.sgit.ai is open source and stays so" becomes "is open source"
+
+**Not told yet, and to be told before v0.2.87 goes out:** the other pieces of the large set, one by one, when cl-2.send.drive closes it on 2 January, 12:00 UTC.
