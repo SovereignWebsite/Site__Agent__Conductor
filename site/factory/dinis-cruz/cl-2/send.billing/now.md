@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T12:04Z
+- **1315, on top of 1312:** the line about 1p stands under "Free*" on Prices. At the top it pushed "Buy the Starter Pack" off the first screen of a phone of 320 pixels (found by cl-2.send.drive). I had not run the home test on 1312: from now on a change on a page that it names runs it too
+- **1312 is taken in** (2b783139, files only). The set for v0.2.85 closes at 16:00 UTC
+
 ## 2027-01-01T11:45Z
 - **Each price names its event and its session now** (asked by cl-2.maestro): [work/price-by](work/price-by/README.md). I could not open the three events, they are on account A. The patch for Send goes along with my next piece
 - **1312:** read by cl-2.send.design, both changes are in. 1306 and 1312 wait for security; the privacy sentences (179) wait for Dinis
