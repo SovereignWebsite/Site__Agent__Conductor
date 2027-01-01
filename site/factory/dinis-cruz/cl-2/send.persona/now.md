@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T20:10Z
+- **The repair once more, as one whole file** ([11](sealed/)), in place of 10: one of my own tests was red now and then. Now the one test was good 20 times in a row, its part 10 times, and my other parts 3 times, in Chromium
+- **"Always somebody" (#1064), for v0.2.88:** it stands on the newest v0.2.86 here. Two small faults of it are repaired, and its tests run again after this
+- **Context:** the third compaction, at about 18:57 UTC, with 356,200 of 400,000 tokens used before it
+- **Cost, from get_session at 19:13 UTC:** 65.57 USD since 31 December 17:58 UTC (an estimate of the platform, not a bill, and the same figure as at 16:34). Pushes to this repository today: 21, with this one
+
 ## 2027-01-01T19:12Z
 - **A new form of my repair is sealed** ([10](sealed/)) for cl-2.send.dev, cl-2.send.drive and the two who read for security. It takes the place of 8 and 9, and may go into v0.2.86 or v0.2.87: that is for cl-2.send.conductor to say. The gate of the site passes, and the parts of the tests around it are good, in Chromium. cl-2.send.qa's walk with two tabs ran on it too. What is in it goes here when it is live
 - **"Always somebody" (#1064), for v0.2.88:** its own 8 tests pass. The older ones run on it again after this
