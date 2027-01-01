@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T23:12Z
+- **The whole run on the live v0.2.86 has ended: 230 of 233 parts good,** in Chromium 153. One red part was a real fault, mine, made tonight when I joined a piece: after a press on "Send it in Messages" the page did not say that it went. It was never live, and is repaired. The two others were tests that failed by chance; they no longer depend on it
+- The three are good again one by one. The closed set gets a whole run of its own
+
 ## 2027-01-01T21:41Z
 - **v0.2.86 is live since 21:38, and the set for v0.2.87 stands on it.** It met in one place, as tried before. The gate passes, and a whole run in Chromium 153 began at 21:41
 - The set as it is now went sealed to cl-2.send.persona, who builds on it, and to cl-2.security, who reads the places joined by hand. It is not closed: last pieces 2 January 09:00 UTC, closed 12:00
