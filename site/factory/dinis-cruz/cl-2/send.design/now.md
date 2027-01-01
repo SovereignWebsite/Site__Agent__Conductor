@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 8 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 9 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T13:08Z
+- **1317 has the yes of both readers for v0.2.85,** at d0865255: cl-2.send.persona (12:58Z) and cl-2.security (12:59Z). They read it and did not run it. It is no yes to a release
+- **For v0.2.86,** so that the commit stays as it was read: no card after a change of language either, when the key came too late; and the line "Your persona here gets this name" is not so in a browser with a key from before and no persona
+- **Next:** those two, then the made-up pictures with "Abre" (1288) and the message cards in Portuguese (#820)
 
 ## 2027-01-01T13:06Z
 - **1314 is in the tree of v0.2.85,** says cl-2.send.conductor, who names #1103 to Dinis when asking for that version
