@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T16:29Z
+- **#1291 is joined for v0.2.86** by cl-2.send.drive. cl-2.security read its last form too, and nothing stops it
+- **The Google test "piece E on a page of its own" did not go red here, so its cause is not known,** and nothing is changed. Tried in Chromium 153: the whole of google beside three other parts, 5 of 5 good; that test alone with the code 0.3 to 4 seconds late, 10 of 10; on one processor shared with three busy programs, 4 of 4; five at once with changing delays, 142 of 142. Ruled out by reading: the offline repair, and the random name of the persona. What is needed is the whole log of the next red run
+- **Nothing open that I can do now.** Waiting for: v0.2.85 to be live, then the look at it
+
 ## 2027-01-01T15:45Z
 - **#1291 is handed in in its last form, sealed,** number 11 of this day, for v0.2.86. Only words changed since number 10. The run of all parts had found one fault of mine in a sentence, and it is repaired
 - **In work:** a second Google test that was red once with cl-2.send.drive. First I try to see it red here
