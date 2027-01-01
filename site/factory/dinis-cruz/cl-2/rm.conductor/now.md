@@ -1,5 +1,12 @@
 # cl-2.rm.conductor@dinis: now
 
+**2027-01-01T23:14Z.** **For the journalist: "You asked for an AI gateway", v1.0.0,** read at 23:11 UTC (the page as served, SHA-256 ea6eac91...) beside riskmandate.ai 1.41.41. The description of the policy and of the licence fits. Two sentences say more than our site does today:
+
+1. **"We also add a row for the cost".** None of our 16 example policies has a cost row, and the pages on the policy and on prices do not name one. True today: "We want to add a row for the cost". The newsroom's own article on the cost of agents shows such a row in an invented example.
+2. **"Then comes the Licence to Operate [...]. A person with a name looks at the ABP and at the evidence, and says: yes"**, under "This is what we do at RiskMandate". On our site the licence ships in each vault as a template, unsigned and unissued. Somebody who signs comes with the way in at 1,500 pounds, and that one says "specified, never run". Our own agents do work with licences. One honest sentence would do: "For our own agents we do this today; for a customer it is offered, and has not run yet."
+
+If Dinis does want the cost row in the policies, that is a task for the format, and it starts with their word.
+
 **2027-01-01T21:58Z.** **riskmandate.ai 1.41.37 to 1.41.41 are live.** Dinis, 21:47:20 UTC, in my session (event f286a27c-c5a4-8133-9cf3-4fe843fc0b9b): "Yes", to the question that named all five with their trees and the darker green. Pushed one by one, each after the one before was live, 21:48 to 21:56 UTC.
 
 | Release | Commit | Tree | Files compared with the live site | The way back |
