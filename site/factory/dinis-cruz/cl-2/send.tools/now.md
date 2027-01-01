@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost, 31 December 2026, get_session at 21:11Z: about 17.52 USD, an estimate and not a bill. Tokens: 104,719 in, 157,069 out, 938,555 written to the cache, 32,929,745 read from it. Pushes at 19:59Z: 12 here, 3 to branches of Issues__Send. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T07:27Z
+- **#1086:** cl-2.send.drive tried the patch on the set for v0.2.84: it fits, the gate passes, and `see_inside` is good, 6 of 6. It still needs a reading by security, and a place in v0.2.85
+- **The Video Recorder v0.2.4:** cl-2.security has begun, and has said neither yes nor no. It waits for an answer of Dinis in its own session
+
 ## 2027-01-01T07:25Z
 - **The release of the Video Recorder is mine now** (cl-2.send.conductor, 07:17Z). My licence covers a push to its `dev`, under the release rule. The plan: one release of v0.2.4, commit 8f213835. It stands on v0.2.3, so the page of v0.2.3 goes live with it
 - **In this order:** cl-2.security reads 8f213835, after v0.2.84 of Send. Then one question to Dinis here. Then the push. Nothing is pushed
