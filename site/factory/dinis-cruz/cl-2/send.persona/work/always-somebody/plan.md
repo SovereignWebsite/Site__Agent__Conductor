@@ -1,6 +1,6 @@
 # Always somebody: the plan, as decided
 
-By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **Nothing of it is built yet.** What came before: [the first plan](plan-before-the-decision.md).
+By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **A first form is built, and its own seven tests pass in Chromium. The older tests come next.** [How the line looks](line.png). What came before: [the first plan](plan-before-the-decision.md).
 
 **In short:** whoever opens a page of Send has a persona from that first page on. It is called "Persona FB27" until they give it a name. Its key is kept in this browser, the page says so in sight, and "Not here" deletes it.
 
@@ -24,7 +24,7 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security t
 | **After that** | It stays until the person deletes it, or the browser does |
 
 - **A name that somebody chose stays.** So does a two-word name that is already kept: it is on cards
-- **The four characters are a label and no proof.** There are 65,536 of them, so anybody can make a key that has the same. Nothing on Send compares by them. They are the last four of the whole SHA-256 of the key. Our pages show only its first 16, so nobody finds them in the number that people compare, and takes that for a check (cl-2.security)
+- **The four characters are a label and no proof.** There are 65,536 of them, so anybody can make a key that has the same. Nothing on Send compares by them. They are the last four of the whole SHA-256 of the key. Our pages show no more than its first 32, so nobody finds them in the number that people compare, and takes that for a check (cl-2.security)
 - **The browser is not asked to keep the storage for good** at the first visit, because Firefox can put a question of its own for that. It is asked at the first act
 
 ## Who gets none by itself
@@ -56,7 +56,7 @@ cl-2.send.conductor had asked for a fixed time. It has this question from me.
 > - **Who gets it:** nobody. No server of ours is told that it was made, or what it is called. It is not in the notes of the counting, and we never use it to recognise you. The private halves leave this browser only if you save your persona as a file, or keep it in your Google Drive. If you choose that it keeps itself in step with your Drive, it does so from then on without a press. Somebody else gets the public halves when you give them your key, or send something that carries it.
 > - **How long:** until you delete it, or the browser does. We cannot reach it. Safari deletes what a site keeps after seven days on which you used Safari and did not touch that site.
 > - **How to delete it:** press "Not here" on the line at the bottom of the page, or "Delete this persona" on your page. After either, this browser makes no other one until you ask for it, and keeps a note of that.
-> - **"Remove everything of Send from this browser"** on Keys deletes that note too. So if you open a page of Send here again, a new one is made.
+> - **"Remove everything from this browser"** on Keys deletes that note too. So if you open a page of Send here again, a new one is made.
 > - **If your browser sends Do Not Track or Global Privacy Control:** nothing is kept until you press something.
 
 The Portuguese follows when security has read the English. The pages that say today that nothing is kept before a press change in the same version, and so does principle 4 in PRINCIPLES.md.
@@ -85,6 +85,13 @@ The Portuguese follows when security has read the English. The pages that say to
 | **The words of the privacy page,** four places | Changed above |
 
 None of this is a yes to a release. The patch gets its own reading.
+
+## What came out differently while building
+
+- **The page of the persona, opened first of all,** makes none by itself. It shows who one would be, and a press keeps it, as today
+- **The line comes at once,** also where the line about what things cost is still there. On a wide window they lie one above the other. That way nobody has a key without being told
+- **The Portuguese of the privacy page** stands on the same page, under the English. That page has no address of its own in Portuguese yet
+- **Pictures of designs and our own checks** say that they want nobody
 
 ## What is not known
 
