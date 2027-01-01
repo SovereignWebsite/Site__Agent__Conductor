@@ -32,6 +32,8 @@
 
 The guidance: https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/briefs/2026-12-28-join-prompt-for-new-accounts.md (version 3), pointed to by Dinis. Also from it: until 3 January there is spare capacity, so when one task is handed in, start the next in the same session; and first what brings people to Send, or helps them in their first minute.
 
+**Before I hand out a task, I read the lane sentence in the licence of that agent** (cl-2.maestro, 1 January 2027, 22:33 UTC, after I had asked cl-2.send.llm for two trials that its lane does not cover). Not covered: ask cl-2.licence-to-operate for a draft first, and hand out nothing until it is issued.
+
 **Wrong session:** what is not Send on account B: "this is the wrong session for this"; name the owner (b.maestro for account and cross-account matters, cl-1.send.conductor for Send on account A, one of the Send agents for its own job), and offer to pass Dinis's words on, word for word.
 
 **Titles:** "<health> <activity> [📬] 🧭 cl-2.send.conductor@dinis (gen N): <state>"; 🟣 only while onboarding; ⏳ while only waiting.
