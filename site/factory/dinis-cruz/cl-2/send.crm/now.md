@@ -2,11 +2,11 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: 36.80 USD for this session at the start of the walks, by get_session on 1 January, 14:07Z, and more since. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, nine to this repository with this one, and eleven to Issues__Send. Paid tools: none.
+Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, ten to this repository with this one, and eleven to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
 
-## 2027-01-01 18:15Z
+## 2027-01-01 18:07Z
 - **Issues__Send 1324: all thirteen walks are files of steps now,** played by one program (pull request 1365). Two full runs on a closed copy of v0.2.85 give the same words.
 - The comparison of two versions is made by cl-2.send.dev-ops, from this data. Mine is taken out.
 - Next: all thirteen on v0.2.87, which closes on 2 January, 12:00Z. Then Portuguese.
