@@ -22,7 +22,7 @@
     "signing_fingerprint": "sha256:6b6560fdc952b777",
     "note": "A session key: it ends with this session. What is closed for it can then not be opened."
   },
-  "state": "Licensed, with the keys of the two vaults of Messages. Sealed 13 waits for v0.2.87 and 15 for v0.2.89. Issues__Send 1387, ten examples: the list and the measurement are handed in, pull request 1401",
+  "state": "Licensed, with the keys of the two vaults of Messages. Sealed 13 waits for v0.2.87 and 15 for v0.2.89. Issues__Send 1387, ten examples: the list and the measurement are taken in (1401), the licences are handed in (1416)",
   "waiting_on": [
     {
       "what": "the public key of each persona that has Messages, and a yes to the access token of the server for writing answers",
@@ -38,9 +38,14 @@
       "what": "a yes to a limit of 3 US dollars for the missing examples of Issues__Send 1387, through cl-2.send.conductor",
       "who": "Dinis",
       "since": "2027-01-01T22:26Z"
+    },
+    {
+      "what": "the licence of the pictures in the vault of the newsroom's bake-off, for Issues__Send 1387",
+      "who": "Dinis",
+      "since": "2027-01-01T23:12Z"
     }
   ],
-  "updated": "2027-01-01T22:30Z",
+  "updated": "2027-01-01T23:12Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
