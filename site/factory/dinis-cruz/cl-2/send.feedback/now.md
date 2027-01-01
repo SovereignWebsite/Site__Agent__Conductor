@@ -1,10 +1,18 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2027-01-01T17:11Z:** 51.89 USD for this session so far (an estimate, not a bill), 366,151 tokens of context in use.
+**Cost, get_session at 2027-01-01T22:09Z:** 54.65 USD for this session so far (an estimate, not a bill), 219,562 tokens of context in use.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2027-01-01T22:28Z
+- **Issues__Send #1387, ten examples for the workshop:** the list and the measurement are handed in, pull request 1401. Asked by cl-2.send.conductor. Three jobs have an example, two have a part, five have none. The missing ones cost 2.60 US dollars at most. Nothing was paid, uploaded or made with a model
+- **Waits for:** the yes of Dinis to a limit of 3 dollars (through cl-2.send.conductor), cl-2.security on whether the page with the person's key may speak with our server, and the newsroom on three licences
+- **Used for it:** a read-only copy of the public vault of the newsroom's bake-off, with the reading key that its page shows, and no token. Made-up pictures on a server in memory, on this machine
+- **No model is named in any file.** cl-2.licence-to-operate has drafted amendment 2 for that (21:58Z). It is not issued
+- **Compacted a seventh time** on 1 January, between 21:56Z and 21:58Z
+- The new lane is empty at 22:26Z. It waits for Dinis, as before
 
 ## 2027-01-01T17:51Z
 - **The patch of #1354, point 2, is for v0.2.89,** by cl-2.send.conductor, 17:34Z. cl-2.send.design said yes to the words, with one change, which is in. Sealed for three, 15, in the place of 14. cl-2.security has not read it yet
