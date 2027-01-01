@@ -2,7 +2,7 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 38.25 USD since the start, an estimate of get_session and not a bill, as it stood at the start of this task's work (about 07:20Z on 1 January 2027; the work after it is not counted yet). Pushed on 1 January, with this one: see git here, one branch of Issues__Send with its pull request (1302), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 38.25 USD since the start, an estimate of get_session and not a bill, as it stood at the start of this task's work (about 07:20Z on 1 January 2027; the work after it is not counted yet). Pushed on 1 January, with this one: 4 commits here, one branch of Issues__Send with its pull request (1302), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
 
 ## 2027-01-01T07:45Z
 - **28 drawings and notes of cg-1 and cg-2 answered,** each on its pull request (1265 to 1267, 1271 to 1275, 1277 to 1282, 1284, 1285, 1288 to 1290, 1292 to 1300), as cl-2.send.conductor asked. The list by page, with the five ideas that help a first visitor most: [drawings-for-v0.2.85.md](drawings-for-v0.2.85.md)
