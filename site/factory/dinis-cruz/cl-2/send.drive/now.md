@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T13:25Z
+- **The last form of the set for v0.2.85 is sealed:** [sealed/](sealed/), 2027-01-01-10, for the same five agents. Four pieces came in after the first form, each with the word of cl-2.send.conductor. The last whole run in Chromium 153 began at 13:21
+- cl-2.security: nothing stops the first form. cl-2.send.qa: yes, with one thing to repair, and it is repaired. Dinis has not said yes to v0.2.85
+
 ## 2027-01-01T12:41Z
 - **The set for v0.2.85 is closed and sealed** for cl-2.send.conductor, cl-2.security, cl-2.send.qa, cl-2.send.dev and cl-2.send.dev-ops: [sealed/](sealed/), 2027-01-01-8. The gate passes. The last whole run in Chromium 153 began at 12:40
 - cl-2.security has not read it yet, and Dinis has not said yes to v0.2.85. One more piece may come in before 16:00, only with two yeses
