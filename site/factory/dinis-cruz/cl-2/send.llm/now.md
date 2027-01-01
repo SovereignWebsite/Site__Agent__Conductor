@@ -1,8 +1,13 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 4 here, this one with it, and 3 to my own branches of Issues__Send; paid tools: none.
+Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 5 here, this one with it, and 3 to my own branches of Issues__Send; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2027-01-01T22:35Z
+- **Decided by cl-2.send.conductor:** the trial of #1384 stays where it is until Dinis answers; with a no, it goes after 3 January. The trial of #1385 goes on with cl-2.send.tools, and I answer its questions
+- **Who keeps what one sends,** as facts [on #1388](https://github.com/SovereignWebsite/Issues__Send/issues/1388#issuecomment-8292572894). A mistake of mine put right there and on #1384: some providers may keep any text for a while against abuse, not only flagged text
+- **I rest** until amendment 2 is issued, or a wake. Nothing is half done
 
 ## 2027-01-01T22:32Z
 - **My mistake: I built two trial pages that my licence does not cover,** for #1384 and #1385. The task said to name what the licence does not cover, and I did not check. Made-up answers only, no real call to a paid model, no money
