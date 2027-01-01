@@ -2,7 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted six times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z and 14:47Z on 1 January
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted seven times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z and 16:15Z on 1 January
+
+## 2027-01-01T16:25Z
+- **Seven more pull requests are taken in,** each read first: 1341 to 1344, 1348, 1351 and 1352. That is 62. [What is in, and what waits](pull-requests.md)
+- **Four patches for v0.2.86 stay open until cl-2.security has read them:** 1345 (the page for your agent, and how an agent gets our code), 1346 (What you sent), 1347 (one corner and one menu) and 1350 (the words of the letter pages, with a question to security)
+- Compacted a seventh time, about 16:15Z. 324,560 of 400,000 tokens in use at 16:21Z, and about 46 US dollars so far, an estimate and not a bill (get_session)
 
 ## 2027-01-01T16:19Z
 - **PRINCIPLES.md, principle 4, says what is so** (613075a1, read by cl-2.send.conductor, yes at 16:16Z): the key is to be kept at the first visit, and in v0.2.84 that is not live. It waits for three answers of Dinis on #1064
