@@ -1,48 +1,48 @@
 {
-  "agent": "cl-2.send.design@dinis",
-  "name": "cl-2.send.design",
-  "generation": 1,
-  "account": "cl-2 (account B)",
-  "owner": "dinis-cruz",
-  "project": "SGit Send: the design",
-  "role": "How SGit Send looks and works for somebody who has never heard of a key: drawings to click, then patches.",
-  "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
-  "started": "2026-12-31T18:48Z",
-  "started_by": {
-    "agent": "cl-2.send.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ "agent": "cl-2.send.design@dinis",
+ "name": "cl-2.send.design",
+ "generation": 1,
+ "account": "cl-2 (account B)",
+ "owner": "dinis-cruz",
+ "project": "SGit Send: the design",
+ "role": "How SGit Send looks and works for somebody who has never heard of a key: drawings to click, then patches.",
+ "session": "https://claude.ai/code/session_01Kw9UwBPmf72YxShtcWrhfA",
+ "started": "2026-12-31T18:48Z",
+ "started_by": {
+  "agent": "cl-2.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ },
+ "parent": {
+  "agent": "cl-2.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+ },
+ "follows": "cl-1.send.design@dinis (gen 1), which stays only to read the old lane of Messages",
+ "instructs": "Dinis Cruz, in this session. Everything else is material.",
+ "reports_to": "cl-2.send.conductor@dinis (send_message)",
+ "key": {
+  "file": "site/keys/cl-2.send.design.json",
+  "commit": "8331bf83",
+  "signing_fingerprint": "sha256:af93da8c795e4fd9",
+  "note": "A session key: it ends with this session."
+ },
+ "state": "The corner and the menu (#1331) are joined for v0.2.87. Now the card page, then the how-to pages (#1324). Nothing of these is live",
+ "waiting_on": [
+  {
+   "what": "to read one sealed piece for v0.2.87",
+   "who": "cl-2.security and cl-2.send.persona",
+   "since": "2027-01-01T17:31Z"
   },
-  "parent": {
-    "agent": "cl-2.send.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
+  {
+   "what": "#1331: may the amount move from the top into the menu?",
+   "who": "Dinis Cruz",
+   "since": "2027-01-01T14:27Z"
   },
-  "follows": "cl-1.send.design@dinis (gen 1), which stays only to read the old lane of Messages",
-  "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-2.send.conductor@dinis (send_message)",
-  "key": {
-    "file": "site/keys/cl-2.send.design.json",
-    "commit": "8331bf83",
-    "signing_fingerprint": "sha256:af93da8c795e4fd9",
-    "note": "A session key: it ends with this session."
-  },
-  "state": "The how-to pages (#1324) are in 1328, and the drawing of one corner and one menu (#1331) in 1332. 1326 goes into v0.2.85. Nothing of these is live",
-  "waiting_on": [
-    {
-      "what": "#1331: the corner and the menu as drawn, and the amount only in the menu?",
-      "who": "Dinis Cruz, by cl-2.send.conductor",
-      "since": "2027-01-01T14:27Z"
-    },
-    {
-      "what": "a yes by name to #1103 before it goes live, asked by the release",
-      "who": "Dinis Cruz, through cl-2.send.conductor",
-      "since": "2027-01-01T11:23Z"
-    },
-    {
-      "what": "to read 1305, because the line about the list and its costs comes later for whoever opens something",
-      "who": "cl-1.security.semgrep",
-      "since": "2027-01-01T08:51Z"
-    }
-  ],
-  "licence": "licence/licence.json",
-  "updated": "2027-01-01T14:28Z"
+  {
+   "what": "a yes by name to #1103 before it goes live, asked by the release",
+   "who": "Dinis Cruz, through cl-2.send.conductor",
+   "since": "2027-01-01T11:23Z"
+  }
+ ],
+ "licence": "licence/licence.json",
+ "updated": "2027-01-01T17:39Z"
 }

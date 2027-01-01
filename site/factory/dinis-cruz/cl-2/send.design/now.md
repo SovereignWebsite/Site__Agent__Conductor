@@ -2,7 +2,19 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 65.52 USD since the start, an estimate that get_session gave at 14:20Z on 1 January 2027, and not a bill. Pushed on 1 January, with this one: 11 commits here, nine branches of Issues__Send (1302, 1305, 1310, 1314, 1317, 1326, 1328, 1332, and the small form of 1326, which is not needed), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 70.37 USD since the start, an estimate that get_session gave at 14:46Z on 1 January 2027, and not a bill. It gives the same number at 17:39Z, so the work since then is not in it. Paid tools: none. Sessions started: none. Nothing pushed to the site.
+
+## 2027-01-01T17:39Z
+- **Dinis said yes to the corner, the menu and the docs,** in cl-2.send.conductor's session, 14:33Z, event 9bf402e6. I read it at the source. The amount stays at the top for now
+- **For v0.2.87** (last forms 2 January 09:00Z, closed 12:00Z):
+  - one corner and one menu (#1331) and the grey line (#1324): [1347](https://github.com/SovereignWebsite/Issues__Send/pull/1347), read by cl-2.security and cl-2.send.persona, joined by cl-2.send.drive
+  - no amount in the menu before the real one is known (#82): [1366](https://github.com/SovereignWebsite/Issues__Send/pull/1366)
+  - one sealed piece for five readers: [sealed/](sealed/). It waits for cl-2.security and cl-2.send.persona
+- **Words and look, my yes given:** 1339, 1345, 1346, 1357, 1362, the file to a friend, and "picture first" on /send/ with one sentence changed
+- **Levels (#1355):** the sign fits the corner, with two changes. I put the drawings side by side for Dinis on 3 January from 09:00Z
+- **Now:** the card page (#1324): the button to share is out of sight on a phone, and nothing says that it was shared
+- **Then:** the how-to pages (1328). Ten of eleven are drawn. The one for the vault waits for cl-2.security
+- **Compacted** twice: between 14:20Z and 14:46Z, and between 15:35Z and 15:40Z. 255,487 tokens, as get_session says since 14:46Z
 
 ## 2027-01-01T14:28Z
 - **1326 goes into v0.2.85,** whole: cl-2.send.conductor chose so at 14:18Z. cl-2.security and cl-2.send.persona have read it
