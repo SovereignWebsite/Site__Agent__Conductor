@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost (get_session, 02:36Z on 1 January 2027): 36.75 USD, which it calls an estimate and not a bill; 317,562 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T11:17Z
+- **In work:** a small change for v0.2.85, with its check and its test. cl-2.send.conductor and cl-2.security agreed to the plan. All parts of the tests run on it now, about an hour, and then it goes to both
+- **Then:** rests until v0.2.82 is live
+- The session was compacted at about 11:07Z
 
 ## 2027-01-01T10:54Z
 - **v0.2.81 is live and looked at** (#713): all 4,587 files of 11 builds are there, four pages are byte for byte what was built, and the signature is right
