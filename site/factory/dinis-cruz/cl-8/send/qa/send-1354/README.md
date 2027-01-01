@@ -59,7 +59,39 @@ At 1280 px the header and its menu are open, hence the longer counts. The page h
 
 ## Checks of synthetic's stops
 
-Waiting for cl-8.send.synthetic's stops (asked at 17:00 UTC). Each will be marked holds, does not hold, or could not check, with a screenshot.
+cl-8.send.synthetic's walk: ../../synthetic/send-1354/README.md (f9e90aa), the same commit 89845a5. Each stop and doubt in its table, checked again here by a separate script (tools/stops.js) on my own copy, in the same conditions (Portuguese browser where it was Portuguese, 195 CSS px at 200% for large text, 1280 px for the laptop). My own journeys above were written and pushed (57d3d2d) before I read its walk. I have not read account B's walk.
+
+| Id | Person and stop (synthetic) | Check | What I saw | Shot |
+|---|---|---|---|---|
+| S1 | Rita: home in Portuguese by itself | holds | h1 "O que queres fazer?", lang pt-PT, with a pt-PT browser | |
+| S2 | Rita: photo chosen, Google Drive preselected, "Entrar com o Google e enviar" (stops) | holds | Drive checked; the button is "Entrar com o Google e enviar" | S02 |
+| S3 | Rita: saved picture 2.6 MB, named a-file-for-you.png (doubts) | holds | a-file-for-you.png, 2.54 MB for a 25 KB photo; "Envia-a como ficheiro" shown | |
+| S4a | sister: the picture sent as a file opens | holds | "Aqui está apartamento.jpg" | |
+| S4b | sister: the picture made a photo by a chat (stops) | holds | the picture saved again as JPEG: "chegou como fotografia, e o ficheiro perdeu-se. Pede a quem te enviou que envie a mesma imagem outra vez" | S04b |
+| S5 | Tom (200%): "A password" below the fold, about 1.1 screens | holds | its top at 1.24 screens | |
+| S6 | Tom: the password box about 1.7 screens down; sticky header about a fifth (doubts) | holds | 1.65 screens; header 20% of the screen | S06 |
+| S7 | Tom: the label breaks as "passwor / d" | holds | the break falls inside the word: "passwor / d" | S06 |
+| S7b | Tom: "21 of 240 bytes"; the 7 January 2027 warning (doubts) | holds | both, word for word | |
+| S9 | Joana (1280, keyboard): 56 Tabs to "A password"; 5 with "Skip to the page" (doubts) | holds | 56 in my own walk; the first Tab stop is "Skip to the page", then 5 more | |
+| S10 | Joana: 50 Tabs to the box, 3 to "Save the picture" | holds | 50 and 3 in my own walk; Enter saves send-picture.png | |
+| S11 | Joana day 2: "User area" 43 Tabs; opens "A new persona, in one press" (doubts) | holds | 43 Tabs; /login/ "A new persona, in one press" | S11 |
+| S12 | Joana day 2: "Your files", 47 Tabs; "Nothing here yet" (stops) | holds | 47 Tabs; "Nothing here yet ... Files that you sent inside a picture, secrets, and messages" under "What is not in this list". (My own walk counted 150 Tabs to "Your files" at 1280: it aimed at another copy of the link; 47 is right.) | |
+| S13 | Joana day 2: "What you sent" empty (stops) | holds | the same in my L2 walk, in all five ways | 05 |
+| S14 | agent: /llms.txt promises "stop it for everybody"; /sent/ says pictures cannot be stopped (stops) | holds | llms.txt line 103; /sent/ "nobody can stop them" | |
+| L2b | agent: sends a photo by accessible names only | holds | my agent walk: every control found by role and name, at 390 and 1280 | |
+| S15 | Sam (45 MB): Drive chosen, "Sign in with Google and send", small preview offered | holds | all three | |
+| S16 | Sam: "Google treats Send and some other sites of ours as one app" (doubts) | holds | the sentence, word for word | |
+| S17 | Sam: "In a picture" says the file is too large (goes on, clear) | holds, with more | "This file is 45.00 MB. A picture takes up to 20 MB"; but "Make the picture" stays on offer and does nothing visible (my finding 4) | 07 |
+| S18 | Sam: "More choices" names send.sgraph.ai (doubts) | holds | "The Send server is send.sgraph.ai" | |
+| S19 | Sam: "Sign in with Google and send" shows "Waiting for the Google window…" | holds | the window tried accounts.google.com; the browser refused it; the page waits | S19 |
+| S20 | Priya (390, 90 MB): name cut to "wedding-…90MB.mp4"; Drive chosen | holds | as said | |
+| S21 | Priya: "I have an access key" opens a key box, "The key goes only to send.sgraph.ai" | holds | a key box opens in place (the link's address is /settings/, the page does not go there) | |
+| S22 | Priya: /use/pricing/: Starter Pack £5, keys made by hand, under 4 MB needs a key (stops) | holds | all three sentences | |
+| S23 | Priya: the key way for 90 MB: "under 4 MB", "Encrypt and send" greyed (stops) | holds | "This file is 90.00 MB. A file has to be under 4 MB, also in a vault"; the button is disabled | S23 |
+| L3b | Priya: on a phone the Google window is another tab | could not check | needs a real phone | |
+| S24 | header price beside "User area": £4.95 on one load, £5.00 on others | holds in part | a price shows; £5.00 on three loads, £4.95 not seen | |
+
+Stops from synthetic's walk that my own walk did not find: S3, S4b (the picture as a photo), S7 (the word break), S11, S16, S18, S21 to S23 (the key way), S24. Stops from my walk that synthetic's did not name: keyboard focus after "Choose a file" (finding 2), "Make the picture" for a too-large file (finding 4), the badge target size (finding 6).
 
 ## Shots
 
@@ -76,9 +108,15 @@ JPEG, 390 px wide, all in shots/:
 | 07-l3-picture-too-large-390.jpg | "In a picture" for the film: the note, and "Make the picture" still there |
 | 08-zoom200-at-390-scrolls-sideways.jpg | 200% zoom on a phone |
 | 09-badge-target-size-390.jpg | the small version badge in the header |
+| S02-rita-pt-google-first-390.jpg | S2: Rita's photo, Portuguese page, Google Drive chosen |
+| S04b-sister-photo-lost-390.jpg | S4b: the picture arrived as a photo, the file is lost |
+| S06-tom-200pc-password-page-390.jpg | S6, S7: 200% zoom, the password page, the label broken inside the word |
+| S11-joana-user-area-persona-1280.jpg | S11: "User area" opens "A new persona" |
+| S19-sam-waiting-for-google-1280.jpg | S19: waiting for the Google window |
+| S23-priya-key-way-under-4mb-390.jpg | S23: the key way for 90 MB, under 4 MB only, button greyed |
 
 ## Tools
 
-tools/walk.js runs a journey (tools/journeys/*.json) in the five ways at both widths; tools/axe.js runs axe-core. To run them: serve www/ on 127.0.0.1:8854, then `node walk.js journeys/L1-photo.json out/`.
+tools/walk.js runs a journey (tools/journeys/*.json) in the five ways at both widths; tools/stops.js checks synthetic's stops; tools/axe.js runs axe-core. The "sent as a photo" picture of S4b is the saved picture written again as a JPEG (quality 85), as a chat does. To run them: serve www/ on 127.0.0.1:8854, then `node walk.js journeys/L1-photo.json out/`.
 
 Nothing in these walks looked like a weakness. Anything that does goes to the conductor by message only, for cl-2.security.
