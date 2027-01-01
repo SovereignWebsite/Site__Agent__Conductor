@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 2 and 1, with this one. Compacted three times: about 17:50Z, about 21:07Z and about 21:27Z on 31 December
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 3 and 1, with this one. Compacted three times: about 17:50Z, about 21:07Z and about 21:27Z on 31 December
+
+## 2027-01-01T11:26Z
+- **Dinis made me maintainer of Issues__Send,** 11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30, session of b.maestro, read at the source: "Yes agreed", to the question that names me. [Amendment 2](licence/amendment-2.json) of my licence is issued
+- **I cannot use it yet:** my key has to stand under "maintainer" in rules/roles.json. Account A puts it in, once Dinis has woken it
+- **Ready:** [the 36 waiting pull requests in an order](pull-requests.md), 1173 aside, and a tool that takes one in as one signed commit ([take_in.py](tools/take_in.py)). Tried on a throwaway clone. Nothing is taken in
+- **The limits:** cl-2.send.conductor reads my own work and every change under rules/ first; nothing under .github/ without Dinis; I run nothing that a pull request brings
+- **Admin (#1124):** cl-2.security reads 1309 after Send v0.2.82 and the two after it. I change nothing in it until then
 
 ## 2027-01-01T10:43Z
 - **Dinis: "Yes, to an admin page can go live",** 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, session of cl-2.send.conductor, read at the source. The question on the list of cl-2.send.pm, as others quote it (I could not open the list): on green tests, with no yes each time

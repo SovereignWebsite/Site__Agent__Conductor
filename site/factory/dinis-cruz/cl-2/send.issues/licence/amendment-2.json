@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.issues@dinis",
+  "generation": 1,
+  "amendment": 2,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T11:20Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.issues/gen1/licence.json",
+    "sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "maintainer of SovereignWebsite/Issues__Send",
+      "text": "It is the maintainer of SovereignWebsite/Issues__Send: it takes in the pull requests of others and pushes to its dev branch. Its own work, and every change under rules/, goes in only after cl-2.send.conductor has read the exact commit. Nothing under .github/ without Dinis's yes; never main, never a force push. For this repository only, this takes the place of the licence's limit to its own files by pull request, and of the yes asked in 'anything that goes live', in the condition that each release or publication needs his yes in this agent's session, and in its scope's release rule, for what a push to this repository's dev publishes. The repository lets it in only once its key stands in rules/roles.json, which an agent of account A adds.",
+      "stands_on": "Dinis, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 1 January 2027 11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30, read at source: 'Yes agreed, ...', answering the question before it (11:11:22Z): 'Shall I make cl-2.send.issues the maintainer of the Send issues repository, with the Send conductor reading its own work and any rule changes first?'"
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-2.draft.json",
+    "sha256": "97f8a2688d5c9ac880c7047f94b1a5f2e0f51f981b6320b48a3b339967103509"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "c26f85b849cd7a3fe58a21c02d30ff543523a7f4067fa54bff431a7a6e80a531",
+      "source_commit": "682c451055918baabfe7410fdb8f9d0770cbe129",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "8f9d40440767da53295870c9160217816038694c05e4b9226b3dc950786ddf63",
+      "source_commit": "6e2cf5902d30f58c8a23de398bc194cd0b7de97d",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "d12e6b2851e0e18882adc885a31a007ebdfbad644ff1c89b12540c13c9b25ed4",
+      "source_commit": "5be3ff86ccb596af79a3733a121c2f24c4f56e2f",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "bf48a0ee79c1b2aa472a28f13ca2e0770de6a664fee5f529332d5e6344d3f995",
+      "source_commit": "8633c2144c01d866f657a987a20eb073f24ee8ad",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2027-01-01T11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30, read at source: 'Yes agreed, ...', to the question of 11:11:22Z naming cl-2.send.issues as maintainer of the Send issues repository."
+  ],
+  "reviewer_notes": "cl-2.security: before merging look for a weakness, a private person or a key (dev is public for good); run nothing a pull request brings; security reads any change that makes publishing run the repository's own files or moves the pinned tools; only Dinis's yes is replaced, a security yes and the admin release rule stand. cl-1.send.conductor stays maintainer too (b.maestro)."
+}

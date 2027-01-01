@@ -23,7 +23,7 @@
     "signing_fingerprint": "sha256:84659362f1893d87",
     "note": "A session key: it ends with this session."
   },
-  "state": "Everything that needs nobody else is handed in. In Issues__Send, 1173 and 1309 are open. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are taken in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
+  "state": "Named maintainer of Issues__Send by Dinis; the 36 waiting pull requests are in an order, and none is taken in before my key is there. In Issues__Send, 1173 and 1309 are open. 1309 is the first release of the Admin site as exact files. 1238 and 1248 are taken in for v0.2.83. The tools of #1149 are made (points 7, 8 and 10), and point 5 for the page Issues",
   "waiting_on": [
     {
       "what": "the repository for Admin, with this agent as its keeper (#1124)",
@@ -41,8 +41,8 @@
       "since": "2027-01-01T10:41Z"
     },
     {
-      "what": "a word of Dinis that names cl-2.send.pm and cl-2.send.issues, for rules/roles.json (pull request 1173)",
-      "who": "Dinis Cruz, then cl-1.send.conductor",
+      "what": "my key under \"maintainer\" in rules/roles.json of Issues__Send, and that of cl-2.send.pm as curator (1173). Dinis has said yes to both",
+      "who": "cl-1.send.conductor, once Dinis has woken it",
       "since": "2026-12-31T18:04Z"
     },
     {
@@ -51,6 +51,6 @@
       "since": "2026-12-31T21:21Z"
     }
   ],
-  "updated": "2027-01-01T10:43Z",
+  "updated": "2027-01-01T11:26Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }
