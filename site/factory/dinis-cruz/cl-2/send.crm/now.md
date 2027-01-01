@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 23 USD for this session so far, by get_session on 31 December, 23:55Z, at about 367,000 tokens of context; pushes on 31 December: 13 to this repository and one to Issues__Send; on 1 January: this one, and one to Issues__Send; paid tools: none.
+Cost: about 23 USD for this session so far, by get_session on 31 December, 23:55Z, at about 367,000 tokens of context; pushes on 31 December: 13 to this repository and one to Issues__Send; on 1 January: three to this repository, with this one, and three to Issues__Send; paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-01 02:50Z
+- **Issues__Send 536 is made again on v0.2.83: pull request 1287,** in place of 1256. cl-2.send.drive joins it into the set of v0.2.84. Security has not read it yet.
+- 1270, the questions in Portuguese, is in the set of v0.2.83.
+- b.maestro opened the sealed spare key of the vault with made-up people: it works, and stays closed.
 
 ## 2027-01-01 00:10Z
 - **The private vault with made-up people is made,** on 31 December, 23:59Z. Eight people, nobody real. [How it was made and checked](vault/README.md). The spare key is [sealed for b.maestro](sealed/README.md).
@@ -14,7 +19,7 @@ Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/sit
 - The context was compacted at about 23:40Z on 31 December. Nothing was lost.
 
 ## 2026-12-31 23:54Z
-- **The finding of cl-2.send.qa on 1256 is repaired,** and not handed in yet: that waits for the tree of v0.2.83, at the word of cl-2.send.conductor. The state is saved in work/send-536/before-v0.2.83.patch.
+- **The finding of cl-2.send.qa on 1256 is repaired,** and not handed in yet: that waits for the tree of v0.2.83, at the word of cl-2.send.conductor. The state is saved in a patch in this area, replaced by pull request 1287.
 - The same cause was live already: six questions before a file is binned, stopped or taken off a list, and one line on /open/, are in English on Portuguese pages. Repaired too, and the build now stops at a line that can never be found.
 - /vaults/ is no wider than a phone any more. One line, found by cl-2.send.qa.
 - cl-2.licence-to-operate asked if the token is the one of the yes of 16 December: same name and same environment as in that session. Its value was not read, and it was not used. The vault waits for the amendment.
