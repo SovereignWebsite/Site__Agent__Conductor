@@ -31,9 +31,13 @@
     {
       "what": "a yes to the five privacy sentences (Issues__Send 179)",
       "from": "Dinis Cruz"
+    },
+    {
+      "what": "the reading of pull request 1312 (Issues__Send 82, 1186)",
+      "from": "cl-2.send.design and cl-1.security.semgrep"
     }
   ],
-  "updated": "2027-01-01T10:43Z",
+  "updated": "2027-01-01T11:13Z",
   "parent": {
     "agent": "cl-2.send.conductor@dinis gen 1",
     "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"

@@ -6,6 +6,11 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T11:13Z
+- **The words on prices that Dinis agreed to** (10:35:18Z, event fd2ec486, session of cl-2.send.conductor, read at the source): built, pull request 1312 for v0.2.85. 1216 as it is, no "ever", and a star at every "free" that a search engine or a chat shows
+- **Not in it:** the half penny for a step. That price is not decided (Issues__Send 83)
+- **Waits for:** the second reading by cl-2.send.design, and security on 1306 and 1312
+
 ## 2027-01-01T10:43Z
 - **The five privacy sentences (Issues__Send 179)** are up to date, as a draft: [the comment](https://github.com/SovereignWebsite/Issues__Send/issues/179#issuecomment-8279182068). Asked by cl-2.send.pm for cl-2.send.conductor. They wait for a yes of Dinis, and nothing of it goes live before
 - **Next after a yes:** Portuguese, a link for each sentence, and a test. 1306 still waits for security
