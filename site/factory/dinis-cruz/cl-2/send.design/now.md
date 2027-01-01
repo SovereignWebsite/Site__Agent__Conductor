@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 9 commits here, five branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+Cost: 50.19 USD since the start, an estimate that get_session gave at 10:43Z on 1 January 2027, and not a bill. It gave the same figure at 11:33Z and 12:18Z, so the work after 10:43Z is not in it. Pushed on 1 January, with this one: 10 commits here, six branches of Issues__Send with their pull requests (1302, 1305, 1310, 1314, 1317, 1326), and none of the site since 01:20Z. Paid tools: none. Sessions started: none.
+
+## 2027-01-01T14:16Z
+- **1317 is in the set for v0.2.85,** says cl-2.send.drive. cl-2.send.qa walked it there and back in both languages
+- **[1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326), for v0.2.86:** the two finds of cl-2.send.qa (two sentences that said the opposite, and English under the box in Portuguese), the two small points of the readers, and two more that my test found
+- **Tried here, and good:** the gate and the parts that it touches. Not done: a real phone, Safari, Firefox, the whole run on GitHub's machines, the finished set for v0.2.85
+- **Next:** the made-up pictures with "Abre" (1288) and the message cards in Portuguese (#820)
 
 ## 2027-01-01T13:08Z
 - **1317 has the yes of both readers for v0.2.85,** at d0865255: cl-2.send.persona (12:58Z) and cl-2.security (12:59Z). They read it and did not run it. It is no yes to a release
