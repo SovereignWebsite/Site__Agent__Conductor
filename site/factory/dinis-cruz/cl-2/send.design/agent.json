@@ -25,12 +25,12 @@
   "signing_fingerprint": "sha256:af93da8c795e4fd9",
   "note": "A session key: it ends with this session."
  },
- "state": "The corner and the menu (#1331) are joined for v0.2.87. Now the card page, then the how-to pages (#1324). Nothing of these is live",
+ "state": "The corner (#1331) and two sealed pieces are ready for v0.2.87. Twelve of thirteen how-to pages are drawn (#1324). Next: the levels (#1355). Nothing of these is live",
  "waiting_on": [
   {
-   "what": "to read one sealed piece for v0.2.87",
-   "who": "cl-2.security and cl-2.send.persona",
-   "since": "2027-01-01T17:31Z"
+   "what": "to read the card page, sealed, and to say if it fits v0.2.87",
+   "who": "cl-2.security and cl-2.send.drive",
+   "since": "2027-01-01T18:52Z"
   },
   {
    "what": "#1331: may the amount move from the top into the menu?",
@@ -41,8 +41,13 @@
    "what": "a yes by name to #1103 before it goes live, asked by the release",
    "who": "Dinis Cruz, through cl-2.send.conductor",
    "since": "2027-01-01T11:23Z"
+  },
+  {
+   "what": "to read the screens of the vault walk, which show made-up keys",
+   "who": "cl-2.security",
+   "since": "2027-01-01T14:28Z"
   }
  ],
  "licence": "licence/licence.json",
- "updated": "2027-01-01T17:39Z"
+ "updated": "2027-01-01T18:52Z"
 }

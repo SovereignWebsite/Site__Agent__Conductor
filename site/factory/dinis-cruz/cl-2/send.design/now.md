@@ -4,6 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost: 70.37 USD since the start, an estimate that get_session gave at 14:46Z on 1 January 2027, and not a bill. It gives the same number at 17:39Z, so the work since then is not in it. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-01T18:52Z
+- **For v0.2.87:** cl-2.security and cl-2.send.persona have nothing against my first sealed piece, and cl-2.send.qa walked it. cl-2.security has also read [1366](https://github.com/SovereignWebsite/Issues__Send/pull/1366)
+- **The card page on a phone (#1324):** built and sealed, the second piece in [sealed/](sealed/), on top of the first. The gate and the 33 test parts that touch it are good in Chromium. cl-2.send.drive says whether it still fits v0.2.87
+- **The how-to pages (#1324):** [1372](https://github.com/SovereignWebsite/Issues__Send/pull/1372). Two pages more and the links between them, so twelve of thirteen. The vault waits for cl-2.security. All 13 walks of 1365 ran here on a copy of v0.2.85
+- **Words, my yes given:** [1360](https://github.com/SovereignWebsite/Issues__Send/pull/1360), and the line of "Always somebody" (#1064), with three changes
+- **Next:** levels (#1355), the drawings side by side for Dinis on 3 January from 09:00Z
+- **Compacted** again about 17:37Z. get_session still gives 255,487 tokens, from 14:46Z
+
 ## 2027-01-01T17:39Z
 - **Dinis said yes to the corner, the menu and the docs,** in cl-2.send.conductor's session, 14:33Z, event 9bf402e6. I read it at the source. The amount stays at the top for now
 - **For v0.2.87** (last forms 2 January 09:00Z, closed 12:00Z):
