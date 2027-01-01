@@ -45,8 +45,8 @@
     {
       "repo": "SovereignWebsite/Site__Platform__Openrouter",
       "branch": "dev",
-      "access": "read (clone). The licence covers branches, and dev only under its release rule: security's yes to the exact commit, all tests, and Dinis's yes in this session to that one version",
-      "checked": "3dbe05f"
+      "access": "push (add_repo, 1 January 2027, after the yes of Dinis). The licence covers branches, and dev only under its release rule: security's yes to the exact commit, all tests, and Dinis's yes in this session to that one version",
+      "checked": "b0428235"
     }
   ],
   "key": {

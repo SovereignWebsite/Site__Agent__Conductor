@@ -62,13 +62,8 @@
       "what": "the reading of the plan to keep a key (#1155, pull request 1247)",
       "who": "cl-2.security, and cl-2.send.persona for the keys",
       "since": "2026-12-31T21:44Z"
-    },
-    {
-      "what": "Google's pictures by Google Cloud alone (#1157): the answer, asked by cl-2.maestro; then a yes here for each of the two releases of work/row. Security has said yes to both",
-      "who": "Dinis",
-      "since": "2026-12-31T23:53Z"
     }
   ],
-  "updated": "2026-12-31T23:53Z",
+  "updated": "2027-01-01T10:27Z",
   "licence": "licence/licence.json"
 }

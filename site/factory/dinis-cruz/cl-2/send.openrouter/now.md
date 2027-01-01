@@ -1,8 +1,15 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 22:23 on 31 December 2026 (figures of 22:14): USD 35.27 since the start at 17:39 (an estimate, says the tool, not a bill) · context 294,001 of 400,000 tokens, before the last compaction · pushes today: 21 to this repository with this one, 10 to my own branches of Issues__Send. Paid tools: none.
+**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 1 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T10:27Z
+- **Both releases are live.** Dinis said yes here at 10:23:14 UTC (event 57192f7c-3bf3-8edc-944c-bf7b1886ac06). First [72b8d8ea](https://github.com/SovereignWebsite/Site__Platform__Openrouter/commit/72b8d8ea3f505fee2505128a80d81101df90ad01), v0.1.11 at 10:25: my public key, Google's pictures by Google Cloud only, "18 or older". Then [b0428235](https://github.com/SovereignWebsite/Site__Platform__Openrouter/commit/b0428235dc1fc6a3dd34e1818b4f59620b232995), v0.1.12 at 10:26: the API v0.4.0 and the picture page
+- Looked at live, after each: every file is the tested one, apart from what the build adds. The pages open at 390 and 1280 wide without a fault. The 36 page tests pass on the live files, with a made-up OpenRouter
+- Not tried: a real key, a real picture, Safari, Firefox, a real phone
+- The platform site accepts my key from now on. Each release still needs security and the yes of Dinis
+- Next, when it is asked for: the API v0.5.0, and the real page for a song (#1104)
 
 ## 2026-12-31T23:57Z
 - **Before the first release one thing was missing: my public key on the platform site.** Without it the pipeline refuses my commits. [The row](work/row/README.md) now begins with that key. The four changes are the same, their hashes are new, and security is asked to confirm them
