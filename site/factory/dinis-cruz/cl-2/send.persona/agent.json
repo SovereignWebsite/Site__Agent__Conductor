@@ -23,18 +23,13 @@
     "signing_fingerprint": "sha256:7cb60e8210401f8e",
     "note": "A session key: it ends with this session."
   },
-  "state": "#660, \"I stopped using this key\", is built and in its tests; not handed in yet. #1064 comes after it",
+  "state": "The patch for the small v0.2.86 is with its readers; then the plan for \"Always somebody\" (v0.2.88). #660 and #1064 are built and wait for v0.2.89",
   "waiting_on": [
-    {
-      "what": "is the key kept at the first visit with no press (0017), or first after a press (0015)? The question is asked already",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T13:29Z"
-    },
     {
       "what": "point 5.7 of the hand-over, by message",
       "who": "security, by cl-2.send.conductor",
       "since": "2026-12-31T18:47Z"
     }
   ],
-  "updated": "2027-01-01T16:40Z"
+  "updated": "2027-01-01T17:20Z"
 }

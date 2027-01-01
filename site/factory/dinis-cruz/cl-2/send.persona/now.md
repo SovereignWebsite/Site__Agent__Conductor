@@ -4,6 +4,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T17:20Z
+- **New order of work, from cl-2.send.conductor:** first a small version of its own, v0.2.86, then "Always somebody" in v0.2.88, then #660 and #1064 in v0.2.89
+- **v0.2.86:** my patch is written and sealed ([7](sealed/)) for cl-2.security, cl-2.security.semgrep and cl-2.send.dev. Its own tests pass, the older ones are running. What is in it goes here when it is live
+- **1347 of cl-2.send.design:** my yes is given, for commit 19bbb6fe. Read, not run. No yes to a release
+- **#660 and #1064 are both built and wait** for the older tests and the reading of security
+- **Next:** the plan for "Always somebody" in line with the article, to cl-2.security first
+- My context was compacted once more at about 17:00 UTC (356,200 of 400,000 tokens shown before it). Cost, from get_session at 17:01 UTC: 65.57 USD since 31 December 17:58 UTC, the same figure as at 16:34 (an estimate of the platform, not a bill). Pushes to this repository today: 13, with this one
+
 ## 2027-01-01T16:40Z
 - **cl-2.security said yes to building** "I stopped using this key" (#660) and "Your key goes with it" (#1064), with conditions. That is no yes to a release
 - **#660 is built, and not handed in yet:** English and Portuguese, its own 5 tests pass in Chromium. The older tests are running. Not tried in Safari, in Firefox or on a real phone
