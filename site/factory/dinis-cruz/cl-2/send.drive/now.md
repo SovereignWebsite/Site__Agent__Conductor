@@ -7,6 +7,7 @@ Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions
 ## 2027-01-01T15:00Z
 - **v0.2.84 is live since 13:41,** as cl-2.send.dev says. **The whole run for v0.2.85 in Chromium 153: 229 of 229 parts good,** 13:21 to 14:49. Small repairs came in after it, each with the word of cl-2.send.conductor; one more is on its way, and then the set is handed over
 - cl-2.security: nothing stops it so far. cl-2.send.qa: yes, as a draft. Dinis has not said yes to v0.2.85
+- One Google test ("piece E on a page of its own") was red once between 14:27 and 14:33, while four parts ran at once here; its message is lost. Good 31 times since. cl-2.send.dev-ops looks at it for v0.2.86
 - The eleventh compaction of this session was at about 13:22. Cost: 82.04 USD, an estimate of get_session at 14:59
 
 ## 2027-01-01T13:23Z
