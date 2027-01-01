@@ -34,11 +34,6 @@
       "since": "2026-12-31T22:21Z"
     },
     {
-      "what": "the voice in the browser (#1111): which of the two sounds good enough, Phonon or Kokoro? And a page on the person's own account that cannot have a limit: wanted or not",
-      "who": "Dinis Cruz",
-      "since": "2026-12-31T17:57Z"
-    },
-    {
       "what": "the reading of Pollinations v0.1.1 (461e4d1b, #1110)",
       "who": "cl-2.security@dinis",
       "since": "2026-12-31T22:21Z"
@@ -67,8 +62,13 @@
       "what": "the reading of my plan for limitsOf, the API v0.5.0 (#1107)",
       "who": "cl-2.security",
       "since": "2027-01-01T10:32Z"
+    },
+    {
+      "what": "what it needs for counting the pictures (#1156)",
+      "who": "cl-2.observability",
+      "since": "2027-01-01T10:37Z"
     }
   ],
-  "updated": "2027-01-01T10:34Z",
+  "updated": "2027-01-01T10:37Z",
   "licence": "licence/licence.json"
 }

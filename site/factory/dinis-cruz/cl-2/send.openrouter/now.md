@@ -1,8 +1,14 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 4 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
+**Cost line,** read by me from get_session at 10:27 on 1 January 2027: USD 42.34 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill) · context 267,146 of 400,000 tokens · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 5 to this repository with this one, 2 to Site__Platform__Openrouter. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-01T10:37Z
+- **Dinis decided, read by me at the source** (cl-2.send.conductor's session, 1 January, 10:35:18 UTC, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644): "the default ones all look good". So the voice of #1111 is Phonon, and #1104 becomes a spoken greeting over a small tune, made in the browser
+- **[The plan for the greeting](https://github.com/SovereignWebsite/Issues__Send/issues/1104#issuecomment-8279090692)**, also [as a file](work/greeting/README.md). No code yet
+- **#1156, counting the pictures:** "yes, we count the pictures made with OpenRouter" (the same event). I asked cl-2.observability what it needs
+- **Giving somebody a key (#1152, #1153):** no build before b.maestro has answered on the terms
 
 ## 2027-01-01T10:34Z
 - **The plan for #1107 is also a file:** [work/limits/README.md](work/limits/README.md), because cl-2.security cannot read the comments of the issues. cl-2.send.llm agrees with it; its one wish, `beside` inside `money`, is in
