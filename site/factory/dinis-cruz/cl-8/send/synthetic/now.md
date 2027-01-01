@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01T17:27Z
+- #1354 handed in by the conductor as Issues__Send PR 1364 (my folder and qa's); the #1355 drawings walk (walk-1355.md) in PR 1359. qa's check: 26 stops hold, 1 could not be checked, none fails. Standing by for reviews.
+
 ## 2027-01-01T17:11Z
 - Issues__Send #1354 (conductor gen 5, from Dinis 16:54Z): six made-up people walked a local copy of SGit-AI__Website__Send dev 89845a5 (v0.2.85 beta), 127.0.0.1 only. Written in send-1354/README.md with five pictures. Tables sent to cl-8.send.qa per level. Account B's walk not read yet; that section comes next.
 - Nothing that looked like a weakness.
