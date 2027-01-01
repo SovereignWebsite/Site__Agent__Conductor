@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:19Z
+- Issues__Send #1354 (conductor gen 5, Dinis 1 Jan ~16:54Z): checks of the level walk on a local copy of SGit-AI__Website__Send 89845a5 (v0.2.85). First results in send-1354/README.md: level 1 photo and password complete in all five ways (mouse, keyboard, zoom 200%, text zoom, agent) at 390 and 1280; doubts at level 1 (Drive preselected; keyboard focus after Choose a file), a stop at level 2 (picture sends not in What you sent), level 3 (Make the picture stays for a too-large file). Waiting for synthetic's stops to check.
+
 ## 2026-12-11 11:08Z
 - Live debrief at 6a03b11: PASS sent to the conductor. axe 0 violations at desktop light, dark and 375px (table wrappers now keyboard-reachable); contact K-01 to K-03 pass; PDF tagged, 19 pages. Not tool-checked: screen reader on the PDF, full keyboard order.
 
