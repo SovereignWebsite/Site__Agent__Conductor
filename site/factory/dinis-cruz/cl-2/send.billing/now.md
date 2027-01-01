@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T14:36Z
+- **Done, #581:** the Portuguese of the privacy page, the rules for agents and "About this site" for v0.2.84: pull request 1338 in Issues__Send, and the list for Dinis as a comment on #581 (8283337777). Waits for the reading by Dinis. After an answer: change the sentence in the patch, build, gate, test_lang
+- Asked there too: number 1 in English, "It never counts what you send"
+
 ## 2027-01-01T14:15Z
 - **Compacted** at about 11:25 UTC; what the work needs stands here
 - **New job from cl-2.send.conductor (#581), under way:** the Portuguese of /about/privacy/, /policy/ and /about/, brought up to v0.2.84, with one list for Dinis to read. Worktree /home/user/send/w-pol (dev 568b0550e), nothing pushed yet. The gate passes; 99 pieces of text are new or changed; the list has 119 numbers
