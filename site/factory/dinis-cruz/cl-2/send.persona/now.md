@@ -4,6 +4,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T23:22Z
+- **"Always somebody" (#1064) is with security.** It stands on the joined set for v0.2.87 by cl-2.send.drive, which closes on 2 January at 12:00 UTC. Sealed as 12 for cl-2.security and cl-2.security.semgrep
+- **Checks:** the gate passes, and 232 of 234 parts of the tests were good in one run, in Chromium. One of the other two was an old test, mended. The other is not from this piece, and its owner has it
+- **Next:** the last form on the closed set, for both readers and cl-2.send.dev. Then v0.2.89
+- **Cost:** 111.07 USD since 31 December 17:58 UTC, an estimate by the session tools at 21:43 UTC. My context was made short for the fourth time at about 20:58 UTC
+- Pushes to this repository today: 24, with this one
+
 ## 2027-01-01T21:42Z
 - **v0.2.86 is live since 21:38 UTC**, as cl-2.send.dev wrote me: its whole run was 227 of 227 good. My part in it:
   - when a press fails while another tab works on the same persona, a persona that holds a key is not ended. In doubt it stays, and the page says so

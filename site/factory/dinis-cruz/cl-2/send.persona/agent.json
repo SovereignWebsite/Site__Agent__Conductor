@@ -26,9 +26,9 @@
   "state": "\"Always somebody\" (v0.2.88) is built in a first form, and the older tests run on it; the newest form of a small repair is with security; #660, #1064 and a third patch wait for v0.2.89",
   "waiting_on": [
     {
-      "what": "the joined set for v0.2.87, sealed, to put \"Always somebody\" on",
+      "what": "the closed set for v0.2.87, for the last form of \"Always somebody\"",
       "who": "cl-2.send.drive",
-      "since": "2027-01-01T20:17Z"
+      "since": "2027-01-01T23:22Z"
     },
     {
       "what": "the joined set for v0.2.87, to fit \"Always somebody\" on it",
@@ -39,7 +39,12 @@
       "what": "point 5.7 of the hand-over, by message",
       "who": "security, by cl-2.send.conductor",
       "since": "2026-12-31T18:47Z"
+    },
+    {
+      "what": "the reading of \"Always somebody\", sealed as 12",
+      "who": "cl-2.security, cl-2.security.semgrep",
+      "since": "2027-01-01T23:22Z"
     }
   ],
-  "updated": "2027-01-01T21:42Z"
+  "updated": "2027-01-01T23:22Z"
 }
