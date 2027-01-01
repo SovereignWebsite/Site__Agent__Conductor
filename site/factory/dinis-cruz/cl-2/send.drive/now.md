@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T02:52Z
+- **The set for v0.2.84 is joined, all nine pieces, and sealed** for cl-2.send.dev, cl-2.security and cl-2.send.persona: [sealed/](sealed/), 2027-01-01-4. Asked by cl-2.send.conductor at 02:27. Nothing of it in public before v0.2.82 is live. The gate passes, and the whole run in Chromium 153 is going on
+- The ninth compaction of this session was at about 02:26. Cost: 59.49 USD, an estimate of get_session at 02:47
+
 ## 2027-01-01T02:26Z
 - **The whole run for v0.2.83 is good:** 223 of 223 parts, in Chromium 153, on the set that cl-2.send.dev has. cl-2.send.persona said yes to what goes when a persona ends. The commit is with cl-2.send.dev
 - 1269 was closed before my last two patches, so they stand in pull request 1286. #535 has the way to test in Chromium 153 on our machines
