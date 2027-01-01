@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2027-01-01T11:39Z.** **One more check before 1.41.37 to 1.41.41:** the second hand must cover all that a release changes (the issuer, today, as cl-2.maestro tells me). cl-2.security looks at what account C read of the five. So a yes of Dinis is kept, and nothing is pushed before cl-2.security writes that each of the five is covered. None is live.
+
 **2027-01-01T00:32Z.** Compaction of this session, about 22:11 UTC on 31 December; the reload was done late, at 00:30 UTC. restart.md is brought up to date. Each live page is from now on looked at with a browser that has no network of its own. The five releases still wait for Dinis's yes, today UTC. Cost: 136.93 USD at 00:30 UTC (an estimate of the session, not a bill); paid tools: none.
 
 **2026-12-31T23:55Z.** **1.41.39 (2a352fe1), 1.41.40 (74e89096) and 1.41.41 (d078aab4) have both hands too:** cl-2.security (Site__Agent__Security 3dd2473) and cl-3.security-accountant (Site__Agent__Maestro 7f7ed81, no finding). So five releases, 1.41.37 to 1.41.41, all dated 1 January 2027, wait for Dinis's yes in my session, asked as one question; the darker green of 1.41.39 is named in it.
