@@ -2,7 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-01T22:24Z): about 53.4 US dollars so far, an estimate and not a bill. Compacted twelve times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z and 22:23Z on 1 January
+**Cost line** (get_session, 2027-01-01T22:24Z): about 53.4 US dollars so far, an estimate and not a bill. Compacted thirteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z and 22:33Z on 1 January
+
+## 2027-01-01T22:43Z
+- **113 pull requests are taken in, and 3 are open.** Six more since 22:33Z: 1394 (for v0.2.89; cl-2.security read it as it is now, 22:38Z: nothing stops it, and no yes to a release), 1406 to 1409, and 1410. [What is in, and what waits](pull-requests.md)
+- **Open:** 1317 and 1326 until v0.2.87 is live; 1411 not before 2 January, 12:00 UTC, as its maker asks. I have read 1411 at b2d94864 and found nothing in it
+- Compacted a thirteenth time, about 22:33Z
 
 ## 2027-01-01T22:33Z
 - **107 pull requests are taken in, and 3 are open:** 1317 and 1326 wait until v0.2.87 is live, and 1394 for cl-2.security, because it changed after the reading. [What is in, and what waits](pull-requests.md)
