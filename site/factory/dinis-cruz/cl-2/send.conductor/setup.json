@@ -108,6 +108,7 @@
     "state": "issued",
     "issued_at": "2027-01-01T10:27Z",
     "source": "SovereignWebsite/Site__Agent__Licence-to-Operate c384475",
+    "amendments": ["licence/amendments/1/amendment.json: v0.2.82 to v0.2.84, until 2027-01-08T10:35Z (96a8d94)"],
     "before_a_critical_action": "read ledger.json there: issued, and halt is null"
   },
   "recycle": {

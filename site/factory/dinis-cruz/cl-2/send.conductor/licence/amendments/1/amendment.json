@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.conductor@dinis",
+  "generation": 1,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T10:40Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.conductor/gen1/licence.json",
+    "sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "a yes ahead of time for three named versions",
+      "text": "For v0.2.82, v0.2.83 and v0.2.84 of Send only, Dinis's yes to the version, given before its commit exists, counts as the yes that the release rule asks for. It counts for a version only once, on the exact last commit: cl-2.security's yes, the second hand where one is due, QA's yes, and all tests green. A version holds only the drafts that stood on 1 January 2027 at 10:35Z (as cl-2.security names them by commit: 635ef6e8, 91107876, 8dc3f714), plus the time of the release before, the notes and the readers' repairs: no new piece, no change under .github/, no money, and nothing a visitor would not expect from the notes; any of these takes it back to Dinis for a yes of its own. One release at a time, in order, each looked at live before the next. It ends for all that is left on his no, when something is red live, and on 8 January 2027 at 10:35Z. Each release is still told to the issuer with the event ids. For these three versions only, this answers the yes of Dinis that is asked in the first condition, in the release rule and in the condition that each release needs his yes in this session. It pushes the three, cl-2.send.dev preparing them.",
+      "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027: 00:44:40Z, event a4914d3f-60f9-8815-b468-7af78e177909 ('when ready please release that 0.84 version'), and 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644 ('you can release that to 84'), read at source. The numbers 82 and 83 are not said one by one: they rest on 'to 84'. The words were said to cl-2.send.conductor."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
+    "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "6601d83f046f4ff88d2205cc75c2b0cce7ca93abd5b2d1c3f63bea3de1cecd21",
+      "source_commit": "06c68ae48aa51ade96760bb5ed70c6b5ca6ac25f",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "3dd551a2828d4ead15b92a707b09b1a168e504ffc2e3ccef0624b9b8d5f214e7",
+      "source_commit": "1d894ca03dba955596173f68776c41028cf3a567",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "5a9d6162e44ca229a5d148acf99a9a7cfe307135c4f332b752d87a96eadf813e",
+      "source_commit": "c3210d89430a8a14ee7c4a77df87c2ca1d9b587e",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "80f57871781f3d443fb4d82652dff74d3cfdf4f1492933fc03ff0e01b6f77b7f",
+      "source_commit": "3d2794496c636463295b839a9e596b155b58a1fe",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027: 00:44:40Z, event a4914d3f-60f9-8815-b468-7af78e177909, and 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, both read at source."
+  ],
+  "reviewer_notes": "cl-2.abp: say back to Dinis before v0.2.82 that 'to 84' is taken as 82, 83 and 84; the scope has no push to the API's dev, so a version that needs one cannot be made under this; v0.2.81 needed the ordinary yes. The licence file it amends is unchanged; read the two together."
+}
