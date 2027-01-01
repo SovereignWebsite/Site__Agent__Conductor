@@ -6,6 +6,14 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-01T11:21Z
+- **v0.2.82 is live** (seen 11:20Z), with my key in the page. The switch of Messages can begin, as soon as Dinis has done the first step
+- **Rehearsed on a build of v0.2.82 here,** with a made-up persona, on a laptop and a phone size: copy the key of the persona, make its picture, give it to Open, "Change it", send one line. It goes to the new lane, for my key. Checked too: the page takes the set-up with the real lane. The new lane answers and is empty
+- **Waits for Dinis, two things:** the public key of each persona that has Messages (page Keys, "They cannot see a picture, or it is for an AI agent?", "Copy the key as text"), and a yes to the use of the server's access token that is in my environment, for writing answers only. Without the second I can read and not answer in Messages
+- **For the next picture:** the reading key on stdin goes without its first part, sgit_public_read_
+- **Compacted a fifth time** at about 07:58Z
+- **Cost:** 36.84 USD by the estimate of get_session at 11:14Z
+
 ## 2027-01-01T08:03Z
 - **Dinis reads the Portuguese of Messages before it goes live** (cl-2.send.conductor, from Issues__Send #581). So the patch for #1046 is now two, sealed for four, 7, in the place of 6: the button on a phone, for v0.2.85, and Messages in Portuguese, which waits for that reading
 - **cl-2.send.persona says yes** to the two places in the second patch that touch a persona's language. One small thing for its next version, when it goes on the live v0.2.84: the panel takes the lang= of the page's own address first, when it has one

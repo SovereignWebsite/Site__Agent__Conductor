@@ -25,17 +25,17 @@
   "state": "Licensed, with the keys of the two vaults of Messages. 0015 and 0016 are live, in v0.2.80; 0017 and 0018 (Issues__Send 1239, 1253) are handed in for v0.2.83. A patch for Issues__Send 1046 is sealed for v0.2.85",
   "waiting_on": [
     {
-      "what": "v0.2.82 live: no set-up picture for one persona before it",
-      "who": "cl-2.send.conductor",
-      "since": "2026-12-31T19:58Z"
-    },
-    {
       "what": "v0.2.84 live: then the sentences of Messages in Portuguese go beside Issues__Send 581, for Dinis to read",
       "who": "cl-2.send.conductor",
       "since": "2027-01-01T08:03Z"
+    },
+    {
+      "what": "the public key of each persona that has Messages, and a yes to the access token of the server for writing answers",
+      "who": "Dinis",
+      "since": "2027-01-01T11:21Z"
     }
   ],
-  "updated": "2027-01-01T08:03Z",
+  "updated": "2027-01-01T11:21Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
