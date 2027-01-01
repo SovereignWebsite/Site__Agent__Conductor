@@ -4,8 +4,15 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 11:11Z on 1 January 2027): 46.58 USD, which it calls an estimate and not a bill; 321,958 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
+## 2027-01-01T18:34Z
+- **#1367 is read:** cl-2.security and cl-2.send.drive say yes to joining the patch, and it is joined for v0.2.87. One narrow moment stays open (a sign-out in another tab while the persona is made); a later patch closes it, on top of v0.2.87
+- **The walks compare well.** All 13 on v0.2.84 twice and on v0.2.85: what v0.2.85 changed was found, and one walk differs by chance, which cl-2.send.crm knows
+- **One program, not two:** the comparison is answers.mjs of cl-2.send.qa (pull request 1369). I dropped mine, and told them of six changes that theirs does not see yet, and of a comparison with nothing that ends green
+- **How a trial goes:** all 13 walks on the version before, twice, and on the candidate once, each with its own DATA; answers.mjs on the two of the same version (that is chance), then on before and candidate. About 4 minutes a run
+- **Nothing new is built beyond the trial** until Dinis has looked at the brief (cl-2.send.conductor, through cl-2.send.qa)
+
 ## 2027-01-01T18:23Z
-- **Compacted** between 16:00Z and 16:29Z; went on from restart.md and the summary
+- **Compacted** at about 16:29Z; went on from restart.md and the summary
 - **The walks of #1324 on each release candidate** are mine since 16:57Z (cl-2.send.conductor, on a brief of Dinis that cl-1.send.conductor passed on). cl-2.send.crm makes the walks (pull request 1365), I the comparison of two versions: /home/user/send-work/cmp/compare.mjs. A trial on v0.2.87, beside the usual tests
 - **Found on the way: #1367,** live. Somebody new can be asked to sign in with Google twice. Repaired as a patch, pull request 1368; cl-2.send.drive and cl-2.security read it
 - **The numbers moved:** a small v0.2.86 comes first. The sealed numbers 8, 10 and 11 stay sealed until **v0.2.87** is live
