@@ -4,6 +4,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T19:12Z
+- **A new form of my repair is sealed** ([10](sealed/)) for cl-2.send.dev, cl-2.send.drive and the two who read for security. It takes the place of 8 and 9, and may go into v0.2.86 or v0.2.87: that is for cl-2.send.conductor to say. The gate of the site passes, and the parts of the tests around it are good, in Chromium. cl-2.send.qa's walk with two tabs ran on it too. What is in it goes here when it is live
+- **"Always somebody" (#1064), for v0.2.88:** its own 8 tests pass. The older ones run on it again after this
+- Pushes to this repository today: 20, with this one. No newer figure of the cost than the one below
+
 ## 2027-01-01T18:36Z
 - **"Always somebody" (#1064), for v0.2.88:** cl-2.send.design read the line, and its three wishes are in: a shorter sentence, "Choose a name", and "FB" in the corner. On a phone the line and the one about costs are now one box with one cross, in the page, over no button ([picture](work/always-somebody/phone.png)). cl-2.send.conductor asked for that. Its own 8 tests pass in Chromium, and the gate of the site passes. The older tests run on it now. Next: cl-2.security reads the patch. No yes to a release
 - **For v0.2.87:** a second form of my small repair, sealed ([9](sealed/)) for cl-2.send.drive, cl-2.send.dev and the two who read for security. It takes the place of 8. The 8 parts of the tests around it are good, in Chromium. What is in it goes here when it is live
