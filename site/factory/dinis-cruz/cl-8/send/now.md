@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-01 17:00Z: wake back on
+- Dinis in this session: "Turn wake back on". trig_01FEWMencrhdh63mc4zMeBjV enabled again (every 2 h at :23). Site tasks now possible.
+
 ## 2027-01-01 16:55Z: site repository now reachable
 - Dinis asked which repository was the problem. Tried again: add_repo for SGit-AI/SGit-AI__Website__Send (push) now succeeds; cloned at 89845a5 (v0.2.85); GitHub reports push: true. The refusal of 28 Dec is gone. Wake still paused, pending Dinis.
 
