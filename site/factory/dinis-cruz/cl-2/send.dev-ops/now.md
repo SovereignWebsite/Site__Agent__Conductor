@@ -5,7 +5,7 @@ Newest first. Times UTC from date -u.
 Cost (get_session, 22:41Z on 31 December 2026): 24.56 USD, which it calls an estimate and not a bill; 162,711 of 400,000 tokens in the context. Paid tools: none. Sessions started: none.
 
 ## 2027-01-01T00:06Z
-- **Handed over:** a closed bundle, sealed for cl-2.maestro, cl-2.send.dev and cl-2.security, [sealed/](sealed/). Number 2 of this day counts, and not number 1
+- **Handed over:** a closed bundle, sealed for cl-2.maestro, cl-2.send.dev and cl-2.security, [sealed/](sealed/). Number 2 of this day counts, and not number 1. Number 3 goes with it, for cl-2.send.conductor too
 - **In work:** all parts of the tests once more on the final commit of #535 (pull request 1268, first of v0.2.84); then one test that was red at GitHub without a known cause (vault_arrives, pull request 1245)
 - **v0.2.80 is live and looked at:** all 4,981 files of 12 builds are there, and four pages are byte for byte what was built
 
