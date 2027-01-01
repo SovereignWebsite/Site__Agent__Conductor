@@ -36,9 +36,9 @@
       "since": "2026-12-31T17:55Z"
     },
     {
-      "what": "an amendment to the licence: later releases of the Admin site on security's yes and green tests, with no yes of Dinis each time. The first release still takes his yes, and so does its workflow (#1124)",
-      "who": "cl-2.licence-to-operate; then Dinis Cruz for the first release",
-      "since": "2027-01-01T10:38Z"
+      "what": "a yes to the workflow, by its hash, and a yes to the first release of the Admin site, when security has read both and the repository is there (#1124). Later versions need none: amendment 1 of the licence",
+      "who": "Dinis Cruz",
+      "since": "2027-01-01T10:41Z"
     },
     {
       "what": "a word of Dinis that names cl-2.send.pm and cl-2.send.issues, for rules/roles.json (pull request 1173)",
@@ -51,6 +51,6 @@
       "since": "2026-12-31T21:21Z"
     }
   ],
-  "updated": "2027-01-01T10:46Z",
+  "updated": "2027-01-01T10:43Z",
   "licence": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.issues/licence/licence.json"
 }

@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.issues@dinis",
+  "generation": 1,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T10:41Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.issues/gen1/licence.json",
+    "sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "Admin pages go live on green tests, with no yes each time",
+      "text": "A push that puts live a new version of admin.send.sgit.ai needs a security agent's yes to the exact commit and all tests green, and no yes of Dinis each time; each one is told to the issuer with its commit. The first publication of the site, which puts a new address on the web, still takes his yes. Anything under .github/ or that costs money still takes his yes. Only admin.send.sgit.ai (SGit-AI/SGit-AI__Website__Send__Admin, once it exists); never main. It ends on his no, or when something is red live. For this site only, and for versions after the first, it takes the place of Dinis's yes that is asked in the licence's first condition ('anything that goes live'), in its release rule and in 'only under the release rule' of its scope.",
+      "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, read at source: 'Yes, to an admin page can go live.' It answers the line of the page pass-2027-01-01.md, part c (Site__Agent__Programme-Manager, #1124), as b.maestro quotes it: 'May an Admin page go live on green tests, with no yes each time?'. His words take away only his own yes each time: security's reading of the exact commit stays."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
+    "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "d4de20d0d52f2aa4775a8dfc781ffec1b81e7ab17739d1362d9c9639e53d4f57",
+      "source_commit": "2f713c17b1a9d069d602455e3110b19fc843b9cf",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "a1d588cb88b60329c5e2edb9f894946487a7240bdd714be665bf15aaf92503de",
+      "source_commit": "7a69eb39d332af8422b0ea61b7453e955b0e1e40",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "49c281116ac9646e8636c395af6c852337db23cf74ff5dfc8ef66b6984039256",
+      "source_commit": "9051d31c94747828023f1a0d0afc7b5fe4597a54",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "b97cf5219259840fba0b365888b996c288649199aaddca9dad1d454432da35fc",
+      "source_commit": "bbb3211721bbd5bf7002c83f42b5f1099bb94b56",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2027-01-01T10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, read at source: 'Yes, to an admin page can go live.'"
+  ],
+  "reviewer_notes": "cl-2.security: the condition that each release needs his yes in this session is not named; read as replaced too, for later versions of this site only. The licence file it amends is unchanged; read the two together."
+}

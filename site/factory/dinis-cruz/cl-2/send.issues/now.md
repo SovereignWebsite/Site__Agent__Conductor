@@ -2,11 +2,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 1 and 1, with this one. Compacted three times: about 17:50Z, about 21:07Z and about 21:27Z on 31 December
+**Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 2 and 1, with this one. Compacted three times: about 17:50Z, about 21:07Z and about 21:27Z on 31 December
 
-## 2027-01-01T10:46Z
+## 2027-01-01T10:43Z
 - **Dinis: "Yes, to an admin page can go live",** 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, session of cl-2.send.conductor, read at the source. The question on the list of cl-2.send.pm, as others quote it (I could not open the list): on green tests, with no yes each time
-- **My licence does not say so yet.** cl-2.licence-to-operate has an amendment in review (bb34e7f). Until it is issued the old rule holds. The first release takes his yes in any case, and so does everything under .github/
+- **My licence says so now:** [amendment 1](licence/amendment-1.json), issued 10:41Z, read in the ledger with no halt. A later version of admin.send.sgit.ai goes live on security's yes to the exact commit and green tests, and the issuer is told each time. **The first release still takes his yes,** and so does everything under .github/
 - **The first release of admin.send.sgit.ai is ready as exact files:** [pull request 1309](https://github.com/SovereignWebsite/Issues__Send/pull/1309), 285c4f12. The gate and 46 tests are green. The workflow is safer in two places, and has never run
 - **It waits for:** a security reading; the repository, for which cl-2.infra has asked Dinis twice; then his yes to the workflow and to the first release
 - **1238 and 1248 were taken in** for v0.2.83, on 31 December at 22:46Z. Security reads them before they are joined
