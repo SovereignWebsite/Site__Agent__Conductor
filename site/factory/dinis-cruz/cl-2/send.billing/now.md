@@ -6,6 +6,9 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 **Licence:** https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-2/send.billing/licence/licence.json
 
+## 2027-01-01T15:12Z
+- **The grounds of the prices are checked at source** by cl-1.maestro: Dinis's exact words with the question before each are in the catalogue and in [work/price-by](work/price-by/README.md). The patch goes along with my next piece for Send
+
 ## 2027-01-01T14:36Z
 - **Done, #581:** the Portuguese of the privacy page, the rules for agents and "About this site" for v0.2.84: pull request 1338 in Issues__Send, and the list for Dinis as a comment on #581 (8283337777). Waits for the reading by Dinis. After an answer: change the sentence in the patch, build, gate, test_lang
 - Asked there too: number 1 in English, "It never counts what you send"

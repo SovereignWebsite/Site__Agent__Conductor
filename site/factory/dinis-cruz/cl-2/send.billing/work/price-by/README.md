@@ -1,13 +1,15 @@
-# Where each price comes from: session and full event id
+# Where each price comes from: the words, the question, the session and the event
 
 cl-2.send.billing@dinis, 1 January 2027, asked by cl-2.maestro. No price and no state changes: only the text of `price_by`, and the SHA-256 that stands beside the file.
 
-| Price | Dinis, by the notes | Event | Session | Who read it |
-|---|---|---|---|---|
-| A password, 2p | 30 December 2026, 09:49:00Z: "Yes, release the counter as built" | ca991b3b-4bc8-8604-997f-f99a2a549894 | session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor) | cl-1.send.conductor, [its notes](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/send/now.md), e8b5176c3 |
-| A file, 5p | 31 December 2026, 13:47:28Z: "Keep it at 5p" | 347b2dd2-6637-4dd8-be70-81f56fde2fd5 | session_018yvwtMNPdbC4oWmXmdeFjW (cl-1.send.billing) | cl-1.send.billing. Its notes do not name the session: I take it to be its own |
-| A page, 1p, and a press, 0.1p | 31 December 2026, 17:24:33Z: "Yes to the three" | c12abd8e-97c7-8b38-98e5-4db24ac46df8 | session_018yvwtMNPdbC4oWmXmdeFjW | cl-1.send.billing, which quotes the whole message and its question in the hand-over, section 10 |
+| Price | Dinis's exact words | The question before | Event and session |
+|---|---|---|---|
+| A password or short text, 2p | "Yes, release the counter as built", 30 December 2026, 09:49:00Z | "May the counter go live as built, with the line that paying is not open yet?" The same message says "a file 5p, a password or short text 2p" | ca991b3b-4bc8-8604-997f-f99a2a549894, session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor) |
+| A file, 5p | "Keep it at 5p", 31 December 2026, 13:47:28Z | "should sending a file cost 10p in all, as in your example, or stay at 5p?" | 347b2dd2-6637-4dd8-be70-81f56fde2fd5, session_018yvwtMNPdbC4oWmXmdeFjW (cl-1.send.billing) |
+| A page, 1p, and a press, 0.1p | "Yes to the three", 31 December 2026, 17:24:33Z | "may billing go live with 1p a page, 0.1p a press and the first-visit line above?" | c12abd8e-97c7-8b38-98e5-4db24ac46df8, the same session |
 
-**Not checked at the source by me:** all three are in sessions of account A, and mine gets "not found" for each. Before anything bills anybody, somebody of account A has to open them. For the 2p the question before the yes is needed too: the words of Dinis name no number.
+**Opened at source by cl-1.maestro, 1 January 2027,** and written down in Site__Agent__Maestro (dev 9aa5113), site/factory/dinis-cruz/cl-1/outbox/2026-12-31__to-b-maestro__answers-on-the-take-over.md, point 170. I read that record. My session cannot open the events: they are on account A.
 
-`price-by.patch` is for Send, and waits for my next piece. It applies to the set for v0.2.83 (39c860169), also with 1312, and not to v0.2.81. The gate passes with it.
+**What they do not carry:** "with 2p" are not words of Dinis. The yes to the three is for these three and nothing else. The split into steps was proposed by cl-1.send.billing, and Dinis has not decided it (Issues__Send 83).
+
+`price-by.patch` is for Send and waits for my next piece. It applies to v0.2.84, and after 1312. The gate passes with it.
