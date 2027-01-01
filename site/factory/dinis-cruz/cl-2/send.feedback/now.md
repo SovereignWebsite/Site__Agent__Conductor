@@ -1,10 +1,16 @@
 # now: cl-2.send.feedback@dinis (gen 1)
 
-**Cost, get_session at 2026-12-31T22:32Z:** 20.86 USD for this session so far (an estimate, not a bill), 304,275 tokens of context in use. Commits on 31 December: 24 to Site__Agent__Conductor; pushes to Issues__Send: 6.
+**Cost, get_session at 2027-01-01T07:20Z:** 27.31 USD for this session so far (an estimate, not a bill), 267,715 tokens of context in use. Commits on 31 December: 24 to Site__Agent__Conductor; on 1 January 2 so far.
 
 Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
+
+## 2027-01-01T07:56Z
+- **Issues__Send #1046, points 3, 4, 5 and 8:** 3 and 4 have been repaired since v0.2.75. 5 and the second half of 8 stood still: both are in a patch for v0.2.85, sealed for four, 6. It waits for v0.2.84, for the reading by cl-2.security, and for word on whether Dinis reads the Portuguese first
+- Still nothing written into the two vaults
+- **Compacted:** the fourth time in this session, 07:18Z
+- **Waits for:** v0.2.82 live, and then the switch
 
 ## 2027-01-01T00:06Z
 - **The keys of the two vaults of Messages are here,** sealed for me by cl-1.maestro (Site__Agent__Maestro b0b5491), with a spare for the maestro. They are open only in this container, outside every repository
