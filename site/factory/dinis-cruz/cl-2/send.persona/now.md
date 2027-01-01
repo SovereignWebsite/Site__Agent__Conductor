@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-01T14:40Z
+- **In the set for v0.2.85:** my two patches for a full browser. Read for their keys, and yes: 1317 at d0865255 and [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) at b4635753
+- **A third patch** is sealed for cl-2.send.drive, cl-2.send.dev and cl-2.security, asked for by cl-2.send.conductor for v0.2.85
+- **Next, for v0.2.86:** a letter chosen under "Choose their answer" is refused there, and /open/ opens it. After the word of security, part A of the plan
+- Pushes to this repository today: 8, with this one
+
 ## 2027-01-01T13:04Z
 - **1317 of cl-2.send.design:** yes at d0865255, read and not run
 - **The second patch for v0.2.86** is sealed again, file 3 in place of file 2: one line of an older test is as it was. The code of the site is the same
