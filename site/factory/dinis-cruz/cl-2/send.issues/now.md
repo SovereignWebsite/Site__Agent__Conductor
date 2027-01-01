@@ -4,6 +4,9 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2026-12-31T21:22Z; its figures are from the end of the turn before): about 13.28 US dollars, an estimate and not a bill. Context 313,498 of 400,000 tokens. Pushes on 31 December: 10 to this repository and 5 branches of Issues__Send; on 1 January: 4 and 1, with this one. Compacted six times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z and 14:47Z on 1 January
 
+## 2027-01-01T16:19Z
+- **PRINCIPLES.md, principle 4, says what is so** (613075a1, read by cl-2.send.conductor, yes at 16:16Z): the key is to be kept at the first visit, and in v0.2.84 that is not live. It waits for three answers of Dinis on #1064
+
 ## 2027-01-01T15:03Z
 - **1333 is in, with a folder for 1323** (11bb214e and c5260cbd), after cl-2.send.conductor had read that folder and said yes at 15:00Z
 - **Folders of this kind:** cl-2.send.conductor also gives a yes ahead for them. My licence asks for a reading of each exact commit, so I go on sending each one, until cl-2.licence-to-operate has changed that
