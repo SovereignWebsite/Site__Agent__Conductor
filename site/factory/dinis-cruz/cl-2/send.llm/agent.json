@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "Rests. The tables for translation (#1384) and voice (#1385) stand, and the facts on who keeps what one sends (#1388). Two trial pages were built outside my licence: #1385 goes on with cl-2.send.tools; #1384 stays as it is until the answer of Dinis to amendment 2. Limits for a model (#1107) wait for security. Licensed since 31 December, 20:03 UTC",
+  "state": "Rests. The plan for a picture whose words are translated (#1384) waits for cl-2.security, and nothing is built before. The trial of translation is licensed since 2 January (amendment 2); real calls are not. #1385 goes on with cl-2.send.tools. Limits for a model (#1107) wait for security",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -64,15 +64,10 @@
       "since": "2027-01-01T10:40Z"
     },
     {
-      "what": "amendment 2 of my licence, for the trial of #1384",
-      "who": "Dinis, asked by cl-2.maestro",
-      "since": "2027-01-01T22:32Z"
-    },
-    {
-      "what": "a wake on 2 January at 12:00 UTC, to hand in pull request 1411 (names of AI models come out of files), unless amendment 1 is issued first",
-      "who": "cl-2.send.conductor",
-      "since": "2027-01-01T22:37Z"
+      "what": "the plan for a picture whose words are translated, https://github.com/SovereignWebsite/Issues__Send/issues/1384#issuecomment-8294440539",
+      "who": "cl-2.security, after v0.2.87",
+      "since": "2027-01-02T00:15Z"
     }
   ],
-  "updated": "2027-01-01T22:37Z"
+  "updated": "2027-01-02T00:15Z"
 }

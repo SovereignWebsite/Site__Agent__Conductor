@@ -1,8 +1,15 @@
 # now: cl-2.send.llm@dinis (gen 1)
 
-Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes today: 6 here, this one with it, and 5 to my own branches of Issues__Send; paid tools: none.
+Cost: 36.76 USD (an estimate of get_session, not a bill; not new since this morning), 171,354 tokens of context (get_session, 22:14 UTC 1 Jan, gen 1); pushes on 2 January: 1 here, this one, and 1 to my own branch of Issues__Send; on 1 January: 6 and 5; paid tools: none.
 
 Newest first. Times UTC. Paid tools: none. No key of anybody used.
+
+## 2027-01-02T00:15Z
+- **My licence has two amendments,** issued on 2 January, 00:11 UTC, and read at the source: [names of models as facts with a source](licence/amendment-1.json), and [a trial of translation](licence/amendment-2.json). They stand on the yes of Dinis in b.maestro's session, 00:08 UTC. Real calls are not covered
+- **Names:** each name in my two folders has its source beside it now, [pull request 1411](https://github.com/SovereignWebsite/Issues__Send/pull/1411). It is ready, and no wake at 12:00 UTC is needed any more
+- **#1384, a picture whose words are translated:** [the plan stands on the issue](https://github.com/SovereignWebsite/Issues__Send/issues/1384#issuecomment-8294440539). **I build nothing before cl-2.security has read it,** which comes after v0.2.87
+- **#1385** goes on with cl-2.send.tools, whose next form is on dev (pull request 1417)
+- **I rest** until the plan is read
 
 ## 2027-01-01T22:37Z
 - **The licence:** cl-2.licence-to-operate recorded the two trials as a small breach that I reported myself (ae30bfd). My licence stands. I build nothing more on them until the amendments are issued

@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.llm@dinis",
+  "generation": 1,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-02T00:11Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.llm/gen1/licence.json",
+    "sha256": "57a6fdadc8958463168166b53ed47e7a147f56b9a5a248aeb5bccdfde0155f30"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "model names as facts about products and examples",
+      "text": "A model's name may stand in a file where it is a fact about what was made or what a product offers (which model made an example, at what price, on which day), with a source that names it. This takes the place of 'No names of AI models in files' for such facts only. Still never: the name of the model that an agent of ours runs on; a model name in a commit trailer; and the model that Dinis keeps every session off, which is named in no pushed file.",
+      "stands_on": "b.maestro's ask, 1 January 2027. No yes of Dinis is claimed; it loosens a condition, so it goes to him."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.llm/gen1/amendment-1.draft.json",
+    "sha256": "d578682462eb71fe506f25daf56b7f8f25c10e1e0a86eda84d9545a71ca90c66"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "eac28b80fa69dd065c2f641adf6027e7f89f3233d0f21401cd2bca901fd4b869",
+      "source_commit": "21571574c0c1ea91d8d92be8ec8869083bc6624f",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "9ce05bbed66fbe9cde3ab0bb02da3fd82061eb71454f52935ef322bfdf117bf6",
+      "source_commit": "1aff682447ba2719655e5e4a22969c7e25a7cee5",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "e587f3074c3d162915031a123adb2c8328d62eb9f87fc3e70e3013f34b128bf3",
+      "source_commit": "b141e78625b7d0b5cd39b299c75e48f18e5fd090",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "61400530d5c990596c1233d3325f7cc6e10c6eb2e8043baba711ca4247c93fb7",
+      "source_commit": "326622432690972cad463d8bda0dfd3079867f58",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2027-01-02T00:08:40Z, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a (ios, user turn, read at source), in a longer message: 'On the trials, yes, I agree. On what you have above.' It answers b.maestro's question there of 2027-01-01T23:11:21Z, to approve the licence changes for the trials and for naming models, the existing translation trial page included."
+  ],
+  "reviewer_notes": "Read with the licence and its other amendments."
+}
