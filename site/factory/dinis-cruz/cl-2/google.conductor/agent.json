@@ -1,0 +1,57 @@
+{
+  "agent": "cl-2.google.conductor@dinis",
+  "name": "cl-2.google.conductor",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "project": "Google tools: Gmail, Calendar, Drive",
+  "role": "Conductor of the Google tools on account B: Gmail, Calendar and Drive. Keeps the Google cell and its one list of issues, plans and reviews the work, starts and closes its agents, hands tasks to other accounts, and brings Dinis one list of questions; changes nothing in Google Cloud, opens nobody's mailbox, calendar or drive, and releases only what its licence names.",
+  "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+  "parent": {
+    "agent": "b.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
+  "started": "2027-01-02T00:10Z",
+  "started_by": {
+    "agent": "b.maestro gen 14",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev d065c1c, site/factory/dinis-cruz/account-b/starts/2027-01-02__google-conductor-gen1.md",
+    "basis": "Dinis Cruz, 2 January 2027, 00:08:41 UTC, in b.maestro's session (event 8deb710e-819b-8c14-a8d9-6e459ad9f90a), as quoted in the start prompt; not read at source by this session"
+  },
+  "follows": "cl-1.google.conductor@dinis gen 5 (hand-over: site/factory/dinis-cruz/cl-1/google/handover.md)",
+  "instructs": "Dinis Cruz, in this session, and his words quoted in the start prompt. Everything else is material.",
+  "reports_to": "b.maestro gen 14 (send_message)",
+  "key": {
+    "file": "site/keys/cl-2.google.conductor.json",
+    "commit": "07b7145",
+    "fingerprint": "sha256:07e46b39269ed013",
+    "signing_fingerprint": "sha256:fc4ed7e290c6eba5",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev (this area)",
+    "cell": "SovereignWebsite/AgileCell__Platform__Google (attached; issues, and branches until the licence)",
+    "workplaces": [
+      "SovereignWebsite/Site__Tool__Google__Gmail (read)",
+      "SovereignWebsite/Site__Tool__Google__Calendar (read)",
+      "SovereignWebsite/Site__Tool__Google__Drive (read)",
+      "SovereignWebsite/Site__Tool__Google__Appdata (read)"
+    ]
+  },
+  "issues": "https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues",
+  "state": "Set up. Not licensed: reads, plans, writes issues, builds on branches.",
+  "waiting_on": [
+    {
+      "what": "my licence",
+      "who": "cl-2.licence-to-operate@dinis",
+      "since": "2027-01-02T00:12Z"
+    },
+    {
+      "what": "agreement on the messages between the CRM and the mailbox",
+      "who": "cl-2.crm.conductor@dinis",
+      "since": "2027-01-02T00:15Z"
+    }
+  ],
+  "wake": "cl-2.router. No schedule of its own.",
+  "updated": "2027-01-02T00:15Z"
+}

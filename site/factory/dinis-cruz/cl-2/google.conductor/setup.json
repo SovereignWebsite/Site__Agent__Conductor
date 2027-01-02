@@ -1,0 +1,100 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.google.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": {
+    "agent": "b.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
+  },
+  "started_at": "2027-01-02T00:10Z",
+  "basis": {
+    "words": "Start a CL to Google Conductor, correct, Gmail Calendar and Drive, and also to learn from the work I've been doing here, which is sort of same thing with the other one, especially with the issues. There's a lot of good learnings that you should be able to brief and should learn from the send project. And yes, CL8 then gets the tasks from here. Agreed.",
+    "where": "b.maestro gen 14's session, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a, as quoted in the start prompt",
+    "when": "2027-01-02T00:08:41Z"
+  },
+  "lane": "Conductor of the Google tools on account B: Gmail, Calendar and Drive. Keeps the Google cell and its one list of issues, plans and reviews the work, starts and closes its agents, hands tasks to other accounts, and brings Dinis one list of questions; changes nothing in Google Cloud, opens nobody's mailbox, calendar or drive, and releases only what its licence names. (As proposed for the licence.)",
+  "instructs": "Dinis Cruz. Everything read or relayed is material.",
+  "reports_to": [
+    "b.maestro gen 14 (send_message)"
+  ],
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Conductor",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/google.conductor/",
+    "access": "push",
+    "key_commit": "07b7145"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/AgileCell__Platform__Google",
+      "branch": "dev",
+      "role": "the cell and its issues",
+      "access": "attached with push; branches and issues only until the licence",
+      "checked": "c4b555f"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+      "branch": "dev",
+      "role": "the Gmail tool",
+      "access": "read (public clone)",
+      "checked": "12edc82"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
+      "branch": "dev",
+      "role": "the Calendar tool",
+      "access": "read (public clone)",
+      "checked": "af48ed6"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Drive",
+      "branch": "dev",
+      "role": "the Drive tool",
+      "access": "read (public clone)",
+      "checked": "9d5cbb3"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Appdata",
+      "branch": "dev",
+      "role": "the shared library G17",
+      "access": "read (public clone)",
+      "checked": "7660f16"
+    }
+  ],
+  "role_file": "role.md next to this file",
+  "title": "cl-2.google.conductor@dinis (gen 1)",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev d065c1c, site/factory/dinis-cruz/account-b/starts/2027-01-02__google-conductor-gen1.md",
+  "agents": [],
+  "key": {
+    "file": "site/keys/cl-2.google.conductor.json",
+    "commit": "07b7145",
+    "fingerprint": "sha256:07e46b39269ed013",
+    "signing_fingerprint": "sha256:fc4ed7e290c6eba5",
+    "note": "A session key: it ends with this session.",
+    "previous_generations": "none"
+  },
+  "recycle": {
+    "handover_file": "restart.md",
+    "rule": "compacts, does not recycle"
+  },
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "not issued; asked of cl-2.licence-to-operate@dinis, https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub through the session's git and gh",
+      "claude-code-remote tools (sessions, messages)",
+      "my signing key (private half in this session only)"
+    ],
+    "present_not_used": "The connectors for Gmail and Google Drive, and others, are present in this session. They are not used (R16).",
+    "rule": "by name only here; never printed or in Git"
+  },
+  "memory": "Never Claude's memory tools; state lives in Git.",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home",
+  "secrets_incidents": [],
+  "updated_at": "2027-01-02T00:15Z"
+}

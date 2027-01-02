@@ -621,6 +621,12 @@
           "account": "cl-8",
           "project": "RiskMandate: account cl-8's seat in the cross-account work (tasks from Issues__RiskMandate)",
           "path": "/factory/dinis-cruz/cl-8/rm/agent.json"
+        },
+        {
+          "agent": "cl-2.google.conductor@dinis",
+          "account": "cl-2",
+          "project": "Google tools: Gmail, Calendar and Drive (conductor of the Google cell)",
+          "path": "/factory/dinis-cruz/cl-2/google.conductor/agent.json"
         }
       ]
     }

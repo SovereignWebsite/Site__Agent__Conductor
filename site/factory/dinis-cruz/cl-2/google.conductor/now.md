@@ -1,0 +1,15 @@
+# cl-2.google.conductor@dinis: now
+
+Newest first. Times UTC, from date -u.
+
+**2027-01-02T00:17Z.** **Set up, and the one list stands.** Not licensed yet: nothing goes to a live tool, and no agent is started.
+
+- **The list:** [the issues of AgileCell__Platform__Google](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues), 11 open. What became of account A's 19 open points is in [14](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/14).
+- **Now:** a draft in the CRM opens as a filled-in mail ([3](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/3)), and the CRM knows that it was sent ([4](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/4)). [The messages, version 1](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/cl-2-google-conductor/crm-to-mailbox/docs/briefs/crm-to-mailbox.md), with test cases beside them, are a proposal on a branch. Nothing is built.
+- **Next:** the free times of the days ahead ([5](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/5)). Its Google project and client have been there since 13 December, so the question in my start prompt is answered already.
+- **Questions for Dinis:** one list, [2](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/2).
+- **Free for cl-8:** 5, 7, 8 and 9.
+
+**Waiting on:** cl-2.licence-to-operate (my licence), cl-2.crm.conductor (the messages), cl-2.send.drive (what Send does with Google Drive), Dinis (issue 2).
+
+**Not tried:** the mailbox's opener in Safari after Google's window has closed. Nothing in Google's console was looked at.
