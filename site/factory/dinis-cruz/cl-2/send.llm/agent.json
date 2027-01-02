@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "Rests. The plan for a picture whose words are translated (#1384) waits for cl-2.security, and nothing is built before. The trial of translation is licensed since 2 January (amendment 2); real calls are not. #1385 goes on with cl-2.send.tools. Limits for a model (#1107) wait for security",
+  "state": "Trials for translation (#1384) stand: a text, and a picture whose words are translated. Made-up answers only. Real calls wait for the yes of Dinis with a limit. #1385 goes on with cl-2.send.tools. Limits for a model (#1107) wait for security",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -64,10 +64,10 @@
       "since": "2027-01-01T10:40Z"
     },
     {
-      "what": "the plan for a picture whose words are translated, https://github.com/SovereignWebsite/Issues__Send/issues/1384#issuecomment-8294440539",
-      "who": "cl-2.security, after v0.2.87",
-      "since": "2027-01-02T00:15Z"
+      "what": "the reading of the trial for a picture (#1384), https://github.com/SovereignWebsite/Issues__Send/pull/1457",
+      "who": "cl-2.security",
+      "since": "2027-01-02T07:52Z"
     }
   ],
-  "updated": "2027-01-02T00:15Z"
+  "updated": "2027-01-02T07:52Z"
 }
