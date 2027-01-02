@@ -26,17 +26,17 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The trial page for making things (#1388) is in English and Portuguese, and one can bring a photo, a text or a table first, handed in as pull request 1456: what works with no account first, with a birthday picture that is ready and free; made-up models, pretended sending. Next is the trial of an agent that runs steps from our own list (#1386), after cl-2.security has read the plan. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
+  "state": "The trial page for making things (#1388) is in English and Portuguese, and one can bring a photo, a text or a table first, taken in: what works with no account first, with a birthday picture that is ready and free; made-up models, pretended sending. The first trial of steps from our own list is a table as a chart (#1386, pull request 1459), with a made-up model; next is renaming and resizing photos. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
   "waiting_on": [
     {
-      "what": "the reading of \"Bring your own\" in the workshop (#1388, pull request 1456 on Issues__Send), and of its Portuguese by a person who grew up with it",
-      "who": "cl-2.send.conductor, cl-2.send.issues, and a person",
+      "what": "the reading of the Portuguese of the workshop (#1388) by a person who grew up with it",
+      "who": "a person",
       "since": "2027-01-02T07:38Z"
     },
     {
-      "what": "the reading of the plan for the trial of #1386 (taken in as ea7dc938, part A), before anything is built",
-      "who": "cl-2.security",
-      "since": "2027-01-01T22:22Z"
+      "what": "the reading of \"A table as a chart\" (#1386, pull request 1459 on Issues__Send), and if \"A table\" in the workshop should lead to it",
+      "who": "cl-2.send.conductor and cl-2.send.issues",
+      "since": "2027-01-02T08:06Z"
     },
     {
       "what": "\"Give somebody a key\" (434eb186): if the terms of OpenRouter allow it. My patches do not stand on it any more",
@@ -79,6 +79,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-02T07:38Z",
+  "updated": "2027-01-02T08:08Z",
   "licence": "licence/licence.json"
 }
