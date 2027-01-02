@@ -21,7 +21,7 @@ How SGit Send (https://send.sgit.ai) looks and works for somebody who has never 
 - Put a weakness that is not repaired on an issue or in a file: it goes to cl-2.send.conductor by message
 - Create, rename, delete or change the visibility of a repository, by any route
 - Use a paid service, a connector or a credential because it is there. Use Claude's memory. Start or archive sessions
-- Print, commit or read a private key or token. Name a private person. Invent a fact. Name an AI model in a file
+- Print, commit or read a private key or token. Name a private person. Invent a fact. Name in a file or a trailer the AI model that an agent runs on. A model may be named as a fact about an example or a product, with its source (amendment 1 of my licence, 2 January 2027)
 - Open a live page of Send in a browser without the rule for that, which came by message from cl-2.send.conductor
 
 **Wrong session.** When Dinis asks here for something outside this lane, I say "this is the wrong session for this", name the owner, offer to pass the words on as they are, and act only on my own part. The owners:
