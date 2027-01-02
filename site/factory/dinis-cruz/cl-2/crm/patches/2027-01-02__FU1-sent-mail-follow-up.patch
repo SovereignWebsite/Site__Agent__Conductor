@@ -1,0 +1,398 @@
+From c6d3d56412bb53bb1e53ce1b28e8ee3368a8cb18 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 2 Jan 2027 00:25:41 +0000
+Subject: [PATCH] CRM: a mail written down as sent starts the days until the
+ follow-up (Issues__CRM 3)
+
+sent/ records now count as contact: last contact on the board and in Contacts shows the day, and five days later with no
+answer the company is on Follow-ups. A simulated send, a time in the future or an unreadable time never starts the clock, and
+hides nobody who waits. A mail that is also in the mailbox copy is shown and counted once. /api/v1 is frozen and unchanged.
+Done again on today's code after cl-2.crm.outreach gen 2's part of it (8 December 2026), which never landed.
+
+Agent: cl-2.crm.conductor@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo
+---
+ crm/model/crm.mjs                 | 52 ++++++++++++++-----
+ crm/site/app.js                   |  4 +-
+ crm/tests/sent-follow-up.test.mjs | 86 +++++++++++++++++++++++++++++++
+ site/app/app.js                   |  4 +-
+ site/app/crm.mjs                  | 52 ++++++++++++++-----
+ 5 files changed, 170 insertions(+), 28 deletions(-)
+ create mode 100644 crm/tests/sent-follow-up.test.mjs
+
+diff --git a/crm/model/crm.mjs b/crm/model/crm.mjs
+index 332199e..e367d95 100644
+--- a/crm/model/crm.mjs
++++ b/crm/model/crm.mjs
+@@ -818,6 +818,28 @@ export function lastMessage(v, t) {
+   return list.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)).at(-1) || null;
+ }
+ 
++// The mails written down as sent (sent/<id>.json), each with its draft's company and person (Issues__CRM 3; cl-2.crm.outreach
++// gen 2 did a part of it on 8 Dec 2026 that never landed). simulated: nobody got it. copied: the mailbox copy (mail/) holds the
++// same mail too, found by Gmail's id, else by address and minute, so it is counted and shown once, in its thread.
++const SAME_MAIL_MS = 10 * 60e3, CLOCK_SKEW_MS = 5 * 60e3;
++export function sentMails(v) {
++  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), out = [];
++  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
++  const seen = new Set();
++  for (const r of v.sent || []) {
++    const d = drafts.get(r?.draft_id), time = Date.parse(r?.sent_at);
++    if (!d?.crm?.org || !Number.isFinite(time) || seen.has(d.id)) continue;
++    seen.add(d.id);
++    const to = new Set((d.to || []).map((x) => String(x).toLowerCase()));
++    const copied = ours.some((m) => (r.gmail_id && m.id === r.gmail_id)
++      || ((m.to || []).some((x) => to.has(String(x?.address || '').toLowerCase())) && Math.abs(Date.parse(m.date) - time) <= SAME_MAIL_MS));
++    out.push({ id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied });
++  }
++  return out;
++}
++// Those that start the days until a follow-up: really sent, and not in the future (a clock may be five minutes wrong).
++const countedSends = (v, now) => sentMails(v).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
++
+ // Threads whose last message is ours and has had no reply for `days` or more, oldest wait first.
+ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+   const idx = index(v), out = [];
+@@ -826,6 +848,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+   // reaching out restarts the clock below (found by a.crm.studio, 24 Nov 2026).
+   const latestAction = new Map();
+   for (const a of v.actions || []) { if (a.direction === 'none') continue; const t = actionTime(a); if (!latestAction.has(a.org) || t > latestAction.get(a.org)) latestAction.set(a.org, t); }
++  const sends = countedSends(v, now), counted = new Set(sends.map((m) => m.id)); // a mail written down as sent restarts the clock too
++  for (const m of sends) if (!latestAction.has(m.org) || m.time > latestAction.get(m.org)) latestAction.set(m.org, m.time);
+   for (const t of v.threads) {
+     const m = lastMessage(v, t);
+     if (!m || m.direction !== 'outbound') continue;
+@@ -835,15 +859,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+     if (who?.org && latestAction.has(who.org) && latestAction.get(who.org) >= Date.parse(m.date)) continue;
+     out.push({ thread: t.id, subject: t.subject, sent: m.date, days: waited, org: who?.org ?? null, person: who?.person ?? null });
+   }
+-  // Logged actions: a company whose latest contact (logged or mail) is us reaching out, 'days' or more ago.
++  // Logged actions and mails written down as sent: a company whose latest contact is us reaching out, 'days' or more ago.
+   for (const o of v.orgs) {
+-    const last = timeline(v, o.id).find((e) => e.direction !== 'none');
+-    if (!last || last.type !== 'action' || last.direction !== 'out') continue;
++    const last = timeline(v, o.id).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
++    if (!last || (last.type !== 'action' && last.type !== 'sent') || last.direction !== 'out') continue;
+     const waited = Math.floor((now - last.time) / DAY);
+     if (waited < days) continue;
++    if (last.type === 'sent') { out.push({ thread: null, draft: last.id, subject: last.summary, sent: last.at, days: waited, org: o.id, person: last.person }); continue; }
+     out.push({ thread: null, action: last.id, subject: `${last.kind}: ${last.summary}`, sent: last.at, days: waited, org: o.id, person: last.person });
+   }
+-  return out.sort((a, b) => b.days - a.days || String(a.thread || a.action).localeCompare(String(b.thread || b.action)));
++  return out.sort((a, b) => b.days - a.days || String(a.thread || a.action || a.draft).localeCompare(String(b.thread || b.action || b.draft)));
+ }
+ 
+ // Draft state of a company: from drafts/ for its people. 'draft' if any waits, else 'sent' if any was sent, else 'none'.
+@@ -873,13 +898,17 @@ export function leadBoard(v, now) {
+     const t = actionTime(a), cur = last.get(a.org);
+     if (!cur || t > Date.parse(cur.date)) last.set(a.org, { date: new Date(t).toISOString().replace(/\.\d+Z$/, 'Z'), direction: a.direction === 'out' ? 'outbound' : 'inbound', action: a.id, kind: a.kind });
+   }
++  for (const m of countedSends(v, now)) {
++    const cur = last.get(m.org);
++    if (!cur || m.time > Date.parse(cur.date)) last.set(m.org, { date: m.at, direction: 'outbound', draft: m.id, kind: 'email' });
++  }
+   const waiting = new Map();
+   // Threads at this company still waiting on a reply: how many, and the longest wait (followUps is
+   // sorted longest first).
+   for (const f of followUps(v, now)) {
+     if (!f.org) continue;
+     const w = waiting.get(f.org);
+-    if (w) w.count++; else waiting.set(f.org, { count: 1, days: f.days, thread: f.thread });
++    if (w) w.count++; else waiting.set(f.org, { count: 1, days: f.days, thread: f.thread, ...(f.draft ? { person: f.person } : {}) });
+   }
+   const order = new Map(v.stages.map((s, i) => [s.id, i]));
+   return v.orgs.map((o) => {
+@@ -912,11 +941,11 @@ export function company(v, orgId, now) {
+ }
+ 
+ // The contacts list: one row per person, with their company and last contact.
+-export function contacts(v) {
+-  const orgName = new Map(v.orgs.map((o) => [o.id, o.name]));
++export function contacts(v, now = Infinity) {
++  const orgName = new Map(v.orgs.map((o) => [o.id, o.name])), sends = countedSends(v, now);
+   return v.people.map((p) => {
+     const mine = v.threads.filter((t) => t.person === p.id || (t.participants || []).some((a) => (p.emails || []).includes(a)));
+-    const dates = mine.map((t) => lastMessage(v, t)?.date || t.last_date).sort();
++    const dates = [...mine.map((t) => lastMessage(v, t)?.date || t.last_date), ...sends.filter((m) => m.person === p.id).map((m) => m.at)].sort();
+     return { id: p.id, name: p.name, email: (p.emails || [])[0] || null, type: p.type || null, twin: p.twin || null, role: p.role || null, org: p.org, org_name: orgName.get(p.org) || null, key_fp: (v.keys || []).find((k) => k.person === p.id)?.fp || null, threads: mine.length, last_contact: dates.at(-1) || null };
+   }).sort((a, b) => a.name.localeCompare(b.name));
+ }
+@@ -1262,9 +1291,8 @@ export function timeline(v, org) {
+   const idx = index(v);
+   const acts = (v.actions || []).filter((a) => a.org === org).map((a) => ({ type: 'action', at: a.at, time: actionTime(a), kind: a.kind, direction: a.direction, by: a.by, person: a.person || null, summary: a.summary, id: a.id, simulated: !!a.simulated }));
+   const mail = v.threads.filter((t) => threadOrg(v, t, idx)?.org === org).map((t) => { const m = lastMessage(v, t); return m && { type: 'mail', at: m.date, time: Date.parse(m.date), kind: 'email', direction: m.direction === 'outbound' ? 'out' : 'in', person: threadOrg(v, t, idx).person, summary: t.subject, id: t.id }; }).filter(Boolean);
+-  const byId = new Map((v.outbox || []).map((d) => [d.id, d]));
+-  const sent = (v.sent || []).map((r) => ({ r, d: byId.get(r.draft_id) })).filter(({ d }) => d && d.crm?.org === org)
+-    .map(({ r, d }) => ({ type: 'sent', at: r.sent_at, time: Date.parse(r.sent_at), kind: 'email', direction: 'out', person: d.crm.person || null, summary: d.subject + (r.simulation ? ' (simulated send)' : ''), id: d.id }));
++  const sent = sentMails(v).filter((m) => m.org === org && !m.copied)
++    .map((m) => ({ type: 'sent', at: m.at, time: m.time, kind: 'email', direction: 'out', person: m.person, summary: m.subject + (m.simulated ? ' (simulated send)' : ''), id: m.id }));
+   const notes = (v.comments || []).filter((c) => c.on?.type === 'lead' && c.on.id === org).map((c) => ({ type: 'comment', at: c.at, time: Date.parse(c.at), kind: c.kind, direction: 'none', by: c.by, person: c.by_id || null, summary: c.text.slice(0, 200), id: c.id }));
+   const work = (v.tasks || []).filter((t) => t.about === org).flatMap((t) => (t.history || []).map((h) => ({ type: 'task', at: h.at, time: Date.parse(h.at), kind: h.stage, direction: 'none', by: h.by, person: null, summary: `${t.title}: ${TASK_STAGES.find((s) => s.id === h.stage)?.name || h.stage}${h.owner ? ' (' + h.owner + ')' : ''}`, id: t.id })));
+   return [...acts, ...mail, ...sent, ...notes, ...work].sort((a, b) => b.time - a.time);
+@@ -1451,7 +1479,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
+     // The person to talk to: the one with a waiting draft, else the one on the waiting thread, else the company's first.
+     const d = v.drafts.find((x) => x.status === 'draft' && (x.org ?? v.people.find((p) => p.id === x.person)?.org) === c.org);
+     const t = c.waiting && v.threads.find((x) => x.id === c.waiting.thread);
+-    const id = d?.person || t?.person || v.people.find((p) => p.org === c.org)?.id;
++    const id = d?.person || t?.person || c.waiting?.person || v.people.find((p) => p.org === c.org)?.id;
+     const p = v.people.find((x) => x.id === id);
+     return p ? { id: p.id, name: p.name, role: p.role || null, met: p.met || null } : null;
+   };
+diff --git a/crm/site/app.js b/crm/site/app.js
+index 1395c63..4c18c56 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -681,7 +681,7 @@ function contactsPage() {
+   return `<h1>Contacts</h1>
+   <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
+   ${canEdit() ? CV_.personForm(CV().orgs.map((o) => o.name).sort((a, b) => a.localeCompare(b))) : ''}<div class="scroll"><table class="grid"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Key</th><th>Threads</th><th>Last contact</th></tr></thead>
+-  <tbody>${contacts(V).map((p) => `<tr><td><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a></td><td>${p.org ? `<a href="#/company/${esc(p.org)}">${esc(p.org_name || p.org)}</a>` : '<span class="muted small">unknown</span>'}</td><td>${esc(p.role || '')}</td><td>${esc(p.email)}</td><td>${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num">${p.threads}</td><td>${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>`;
++  <tbody>${contacts(V, NOW).map((p) => `<tr><td><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a></td><td>${p.org ? `<a href="#/company/${esc(p.org)}">${esc(p.org_name || p.org)}</a>` : '<span class="muted small">unknown</span>'}</td><td>${esc(p.role || '')}</td><td>${esc(p.email)}</td><td>${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num">${p.threads}</td><td>${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>`;
+ }
+ 
+ // Hand-made links. A press shows exactly what will be written; only a second press writes it, one
+@@ -2465,7 +2465,7 @@ function askViewPage() {
+   const waiting = () => { const pid = myPersonId(), all = openDecisions(); return (profile() === 'owner' ? all : all.filter((x) => pid && x.d.decider === pid)).map((x) => rec('decision waiting', { title: x.d.title || x.d.question || x.id, question: x.d.question || '', decider: x.d.decider ? name(x.d.decider) || x.d.decider : '', due: x.d.due || '', overdue: !!x.overdue, recommendation: x.d.recommendation || '' })); };
+   if (page === 'decisions' || page === 'for') return { title: page === 'for' ? 'For you' : 'Decisions', vault, confidential, records: waiting() };
+   if (page === 'follow-ups') return { title: 'Follow-ups', vault, confidential, records: followUps(V, NOW).map((f) => rec('follow-up', f)) };
+-  if (page === 'contacts') return { title: 'Contacts', vault, confidential, records: contacts(V).map((p) => rec('contact', { name: p.name, company: p.org_name, role: p.role || '', email: p.email, threads: p.threads, last_contact: p.last_contact || '' })) };
++  if (page === 'contacts') return { title: 'Contacts', vault, confidential, records: contacts(V, NOW).map((p) => rec('contact', { name: p.name, company: p.org_name, role: p.role || '', email: p.email, threads: p.threads, last_contact: p.last_contact || '' })) };
+   if (page === 'today' || !page) {
+     const d = dashboard(CV(), NOW, { me: me() });
+     return { title: 'Today', vault, confidential, records: [rec('numbers', d.stats), ...waiting(), ...d.needsYou.map((r) => rec('needs you', r)), ...d.recent.map((e) => rec('what changed', e)), ...d.stale.map((r) => rec('gone quiet', r))] };
+diff --git a/crm/tests/sent-follow-up.test.mjs b/crm/tests/sent-follow-up.test.mjs
+new file mode 100644
+index 0000000..c2d3f81
+--- /dev/null
++++ b/crm/tests/sent-follow-up.test.mjs
+@@ -0,0 +1,86 @@
++// Issues__CRM 3: a mail written down as sent starts the days until the follow-up. All people and mail are made up. Apache-2.0.
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { readVault, followUps, leadBoard, timeline, contacts, theDay, sentMails, DAY } from '../model/crm.mjs';
++
++const NOW = Date.UTC(2027, 0, 10, 12), iso = (ms) => new Date(ms).toISOString().replace(/\.\d+Z$/, 'Z');
++const ANA = 'ana@example.org', US = 'us@example.com';
++const base = () => ({
++  'orgs/o1.json': { id: 'o1', name: 'Example One (made up)', domain: 'example.org' },
++  'people/p0.json': { id: 'p0', name: 'Abel Example', emails: ['abel@example.org'], org: 'o1' },
++  'people/p1.json': { id: 'p1', name: 'Ana Example', emails: [ANA], org: 'o1' },
++});
++const draft = (id, subject = 'Our call') => ({ [`drafts/${id}.json`]: { v: 1, id, crm: { org: 'o1', person: 'p1' }, to: [ANA], subject, text: 'Hello.\n', created_at: iso(NOW - 30 * DAY) } });
++const sent = (id, at, more = {}) => ({ [`sent/${id}.json`]: { draft_id: id, sent_at: typeof at === 'number' ? iso(at) : at, ...more } });
++const thread = (id, mid, direction, at) => ({
++  [`mail/raw/messages/2027/01/${mid}.json`]: { schema: 'twin.message/1', id: mid, thread: id, direction, date: iso(at), from: { address: direction === 'outbound' ? US : ANA }, to: [{ address: direction === 'outbound' ? ANA : US }] },
++  [`mail/threads/${id}.json`]: { id, subject: 'Our call', messages: [mid], participants: [US, ANA], person: 'p1' },
++});
++const read = (...parts) => readVault(Object.assign(base(), ...parts));
++const row = (v, now = NOW) => leadBoard(v, now).find((r) => r.org === 'o1');
++
++test('last contact shows the day of a sent mail, on the board and in Contacts', () => {
++  const at = NOW - 2 * DAY, v = read(draft('d1'), sent('d1', at));
++  assert.deepEqual(row(v).last_contact, { date: iso(at), direction: 'outbound', draft: 'd1', kind: 'email' });
++  assert.equal(contacts(v, NOW).find((p) => p.id === 'p1').last_contact, iso(at));
++  assert.equal(contacts(v, NOW).find((p) => p.id === 'p0').last_contact, null, 'only the person it went to');
++});
++
++test('on Follow-ups after five days without an answer, not before', () => {
++  const v = read(draft('d1'), sent('d1', NOW));
++  assert.deepEqual(followUps(v, NOW + 5 * DAY - 1000), []);
++  const after = NOW + 5 * DAY;
++  assert.deepEqual(followUps(v, after), [{ thread: null, draft: 'd1', subject: 'Our call', sent: iso(NOW), days: 5, org: 'o1', person: 'p1' }]);
++  assert.equal(row(v, after).waiting.days, 5);
++  assert.equal(theDay(v, after).cards.find((c) => c.org === 'o1').person.id, 'p1', 'Today names the person it went to, not the first of the company');
++});
++
++test('an answer ends the wait, logged or in the mailbox copy; a newer send starts it again', () => {
++  const s = [draft('d1'), sent('d1', NOW - 9 * DAY)];
++  const reply = { 'crm/actions/a1.json': { schema: 'crm.action/1', id: 'a1', org: 'o1', kind: 'call', direction: 'in', at: iso(NOW - 8 * DAY), by: 'B', summary: 'They called', logged_at: iso(NOW) } };
++  assert.equal(followUps(read(...s), NOW).length, 1);
++  assert.deepEqual(followUps(read(...s, reply), NOW), []);
++  assert.deepEqual(followUps(read(...s, thread('t1', 'm1', 'inbound', NOW - 8 * DAY)), NOW), []);
++  const again = read(...s, reply, draft('d2', 'Once more'), sent('d2', NOW - 6 * DAY));
++  assert.deepEqual(followUps(again, NOW).map((f) => [f.draft, f.days]), [['d2', 6]]);
++});
++
++test('a send restarts the clock of an older thread that waits: one line, not two', () => {
++  const v = read(thread('t1', 'm1', 'outbound', NOW - 20 * DAY), draft('d1'), sent('d1', NOW - 2 * DAY));
++  assert.deepEqual(followUps(v, NOW), []);
++  assert.deepEqual(followUps(v, NOW + 4 * DAY).map((f) => [f.thread, f.draft]), [[null, 'd1']]);
++});
++
++test('a simulated send never starts the clock, and hides nobody who waits', () => {
++  const sim = [draft('d1'), sent('d1', NOW - 9 * DAY, { simulation: true })];
++  assert.deepEqual(followUps(read(...sim), NOW), []);
++  assert.equal(row(read(...sim)).last_contact, null);
++  assert.match(timeline(read(...sim), 'o1')[0].summary, /simulated send/, 'the activity still says so');
++  const real = read(...sim, draft('d0'), sent('d0', NOW - 12 * DAY));
++  assert.deepEqual(followUps(real, NOW).map((f) => [f.draft, f.days]), [['d0', 12]]);
++});
++
++test('a time in the future, or no time at all, never starts the clock; five minutes of a wrong clock do not matter', () => {
++  for (const at of [NOW + DAY, NOW + 6 * 60e3]) assert.equal(row(read(draft('d1'), sent('d1', at))).last_contact, null);
++  assert.equal(row(read(draft('d1'), sent('d1', NOW + 4 * 60e3))).last_contact.draft, 'd1');
++  for (const at of ['', 'soon', undefined]) { const v = read(draft('d1'), sent('d1', at)); assert.equal(row(v).last_contact, null); assert.deepEqual(timeline(v, 'o1'), []); }
++  const v = read(draft('d1'), sent('d1', NOW + DAY), draft('d0'), sent('d0', NOW - 7 * DAY));
++  assert.deepEqual(followUps(v, NOW).map((f) => f.draft), ['d0'], 'a future one hides no real one');
++});
++
++test('the same mail in sent/ and in the mailbox copy is shown and counted once', () => {
++  const at = NOW - 7 * DAY;
++  for (const extra of [[sent('d1', at, { gmail_id: 'm1' }), thread('t1', 'm1', 'outbound', at + DAY)], [sent('d1', at), thread('t1', 'm9', 'outbound', at + 60e3)]]) {
++    const v = read(draft('d1'), ...extra);
++    assert.equal(sentMails(v)[0].copied, true);
++    assert.deepEqual(timeline(v, 'o1').map((e) => e.type), ['mail']);
++    assert.deepEqual(followUps(v, NOW).map((f) => f.thread), ['t1']);
++  }
++  const other = read(draft('d1'), sent('d1', at), thread('t1', 'm9', 'outbound', at - DAY));
++  assert.deepEqual(timeline(other, 'o1').map((e) => e.type), ['sent', 'mail'], 'another mail to the same person, a day before, stays');
++});
++
++test('two records for one draft count once, and a record without its draft counts for nobody', () => {
++  const at = NOW - 6 * DAY, v = read(draft('d1'), sent('d1', at), { 'sent/d1-again.json': { draft_id: 'd1', sent_at: iso(at) } }, sent('gone', at));
++  assert.equal(timeline(v, 'o1').length, 1); assert.equal(followUps(v, NOW).length, 1);
++});
+diff --git a/site/app/app.js b/site/app/app.js
+index 1395c63..4c18c56 100644
+--- a/site/app/app.js
++++ b/site/app/app.js
+@@ -681,7 +681,7 @@ function contactsPage() {
+   return `<h1>Contacts</h1>
+   <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
+   ${canEdit() ? CV_.personForm(CV().orgs.map((o) => o.name).sort((a, b) => a.localeCompare(b))) : ''}<div class="scroll"><table class="grid"><thead><tr><th>Name</th><th>Company</th><th>Role</th><th>Email</th><th>Key</th><th>Threads</th><th>Last contact</th></tr></thead>
+-  <tbody>${contacts(V).map((p) => `<tr><td><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a></td><td>${p.org ? `<a href="#/company/${esc(p.org)}">${esc(p.org_name || p.org)}</a>` : '<span class="muted small">unknown</span>'}</td><td>${esc(p.role || '')}</td><td>${esc(p.email)}</td><td>${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num">${p.threads}</td><td>${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>`;
++  <tbody>${contacts(V, NOW).map((p) => `<tr><td><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a></td><td>${p.org ? `<a href="#/company/${esc(p.org)}">${esc(p.org_name || p.org)}</a>` : '<span class="muted small">unknown</span>'}</td><td>${esc(p.role || '')}</td><td>${esc(p.email)}</td><td>${p.key_fp ? `<span class="badge key" data-keycheck="${esc(p.id)}" title="${esc(p.key_fp)}">Key ${esc(short(p.key_fp))}: checking…</span>` : '<span class="muted small">none</span>'}</td><td class="num">${p.threads}</td><td>${day(p.last_contact)}</td></tr>`).join('')}</tbody></table></div>`;
+ }
+ 
+ // Hand-made links. A press shows exactly what will be written; only a second press writes it, one
+@@ -2465,7 +2465,7 @@ function askViewPage() {
+   const waiting = () => { const pid = myPersonId(), all = openDecisions(); return (profile() === 'owner' ? all : all.filter((x) => pid && x.d.decider === pid)).map((x) => rec('decision waiting', { title: x.d.title || x.d.question || x.id, question: x.d.question || '', decider: x.d.decider ? name(x.d.decider) || x.d.decider : '', due: x.d.due || '', overdue: !!x.overdue, recommendation: x.d.recommendation || '' })); };
+   if (page === 'decisions' || page === 'for') return { title: page === 'for' ? 'For you' : 'Decisions', vault, confidential, records: waiting() };
+   if (page === 'follow-ups') return { title: 'Follow-ups', vault, confidential, records: followUps(V, NOW).map((f) => rec('follow-up', f)) };
+-  if (page === 'contacts') return { title: 'Contacts', vault, confidential, records: contacts(V).map((p) => rec('contact', { name: p.name, company: p.org_name, role: p.role || '', email: p.email, threads: p.threads, last_contact: p.last_contact || '' })) };
++  if (page === 'contacts') return { title: 'Contacts', vault, confidential, records: contacts(V, NOW).map((p) => rec('contact', { name: p.name, company: p.org_name, role: p.role || '', email: p.email, threads: p.threads, last_contact: p.last_contact || '' })) };
+   if (page === 'today' || !page) {
+     const d = dashboard(CV(), NOW, { me: me() });
+     return { title: 'Today', vault, confidential, records: [rec('numbers', d.stats), ...waiting(), ...d.needsYou.map((r) => rec('needs you', r)), ...d.recent.map((e) => rec('what changed', e)), ...d.stale.map((r) => rec('gone quiet', r))] };
+diff --git a/site/app/crm.mjs b/site/app/crm.mjs
+index 332199e..e367d95 100644
+--- a/site/app/crm.mjs
++++ b/site/app/crm.mjs
+@@ -818,6 +818,28 @@ export function lastMessage(v, t) {
+   return list.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)).at(-1) || null;
+ }
+ 
++// The mails written down as sent (sent/<id>.json), each with its draft's company and person (Issues__CRM 3; cl-2.crm.outreach
++// gen 2 did a part of it on 8 Dec 2026 that never landed). simulated: nobody got it. copied: the mailbox copy (mail/) holds the
++// same mail too, found by Gmail's id, else by address and minute, so it is counted and shown once, in its thread.
++const SAME_MAIL_MS = 10 * 60e3, CLOCK_SKEW_MS = 5 * 60e3;
++export function sentMails(v) {
++  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), out = [];
++  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
++  const seen = new Set();
++  for (const r of v.sent || []) {
++    const d = drafts.get(r?.draft_id), time = Date.parse(r?.sent_at);
++    if (!d?.crm?.org || !Number.isFinite(time) || seen.has(d.id)) continue;
++    seen.add(d.id);
++    const to = new Set((d.to || []).map((x) => String(x).toLowerCase()));
++    const copied = ours.some((m) => (r.gmail_id && m.id === r.gmail_id)
++      || ((m.to || []).some((x) => to.has(String(x?.address || '').toLowerCase())) && Math.abs(Date.parse(m.date) - time) <= SAME_MAIL_MS));
++    out.push({ id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied });
++  }
++  return out;
++}
++// Those that start the days until a follow-up: really sent, and not in the future (a clock may be five minutes wrong).
++const countedSends = (v, now) => sentMails(v).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
++
+ // Threads whose last message is ours and has had no reply for `days` or more, oldest wait first.
+ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+   const idx = index(v), out = [];
+@@ -826,6 +848,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+   // reaching out restarts the clock below (found by a.crm.studio, 24 Nov 2026).
+   const latestAction = new Map();
+   for (const a of v.actions || []) { if (a.direction === 'none') continue; const t = actionTime(a); if (!latestAction.has(a.org) || t > latestAction.get(a.org)) latestAction.set(a.org, t); }
++  const sends = countedSends(v, now), counted = new Set(sends.map((m) => m.id)); // a mail written down as sent restarts the clock too
++  for (const m of sends) if (!latestAction.has(m.org) || m.time > latestAction.get(m.org)) latestAction.set(m.org, m.time);
+   for (const t of v.threads) {
+     const m = lastMessage(v, t);
+     if (!m || m.direction !== 'outbound') continue;
+@@ -835,15 +859,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+     if (who?.org && latestAction.has(who.org) && latestAction.get(who.org) >= Date.parse(m.date)) continue;
+     out.push({ thread: t.id, subject: t.subject, sent: m.date, days: waited, org: who?.org ?? null, person: who?.person ?? null });
+   }
+-  // Logged actions: a company whose latest contact (logged or mail) is us reaching out, 'days' or more ago.
++  // Logged actions and mails written down as sent: a company whose latest contact is us reaching out, 'days' or more ago.
+   for (const o of v.orgs) {
+-    const last = timeline(v, o.id).find((e) => e.direction !== 'none');
+-    if (!last || last.type !== 'action' || last.direction !== 'out') continue;
++    const last = timeline(v, o.id).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
++    if (!last || (last.type !== 'action' && last.type !== 'sent') || last.direction !== 'out') continue;
+     const waited = Math.floor((now - last.time) / DAY);
+     if (waited < days) continue;
++    if (last.type === 'sent') { out.push({ thread: null, draft: last.id, subject: last.summary, sent: last.at, days: waited, org: o.id, person: last.person }); continue; }
+     out.push({ thread: null, action: last.id, subject: `${last.kind}: ${last.summary}`, sent: last.at, days: waited, org: o.id, person: last.person });
+   }
+-  return out.sort((a, b) => b.days - a.days || String(a.thread || a.action).localeCompare(String(b.thread || b.action)));
++  return out.sort((a, b) => b.days - a.days || String(a.thread || a.action || a.draft).localeCompare(String(b.thread || b.action || b.draft)));
+ }
+ 
+ // Draft state of a company: from drafts/ for its people. 'draft' if any waits, else 'sent' if any was sent, else 'none'.
+@@ -873,13 +898,17 @@ export function leadBoard(v, now) {
+     const t = actionTime(a), cur = last.get(a.org);
+     if (!cur || t > Date.parse(cur.date)) last.set(a.org, { date: new Date(t).toISOString().replace(/\.\d+Z$/, 'Z'), direction: a.direction === 'out' ? 'outbound' : 'inbound', action: a.id, kind: a.kind });
+   }
++  for (const m of countedSends(v, now)) {
++    const cur = last.get(m.org);
++    if (!cur || m.time > Date.parse(cur.date)) last.set(m.org, { date: m.at, direction: 'outbound', draft: m.id, kind: 'email' });
++  }
+   const waiting = new Map();
+   // Threads at this company still waiting on a reply: how many, and the longest wait (followUps is
+   // sorted longest first).
+   for (const f of followUps(v, now)) {
+     if (!f.org) continue;
+     const w = waiting.get(f.org);
+-    if (w) w.count++; else waiting.set(f.org, { count: 1, days: f.days, thread: f.thread });
++    if (w) w.count++; else waiting.set(f.org, { count: 1, days: f.days, thread: f.thread, ...(f.draft ? { person: f.person } : {}) });
+   }
+   const order = new Map(v.stages.map((s, i) => [s.id, i]));
+   return v.orgs.map((o) => {
+@@ -912,11 +941,11 @@ export function company(v, orgId, now) {
+ }
+ 
+ // The contacts list: one row per person, with their company and last contact.
+-export function contacts(v) {
+-  const orgName = new Map(v.orgs.map((o) => [o.id, o.name]));
++export function contacts(v, now = Infinity) {
++  const orgName = new Map(v.orgs.map((o) => [o.id, o.name])), sends = countedSends(v, now);
+   return v.people.map((p) => {
+     const mine = v.threads.filter((t) => t.person === p.id || (t.participants || []).some((a) => (p.emails || []).includes(a)));
+-    const dates = mine.map((t) => lastMessage(v, t)?.date || t.last_date).sort();
++    const dates = [...mine.map((t) => lastMessage(v, t)?.date || t.last_date), ...sends.filter((m) => m.person === p.id).map((m) => m.at)].sort();
+     return { id: p.id, name: p.name, email: (p.emails || [])[0] || null, type: p.type || null, twin: p.twin || null, role: p.role || null, org: p.org, org_name: orgName.get(p.org) || null, key_fp: (v.keys || []).find((k) => k.person === p.id)?.fp || null, threads: mine.length, last_contact: dates.at(-1) || null };
+   }).sort((a, b) => a.name.localeCompare(b.name));
+ }
+@@ -1262,9 +1291,8 @@ export function timeline(v, org) {
+   const idx = index(v);
+   const acts = (v.actions || []).filter((a) => a.org === org).map((a) => ({ type: 'action', at: a.at, time: actionTime(a), kind: a.kind, direction: a.direction, by: a.by, person: a.person || null, summary: a.summary, id: a.id, simulated: !!a.simulated }));
+   const mail = v.threads.filter((t) => threadOrg(v, t, idx)?.org === org).map((t) => { const m = lastMessage(v, t); return m && { type: 'mail', at: m.date, time: Date.parse(m.date), kind: 'email', direction: m.direction === 'outbound' ? 'out' : 'in', person: threadOrg(v, t, idx).person, summary: t.subject, id: t.id }; }).filter(Boolean);
+-  const byId = new Map((v.outbox || []).map((d) => [d.id, d]));
+-  const sent = (v.sent || []).map((r) => ({ r, d: byId.get(r.draft_id) })).filter(({ d }) => d && d.crm?.org === org)
+-    .map(({ r, d }) => ({ type: 'sent', at: r.sent_at, time: Date.parse(r.sent_at), kind: 'email', direction: 'out', person: d.crm.person || null, summary: d.subject + (r.simulation ? ' (simulated send)' : ''), id: d.id }));
++  const sent = sentMails(v).filter((m) => m.org === org && !m.copied)
++    .map((m) => ({ type: 'sent', at: m.at, time: m.time, kind: 'email', direction: 'out', person: m.person, summary: m.subject + (m.simulated ? ' (simulated send)' : ''), id: m.id }));
+   const notes = (v.comments || []).filter((c) => c.on?.type === 'lead' && c.on.id === org).map((c) => ({ type: 'comment', at: c.at, time: Date.parse(c.at), kind: c.kind, direction: 'none', by: c.by, person: c.by_id || null, summary: c.text.slice(0, 200), id: c.id }));
+   const work = (v.tasks || []).filter((t) => t.about === org).flatMap((t) => (t.history || []).map((h) => ({ type: 'task', at: h.at, time: Date.parse(h.at), kind: h.stage, direction: 'none', by: h.by, person: null, summary: `${t.title}: ${TASK_STAGES.find((s) => s.id === h.stage)?.name || h.stage}${h.owner ? ' (' + h.owner + ')' : ''}`, id: t.id })));
+   return [...acts, ...mail, ...sent, ...notes, ...work].sort((a, b) => b.time - a.time);
+@@ -1451,7 +1479,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
+     // The person to talk to: the one with a waiting draft, else the one on the waiting thread, else the company's first.
+     const d = v.drafts.find((x) => x.status === 'draft' && (x.org ?? v.people.find((p) => p.id === x.person)?.org) === c.org);
+     const t = c.waiting && v.threads.find((x) => x.id === c.waiting.thread);
+-    const id = d?.person || t?.person || v.people.find((p) => p.org === c.org)?.id;
++    const id = d?.person || t?.person || c.waiting?.person || v.people.find((p) => p.org === c.org)?.id;
+     const p = v.people.find((x) => x.id === id);
+     return p ? { id: p.id, name: p.name, role: p.role || null, met: p.met || null } : null;
+   };
+-- 
+2.43.0
+
