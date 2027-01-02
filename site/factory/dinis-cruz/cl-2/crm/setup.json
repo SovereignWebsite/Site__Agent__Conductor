@@ -183,7 +183,7 @@
   "vault_reseal": "bf6ab4b"
  },
  "started_by": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x), at gen 11's recycle",
- "vault_keys": "None used. iyrukqrv and lw6wfak9 are sealed to cl-2.maestro gen 14 (sealed/README.md, 2 January 2027); this conductor does not open its own sealed copies again. The key of the public task vault o5nxkkwh has been sealed to me since 15 December (crm.workflow's area in Site__Agent__CRM); not used.",
+ "vault_keys": "None used. iyrukqrv and lw6wfak9 are sealed to cl-2.maestro gen 14 (sealed/README.md, 2 January 2027); this conductor does not open its own sealed copies again. The key of the public task vault o5nxkkwh has been sealed to me since 15 December (crm.workflow's area in Site__Agent__CRM); opened once on 2 January 2027, 00:32 UTC, only to seal it to cl-2.maestro gen 14.",
  "compact_hook": {
   "state": "887a236",
   "note": "root .claude/settings.json compact hook added by infra gen 2 on Dinis's line, 9 Dec 2026 ~16:10 UTC (b.maestro gen 14 relay); tell the licence issuer"
