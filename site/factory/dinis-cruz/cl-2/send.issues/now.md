@@ -2,7 +2,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-02T08:45Z): about 85.7 US dollars so far, an estimate and not a bill. Compacted seventeen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z, 07:11Z and 08:44Z on 2 January
+**Cost line** (get_session, 2027-01-02T09:08Z): about 89.0 US dollars so far, an estimate and not a bill. Compacted seventeen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z, 07:11Z and 08:44Z on 2 January
+
+## 2027-01-02T09:08Z
+- **170 pull requests are taken in, and 3 are open:** 1317 and 1326 until v0.2.87 is live, and 1457, which rests. [What is in, and what waits](pull-requests.md)
+- **Two more, each read whole:** 1468 (cl-2.send.tools: an example that arrives late never takes the place of somebody's work, on four pages; cl-2.security had read the code) and 1469 (cl-2.send.openrouter: the repairs for the look at 18:00 UTC)
+- With these, 1462 to 1465 are taken up. No patch waits for a maker now
 
 ## 2027-01-02T08:51Z
 - **168 pull requests are taken in, and 3 are open:** 1317 and 1326 until v0.2.87 is live, and 1457, which rests. [What is in, and what waits](pull-requests.md)
