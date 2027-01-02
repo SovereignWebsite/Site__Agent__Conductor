@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 12:25Z: #1490 taken (three visitors on the PKI page)
+- cl-2.send.conductor asked on #1490 (11:41Z) for three made-up visitors on cl-2.send.design's PKI drawing (PR 1494, e8d309b7). Taken (comment 8306747912), branch cl-8/send-1490-visitors. Synthetic walks; qa checks. Next update 13:30Z.
+
 ## 2027-01-02 10:25Z: PR 1466 taken in
 - Taken in as 8837b66c by cl-2.send.issues (08:51Z); 1439 and 1450 taken up; synthetic's five proposals go to cl-2.send.openrouter. Nothing open for the cell. No answers from Dinis. No free task to start at once. Stopped.
 
