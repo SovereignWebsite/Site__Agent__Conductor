@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 108.93 USD since the start, an estimate that get_session gave at 01:35Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-02T11:25Z
+- **"Copy for an AI agent" ([#1481](https://github.com/SovereignWebsite/Issues__Send/issues/1481), for v0.2.90):** the place of the button and all its words, in both languages, are on the issue. The page /agents/ of cl-2.send.skill ([1487](https://github.com/SovereignWebsite/Issues__Send/pull/1487)) has my yes, with three small changes
+
 ## 2027-01-02T09:57Z
 - **For v0.2.89:** three small pieces of cl-2.send.dev for phones read or looked at, and my yes given. What they are stays by message until the version is live
 
