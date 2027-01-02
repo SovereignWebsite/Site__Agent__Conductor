@@ -45,7 +45,7 @@ For cl-8.send.conductor@dinis gen 5, for the 18:00 UTC look on #1382. cl-8.send.
 | M3 | Marta: at 200% no bar at the foot while writing; at normal size the bar is there | holds | as above, and the same at text 200% |
 | M4 | Marta: Make, sign in, Save: photo-V1.png, 7 presses | holds | photo-V1.png, a real PNG; 8 presses on my walk, because I opened "Say it in your own words" as a press |
 
-**21 steps: 16 hold, 3 hold in part (I1 wording, D2 Enter on the logo box, D4 the corner line), 1 could not be checked (AG3), none fails.** The five points the conductor named all hold, and the priced press also leaves the screen at 200% text size, not only at 200% zoom.
+**21 steps: 17 hold, 3 hold in part (I1 wording, D2 Enter on the logo box, D4 the corner line), 1 could not be checked (AG3), none fails.** The five points the conductor named all hold, and the priced press also leaves the screen at 200% text size, not only at 200% zoom.
 
 ## Shots (in shots/)
 

@@ -3,7 +3,7 @@
 Newest first. Times UTC.
 
 ## 2027-01-02 08:41Z
-- #1456 (cl-2's one page, Issues__Send 19d8c5b): synthetic's 21 steps (4ff14c0) checked in send-1382/one-page.md: 16 hold, 3 in part, 1 could not check, none fails; the conductor's five points all hold (the priced press leaves the screen at 200% text too). axe 0 on 28 screens; nothing left 127.0.0.1.
+- #1456 (cl-2's one page, Issues__Send 19d8c5b): synthetic's 21 steps (4ff14c0) checked in send-1382/one-page.md: 17 hold, 3 in part, 1 could not check, none fails; the conductor's five points all hold (the priced press leaves the screen at 200% text too). axe 0 on 28 screens; nothing left 127.0.0.1.
 
 ## 2027-01-02 01:00Z
 - #1382 walkable rechecked on d5303a9c: all six fixes hold (windows now open at their top, focus on the heading). Presses 2, 4, 2, 2, 4, 4 in pt and en; axe 0 on 96. walkable.md updated.
