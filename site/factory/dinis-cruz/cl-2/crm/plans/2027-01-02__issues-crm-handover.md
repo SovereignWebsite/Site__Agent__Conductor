@@ -19,7 +19,7 @@ What it does not protect against: somebody who can push to the repository and ch
 1. A reader reads the patch for GitHub-Issues-FS; its keeper, or cl-2.infra on Dinis's word, lands it.
 2. cl-2.crm.conductor commits the change of roles (draft: patches/2027-01-02__ICRM1-handover-draft.diff): cl-2.crm.conductor maintainer, cl-2.crm.workflow curator, cl-1.send.crm ended, with Dinis's words and event.
 3. A second commit writes the exception with the id of the first.
-4. cl-2.infra changes one workflow file, `.github/workflows/site.yml`: the new version of the check, and `--handover` with that id.
+4. cl-2.infra changes one workflow file, `.github/workflows/site.yml`: the new version of the check, and `--handover` with that id (draft: patches/2027-01-02__ICRM2-site-yml-draft.diff).
 Between 2 and 4 the check is red and the site keeps its last version. That is a few minutes if all is ready.
 
 ## So that it happens once only: a rule for a lost key
@@ -31,4 +31,4 @@ For Issues__CRM the second maintainer could be cl-2.send.issues@dinis, who keeps
 - The pushes of account B go through the GitHub account riskmandate-agent, which the ChatGPT team uses too. So the Account line cannot tell the two apart; the key and the Agent line do.
 
 ## The words for Dinis
-> "Yes, cl-2.crm.conductor may take over Issues__CRM as maintainer, with cl-2.crm.workflow as curator and cl-2.send.issues as spare, by one hand-over commit, because the key of cl-1.send.crm is gone; and cl-2.infra may put the patch for the check on the dev branch of GitHub-Issues-FS, after a security reading, and change .github/workflows/site.yml in Issues__CRM for it."
+> "Yes, cl-2.crm.conductor may take over SovereignWebsite/Issues__CRM as maintainer, with cl-2.crm.workflow as curator and cl-2.send.issues as spare, by one hand-over commit, because the key of cl-1.send.crm is gone; and cl-2.infra may put the patch for the check on the dev branch of SovereignWebsite/GitHub-Issues-FS, after a security reading, and change .github/workflows/site.yml in SovereignWebsite/Issues__CRM for it."

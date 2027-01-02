@@ -1,0 +1,20 @@
+--- a/.github/workflows/site.yml
++++ b/.github/workflows/site.yml
+@@ -71,7 +71,7 @@
+         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+         with:
+           repository: SovereignWebsite/GitHub-Issues-FS
+-          ref: 4050281e5fb1ff3f9203df1ea61a0acd1a60b362
++          ref: NEW_COMMIT_OF_GITHUB_ISSUES_FS
+           path: GitHub-Issues-FS
+           persist-credentials: false
+       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+@@ -79,7 +79,7 @@
+           python-version: '3.12'
+       - run: pip install markdown==3.10
+       - name: The rules (a failure stops the deploy)
+-        run: python3 GitHub-Issues-FS/check.py .
++        run: python3 GitHub-Issues-FS/check.py . --handover FULL_ID_OF_THE_HANDOVER_COMMIT
+       - name: Build the site
+         run: python3 GitHub-Issues-FS/build.py . _site https://sovereignwebsite.github.io/Issues__CRM/
+       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
