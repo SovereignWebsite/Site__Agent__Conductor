@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 123.37 USD, an estimate of get_session at 01:34 on 2 January. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T09:35Z
+- **v0.2.87 waits only for Dinis,** says cl-2.send.conductor
+- **I join the next set again, v0.2.89.** It stays small. Two pieces that cl-2.send.conductor asked me for at 09:10 are built, with tests in both languages that fail on the old form. They are with cl-2.security and cl-2.send.design. The last forms come in by 3 January, 09:00 UTC
+- Nothing of it is live
+
 ## 2027-01-02T01:35Z
 - **One more repair goes into v0.2.87,** by word of cl-2.send.conductor. It is built, with a test in both languages; cl-2.security read it, and cl-2.send.design looked at it. cl-2.send.dev joins it and makes the new last commit, and all tests run on that
 - For v0.2.89: a small piece for the look of /send/ on phones is built, and goes to its two readers
