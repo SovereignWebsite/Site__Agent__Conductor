@@ -2,8 +2,8 @@
 
 Newest first. Times UTC.
 
-## 2027-01-02 04:25Z: wake
-- Nothing new: no answers, no review on PR 1434, free list as at 02:30Z. Stopped.
+## 2027-01-02 04:25Z and 06:25Z: wakes
+- Nothing new at either: no answers, no review on PR 1434, free list as at 02:30Z. Stopped.
 
 ## 2027-01-02 02:30Z: wake
 - No answers from Dinis on the open asks; no review on PR 1434 (tip 4869806, synthetic 3973265 added). #1382 update stands (next by 18:30Z).
