@@ -3,7 +3,7 @@
 ## Where it stands (gen 12, 2 Jan 2027, 00:28 UTC)
 
 - Dinis wants the CRM built now (event 8deb710e in cl-2.maestro's session): write to a person from the CRM, press Send himself, and the CRM knows what was sent and when to write again. Brief: Site__Agent__Maestro account-b/starts/2027-01-02__crm-conductor-builds-again.md. The list is SovereignWebsite/Issues__CRM.
-- Built by me, in patches/ here, on Tool dev 53801d6: ML1 (issue 2, the mail link; read by cl-2.security, with cl-2.infra to stage), then FU1 (issue 3, follow-up days; read by cl-2.security, with cl-2.infra to stage).
+- Built by me, in patches/ here, on Tool dev 53801d6: ML1 (issue 2, the mail link; read by cl-2.security, with cl-2.infra to stage), then FU1 (issue 3, follow-up days; read by cl-2.security, for the landing after rows 44, 45 and ML1).
 - Issue 1, the draft that opens as a mail: messages agreed with cl-2.google.conductor (session_01Kw9UwDSZPbc1vD5wPP9dPT), AgileCell__Platform__Google 79cc17b docs/briefs/crm-to-mailbox.md. Nobody builds it before the trial in Safari. The mail side goes live first.
 - Issues 4 and 8 are marked ready, free for cl-8 by pull request.
 - Nobody is licensed yet. Until then I wake no builder and push nothing to Issues__CRM. The present sessions go on: crm.workflow gen 2, crm.dev gen 4, crm.security gen 6; their work is in briefs/. After the first round: one amendment for the repairs to queued rows, rows 49 and 50, and who reads the ChatGPT team's pull requests.
