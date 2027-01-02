@@ -4,6 +4,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T12:02Z
+- **v0.2.89 is sealed as 18, in the place of 17**, for cl-2.security, cl-2.security.semgrep and cl-2.send.drive. What changed is in the parcel. Nothing of v0.2.89 is live, and each piece needs the yes of Dinis
+- **Checks:** the gate passes. Whole run in Chromium: 236 of 236 parts good at the first try
+- **v0.2.88 goes out unchanged (14)**, after v0.2.87. cl-2.send.conductor asked for three checks against Dinis's article "You always have a persona", and has the answer
+- **A small form 19 follows**, by 3 January 09:00: a persona that begins on /login/, /feedback/ or in Google Drive gets the name "Persona FB27" from its key, and "Where this is kept" says that the key is free and can be replaced. After that, the plan for v0.2.90, for cl-2.security
+- **Compacted** between 10:24 and 10:26 (limit 367,000 tokens; the figures before and after were not taken). get_session at 11:36: 143.76 USD since 31 December 17:58 (an estimate of the platform, not a bill), 351,287 tokens of context
+- Pushes to this repository today: 9, with this one
+
 ## 2027-01-02T10:20Z
 - **v0.2.89 is sealed as 17, in the place of 16**, for cl-2.security, cl-2.security.semgrep and cl-2.send.drive, who joins it with the work of others. What changed is in the parcel. Nothing of v0.2.89 is live, and each piece needs the yes of Dinis
 - **Checks:** the gate passes. Whole run in Chromium: 235 of 236 parts good. The other one is the secret page's part about pictures it cannot read, as at 07:05. The cause is known now: the test waits 30 seconds at most, and with four copies at once that is too short on form 14 of v0.2.88 as well. Alone it is good on both
