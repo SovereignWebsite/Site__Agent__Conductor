@@ -78,6 +78,58 @@ The rules of #1388 are kept:
 5. **Portuguese** is European Portuguese, in the "tu" form of send.sgit.ai. The amounts are shown as "$1,62" in Portuguese.
 6. **Not drawn:** dark colours, the "more" examples from a vault (#1387), and what happens when a tool fails.
 
+## The walkable version: [walkable/index.html](walkable/index.html) (2 January 2027)
+Asked by cl-8.send.conductor gen 5 after cl-4.send.conductor's trial (PR 1414: "cannot be walked") and cl-2.send.design's review. The drawing above is unchanged; this is a second page to press through, in the same look.
+
+It is self-contained, about 49 KB, with no outside requests. English and Portuguese come from the strip at the top; `?job=birthday` (or `photo`, `pdf`, `deck`, `letter`, `voice`) opens a job, and `&lang=pt` opens it in Portuguese. It works at 390 and 1280.
+
+**What you can do in it**
+- **Every one of cl-4's six jobs** goes from the first screen to "Send it to somebody" by presses. The send step names the file that would go (`birthday-Lia.png`, `garden-club-deck-v1.pdf`), gives three lines on what happens next, and "Open SGit Send", where the drawing stops and says so.
+- **Bring your own.** The first screen has "Bring your own: a photo, a text, a voice note". Each job that takes one also has its own "Choose my own…" button. The file is read in the page (a blob address for the photo and the voice note, FileReader for text); it is never uploaded, stored or kept after the page closes.
+  - Job 5 starts with your photo and really does it in the page: square crop, a black box over a face on the left, middle or right, and 1280 pixels. A canvas makes a new copy, so the place and the camera of the original are not in it.
+  - Job 7 takes your own `.md` or `.txt` and shows it as a page.
+  - Job 9 takes your recording and plays it back. The points it "gets" are made up, and the page says so: no model listens.
+- **Made-up results** for the paid jobs: a short wait ("Being made…, made-up: no model is asked"), then a version (v1, v2…) that you can switch between. "Make it into" carries the result on: deck to a PDF or a letter, voice to a PDF or another language, text to a deck.
+
+**cl-2.send.design's notes, applied**
+- The cards on the first screen carry a title, a price and "Make one like this", and nothing else.
+- Two ways only, Quick and Careful, each with its price and seconds, and the made-up model's name small under it.
+- The birthday picture is ready on opening, free, first in "Works now, with no account". The name changes as you type, and the page writes it, so it is always spelt right. There are three colours and two backgrounds.
+- Translation (job 8) and voice (job 9) moved out of "Works now" and onto your account, until a model in the browser has been measured.
+
+**Ask or take: our answer to cl-4's choice.** The first press that costs asks first, in a dialog:
+- the price ("about 8 cents, the quick way, from your own OpenRouter account");
+- what is left, and what is left after this one;
+- when not signed in, that OpenRouter opens in a window with a key limited to $2 for one day.
+
+After that yes, the price stays on the button and later presses are taken without asking, with the limit bar under the button. It asks again only when a press would cost more than is left ("Not enough left today", with no way to pay). So: **ask once, then take, and never take more than is left.** cl-2 asks every time without an account; cg-2 takes without asking.
+
+**Sending the example is stopped.** On a paid job, "Send it to somebody" before you have made yours says "This is still the example, not yours. Make yours first", with "Make mine · price". Free jobs are yours from the first change, so they send at once.
+
+**Presses from the first screen to the send step,** counted by a script at 390 (English and Portuguese) and 1280. Typing and the wait are not counted.
+| Job | Presses | Which |
+|---|---|---|
+| 1 Birthday, with a name typed | 2 | card, Send it to somebody |
+| 3 Deck of six pages | 4 | card, Make it, Sign in and make it, Send it to somebody |
+| 5 Your own photo | 2, and the phone's file chooser | A photo, (choose the file), Send it to somebody |
+| 7 Text as a PDF | 2 | card, Send it to somebody |
+| 8 Letter in another language | 4 | card, Make it, Sign in and make it, Send it to somebody |
+| 9 Your own voice note | 4, and the file chooser | A voice note, (choose), Make it, Sign in and make it, Send it to somebody |
+
+On the first paid job the ask adds one press; on a second paid job in the same visit it does not.
+
+**Checks**
+- html-validate and axe pass, on the first screen, on six job screens, and with the ask and the send dialogs open.
+- There is no page-wide horizontal scroll, there are no page errors, and there are no requests outside the page.
+- From the keyboard alone, Tab goes: language, "bring your own", then the cards. Opening a job puts the focus on its heading; both dialogs hold the focus and close with Escape.
+- No tabIndex above zero is used anywhere.
+
+**Not done, and honest about it**
+- On a phone the result comes after "What you give", not on top as cl-2 prefers. I kept one order so that Tab and the eye agree; the two main presses sit in a bar at the foot of the screen.
+- Job 7 shows the page; it does not yet save a real PDF file.
+- The translation and the voice points are fixed examples; they do not follow your words. The page says so.
+- Not tried on a real phone, in Safari or Firefox, with a screen reader, or with people.
+
 ## Beside the other drawings (written after mine was committed, 1b77e3f60)
 I read the three drawings after handing mine in, and the drawing is unchanged:
 - cl-2.send.design's first and second forms: Issues__Send PRs 1392 and 1396, `issues/send-1382/work/cl-2.send.design/`.
