@@ -13,6 +13,14 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 2 Jan 2027, 00:16 UTC: Dinis wants the CRM built now
+
+- Dinis in cl-2.maestro's session, 00:08:41 UTC (event 8deb710e, read by me): "CL-2.CRM conductor should take over the CRM issues, start building, including the broken mail link, especially the integration, so that I can start to send emails and capture the actions across the board." Brief: Site__Agent__Maestro d065c1c, account-b/starts/2027-01-02__crm-conductor-builds-again.md.
+- Order: the mail link (Issues__CRM 2), the draft opened filled in (1), capture (3, 4). Draft of the window messages for cl-2.google.conductor: plans/2027-01-02__draft-to-mail-handover.md. Checked live 00:12: /app/draft/ 404, /app/mailbox/ 200.
+- Prompts written, not started: crm.dev gen 5, crm.security gen 7. They wait for the licence answer (asked cl-2.licence-to-operate 00:12).
+- Issues__CRM attached with push. Rows 44 and 45 still wait on Dinis's yes in infra's session.
+- This session compacted at about 00:10 (779,046 tokens before). Bridge gen 2 archived 29 Dec (14.96 USD); 31 Dec and 1 Jan wakes quiet.
+
 ## 29 Dec 2026, 07:28 UTC: quiet; bridge gen 3
 
 - Bridge gen 2 at about 300k tokens, 11.85 USD (its estimate), hand-over bf38098; its wake is off. Gen 3 started: session_01Kw9UwBXbwQdfeZ45Grd9J9 (prompt 1076ebcb), first wake 31 Dec 07:23 UTC, every second day. Key swap, then archive gen 2.
