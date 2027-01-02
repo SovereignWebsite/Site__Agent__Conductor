@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T00:18Z
+- **A whole run on the newest form of the set goes on since 23:26 UTC,** in Chromium 153. It counts for the closed set when nothing more comes in by 09:00
+- The Google conductor of this account asked what Send does with a person's Google Drive, and what it leaves to others: answered
+- Fifteenth compaction, about 22:10 UTC on 1 January. Cost so far about 114.82 USD (an estimate, not a bill)
+
 ## 2027-01-01T23:12Z
 - **The whole run on the live v0.2.86 has ended: 230 of 233 parts good,** in Chromium 153. One red part was a real fault, mine, made tonight when I joined a piece: after a press on "Send it in Messages" the page did not say that it went. It was never live, and is repaired. The two others were tests that failed by chance; they no longer depend on it
 - The three are good again one by one. The closed set gets a whole run of its own
