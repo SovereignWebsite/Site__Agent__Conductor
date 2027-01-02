@@ -65,6 +65,12 @@
       "what": "six made-up people try jobs 1 to 4 of #1388 on the picture workshop (conductor gen 5, 1 Jan 22:25Z)",
       "state": "walked and written; qa checking",
       "output": "send-1382/README.md"
+    },
+    {
+      "id": "Issues__Send #1382 walkable",
+      "what": "six made-up people press through the designer's walkable workshop (jobs 1, 3, 5, 7, 8, 9)",
+      "state": "walked and written; qa checking",
+      "output": "send-1382/walkable.md"
     }
   ],
   "state": "#1382 walked (Site__Platform__Openrouter b042823, local, made-up OpenRouter); qa checking",
@@ -80,6 +86,6 @@
       "since": "2026-12-10T19:08Z"
     }
   ],
-  "updated": "2027-01-01T22:29Z",
+  "updated": "2027-01-02T00:40Z",
   "handover_at": "600k context, not before (Dinis, 11 Dec 10:44Z; Maestro e2afb83)"
 }

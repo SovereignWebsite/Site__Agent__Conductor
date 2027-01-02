@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02T00:40Z
+- #1382 walkable page (designer, c27d575): six made-up people, jobs 1, 3, 5, 7, 8, 9. Four of six finish inside two minutes; the deck's PDF is one page of notes, and the agent's "A letter" gives points. Written in send-1382/walkable.md.
+
 ## 2027-01-01T22:29Z
 - Issues__Send #1382 (jobs 1 to 4 of #1388): six made-up people on a local copy of Site__Platform__Openrouter dev b042823, OpenRouter made up in the browser as its tests do. Two of six finish (one inside two minutes only if he skims). Written in send-1382/README.md with five pictures; table to qa.
 - Nothing that looked like a weakness.
