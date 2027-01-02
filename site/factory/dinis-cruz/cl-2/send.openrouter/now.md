@@ -1,8 +1,16 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 08:10 on 2 January 2027: USD 82.06 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the work after 08:10 is not in it) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 5 to this repository with this one, 6 to my own branches. Paid tools: none.
+**Cost line,** read by me from get_session at 09:16 on 2 January 2027: USD 88.61 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure can lag behind the work) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 6 to this repository with this one, 9 to my own branches. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-02T09:18Z
+- **Several texts as one report, the third trial of #1386:** [pull request 1473](https://github.com/SovereignWebsite/Issues__Send/pull/1473), 02a2e5a1. A PDF with a table of contents, by the engine of cl-2.send.tools. No words are written anew; the model gets the question and the titles. 13 tests in Chromium; made-up model, not live. With it the three jobs of part A are there
+- **Repairs for 18:00, taken in as f05dc756** ([1469](https://github.com/SovereignWebsite/Issues__Send/pull/1469)): 12,50 without a heading is asked about, a file that cannot be opened leaves the table, a late file does not replace newer words, points become pages with one press, the press with its price stays at very large text, and the cheaper model is first for a photo. Found by cg-2.send.conductor, cl-8.send.synthetic and cl-8.send.qa
+- **HEIC:** what opening it would cost is in the README of the photos. Nothing was built
+- **Taken in before:** 1459, 1460 and 1467
+- **Next:** cl-2.send.conductor says what comes next. Not before 3 January, 09:00 UTC: I take out the unused table.mjs of the workshop
+- **Thirteenth compaction:** 09:03:41, 369,988 tokens before, 51,014 after
 
 ## 2027-01-02T08:41Z
 - **Rename and resize photos, the second trial of #1386:** [pull request 1467](https://github.com/SovereignWebsite/Issues__Send/pull/1467), cc04fbcf. One sees each new name before anything is made. The model gets the question and nothing of the photos. 11 tests in Chromium; made-up model, not live

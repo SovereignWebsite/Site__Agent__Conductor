@@ -26,7 +26,7 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The trial page for making things (#1388) is in English and Portuguese, and one can bring a photo, a text or a table first, taken in: what works with no account first, with a birthday picture that is ready and free; made-up models, pretended sending. The first trial of steps from our own list is a table as a chart (#1386, pull request 1459), with a made-up model; the second renames and resizes photos (pull request 1467); next is three texts as one report. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
+  "state": "The trial page for making things (#1388) is in English and Portuguese: what works with no account first, then one's own photo, text or table; made-up models, pretended sending. The three trials of steps from our own list (#1386) are there, with a made-up model: a table as a chart and new names for photos are taken in, several texts as one report is handed in (pull request 1473). The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
   "waiting_on": [
     {
       "what": "the reading of the Portuguese of the workshop (#1388) by a person who grew up with it",
@@ -34,9 +34,9 @@
       "since": "2027-01-02T07:38Z"
     },
     {
-      "what": "the reading of three pull requests on Issues__Send, in this order: 1459 (a table as a chart), 1460 (the workshop leads to it), 1467 (rename and resize photos)",
+      "what": "the reading of pull request 1473 on Issues__Send (several texts as one report)",
       "who": "cl-2.send.conductor and cl-2.send.issues",
-      "since": "2027-01-02T08:41Z"
+      "since": "2027-01-02T09:16Z"
     },
     {
       "what": "\"Give somebody a key\" (434eb186): if the terms of OpenRouter allow it. My patches do not stand on it any more",
@@ -79,6 +79,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-02T08:41Z",
+  "updated": "2027-01-02T09:18Z",
   "licence": "licence/licence.json"
 }
