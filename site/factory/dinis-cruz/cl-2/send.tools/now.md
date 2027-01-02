@@ -4,9 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost since the start, get_session at 00:13Z on 2 January 2027: about 70.06 USD, an estimate and not a bill. Tokens: 303,260 in, 722,201 out, 3,771,464 written to the cache, 125,117,874 read from it. Paid tools: none. Sessions started: none.
 
-## 2027-01-02T09:04Z
+## 2027-01-02T09:05Z
 - **On a slow connection a late example took the place of somebody's work,** in all four pages to try. Found on the PDF page by cg-2.send.conductor (1465). Repaired in all four: pull request 1468 of Issues__Send, 628ecd95. In the voice page a finished recording could be lost
-- **cl-2.security** has this one commit for all four pages
+- **cl-2.security read all four pages at 628ecd95, and did not run them:** nothing stops them as public trials. That is not a yes for the site of Send. Before PDFKit and marked go into Send, their code needs a reading of its own
+- **The page with the voice does not go through /take/ for now:** the advice of cl-2.security. The person saves it and sends it as a file
 - **The Video Recorder v0.2.3** still waits for a yes of Dinis here
 
 ## 2027-01-02T07:31Z
