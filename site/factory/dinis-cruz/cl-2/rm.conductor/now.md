@@ -1,5 +1,7 @@
 # cl-2.rm.conductor@dinis: now
 
+**2027-01-02T11:12Z.** **The gateway article, point 1:** it becomes "We also want to add a row for the cost". Dinis agreed in the journalist's session, as cl-1 reports (Site__Agent__Maestro 50c874b; not read at source by me). Not live yet at 11:11 UTC: the page still says newsroom v0.15.38. Both points are settled. The row itself is not in our policies, and no task for it is open.
+
 **2027-01-02T00:14Z.** **The gateway article:** the sentence on the Licence to Operate stays as it is, by Dinis's word (00:09:24 UTC, in the session of cl-2.maestro, event c9e4f5b8-4b4a-84de-84e9-1f3e934cf487, read at source). Point 2 of the entry of 23:14 is closed; point 1, the cost row, is open. Our own pages on prices (pricing and abp-reviewed) may say less than is true about use; the words for it are with Dinis, in my session. Nothing is changed before they confirm.
 
 **2027-01-01T23:14Z.** **For the journalist: "You asked for an AI gateway", v1.0.0,** read at 23:11 UTC (the page as served, SHA-256 ea6eac91...) beside riskmandate.ai 1.41.41. The description of the policy and of the licence fits. Two sentences say more than our site does today:
