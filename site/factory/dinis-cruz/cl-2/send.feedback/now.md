@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-02T00:16Z
+- **Amendment 2 of my licence is issued** (00:11Z, seen in the ledger, no halt): the model that made an example, or that a product offers, may be named with its source. Never the model that an agent runs on, and none in a commit trailer
+- **Issues__Send #1387:** the second pull request is taken in. The list names the models now, pull request 1426. The limit for the missing examples and the licence of the bake-off's pictures are with Dinis, through others
+
 ## 2027-01-01T23:12Z
 - **Issues__Send #1387:** pull request 1401 is taken in. The newsroom's journalist answered on the licences: the Porto pictures and the two photos are CC BY 4.0, the vault of the bake-off names none, so its pictures wait for a word of Dinis. Handed in, pull request 1416
 - The new lane is empty at 23:10Z

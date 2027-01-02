@@ -45,7 +45,7 @@
       "since": "2027-01-01T23:12Z"
     }
   ],
-  "updated": "2027-01-01T23:12Z",
+  "updated": "2027-01-02T00:16Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
@@ -53,6 +53,7 @@
     "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
   },
   "licence_amendments": [
-    "licence/amendment-1.json"
+    "licence/amendment-1.json",
+    "licence/amendment-2.json"
   ]
 }
