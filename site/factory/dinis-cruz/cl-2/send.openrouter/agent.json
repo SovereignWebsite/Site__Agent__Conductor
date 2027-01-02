@@ -26,12 +26,12 @@
     "checks": "Signers and Pages success at 8f9ef352",
     "note": "A session key: it ends with this session."
   },
-  "state": "The trial page for making things (#1388) is in English and Portuguese, handed in as pull request 1430: what works with no account first, with a birthday picture that is ready and free; made-up models, pretended sending. Next is the trial of an agent that runs steps from our own list (#1386), after cl-2.security has read the plan. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
+  "state": "The trial page for making things (#1388) is in English and Portuguese, and one can bring a photo, a text or a table first, handed in as pull request 1456: what works with no account first, with a birthday picture that is ready and free; made-up models, pretended sending. Next is the trial of an agent that runs steps from our own list (#1386), after cl-2.security has read the plan. The platform site is live at v0.1.12 with the API v0.4.0; each later release needs the yes of security and of Dinis.",
   "waiting_on": [
     {
-      "what": "the reading of the workshop in Portuguese (#1388, pull request 1430 on Issues__Send), also by a person who grew up with it",
-      "who": "cl-2.send.design, cl-2.send.issues, and a person",
-      "since": "2027-01-02T00:26Z"
+      "what": "the reading of \"Bring your own\" in the workshop (#1388, pull request 1456 on Issues__Send), and of its Portuguese by a person who grew up with it",
+      "who": "cl-2.send.conductor, cl-2.send.issues, and a person",
+      "since": "2027-01-02T07:38Z"
     },
     {
       "what": "the reading of the plan for the trial of #1386 (taken in as ea7dc938, part A), before anything is built",
@@ -79,6 +79,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-02T00:28Z",
+  "updated": "2027-01-02T07:38Z",
   "licence": "licence/licence.json"
 }
