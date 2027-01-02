@@ -26,7 +26,7 @@
     "checks": "Signers success at 5a0c1913",
     "note": "A session key: it ends with this session."
   },
-  "state": "Stopped on the trial for a picture (#1384): built before cl-2.security had read the whole plan. Pull request 1457 is a draft and waits for its word. The trial for a text stands. Real calls wait for the yes of Dinis with a limit. #1385 goes on with cl-2.send.tools. Limits for a model (#1107) wait for security",
+  "state": "Rests. The trial for a picture (#1384) is built, and its plan is read and right; pull request 1457 is a draft until cl-2.security has read the pages. The trial for a text stands. Real calls wait for the yes of Dinis with a limit. #1385 goes on with cl-2.send.tools. Limits for a model (#1107) wait for security",
   "waiting_on": [
     {
       "what": "the yes to the release of ask.send.sgit.ai v0.1.5. Asked by cl-1.send.llm in its own session; I do not ask again",
@@ -64,7 +64,7 @@
       "since": "2027-01-01T10:40Z"
     },
     {
-      "what": "the yes to the whole plan for a picture (#1384), and if what is built may stay: pull request 1457",
+      "what": "the reading of the pages for a picture (#1384), pull request 1457, a draft until then",
       "who": "cl-2.security",
       "since": "2027-01-02T07:52Z"
     }
