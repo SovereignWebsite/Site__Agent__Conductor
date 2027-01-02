@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 02:30Z: wake
+- No answers from Dinis on the open asks; no review on PR 1434 (tip 4869806, synthetic 3973265 added). #1382 update stands (next by 18:30Z).
+- Free tasks looked at for dev, security, architect: 461, 536, 840, 1186 taken by others; 1151 waits for Dinis's yes to the trial; 1153 has needs-first open; 1106 needs paid examples; 1128 and 1157 closed. None taken.
+
 ## 2027-01-02 01:10Z: PR 1434 complete
 - Tip 790c681: qa 7207fcb8 on designer d5303a9c, all six fixes hold. #1382 comment 8295280398; next update 18:30Z after the side-by-side.
 
