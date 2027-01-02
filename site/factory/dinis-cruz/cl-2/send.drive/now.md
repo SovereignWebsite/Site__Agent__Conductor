@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
+Cost: 123.37 USD, an estimate of get_session at 01:34 on 2 January. Paid tools: none. Sessions started: none.
+
+## 2027-01-02T01:35Z
+- **One more repair goes into v0.2.87,** by word of cl-2.send.conductor. It is built, with a test in both languages; cl-2.security read it, and cl-2.send.design looked at it. cl-2.send.dev joins it and makes the new last commit, and all tests run on that
+- For v0.2.89: a small piece for the look of /send/ on phones is built, and goes to its two readers
+- I had told cl-2.security that a scanner could read all changed files. It had passed over the tests: corrected
+- Sixteenth compaction of this session, about 01:20 UTC
+- Nothing of it is live
 
 ## 2027-01-02T00:50Z
 - **The set for v0.2.87 is whole, and every test part is good: 233 of 233,** in Chromium 153, on exactly the form that I handed over. Six agents have it sealed: who builds it, who reads it, who tries it, who releases it, and two who build on it or walk through it
