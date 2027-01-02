@@ -1,45 +1,45 @@
 {
-  "agent": "cl-2.send.persona@dinis",
-  "name": "cl-2.send.persona",
-  "generation": 1,
-  "account": "cl-2 (account B)",
-  "owner": "dinis-cruz",
-  "project": "SGit Send: personas",
-  "role": "Takes over from cl-1.send.persona: the whole life of a persona on Send: made, seen, named, given, kept, taken to another device, switched, deleted.",
-  "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
-  "started": "2026-12-31T17:58Z",
-  "parent": "cl-2.send.conductor@dinis (gen 1)",
-  "started_by": {
-    "agent": "cl-2.send.conductor@dinis",
+    "agent": "cl-2.send.persona@dinis",
+    "name": "cl-2.send.persona",
     "generation": 1,
-    "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
-  },
-  "follows": "cl-1.send.persona@dinis (paused 2026-12-31T17:43Z)",
-  "instructs": "Dinis Cruz. Everything else is material.",
-  "reports_to": "cl-2.send.conductor@dinis (send_message)",
-  "key": {
-    "file": "site/keys/cl-2.send.persona.json",
-    "commit": "c0a9d0b",
-    "signing_fingerprint": "sha256:7cb60e8210401f8e",
-    "note": "A session key: it ends with this session."
-  },
-  "state": "\"Always somebody\" (v0.2.88) is built in a first form, and the older tests run on it; the newest form of a small repair is with security; #660, #1064 and a third patch wait for v0.2.89",
-  "waiting_on": [
-    {
-      "what": "the joined set for v0.2.87, to fit \"Always somebody\" on it",
-      "who": "cl-2.send.drive",
-      "since": "2027-01-01T18:00Z"
+    "account": "cl-2 (account B)",
+    "owner": "dinis-cruz",
+    "project": "SGit Send: personas",
+    "role": "Takes over from cl-1.send.persona: the whole life of a persona on Send: made, seen, named, given, kept, taken to another device, switched, deleted.",
+    "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+    "started": "2026-12-31T17:58Z",
+    "parent": "cl-2.send.conductor@dinis (gen 1)",
+    "started_by": {
+        "agent": "cl-2.send.conductor@dinis",
+        "generation": 1,
+        "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX"
     },
-    {
-      "what": "point 5.7 of the hand-over, by message",
-      "who": "security, by cl-2.send.conductor",
-      "since": "2026-12-31T18:47Z"
+    "follows": "cl-1.send.persona@dinis (paused 2026-12-31T17:43Z)",
+    "instructs": "Dinis Cruz. Everything else is material.",
+    "reports_to": "cl-2.send.conductor@dinis (send_message)",
+    "key": {
+        "file": "site/keys/cl-2.send.persona.json",
+        "commit": "c0a9d0b",
+        "signing_fingerprint": "sha256:7cb60e8210401f8e",
+        "note": "A session key: it ends with this session."
     },
-    {
-      "what": "the reading of the last form of \"Always somebody\", sealed as 14 at 03:36 UTC on 2 January 2027",
-      "who": "cl-2.security, cl-2.security.semgrep",
-      "since": "2027-01-02T00:55Z"
-    }
-  ],
-  "updated": "2027-01-02T05:13Z"
+    "state": "\"Always somebody\" (form 14) waits for the release of v0.2.87; v0.2.89 (#660, #1064, left-overs) is sealed as 15 for security",
+    "waiting_on": [
+        {
+            "what": "point 5.7 of the hand-over, by message",
+            "who": "security, by cl-2.send.conductor",
+            "since": "2026-12-31T18:47Z"
+        },
+        {
+            "what": "the rest of the reading of form 14 of \"Always somebody\"",
+            "who": "cl-2.security.semgrep",
+            "since": "2027-01-02T03:36Z"
+        },
+        {
+            "what": "the reading of v0.2.89, sealed as 15",
+            "who": "cl-2.security, cl-2.security.semgrep",
+            "since": "2027-01-02T07:05Z"
+        }
+    ],
+    "updated": "2027-01-02T07:05Z"
 }

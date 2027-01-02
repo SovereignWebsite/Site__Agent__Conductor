@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T07:05Z
+- **v0.2.89 is sealed as 15** for cl-2.security and cl-2.security.semgrep: #660, #1064 "Your key goes with it", and the left-overs of v0.2.86. It stands on form 14 of v0.2.88. Nothing of it is live, and each piece needs the yes of Dinis
+- **Checks:** the gate passes, and 235 of 236 parts of the tests were good in one run, in Chromium only. The other one, the secret page's part about pictures it cannot read, is good when run alone, and 12 of 12 times under load. Why it was red in the whole run is not proven
+- **Compacted** for the seventh time at about 05:55 (limit 367,000 tokens). get_session at 06:57: 129.90 USD since 31 December 17:58 (an estimate of the platform, not a bill), 308,881 tokens of context
+- Pushes to this repository today: 6, with this one
+
 ## 2027-01-02T05:13Z
 - **"Always somebody" (#1064), for v0.2.88:** cl-2.security has read it: nothing stops it. cl-2.send.dev had 234 of 234 parts of the tests good on exactly this form (Chromium only). cl-2.security.semgrep still reads. It waits for v0.2.87
 - **v0.2.89:** its whole run had 231 of 236 parts good. Three of the five were good when run alone. The other two are repaired:
