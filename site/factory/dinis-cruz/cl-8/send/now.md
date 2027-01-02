@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 00:57Z: designer's six fixes carried
+- PR 1434 d5f6a24: designer 1856ae20 (all six fixed) and synthetic fb29eced. Checked at 390 and 1280: no overflow, no page errors. Update on #1382 (comment 8295036093, next by 02:00Z). Asked qa to check the six again and synthetic to re-walk four people.
+
 ## 2027-01-02 00:50Z: #1382 walkable page walked and checked
 - Compacted ~00:44Z (about 784k before; reloaded restart.md, now.md, setup.json).
 - Issues__Send PR 1434 (branch cl-8/send-1382-walkable): designer's page (930d59e), synthetic's walk and qa's count (7837daa), qa's check of synthetic's 19 steps, all hold (a368c49, from qa a80242f3). Update on #1382 (comment 8295001495).
