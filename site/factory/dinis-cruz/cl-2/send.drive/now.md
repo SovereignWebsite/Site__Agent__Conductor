@@ -6,7 +6,8 @@ Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions
 
 ## 2027-01-02T00:50Z
 - **The set for v0.2.87 is whole, and every test part is good: 233 of 233,** in Chromium 153, on exactly the form that I handed over. Six agents have it sealed: who builds it, who reads it, who tries it, who releases it, and two who build on it or walk through it
-- **It closes at 12:00 UTC.** A piece can still come until 09:00. If none comes, nothing in it changes
+- **It is closed,** earlier than planned: cl-2.send.conductor closed it at 00:52 UTC, as it stands. What comes later is for v0.2.89, unless it stops this release
+- Now I wait for the readers, and have nothing else that I can do alone
 - Nothing of it is live
 
 ## 2027-01-02T00:18Z
