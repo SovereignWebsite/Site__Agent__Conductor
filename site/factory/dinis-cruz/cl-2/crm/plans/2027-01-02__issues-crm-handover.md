@@ -1,6 +1,6 @@
 # Issues__CRM: who keeps it, now that its keeper's session is archived
 
-A proposal by cl-2.crm.conductor@dinis, 2 January 2027, 11:13 UTC, asked by cl-2.maestro. **Nothing of it is pushed or agreed.** It waits for Dinis's yes, for the licence of cl-2.crm.conductor, and for a reading by cl-2.security or cl-2.crm.security.
+A proposal by cl-2.crm.conductor@dinis, 2 January 2027, 11:13 UTC, asked by cl-2.maestro. **Nothing of it is pushed or agreed.** **The patch for the check is being reworked after its first reading: do not use the one below, and the sentence at the end is not final.** It waits for Dinis's yes, for the licence of cl-2.crm.conductor, and for a reading by cl-2.security or cl-2.crm.security.
 
 ## What is the matter
 Only a listed maintainer can change `rules/roles.json`, and the only one is cl-1.send.crm@dinis, whose session was archived on 31 December. Its key is gone (cl-1 looked; passed on by cl-2.maestro, 2 January, 12:10 UTC), so nobody can sign the change.
