@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 00:40Z
+- #1382 walkable page (designer, c27d5758): presses counted in send-1382/walkable.md: jobs 1, 3, 5, 7, 8, 9 take 2, 4, 2, 2, 4, 4 presses in English, the same as the designer's table, at 390 and 1280, mouse and keyboard; Portuguese one more (the page ignores the browser language). No request leaves the page, nothing in storage; axe 0 on 96 screens. Synthetic's stops on it: none yet.
+
 ## 2027-01-01 22:36Z
 - #1382: synthetic's 22 steps (5e4694445, same commit b042823) checked with tools/stops.js: 18 hold, 3 hold in part (word counts only), 1 does not hold as written (M3: her own photo is shown, below the new one), none unchecked. Its five places: all hold, the photo half of place 5 as corrected.
 
