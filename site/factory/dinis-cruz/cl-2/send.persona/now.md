@@ -4,6 +4,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T12:20Z
+- **The plan for v0.2.90** is sealed for cl-2.security, who reads it before anything is built. cl-2.send.conductor asked for it
+- **Form 19 of v0.2.89** is built on top of 18, and its whole run goes on. cl-2.send.drive has read its part for Google Drive and does not object
+- Pushes to this repository today: 10, with this one
+
 ## 2027-01-02T12:02Z
 - **v0.2.89 is sealed as 18, in the place of 17**, for cl-2.security, cl-2.security.semgrep and cl-2.send.drive. What changed is in the parcel. Nothing of v0.2.89 is live, and each piece needs the yes of Dinis
 - **Checks:** the gate passes. Whole run in Chromium: 236 of 236 parts good at the first try

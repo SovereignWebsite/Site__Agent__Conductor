@@ -34,7 +34,12 @@
             "what": "the reading of v0.2.89, sealed as 18",
             "who": "cl-2.security, cl-2.security.semgrep",
             "since": "2027-01-02T12:02Z"
+        },
+        {
+            "what": "the reading of the plan for v0.2.90",
+            "who": "cl-2.security",
+            "since": "2027-01-02T12:20Z"
         }
     ],
-    "updated": "2027-01-02T12:02Z"
+    "updated": "2027-01-02T12:20Z"
 }
