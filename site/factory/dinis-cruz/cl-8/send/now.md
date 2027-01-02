@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 01:10Z: PR 1434 complete
+- Tip 790c681: qa 7207fcb8 on designer d5303a9c, all six fixes hold. #1382 comment 8295280398; next update 18:30Z after the side-by-side.
+
 ## 2027-01-02 01:08Z: qa checked the six fixes
 - PR 1434 1834de2: qa c15debd8 on 1856ae20: five hold; send window at 200% zoom opens at its foot (designer fixed in d5303a9c; qa asked to re-check on that).
 
