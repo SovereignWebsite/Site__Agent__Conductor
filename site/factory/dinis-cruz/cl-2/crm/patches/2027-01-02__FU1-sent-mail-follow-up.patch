@@ -1,4 +1,4 @@
-From c6d3d56412bb53bb1e53ce1b28e8ee3368a8cb18 Mon Sep 17 00:00:00 2001
+From e6eec856e902a313f385ff4c88865ac384dae2f8 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sat, 2 Jan 2027 00:25:41 +0000
 Subject: [PATCH] CRM: a mail written down as sent starts the days until the
@@ -6,55 +6,66 @@ Subject: [PATCH] CRM: a mail written down as sent starts the days until the
 
 sent/ records now count as contact: last contact on the board and in Contacts shows the day, and five days later with no
 answer the company is on Follow-ups. A simulated send, a time in the future or an unreadable time never starts the clock, and
-hides nobody who waits. A mail that is also in the mailbox copy is shown and counted once. /api/v1 is frozen and unchanged.
+hides nobody who waits, also when a draft has several records. A mail that is also in the mailbox copy is shown and counted once. /api/v1 is frozen and unchanged.
 Done again on today's code after cl-2.crm.outreach gen 2's part of it (8 December 2026), which never landed.
 
 Agent: cl-2.crm.conductor@dinis
 Co-Authored-By: Claude <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo
 ---
- crm/model/crm.mjs                 | 52 ++++++++++++++-----
- crm/site/app.js                   |  4 +-
- crm/tests/sent-follow-up.test.mjs | 86 +++++++++++++++++++++++++++++++
- site/app/app.js                   |  4 +-
- site/app/crm.mjs                  | 52 ++++++++++++++-----
- 5 files changed, 170 insertions(+), 28 deletions(-)
+ crm/model/crm.mjs                 |  65 +++++++++++++----
+ crm/site/app.js                   |   8 +--
+ crm/tests/sent-follow-up.test.mjs | 116 ++++++++++++++++++++++++++++++
+ site/app/app.js                   |   8 +--
+ site/app/crm.mjs                  |  65 +++++++++++++----
+ 5 files changed, 228 insertions(+), 34 deletions(-)
  create mode 100644 crm/tests/sent-follow-up.test.mjs
 
 diff --git a/crm/model/crm.mjs b/crm/model/crm.mjs
-index 332199e..e367d95 100644
+index 332199e..21f8d90 100644
 --- a/crm/model/crm.mjs
 +++ b/crm/model/crm.mjs
-@@ -818,6 +818,28 @@ export function lastMessage(v, t) {
+@@ -818,6 +818,39 @@ export function lastMessage(v, t) {
    return list.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)).at(-1) || null;
  }
  
 +// The mails written down as sent (sent/<id>.json), each with its draft's company and person (Issues__CRM 3; cl-2.crm.outreach
 +// gen 2 did a part of it on 8 Dec 2026 that never landed). simulated: nobody got it. copied: the mailbox copy (mail/) holds the
-+// same mail too, found by Gmail's id, else by address and minute, so it is counted and shown once, in its thread.
-+const SAME_MAIL_MS = 10 * 60e3, CLOCK_SKEW_MS = 5 * 60e3;
-+export function sentMails(v) {
-+  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), out = [];
-+  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
-+  const seen = new Set();
++// same mail too, so it is counted and shown once, in its thread: found by Gmail's id, else by address and time (the same
++// subject within 12 hours, as a person may write it down later; within 10 minutes where the copy has no subject).
++// One per draft. Of several records for one draft, the one that counts wins: really sent and not in the future, the latest of
++// those; so a simulated or a wrong record never hides a real one (cl-2.security, 2 Jan 2027).
++const SAME_MAIL_MS = 10 * 60e3, SAME_SUBJECT_MS = 12 * 3600e3, CLOCK_SKEW_MS = 5 * 60e3;
++const sendCounts = (r, now) => !r.simulation && Date.parse(r.sent_at) <= now + CLOCK_SKEW_MS;
++const plainSubject = (x) => String(x || '').replace(/^(\s*(re|fwd?):)+/i, '').trim().toLowerCase();
++export function sentMails(v, now = Infinity) {
++  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), best = new Map();
 +  for (const r of v.sent || []) {
-+    const d = drafts.get(r?.draft_id), time = Date.parse(r?.sent_at);
-+    if (!d?.crm?.org || !Number.isFinite(time) || seen.has(d.id)) continue;
-+    seen.add(d.id);
-+    const to = new Set((d.to || []).map((x) => String(x).toLowerCase()));
-+    const copied = ours.some((m) => (r.gmail_id && m.id === r.gmail_id)
-+      || ((m.to || []).some((x) => to.has(String(x?.address || '').toLowerCase())) && Math.abs(Date.parse(m.date) - time) <= SAME_MAIL_MS));
-+    out.push({ id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied });
++    if (!drafts.get(r?.draft_id)?.crm?.org || !Number.isFinite(Date.parse(r.sent_at))) continue;
++    const old = best.get(r.draft_id), a = sendCounts(r, now), b = old && sendCounts(old, now);
++    if (!old || (a && !b) || (a === b && Date.parse(r.sent_at) > Date.parse(old.sent_at))) best.set(r.draft_id, r);
 +  }
-+  return out;
++  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
++  const threadSubject = new Map((v.threads || []).map((t) => [t.id, t.subject]));
++  const same = (r, d, time) => (m) => {
++    if (r.gmail_id && m.id === r.gmail_id) return true;
++    const to = (d.to || []).map((x) => String(x).toLowerCase()), apart = Math.abs(Date.parse(m.date) - time);
++    if (!(m.to || []).some((x) => to.includes(String(x?.address || '').toLowerCase()))) return false;
++    const subject = plainSubject(m.subject || threadSubject.get(m.thread));
++    return subject ? subject === plainSubject(d.subject) && apart <= SAME_SUBJECT_MS : apart <= SAME_MAIL_MS;
++  };
++  return [...best.values()].map((r) => {
++    const d = drafts.get(r.draft_id), time = Date.parse(r.sent_at);
++    return { id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied: !r.simulation && ours.some(same(r, d, time)) };
++  });
 +}
 +// Those that start the days until a follow-up: really sent, and not in the future (a clock may be five minutes wrong).
-+const countedSends = (v, now) => sentMails(v).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
++const countedSends = (v, now) => sentMails(v, now).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
 +
  // Threads whose last message is ours and has had no reply for `days` or more, oldest wait first.
  export function followUps(v, now, days = FOLLOW_UP_DAYS) {
    const idx = index(v), out = [];
-@@ -826,6 +848,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+@@ -826,6 +859,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
    // reaching out restarts the clock below (found by a.crm.studio, 24 Nov 2026).
    const latestAction = new Map();
    for (const a of v.actions || []) { if (a.direction === 'none') continue; const t = actionTime(a); if (!latestAction.has(a.org) || t > latestAction.get(a.org)) latestAction.set(a.org, t); }
@@ -63,7 +74,7 @@ index 332199e..e367d95 100644
    for (const t of v.threads) {
      const m = lastMessage(v, t);
      if (!m || m.direction !== 'outbound') continue;
-@@ -835,15 +859,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+@@ -835,15 +870,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
      if (who?.org && latestAction.has(who.org) && latestAction.get(who.org) >= Date.parse(m.date)) continue;
      out.push({ thread: t.id, subject: t.subject, sent: m.date, days: waited, org: who?.org ?? null, person: who?.person ?? null });
    }
@@ -72,7 +83,7 @@ index 332199e..e367d95 100644
    for (const o of v.orgs) {
 -    const last = timeline(v, o.id).find((e) => e.direction !== 'none');
 -    if (!last || last.type !== 'action' || last.direction !== 'out') continue;
-+    const last = timeline(v, o.id).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
++    const last = timeline(v, o.id, now).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
 +    if (!last || (last.type !== 'action' && last.type !== 'sent') || last.direction !== 'out') continue;
      const waited = Math.floor((now - last.time) / DAY);
      if (waited < days) continue;
@@ -84,7 +95,7 @@ index 332199e..e367d95 100644
  }
  
  // Draft state of a company: from drafts/ for its people. 'draft' if any waits, else 'sent' if any was sent, else 'none'.
-@@ -873,13 +898,17 @@ export function leadBoard(v, now) {
+@@ -873,13 +909,17 @@ export function leadBoard(v, now) {
      const t = actionTime(a), cur = last.get(a.org);
      if (!cur || t > Date.parse(cur.date)) last.set(a.org, { date: new Date(t).toISOString().replace(/\.\d+Z$/, 'Z'), direction: a.direction === 'out' ? 'outbound' : 'inbound', action: a.id, kind: a.kind });
    }
@@ -103,7 +114,7 @@ index 332199e..e367d95 100644
    }
    const order = new Map(v.stages.map((s, i) => [s.id, i]));
    return v.orgs.map((o) => {
-@@ -912,11 +941,11 @@ export function company(v, orgId, now) {
+@@ -912,11 +952,11 @@ export function company(v, orgId, now) {
  }
  
  // The contacts list: one row per person, with their company and last contact.
@@ -118,19 +129,24 @@ index 332199e..e367d95 100644
      return { id: p.id, name: p.name, email: (p.emails || [])[0] || null, type: p.type || null, twin: p.twin || null, role: p.role || null, org: p.org, org_name: orgName.get(p.org) || null, key_fp: (v.keys || []).find((k) => k.person === p.id)?.fp || null, threads: mine.length, last_contact: dates.at(-1) || null };
    }).sort((a, b) => a.name.localeCompare(b.name));
  }
-@@ -1262,9 +1291,8 @@ export function timeline(v, org) {
+@@ -1258,13 +1298,12 @@ export function leadEditFile(v, org, { stage, owner, next_step = '', next_step_d
+ }
+ 
+ // Everything that happened with a company, newest first: logged actions and mail, in one list.
+-export function timeline(v, org) {
++export function timeline(v, org, now = Infinity) {
    const idx = index(v);
    const acts = (v.actions || []).filter((a) => a.org === org).map((a) => ({ type: 'action', at: a.at, time: actionTime(a), kind: a.kind, direction: a.direction, by: a.by, person: a.person || null, summary: a.summary, id: a.id, simulated: !!a.simulated }));
    const mail = v.threads.filter((t) => threadOrg(v, t, idx)?.org === org).map((t) => { const m = lastMessage(v, t); return m && { type: 'mail', at: m.date, time: Date.parse(m.date), kind: 'email', direction: m.direction === 'outbound' ? 'out' : 'in', person: threadOrg(v, t, idx).person, summary: t.subject, id: t.id }; }).filter(Boolean);
 -  const byId = new Map((v.outbox || []).map((d) => [d.id, d]));
 -  const sent = (v.sent || []).map((r) => ({ r, d: byId.get(r.draft_id) })).filter(({ d }) => d && d.crm?.org === org)
 -    .map(({ r, d }) => ({ type: 'sent', at: r.sent_at, time: Date.parse(r.sent_at), kind: 'email', direction: 'out', person: d.crm.person || null, summary: d.subject + (r.simulation ? ' (simulated send)' : ''), id: d.id }));
-+  const sent = sentMails(v).filter((m) => m.org === org && !m.copied)
++  const sent = sentMails(v, now).filter((m) => m.org === org && !m.copied)
 +    .map((m) => ({ type: 'sent', at: m.at, time: m.time, kind: 'email', direction: 'out', person: m.person, summary: m.subject + (m.simulated ? ' (simulated send)' : ''), id: m.id }));
    const notes = (v.comments || []).filter((c) => c.on?.type === 'lead' && c.on.id === org).map((c) => ({ type: 'comment', at: c.at, time: Date.parse(c.at), kind: c.kind, direction: 'none', by: c.by, person: c.by_id || null, summary: c.text.slice(0, 200), id: c.id }));
    const work = (v.tasks || []).filter((t) => t.about === org).flatMap((t) => (t.history || []).map((h) => ({ type: 'task', at: h.at, time: Date.parse(h.at), kind: h.stage, direction: 'none', by: h.by, person: null, summary: `${t.title}: ${TASK_STAGES.find((s) => s.id === h.stage)?.name || h.stage}${h.owner ? ' (' + h.owner + ')' : ''}`, id: t.id })));
    return [...acts, ...mail, ...sent, ...notes, ...work].sort((a, b) => b.time - a.time);
-@@ -1451,7 +1479,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
+@@ -1451,7 +1490,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
      // The person to talk to: the one with a waiting draft, else the one on the waiting thread, else the company's first.
      const d = v.drafts.find((x) => x.status === 'draft' && (x.org ?? v.people.find((p) => p.id === x.person)?.org) === c.org);
      const t = c.waiting && v.threads.find((x) => x.id === c.waiting.thread);
@@ -140,9 +156,18 @@ index 332199e..e367d95 100644
      return p ? { id: p.id, name: p.name, role: p.role || null, met: p.met || null } : null;
    };
 diff --git a/crm/site/app.js b/crm/site/app.js
-index 1395c63..4c18c56 100644
+index 1395c63..dd9ced7 100644
 --- a/crm/site/app.js
 +++ b/crm/site/app.js
+@@ -402,7 +402,7 @@ function companyPage(id) {
+   ${editLeadForm(c)}
+   ${FU.commentsSection(V, 'lead', c.org, { canEdit: canEdit(), who: readerWho() })}
+   <h2>Activity</h2>${logActionForm(c)}
+-  <ul class="list timeline">${timeline(V, c.org).map((e) => `<li><span class="when">${day(e.at)}</span> <span class="badge">${esc(e.kind)}</span> ${e.direction === 'out' ? 'we reached out' : e.direction === 'in' ? '<strong>they replied</strong>' : 'note'}${e.person ? ' · ' + esc(who(e.person)) : ''} · ${esc(e.summary)}${e.simulated ? ' <span class="badge">simulated</span>' : ''}${e.by ? ` <span class="muted small">(${esc(e.by)})</span>` : ''}</li>`).join('') || '<li class="muted">Nothing logged yet.</li>'}</ul>
++  <ul class="list timeline">${timeline(V, c.org, NOW).map((e) => `<li><span class="when">${day(e.at)}</span> <span class="badge">${esc(e.kind)}</span> ${e.direction === 'out' ? 'we reached out' : e.direction === 'in' ? '<strong>they replied</strong>' : 'note'}${e.person ? ' · ' + esc(who(e.person)) : ''} · ${esc(e.summary)}${e.simulated ? ' <span class="badge">simulated</span>' : ''}${e.by ? ` <span class="muted small">(${esc(e.by)})</span>` : ''}</li>`).join('') || '<li class="muted">Nothing logged yet.</li>'}</ul>
+   <h2>People</h2>${addPersonForm(c.org)}
+   <ul class="list">${c.contacts.map((p) => `<li><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a> <span class="muted">${esc(p.role || '')} · ${esc((p.emails || [])[0] || '')}${p.met ? ` · met: ${esc(p.met)}` : ''}</span> ${keyMark(p)} ${basisMark(p)}</li>`).join('') || '<li class="muted">None yet</li>'}</ul>${basisForm(c)}
+   <h2>Mail threads</h2>
 @@ -681,7 +681,7 @@ function contactsPage() {
    return `<h1>Contacts</h1>
    <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
@@ -152,6 +177,15 @@ index 1395c63..4c18c56 100644
  }
  
  // Hand-made links. A press shows exactly what will be written; only a second press writes it, one
+@@ -2454,7 +2454,7 @@ function askViewPage() {
+     return { title: c.name, vault, confidential, records: [
+       rec('company', { name: c.name, domain: c.domain, kind: c.kind, stage: stageName(c.stage), owner: c.owner || '', next_step: c.next_step || '', next_step_due: c.next_step_due || '', overdue: !!c.overdue, draft: c.draft }),
+       ...(dec ? [rec('decision', dec)] : []),
+-      ...timeline(V, c.org).map((e) => rec('activity', { at: e.at, kind: e.kind, direction: e.direction, person: e.person ? name(e.person) : '', summary: e.summary, by: e.by || '', simulated: !!e.simulated })),
++      ...timeline(V, c.org, NOW).map((e) => rec('activity', { at: e.at, kind: e.kind, direction: e.direction, person: e.person ? name(e.person) : '', summary: e.summary, by: e.by || '', simulated: !!e.simulated })),
+       ...c.contacts.map((p) => rec('person', { name: p.name, role: p.role || '', email: (p.emails || [])[0] || '', met: p.met || '' })),
+       ...c.threads.map((t) => rec('mail thread', { subject: t.subject, last: t.last_date, who_wrote_last: t.direction === 'outbound' ? 'we did' : 'they did', person: name(t.person) })),
+       ...c.drafts.map((d) => rec('draft', { subject: d.subject, to: d.to || [], status: d.status })),
 @@ -2465,7 +2465,7 @@ function askViewPage() {
    const waiting = () => { const pid = myPersonId(), all = openDecisions(); return (profile() === 'owner' ? all : all.filter((x) => pid && x.d.decider === pid)).map((x) => rec('decision waiting', { title: x.d.title || x.d.question || x.id, question: x.d.question || '', decider: x.d.decider ? name(x.d.decider) || x.d.decider : '', due: x.d.due || '', overdue: !!x.overdue, recommendation: x.d.recommendation || '' })); };
    if (page === 'decisions' || page === 'for') return { title: page === 'for' ? 'For you' : 'Decisions', vault, confidential, records: waiting() };
@@ -163,10 +197,10 @@ index 1395c63..4c18c56 100644
      return { title: 'Today', vault, confidential, records: [rec('numbers', d.stats), ...waiting(), ...d.needsYou.map((r) => rec('needs you', r)), ...d.recent.map((e) => rec('what changed', e)), ...d.stale.map((r) => rec('gone quiet', r))] };
 diff --git a/crm/tests/sent-follow-up.test.mjs b/crm/tests/sent-follow-up.test.mjs
 new file mode 100644
-index 0000000..c2d3f81
+index 0000000..8ffedc4
 --- /dev/null
 +++ b/crm/tests/sent-follow-up.test.mjs
-@@ -0,0 +1,86 @@
+@@ -0,0 +1,116 @@
 +// Issues__CRM 3: a mail written down as sent starts the days until the follow-up. All people and mail are made up. Apache-2.0.
 +import test from 'node:test';
 +import assert from 'node:assert/strict';
@@ -253,10 +287,49 @@ index 0000000..c2d3f81
 +  const at = NOW - 6 * DAY, v = read(draft('d1'), sent('d1', at), { 'sent/d1-again.json': { draft_id: 'd1', sent_at: iso(at) } }, sent('gone', at));
 +  assert.equal(timeline(v, 'o1').length, 1); assert.equal(followUps(v, NOW).length, 1);
 +});
++
++test('a simulated or future record never hides the real one of the same draft, whatever their order', () => {
++  const real = { draft_id: 'd1', sent_at: iso(NOW - 6 * DAY) };
++  for (const bad of [{ draft_id: 'd1', sent_at: iso(NOW - 7 * DAY), simulation: true }, { draft_id: 'd1', sent_at: iso(NOW - DAY), simulation: true }, { draft_id: 'd1', sent_at: iso(NOW + DAY) }, { draft_id: 'd1', sent_at: 'soon' }]) {
++    for (const [a, b] of [[real, bad], [bad, real]]) {
++      const v = read(draft('d1'), { 'sent/a.json': a, 'sent/b.json': b });
++      assert.deepEqual(followUps(v, NOW).map((f) => [f.draft, f.days]), [['d1', 6]], JSON.stringify(bad));
++      assert.deepEqual(timeline(v, 'o1', NOW).map((e) => [e.at, e.summary]), [[real.sent_at, 'Our call']]);
++      assert.equal(row(v).last_contact.date, real.sent_at);
++    }
++  }
++});
++
++test('of two real records for one draft the latest counts', () => {
++  const v = read(draft('d1'), { 'sent/a.json': { draft_id: 'd1', sent_at: iso(NOW - 6 * DAY) }, 'sent/b.json': { draft_id: 'd1', sent_at: iso(NOW - 2 * DAY) } });
++  assert.equal(row(v).last_contact.date, iso(NOW - 2 * DAY)); assert.deepEqual(followUps(v, NOW), []);
++});
++
++test('written down hours later, the same mail still counts once, and an answer in between ends the wait', () => {
++  const at = NOW - 7 * DAY, t = thread('t1', 'm9', 'outbound', at);
++  const one = read(draft('d1'), sent('d1', at + 5 * 3600e3), t);
++  assert.deepEqual(timeline(one, 'o1').map((e) => e.type), ['mail']);
++  const { 'mail/threads/t2.json': _unused, ...answered } = thread('t2', 'm10', 'inbound', at + 3600e3);
++  assert.deepEqual(followUps(read(draft('d1'), sent('d1', at + 5 * 3600e3), { ...t, ...answered, 'mail/threads/t1.json': { id: 't1', subject: 'Re: Our call', messages: ['m9', 'm10'], participants: [US, ANA], person: 'p1' }, }), NOW), []);
++});
++
++test('another mail to the same address minutes later, with another subject, is another mail', () => {
++  const at = NOW - 7 * DAY, v = read(draft('d1', 'The slides'), sent('d1', at + 60e3), thread('t1', 'm9', 'outbound', at));
++  assert.deepEqual(timeline(v, 'o1').map((e) => e.type), ['sent', 'mail']);
++});
 diff --git a/site/app/app.js b/site/app/app.js
-index 1395c63..4c18c56 100644
+index 1395c63..dd9ced7 100644
 --- a/site/app/app.js
 +++ b/site/app/app.js
+@@ -402,7 +402,7 @@ function companyPage(id) {
+   ${editLeadForm(c)}
+   ${FU.commentsSection(V, 'lead', c.org, { canEdit: canEdit(), who: readerWho() })}
+   <h2>Activity</h2>${logActionForm(c)}
+-  <ul class="list timeline">${timeline(V, c.org).map((e) => `<li><span class="when">${day(e.at)}</span> <span class="badge">${esc(e.kind)}</span> ${e.direction === 'out' ? 'we reached out' : e.direction === 'in' ? '<strong>they replied</strong>' : 'note'}${e.person ? ' · ' + esc(who(e.person)) : ''} · ${esc(e.summary)}${e.simulated ? ' <span class="badge">simulated</span>' : ''}${e.by ? ` <span class="muted small">(${esc(e.by)})</span>` : ''}</li>`).join('') || '<li class="muted">Nothing logged yet.</li>'}</ul>
++  <ul class="list timeline">${timeline(V, c.org, NOW).map((e) => `<li><span class="when">${day(e.at)}</span> <span class="badge">${esc(e.kind)}</span> ${e.direction === 'out' ? 'we reached out' : e.direction === 'in' ? '<strong>they replied</strong>' : 'note'}${e.person ? ' · ' + esc(who(e.person)) : ''} · ${esc(e.summary)}${e.simulated ? ' <span class="badge">simulated</span>' : ''}${e.by ? ` <span class="muted small">(${esc(e.by)})</span>` : ''}</li>`).join('') || '<li class="muted">Nothing logged yet.</li>'}</ul>
+   <h2>People</h2>${addPersonForm(c.org)}
+   <ul class="list">${c.contacts.map((p) => `<li><a href="${esc(PD.personHref(p.id))}">${esc(p.name)}</a> <span class="muted">${esc(p.role || '')} · ${esc((p.emails || [])[0] || '')}${p.met ? ` · met: ${esc(p.met)}` : ''}</span> ${keyMark(p)} ${basisMark(p)}</li>`).join('') || '<li class="muted">None yet</li>'}</ul>${basisForm(c)}
+   <h2>Mail threads</h2>
 @@ -681,7 +681,7 @@ function contactsPage() {
    return `<h1>Contacts</h1>
    <p class="muted">Everyone in this vault, with their company, email threads and when we were last in touch. People shows the team, our agents and synthetic users.</p>
@@ -266,6 +339,15 @@ index 1395c63..4c18c56 100644
  }
  
  // Hand-made links. A press shows exactly what will be written; only a second press writes it, one
+@@ -2454,7 +2454,7 @@ function askViewPage() {
+     return { title: c.name, vault, confidential, records: [
+       rec('company', { name: c.name, domain: c.domain, kind: c.kind, stage: stageName(c.stage), owner: c.owner || '', next_step: c.next_step || '', next_step_due: c.next_step_due || '', overdue: !!c.overdue, draft: c.draft }),
+       ...(dec ? [rec('decision', dec)] : []),
+-      ...timeline(V, c.org).map((e) => rec('activity', { at: e.at, kind: e.kind, direction: e.direction, person: e.person ? name(e.person) : '', summary: e.summary, by: e.by || '', simulated: !!e.simulated })),
++      ...timeline(V, c.org, NOW).map((e) => rec('activity', { at: e.at, kind: e.kind, direction: e.direction, person: e.person ? name(e.person) : '', summary: e.summary, by: e.by || '', simulated: !!e.simulated })),
+       ...c.contacts.map((p) => rec('person', { name: p.name, role: p.role || '', email: (p.emails || [])[0] || '', met: p.met || '' })),
+       ...c.threads.map((t) => rec('mail thread', { subject: t.subject, last: t.last_date, who_wrote_last: t.direction === 'outbound' ? 'we did' : 'they did', person: name(t.person) })),
+       ...c.drafts.map((d) => rec('draft', { subject: d.subject, to: d.to || [], status: d.status })),
 @@ -2465,7 +2465,7 @@ function askViewPage() {
    const waiting = () => { const pid = myPersonId(), all = openDecisions(); return (profile() === 'owner' ? all : all.filter((x) => pid && x.d.decider === pid)).map((x) => rec('decision waiting', { title: x.d.title || x.d.question || x.id, question: x.d.question || '', decider: x.d.decider ? name(x.d.decider) || x.d.decider : '', due: x.d.due || '', overdue: !!x.overdue, recommendation: x.d.recommendation || '' })); };
    if (page === 'decisions' || page === 'for') return { title: page === 'for' ? 'For you' : 'Decisions', vault, confidential, records: waiting() };
@@ -276,39 +358,50 @@ index 1395c63..4c18c56 100644
      const d = dashboard(CV(), NOW, { me: me() });
      return { title: 'Today', vault, confidential, records: [rec('numbers', d.stats), ...waiting(), ...d.needsYou.map((r) => rec('needs you', r)), ...d.recent.map((e) => rec('what changed', e)), ...d.stale.map((r) => rec('gone quiet', r))] };
 diff --git a/site/app/crm.mjs b/site/app/crm.mjs
-index 332199e..e367d95 100644
+index 332199e..21f8d90 100644
 --- a/site/app/crm.mjs
 +++ b/site/app/crm.mjs
-@@ -818,6 +818,28 @@ export function lastMessage(v, t) {
+@@ -818,6 +818,39 @@ export function lastMessage(v, t) {
    return list.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)).at(-1) || null;
  }
  
 +// The mails written down as sent (sent/<id>.json), each with its draft's company and person (Issues__CRM 3; cl-2.crm.outreach
 +// gen 2 did a part of it on 8 Dec 2026 that never landed). simulated: nobody got it. copied: the mailbox copy (mail/) holds the
-+// same mail too, found by Gmail's id, else by address and minute, so it is counted and shown once, in its thread.
-+const SAME_MAIL_MS = 10 * 60e3, CLOCK_SKEW_MS = 5 * 60e3;
-+export function sentMails(v) {
-+  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), out = [];
-+  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
-+  const seen = new Set();
++// same mail too, so it is counted and shown once, in its thread: found by Gmail's id, else by address and time (the same
++// subject within 12 hours, as a person may write it down later; within 10 minutes where the copy has no subject).
++// One per draft. Of several records for one draft, the one that counts wins: really sent and not in the future, the latest of
++// those; so a simulated or a wrong record never hides a real one (cl-2.security, 2 Jan 2027).
++const SAME_MAIL_MS = 10 * 60e3, SAME_SUBJECT_MS = 12 * 3600e3, CLOCK_SKEW_MS = 5 * 60e3;
++const sendCounts = (r, now) => !r.simulation && Date.parse(r.sent_at) <= now + CLOCK_SKEW_MS;
++const plainSubject = (x) => String(x || '').replace(/^(\s*(re|fwd?):)+/i, '').trim().toLowerCase();
++export function sentMails(v, now = Infinity) {
++  const drafts = new Map((v.outbox || []).map((d) => [d.id, d])), best = new Map();
 +  for (const r of v.sent || []) {
-+    const d = drafts.get(r?.draft_id), time = Date.parse(r?.sent_at);
-+    if (!d?.crm?.org || !Number.isFinite(time) || seen.has(d.id)) continue;
-+    seen.add(d.id);
-+    const to = new Set((d.to || []).map((x) => String(x).toLowerCase()));
-+    const copied = ours.some((m) => (r.gmail_id && m.id === r.gmail_id)
-+      || ((m.to || []).some((x) => to.has(String(x?.address || '').toLowerCase())) && Math.abs(Date.parse(m.date) - time) <= SAME_MAIL_MS));
-+    out.push({ id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied });
++    if (!drafts.get(r?.draft_id)?.crm?.org || !Number.isFinite(Date.parse(r.sent_at))) continue;
++    const old = best.get(r.draft_id), a = sendCounts(r, now), b = old && sendCounts(old, now);
++    if (!old || (a && !b) || (a === b && Date.parse(r.sent_at) > Date.parse(old.sent_at))) best.set(r.draft_id, r);
 +  }
-+  return out;
++  const ours = [...(v.messages?.values?.() || [])].filter((m) => m?.direction === 'outbound');
++  const threadSubject = new Map((v.threads || []).map((t) => [t.id, t.subject]));
++  const same = (r, d, time) => (m) => {
++    if (r.gmail_id && m.id === r.gmail_id) return true;
++    const to = (d.to || []).map((x) => String(x).toLowerCase()), apart = Math.abs(Date.parse(m.date) - time);
++    if (!(m.to || []).some((x) => to.includes(String(x?.address || '').toLowerCase()))) return false;
++    const subject = plainSubject(m.subject || threadSubject.get(m.thread));
++    return subject ? subject === plainSubject(d.subject) && apart <= SAME_SUBJECT_MS : apart <= SAME_MAIL_MS;
++  };
++  return [...best.values()].map((r) => {
++    const d = drafts.get(r.draft_id), time = Date.parse(r.sent_at);
++    return { id: d.id, org: d.crm.org, person: d.crm.person || null, subject: d.subject || '', at: r.sent_at, time, simulated: !!r.simulation, copied: !r.simulation && ours.some(same(r, d, time)) };
++  });
 +}
 +// Those that start the days until a follow-up: really sent, and not in the future (a clock may be five minutes wrong).
-+const countedSends = (v, now) => sentMails(v).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
++const countedSends = (v, now) => sentMails(v, now).filter((m) => !m.simulated && !m.copied && m.time <= now + CLOCK_SKEW_MS);
 +
  // Threads whose last message is ours and has had no reply for `days` or more, oldest wait first.
  export function followUps(v, now, days = FOLLOW_UP_DAYS) {
    const idx = index(v), out = [];
-@@ -826,6 +848,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+@@ -826,6 +859,8 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
    // reaching out restarts the clock below (found by a.crm.studio, 24 Nov 2026).
    const latestAction = new Map();
    for (const a of v.actions || []) { if (a.direction === 'none') continue; const t = actionTime(a); if (!latestAction.has(a.org) || t > latestAction.get(a.org)) latestAction.set(a.org, t); }
@@ -317,7 +410,7 @@ index 332199e..e367d95 100644
    for (const t of v.threads) {
      const m = lastMessage(v, t);
      if (!m || m.direction !== 'outbound') continue;
-@@ -835,15 +859,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
+@@ -835,15 +870,16 @@ export function followUps(v, now, days = FOLLOW_UP_DAYS) {
      if (who?.org && latestAction.has(who.org) && latestAction.get(who.org) >= Date.parse(m.date)) continue;
      out.push({ thread: t.id, subject: t.subject, sent: m.date, days: waited, org: who?.org ?? null, person: who?.person ?? null });
    }
@@ -326,7 +419,7 @@ index 332199e..e367d95 100644
    for (const o of v.orgs) {
 -    const last = timeline(v, o.id).find((e) => e.direction !== 'none');
 -    if (!last || last.type !== 'action' || last.direction !== 'out') continue;
-+    const last = timeline(v, o.id).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
++    const last = timeline(v, o.id, now).find((e) => e.direction !== 'none' && (e.type !== 'sent' || counted.has(e.id)));
 +    if (!last || (last.type !== 'action' && last.type !== 'sent') || last.direction !== 'out') continue;
      const waited = Math.floor((now - last.time) / DAY);
      if (waited < days) continue;
@@ -338,7 +431,7 @@ index 332199e..e367d95 100644
  }
  
  // Draft state of a company: from drafts/ for its people. 'draft' if any waits, else 'sent' if any was sent, else 'none'.
-@@ -873,13 +898,17 @@ export function leadBoard(v, now) {
+@@ -873,13 +909,17 @@ export function leadBoard(v, now) {
      const t = actionTime(a), cur = last.get(a.org);
      if (!cur || t > Date.parse(cur.date)) last.set(a.org, { date: new Date(t).toISOString().replace(/\.\d+Z$/, 'Z'), direction: a.direction === 'out' ? 'outbound' : 'inbound', action: a.id, kind: a.kind });
    }
@@ -357,7 +450,7 @@ index 332199e..e367d95 100644
    }
    const order = new Map(v.stages.map((s, i) => [s.id, i]));
    return v.orgs.map((o) => {
-@@ -912,11 +941,11 @@ export function company(v, orgId, now) {
+@@ -912,11 +952,11 @@ export function company(v, orgId, now) {
  }
  
  // The contacts list: one row per person, with their company and last contact.
@@ -372,19 +465,24 @@ index 332199e..e367d95 100644
      return { id: p.id, name: p.name, email: (p.emails || [])[0] || null, type: p.type || null, twin: p.twin || null, role: p.role || null, org: p.org, org_name: orgName.get(p.org) || null, key_fp: (v.keys || []).find((k) => k.person === p.id)?.fp || null, threads: mine.length, last_contact: dates.at(-1) || null };
    }).sort((a, b) => a.name.localeCompare(b.name));
  }
-@@ -1262,9 +1291,8 @@ export function timeline(v, org) {
+@@ -1258,13 +1298,12 @@ export function leadEditFile(v, org, { stage, owner, next_step = '', next_step_d
+ }
+ 
+ // Everything that happened with a company, newest first: logged actions and mail, in one list.
+-export function timeline(v, org) {
++export function timeline(v, org, now = Infinity) {
    const idx = index(v);
    const acts = (v.actions || []).filter((a) => a.org === org).map((a) => ({ type: 'action', at: a.at, time: actionTime(a), kind: a.kind, direction: a.direction, by: a.by, person: a.person || null, summary: a.summary, id: a.id, simulated: !!a.simulated }));
    const mail = v.threads.filter((t) => threadOrg(v, t, idx)?.org === org).map((t) => { const m = lastMessage(v, t); return m && { type: 'mail', at: m.date, time: Date.parse(m.date), kind: 'email', direction: m.direction === 'outbound' ? 'out' : 'in', person: threadOrg(v, t, idx).person, summary: t.subject, id: t.id }; }).filter(Boolean);
 -  const byId = new Map((v.outbox || []).map((d) => [d.id, d]));
 -  const sent = (v.sent || []).map((r) => ({ r, d: byId.get(r.draft_id) })).filter(({ d }) => d && d.crm?.org === org)
 -    .map(({ r, d }) => ({ type: 'sent', at: r.sent_at, time: Date.parse(r.sent_at), kind: 'email', direction: 'out', person: d.crm.person || null, summary: d.subject + (r.simulation ? ' (simulated send)' : ''), id: d.id }));
-+  const sent = sentMails(v).filter((m) => m.org === org && !m.copied)
++  const sent = sentMails(v, now).filter((m) => m.org === org && !m.copied)
 +    .map((m) => ({ type: 'sent', at: m.at, time: m.time, kind: 'email', direction: 'out', person: m.person, summary: m.subject + (m.simulated ? ' (simulated send)' : ''), id: m.id }));
    const notes = (v.comments || []).filter((c) => c.on?.type === 'lead' && c.on.id === org).map((c) => ({ type: 'comment', at: c.at, time: Date.parse(c.at), kind: c.kind, direction: 'none', by: c.by, person: c.by_id || null, summary: c.text.slice(0, 200), id: c.id }));
    const work = (v.tasks || []).filter((t) => t.about === org).flatMap((t) => (t.history || []).map((h) => ({ type: 'task', at: h.at, time: Date.parse(h.at), kind: h.stage, direction: 'none', by: h.by, person: null, summary: `${t.title}: ${TASK_STAGES.find((s) => s.id === h.stage)?.name || h.stage}${h.owner ? ' (' + h.owner + ')' : ''}`, id: t.id })));
    return [...acts, ...mail, ...sent, ...notes, ...work].sort((a, b) => b.time - a.time);
-@@ -1451,7 +1479,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
+@@ -1451,7 +1490,7 @@ export function theDay(v, now, { soon = 7, owner = null } = {}) {
      // The person to talk to: the one with a waiting draft, else the one on the waiting thread, else the company's first.
      const d = v.drafts.find((x) => x.status === 'draft' && (x.org ?? v.people.find((p) => p.id === x.person)?.org) === c.org);
      const t = c.waiting && v.threads.find((x) => x.id === c.waiting.thread);
