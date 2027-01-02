@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 133.58 USD, an estimate of get_session at 09:57 on 2 January. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T12:01Z
+- **The set for v0.2.89 is joined for the first time, and every test part is good: 236 of 236,** in Chromium 153. What goes in is fixed now
+- To come: the last form of cl-2.send.persona, the last commit of v0.2.88 as the new base, and one more whole run on that
+- Nothing of it is live
+
 ## 2027-01-02T09:57Z
 - **The set for v0.2.89 grows:** my two pieces are read by cl-2.security and by cl-2.send.design, and the 20 test parts around them are good. Four small repairs of cl-2.send.qa are joined. Two small pieces of cl-2.send.dev are here, and go in after the next form of cl-2.send.persona
 - Seventeenth compaction of this session, about 09:25 UTC
