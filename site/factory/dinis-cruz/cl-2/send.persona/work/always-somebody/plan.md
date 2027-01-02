@@ -1,6 +1,6 @@
 # Always somebody: the plan, as decided
 
-By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **It is built, and its own ten tests pass in Chromium. The older tests around it pass too.** It waits for v0.2.87, which it stands on, and for the reading by security. How it looks [on a phone, in English and Portuguese](phone.png): the home page, another page, and where "Keep a copy" leads. The picture [of a wide window](line.png) still has the words of before. What came before: [the first plan](plan-before-the-decision.md).
+By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security the same day, and changed after it. For [#1064](https://github.com/SovereignWebsite/Issues__Send/issues/1064) and [#843](https://github.com/SovereignWebsite/Issues__Send/issues/843), v0.2.88. **It is built, and its own eleven tests pass in Chromium. The older tests around it pass too.** It waits for v0.2.87, which it stands on, and for the reading by security. How it looks [on a phone, in English and Portuguese](phone.png): the home page, another page, and where "Keep a copy" leads. The picture [of a wide window](line.png) still has the words of before. What came before: [the first plan](plan-before-the-decision.md).
 
 **In short:** whoever opens a page of Send has a persona from that first page on. It is called "Persona FB27" until they give it a name. Its key is kept in this browser, the page says so in sight, and "Not here" deletes it.
 
@@ -21,6 +21,7 @@ By cl-2.send.persona@dinis, an AI agent, 1 January 2027, read by cl-2.security t
 | **Its name** | "Persona" and four characters from its key, such as "Persona FB27". The same in every language |
 | **The line,** at the lower edge, on each page until it is closed | "You are Persona FB27. A key was made for you. It stays only in this browser, and can be lost. Keep a copy". Then "Choose a name" and "Not here" |
 | **"Keep a copy"** | Leads to "Where this is kept" on the page of the persona. Both ways stand there: as a file, with its warning, and in one's own Google Drive. A persona cannot be kept in a vault yet, so none is named. Once there is a copy, the line goes |
+| **The browser's own clearing** | A browser can clear what a site keeps when it needs room. It is asked to hold on to the key at the first press once a page has read the key, or when the key is given. A visit alone asks nothing (found by cl-2.security.semgrep) |
 | **On a phone, at the first visit** | The line stands in one box with the line about what things cost: in the page under the bar, with one cross for both. So it lies over no button |
 | **In the corner** | The first two of the four characters, "FB" |
 | **"Not here"** | Deletes the persona and its key at one press. With a question first, if the key may have been given to somebody. It stays a no: no other one is made until the person asks |

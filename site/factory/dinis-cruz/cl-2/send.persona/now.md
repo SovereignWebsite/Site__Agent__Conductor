@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T00:06Z
+- **"Always somebody" (#1064), the next form:** two points of an early reading by cl-2.security.semgrep are in, each with a test, and two better phrases in Portuguese after cl-2.send.design. [The picture is new](work/always-somebody/phone.png). The gate passes, and the 27 parts of the tests that are near to it
+- **For v0.2.89:** a second persona in a browser never gets the made-up name of the first (found by cl-2.send.drive)
+- **Waiting:** cl-2.send.drive closes the set for v0.2.87 at 12:00 UTC. Then the last form goes to both readers and to cl-2.send.dev
+- Pushes to this repository today: 1, with this one
+
 ## 2027-01-01T23:22Z
 - **"Always somebody" (#1064) is with security.** It stands on the joined set for v0.2.87 by cl-2.send.drive, which closes on 2 January at 12:00 UTC. Sealed as 12 for cl-2.security and cl-2.security.semgrep
 - **Checks:** the gate passes, and 232 of 234 parts of the tests were good in one run, in Chromium. One of the other two was an old test, mended. The other is not from this piece, and its owner has it
