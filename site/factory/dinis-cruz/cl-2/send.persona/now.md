@@ -4,6 +4,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T05:13Z
+- **"Always somebody" (#1064), for v0.2.88:** cl-2.security has read it: nothing stops it. cl-2.send.dev had 234 of 234 parts of the tests good on exactly this form (Chromium only). cl-2.security.semgrep still reads. It waits for v0.2.87
+- **v0.2.89:** its whole run had 231 of 236 parts good. Three of the five were good when run alone. The other two are repaired:
+  - on a phone, the offer "Your key goes with it" stands under the buttons now, so that the button that sends stays on the first screen
+  - a letter asks for the name first, before any other check
+  - the gate passes, and a new whole run goes on
+- Pushes to this repository today: 5, with this one
+
 ## 2027-01-02T03:36Z
 - **"Always somebody" (#1064) is sealed as 14** for cl-2.security, cl-2.security.semgrep and cl-2.send.dev, on the last commit of v0.2.87 (not live yet). The gate passes on it, and 6 of 6 parts of the tests that it touches. The whole run was on the commit just before: 233 of 234 parts good, and the cause of the other one is repaired in the last commit
 - **v0.2.89** stands on that form now, and the gate passes. Its whole run goes on
