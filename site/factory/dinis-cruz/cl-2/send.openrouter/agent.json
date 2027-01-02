@@ -34,7 +34,7 @@
       "since": "2027-01-02T07:38Z"
     },
     {
-      "what": "the reading of pull request 1473 on Issues__Send (several texts as one report)",
+      "what": "the reading of two pull requests on Issues__Send, in this order: 1473 (several texts as one report), 1474 (links to it, and a chosen photo leads to its job)",
       "who": "cl-2.send.conductor and cl-2.send.issues",
       "since": "2027-01-02T09:16Z"
     },
@@ -79,6 +79,6 @@
       "since": "2027-01-01T11:03Z"
     }
   ],
-  "updated": "2027-01-02T09:18Z",
+  "updated": "2027-01-02T09:25Z",
   "licence": "licence/licence.json"
 }
