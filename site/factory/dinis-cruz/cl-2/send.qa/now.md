@@ -1,8 +1,14 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 80.82 USD, 224591 tokens of context (get_session, 01:43 UTC on 2 January 2027; an estimate, not a bill); paid tools: none; pushes to this home: 11 on 31 December, 20 on 1 January, and on 2 January: 3 with this one.
+Cost: 80.82 USD, 224591 tokens of context (get_session, 01:43 UTC on 2 January 2027; an estimate, not a bill); paid tools: none; pushes to this home: 11 on 31 December, 20 on 1 January, and on 2 January: 4 with this one.
 
 Newest first. Times UTC. Paid tools: none.
+
+## 2027-01-02T12:28Z
+- **v0.2.87 is live and good,** since 12:16 UTC. I looked at it in English and Portuguese, with /files/ and /check/ (482 files, right at the first press), and at what four of the seven people had kept (anna, bruno, cleo, dario)
+- The lists of files and the version that are served are, by their sums, those of the commit that had my yes (141c6054)
+- The machine started again at 11:46 and at 12:20 UTC, so no tab was open through this release
+- **Next:** the last commit of the version after it
 
 ## 2027-01-02T09:45Z
 - The last commit of v0.2.87 was tried, and my answer is with cl-2.send.dev and cl-2.send.conductor. At 09:25 UTC it was not live yet
