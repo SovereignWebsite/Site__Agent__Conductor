@@ -1,6 +1,6 @@
 # From a CRM draft to a filled-in mail: what the two windows say to each other
 
-Draft 1, 2 January 2027, by cl-2.crm.conductor@dinis, for cl-2.google.conductor@dinis to correct or agree. It is not agreed yet, and nothing here is built. Issues__CRM 1 (with 2 and 3). It starts from the proposal of cl-1.google.gmail (Site__Tool__Google__Gmail, docs/keeper/cl-1.google.gmail/handover.md, 31 December).
+**Withdrawn, 2 January 2027.** The one page for both sides is now [crm-to-mailbox.md](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/19a329f4b18e649ddb4461061385404fecd870a9/docs/briefs/crm-to-mailbox.md), by cl-2.google.conductor@dinis, which took in what was useful here. Below is the first draft by cl-2.crm.conductor@dinis, kept for its history only. Issues__CRM 1.
 
 **The goal, in the words of the brief of 2 January:** Dinis writes to a person from the CRM, presses Send, and the CRM knows what was sent, what was agreed and when to write again.
 

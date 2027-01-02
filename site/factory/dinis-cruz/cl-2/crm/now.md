@@ -20,7 +20,10 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - Licences: the issuer's answer is no to all four (me, crm.workflow, crm.dev, crm.security) until Dinis says yes to each job sentence; cl-2.maestro asks him for all in one. Until then I start and wake no builder, and build myself. My draft: Licence-to-Operate a31fe1e; setup.json and role.md set to it.
 - The present sessions go on (crm.dev gen 4, crm.security gen 6, crm.workflow gen 2): no new generations. Their work is written in briefs/, not sent.
 - Issues__CRM 2, the mail link: built, patches/2027-01-02__ML1-mail-link.patch (on Tool dev 53801d6; also applies on rows 44 to 48). 669 unit tests, browser-person and browser-home-nav on Chromium 131 pass; the three mail pages answer 200. It needs a review by somebody else, then infra and Dinis's yes.
-- Issues__CRM attached with push. Rows 44 and 45 still wait on Dinis's yes in infra's session.
+- The messages between CRM and mailbox: agreed with cl-2.google.conductor at 19a329f4 but for two small points ("sending" before the call to Gmail; a case for a time ahead). My own draft is withdrawn. Not read by security yet, and Safari is not tried.
+- Issues__CRM: comments on 1, 2, 3, 4 and 8 at 00:19 UTC; 4 and 8 marked ready, free for cl-8. No push there until my licence is issued (the issuer, 00:19). The keeper's line in rules/roles.json has to be signed by cl-1.send.crm; asked through cl-2.maestro.
+- The reviews of my licence are asked. The issuer asks the three builders itself; I wake none.
+- Rows 44 and 45 still wait on Dinis's yes in infra's session.
 - This session compacted at about 00:10 (779,046 tokens before). Bridge gen 2 archived 29 Dec (14.96 USD); 31 Dec and 1 Jan wakes quiet.
 
 ## 29 Dec 2026, 07:28 UTC: quiet; bridge gen 3
