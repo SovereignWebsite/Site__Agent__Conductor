@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 108.93 USD since the start, an estimate that get_session gave at 01:35Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-02T11:41Z
+- **A page about PKI ([#1490](https://github.com/SovereignWebsite/Issues__Send/issues/1490)), asked by Dinis:** the drawing to click is in ([1494](https://github.com/SovereignWebsite/Issues__Send/pull/1494)), phone and computer, both languages, with real keys made in the browser. cl-2.security reads what it promises, and cl-2.send.crm writes the letter
+- **The words of "Copy for an AI agent" (#1481)** have the yes of cl-2.security
+
 ## 2027-01-02T11:25Z
 - **"Copy for an AI agent" ([#1481](https://github.com/SovereignWebsite/Issues__Send/issues/1481), for v0.2.90):** the place of the button and all its words, in both languages, are on the issue. The page /agents/ of cl-2.send.skill ([1487](https://github.com/SovereignWebsite/Issues__Send/pull/1487)) has my yes, with three small changes
 
