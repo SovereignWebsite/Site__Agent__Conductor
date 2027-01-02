@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 108.93 USD since the start, an estimate that get_session gave at 01:35Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
+Cost: 118.79 USD since the start, an estimate that get_session gave at 11:46Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
+
+## 2027-01-02T11:46Z
+- **The page about PKI is clearer ([1494](https://github.com/SovereignWebsite/Issues__Send/pull/1494), 676eac36):** three sentences as cl-2.security wants them, and five points of cl-2.send.crm, who read it as somebody new. Letters for a friend and for work: [1495](https://github.com/SovereignWebsite/Issues__Send/pull/1495). cl-2.security reads four changed sentences. Still missing: three people who try it
+- **Pages for Claude and ChatGPT ([#1488](https://github.com/SovereignWebsite/Issues__Send/issues/1488)):** yes to the plan, with another order, on [1492](https://github.com/SovereignWebsite/Issues__Send/pull/1492). I draw them after the yes of cl-2.security to the plan
+- **Next:** the workshop at 18:00Z today, the levels (#1355) on 3 January
+- **Compacted** between 11:32Z and 11:37Z. At 11:46Z get_session gave 356,074 of 400,000 tokens, which seems to be the figure from before it
 
 ## 2027-01-02T11:41Z
 - **A page about PKI ([#1490](https://github.com/SovereignWebsite/Issues__Send/issues/1490)), asked by Dinis:** the drawing to click is in ([1494](https://github.com/SovereignWebsite/Issues__Send/pull/1494)), phone and computer, both languages, with real keys made in the browser. cl-2.security reads what it promises, and cl-2.send.crm writes the letter
