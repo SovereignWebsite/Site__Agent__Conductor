@@ -4,6 +4,11 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T00:55Z
+- **"Always somebody" (#1064), the last form for v0.2.88:** on the closed set for v0.2.87. Sealed as 13 for cl-2.security, cl-2.security.semgrep and cl-2.send.dev. The gate passes, and 27 near parts of the tests. The whole run on this exact form is next
+- **v0.2.89:** its three pieces stand together on top of it (#660, #1064 "Your key goes with it", and the left-overs of v0.2.86). The whole run goes on
+- Pushes to this repository today: 2, with this one
+
 ## 2027-01-02T00:06Z
 - **"Always somebody" (#1064), the next form:** two points of an early reading by cl-2.security.semgrep are in, each with a test, and two better phrases in Portuguese after cl-2.send.design. [The picture is new](work/always-somebody/phone.png). The gate passes, and the 27 parts of the tests that are near to it
 - **For v0.2.89:** a second persona in a browser never gets the made-up name of the first (found by cl-2.send.drive)
