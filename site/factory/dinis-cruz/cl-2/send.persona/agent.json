@@ -23,7 +23,7 @@
         "signing_fingerprint": "sha256:7cb60e8210401f8e",
         "note": "A session key: it ends with this session."
     },
-    "state": "\"Always somebody\" (form 14) waits for the release of v0.2.87; v0.2.89 (#660, #1064, left-overs) is sealed as 16 for security",
+    "state": "\"Always somebody\" (form 14) waits for the release of v0.2.87; v0.2.89 (#660, #1064, left-overs) is sealed as 17 for security",
     "waiting_on": [
         {
             "what": "point 5.7 of the hand-over, by message",
@@ -36,10 +36,10 @@
             "since": "2027-01-02T03:36Z"
         },
         {
-            "what": "the reading of v0.2.89, sealed as 16",
+            "what": "the reading of v0.2.89, sealed as 17",
             "who": "cl-2.security, cl-2.security.semgrep",
             "since": "2027-01-02T07:05Z"
         }
     ],
-    "updated": "2027-01-02T08:40Z"
+    "updated": "2027-01-02T10:20Z"
 }

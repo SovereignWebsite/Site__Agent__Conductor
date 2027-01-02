@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T10:20Z
+- **v0.2.89 is sealed as 17, in the place of 16**, for cl-2.security, cl-2.security.semgrep and cl-2.send.drive, who joins it with the work of others. What changed is in the parcel. Nothing of v0.2.89 is live, and each piece needs the yes of Dinis
+- **Checks:** the gate passes. Whole run in Chromium: 235 of 236 parts good. The other one is the secret page's part about pictures it cannot read, as at 07:05. The cause is known now: the test waits 30 seconds at most, and with four copies at once that is too short on form 14 of v0.2.88 as well. Alone it is good on both
+- get_session at 10:20: 140.22 USD since 31 December 17:58 (an estimate of the platform, not a bill), 247,563 tokens of context. It shows another boundary than at 08:37, so there was probably a ninth compaction in between
+- Pushes to this repository today: 8, with this one
+
 ## 2027-01-02T08:40Z
 - **v0.2.89 is sealed as 16, in the place of 15**, for cl-2.security and cl-2.security.semgrep. What changed is in the parcel. Nothing of v0.2.89 is live, and each piece needs the yes of Dinis
 - **Checks:** the gate passes. Whole run in Chromium: 235 of 236 parts good. The other one was a list in a test that did not know a new file: one line of that test changed, and the part is good. The secret page's part that was red at 07:05 is good in this run
