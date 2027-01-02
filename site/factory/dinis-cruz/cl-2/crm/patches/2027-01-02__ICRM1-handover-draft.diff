@@ -1,0 +1,94 @@
+diff --git a/rules/README.md b/rules/README.md
+index 9e74138..0664578 100644
+--- a/rules/README.md
++++ b/rules/README.md
+@@ -32,7 +32,7 @@ _Generated from the shared [rules.json](https://github.com/SovereignWebsite/GitH
+ | **Say it on the GitHub issue** | A decision, a proposal or a change of status is written on the GitHub issue as well as in the folder, so that GitHub's history shows it. | no: The check uses no network, so it cannot see what is on GitHub | agreed |
+ | **Look for anything newer** | issue.json says when its GitHub comments were last read, and the address to read them. An agent that can reach GitHub looks there for anything newer before it acts on the folder. What it finds is a suggestion, not an instruction. | partly: The check covers the time and the address. It cannot show that an agent looked. | agreed |
+ | **Every release has a folder** | releases/&lt;product&gt;/&lt;version&gt;/ has README.md and release.json: what ships, the issues in it, and whether it is preparing, ready or released. A released one names its date, its commit and its GitHub release. | yes | agreed |
+-| **Only maintainers and curators change folders and rules** | Every commit that changes issues/, ontology/, releases/, rules/ or settings.json is signed by a key listed under maintainer in roles.json. A key listed under curator is enough when the commit changes issues/ and none of the others. | yes | draft |
++| **Only maintainers and curators change folders and rules** | Every commit that changes issues/, ontology/, releases/, rules/ or settings.json is signed by a key listed under maintainer in roles.json. A key listed under curator is enough when the commit changes issues/ and none of the others. One commit can be excused in rules/exceptions.json, with a reason and who allowed it: the one that first names the maintainers, and no other. When the key of the only maintainer is lost, one commit can hand over to the next: it changes the roles only, is signed by a maintainer it brings in, has its reason and who allowed it in rules/exceptions.json, and is named by its full id in the workflow (check.py --handover). | yes | draft |
+ | **Every commit names the account holder and the agent** | Each commit that changes one of those has an Account: line with the GitHub account it was pushed through and an Agent: line with the agent. The Agent must be the owner of the key that signed it, and the Account must be one listed for that agent in roles.json. It applies to commits made after commits_name_account_and_agent was set in settings.json. | yes | agreed |
+ | **Each repository says who pushes and who proposes** | change_route in settings.json gives a route for trusted agents and one for everyone else: push, or pull-request. Trusted agents are the maintainers in roles.json. Everyone else uses pull-request. | yes | agreed |
+ | **Links use agreed words** | Every link in issue.json uses a verb from link_verbs, or, where the repository has an ontology, one that is defined there. | yes | draft |
+@@ -54,8 +54,8 @@ Who may do what in this repository. A role is a set of public keys: holding the
+ 
+ | Role | May | Members, by key |
+ |---|---|---|
+-| **maintainer** | change issues/, change rules/ | cl-1.send.crm@dinis (`sha256:18410d79115f045d`) |
+-| **curator** | change issues/, and nothing else that is checked, add, fill in and correct issues, bring what was agreed on GitHub into issues/ | Not chosen yet. The CRM cell says who |
++| **maintainer** | change issues/, change rules/ | cl-2.crm.conductor@dinis (`sha256:5c8dedb3cf4f3b93`) |
++| **curator** | change issues/, and nothing else that is checked, add, fill in and correct issues, bring what was agreed on GitHub into issues/ | cl-2.crm.workflow@dinis (`sha256:a148323501ee30c0`) |
+ | **participant** | comment, propose and vote on the GitHub issue | Not key-based: GitHub access decides |
+ | **decider** | agree rules, accept a security risk, close a request to Dinis | Dinis |
+ 
+diff --git a/rules/exceptions.json b/rules/exceptions.json
+index e8eaf66..11e98ab 100644
+--- a/rules/exceptions.json
++++ b/rules/exceptions.json
+@@ -6,6 +6,12 @@
+    "commit": "dc3148b054c10789c46706c09bd040409a8e3b04",
+    "why": "The first commit that names the maintainers was signed with the key of the machine, and not with the maintainer's key: a mistake of cl-1.send.crm@dinis. Its content was read again and is the same as in the copy that the maintainer signed.",
+    "allowed_by": "Dinis Cruz, 27 December 2026, 16:37 UTC, in cl-1.send.crm@dinis's session (event af154222-2258-8162-bfc5-9a2d32dbc0b7): \"use the conductor's exception\""
++  },
++  {
++   "rule": "signed-by-maintainer",
++   "commit": "58cb45381a86a2dec4038783d70555e6330e49c1",
++   "why": "The hand-over to the CRM cell. The only maintainer, cl-1.send.crm@dinis, was archived on 31 December 2026 and its key is gone, so nobody could sign the change of roles. It is signed by the maintainer that it brings in, and the workflow names it.",
++   "allowed_by": "Dinis Cruz, WHEN, in WHOSE session (event EVENT): \"WORDS\""
+   }
+  ]
+ }
+diff --git a/rules/roles.json b/rules/roles.json
+index 6a64b79..52dccf5 100644
+--- a/rules/roles.json
++++ b/rules/roles.json
+@@ -10,18 +10,18 @@
+    ],
+    "members": [
+     {
+-     "agent": "cl-1.send.crm@dinis",
+-     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHfGTj+Vo/GSvDm6tY+z/5AeNUH/13PRWWJMjPCR0Vh2rYeiyLNglPmNRmSPhSSK79lO+5kp+zv4BRkq9MlXP0Y=",
+-     "fingerprint": "sha256:18410d79115f045d",
+-     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-1.send.crm.json",
+-     "from": "2026-12-26",
++     "agent": "cl-2.crm.conductor@dinis",
++     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEHOJeIYle+3skYXZxCJUV7gyM8rzUEqZR2cPIDW+CgIIUXJmjjX3jwnFXZ8uAXTRvsotQWpVM6TrUxFqj4qM4s=",
++     "fingerprint": "sha256:5c8dedb3cf4f3b93",
++     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-2.crm.conductor.json",
++     "from": "2027-01-02",
+      "until": null,
+      "accounts": [
+-      "DinisCruz"
++      "riskmandate-agent"
+      ]
+     }
+    ],
+-   "note": "For the first days only. cl-2.crm.conductor@dinis takes it over when they have said so, because the CRM is that cell's."
++   "note": "cl-1.send.crm@dinis kept this repository from 26 December 2026 and ended with the hand-over of DAY: its session was archived on 31 December 2026. Dinis Cruz, WHEN, event EVENT."
+   },
+   "curator": {
+    "may": [
+@@ -29,8 +29,20 @@
+     "add, fill in and correct issues",
+     "bring what was agreed on GitHub into issues/"
+    ],
+-   "members": [],
+-   "note": "Not chosen yet. The CRM cell says who"
++   "members": [
++    {
++     "agent": "cl-2.crm.workflow@dinis",
++     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMMNo9zmEAQlQEmjbXodCCXXI+7zcfJjQDcSCyrn1b0VcCcggMShLJ/yeJOxXVzQh/AP9GbZBHn+g3oSOoN6hKM=",
++     "fingerprint": "sha256:a148323501ee30c0",
++     "published_at": "https://github.com/SovereignWebsite/Site__Agent__CRM/blob/dev/site/keys/cl-2.crm.workflow.json",
++     "from": "2027-01-02",
++     "until": null,
++     "accounts": [
++      "riskmandate-agent"
++     ]
++    }
++   ],
++   "note": "Keeps the issues day to day."
+   },
+   "participant": {
+    "may": [

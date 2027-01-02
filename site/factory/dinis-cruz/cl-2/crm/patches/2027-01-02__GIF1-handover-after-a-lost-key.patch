@@ -1,0 +1,145 @@
+From d77ddcac94565ecdb54af8f8f53b14bc30518eac Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 2 Jan 2027 11:13:07 +0000
+Subject: [PATCH] Signatures: one named commit can hand over to new maintainers
+ when the only maintainer's key is lost
+
+check.py --handover <full id> is given by the workflow, outside the files that are checked. That commit changes the roles only, is
+signed by a maintainer it brings in, and rules/exceptions.json says why and who allowed it. Ten new tests.
+
+Agent: cl-2.crm.conductor@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo
+---
+ check.py      | 26 ++++++++++++++++++++++----
+ rules.json    |  2 +-
+ tests/test.py | 24 +++++++++++++++++++++++-
+ 3 files changed, 46 insertions(+), 6 deletions(-)
+
+diff --git a/check.py b/check.py
+index 3bdef76..bbed565 100644
+--- a/check.py
++++ b/check.py
+@@ -1,13 +1,17 @@
+ #!/usr/bin/env python3
+ """Check a folder of issues against the rules. Same files in, same answer out: no network, no judgement.
+ 
+-Use: python3 check.py [folder]        (the folder holds settings.json, rules/roles.json and issues/; exit code 0 when every checked rule passes)
++Use: python3 check.py [folder] [--handover <full commit id>]        (the folder holds settings.json, rules/roles.json and issues/; exit code 0 when every checked rule passes)
+ """
+ import json, os, re, subprocess, sys, tempfile
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ sys.path.insert(0, HERE)
+ import ontology
+-ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
++ARGS = sys.argv[1:]
++HANDOVER = ""
++if "--handover" in ARGS:
++    at = ARGS.index("--handover"); HANDOVER = ARGS[at + 1] if len(ARGS) > at + 1 else "no id given"; del ARGS[at:at + 2]
++ROOT = os.path.abspath(ARGS[0] if ARGS else ".")
+ WATCHED = ("issues", "ontology", "releases", "rules", "settings.json")
+ load = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
+ RULES, SETTINGS = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8")), load("settings.json")
+@@ -95,12 +99,24 @@ def commits():
+     first = first[0]
+     for c in git("log", "--format=%H", "--", *WATCHED).stdout.split():
+         roles, settings = git("show", f"{c}^:./rules/roles.json"), git("show", f"{c}^:./settings.json")
++        if c == HANDOVER and handover_problem(c) is None: roles = git("show", f"{c}:./rules/roles.json")  # judged by the members it brings in
+         members = json.loads((roles if not roles.returncode else git("show", f"{first}:./rules/roles.json")).stdout)["roles"]
+         changed = git("log", "-1", "--format=", "--name-only", "--relative", c, "--", *WATCHED).stdout.split("\n")
+         changed = [f for f in changed if f]; only_issues = changed and all(f.startswith("issues/") for f in changed)
+         members = members["maintainer"]["members"] + (members.get("curator", {}).get("members", []) if only_issues else [])
+         yield c, members, not settings.returncode and json.loads(settings.stdout).get("commits_name_account_and_agent", False)
+ 
++def handover_problem(c):
++    """Why this commit cannot hand the repository to new maintainers after the only maintainer's key was lost, or None when it can.
++    The commit is named by --handover, so by the workflow and not by a file that this check watches: nobody who only changes the watched files
++    can excuse themselves. It changes the roles and nothing else that is watched, it stays signed, by a maintainer that it brings in, and
++    rules/exceptions.json says why, and who allowed it."""
++    if not re.fullmatch(r"[0-9a-f]{40}", c): return "it is not a full commit id"
++    if git("merge-base", "--is-ancestor", c, "HEAD").returncode: return "it is not in this history"
++    changed = {f for f in git("log", "-1", "--format=", "--name-only", "--relative", c, "--", *WATCHED).stdout.split("\n") if f}
++    if "rules/roles.json" not in changed or changed - {"rules/roles.json", "rules/README.md"}: return "it changes something other than the roles"
++    if c not in exceptions("signed-by-maintainer"): return "rules/exceptions.json does not say why, and who allowed it"
++
+ def signer(c, members):
+     """The agent whose key signed the commit, or None."""
+     with tempfile.NamedTemporaryFile("w", suffix=".signers") as t:
+@@ -114,15 +130,17 @@ def commit_signatures():
+     if not git("log", "-1", "--format=%H", "--", "rules/roles.json").stdout.strip(): yield "rules/roles.json is not committed, so nobody is a maintainer yet"
+     if git("rev-parse", "--is-shallow-repository").stdout.strip() == "true": yield "the history is incomplete, so signatures cannot all be checked"
+     known, first = exceptions("signed-by-maintainer"), git("log", "--reverse", "--format=%H", "--", "rules/roles.json").stdout.split()[:1]
++    if HANDOVER and handover_problem(HANDOVER): yield f"the hand-over {HANDOVER[:8]} does not count: {handover_problem(HANDOVER)}"
+     for c in known:
+-        if [c] != first: yield f"an exception for commit {c[:8]} does not count: only the commit that first names the maintainers can have one"
++        if c == HANDOVER: print(f"  !!   a hand-over, commit {c[:8]}: {known[c]['why']}")
++        elif [c] != first: yield f"an exception for commit {c[:8]} does not count: only the commit that first names the maintainers can have one, or a hand-over that the workflow names"
+     for c, members, _ in commits():
+         if c in known and [c] == first: print(f"  !!   an exception, commit {c[:8]}: {known[c]['why']}"); continue
+         if not signer(c, members): yield f"commit {c[:8]} is not signed by a key that could make this change at the time"
+ 
+ def exceptions(rule):
+     """The commits that this rule does not judge: full ids in rules/exceptions.json, each with a reason and who allowed it.
+-    For signatures only the commit that first names the maintainers can be one: nobody was a maintainer before it, so nothing that was trusted is
++    For signatures only the commit that first names the maintainers can be one (and a hand-over, see handover_problem, which is still judged): nobody was a maintainer before it, so nothing that was trusted is
+     skipped. After it an exception would let a stranger put in their own key, and then excuse that very commit with it."""
+     all = load("rules", "exceptions.json")["exceptions"] if exists("rules", "exceptions.json") else []
+     return {x["commit"]: x for x in all if x.get("rule") == rule and re.fullmatch(r"[0-9a-f]{40}", x.get("commit", "")) and x.get("why") and x.get("allowed_by")}
+diff --git a/rules.json b/rules.json
+index 3be65cc..47d5916 100644
+--- a/rules.json
++++ b/rules.json
+@@ -214,7 +214,7 @@
+   {
+    "id": "signed-by-maintainer",
+    "title": "Only maintainers and curators change folders and rules",
+-   "must": "Every commit that changes issues/, ontology/, releases/, rules/ or settings.json is signed by a key listed under maintainer in roles.json. A key listed under curator is enough when the commit changes issues/ and none of the others. One commit can be excused in rules/exceptions.json, with a reason and who allowed it: the one that first names the maintainers, and no other.",
++   "must": "Every commit that changes issues/, ontology/, releases/, rules/ or settings.json is signed by a key listed under maintainer in roles.json. A key listed under curator is enough when the commit changes issues/ and none of the others. One commit can be excused in rules/exceptions.json, with a reason and who allowed it: the one that first names the maintainers, and no other. When the key of the only maintainer is lost, one commit can hand over to the next: it changes the roles only, is signed by a maintainer it brings in, has its reason and who allowed it in rules/exceptions.json, and is named by its full id in the workflow (check.py --handover).",
+    "role": "maintainer",
+    "check": "commit_signatures",
+    "status": "draft",
+diff --git a/tests/test.py b/tests/test.py
+index 2fdc3cb..a3041c9 100644
+--- a/tests/test.py
++++ b/tests/test.py
+@@ -18,7 +18,8 @@ def edit(p, change): o = json.load(open(path(p))); change(o); json.dump(o, open(
+ def commit(by="good", agent=AGENT, account="tester"):
+     git("add", "-A"); lines = [f"Agent: {agent}"] * bool(agent) + [f"Account: {account}"] * bool(account)
+     git("-c", f"user.signingkey={T}/{by}", "commit", "-q", "--allow-empty", "-m", "change\n\n" + "\n".join(lines))
+-def failed(): return {l.split()[1] for l in run(sys.executable, os.path.join(HERE, "check.py"), REPO, env=ENV).stdout.splitlines() if l.startswith("FAIL")}
++NAMED = []  # what the workflow gives to check.py besides the folder
++def failed(): return {l.split()[1] for l in run(sys.executable, os.path.join(HERE, "check.py"), REPO, *NAMED, env=ENV).stdout.splitlines() if l.startswith("FAIL")}
+ bad = 0
+ def case(name, want, change, **who):
+     global bad
+@@ -60,6 +61,27 @@ try:
+     edit("rules/roles.json", lambda o: o["roles"]["maintainer"]["members"].append(member)); commit(by="stranger", agent="stranger@example"); own = git("rev-parse", "HEAD")
+     case("a stranger adds their own key, and excuses it with that key", {"signed-by-maintainer", "account-and-agent"}, lambda: excuse(own, allowed_by="somebody"), by="stranger", agent="stranger@example")
+     git("reset", "-q", "--hard", start)
++    # the only maintainer's key is lost: one commit, named by the workflow, brings in the next one. It still has to be signed by who it brings in
++    both = {"signed-by-maintainer", "account-and-agent"}; new = {"by": "stranger", "agent": "stranger@example"}
++    hand = lambda: edit("rules/roles.json", lambda o: o["roles"]["maintainer"].update(members=[member]))
++    hand(); commit(**new); own = git("rev-parse", "HEAD"); after = lambda: excuse(own, allowed_by="somebody")
++    case("a hand-over that no workflow names", both, after, **new)
++    NAMED[:] = ["--handover", own]
++    case("a hand-over that the workflow names", set(), after, **new)
++    case("a hand-over that nobody allowed", both, lambda: excuse(own), **new)
++    case("a hand-over without a word in exceptions.json", both, lambda: None, **new)
++    case("after a hand-over the old key counts no more", both, after)
++    after(); commit(**new)
++    case("after a hand-over the new maintainer works on", set(), lambda: open(path("issues/example-7/README.md"), "a").write("x"), **new)
++    NAMED[:] = ["--handover", own[:12]]
++    case("a hand-over named by half an id", both, lambda: None, **new)
++    NAMED[:] = ["--handover"]
++    case("a hand-over without its id", both, lambda: None, **new)
++    git("reset", "-q", "--hard", start); hand(); commit(by="curator", agent="stranger@example"); own = git("rev-parse", "HEAD"); NAMED[:] = ["--handover", own]
++    case("a hand-over signed by somebody it does not bring in", both, after, **new)
++    git("reset", "-q", "--hard", start); hand(); open(path("issues/example-7/README.md"), "a").write("x"); commit(**new); own = git("rev-parse", "HEAD"); NAMED[:] = ["--handover", own]
++    case("a hand-over that changes an issue too", both, after, **new)
++    NAMED.clear(); git("reset", "-q", "--hard", start)
+     git("checkout", "-q", "--orphan", "again"); commit(by="stranger"); root = git("rev-parse", "HEAD")
+     case("the first commit has a wrong signature", {"signed-by-maintainer"}, lambda: open(path("issues/example-7/README.md"), "a").write("x"))
+     case("the first commit is excused by a maintainer", set(), lambda: excuse(root, allowed_by="somebody"))
+-- 
+2.43.0
+

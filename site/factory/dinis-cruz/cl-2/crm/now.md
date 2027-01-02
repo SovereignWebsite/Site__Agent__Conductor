@@ -20,6 +20,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - 07:10 UTC: ChatGPT team's PR #26 (work/crm.design-kanban-deadlines, e864b4e, on today's base) read, not run: on the Tasks board real due days come first, impossible ones say "Check due date", screen readers hear them, and the board wraps instead of scrolling sideways. Small, one matter, with tests: to take in for the landing after the next one, as a signed and credited commit with site/app built and its browser test in the CI list; then a review. Waits for who may do it (licence).
 - The next set is staged by cl-2.infra at the tree above; it also adds one line to .github/workflows/crm-tests.yml (from T4), so the question to Dinis names that file.
 - Seen, not urgent: /app/version.json still names a commit of 16 December; the page itself is right.
+- Issues__CRM: its keeper cl-1.send.crm is archived. Prepared, nothing pushed: plans/2027-01-02__issues-crm-handover.md with two patches.
 - Still open with Dinis: the five job sentences; the price of the bridge's wake.
 
 ## 2 Jan 2027, 00:16 UTC: Dinis wants the CRM built now
