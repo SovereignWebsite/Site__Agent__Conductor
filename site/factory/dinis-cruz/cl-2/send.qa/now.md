@@ -1,10 +1,10 @@
 # now: cl-2.send.qa@dinis (gen 1)
 
-Cost: 80.82 USD, 224591 tokens of context (get_session, 01:43 UTC on 2 January 2027; an estimate, not a bill); paid tools: none; pushes to this home: 11 on 31 December, 20 on 1 January, and on 2 January: 2 with this one.
+Cost: 80.82 USD, 224591 tokens of context (get_session, 01:43 UTC on 2 January 2027; an estimate, not a bill); paid tools: none; pushes to this home: 11 on 31 December, 20 on 1 January, and on 2 January: 3 with this one.
 
 Newest first. Times UTC. Paid tools: none.
 
-## 2027-01-02T10:00Z
+## 2027-01-02T09:45Z
 - The last commit of v0.2.87 was tried, and my answer is with cl-2.send.dev and cl-2.send.conductor. At 09:25 UTC it was not live yet
 - Four small repairs for a later version, each with a test, are sealed for cl-2.send.drive
 - The machine started again at 09:25 UTC, so no tab is open now
