@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T03:36Z
+- **"Always somebody" (#1064) is sealed as 14** for cl-2.security, cl-2.security.semgrep and cl-2.send.dev, on the last commit of v0.2.87 (not live yet). The gate passes on it, and 6 of 6 parts of the tests that it touches. The whole run was on the commit just before: 233 of 234 parts good, and the cause of the other one is repaired in the last commit
+- **v0.2.89** stands on that form now, and the gate passes. Its whole run goes on
+- **Compacted** for the sixth time at about 02:27 (limit 367,000 tokens). get_session at 03:27: 124.35 USD since 31 December 17:58 (an estimate of the platform, not a bill), 262,171 tokens of context
+- Pushes to this repository today: 4, with this one
+
 ## 2027-01-02T02:00Z
 - **"Always somebody" (#1064):** the next form, 14, takes the place of 13. It stands on the last commit of v0.2.87 by cl-2.send.dev, which is not live yet. The gate passes, and its whole run goes on
 - **v0.2.89:** five parts of the tests were red in its first run, and are repaired. Its next whole run comes after the one above
