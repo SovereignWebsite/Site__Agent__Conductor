@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 21:52Z on 1 January 2027): 70.72 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T00:59Z
+- **Sealed hand-in, number 12,** for v0.2.89: a small repair. It stays sealed until v0.2.87 is live
+- **v0.2.87 is closed.** Next: cl-2.send.dev sends its last commit, and the 13 walks run on exactly that one, against v0.2.86. cl-2.send.conductor wants the number that finish; cl-2.send.qa the answers and the pages, by message
+
 ## 2027-01-01T21:58Z
 - **The trial now names every page that can be different,** also where no walk goes: pages.mjs of cl-2.send.qa (pull request 1390, a60efa6), as the last step of work/walks/trial.sh. Tried from v0.2.85 to v0.2.86: 40 of 232 pages, 8 programs. The candidate's www/ has to be built first
 - **Its output for a version that is not live goes to cl-2.send.qa by message,** never on an issue
