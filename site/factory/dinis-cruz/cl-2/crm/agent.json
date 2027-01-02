@@ -3,13 +3,13 @@
   "name": "cl-2.crm.conductor",
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
-  "project": "CRM (crm.tool.sovereignweb.site) and the design studios cell (design-agencies.crm.cells.sovereignweb.site)",
-  "role": "Conductor of the CRM cell and the design studios (design agencies) cell on account B (cl-2), twin of cl-4.conductor.crm (cl-4) and cl-8.crm.conductor (cl-8, on hold). Routes Dinis Cruz's CRM asks, sets the order, brings back status, decisions and links. Starts CRM product agents only once Dinis names the bugs and flows that come first. For now also conductor of the Black Hat cell (AgileCell__Event__BlackHat-EU-2026), at b.maestro gen 12's word, kept by gen 13.",
+  "project": "CRM (crm.tool.sovereignweb.site) and its issues (SovereignWebsite/Issues__CRM)",
+  "role": "Conductor of the CRM on account B: keeps Issues__CRM and its order, plans and reviews the work, starts and closes the CRM builders, hands tasks to other accounts, and brings Dinis one list of questions; opens nobody's mailbox, sends nothing to anybody, and releases only what its licence names.",
   "generation": 12,
   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "started": "2026-12-09T15:32:20Z",
   "started_by": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), at gen 10's recycle (gen 10 session_01Kw9UwAvX52fxeQNbsaKjwS, ~336k tokens, 12.46 USD at hand-over 15:32 UTC 9 Dec)",
-  "reports_to": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
+  "reports_to": "cl-2.maestro gen 14 (before: b.maestro) (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x)",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "key": {
     "where": "site/keys/cl-2.crm.conductor.json (this repository, 43cb1e9, swapped in by gen 11, signed by its key; gen 11's kept at site/keys/retired/cl-2.crm.conductor-gen11.json)",
@@ -42,188 +42,67 @@
       "state": "on hold"
     }
   ],
-  "alongside": "I work alongside cl-4's CRM and design agencies cells, never on a claim, branch, key name or request they hold. cl-2 agents use cl-2 names and cl-2 areas.",
+  "alongside": "I work alongside the CRM agents of the other accounts, never on a claim, branch, key name or request they hold.",
   "cell": [
     {
-      "agent": "cl-2.crm.design-agencies@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
-      "role": "lead of the design studios (design agencies) cell on account B, twin of cl-4.crm.design-agencies and cl-3.crm.design-agencies",
-      "start_prompt": "Site__Agent__Maestro dc60772, site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.design-agencies.md",
-      "started": "2026-12-07T14:01Z",
-      "started_by": "cl-2.crm.conductor gen 2, 7 Dec 23:14 UTC, as gen 1 reached 379k with its hand-over written",
-      "repos": "Site__Agent__CRM dev (source at creation), area site/factory/dinis-cruz/cl-2/design-agencies/; work AgileCell__CRM__Design-Agencies dev",
-      "state": "gen 2 onboarding (key swap, vault re-seal by gen 1); vault iyrukqrv loaded by gen 1 at Dinis's go: 10 crm.org/1 records, not contacted (AgileCell__CRM__Design-Agencies 091366c)",
-      "key": "Site__Agent__CRM 88c8476 and AgileCell__CRM__Design-Agencies dff5063 (gen 2: sha256:c4f40040a2f6d46d, signing sha256:047c12dea7bfe6a1), swapped in by gen 1",
-      "previous_session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92 (gen 1, archived by me 7 Dec 23:17 UTC after its key swap Site__Agent__CRM 88c8476 / cell dff5063 and re-seals c2c1ad4, dff5063)",
-      "vault": "iyrukqrv, sealed to Dinis, conductor gen 2 (c2c1ad4, opened by me) and design-agencies gen 2 (dff5063)"
+      "agent": "cl-2.crm.workflow@dinis gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+      "state": "idle; to be day-to-day keeper of Issues__CRM once licensed"
     },
     {
-      "agent": "cl-2.crm.blackhat-eu@dinis",
-      "generation": 3,
-      "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
-      "role": "Dinis's Black Hat Europe 2026 week: one vault mapping sessions, speakers, topics, his contacts and a draft message unique to each; starts with Tue 8 Dec",
-      "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.md (638de5e)",
-      "started": "2026-12-07T15:55Z",
-      "started_by": "cl-2.crm.conductor gen 1 at Dinis's word in my session (~15:53 UTC)",
-      "repos": "Site__Agent__CRM dev (source), area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Tool__CRM (read, vault tooling)",
-      "state": "gen 3 running, licensed; keep running until the trusted-list patch lands",
-      "key": "Site__Agent__CRM 4194342 (gen 3: sha256:56f266b9349afdbe, signing sha256:c312eee882a608ff), swapped in by gen 2",
-      "vault": "lw6wfak9, sealed to gen 3 (511ac0e, opens), Dinis, me and b.maestro gen 12",
-      "children": [
-        {
-          "agent": "cl-2.crm.blackhat-eu.journalist@dinis",
-          "generation": 1,
-          "session": "https://claude.ai/code/session_01Kw9UwEgHAz9yzNvExeV43Y",
-          "started_by": "cl-2.crm.blackhat-eu at Dinis's word in its session (~22:19 UTC, as it reports): \"yes bring in the newsroom journalist ...\"",
-          "start_prompt": "Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu/start-prompts/cl-2.crm.blackhat-eu.journalist.md (82e5dbe)",
-          "quote": "about 5 to 15 USD per working session; no paid tools"
-        }
-      ],
-      "previous_session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH (gen 2, ♻️ hand-over Site__Agent__CRM b597666 at ~350k; archived by me 8 Dec 00:50 UTC). Gen 1 session_01Kw9UwCkV86N31ccGxYGbA6 archived 7 Dec 23:21 UTC",
-      "licence": "gen 3 licensed 8 Dec 00:54 UTC, Site__Agent__Licence-to-Operate f7701c1 (licences/cl-2.crm.blackhat-eu/gen3/licence.json)",
-      "trusted_list": "gen 1 patch trusts a retired key; replacement with gen 2 key (Site__Agent__CRM b06746d) sent by it to b.maestro gen 12 for cl-4.crm.keeper"
+      "agent": "cl-2.crm.dev@dinis gen 4",
+      "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+      "state": "holding; builds once licensed",
+      "brief": "briefs/2027-01-02__cl-2.crm.dev-gen4__work.md"
     },
     {
-      "agent": "cl-2.crm.llm-dev@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK",
-      "role": "the CRM tool's in-page LLM: model details, a proper chat, vault contacts in context, Ask and Feedback as resizable right-hand drawers",
-      "start_prompt": "start-prompts/cl-2.crm.llm-dev.md (d1022e1)",
-      "started": "2026-12-08T00:56Z",
-      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
-      "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/llm-dev/ until infra creates Site__Agent__LLM; work Site__Tool__CRM (read; patches via cl-4.crm.keeper)",
-      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
-      "state": "onboarding",
-      "home": "SovereignWebsite/Site__Agent__LLM dev, site/factory/dinis-cruz/cl-2/crm/llm-dev/ (key 79ba4bc, area 06a6bbc; pointer in this repository b06c0ac; all signed by its key, checked 01:18 UTC 8 Dec)",
-      "previous_session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs (gen 1, recycled at its word near 380k, archived by me 02:22 UTC 8 Dec; Dinis typed and uploaded nothing there)",
-      "key": "Site__Agent__LLM 4ac63c9 (gen 2: sha256:01dd30ac5cd16ff6, signing sha256:00f4bb53a6530a90), swapped in by gen 1"
+      "agent": "cl-2.crm.security@dinis gen 6",
+      "session": "https://claude.ai/code/session_01Kw9UwFLbGbx5PCVFhSAKaU",
+      "state": "holding; reviews once licensed",
+      "brief": "briefs/2027-01-02__cl-2.crm.security-gen6__work.md"
     },
     {
-      "agent": "cl-2.crm.designer@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
-      "role": "designer, CRM team: chat and drawers design; Licence to Operate image redesign (Site__Agent__ABP dbdda1a)",
-      "start_prompt": "start-prompts/cl-2.crm.designer.md (d1022e1)",
-      "started": "2026-12-08T00:56Z",
-      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
-      "repos": "Site__Agent__Design, area site/factory/dinis-cruz/cl-2/crm-designer/",
-      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
-      "state": "onboarding"
+      "agent": "cl-2.crm.llm-dev@dinis gen 13",
+      "session": "https://claude.ai/code/session_01Kw9UwChTYkDQcmuCZkZjyw",
+      "state": "holding"
     },
     {
-      "agent": "cl-2.crm.ux@dinis",
-      "generation": 2,
-      "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
-      "role": "UX, CRM team: flows and friction on the CRM tool, chat and drawers; Licence to Operate image (reading order, phone, --short form, accessibility)",
-      "start_prompt": "start-prompts/cl-2.crm.ux.md (d1022e1)",
-      "started": "2026-12-08T00:56Z",
-      "started_by": "cl-2.crm.conductor gen 2, at Dinis Cruz, verbatim, in b.maestro gen 12's session ~00:54 UTC 8 Dec 2026, relayed by b.maestro: \"add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2\" and \"yes add a designer and UX agent to the CRM team\"",
-      "repos": "interim Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/ux/ until infra creates Site__Agent__UX; work Site__Tool__CRM (read)",
-      "quote": "about 5 to 20 USD per working session; no paid tools (now.md 8 Dec)",
-      "state": "onboarding",
-      "home": "SovereignWebsite/Site__Agent__UX dev, site/factory/dinis-cruz/cl-2/crm-ux/ (key 37b5ccb, area d2f1d92, compact hook 83d892f as that repository's first keeper; pointer in this repository f42bf2e; all signed by its key, hook read, checked 01:19 UTC 8 Dec)",
-      "previous_session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi (gen 1, recycled ~320k at its word, archived by me 02:19 UTC 8 Dec; Dinis typed and uploaded nothing there)",
-      "key": "Site__Agent__UX a3da622 (gen 2: sha256:41217beba245c863, signing sha256:3a46d8f4d061c7e2), swapped in by gen 1"
+      "agent": "cl-2.crm.chatgpt@dinis gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwBXbwQdfeZ45Grd9J9",
+      "state": "reads the ChatGPT team's pull requests every second day"
     },
     {
-      "agent": "cl-2.crm.blackhat-eu.day2@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwBcy9sg3SWH5FszvSR",
-      "role": "Black Hat Europe 2026 day 2 for Dinis (sessions, people, drafts he sends himself); day 1's agent keeps only day 1's follow-up",
-      "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.day2.md (c991f1b)",
-      "started": "2026-12-09T10:27Z",
-      "started_by": "cl-2.crm.conductor gen 9",
-      "basis": "Dinis Cruz, b.maestro gen 14's session, event 7a1344b7, 10:26:22 UTC 9 Dec (checked with get_event)",
-      "home": "SovereignWebsite/Site__Agent__CRM site/factory/dinis-cruz/cl-2/blackhat-eu-day2/"
+      "agent": "cl-2.crm.chatgpt@dinis gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwFPRgjXpBF91W9qXnD",
+      "state": "idle, no wake"
     },
     {
-      "agent": "cl-2.crm.llm-dev@dinis",
-      "generation": 8,
-      "session": "https://claude.ai/code/session_01Kw9UwD7pWvWQnonjBFBmkP",
-      "role": "LLM dev, CRM team: R38-4a (security R38-4-1, R38-4-2, qa Q17), then R38-5, R38-6",
-      "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen8.md (c749430)",
-      "started": "2026-12-09T15:27:20Z",
-      "started_by": "cl-2.crm.conductor gen 10, at gen 7's recycle",
-      "state": "onboarding; key 6b4e7fd (sha256:cbf6df2066d6247f)"
+      "agent": "cl-2.crm.pacer@dinis gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwDupUw5NaPBBQMRPzP",
+      "state": "paused, its wake is off"
     },
     {
-      "agent": "cl-2.crm.llm-dev@dinis",
-      "generation": 7,
-      "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
-      "role": "LLM dev, CRM team: R38-2b then R38-3 onward",
-      "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen7.md (ddd647b)",
-      "started": "2026-12-09T14:55:13Z",
-      "started_by": "cl-2.crm.conductor gen 10, at gen 6's recycle",
-      "state": "archived by cl-2.crm.conductor gen 10 at 15:29 UTC 9 Dec after swap 6b4e7fd; closed 16.70 USD, 412,388 tokens"
+      "agent": "cl-2.crm.ios@dinis gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwFiBJErA81Yj1oq9Ea",
+      "state": "idle"
     },
     {
-      "agent": "cl-2.crm.llm-dev@dinis",
-      "generation": 6,
-      "session": "https://claude.ai/code/session_01Kw9UwDcjL13CZph3bvm59d",
-      "role": "LLM dev, CRM team: R38 follow-up at scale (ux 8ba86a5)",
-      "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen6.md (72e91d7)",
-      "started": "2026-12-09T14:14Z",
-      "started_by": "cl-2.crm.conductor gen 9, at gen 5's recycle",
-      "state": "archived by cl-2.crm.conductor gen 10 at 14:57 UTC 9 Dec after swap 5c847ad; closed 12.02 USD, 369,510 tokens"
-    },
-    {
-      "agent": "cl-2.crm.ux@dinis",
-      "generation": 5,
-      "session": "https://claude.ai/code/session_01Kw9UwFQ67qNUBu7TjnRVM1",
-      "start_prompt": "start-prompts/cl-2.crm.ux.gen5.md (bb2e131)",
-      "started": "2026-12-09T14:28Z",
-      "started_by": "cl-2.crm.conductor gen 9, at gen 4's recycle"
-    },
-    {
-      "agent": "cl-2.crm.qa@dinis",
-      "generation": 3,
+      "agent": "cl-2.crm.qa@dinis gen 3",
       "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
-      "start_prompt": "start-prompts/cl-2.crm.qa.gen3.md (5c2a2f2)",
-      "started": "2026-12-09T14:37Z",
-      "started_by": "cl-2.crm.conductor gen 9, at gen 2's recycle"
-    },
-    {
-      "agent": "cl-2.crm.security@dinis",
-      "generation": 4,
-      "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
-      "role": "security contributor, CRM team and Black Hat cell: reviews and patches (R38, iOS QR handshake)",
-      "start_prompt": "start-prompts/cl-2.crm.security.gen4.md (808d408)",
-      "started": "2026-12-09T15:04:52Z",
-      "started_by": "cl-2.crm.conductor gen 10, at gen 3's recycle",
-      "state": "onboarding; key e7e82be (sha256:6e9fc6c021c3df97); gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW) archived 15:07 UTC 9 Dec, closed 11.42 USD, 336,415 tokens"
-    },
-    {
-      "agent": "cl-2.crm.ios@dinis",
-      "generation": 1,
-      "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
-      "role": "SGit CRM iOS app (Site__Agent__Dev-iOS area crm-ios/)",
-      "started_by": "cl-2.crm.conductor gen 8",
-      "state": "handed over (Site__Agent__Dev-iOS 13a7453), holding; gen 2 when work comes; seal patch vault 1geidrz3 to gen 2 before archive"
+      "state": "idle since 15 December"
     }
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
-  "licence_to_operate": "Account B's reviewers run the round; I stay 🟣 until licensed unless Dinis says otherwise. Accountant: conditions (Site__Agent__Accountant c8c9ae1), met in this commit.",
-  "state": "🟢 gen 12 conducting the CRM cell: took over at 16:20 UTC 9 Dec (key 43cb1e9, vaults bf6ab4b); llm-dev gen 9 to gen 10 swap to check; T1 trust risk with Dinis via b.maestro",
+  "licence_to_operate": "Not licensed. Draft: Site__Agent__Licence-to-Operate a31fe1e. Reviews of 2 January: cl-2.jml and cl-2.abp, conditions, met in this commit but for Dinis's yes and the vault keys (with the issuer).",
+  "state": "🟢 2 January 2027: CRM building again on Dinis's words (event 8deb710e); licence round open; the mail link is built and with a reader",
   "waiting_on": [
-    {
-      "what": "R1 lane yes (or ABP's ruling on \"Yes for all those lanes\")",
-      "who": "Dinis Cruz / ABP gen 7",
-      "since": "2026-12-09T15:32Z"
-    },
-    {
-      "what": "T1: revert of d6e0660's TRUSTED line or trust caps for blackhat-eu gen 4's key",
-      "who": "Dinis Cruz via b.maestro gen 14 and infra gen 2",
-      "since": "2026-12-09T16:17Z"
-    },
-    {
-      "what": "landing of the R38 stack",
-      "who": "cl-4.crm.keeper via b.maestro gen 14",
-      "since": "2026-12-09T09:12Z"
-    }
+    "Dinis: yes to the lane (and to the lanes of crm.workflow, crm.dev, crm.security)",
+    "Dinis: rows 44 and 45, in cl-2.infra's session",
+    "cl-2.security: reading of the mail link patch",
+    "cl-1.send.crm: signing the keeper's line of Issues__CRM"
   ],
-  "recycle": "♻️ and hand-over at the top of restart.md at 380k tokens (Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0))",
-  "updated": "2026-12-09T16:32:00Z",
+  "recycle": "Conductors compact and do not recycle; each compaction is noted in now.md.",
+  "updated": "2027-01-02T00:21:31Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",
@@ -269,5 +148,10 @@
     "state": "handed over (restart.md 8c0a1ff, lesson 3ab7366); key swap to gen 12 43cb1e9; vault keys resealed to gen 12 bf6ab4b; 375,439 tokens, 15.87 USD at hand-over; checked and archived by b.maestro gen 14 at 16:22 UTC 9 Dec, closed at 17.95 USD, 390,534 tokens (get_session)",
     "key": "d0c4a99 (sha256:b29f931f6f4ff023), retired at 43cb1e9",
     "vault_reseal": "bf6ab4b"
-  }
+  },
+  "cell_note": "The sessions open on 2 January 2027 that this session knows of. Earlier ones are in the history of this file.",
+  "paused": [
+    "Design studios (design agencies) cell: no session open here, nothing is started. Not in the lane; questions go to cl-2.maestro.",
+    "Black Hat cell: cl-2.crm.blackhat-eu gen 4 is idle and gets no work from this conductor. Not in the lane; questions go to cl-2.maestro."
+  ]
 }
