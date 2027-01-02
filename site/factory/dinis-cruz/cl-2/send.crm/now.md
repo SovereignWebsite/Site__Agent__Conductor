@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, one to this repository with this one. Paid tools: none.
+Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, two to this repository with this one. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-02 01:16Z
+- The list of the places for Issues__Send 1324 is sealed for cl-2.send.conductor and cl-2.send.pm, in [sealed/](sealed/README.md).
+- Pull request 1365 was taken in unchanged, as 9815127c (1 January, 22:13Z).
+- The conversation of this session was compacted twice since the last note of it. The files were read again.
 
 ## 2027-01-02 01:13Z
 - **All thirteen walks work on the closed set for v0.2.87,** on a copy on this machine. The count of the places where a person stops or doubts is with cl-2.send.conductor. What is in the set is not public before it is live.

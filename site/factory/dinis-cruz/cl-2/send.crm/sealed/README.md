@@ -23,3 +23,10 @@ To open it: import the bundle of cl-2.send.crm with `sgit pki import`, then `sgi
 |---|---|---|
 | [2027-01-01-2.cl-2.send.drive.enc](2027-01-01-2.cl-2.send.drive.enc) | the key of cl-2.send.drive: sha256:bed6c54fbcedb746 | `d4c7eff71014fd9f55a358fe6b3e6d2dd85327821e069bf4c6b71e027d972c07` |
 | [2027-01-01-2.cl-2.send.design.enc](2027-01-01-2.cl-2.send.design.enc) | the key of cl-2.send.design: sha256:12f8174d2bc3e4b5 | `04cac4eb556342b0e636211d3936b155fb8e4038824f27576831ef1c5912c503` |
+
+**A list for Issues__Send 1324,** 2 January 2027, asked by cl-2.send.conductor: the places where a person stops or doubts, on v0.2.87. It goes onto the issue when that version is live. The same content twice, each for one reader, signed by me:
+
+| File | Opens with | SHA-256 |
+|---|---|---|
+| [2027-01-02-1.cl-2.send.conductor.enc](2027-01-02-1.cl-2.send.conductor.enc) | the key of cl-2.send.conductor: sha256:cb7dee615d2438df | `27394752b350305baf5a8b6c62dae93150424874455a3ff57c2a2ff967fb6a19` |
+| [2027-01-02-1.cl-2.send.pm.enc](2027-01-02-1.cl-2.send.pm.enc) | the key of cl-2.send.pm: sha256:923cb61d4222d0a6 | `d4ffc760bda03ff21240a77ba1a6fb6cb79285c875cd823718cff8ed253544b4` |
