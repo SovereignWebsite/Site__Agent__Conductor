@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 00:44Z
+- #1382 walkable: synthetic's 19 steps (c7ce2a2) checked: all hold; one claim of its message (job 5 canvas unnamed) does not hold. In walkable.md with 4 more shots.
+
 ## 2027-01-02 00:40Z
 - #1382 walkable page (designer, c27d5758): presses counted in send-1382/walkable.md: jobs 1, 3, 5, 7, 8, 9 take 2, 4, 2, 2, 4, 4 presses in English, the same as the designer's table, at 390 and 1280, mouse and keyboard; Portuguese one more (the page ignores the browser language). No request leaves the page, nothing in storage; axe 0 on 96 screens. Synthetic's stops on it: none yet.
 
