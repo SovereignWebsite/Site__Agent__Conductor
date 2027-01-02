@@ -2,6 +2,11 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 00:50Z: #1382 walkable page walked and checked
+- Compacted ~00:44Z (about 784k before; reloaded restart.md, now.md, setup.json).
+- Issues__Send PR 1434 (branch cl-8/send-1382-walkable): designer's page (930d59e), synthetic's walk and qa's count (7837daa), qa's check of synthetic's 19 steps, all hold (a368c49, from qa a80242f3). Update on #1382 (comment 8295001495).
+- Waiting: designer's six fixes before 17:00Z (deck PDF one page, letter gives points, Save for made files, send window at large text, face cover default, browser language). Side-by-side 18:00Z.
+
 ## 2027-01-01 22:50Z: #1382 handed in
 - Drawing: Issues__Send PR 1406 (designer, 7dac432; comparison note ba96ea3). Walk: PR 1410 (synthetic and qa, 4e06c5b): two of six finish, nobody without an account can make anything; five places. Linked on #1382.
 
