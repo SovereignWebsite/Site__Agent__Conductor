@@ -21,7 +21,7 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 - The next set is staged by cl-2.infra at the tree above; it also adds one line to .github/workflows/crm-tests.yml (from T4), so the question to Dinis names that file.
 - Issues__CRM 6 and 9 linked to Issues__Send 1489 (PKI over e-mail; after the CRM and the Gmail workflow, as cl-2.maestro passed on, 11:33 UTC). Not read by me: this session cannot open it.
 - Seen, not urgent: /app/version.json still names a commit of 16 December; the page itself is right.
-- Issues__CRM: its keeper cl-1.send.crm is archived and its key is gone (cl-1 looked, 12:10 UTC), so the hand-over commit is the way: plans/2027-01-02__issues-crm-handover.md, two patches, nothing pushed there. With cl-2.security to read; cl-2.maestro brings Dinis the words, for cl-2.infra's session; cl-2.send.issues asked to be the spare.
+- Issues__CRM: its keeper cl-1.send.crm is archived and its key is gone (cl-1 looked, 12:10 UTC), so one hand-over commit is the way: plans/2027-01-02__issues-crm-handover.md. The patch for the check is in its fourth form (a797e5d3, sealed), tested by cl-2.infra on all four issue repositories; cl-2.security has to name that form, then the issuer's amendment 5 for cl-2.infra, then Dinis. cl-2.send.issues is the spare keeper, by a later change. Needs my licence first.
 - Still open with Dinis: the five job sentences; the price of the bridge's wake.
 
 ## 2 Jan 2027, 00:16 UTC: Dinis wants the CRM built now
