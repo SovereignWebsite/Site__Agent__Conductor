@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **08:18 UTC, 2 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer; three-hourly question open.
+
 - **07:18 UTC, 2 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer; three-hourly question open.
 
 - **06:18 UTC, 2 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer; three-hourly question open.
