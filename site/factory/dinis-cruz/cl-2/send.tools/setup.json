@@ -17,14 +17,14 @@
     "seen": "read at the source by this session with get_event, 31 December 2026. The attached list names tools among those still to create"
   },
   "lane": "Small tools with one job, such as the Video Recorder",
-  "lane_note": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; the pages under /tools/ as patches; the guide for APIs and modules (#1067). Not: design, Google Drive, the picture skill, releases.",
+  "lane_note": "The small tools of SGit Send, each with versions that never change: the Video Recorder, the Narrated Review, the picture tools, the home of the tools; trial pages in Issues__Send; the guide for APIs and modules (#1067). Not: the pages of Send itself (ruling of cl-2.licence-to-operate, 2 January 2027), design, Google Drive, the picture skill, releases.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "reports_to": ["cl-2.send.conductor@dinis (send_message)"],
   "home_repository": { "repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "area": "site/factory/dinis-cruz/cl-2/send.tools/", "access": "push (session source)", "key_commit": "34135aa" },
   "working_repositories": [
     { "repo": "SovereignWebsite/Issues__Send", "access": "attached with push; own branch and pull request, and comments, until its key stands in rules/roles.json" },
     { "repo": "SovereignWebsite/Site__Tool, and Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review", "access": "read (public clones), not attached", "push_needed": "yes: licensed for own branches; dev only under the release rule. Only Site__Tool__Video-Recorder is attached with push, since 31 December 2026, 20:07Z" },
-    { "repo": "SGit-AI/SGit-AI__Website__Send", "access": "none yet; patches go to the one who leads the release" }
+    { "repo": "SGit-AI/SGit-AI__Website__Send", "access": "none; no patches either (ruling of 2 January 2027)" }
   ],
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
   "credentials": "Used: GitHub, by the session's git and gh, and the session tools. Nothing else that is present is used without the yes of Dinis here; none is named in a file.",
