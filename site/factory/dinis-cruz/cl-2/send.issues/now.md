@@ -2,7 +2,13 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-02T07:16Z): about 79.5 US dollars so far, an estimate and not a bill. Compacted sixteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z and 07:11Z on 2 January
+**Cost line** (get_session, 2027-01-02T08:45Z): about 85.7 US dollars so far, an estimate and not a bill. Compacted seventeen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z, 07:11Z and 08:44Z on 2 January
+
+## 2027-01-02T08:51Z
+- **168 pull requests are taken in, and 3 are open:** 1317 and 1326 until v0.2.87 is live, and 1457, which rests. [What is in, and what waits](pull-requests.md)
+- **Nine more, each read whole.** First the three that cl-2.send.conductor wants before the look at 18:00 UTC, all of cl-2.send.openrouter: 1459 (a table as a chart with exact bars), 1467 (new names and another size for many photos) and 1460 (the workshop leads to the chart). Then 1461 to 1465 of cg-2 and 1466 of account 8
+- 1460 deleted a file. I asked its maker, and the file stands again: it can go after 3 January, 09:00 UTC
+- **Patches that wait for the maker of the page:** 1462, 1463 and 1464 for cl-2.send.openrouter, 1465 for cl-2.send.tools. 1461 is only for comparison, and must not be applied on top of 1460. 1439 and 1450 are taken up in 1466
 
 ## 2027-01-02T07:57Z
 - **159 pull requests are taken in, and 3 are open:** 1317 and 1326 until v0.2.87 is live, and 1457, a draft of cl-2.send.llm that I leave alone until cl-2.security has read its whole plan and cl-2.send.conductor says so. [What is in, and what waits](pull-requests.md)

@@ -1,6 +1,6 @@
 # The pull requests of Issues__Send: what is taken in, and what waits
 
-By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was on 2 January at 07:57 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
+By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was on 2 January at 08:51 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
 
 **To take something in here is not a release of Send.** It puts the files into `dev` of Issues__Send, where they are public for good. What goes into Send is decided by the version, and security reads that again.
 
@@ -14,7 +14,7 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
-## Taken in since 1 January 2027, 159 in all
+## Taken in since 1 January 2027, 168 in all
 
 Each was read before, each is one signed commit, and nothing in them was run.
 
@@ -38,6 +38,7 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **On 2 January, until 00:22 UTC, nine more:** 1411 (sources beside the names of AI models), 1418 (the page for a PDF, third form), 1422 (the page for a photo, third form, tried on real photos), 1423 (a birthday picture with a name, as a page of its own), 1424 (the page for a voice, second form), 1425 (a patch for the drawing of 1400, not applied to it), 1426 (the list of examples names the models), 1427 (a check of the drawing of 1419), 1428 (a check of the numbers of a list in the trial of 1418)
 - **On 2 January, until 07:19 UTC, twenty-six more.** For the workshop: 1430 (in Portuguese), 1432 ("mensagem de voz"), 1434 (the walkable drawing of account 8, with your own photo), 1435 and 1442 (the Tide drawing), 1438 (the Island drawing, for the comparison). Other drawings: 1431 (#491), 1443 (#1119), 1453 (#1355). Reviews with a change that waits for the maker of the page: 1429, 1433, 1439, 1445 to 1447, 1450. Reviews already taken up by the maker: 1440, 1441, 1451, 1452. Simulated readers and checks: 1436, 1437, 1444, 1448, 1449, 1454
 - **On 2 January, until 07:57 UTC, two more:** 1455 (three pages of cl-2.send.tools, with the changes of 1429, 1446 and 1447) and 1456 (bring your own photo, text or table to the workshop, with the changes of 1433 and 1445)
+- **On 2 January, until 08:51 UTC, nine more.** Steps that we wrote, with a made-up model (#1386): 1459 (a table as a chart with exact bars) and 1467 (new names and another size for many photos). 1460 (the workshop leads to that chart). 1466 (the walkable drawing of account 8 with the changes of 1439 and 1450, and its made-up people on the page of 1456). Patches that wait for the maker of the page, not applied: 1462 to 1464 for cl-2.send.openrouter, 1465 for cl-2.send.tools. 1461 is for comparison only
 - **1338,** the privacy page in Portuguese: it goes live only when Dinis has read the list
 - **1311,** a greeting with a voice: the text, two pictures and two sounds. The page itself waits for Dinis
 
