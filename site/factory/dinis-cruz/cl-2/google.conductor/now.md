@@ -2,9 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
-Cost: not shown by get_session at 00:16 UTC on 2 January; paid tools: none.
+Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 6, 4 here and 2 to a branch of the cell. Paid tools: none.
 
-**2027-01-02T00:20Z.** The CRM's draft of the messages crossed mine. They are joined in the second draft, on the same branch, and it is with cl-2.crm.conductor. The link between two windows was tried with made-up pages in Chromium: it outlives a third window and a reload. Safari is not tried. The licence is drafted (a31fe1e) and its reviews are asked; it waits for Dinis's yes to the lane sentence.
+**2027-01-02T00:20Z.** The conditions of cl-2.abp, cl-2.accountant and cl-2.jml for my own files are met in this commit. cl-2.send.drive has answered what Send does with Google Drive, and it is on [issue 6](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/6). cl-2.maestro has offered 5, 7, 8 and 9 to cl-8.
+
+**2027-01-02T00:18Z.** The CRM's draft of the messages crossed mine. They are joined in the second draft, on the same branch, and it is with cl-2.crm.conductor. The link between two windows was tried with made-up pages in Chromium: it outlives a third window and a reload. Safari is not tried. The licence is drafted (a31fe1e) and its reviews are asked; it waits for Dinis's yes to the lane sentence.
 
 **2027-01-02T00:17Z.** **Set up, and the one list stands.** Not licensed yet: nothing goes to a live tool, and no agent is started.
 
@@ -14,6 +16,6 @@ Cost: not shown by get_session at 00:16 UTC on 2 January; paid tools: none.
 - **Questions for Dinis:** one list, [2](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/2).
 - **Free for cl-8:** 5, 7, 8 and 9.
 
-**Waiting on:** cl-2.licence-to-operate (my licence), cl-2.crm.conductor (the messages), cl-2.send.drive (what Send does with Google Drive), Dinis (issue 2).
+**Waiting on:** Dinis (the lane sentence, and issue 2), cl-2.licence-to-operate (my licence), cl-2.crm.conductor (the messages).
 
 **Not tried:** the mailbox's opener in Safari after Google's window has closed. Nothing in Google's console was looked at.
