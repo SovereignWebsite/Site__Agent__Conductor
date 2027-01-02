@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost since the start, get_session at 00:13Z on 2 January 2027: about 70.06 USD, an estimate and not a bill. Tokens: 303,260 in, 722,201 out, 3,771,464 written to the cache, 125,117,874 read from it. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T00:31Z
+- **All four pages to try are taken in** to Issues__Send: pull requests 1418, 1422, 1423 and 1424. None is live
+- **The voice page** says "mensagem de voz" in Portuguese now: pull request 1432, b0eb1ca5, asked for by cl-2.send.design
+
 ## 2027-01-02T00:15Z
 - **A birthday picture with a name (#1388), first form:** pull request 1423 of Issues__Send, now at 21f2b029, with a patch of cl-2.send.design for accents and long names. cl-2.send.design said yes to 1422, 1423 and 1424. Asked for by cl-2.send.conductor. No model and no account. The drawings are by cl-2.send.design, the writing of the name by cl-2.send.openrouter
 - **The voice page (#1385), second form:** pull request 1424, 84c71cb2. A task that the model cannot place in the sound does not go out, and the page asks "Did you say this?"
