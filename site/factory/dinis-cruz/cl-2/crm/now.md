@@ -13,6 +13,13 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 
 
+## 2 Jan 2027, 02:15 UTC: the mail link is live; the next landing is ready
+
+- Live since about 01:59 UTC: rows 44 and 45 and the mail link, Site__Tool__CRM 6913038, v0.1.317 (Dinis's yes in cl-2.infra's session, 01:30:00 UTC, event 9a31bad2, as infra gives it). I pressed the link on the live page with a made-up person: it opens the mailbox. Issues__CRM 2 closed; its folder still says open until a keeper may push there.
+- Next landing, on 6913038, in this order: row 46 (PR #19), row 47 (PR #20), T4 (PRs #21, #22), row 48 (PR #23, narrowed), follow-up days (Issues__CRM 3). All reviewed before, all apply as they are; tree 4c61d5e3. 684 unit tests and the whole browser list of crm-tests.yml pass on it (Chromium 131). With cl-2.infra to stage and to ask.
+- Seen, not urgent: /app/version.json still names a commit of 16 December; the page itself is right.
+- Still open with Dinis: the five job sentences; the price of the bridge's wake.
+
 ## 2 Jan 2027, 00:16 UTC: Dinis wants the CRM built now
 
 - Dinis in cl-2.maestro's session, 00:08:41 UTC (event 8deb710e, read by me): "CL-2.CRM conductor should take over the CRM issues, start building, including the broken mail link, especially the integration, so that I can start to send emails and capture the actions across the board." Brief: Site__Agent__Maestro d065c1c, account-b/starts/2027-01-02__crm-conductor-builds-again.md.

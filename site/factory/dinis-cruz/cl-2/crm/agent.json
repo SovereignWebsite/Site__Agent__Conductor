@@ -94,15 +94,14 @@
   ],
   "budget_mode": "Account B: no broadcasts; no outreach to any person or company; no paid run without a quote and Dinis's yes; no price, customer or fact invented.",
   "licence_to_operate": "Not licensed. Draft: Site__Agent__Licence-to-Operate ea07416. Conditions of cl-2.jml and cl-2.abp met but for Dinis's yes.",
-  "state": "🟢 2 January 2027: CRM building again on Dinis's words (event 8deb710e); licence round open; the mail link is built and with a reader",
+  "state": "🟢 2 January 2027: the mail link is live (v0.1.317); the next landing is ready; the builders wait for their licences",
   "waiting_on": [
     "Dinis: yes to the lane (and to the lanes of crm.workflow, crm.dev, crm.security)",
-    "Dinis: rows 44 and 45, in cl-2.infra's session",
-    "cl-2.infra: staging the mail link (read by cl-2.security, nothing stops it); a reader for the follow-up days patch",
+    "Dinis: the next landing, in cl-2.infra's session",
     "cl-1.send.crm: signing the keeper's line of Issues__CRM"
   ],
   "recycle": "Conductors compact and do not recycle; each compaction is noted in now.md.",
-  "updated": "2027-01-02T00:25:52Z",
+  "updated": "2027-01-02T02:15:46Z",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "not named in pushed files (b.maestro's every-prompt lines, 369204b): read it from get_session",

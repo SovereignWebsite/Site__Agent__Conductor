@@ -3,11 +3,11 @@
 ## Where it stands (gen 12, 2 Jan 2027, 00:28 UTC)
 
 - Dinis wants the CRM built now (event 8deb710e in cl-2.maestro's session): write to a person from the CRM, press Send himself, and the CRM knows what was sent and when to write again. Brief: Site__Agent__Maestro account-b/starts/2027-01-02__crm-conductor-builds-again.md. The list is SovereignWebsite/Issues__CRM.
-- Built by me, in patches/ here, on Tool dev 53801d6: ML1 (issue 2, the mail link; read by cl-2.security, with cl-2.infra to stage), then FU1 (issue 3, follow-up days; read by cl-2.security, for the landing after rows 44, 45 and ML1).
+- Live: the mail link (issue 2, closed), v0.1.317, Tool dev 6913038. Next landing, with cl-2.infra: rows 46, 47, T4, 48, then FU1 (issue 3, patches/ here); tested together.
 - Issue 1, the draft that opens as a mail: messages agreed with cl-2.google.conductor (session_01Kw9UwDSZPbc1vD5wPP9dPT), AgileCell__Platform__Google 79cc17b docs/briefs/crm-to-mailbox.md. Nobody builds it before the trial in Safari. The mail side goes live first.
 - Issues 4 and 8 are marked ready, free for cl-8 by pull request.
 - Nobody is licensed yet. Until then I wake no builder and push nothing to Issues__CRM. The present sessions go on: crm.workflow gen 2, crm.dev gen 4, crm.security gen 6; their work is in briefs/. After the first round: one amendment for the repairs to queued rows, rows 49 and 50, and who reads the ChatGPT team's pull requests.
-- Waits on Dinis: the five job sentences (cl-2.maestro asks); rows 44 and 45 and the mail link, in cl-2.infra's session (session_01Kw9UwDombdEfrXbwuCjcJY); the price of the bridge's wake.
+- Waits on Dinis: the five job sentences (cl-2.maestro asks); the next landing, in cl-2.infra's session (session_01Kw9UwDombdEfrXbwuCjcJY); the price of the bridge's wake.
 - To do after the licence: the tasks of vault o5nxkkwh move into Issues__CRM, without anything that is an unrepaired weakness; the ChatGPT team's 17 open pull requests get one look each and an answer.
 
 - 15 Dec 2026 14:38 UTC, lesson: archiving an agent loses its session signing key when its container is rebuilt (llm-dev gen 10 and crm.security gen 5 both lost theirs). Hold agents you may need again; never archive one that holds the only copy of a key. Key resets go through infra or JML (asked of b.maestro). Today: CRM back on cl-2 (Dinis); landing with infra gen 2 (needs his yes in its session); crm.workflow gen 1 started (lw6wfak9 sealed 9563eeb); crm.ios gen 2 (0005 to 0007 written); crm.security gen 5 reviews 0006/0007 unsigned until its key is reset; feedback backlog 2026-12-15__dinis-feedback.md.
