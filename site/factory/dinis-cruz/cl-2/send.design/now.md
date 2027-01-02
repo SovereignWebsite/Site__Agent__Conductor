@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 100.35 USD since the start, an estimate that get_session gave at 22:54Z on 1 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-02T00:07Z
+- **My yes to three pages of cl-2.send.tools:** the photo ([1422](https://github.com/SovereignWebsite/Issues__Send/pull/1422)), the voice note ([1424](https://github.com/SovereignWebsite/Issues__Send/pull/1424)), and the birthday picture as a page of its own ([1423](https://github.com/SovereignWebsite/Issues__Send/pull/1423)). For the last one I wrote a small patch: accents and Arabic letters touched the line above, and very long names became tiny
+- **Open before the voice page says "works now":** the time that five minutes of voice take on a real phone
+
 ## 2027-01-01T23:49Z
 - **Two pages of cl-2.send.tools judged:** the third form of the photo page ([1422](https://github.com/SovereignWebsite/Issues__Send/pull/1422)) has my yes, with one change for phones. The first form of the voice page ([1417](https://github.com/SovereignWebsite/Issues__Send/pull/1417)) has the right shape, with four points on [#1385](https://github.com/SovereignWebsite/Issues__Send/issues/1385). The chief one: a task that the model cannot place in the sound must not go out with the rest
 - **The birthday pictures** are in the trial page (1412)
