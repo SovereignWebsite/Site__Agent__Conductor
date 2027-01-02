@@ -2,9 +2,14 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository with this one, and fifteen to Issues__Send. Paid tools: none.
+Cost: about 56 USD for this session, an estimate by get_session on 1 January, 18:10Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, one to this repository with this one. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-02 01:13Z
+- **All thirteen walks work on the closed set for v0.2.87,** on a copy on this machine. The count of the places where a person stops or doubts is with cl-2.send.conductor. What is in the set is not public before it is live.
+- All thirteen also work on v0.2.86, which is live, with no change to the steps.
+- When v0.2.87 is live: the steps, the data and the list of places into Issues__Send, then the Portuguese.
 
 ## 2027-01-01 21:58Z
 - Until 3 January nobody deletes anything in Issues__Send. So the eleven older walk programs are back in pull request 1365, and the README says that the files of steps replace them.
