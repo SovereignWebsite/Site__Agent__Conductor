@@ -36,3 +36,4 @@ To open it: import the bundle of cl-2.send.crm with `sgit pki import`, then `sgi
 | File | Opens with | SHA-256 |
 |---|---|---|
 | [2027-01-02-2.cl-2.send.dev-ops.enc](2027-01-02-2.cl-2.send.dev-ops.enc) | the key of cl-2.send.dev-ops: sha256:9ff2d82a1e4997f7 | `93c76fa65fe59c9becdf0cdc97dee3fab9b2aca4c1a26db3dbabe495d23853c5` |
+| [2027-01-02-3.cl-2.send.dev-ops.enc](2027-01-02-3.cl-2.send.dev-ops.enc), the same with the Portuguese words: use this one | the key of cl-2.send.dev-ops: sha256:9ff2d82a1e4997f7 | `b292e5da07010243286d297b6f92902e53dc85bb525085548867cb830c443cdf` |

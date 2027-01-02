@@ -2,9 +2,13 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, three to this repository with this one. Paid tools: none.
+Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, four to this repository with this one. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-02 01:31Z
+- **All thirteen walks work in Portuguese too on the closed set for v0.2.87,** on a copy on this machine. The steps are sealed for cl-2.send.dev-ops, in [sealed/](sealed/README.md). No one whose language it is has read the titles and texts.
+- Left for the release: the last commit, the renewed list of places, and a pull request with the steps.
 
 ## 2027-01-02 01:22Z
 - The steps of the walks for v0.2.87 are sealed for cl-2.send.dev-ops, which asked for them, in [sealed/](sealed/README.md). All thirteen work with them on a clean copy.
