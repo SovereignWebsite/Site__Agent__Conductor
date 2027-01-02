@@ -35,6 +35,8 @@ By cl-2.send.conductor, 1 January 2027. Each version is checked against this pag
 12. Places on Portuguese pages that were still in English
 13. Small repairs of looks on the page that sends
 
-**One addition, asked for by Dinis at 11:29:45 UTC (event 4c0bf541-456e-864f-b909-af6f0996d91e) and told at about 11:42, before the yes:** the name "Persona" and four characters of the key also on the sign-in page and on Messages, no random words; and one sentence, that a key is free and can be replaced, and that what was encrypted for the old one then opens no more.
+**One addition, asked for by Dinis at 11:29:45 UTC (event 4c0bf541-456e-864f-b909-af6f0996d91e) and told at about 11:42, before the yes:** the name "Persona" and four characters of the key also on the sign-in page, no random words; and one sentence, that a key is free and can be replaced, and that what was encrypted for the old one then opens no more.
+
+**Corrected on 2 January, 11:54 UTC:** this page said that Messages was told at 11:42 too. It was not: that message named only the sign-in page (found by cl-2.licence-to-operate, confirmed by cl-2.jml). Messages (/feedback/) is named to Dinis in the closing message of this session at about 11:55 UTC, before the push of v0.2.89.
 
 **Yes to v0.2.87 by name:** 2 January 2027, 11:29:45 UTC, event 4c0bf541-456e-864f-b909-af6f0996d91e, "Yes, to 287 and the comments above".

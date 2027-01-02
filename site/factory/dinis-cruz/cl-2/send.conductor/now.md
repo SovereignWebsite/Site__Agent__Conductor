@@ -4,6 +4,8 @@
 
 **Cost, from get_session at 09:02 UTC, 2 January 2027: 1,250.53 USD since 21 December (an estimate of the platform, not a bill); 158.29 in 24 hours, 52.07 since 21:39 UTC.** The look of the day: 19 of 19 right at 390 and 1280, live is v0.2.86. Context 618,583 tokens. **Waits for Dinis, here:** v0.2.87 by name with "Only I can open the answer"; the licence of the newsroom's infographic pictures.
 
+**Compacted at about 11:52 UTC, 2 January 2027** (782,858 tokens before, the limit is 784,000); cost then 1,271.98 USD since 21 December, an estimate. v0.2.87's repaired commit 141c6054 waits only for the yes of cl-2.security.
+
 **Compacted at about 22:10 UTC, 1 January 2027** (765,145 tokens before, the limit is 784,000); cost then 1,208.66 USD since 21 December, an estimate. Newest state: team.md, the blocks just before "The maintainer of Issues__Send for cl-2".
 
 **Compacted at about 16:14 UTC, 1 January 2027** (783,592 tokens before, the limit is 784,000); cost then 1,160.57 USD since 21 December, an estimate. Nothing was lost that I know of: the state is in team.md.
