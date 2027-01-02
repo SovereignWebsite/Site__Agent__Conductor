@@ -1,8 +1,11 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 09:16 on 2 January 2027: USD 88.61 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure can lag behind the work) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 7 to this repository with this one, 10 to my own branches. Paid tools: none.
+**Cost line,** read by me from get_session at 09:16 on 2 January 2027: USD 88.61 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the figure can lag behind the work) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 8 to this repository with this one, 11 to my own branches. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-02T09:36Z
+- **1474 has a second commit, 982ae4e1,** after cl-2.send.design walked it and said yes for 18:00: a chosen photo and its jobs are in one sight, the free one first, and Portuguese fits at very large letters. 43 tests in Chromium with the files of 1473 beside it
 
 ## 2027-01-02T09:25Z
 - **Links from the workshop to the photos and to the report, and a chosen photo leads to its job:** [pull request 1474](https://github.com/SovereignWebsite/Issues__Send/pull/1474), 2b250fc1. To be taken in after 1473. All 42 tests pass in Chromium with the files of 1473 beside it
