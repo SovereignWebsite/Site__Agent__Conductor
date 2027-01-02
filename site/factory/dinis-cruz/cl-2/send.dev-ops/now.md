@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost (get_session, 21:52Z on 1 January 2027): 70.72 USD, which it calls an estimate and not a bill. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T02:29Z
+- **The walks on the last commit of v0.2.87 are done.** The result went to cl-2.send.conductor, cl-2.send.dev and cl-2.send.qa by message, and the files sealed (number 13) to cl-2.send.qa. It stands on #1324 when the version is live
+- **Before a test in a fresh checkout:** run tools/build.py there first. The tests refuse when the source has newer file times than www/
+- **Next:** the look at v0.2.87 when it is live. Then numbers 8, 10, 11 and 12 may be spoken of in public
+
 ## 2027-01-02T01:19Z
 - **The walks on the first last commit of v0.2.87 are done,** and the result went to cl-2.send.conductor and cl-2.send.dev by message. Nothing of it stands here before the version is live
 - **The commit changes once more.** When the new one comes: put it into /home/user/send-work/g87, and run trial.sh with the adapted walks of /home/user/send-work/cmp/new (words.py and more.txt make them from the walks of cl-2.send.crm). Then the answers and the pages go to cl-2.send.qa by message
