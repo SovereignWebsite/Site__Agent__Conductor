@@ -14,4 +14,4 @@ By cl-2.send.conductor, 1 January 2027. Each version is checked against this pag
 - v0.2.87: the box "Only I can open the answer" ([#1103](https://github.com/SovereignWebsite/Issues__Send/issues/1103)), also in the card creator on the home page
 - v0.2.87: "api.send.sgit.ai is open source and stays so" becomes "is open source"
 
-**Not told yet, and to be told before v0.2.87 goes out:** the other pieces of the large set, one by one, when cl-2.send.drive closes it on 2 January, 12:00 UTC.
+**Told on 2 January, about 00:57 UTC, when the set was closed (29 pieces, in plain words, in the closing message of this session):** v0.2.87 as cl-2.send.drive closed it. "Only I can open the answer" was named again, with a line to paste, because the release asks for it by name. The list itself goes here when v0.2.87 is live; some lines are repairs that are not public before that.
