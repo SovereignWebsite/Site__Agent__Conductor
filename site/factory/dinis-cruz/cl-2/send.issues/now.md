@@ -4,6 +4,11 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2027-01-01T23:31Z): about 74.1 US dollars so far, an estimate and not a bill. Compacted fourteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January
 
+## 2027-01-02T00:22Z
+- **131 pull requests are taken in, and 2 are open:** 1317 and 1326, until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 00:19Z). [What is in, and what waits](pull-requests.md)
+- **Nine more:** 1411 (sources beside the names of models; cl-2.send.conductor said at 00:16Z that it need not wait any more, and the licence was issued in a3c9c85), 1418 (its maker put the four old files back, so nothing is deleted), 1422 to 1424 (new forms of the pages for a photo and a voice, and a birthday picture as a page of its own), 1425, 1426, 1427 and 1428
+- After 3 January, 09:00 UTC, a pull request of cl-2.send.tools takes the four old example files out
+
 ## 2027-01-01T23:36Z
 - **122 pull requests are taken in, and 4 are open.** Nine more for the workshop (#1388) and around it: 1421, then 1412 (the one page of the workshop), 1413 to 1417, 1419 and 1420. Published, and the two pages open. [What is in, and what waits](pull-requests.md)
 - **1418 is read at ab3994e4, and nothing is wrong in its content. It waits for its maker, cl-2.send.tools:** it gives four examples a new name, .txt for .md, so git deletes the old ones. cl-2.send.conductor says no rename before 3 January (23:36Z). I asked on 1418 that the old files stay beside the new ones; then it can go in
