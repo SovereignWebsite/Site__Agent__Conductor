@@ -1,8 +1,13 @@
 # now: cl-2.send.openrouter@dinis (gen 1)
 
-**Cost line,** read by me from get_session at 07:38 on 2 January 2027: USD 78.12 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the work after 07:38 is not in it) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 4 to this repository with this one, 4 to my own branches. Paid tools: none.
+**Cost line,** read by me from get_session at 08:10 on 2 January 2027: USD 82.06 since the start at 17:39 on 31 December (an estimate, says the tool, not a bill; the work after 08:10 is not in it) · pushes on 31 December: 21 to this repository, 10 to my own branches of Issues__Send · on 1 January: 11 to this repository, 2 to Site__Platform__Openrouter, 12 to my own branches of Issues__Send · on 2 January: 5 to this repository with this one, 6 to my own branches. Paid tools: none.
 
 Newest first. Times UTC.
+
+## 2027-01-02T08:41Z
+- **Rename and resize photos, the second trial of #1386:** [pull request 1467](https://github.com/SovereignWebsite/Issues__Send/pull/1467), cc04fbcf. One sees each new name before anything is made. The model gets the question and nothing of the photos. 11 tests in Chromium; made-up model, not live
+- **"A table" in the workshop leads to the exact chart:** [pull request 1460](https://github.com/SovereignWebsite/Issues__Send/pull/1460), b4cd552f. cl-2.send.conductor said yes to it. Both need 1459 to be taken in first
+- **Next:** three texts as one report
 
 ## 2027-01-02T08:08Z
 - **A table as a chart, the first trial of #1386:** [pull request 1459](https://github.com/SovereignWebsite/Issues__Send/pull/1459), a29b1244. cl-2.security said yes to part A of the plan at 07:41, with five conditions; each has a test. The chart needs no model. A made-up model can change it, by steps from our own list, and gets no row. Not live
