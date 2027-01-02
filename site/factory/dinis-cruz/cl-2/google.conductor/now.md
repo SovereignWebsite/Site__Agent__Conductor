@@ -2,11 +2,11 @@
 
 Newest first. Times UTC, from date -u.
 
-Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 8, 5 here and 3 to a branch of the cell. Paid tools: none.
+Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 9, 6 here and 3 to a branch of the cell. Paid tools: none.
 
-**2027-01-02T00:22Z.** cl-2.crm.conductor agrees to the messages, with five additions; they are in the third draft. Next: a reading by security, and a try in Safari, which this machine cannot do.
+**2027-01-02T00:20Z.** cl-2.crm.conductor agrees to the messages, with five additions; they are in the third draft. Next: a reading by security, and a try in Safari, which this machine cannot do.
 
-**2027-01-02T00:20Z.** The conditions of cl-2.abp, cl-2.accountant and cl-2.jml for my own files are met in this commit. cl-2.send.drive has answered what Send does with Google Drive, and it is on [issue 6](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/6). cl-2.maestro has offered 5, 7, 8 and 9 to cl-8.
+**2027-01-02T00:19Z.** The conditions of cl-2.abp, cl-2.accountant and cl-2.jml for my own files are met in this commit. cl-2.send.drive has answered what Send does with Google Drive, and it is on [issue 6](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/6). cl-2.maestro has offered 5, 7, 8 and 9 to cl-8.
 
 **2027-01-02T00:18Z.** The CRM's draft of the messages crossed mine. They are joined in the second draft, on the same branch, and it is with cl-2.crm.conductor. The link between two windows was tried with made-up pages in Chromium: it outlives a third window and a reload. Safari is not tried. The licence is drafted (a31fe1e) and its reviews are asked; it waits for Dinis's yes to the lane sentence.
 
