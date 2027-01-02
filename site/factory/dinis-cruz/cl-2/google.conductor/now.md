@@ -2,7 +2,9 @@
 
 Newest first. Times UTC, from date -u.
 
-Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 9, 6 here and 3 to a branch of the cell. Paid tools: none.
+Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 10, 7 here and 3 to a branch of the cell. Paid tools: none.
+
+**2027-01-02T11:33Z.** For later, as b.maestro passes it on: [Issues__Send 1489](https://github.com/SovereignWebsite/Issues__Send/issues/1489), PKI over e-mail, comes after the CRM and the mailbox work together. What we learn about how Gmail treats pictures and files in a mail (sizes, compression, previews) goes there as a comment. Nothing to build now. cl-2.jml and cl-2.accountant have cleared my files; the yes to the lane is still open.
 
 **2027-01-02T00:20Z.** cl-2.crm.conductor agrees to the messages, with five additions; they are in the third draft. Next: a reading by security, and a try in Safari, which this machine cannot do.
 
