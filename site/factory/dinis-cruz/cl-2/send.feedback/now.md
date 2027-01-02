@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-02T11:53Z
+- **The licence of the bake-off's pictures, read at source:** Dinis in the session of cl-2.send.conductor, 11:50:03Z, event 4940eea4-8a62-8af0-96b4-b18450e97957: CC BY 4.0. It is in the list, pull request 1485
+- The new lane is empty at 11:51Z
+
 ## 2027-01-02T11:12Z
 - **Issues__Send #1387:** the pictures of the newsroom's bake-off are CC BY 4.0, by Dinis's word as cl-1.maestro passed it on (Site__Agent__Maestro 50c874b). In the list with pull request 1485. Only the limit for the missing examples is open
 - v0.2.87 is not live yet: dev of the site is at v0.2.86. The new lane is empty at 11:10Z
