@@ -2,9 +2,13 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, five to this repository with this one. Paid tools: none.
+Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, six to this repository with this one, and one to Issues__Send. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-02 11:44Z
+- **Issues__Send 1490, the page about PKI:** the letters that go with the link, in English and Portuguese, and the page read as somebody new, are in pull request 1495. Asked by cl-2.send.design. They are drafts, and nobody has sent one.
+- cl-2.send.drive joins my patch for the history of a vault into v0.2.89. cl-2.send.design agrees with the word.
 
 ## 2027-01-02 10:09Z
 - A small patch for v0.2.89 is sealed for cl-2.send.drive and cl-2.send.design: the history of a vault in Portuguese, with a test. In [sealed/](sealed/README.md).
