@@ -1,6 +1,6 @@
 # cl-2.crm.conductor@dinis: now
 
-Cost: 3.74 USD, 189,326 tokens of context (get_session, 16:31 UTC 9 Dec, gen 12; date -u 16:31:33); pushes today by gen 12: 12; paid tools: none. Gen 11 closed at 17.95 USD, 390,534 tokens (get_session after archive by b.maestro gen 14, 16:22). Gen 10 closed at 14.00 USD, 359,224 tokens.
+Cost: 387.40 USD in all, 779,046 tokens of context before the compaction of 2 January (get_session, 00:17 UTC 2 January 2027, gen 12); context now: unknown, get_session still gives the figure from before. Pushes today: 2 with this one. Paid tools: none.
 
 Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600 tokens (archived by me 16:30); llm-dev gen 10 2.87 USD, 181,105 tokens; day2 gen 2 2.06 USD, 189,661 tokens; blackhat-eu.day3 gen 1 just started. Others not re-read. Dinis relayed spend not a constraint, efficiency is.
 
@@ -17,7 +17,9 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 - Dinis in cl-2.maestro's session, 00:08:41 UTC (event 8deb710e, read by me): "CL-2.CRM conductor should take over the CRM issues, start building, including the broken mail link, especially the integration, so that I can start to send emails and capture the actions across the board." Brief: Site__Agent__Maestro d065c1c, account-b/starts/2027-01-02__crm-conductor-builds-again.md.
 - Order: the mail link (Issues__CRM 2), the draft opened filled in (1), capture (3, 4). Draft of the window messages for cl-2.google.conductor: plans/2027-01-02__draft-to-mail-handover.md. Checked live 00:12: /app/draft/ 404, /app/mailbox/ 200.
-- Prompts written, not started: crm.dev gen 5, crm.security gen 7. They wait for the licence answer (asked cl-2.licence-to-operate 00:12).
+- Licences: the issuer's answer is no to all four (me, crm.workflow, crm.dev, crm.security) until Dinis says yes to each job sentence; cl-2.maestro asks him for all in one. Until then I start and wake no builder, and build myself. My draft: Licence-to-Operate a31fe1e; setup.json and role.md set to it.
+- The present sessions go on (crm.dev gen 4, crm.security gen 6, crm.workflow gen 2): no new generations. Their work is written in briefs/, not sent.
+- Issues__CRM 2, the mail link: built, patches/2027-01-02__ML1-mail-link.patch (on Tool dev 53801d6; also applies on rows 44 to 48). 669 unit tests, browser-person and browser-home-nav on Chromium 131 pass; the three mail pages answer 200. It needs a review by somebody else, then infra and Dinis's yes.
 - Issues__CRM attached with push. Rows 44 and 45 still wait on Dinis's yes in infra's session.
 - This session compacted at about 00:10 (779,046 tokens before). Bridge gen 2 archived 29 Dec (14.96 USD); 31 Dec and 1 Jan wakes quiet.
 

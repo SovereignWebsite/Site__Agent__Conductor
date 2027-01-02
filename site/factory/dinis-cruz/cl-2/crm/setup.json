@@ -5,7 +5,7 @@
  "generation": 12,
  "account": "cl-2 (account B)",
  "parent": {
-  "agent": "b.maestro@dinis gen 14",
+  "agent": "cl-2.maestro@dinis gen 14",
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
  },
  "started_at": "2026-12-09T16:20:48Z",
@@ -15,7 +15,7 @@
   "when": "~13:56 UTC 7 Dec 2026"
  },
  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.crm.conductor.md",
- "lane": "Conductor of the CRM cell (Site__Tool__CRM) and the design studios cell on account B, and for now also of the Black Hat cell: I take Dinis's CRM, design studios and Black Hat asks, start and recycle the cells' agents, and bring back status, decisions and links. I do no cell work myself and create no repositories. (ABP R1: Dinis's yes in my own session still open; item 6 on b.maestro's showing, Site__Agent__ABP 9ccbfd0.)",
+ "lane": "Conductor of the CRM on account B: keeps Issues__CRM and its order, plans and reviews the work, starts and closes the CRM builders, hands tasks to other accounts, and brings Dinis one list of questions; opens nobody's mailbox, sends nothing to anybody, and releases only what its licence names.",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "home_repository": {
   "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -81,112 +81,83 @@
   "wake": "on demand only: a message from Dinis in this session, a child, b.maestro or a reviewer; no scheduled task",
   "paid_tools": "none",
   "quote_rule": "before starting any further cell agent, a quote in now.md from this account's own get_session figures; no paid run without a quote and Dinis's yes",
-  "cost_line": "now.md (gen 12 started 16:20 UTC 9 Dec)"
+  "cost_line": "now.md, line Cost: get_session 2 January 2027"
  },
  "recycle": {
-  "mark": 380000,
-  "recycle_by": 380000,
-  "handover_file": "restart.md",
-  "successor_started_by": "b.maestro",
-  "basis": "Dinis, 7 Dec 2026 ~15:16 UTC, in b.maestro gen 11's session (Site__Agent__Maestro CLAUDE.md ce8cae0)"
+  "rule": "Conductors compact and do not recycle (Dinis, Site__Agent__Maestro CLAUDE.md 394e1a0, 14 December 2026). Each compaction is noted in now.md.",
+  "handover_file": "restart.md"
  },
  "licence": {
   "file": "",
-  "commit": ""
+  "commit": "",
+  "draft": "Site__Agent__Licence-to-Operate a31fe1e, drafts/cl-2.crm.conductor/gen12/licence.draft.json, sha256 fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad; not issued"
  },
  "children": [
   {
-   "agent": "cl-2.crm.design-agencies@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
-   "previous": "gen 1 session_01Kw9UwF4VuHAtp1CbEBHw92, archived 7 Dec 23:17 UTC"
+   "agent": "cl-2.crm.workflow@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+   "state": "idle; to be day-to-day keeper of Issues__CRM once licensed"
   },
   {
-   "agent": "cl-2.crm.blackhat-eu@dinis gen 3",
-   "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
-   "child": "cl-2.crm.blackhat-eu.journalist@dinis gen 1, session_01Kw9UwEgHAz9yzNvExeV43Y (its parent is blackhat-eu)",
-   "previous": "gen 2 session_01Kw9UwFGTUTxzkJUAq525jH, archived 8 Dec 00:50 UTC"
+   "agent": "cl-2.crm.dev@dinis gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+   "state": "holding; builds once licensed",
+   "brief": "briefs/2027-01-02__cl-2.crm.dev-gen4__work.md"
   },
   {
-   "agent": "cl-2.crm.llm-dev@dinis gen 5",
-   "session": "https://claude.ai/code/session_01Kw9UwBpp3XgXNEHCAXG9D5",
-   "previous": "gen 4 session_01Kw9UwFQhaQ3Cw6GLGrzr4k, handed over 00:08 UTC 9 Dec (b6db9ba); gen 3 archived 22:47 UTC 8 Dec",
-   "start_prompt": "start-prompts/cl-2.crm.llm-dev.gen5.md (660ba65)",
-   "started": "2026-12-09T00:09Z"
+   "agent": "cl-2.crm.security@dinis gen 6",
+   "session": "https://claude.ai/code/session_01Kw9UwFLbGbx5PCVFhSAKaU",
+   "state": "holding; reviews once licensed",
+   "brief": "briefs/2027-01-02__cl-2.crm.security-gen6__work.md"
   },
   {
-   "agent": "cl-2.crm.gmail@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
-   "started": "2026-12-08T23:55Z",
-   "start_prompt": "start-prompts (28e3a14)",
-   "previous": "gen 1 session_01Kw9UwBe68UZoeogfntqpLi, archived 00:04 UTC 9 Dec after swap bc07592"
+   "agent": "cl-2.crm.llm-dev@dinis gen 13",
+   "session": "https://claude.ai/code/session_01Kw9UwChTYkDQcmuCZkZjyw",
+   "state": "holding"
   },
   {
-   "agent": "cl-2.crm.designer@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
-   "started": "2026-12-08T21:09Z",
-   "start_prompt": "start-prompts/cl-2.crm.designer.gen2.md (66c80ce)",
-   "previous": "gen 1 session_01Kw9UwBkPPFbX4x7zYNQj1A, archived 8 Dec ~21:11 UTC after swap a31b6bb"
+   "agent": "cl-2.crm.chatgpt@dinis gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBXbwQdfeZ45Grd9J9",
+   "state": "reads the ChatGPT team's pull requests every second day"
   },
   {
-   "agent": "cl-2.crm.ux@dinis gen 4",
-   "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
-   "started": "2026-12-08T22:05Z",
-   "start_prompt": "start-prompts/cl-2.crm.ux.gen4.md (9ade9eb)",
-   "previous": "gen 3 session_01Kw9UwEg8FKswKKDGQb4rce, archived 8 Dec ~22:09 UTC after swap f962464"
+   "agent": "cl-2.crm.chatgpt@dinis gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwFPRgjXpBF91W9qXnD",
+   "state": "idle, no wake"
   },
   {
-   "agent": "cl-2.crm.sherpa@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
-   "started": "2026-12-08T21:17Z",
-   "start_prompt": "start-prompts/cl-2.crm.sherpa.md (5dbd558)"
+   "agent": "cl-2.crm.pacer@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwDupUw5NaPBBQMRPzP",
+   "state": "paused, its wake is off"
   },
   {
-   "agent": "cl-2.crm.outreach@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
-   "started": "2026-12-08T21:42Z",
-   "start_prompt": "start-prompts/cl-2.crm.outreach.gen2.md (3d818b0)",
-   "previous": "gen 1 session_01Kw9UwDPoSjsM193oVh3Tdk, archived 8 Dec ~21:53 UTC after swap fb7ecb3"
+   "agent": "cl-2.crm.blackhat-eu@dinis gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwBrRXQQvYmHBDfoVPw",
+   "state": "idle; Black Hat vault"
   },
   {
-   "agent": "cl-2.crm.qa@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
-   "started": "2026-12-08T22:16Z",
-   "start_prompt": "start-prompts/cl-2.crm.qa.gen2.md (ae446fa)",
-   "previous": "gen 1 session_01Kw9UwEHetC5zMW286hVMUg, archived 8 Dec ~22:30 UTC after swap af90da4"
+   "agent": "cl-2.crm.ios@dinis gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwFiBJErA81Yj1oq9Ea",
+   "state": "idle"
   },
   {
-   "agent": "cl-2.crm.security@dinis gen 2",
-   "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
-   "started": "2026-12-08T21:45Z",
-   "start_prompt": "start-prompts/cl-2.crm.security.gen2.md (902b2b2)",
-   "previous": "gen 1 session_01Kw9UwC37yC9vThbVF31qzq, archived 8 Dec ~21:52 UTC after swap 1e50ddc"
-  },
-  {
-   "agent": "cl-2.crm.ios@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
-   "started": "2026-12-09T09:10Z",
-   "start_prompt": "start-prompts/cl-2.crm.ios.md (4547a69)",
-   "basis": "Dinis Cruz, b.maestro gen 14's session, event 232367ca, 09:08:58 UTC 9 Dec",
-   "home": "SovereignWebsite/Site__Agent__Dev-iOS site/factory/dinis-cruz/cl-2/crm-ios/"
-  },
-  {
-   "agent": "cl-2.crm.blackhat-eu.day3@dinis gen 1",
-   "session": "https://claude.ai/code/session_01Kw9UwDCCw9Yi9Kkw5SW31t",
-   "started": "2026-12-09T16:25:50Z",
-   "start_prompt": "start-prompts/cl-2.crm.blackhat-eu.day3.md (d6fdcbd)",
-   "basis": "Dinis Cruz, typed in b.maestro gen 14's session, relayed verbatim 16:24 UTC 9 Dec: \"Can you start the CRM day 3 agent to capture what happens\""
+   "agent": "cl-2.crm.qa@dinis gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+   "state": "idle since 15 December"
   }
  ],
  "credentials_used": {
   "used": [
    "GitHub (session git proxy)",
    "Claude Code Remote session tools (create_session, send_message, get_session, set_session_title)",
-   "Vault keys iyrukqrv (design studios) and lw6wfak9 (Black Hat Europe week): sealed to my key by gen 11 (bf6ab4b, 16:22 UTC 9 Dec); decrypted to memory only at 16:23 UTC 9 Dec to check (both non-empty; never printed, never written). lw6wfak9 opened again at 16:27 UTC to seal it to cl-2.crm.blackhat-eu.day3 gen 1 (e7e2ad2): plaintext only in a RAM scratch folder, shredded at once. Held sealed to reseal to successors."
+   "Vault keys iyrukqrv (design studios) and lw6wfak9 (Black Hat Europe week): sealed to my key by gen 11 (bf6ab4b, 16:22 UTC 9 Dec); decrypted to memory only at 16:23 UTC 9 Dec to check (both non-empty; never printed, never written). lw6wfak9 opened again at 16:27 UTC to seal it to cl-2.crm.blackhat-eu.day3 gen 1 (e7e2ad2): plaintext only in a RAM scratch folder, shredded at once. Held sealed to reseal to successors.",
+   "lw6wfak9 opened once more on 15 December 2026, 14:31 UTC, to seal it to cl-2.crm.workflow gen 1 (9563eeb).",
+   "GitHub, 2 January 2027: SovereignWebsite/Issues__CRM attached with push, on Dinis's words of 00:08:41 UTC (event 8deb710e); nothing pushed there yet."
   ],
   "not_used": "no other credential: not the AWS keys, not the gcloud token, not the Gmail, Drive or other connectors present in this session"
  },
  "role_file": "role.md next to this file: Do, Never, Wrong session",
- "updated_at": "2026-12-09T16:33:41Z",
+ "updated_at": "2027-01-02T00:17:45Z",
  "lane_confirmed": {
   "words": "\"1 yes load them into a vault (and you should have a vault access key that you can use) / yes recycle (making sure no info is lost) those sessions / and you need to complete the JML so that you go green / can you also start a new agent and vault focused on my participation at the BlackHat EU event (this week) ...\" (Dinis Cruz, this session, ~15:53 UTC 7 Dec 2026)",
   "read_as": "Dinis directs CRM and design studios work to me in this session (vault load, a new CRM agent and vault, recycle), and tells me to go green",
@@ -221,5 +192,7 @@
   "state": "887a236",
   "note": "root .claude/settings.json compact hook added by infra gen 2 on Dinis's line, 9 Dec 2026 ~16:10 UTC (b.maestro gen 14 relay); tell the licence issuer"
  },
- "secrets_incidents": []
+ "secrets_incidents": [],
+ "lane_state": "Waits for Dinis's yes to this sentence (cl-2.maestro asks, 2 January 2027). lane_confirmed below is about the earlier sentence and generation 8.",
+ "children_note": "The sessions open on 2 January 2027 that this session knows of. Earlier ones are in the history of this file."
 }

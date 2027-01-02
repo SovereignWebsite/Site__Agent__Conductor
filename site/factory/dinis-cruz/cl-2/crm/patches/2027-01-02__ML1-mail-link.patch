@@ -1,0 +1,164 @@
+From 9a5ea81e934cc8e9e14b452e1ec3de7e9b5d9586 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 2 Jan 2027 00:17:06 +0000
+Subject: [PATCH] CRM: the mail link opens the mailbox, and every link to the
+ mail tool is on a list (Issues__CRM 2)
+
+On a person's page the link to Sovereign Mail went to /app/draft/, which answers 404, with the person's address after #.
+It now opens /app/mailbox/, and the link carries nothing about the person. MAIL_PAGES lists the pages of the mail tool the
+CRM may link to; crm/tests/mail-pages.test.mjs holds every link to it, crm/tools/check-mail-pages.mjs asks them live at a landing.
+
+Agent: cl-2.crm.conductor@dinis
+Co-Authored-By: Claude <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo
+---
+ crm/site/app.js                |  2 +-
+ crm/site/firstvisit.mjs        |  7 ++++++-
+ crm/tests/browser-person.cjs   |  4 ++--
+ crm/tests/mail-pages.test.mjs  | 34 ++++++++++++++++++++++++++++++++++
+ crm/tools/check-mail-pages.mjs | 12 ++++++++++++
+ site/app/app.js                |  2 +-
+ site/app/firstvisit.mjs        |  7 ++++++-
+ 7 files changed, 62 insertions(+), 6 deletions(-)
+ create mode 100644 crm/tests/mail-pages.test.mjs
+ create mode 100644 crm/tools/check-mail-pages.mjs
+
+diff --git a/crm/site/app.js b/crm/site/app.js
+index 4c9ea67..1395c63 100644
+--- a/crm/site/app.js
++++ b/crm/site/app.js
+@@ -607,7 +607,7 @@ function personWriteBox(id) {
+     <label>Text <textarea id="e-text" rows="6" required></textarea></label>
+     <button type="submit">Show what will be written</button> <span id="form-error" class="warn"></span>
+     <p class="muted small">It goes to the Outbox, to be signed off and added to your Gmail drafts with the Gmail tool; you send it from Gmail. Nothing is sent from here.</p></form></details>
+-  <p class="small"><a href="${esc(FV.EMAIL_SITE)}/app/draft/#to=${encodeURIComponent(p.emails[0])}" target="_blank" rel="noopener noreferrer" id="write-in-mail">Or write a Gmail draft in Sovereign Mail ↗</a> <span class="muted">(your Gmail, in a new tab; it saves a draft, and you send it from Gmail yourself)</span></p>`;
++  <p class="small"><a href="${esc(FV.MAILBOX_URL)}" target="_blank" rel="noopener noreferrer" id="write-in-mail">Or open your Gmail in Sovereign Mail ↗</a> <span class="muted">(in a new tab; press New message there and copy the address: ${esc(p.emails[0])}. You send it yourself, and the CRM does not know of it)</span></p>`;
+ }
+ function writeEmailForm(c) {
+   if (!canEdit() || !c.contacts.length) return '';
+diff --git a/crm/site/firstvisit.mjs b/crm/site/firstvisit.mjs
+index 6c8e9a1..bbfaa69 100644
+--- a/crm/site/firstvisit.mjs
++++ b/crm/site/firstvisit.mjs
+@@ -166,7 +166,12 @@ export const icon = (id) => `<svg class="i" aria-hidden="true" focusable="false"
+ // E (Dinis Cruz, 16 Dec 2026: "use the existing Gmail tool site for the email pages"): Email, Sovereign Mail's own site, in
+ // a new tab, never an iframe or script of it here; in More, after the pages. A fixed address, nothing from a vault.
+ export const EMAIL_SITE = 'https://gmail.google.tool.sovereignweb.site';
+-export const emailLink = () => `<a href="${EMAIL_SITE}/app/mailbox/" target="_blank" rel="noopener noreferrer" class="nav-out">${icon('outbox')}<span class="lbl">Email (Inbox, Drafts, Received) ↗</span></a>`;
++// The only pages of the mail tool the CRM links to (Issues__CRM 2: a link went to /app/draft/, which never existed). A new
++// one is added here after it answers live; crm/tests/mail-pages.test.mjs holds every link to this list, and
++// crm/tools/check-mail-pages.mjs asks each one live when a change lands. Never a person's address in a link, not after '#' either.
++export const MAIL_PAGES = ['/', '/app/mailbox/', '/designs/onboarding/'];
++export const MAILBOX_URL = `${EMAIL_SITE}/app/mailbox/`;
++export const emailLink = () => `<a href="${MAILBOX_URL}" target="_blank" rel="noopener noreferrer" class="nav-out">${icon('outbox')}<span class="lbl">Email (Inbox, Drafts, Received) ↗</span></a>`;
+ export function menuHtml(menu, { hrefs, esc, current = null, email = false }) {
+   // Icon navigation (cl-2.crm.designer, Dinis Cruz ~02:07 UTC 8 Dec 2026: "start using the little icons ... so you have more
+   // space"): each link carries its icon from the sprite in index.html and its title as text in span.lbl, so the name is
+diff --git a/crm/tests/browser-person.cjs b/crm/tests/browser-person.cjs
+index ed9c3ca..5c31d8e 100644
+--- a/crm/tests/browser-person.cjs
++++ b/crm/tests/browser-person.cjs
+@@ -99,9 +99,9 @@ const axeIds = async (page) => (await new AxeBuilder({ page }).include('#main').
+       await go(p, `${ORIGIN}/#/person/p02`);
+       check(tag, 'E1: no basis, no form, and it says where to record one', await p.locator('#write-email').count() === 0 && /No basis for email is recorded for them yet/.test(await p.locator('#main').textContent()));
+       await go(p, `${ORIGIN}/#/person/p01`);
+-      // E: beside the form, a Gmail draft in Sovereign Mail (its own site, new tab, no opener or referrer), To after '#' only.
++      // E: beside the form, the mailbox of Sovereign Mail (its own site, new tab, no opener or referrer), no address in the link.
+       const wm = await p.$eval('#write-in-mail', (x) => ({ href: x.getAttribute('href'), target: x.target, rel: x.rel })).catch(() => null);
+-      check(tag, 'E: Write to them offers a Gmail draft in Sovereign Mail with To after #', !!wm && /^https:\/\/gmail\.google\.tool\.sovereignweb\.site\/app\/draft\/#to=[^?#]+(@|%40)[^?#]+$/.test(wm.href) && wm.target === '_blank' && wm.rel === 'noopener noreferrer', JSON.stringify(wm));
++      check(tag, 'E: Write to them links to the mailbox of Sovereign Mail, with nothing about the person in the link', !!wm && wm.href === 'https://gmail.google.tool.sovereignweb.site/app/mailbox/' && wm.target === '_blank' && wm.rel === 'noopener noreferrer', JSON.stringify(wm));
+       await p.click('text=Write to them'); await p.fill('#e-subject', 'Made-up subject'); await p.fill('#e-text', 'Made-up text.');
+       await p.click('#write-email button[type=submit]'); await p.waitForSelector('#pending', { timeout: 5000 }).catch(() => {});
+       const pend = (await p.locator('#pending').textContent().catch(() => '')) || '';
+diff --git a/crm/tests/mail-pages.test.mjs b/crm/tests/mail-pages.test.mjs
+new file mode 100644
+index 0000000..4deedc2
+--- /dev/null
++++ b/crm/tests/mail-pages.test.mjs
+@@ -0,0 +1,34 @@
++// Issues__CRM 2: the CRM links only to known pages of the mail tool, and a link carries nothing about a person.
++// Offline; crm/tools/check-mail-pages.mjs asks the same list live. Apache-2.0.
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { readdirSync, readFileSync } from 'node:fs';
++import { join, dirname } from 'node:path';
++import { fileURLToPath } from 'node:url';
++import { EMAIL_SITE, MAIL_PAGES, MAILBOX_URL, emailLink } from '../site/firstvisit.mjs';
++
++const SITE = join(dirname(fileURLToPath(import.meta.url)), '..', 'site');
++const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((x) => x.isDirectory() ? walk(join(d, x.name)) : /\.(m?js|html)$/.test(x.name) ? [join(d, x.name)] : []);
++// Every address of the mail tool in a source text: the part after the host, up to the end of the string or attribute.
++export const mailLinks = (text) => [...text.matchAll(/https:\/\/gmail\.google\.tool\.sovereignweb\.site([^'"`\s<>)]*)/g)].map((m) => m[1]);
++const known = (rest) => rest === '' || MAIL_PAGES.includes(rest);
++
++test('every address of the mail tool in the CRM\'s pages is a known page, with no query and nothing after #', () => {
++  let seen = 0;
++  for (const f of walk(SITE)) for (const rest of mailLinks(readFileSync(f, 'utf8'))) { seen++; assert.ok(known(rest), `${f}: ${rest}`); }
++  assert.ok(seen >= 3, `found only ${seen}: has the host changed?`);
++});
++
++test('no page builds a mail address from the bare host: they use MAILBOX_URL or emailLink', () => {
++  for (const f of walk(SITE)) if (!f.endsWith('firstvisit.mjs')) assert.ok(!/EMAIL_SITE/.test(readFileSync(f, 'utf8')), f);
++});
++
++test('the mailbox and the Email link are on the list', () => {
++  assert.equal(MAILBOX_URL, EMAIL_SITE + '/app/mailbox/');
++  assert.ok(MAIL_PAGES.includes('/app/mailbox/'));
++  assert.deepEqual(mailLinks(emailLink()), ['/app/mailbox/']);
++});
++
++test('the check catches the old link, a query and an address after #', () => {
++  for (const bad of ['/app/draft/#to=ana@example.com', '/app/mailbox/?to=ana@example.com', '/app/mailbox/#to=ana']) assert.ok(!known(mailLinks(`<a href="${EMAIL_SITE}${bad}">`)[0]), bad);
++});
+diff --git a/crm/tools/check-mail-pages.mjs b/crm/tools/check-mail-pages.mjs
+new file mode 100644
+index 0000000..ce435d2
+--- /dev/null
++++ b/crm/tools/check-mail-pages.mjs
+@@ -0,0 +1,12 @@
++// Asks each page of the mail tool that the CRM links to (MAIL_PAGES, crm/site/firstvisit.mjs) whether it is there, live.
++// Run by the keeper at each landing: node crm/tools/check-mail-pages.mjs   (exit 1 if one does not answer 200)
++// Not in CI: a test that needs another site's network would fail for reasons that are not ours. Apache-2.0.
++import { EMAIL_SITE, MAIL_PAGES } from '../site/firstvisit.mjs';
++
++let bad = 0;
++for (const page of MAIL_PAGES) {
++  const said = await fetch(EMAIL_SITE + page, { redirect: 'manual', signal: AbortSignal.timeout(20000) }).then((r) => r.status, (e) => `no answer (${e.name})`);
++  if (said !== 200) bad++;
++  console.log(`${said === 200 ? 'ok ' : 'BAD'} ${page} ${said}`);
++}
++process.exit(bad ? 1 : 0);
+diff --git a/site/app/app.js b/site/app/app.js
+index 4c9ea67..1395c63 100644
+--- a/site/app/app.js
++++ b/site/app/app.js
+@@ -607,7 +607,7 @@ function personWriteBox(id) {
+     <label>Text <textarea id="e-text" rows="6" required></textarea></label>
+     <button type="submit">Show what will be written</button> <span id="form-error" class="warn"></span>
+     <p class="muted small">It goes to the Outbox, to be signed off and added to your Gmail drafts with the Gmail tool; you send it from Gmail. Nothing is sent from here.</p></form></details>
+-  <p class="small"><a href="${esc(FV.EMAIL_SITE)}/app/draft/#to=${encodeURIComponent(p.emails[0])}" target="_blank" rel="noopener noreferrer" id="write-in-mail">Or write a Gmail draft in Sovereign Mail ↗</a> <span class="muted">(your Gmail, in a new tab; it saves a draft, and you send it from Gmail yourself)</span></p>`;
++  <p class="small"><a href="${esc(FV.MAILBOX_URL)}" target="_blank" rel="noopener noreferrer" id="write-in-mail">Or open your Gmail in Sovereign Mail ↗</a> <span class="muted">(in a new tab; press New message there and copy the address: ${esc(p.emails[0])}. You send it yourself, and the CRM does not know of it)</span></p>`;
+ }
+ function writeEmailForm(c) {
+   if (!canEdit() || !c.contacts.length) return '';
+diff --git a/site/app/firstvisit.mjs b/site/app/firstvisit.mjs
+index 6c8e9a1..bbfaa69 100644
+--- a/site/app/firstvisit.mjs
++++ b/site/app/firstvisit.mjs
+@@ -166,7 +166,12 @@ export const icon = (id) => `<svg class="i" aria-hidden="true" focusable="false"
+ // E (Dinis Cruz, 16 Dec 2026: "use the existing Gmail tool site for the email pages"): Email, Sovereign Mail's own site, in
+ // a new tab, never an iframe or script of it here; in More, after the pages. A fixed address, nothing from a vault.
+ export const EMAIL_SITE = 'https://gmail.google.tool.sovereignweb.site';
+-export const emailLink = () => `<a href="${EMAIL_SITE}/app/mailbox/" target="_blank" rel="noopener noreferrer" class="nav-out">${icon('outbox')}<span class="lbl">Email (Inbox, Drafts, Received) ↗</span></a>`;
++// The only pages of the mail tool the CRM links to (Issues__CRM 2: a link went to /app/draft/, which never existed). A new
++// one is added here after it answers live; crm/tests/mail-pages.test.mjs holds every link to this list, and
++// crm/tools/check-mail-pages.mjs asks each one live when a change lands. Never a person's address in a link, not after '#' either.
++export const MAIL_PAGES = ['/', '/app/mailbox/', '/designs/onboarding/'];
++export const MAILBOX_URL = `${EMAIL_SITE}/app/mailbox/`;
++export const emailLink = () => `<a href="${MAILBOX_URL}" target="_blank" rel="noopener noreferrer" class="nav-out">${icon('outbox')}<span class="lbl">Email (Inbox, Drafts, Received) ↗</span></a>`;
+ export function menuHtml(menu, { hrefs, esc, current = null, email = false }) {
+   // Icon navigation (cl-2.crm.designer, Dinis Cruz ~02:07 UTC 8 Dec 2026: "start using the little icons ... so you have more
+   // space"): each link carries its icon from the sprite in index.html and its title as text in span.lbl, so the name is
+-- 
+2.43.0
+
