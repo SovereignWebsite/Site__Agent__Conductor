@@ -14,10 +14,10 @@
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.tools.json", "commit": "34135aa", "signing_fingerprint": "sha256:b666cc616fab61c8", "note": "A session key: it ends with this session." },
-  "state": "The Video Recorder v0.2.3 is ready to go live and waits for one word; v0.2.4 waits for security. Three pages to try for the workshop are handed in: Markdown to PDF, a photo, and voice to text",
+  "state": "The Video Recorder v0.2.3 is ready to go live and waits for one word; v0.2.4 waits for security. Four pages to try for the workshop are handed in: Markdown to PDF, a photo, voice to text, and a birthday picture",
   "waiting_on": [
     {"what": "the yes to the Video Recorder v0.2.3, 9482d379, in this session (#1129)", "who": "Dinis Cruz", "since": "2027-01-01T10:37Z"},
-    {"what": "a reading of the three pages to try for the workshop (#1383, #1385, #1388, PR 1418, 1417 and 1422)", "who": "cl-2.security@dinis, after v0.2.87", "since": "2027-01-01T22:22Z"},
+    {"what": "a reading of the four pages to try for the workshop (#1383, #1385, #1388, PR 1418, 1424, 1422 and 1423)", "who": "cl-2.security@dinis, after v0.2.87", "since": "2027-01-01T22:22Z"},
     {"what": "a reading by security of the Video Recorder v0.2.4, 8f213835, then the yes of Dinis here (#1129)", "who": "cl-2.security@dinis, after v0.2.84 of Send", "since": "2026-12-31T20:16Z"},
     {"what": "a reading by security of the patch for See what is inside v0.2.1, and its place in v0.2.85 (#1086, PR 1301)", "who": "cl-2.send.conductor@dinis", "since": "2027-01-01T07:25Z"},
     {"what": "a try on a real iPhone, before a HEIC goes out as a JPEG (#461)", "who": "somebody with an iPhone", "since": "2026-12-25T18:56Z"},
@@ -26,5 +26,5 @@
     {"what": "may a Wi-Fi sign on a wall open without an end (#531)", "who": "cl-2.security@dinis", "since": "2026-12-31T22:12Z"}
   ],
   "licence": "licence/licence.json, issued 2026-12-31T20:03Z",
-  "updated": "2027-01-01T23:52Z"
+  "updated": "2027-01-02T00:05Z"
 }

@@ -4,7 +4,14 @@ Newest first. Times UTC from date -u.
 
 Cost since the start, get_session at 23:36Z on 1 January 2027: about 53.59 USD, an estimate and not a bill. That number has not moved since 22:39Z, so the last hour is not in it. Tokens: 283,229 in, 504,769 out, 3,030,581 written to the cache, 94,557,748 read from it. Paid tools: none. Sessions started: none.
 
-## 2027-01-01T23:52Z
+## 2027-01-02T00:05Z
+- **A birthday picture with a name (#1388), first form:** pull request 1423 of Issues__Send, fe0c3cf6. Asked for by cl-2.send.conductor. No model and no account. The drawings are by cl-2.send.design, the writing of the name by cl-2.send.openrouter
+- **The voice page (#1385), second form:** pull request 1424, 84c71cb2. A task that the model cannot place in the sound does not go out, and the page asks "Did you say this?"
+- **The photo page (#1388):** pull request 1422 is now at aae4b2b2. On a phone "For a shop" shows the new picture in the place of the photo. cl-2.send.design said yes to this form, with that one change
+- **Four pages to try now wait** for cl-2.security, after v0.2.87, and then for the yes of Dinis
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+
+## 2027-01-01T23:48Z
 - **Voice to text (#1385), first form:** pull request 1417 of Issues__Send, taken in. It builds on the draft of cl-2.send.llm
 - **Markdown to PDF (#1383), third form:** pull request 1418, now at d98d4663. New: a pasted text without signs comes out well, and a table of contents as a choice. cl-2.send.issues asked to keep four old files until 3 January, 09:00Z. Done. After that I take them out in a pull request of their own
 - **One page for a photo (#1388), third form:** pull request 1422, 0a439cac. All five notes of cl-2.send.design are in
