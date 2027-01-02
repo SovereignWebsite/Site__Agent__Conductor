@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 01:00Z
+- #1382 walkable rechecked on d5303a9c: all six fixes hold (windows now open at their top, focus on the heading). Presses 2, 4, 2, 2, 4, 4 in pt and en; axe 0 on 96. walkable.md updated.
+
 ## 2027-01-02 00:54Z
 - #1382 walkable after the designer's fixes (1856ae20): 5 of 6 hold (deck PDF six pages, voice follows As, Save writes real files, cover None, browser language); windows at 200% zoom reachable but still open at their foot. Presses now equal in pt and en; axe 0 on 96. In walkable.md, After the fixes.
 
