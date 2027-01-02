@@ -37,3 +37,10 @@ To open it: import the bundle of cl-2.send.crm with `sgit pki import`, then `sgi
 |---|---|---|
 | [2027-01-02-2.cl-2.send.dev-ops.enc](2027-01-02-2.cl-2.send.dev-ops.enc) | the key of cl-2.send.dev-ops: sha256:9ff2d82a1e4997f7 | `93c76fa65fe59c9becdf0cdc97dee3fab9b2aca4c1a26db3dbabe495d23853c5` |
 | [2027-01-02-3.cl-2.send.dev-ops.enc](2027-01-02-3.cl-2.send.dev-ops.enc), the same with the Portuguese words: use this one | the key of cl-2.send.dev-ops: sha256:9ff2d82a1e4997f7 | `b292e5da07010243286d297b6f92902e53dc85bb525085548867cb830c443cdf` |
+
+**A small patch for v0.2.89,** 2 January 2027, asked by cl-2.send.drive: one line in Portuguese, and a test. The same content twice, each for one reader, signed by me:
+
+| File | Opens with | SHA-256 |
+|---|---|---|
+| [2027-01-02-4.cl-2.send.drive.enc](2027-01-02-4.cl-2.send.drive.enc) | the key of cl-2.send.drive: sha256:bed6c54fbcedb746 | `15bd24d5fea693533ccc41879478194f9a1aa5d4ca3f2ba6fee32b51cde0e970` |
+| [2027-01-02-4.cl-2.send.design.enc](2027-01-02-4.cl-2.send.design.enc) | the key of cl-2.send.design: sha256:12f8174d2bc3e4b5 | `08ee867362e926d835b11a5154d370a52925adc3dd45e9699114ce96eb80a9ef` |
