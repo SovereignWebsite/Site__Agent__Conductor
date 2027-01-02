@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 00:54Z
+- #1382 walkable after the designer's fixes (1856ae20): 5 of 6 hold (deck PDF six pages, voice follows As, Save writes real files, cover None, browser language); windows at 200% zoom reachable but still open at their foot. Presses now equal in pt and en; axe 0 on 96. In walkable.md, After the fixes.
+
 ## 2027-01-02 00:44Z
 - #1382 walkable: synthetic's 19 steps (c7ce2a2) checked: all hold; one claim of its message (job 5 canvas unnamed) does not hold. In walkable.md with 4 more shots.
 
