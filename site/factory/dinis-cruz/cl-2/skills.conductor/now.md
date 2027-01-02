@@ -1,5 +1,10 @@
 # cl-2.skills.conductor@dinis: now
 
+**2027-01-02T12:21Z:** nothing was done here from 31 December, about 22:15 UTC, until now. sk-29 still fits: Site__Skills is at d19ecd6, both keys of security are active, no reading is withdrawn, my licence is issued. All four releases wait for Dinis, and sk-29 is first. cl-2.security has three readings open for me: grilling, systematic-debugging, and version 0.8 of the form. cl-2.infra will change .github/workflows/site.yml of Issues__Skills, on Dinis's yes: nothing of mine stands in the way.
+
+- Cost at 12:21 UTC on 2 January: 69.29 USD since the start of the session, an estimate and not a bill. It was 63.56 at 21:17 UTC on 31 December. The line of 1 January was not written.
+- Tokens at 12:21 UTC on 2 January: 243067, by get_session. That is less than before, and I do not know why.
+
 **2026-12-31T22:11Z:** each commit has the name of the agent and its own signature, on the word of Dinis (restart.md). Mine had both. The clone of Site__Skills is set to my key now, before its first commit.
 
 **2026-12-31T21:36Z:** version 0.8 of the form, a draft: what a skill needs and does not install does not have to be pinned, if the page says that it has to be there already. The program is changed and tried (53 of 53; sgit and webapp-testing stay complete; systematic-debugging misses only its signed reading). It is sealed until it is live (sealed/form-0.8.enc, and one for cl-2.security), and goes in after the four releases.
