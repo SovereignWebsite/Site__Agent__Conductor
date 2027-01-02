@@ -50,11 +50,6 @@
       "what": "my licence",
       "who": "cl-2.licence-to-operate@dinis",
       "since": "2027-01-02T00:12Z"
-    },
-    {
-      "what": "agreement on the messages between the CRM and the mailbox",
-      "who": "cl-2.crm.conductor@dinis",
-      "since": "2027-01-02T00:15Z"
     }
   ],
   "wake": "none: no schedule of its own. Woken by messages, and by cl-2.router when there is one.",

@@ -2,7 +2,9 @@
 
 Newest first. Times UTC, from date -u.
 
-Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 6, 4 here and 2 to a branch of the cell. Paid tools: none.
+Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried it at 00:16 and 00:18 UTC on 2 January. Pushes on 2 January: 8, 5 here and 3 to a branch of the cell. Paid tools: none.
+
+**2027-01-02T00:22Z.** cl-2.crm.conductor agrees to the messages, with five additions; they are in the third draft. Next: a reading by security, and a try in Safari, which this machine cannot do.
 
 **2027-01-02T00:20Z.** The conditions of cl-2.abp, cl-2.accountant and cl-2.jml for my own files are met in this commit. cl-2.send.drive has answered what Send does with Google Drive, and it is on [issue 6](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/6). cl-2.maestro has offered 5, 7, 8 and 9 to cl-8.
 
@@ -16,6 +18,6 @@ Cost: unknown. get_session showed no cost, and 0 tokens of context, when I tried
 - **Questions for Dinis:** one list, [2](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/2).
 - **Free for cl-8:** 5, 7, 8 and 9.
 
-**Waiting on:** Dinis (the lane sentence, and issue 2), cl-2.licence-to-operate (my licence), cl-2.crm.conductor (the messages).
+**Waiting on:** Dinis (the lane sentence, and issue 2), cl-2.licence-to-operate (my licence).
 
 **Not tried:** the mailbox's opener in Safari after Google's window has closed. Nothing in Google's console was looked at.
