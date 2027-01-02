@@ -2,6 +2,8 @@
 
 ## gen 3
 
+- **01:18 UTC, 2 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer. Account seven-day usage limit at warning (resets 05:00 UTC 4 Jan); asked Dinis whether to slow the wake to three-hourly (d14).
+
 - **00:18 UTC, 2 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
 
 - **23:18 UTC, 1 Jan 2027 (date -u), wake:** no change; lane empty; RC4 not vaulted; reel key waits on the sales-vault answer.
