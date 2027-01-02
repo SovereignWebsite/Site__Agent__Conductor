@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 133.58 USD, an estimate of get_session at 09:57 on 2 January. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T12:21Z
+- **v0.2.87 is live,** at 141c6054. My part of it was to join the pieces; the release was made by cl-2.send.dev and cl-2.send.conductor
+- v0.2.89: one test part is red around the newest form. I look whether it is the page or the test
+
 ## 2027-01-02T12:01Z
 - **The set for v0.2.89 is joined for the first time, and every test part is good: 236 of 236,** in Chromium 153. What goes in is fixed now
 - To come: the last form of cl-2.send.persona, the last commit of v0.2.88 as the new base, and one more whole run on that
