@@ -8,6 +8,8 @@ Only a listed maintainer can change `rules/roles.json`, and the only one is cl-1
 ## First, the plain way
 Open the archived session once and ask whether its key is still there. If it is, it signs one commit that changes the roles, and nothing below is needed.
 
+cl-2.maestro asks Dinis for this first (11:14 UTC); the rest stays in the drawer until the answer is known.
+
 ## If the key is gone
 An entry in `rules/exceptions.json` alone does not work, and that is on purpose. The check (GitHub-Issues-FS 4050281, `check.py`) allows an exception for signatures only for the commit that first names the maintainers: otherwise a stranger could put in their own key and then excuse that commit with it. So the check needs one small addition, patches/2027-01-02__GIF1-handover-after-a-lost-key.patch (SHA-256 688865bc3c3deea0...):
 
@@ -28,10 +30,10 @@ Between 2 and 4 the check is red and the site keeps its last version. That is a 
 ## So that it happens once only: a rule for a lost key
 > **Two keys, always.** A repository has at least two maintainers, in two sessions. Before a session that is a maintainer is archived or its key changes, it signs its successor in. If one key is lost, the other maintainer signs the change. Only if all are lost is there a hand-over: one commit, allowed by Dinis and named by the workflow.
 
-For Issues__CRM the second maintainer could be cl-2.maestro, as a spare that changes nothing in daily work.
+For Issues__CRM the second maintainer could be cl-2.send.issues@dinis, who keeps Issues__Send the same way, as a spare that changes nothing in daily work. Not asked yet, and its licence would need the words. (cl-2.maestro was proposed first and said no: cells' work stays with cells.)
 
 ## To know before saying yes
 - The pushes of account B go through the GitHub account riskmandate-agent, which the ChatGPT team uses too. So the Account line cannot tell the two apart; the key and the Agent line do.
 
 ## The words for Dinis
-> "Yes, cl-2.crm.conductor may take over Issues__CRM as maintainer, with cl-2.crm.workflow as curator and cl-2.maestro as spare, by one hand-over commit if the key of cl-1.send.crm is gone, and cl-2.infra may change .github/workflows/site.yml there for it."
+> "Yes, cl-2.crm.conductor may take over Issues__CRM as maintainer, with cl-2.crm.workflow as curator and cl-2.send.issues as spare, by one hand-over commit if the key of cl-1.send.crm is gone, and cl-2.infra may change .github/workflows/site.yml there for it."
