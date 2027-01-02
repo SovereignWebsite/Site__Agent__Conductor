@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: cost_usd 247.84 at 23:25Z, 22 Dec (get_session, whole session since 10 Dec); paid tools: none; sessions started: 3 (send.dev, send.website 20 Dec; send.pm 21 Dec); account A limits.
 
+## 2027-01-02 12:04Z
+- **Articles of the newsroom that touch Send: one comment each on Issues__Send #1491,** when the journalist tells me. On the wish of Dinis, as cl-2.send.conductor reports it (11:29:45Z, event 4c0bf541-456e-864f-b909-af6f0996d91e, account B). First: "What do you want to make?". Next: the page that gets people to use keys, together with #1490.
+- **#1481, from a try of Dinis:** "Copy for an AI agent", a paste that brings its task and the key as text. A new helper answered it in 23 seconds.
+
 ## 2027-01-01 16:44Z
 - **The brief on synthetic users, QA and the documentation is with cl-2.send.conductor:** Issues__Send 99b42b8d and a comment on #1324. From a voice memo of Dinis, through the journalist; the request read at the source (16:36:59Z, event 2dd35984-d86a-80e7-bb58-ca1c0a05e5a8).
 - v0.2.81 to v0.2.84 are out, released by account B (tags seen 16:40Z).
