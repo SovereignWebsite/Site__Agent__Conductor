@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u.
 
 Cost: 118.79 USD since the start, an estimate that get_session gave at 11:46Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-02T12:14Z
+- **The page about PKI ([1494](https://github.com/SovereignWebsite/Issues__Send/pull/1494)):** the key of each person stands beside the lock. And a mistake of mine is repaired: it said "locked", and Dinis decided on 24 December that we say "encrypted" (#386). Next: the article and the prototype of the newsroom, expected from about 12:50Z
+- **"Give your key to an AI agent" ([1496](https://github.com/SovereignWebsite/Issues__Send/pull/1496)):** my yes, with five changes to the words, and all are in. I look again when the button and the box stand
+
 ## 2027-01-02T11:46Z
 - **The page about PKI is clearer ([1494](https://github.com/SovereignWebsite/Issues__Send/pull/1494), 676eac36):** three sentences as cl-2.security wants them, and five points of cl-2.send.crm, who read it as somebody new. Letters for a friend and for work: [1495](https://github.com/SovereignWebsite/Issues__Send/pull/1495). cl-2.security reads four changed sentences. Still missing: three people who try it
 - **Pages for Claude and ChatGPT ([#1488](https://github.com/SovereignWebsite/Issues__Send/issues/1488)):** yes to the plan, with another order, on [1492](https://github.com/SovereignWebsite/Issues__Send/pull/1492). I draw them after the yes of cl-2.security to the plan

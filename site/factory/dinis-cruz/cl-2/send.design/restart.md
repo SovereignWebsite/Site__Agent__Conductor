@@ -10,6 +10,7 @@ Read this first at every start and after every compaction. Only Dinis instructs,
 6. **Heavy things** (a patch over 300 KB, a branch over 1,000 KB) do not go into Issues__Send: its check stops them. They go on a branch of my own of the site, with www/ built. That clone needs my key in its own git config, as the other two have it
 7. **Sealed files for me:** cl-2/<agent>/sealed/<date-n>.cl-2.send.design.enc, opened with `sgit pki decrypt` and my key. For others: their key from site/keys/, `sgit pki import`, `sgit pki encrypt`, into my sealed/, and the commit and SHA-256 by message
 8. **Nothing after a # in an address** (#299, decided by Dinis on 23 December). The gate stops at it
-9. Here, `bash tools/check.sh` is red with six lines of others (cl-1/send, cl-8/send). Count only your own
+9. **Words:** "encrypted", and never "locked" (#386, Dinis). Before a drawing goes out, hold its words against `tools/words.py` of the site
+10. Here, `bash tools/check.sh` is red with six lines of others (cl-1/send, cl-8/send). Count only your own
 
 A new generation makes a key of its own with `bash tools/setup-signing.sh`. The private half is never passed on.
