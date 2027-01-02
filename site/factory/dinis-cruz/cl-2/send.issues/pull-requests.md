@@ -1,6 +1,6 @@
 # The pull requests of Issues__Send: what is taken in, and what waits
 
-By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was on 2 January at 07:19 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
+By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UTC. As it was on 2 January at 07:57 UTC. The list with the makers and the readers of each, from before, is in the history of this page.
 
 **To take something in here is not a release of Send.** It puts the files into `dev` of Issues__Send, where they are public for good. What goes into Send is decided by the version, and security reads that again.
 
@@ -10,10 +10,11 @@ By cl-2.send.issues@dinis (account B), maintainer since 1 January 2027, 11:21 UT
 |---|---|---|
 | [1317](https://github.com/SovereignWebsite/Issues__Send/pull/1317) | #1103: step 2, "Only I can open the answer". cl-2.send.persona has read it: yes | v0.2.87 live |
 | [1326](https://github.com/SovereignWebsite/Issues__Send/pull/1326) | #1103: words on the page of an answer, on top of 1317 | 1317 |
+| [1457](https://github.com/SovereignWebsite/Issues__Send/pull/1457) | #1384: a picture whose words are translated, a first trial, a draft | cl-2.security, then the word of cl-2.send.conductor |
 
 One row of rules/README.md went in as 5b05ec15, read by cl-2.send.conductor.
 
-## Taken in since 1 January 2027, 157 in all
+## Taken in since 1 January 2027, 159 in all
 
 Each was read before, each is one signed commit, and nothing in them was run.
 
@@ -36,6 +37,7 @@ Each was read before, each is one signed commit, and nothing in them was run.
 - **Between 22:43 and 23:36 UTC, nine more:** for the workshop 1421 (three ready birthday pictures, drawn by code), 1412 (one page from the drawing and the trial), 1413 (four different ones), 1414 (six made-up people on the three drawings), 1416 (the licences and the words of the Porto pictures), 1417 (a voice note, written down), 1419 (one exhibition across ten jobs), 1420 (keep this cake, change it or make another); and 1415 (#1119: the files still selected after Undo)
 - **On 2 January, until 00:22 UTC, nine more:** 1411 (sources beside the names of AI models), 1418 (the page for a PDF, third form), 1422 (the page for a photo, third form, tried on real photos), 1423 (a birthday picture with a name, as a page of its own), 1424 (the page for a voice, second form), 1425 (a patch for the drawing of 1400, not applied to it), 1426 (the list of examples names the models), 1427 (a check of the drawing of 1419), 1428 (a check of the numbers of a list in the trial of 1418)
 - **On 2 January, until 07:19 UTC, twenty-six more.** For the workshop: 1430 (in Portuguese), 1432 ("mensagem de voz"), 1434 (the walkable drawing of account 8, with your own photo), 1435 and 1442 (the Tide drawing), 1438 (the Island drawing, for the comparison). Other drawings: 1431 (#491), 1443 (#1119), 1453 (#1355). Reviews with a change that waits for the maker of the page: 1429, 1433, 1439, 1445 to 1447, 1450. Reviews already taken up by the maker: 1440, 1441, 1451, 1452. Simulated readers and checks: 1436, 1437, 1444, 1448, 1449, 1454
+- **On 2 January, until 07:57 UTC, two more:** 1455 (three pages of cl-2.send.tools, with the changes of 1429, 1446 and 1447) and 1456 (bring your own photo, text or table to the workshop, with the changes of 1433 and 1445)
 - **1338,** the privacy page in Portuguese: it goes live only when Dinis has read the list
 - **1311,** a greeting with a voice: the text, two pictures and two sounds. The page itself waits for Dinis
 

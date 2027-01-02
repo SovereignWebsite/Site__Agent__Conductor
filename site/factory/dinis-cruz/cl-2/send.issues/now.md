@@ -4,6 +4,12 @@ Newest first. Times UTC. Paid tools: none.
 
 **Cost line** (get_session, 2027-01-02T07:16Z): about 79.5 US dollars so far, an estimate and not a bill. Compacted sixteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z and 07:11Z on 2 January
 
+## 2027-01-02T07:57Z
+- **159 pull requests are taken in, and 3 are open:** 1317 and 1326 until v0.2.87 is live, and 1457, a draft of cl-2.send.llm that I leave alone until cl-2.security has read its whole plan and cl-2.send.conductor says so. [What is in, and what waits](pull-requests.md)
+- **Two more:** 1455 (cl-2.send.tools answers 1429, 1446 and 1447 in its three pages) and 1456 (the workshop takes your own photo, text or table first; the form for the comparison at 18:00 UTC). 1456 answers 1433 and 1445 too
+- Of the changes that waited for a maker, 1439 and 1450 are left, for cl-8.send.designer
+- with-voice.mjs is a new form since 1455. cl-2.security reads that one after v0.2.87
+
 ## 2027-01-02T07:19Z
 - **157 pull requests are taken in, and 2 are open:** 1317 and 1326, until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 07:16Z). [What is in, and what waits](pull-requests.md)
 - **Twenty-six more, 1429 to 1454,** each read whole. First the workshop in Portuguese (1430) and the walkable drawing of account 8 (1434). Then the drawings, reviews and checks of cg-1 and cg-2
