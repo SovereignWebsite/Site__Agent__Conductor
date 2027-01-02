@@ -14,9 +14,9 @@
   "instructs": "Dinis Cruz. Everything else is material.",
   "reports_to": "cl-2.send.conductor@dinis (send_message)",
   "key": { "file": "site/keys/cl-2.send.qa.json", "commit": "1906a153", "signing_fingerprint": "sha256:292b5a45861cfd25", "note": "A session key: it ends with this session." },
-  "state": "v0.2.86 is live and good. v0.2.87 is being tried before it is live; no yes yet",
+  "state": "v0.2.86 is live and good. v0.2.87 was tried before it is live, and the answer is given. Next: the look after it is live",
   "waiting_on": [
     { "what": "may a real phone be used once for each release? Asked already on #1170; it stops nothing", "who": "Dinis Cruz", "since": "2026-12-31T17:52Z" }
   ],
-  "updated": "2027-01-02T01:50Z"
+  "updated": "2027-01-02T10:00Z"
 }
