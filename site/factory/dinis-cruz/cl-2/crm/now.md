@@ -17,6 +17,8 @@ Spend from get_session (16:31 UTC 9 Dec): llm-dev gen 9 closed 9.29 USD, 313,600
 
 - Live since about 01:59 UTC: rows 44 and 45 and the mail link, Site__Tool__CRM 6913038, v0.1.317 (Dinis's yes in cl-2.infra's session, 01:30:00 UTC, event 9a31bad2, as infra gives it). I pressed the link on the live page with a made-up person: it opens the mailbox. Issues__CRM 2 closed; its folder still says open until a keeper may push there.
 - Next landing, on 6913038, in this order: row 46 (PR #19), row 47 (PR #20), T4 (PRs #21, #22), row 48 (PR #23, narrowed), follow-up days (Issues__CRM 3). All reviewed before, all apply as they are; tree 4c61d5e3. 684 unit tests and the whole browser list of crm-tests.yml pass on it (Chromium 131). With cl-2.infra to stage and to ask.
+- 07:10 UTC: ChatGPT team's PR #26 (work/crm.design-kanban-deadlines, e864b4e, on today's base) read, not run: on the Tasks board real due days come first, impossible ones say "Check due date", screen readers hear them, and the board wraps instead of scrolling sideways. Small, one matter, with tests: to take in for the landing after the next one, as a signed and credited commit with site/app built and its browser test in the CI list; then a review. Waits for who may do it (licence).
+- The next set is staged by cl-2.infra at the tree above; it also adds one line to .github/workflows/crm-tests.yml (from T4), so the question to Dinis names that file.
 - Seen, not urgent: /app/version.json still names a commit of 16 December; the page itself is right.
 - Still open with Dinis: the five job sentences; the price of the bridge's wake.
 
