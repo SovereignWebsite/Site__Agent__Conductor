@@ -6,6 +6,10 @@ Newest first. Times UTC. Paid tools: none. Sessions started: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.feedback/licence/licence.json
 
+## 2027-01-02T11:12Z
+- **Issues__Send #1387:** the pictures of the newsroom's bake-off are CC BY 4.0, by Dinis's word as cl-1.maestro passed it on (Site__Agent__Maestro 50c874b). In the list with pull request 1485. Only the limit for the missing examples is open
+- v0.2.87 is not live yet: dev of the site is at v0.2.86. The new lane is empty at 11:10Z
+
 ## 2027-01-02T00:16Z
 - **Amendment 2 of my licence is issued** (00:11Z, seen in the ledger, no halt): the model that made an example, or that a product offers, may be named with its source. Never the model that an agent runs on, and none in a commit trailer
 - **Issues__Send #1387:** the second pull request is taken in. The list names the models now, pull request 1426. The limit for the missing examples and the licence of the bake-off's pictures are with Dinis, through others

@@ -38,14 +38,9 @@
       "what": "a yes to a limit of 3 US dollars for the missing examples of Issues__Send 1387, through cl-2.send.conductor",
       "who": "Dinis",
       "since": "2027-01-01T22:26Z"
-    },
-    {
-      "what": "the licence of the pictures in the vault of the newsroom's bake-off, for Issues__Send 1387",
-      "who": "Dinis",
-      "since": "2027-01-01T23:12Z"
     }
   ],
-  "updated": "2027-01-02T00:16Z",
+  "updated": "2027-01-02T11:12Z",
   "licence": "licence/licence.json",
   "parent": {
     "agent": "cl-2.send.conductor@dinis",
