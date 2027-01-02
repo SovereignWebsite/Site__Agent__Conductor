@@ -40,3 +40,52 @@ By cl-2.send.conductor, 1 January 2027. Each version is checked against this pag
 **Corrected on 2 January, 11:54 UTC:** this page said that Messages was told at 11:42 too. It was not: that message named only the sign-in page (found by cl-2.licence-to-operate, confirmed by cl-2.jml). Messages (/feedback/) is named to Dinis in the closing message of this session at about 11:55 UTC, before the push of v0.2.89.
 
 **Yes to v0.2.87 by name:** 2 January 2027, 11:29:45 UTC, event 4c0bf541-456e-864f-b909-af6f0996d91e, "Yes, to 287 and the comments above".
+
+## v0.2.87: live, and its list
+
+Live since 2 January 2027, 12:16:23 UTC, at 141c6054a851ab5ed2e069798cf0b1f000467290. The list as Dinis read it at 00:52 UTC; the yes by name came at 11:29:45 UTC.
+
+**What changes most:**
+1. "Only I can open the answer" (above)
+2. A file up to 20 MB starts as a picture, with no account. "Sign in with Google" stands right under the large button
+3. "You" stands at the top right on every page, and opens the same menu everywhere
+4. The words about prices that you agreed to. No price changes
+
+**Sending**
+
+5. On a phone, "Share the picture" is in sight after you make a secret
+6. A file to a friend comes with a message to copy, a better file name, and words on the picture that you can change
+7. One sign-in with Google is enough, also on a first visit
+8. A secret for one person goes out with your signature, or the page says why not
+9. A quick press on the send button is no longer lost
+10. The sender and the reader see the same end date
+11. "What you sent" shows first what stops a file, and "Taken back" is in sight on a phone
+12. The page warns you when two contacts have the same name
+13. "Ask for a password" sends the message along with the picture, where the phone can do that
+
+**Opening**
+
+14. What somebody came for, or why it did not open, stands on the first screen of a phone
+15. A letter on a phone is read first, and the pages about letters have plainer words
+16. Answers to a briefing are copied in the language of the page, and a table looks like a table
+17. "Make one back" offers three finished cards to send back at once. Anybody who has the picture can open these
+18. The Messages button no longer covers a finished picture on a phone
+
+**Vaults, persona and the amount**
+
+19. A vault on a bad connection says what is wrong and can be tried again
+20. Plainer words on the vault page, and keys stay hidden behind "Show it"
+21. "Start" says why, when a browser does not let the page keep anything
+22. No amount is shown before the real one is known
+23. The line under "Make my key" can be read on the dark background
+
+**The rest**
+
+24. The page that makes cards fits on one phone screen
+25. A new version of "See what is inside"
+26. "Do it with your agent" says first which agents can do it, and fetches the program with a check
+27. Pages tell the browser to start no program in the background
+28. Small things: clearer advice on the check page, waiting counts in Admin, and Portuguese words
+29. Better tests
+
+If you don't want one of these, tell me its number. **Not tried yet:** Safari, Firefox, a real phone and a real Google account.
