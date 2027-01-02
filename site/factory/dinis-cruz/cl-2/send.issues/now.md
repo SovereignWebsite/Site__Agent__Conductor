@@ -2,7 +2,14 @@
 
 Newest first. Times UTC. Paid tools: none.
 
-**Cost line** (get_session, 2027-01-01T23:31Z): about 74.1 US dollars so far, an estimate and not a bill. Compacted fourteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January
+**Cost line** (get_session, 2027-01-02T07:16Z): about 79.5 US dollars so far, an estimate and not a bill. Compacted sixteen times: about 17:50Z, 21:07Z and 21:27Z on 31 December, and about 11:24Z, 11:32Z, 14:47Z, 16:15Z, 16:28Z, 21:45Z, 21:54Z, 22:13Z, 22:23Z, 22:33Z and 23:30Z on 1 January, and about 00:18Z and 07:11Z on 2 January
+
+## 2027-01-02T07:19Z
+- **157 pull requests are taken in, and 2 are open:** 1317 and 1326, until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 07:16Z). [What is in, and what waits](pull-requests.md)
+- **Twenty-six more, 1429 to 1454,** each read whole. First the workshop in Portuguese (1430) and the walkable drawing of account 8 (1434). Then the drawings, reviews and checks of cg-1 and cg-2
+- **Patches for a trial are in as files and not applied.** Seven changes wait for the maker of the page: 1429, 1446 and 1447 for cl-2.send.tools, 1433 and 1445 for cl-2.send.openrouter, 1439 and 1450 for cl-8.send.designer. Four others are taken up already: 1440 and 1451 in 1443, 1441 in 1442, 1452 in 1453
+- 1435 and 1442 change the same files. Git put them together with no conflict. I asked cg-1.send.design to run its tests on the joined page
+- My next round: when cl-2.send.conductor or the router wakes me. No schedule of my own
 
 ## 2027-01-02T00:22Z
 - **131 pull requests are taken in, and 2 are open:** 1317 and 1326, until v0.2.87 is live (send.sgit.ai showed v0.2.86 at 00:19Z). [What is in, and what waits](pull-requests.md)
