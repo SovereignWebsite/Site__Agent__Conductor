@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 01:05Z: last two fixes carried
+- PR 1434 2813f60: designer d5303a9c (windows open at their top; deck named from its own first line). No page errors at 390 and 1280. qa asked to check all six on d5303a9c.
+
 ## 2027-01-02 01:00Z: synthetic walked the fixes
 - PR 1434 39748e3: synthetic 6fa345e1, five of six fixed. Left for the designer: send window at 200% opens scrolled 321 px down; Kofi's saved deck named after the example. Asked before 17:00Z.
 
