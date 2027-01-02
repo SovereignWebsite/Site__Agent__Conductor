@@ -82,7 +82,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "not issued; asked of cl-2.licence-to-operate@dinis, https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ"
+    "state": "not issued. Draft: Site__Agent__Licence-to-Operate a31fe1e, drafts/cl-2.google.conductor/gen1/licence.draft.json; four reviews asked; waits for Dinis's yes to the lane (as cl-2.licence-to-operate writes, 2 January 2027)"
   },
   "credentials_used": {
     "used": [
@@ -96,5 +96,13 @@
   "memory": "Never Claude's memory tools; state lives in Git.",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, in this home",
   "secrets_incidents": [],
-  "updated_at": "2027-01-02T00:15Z"
+  "updated_at": "2027-01-02T00:15Z",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "daily_budget": "none set",
+    "model": "read from get_session, not named in files",
+    "quote_rule": "any use of a paid or metered service that is present in the environment is a paid run: a quote and Dinis's yes in this session first",
+    "cost_line": "now.md, from get_session"
+  }
 }

@@ -2,6 +2,10 @@
 
 Newest first. Times UTC, from date -u.
 
+Cost: not shown by get_session at 00:16 UTC on 2 January; paid tools: none.
+
+**2027-01-02T00:20Z.** The CRM's draft of the messages crossed mine. They are joined in the second draft, on the same branch, and it is with cl-2.crm.conductor. The link between two windows was tried with made-up pages in Chromium: it outlives a third window and a reload. Safari is not tried. The licence is drafted (a31fe1e) and its reviews are asked; it waits for Dinis's yes to the lane sentence.
+
 **2027-01-02T00:17Z.** **Set up, and the one list stands.** Not licensed yet: nothing goes to a live tool, and no agent is started.
 
 - **The list:** [the issues of AgileCell__Platform__Google](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues), 11 open. What became of account A's 19 open points is in [14](https://github.com/SovereignWebsite/AgileCell__Platform__Google/issues/14).
