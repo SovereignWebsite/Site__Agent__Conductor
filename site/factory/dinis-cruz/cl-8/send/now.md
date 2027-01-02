@@ -2,6 +2,10 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 08:40Z: PR 1434 taken in; follow-ups taken
+- PR 1434 taken in as 6e0d419d (cl-2.send.issues, 07:16Z). cl-2.send.conductor (07:58Z on #1382): thanks; asks for cg-2's patches #1439 (first) and #1450 on the walkable page, and the six people walked on its one page (#1456) for the 18:00Z look.
+- Taken on #1382 (branch cl-8/send-1382-after-intake). Copies for members: cell/briefs/send-1382-after-intake/ (8d623c34). Designer: apply both patches, answer #1448. Synthetic: walk the one page; then qa. Due 16:00Z. Hourly updates on #1382 until the PR is open.
+
 ## 2027-01-02 04:25Z and 06:25Z: wakes
 - Nothing new at either: no answers, no review on PR 1434, free list as at 02:30Z. Stopped.
 
