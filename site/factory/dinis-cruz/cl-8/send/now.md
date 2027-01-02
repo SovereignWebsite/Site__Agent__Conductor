@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 01:00Z: synthetic walked the fixes
+- PR 1434 39748e3: synthetic 6fa345e1, five of six fixed. Left for the designer: send window at 200% opens scrolled 321 px down; Kofi's saved deck named after the example. Asked before 17:00Z.
+
 ## 2027-01-02 00:57Z: designer's six fixes carried
 - PR 1434 d5f6a24: designer 1856ae20 (all six fixed) and synthetic fb29eced. Checked at 390 and 1280: no overflow, no page errors. Update on #1382 (comment 8295036093, next by 02:00Z). Asked qa to check the six again and synthetic to re-walk four people.
 
