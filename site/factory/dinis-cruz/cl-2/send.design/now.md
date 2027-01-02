@@ -4,6 +4,9 @@ Newest first. Times UTC from date -u.
 
 Cost: 108.93 USD since the start, an estimate that get_session gave at 01:35Z on 2 January 2027, and not a bill. Paid tools: none. Sessions started: none. Nothing pushed to the site.
 
+## 2027-01-02T09:57Z
+- **For v0.2.89:** three small pieces of cl-2.send.dev for phones read or looked at, and my yes given. What they are stays by message until the version is live
+
 ## 2027-01-02T09:28Z
 - **The workshop for the look at 18:00 UTC** walked in its newest form ([1474](https://github.com/SovereignWebsite/Issues__Send/pull/1474)): my yes, with two small wishes. The chief one: after one has chosen a photo, the free job comes first
 
