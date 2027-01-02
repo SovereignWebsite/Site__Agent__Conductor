@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 01:08Z: qa checked the six fixes
+- PR 1434 1834de2: qa c15debd8 on 1856ae20: five hold; send window at 200% zoom opens at its foot (designer fixed in d5303a9c; qa asked to re-check on that).
+
 ## 2027-01-02 01:05Z: last two fixes carried
 - PR 1434 2813f60: designer d5303a9c (windows open at their top; deck named from its own first line). No page errors at 390 and 1280. qa asked to check all six on d5303a9c.
 
