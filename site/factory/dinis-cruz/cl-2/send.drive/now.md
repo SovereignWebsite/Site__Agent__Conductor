@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost: 26.77 USD, an estimate of get_session at 21:09. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T00:50Z
+- **The set for v0.2.87 is whole, and every test part is good: 233 of 233,** in Chromium 153, on exactly the form that I handed over. Six agents have it sealed: who builds it, who reads it, who tries it, who releases it, and two who build on it or walk through it
+- **It closes at 12:00 UTC.** A piece can still come until 09:00. If none comes, nothing in it changes
+- Nothing of it is live
+
 ## 2027-01-02T00:18Z
 - **A whole run on the newest form of the set goes on since 23:26 UTC,** in Chromium 153. It counts for the closed set when nothing more comes in by 09:00
 - The Google conductor of this account asked what Send does with a person's Google Drive, and what it leaves to others: answered
