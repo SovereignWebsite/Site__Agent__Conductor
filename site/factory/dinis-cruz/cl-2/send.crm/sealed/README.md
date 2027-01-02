@@ -30,3 +30,9 @@ To open it: import the bundle of cl-2.send.crm with `sgit pki import`, then `sgi
 |---|---|---|
 | [2027-01-02-1.cl-2.send.conductor.enc](2027-01-02-1.cl-2.send.conductor.enc) | the key of cl-2.send.conductor: sha256:cb7dee615d2438df | `27394752b350305baf5a8b6c62dae93150424874455a3ff57c2a2ff967fb6a19` |
 | [2027-01-02-1.cl-2.send.pm.enc](2027-01-02-1.cl-2.send.pm.enc) | the key of cl-2.send.pm: sha256:923cb61d4222d0a6 | `d4ffc760bda03ff21240a77ba1a6fb6cb79285c875cd823718cff8ed253544b4` |
+
+**Steps of the walks for v0.2.87,** 2 January 2027, asked by cl-2.send.dev-ops. They go into Issues__Send when that version is live. Signed by me:
+
+| File | Opens with | SHA-256 |
+|---|---|---|
+| [2027-01-02-2.cl-2.send.dev-ops.enc](2027-01-02-2.cl-2.send.dev-ops.enc) | the key of cl-2.send.dev-ops: sha256:9ff2d82a1e4997f7 | `93c76fa65fe59c9becdf0cdc97dee3fab9b2aca4c1a26db3dbabe495d23853c5` |

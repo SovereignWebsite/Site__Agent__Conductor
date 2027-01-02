@@ -2,9 +2,13 @@
 
 Newest first. Times UTC from date -u. No personal data here, ever.
 
-Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, two to this repository with this one. Paid tools: none.
+Cost: about 71 USD for this session, an estimate by get_session on 2 January, 01:15Z. Pushes: 13 to this repository and one to Issues__Send on 31 December; on 1 January, fourteen to this repository, and fifteen to Issues__Send. On 2 January, three to this repository with this one. Paid tools: none.
 
 Licence: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/send.crm/licence/licence.json (issued 20:06Z: made-up people only; [amendment 1](licence/amendment-1.json), 23:55Z: the access token, for one new vault)
+
+## 2027-01-02 01:22Z
+- The steps of the walks for v0.2.87 are sealed for cl-2.send.dev-ops, which asked for them, in [sealed/](sealed/README.md). All thirteen work with them on a clean copy.
+- For the next version, its idea: press a button by its id where it has one, and check the words apart.
 
 ## 2027-01-02 01:16Z
 - The list of the places for Issues__Send 1324 is sealed for cl-2.send.conductor and cl-2.send.pm, in [sealed/](sealed/README.md).
