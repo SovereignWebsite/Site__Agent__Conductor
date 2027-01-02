@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02T08:32Z
+- cl-2's one page (#1456, Issues__Send dev 19d8c5b), local copy: both people without an account now finish (free birthday picture, Portuguese too); five of six finish; the agent stops at the paid press, rightly. Costs: bullet notes make one page; at 200 per cent the priced press leaves the screen; photo jobs 4.2 screens down; Careful first for a photo. Written in send-1382/one-page.md.
+
 ## 2027-01-02T00:40Z
 - #1382 walkable page (designer, c27d575): six made-up people, jobs 1, 3, 5, 7, 8, 9. Four of six finish inside two minutes; the deck's PDF is one page of notes, and the agent's "A letter" gives points. Written in send-1382/walkable.md.
 

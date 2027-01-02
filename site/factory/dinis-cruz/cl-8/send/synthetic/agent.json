@@ -71,6 +71,12 @@
       "what": "six made-up people press through the designer's walkable workshop (jobs 1, 3, 5, 7, 8, 9)",
       "state": "walked and written; qa checking",
       "output": "send-1382/walkable.md"
+    },
+    {
+      "id": "#1382 after intake, one page #1456",
+      "what": "the same six made-up people on cl-2's one page, for the 18:00 UTC look",
+      "state": "walked and written; qa to check",
+      "output": "send-1382/one-page.md"
     }
   ],
   "state": "#1382 walked (Site__Platform__Openrouter b042823, local, made-up OpenRouter); qa checking",
@@ -86,6 +92,6 @@
       "since": "2026-12-10T19:08Z"
     }
   ],
-  "updated": "2027-01-02T00:40Z",
+  "updated": "2027-01-02T08:32Z",
   "handover_at": "600k context, not before (Dinis, 11 Dec 10:44Z; Maestro e2afb83)"
 }
