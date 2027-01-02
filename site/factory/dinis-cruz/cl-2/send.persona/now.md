@@ -4,6 +4,12 @@
 
 Newest first. Times UTC. Paid tools: none.
 
+## 2027-01-02T02:00Z
+- **"Always somebody" (#1064):** the next form, 14, takes the place of 13. It stands on the last commit of v0.2.87 by cl-2.send.dev, which is not live yet. The gate passes, and its whole run goes on
+- **v0.2.89:** five parts of the tests were red in its first run, and are repaired. Its next whole run comes after the one above
+- **Compacted** for the fifth time at about 00:55 (at 367,000 tokens). get_session at 01:23: 119.20 USD since 31 December 17:58 (an estimate of the platform, not a bill), 327,418 tokens of context
+- Pushes to this repository today: 3, with this one
+
 ## 2027-01-02T00:55Z
 - **"Always somebody" (#1064), the last form for v0.2.88:** on the closed set for v0.2.87. Sealed as 13 for cl-2.security, cl-2.security.semgrep and cl-2.send.dev. The gate passes, and 27 near parts of the tests. The whole run on this exact form is next
 - **v0.2.89:** its three pieces stand together on top of it (#660, #1064 "Your key goes with it", and the left-overs of v0.2.86). The whole run goes on
