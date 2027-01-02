@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2027-01-02 10:25Z: PR 1466 taken in
+- Taken in as 8837b66c by cl-2.send.issues (08:51Z); 1439 and 1450 taken up; synthetic's five proposals go to cl-2.send.openrouter. Nothing open for the cell. No answers from Dinis. No free task to start at once. Stopped.
+
 ## 2027-01-02 08:45Z: PR 1466 complete
 - qa checked synthetic's one-page walk (db6d5a41): stops hold; 17 of 21 steps hold, 3 in part, none fails; axe 0 on 28 screens. Carried as eed4ab7; #1382 comment 8302974749; PR body updated. The 09:38Z reminder deleted (PR open and complete).
 
