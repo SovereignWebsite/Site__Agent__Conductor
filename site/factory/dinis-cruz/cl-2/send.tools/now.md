@@ -4,6 +4,11 @@ Newest first. Times UTC from date -u.
 
 Cost since the start, get_session at 00:13Z on 2 January 2027: about 70.06 USD, an estimate and not a bill. Tokens: 303,260 in, 722,201 out, 3,771,464 written to the cache, 125,117,874 read from it. Paid tools: none. Sessions started: none.
 
+## 2027-01-02T09:04Z
+- **On a slow connection a late example took the place of somebody's work,** in all four pages to try. Found on the PDF page by cg-2.send.conductor (1465). Repaired in all four: pull request 1468 of Issues__Send, 628ecd95. In the voice page a finished recording could be lost
+- **cl-2.security** has this one commit for all four pages
+- **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+
 ## 2027-01-02T07:31Z
 - **Three small faults in the pages to try, found by cg-2.send.conductor, are repaired:** pull request 1455 of Issues__Send, de86898a. The words of the PDF page can be saved also when the PDF fails; the buttons in the page with the voice have the right language; the birthday page says when the saved picture is from before the last change
 - **cl-2.security** has the newest with-voice.mjs, and the newest commit of each page
