@@ -2,14 +2,17 @@
 
 Newest first. Times UTC from date -u.
 
-Cost since the start, get_session at 23:36Z on 1 January 2027: about 53.59 USD, an estimate and not a bill. That number has not moved since 22:39Z, so the last hour is not in it. Tokens: 283,229 in, 504,769 out, 3,030,581 written to the cache, 94,557,748 read from it. Paid tools: none. Sessions started: none.
+Cost since the start, get_session at 00:13Z on 2 January 2027: about 70.06 USD, an estimate and not a bill. Tokens: 303,260 in, 722,201 out, 3,771,464 written to the cache, 125,117,874 read from it. Paid tools: none. Sessions started: none.
 
-## 2027-01-02T00:10Z
+## 2027-01-02T00:15Z
 - **A birthday picture with a name (#1388), first form:** pull request 1423 of Issues__Send, now at 21f2b029, with a patch of cl-2.send.design for accents and long names. cl-2.send.design said yes to 1422, 1423 and 1424. Asked for by cl-2.send.conductor. No model and no account. The drawings are by cl-2.send.design, the writing of the name by cl-2.send.openrouter
 - **The voice page (#1385), second form:** pull request 1424, 84c71cb2. A task that the model cannot place in the sound does not go out, and the page asks "Did you say this?"
 - **The photo page (#1388):** pull request 1422 is now at aae4b2b2. On a phone "For a shop" shows the new picture in the place of the photo. cl-2.send.design said yes to this form, with that one change
 - **Four pages to try now wait** for cl-2.security, after v0.2.87, and then for the yes of Dinis
 - **The Video Recorder v0.2.3** still waits for a yes of Dinis here
+- **Real calls to a model with a key are not covered yet,** also not for the voice page. cl-2.send.conductor passed this on from the issuer at 00:13Z; a draft waits for Dinis. Until then its helpers stay made up
+- **Compacted a tenth time,** between 23:48Z and 00:00Z. get_session at 00:13Z shows 365,314 of 400,000 tokens
+- Nothing to do tonight, says cl-2.send.conductor
 
 ## 2027-01-01T23:48Z
 - **Voice to text (#1385), first form:** pull request 1417 of Issues__Send, taken in. It builds on the draft of cl-2.send.llm
